@@ -155,7 +155,7 @@ q("deney_tasarimi","tablolu","kolay",
 CIZ["P02"]=cizgiG([0,20,40,60],[[50,50,49,49],[50,44,37,30]],["Bakterisiz kap","Bakterili kap"],"Geçen süre (gün)","Kalan plastik (g)",ylim=(0,55))
 q("deney_yorumlama","grafikli","orta",
 "Bir geri dönüşüm firmasının laboratuvarında, plastik parçalayan bir bakterinin etkisi 60 gün boyunca izleniyor. İki kaba 50'şer gram plastik konuyor, yalnızca birine bakteri ekleniyor ve kalan plastik miktarı düzenli aralıklarla tartılıyor.\n\n**Grafikteki sonuçlarla en iyi desteklenen tahmin hangisidir?**",
-["Bu bakteri ileride plastik atıkların azaltılmasında kullanılabilir; ancak parçalama yavaş olduğu için yöntemin geliştirilmesi gerekir.",
+["Bu bakteri ileride plastik atıkları azaltmada kullanılabilir; ancak yöntemin hızlandırılması gerekir.",
  "Bu bakteri sayesinde plastik atık sorunu birkaç ay içinde bütünüyle ortadan kalkacaktır.",
  "Bu bakteri plastiği parçalayamaz; çünkü 60 gün sonunda kapta hâlâ plastik bulunmaktadır.",
  "Bakterisiz kaptaki plastik de aynı hızla azaldığı için azalma bakteriye bağlanamaz."],
@@ -185,17 +185,18 @@ q("neden_sonuc","görselli","kolay",
  "Az ürün bir yarar değil sorundur; gen aktarmanın amacı ürünü korumaktır."],
 "Çizimde iki çeşit aynı kurak toprakta yetişmiştir; 1. çeşit solmuş ve başakları boş kalmışken 2. çeşit dik ve dolu başaklıdır. Kuraklığa dayanıklılık geni 2. çeşide aktarılmıştır. İklim değişikliğiyle kurak bölgelerin artabileceği düşünülürse bu çeşidin önemi artabilir. C seçeneği doğru çeşidi seçse de \"barajlara gerek kalmayacak\" gibi verinin desteklemediği kesin bir yargı içerir.","P04")
 # 5
-CIZ["P05"]=kartlar([("1. Kart","Tuza dayanıklı pirinç çeşitleri tarla denemelerinde ürün vermiştir; ileride tuzlu topraklarda tarım yapılabilir."),
- ("2. Kart","Genleri değiştirilen insanlar gelecekte su altında solungaçla nefes alarak yaşayacak."),
- ("3. Kart","Laboratuvarda deri dokusu üretilebiliyor; ileride yanık hastaları için daha büyük doku parçaları üretilebilir."),
- ("4. Kart","Bir sivrisinek türünün kısır erkekleri denemelerde bırakılmış; ileride sıtma vakaları azaltılabilir.")],n=32)
+CIZ["P05"]=kartlar([("1. Çalışma","Ateş böceğinden alınan gen tütün bitkisine aktarıldı; bitki karanlıkta zayıf bir ışık yaydı."),
+ ("2. Çalışma","Örümceğin ipek geni bakteriye aktarıldı; bakteriler az miktarda ipek proteini üretti."),
+ ("3. Çalışma","Genleri düzenlenen domuzun böbreği bir maymunda aylarca çalıştı."),
+ ("4. Çalışma","Yanan ormandan toplanan tohumlar laboratuvarda doku kültürüyle çoğaltıldı.")],n=29)
 q("olumsuz_kok","görselli","kolay",
-"Bilim şenliğinde \"Biyoteknoloji 2050\" köşesini hazırlayan öğrenciler, ziyaretçilerin okuması için dört tahmin kartı yazıyor. Öğretmenleri, kartlardan birinin bilimsel tahmin olmadığını söylüyor.\n\n**Kartlardan hangisi bilimsel bir tahmin <u>değildir</u>?**",
-["2. kart","1. kart","3. kart","4. kart"],
-[None,"Tarla denemelerinde elde edilen sonuca dayanır ve \"yapılabilir\" diyerek ölçülü bir tahmin yapar.",
- "Bugün laboratuvarda deri dokusu üretilebildiği bilgisine dayanır; tahmin mevcut çalışmalardan çıkar.",
- "Sahada yapılmış denemelere dayanır ve sonucu \"azaltılabilir\" diye sınırlı biçimde ifade eder."],
-"Bilimsel tahmin bugünkü bilgi ve araştırmalara dayanır, sonucu olasılık diliyle ifade eder. 1, 3 ve 4. kartlar tarla denemesi, laboratuvar çalışması ve saha denemesi gibi bir dayanak gösterip \"yapılabilir, azaltılabilir\" der. 2. kart hiçbir araştırmaya dayanmaz ve insanın solungaçla yaşayacağını kesin bir dille söyler; bu bir hayaldir, bilimsel tahmin değildir.","P05")
+"Bilim şenliğinde \"Biyoteknoloji 2050\" köşesini hazırlayan Eylül, bugün yapılan dört çalışmayı panoya asıyor. Ziyaretçiler, bu çalışmaların sonuçlarından yararlanarak geleceğe ilişkin birer tahmin yazıyor.\n\n**Ziyaretçilerin tahminlerinden hangisinin dayanağı panodaki çalışmalar arasında <u>yoktur</u>?**",
+["Mısır bitkisinin ileride deniz suyuyla sulanabilmesi","İleride hafif ve sağlam ipliklerin tanklarda üretilebilmesi","Süs bitkilerinin ileride geceleri hafifçe ışık verebilmesi","Hayvan organlarının ileride hastalara nakledilebilmesi"],
+[None,"2. çalışmada bakteriler ipek proteini üretmiştir; bakteriler tanklarda çoğaltılabildiği için tahminin dayanağı vardır.",
+ "1. çalışmada gen aktarılan tütün bitkisi ışık yaymıştır; aynı yol süs bitkileri için de düşünülebilir.",
+ "3. çalışmada domuz böbreği başka bir canlıda aylarca çalışmıştır; bu sonuç tahmine dayanak olur."],
+"Bilimsel tahmin, bugünkü araştırma sonuçlarına dayanmalıdır. Panodaki ışık yayan bitki, ipek üreten bakteri ve başka canlıda çalışan böbrek üç tahmine dayanak oluşturur. Tuzlu suya dayanıklılıkla ilgili bir çalışma ise panoda yoktur; bu tahmin için başka araştırma verilerine gerek vardır. 4. çalışma tohum çoğaltmayla ilgilidir, deniz suyuyla sulamayı desteklemez.","P05",
+kurgu="KG18",islev="Öğrenci bugün yapılan çalışmaların sonuçlarını yalnız görselden alır.")
 # 6
 GEM["P06"]=("""One scene in a modern, bright hospital research laboratory, three-quarter view. In the centre stands a desktop 3D bioprinter: a transparent box-shaped machine with a single thin nozzle above a small round glass dish. Inside the dish a small, soft, pale-pink half-printed kidney-shaped tissue piece is being built up layer by layer; the nozzle is touching the top layer. On the bench to the left: a rack of small tubes with pale-pink liquid (cells) and a closed incubator with a glass door containing several more glass dishes with small pink tissue pieces. On the right a female scientist in a white lab coat, safety glasses and blue gloves watches a computer screen showing only a simple grey 3D outline of a kidney shape (no writing). No text, no letters, no numbers anywhere.""",[])
 q("karar_tercih","görselli","orta",
@@ -269,12 +270,16 @@ CIZ["P12"]=tabloG(["Uygulama","Bugünkü aşama","Beklenen yarar"],
   ["Algden biyoyakıt","Birkaç deneme tesisi","Fosil yakıt kullanımını azaltma"],
   ["Mısır nişastasından biyoplastik","Bazı ambalajlarda kullanılıyor","Plastik kirliliğini azaltma"]],gen=(6,2.4),fs=9,n=20)
 q("karsilastirma","tablolu","orta",
-"Çevre kulübü, bülteninde gelecekte yaygınlaşabilecek üç biyoteknoloji uygulamasını tanıtmak için bir çizelge hazırlıyor.\n\n**Çizelgedeki bilgilere göre günlük yaşamda kullanıma en yakın olan uygulama hangisidir?**",
-["Mısır nişastasından biyoplastik","Algden biyoyakıt","Laboratuvarda et üretimi","Üçü de aynı aşamadadır."],
-[None,"Algden biyoyakıt yalnızca birkaç deneme tesisinde üretilmektedir; yaygın kullanıma geçmemiştir.",
- "Laboratuvarda et henüz küçük ölçekli denemeler aşamasındadır.",
- "Çizelgedeki \"Bugünkü aşama\" sütununda üç uygulamanın aşamaları birbirinden farklıdır."],
-"Kullanıma yakınlığı anlamak için \"Bugünkü aşama\" sütunu karşılaştırılır. Laboratuvar eti küçük ölçekli denemelerde, algden biyoyakıt birkaç deneme tesisinde kalmışken biyoplastik bazı ambalajlarda zaten kullanılmaktadır. \"Beklenen yarar\" sütununa bakıp en önemli sorunu çözeni seçen öğrenci, kullanıma yakınlık ile yararın büyüklüğünü karıştırmış olur.","P12")
+"Çevre kulübü, bülteninde gelecekte yaygınlaşabilecek üç biyoteknoloji uygulamasını tanıtmak için bir çizelge hazırlıyor. Kulüp üyeleri, çizelgenin altına yazılacak tahmin cümlesini seçecektir.\n\n**Çizelgedeki bilgilerle uyumlu olan tahmin cümlesi hangisidir?**",
+["Plastik kirliliğini azaltmaya yönelik uygulama ötekilerden önce yaygınlaşabilir.",
+ "Fosil yakıt kullanımını azaltmaya yönelik uygulama ötekilerden önce yaygınlaşabilir.",
+ "Laboratuvarda et üretimi ileride plastik kirliliğini azaltmaya katkı sağlayabilir.",
+ "Üç uygulama da aynı aşamada olduğu için aynı yıllarda yaygınlaşabilir."],
+[None,"Bu yarar algden biyoyakıtın karşısındadır; o ise yalnız birkaç deneme tesisinde üretilmektedir, kullanıma daha uzaktır.",
+ "Laboratuvarda et için beklenen yarar hayvancılığın çevre etkisini azaltmaktır; satırlar karıştırılmıştır.",
+ "Çizelgede uygulamaların bugünkü aşamaları farklıdır; yalnız biyoplastik bazı ambalajlarda kullanılmaktadır."],
+"Önce \"Bugünkü aşama\" sütunundan kullanıma en yakın uygulama bulunur: mısır nişastasından biyoplastik bazı ambalajlarda şimdiden kullanılmaktadır, ötekiler deneme aşamasındadır. Ardından bu uygulamanın yararına bakılır: plastik kirliliğini azaltmak. Bu nedenle bu uygulamanın daha önce yaygınlaşacağı tahmin edilebilir. B seçeneği yararı doğru uygulamayla eşleştirir ama aşama sütununu dikkate almaz.","P12",
+kurgu="KG15",islev="Öğrenci uygulamaların aşaması ve yararı bilgisini yalnız görselden alır.")
 # 13
 CIZ["P13"]=tabloG(["Koşul","Türkiye'de bir tarla","Mars'ta planlanan sera"],
  [["Ortalama sıcaklık (°C)","20","5"],["Bitki başına günlük su (L)","2","0,5"],["Işık miktarı (tarla = 100)","100","45"],["Toprağın tuzluluğu","düşük","yüksek"]],gen=(5.8,2.1))
@@ -289,21 +294,19 @@ q("varsayim","tablolu","orta",
  "Seranın ortalama sıcaklığı 5 °C'tur; yüksek sıcaklık isteyen bitki bu ortamda büyüyemez."],
 "Çizelgeye göre serada sıcaklık 5 °C, su bitki başına 0,5 L, ışık tarladakinin %45'i ve toprak tuzludur. Bu dört koşulun hepsine uyum sağlayacak bitki soğuğa, az suya ve tuza dayanıklı olmalı, az ışıkta da büyüyebilmelidir. D seçeneği iki koşulu doğru karşılar ama sıcaklık satırını ters okuduğu için hatalıdır.","P13")
 # 14
-CIZ["P14"]=tabloG(["Satır","Bugünkü sorun","Gelecekte çözüm olabilecek uygulama"],
- [["1","Organ nakli bekleyen hastalar","Hastanın kendi hücrelerinden doku üretimi"],
-  ["2","Denizlerdeki petrol sızıntıları","Petrolü parçalayan bakteriler"],
-  ["3","Kurak tarım alanları","Laboratuvarda et üretimi"],
-  ["4","Kalıtsal hastalıklar","Gen tedavisi"]],gen=(6,2.2),fs=9)
+CIZ["P14"]=tabloG(["Adım","Nehir'in yazdıkları"],
+ [["1","Maliyet 2015'te 90, 2018'de 60, 2021'de 45 TL'dir."],
+  ["2","Maliyet her üç yılda 30 TL azalmıştır."],
+  ["3","Azalma böyle sürerse maliyet 2024'te 15 TL olabilir."],
+  ["4","Yeni veriler gelince bu tahmin değiştirilebilir."]],gen=(6,2.2),fs=9)
 q("hata_bulma","tablolu","orta",
-"Nehir, \"Biyoteknoloji hangi sorunlara çözüm olabilir?\" başlıklı ödevi için bir eşleştirme çizelgesi hazırlıyor. Öğretmeni çizelgede bir satırın hatalı olduğunu söylüyor.\n\n**Nehir'in çizelgesindeki hatalı satır ve düzeltmesi hangi seçenekte doğru verilmiştir?**",
-["3. satır; kurak alanlar için kuraklığa dayanıklı bitki çeşitleri yazılmalıdır.",
- "2. satır; petrol sızıntıları için gen tedavisi yazılmalıdır.",
- "1. satır; organ nakli için laboratuvarda et üretimi yazılmalıdır.",
- "4. satır; kalıtsal hastalıklar için petrolü parçalayan bakteriler yazılmalıdır."],
-[None,"Petrolü parçalayan bakteriler sızıntı temizliği için uygundur; gen tedavisi insan hastalıklarına yöneliktir.",
- "Hücrelerden doku üretimi organ eksikliğine çözüm arar; laboratuvar eti besin üretimiyle ilgilidir.",
- "Gen tedavisi kalıtsal hastalıklara yönelik doğru bir eşleştirmedir; bakteriler bu sorunla ilgili değildir."],
-"Çizelgedeki 1, 2 ve 4. satırlarda sorun ile uygulama birbirine uygundur. 3. satırda kurak tarım alanları sorununa laboratuvarda et üretimi yazılmıştır; bu uygulama kuraklıkta bitki yetiştirme sorununu çözmez. Kurak alanlar için az suyla yetişebilen, kuraklığa dayanıklı bitki çeşitleri yazılmalıdır. Diğer seçenekler doğru eşleştirmeleri bozduğu için yanlıştır.","P14")
+"Nehir, bakterilere ürettirilen bir enzimin maliyetini araştırıyor. Bir kutu enzimin maliyeti 2015'te 90 TL, 2018'de 60 TL, 2021'de 45 TL'dir. Nehir 2024 için bir tahmin yapıyor ve düşünme adımlarını çizelgeye yazıyor. Öğretmeni, 2024 tahmininin verilere uymadığını söylüyor.\n\n**Nehir ilk hatayı hangi adımda yapmıştır?**",
+["2. adımda","1. adımda","3. adımda","4. adımda"],
+[None,"1. adımdaki yıllar ve maliyetler, araştırmada verilen değerlerle aynıdır; veriler doğru aktarılmıştır.",
+ "15 TL sonucu hatalıdır ama 45'ten 30 çıkarılarak bulunmuştur; hata bir önceki adımdan gelmektedir.",
+ "Tahminin yeni verilerle değişebileceği düşüncesi doğrudur; bilimsel tahminler güncellenebilir."],
+"2015'ten 2018'e azalma 90 − 60 = 30 TL, 2018'den 2021'e azalma 60 − 45 = 15 TL'dir. Nehir yalnız ilk azalmaya bakıp her üç yılda 30 TL azaldığını yazmıştır; ilk hata 2. adımdadır. 3. adım bu yanlış bilgiyi kullandığı için sonuç da hatalı olmuştur. Azalma yavaşladığından 2024 maliyetinin 15 TL'nin üstünde kalması beklenir.","P14",
+kurgu="KG4",islev="Öğrenci Nehir'in düşünme adımlarını yalnız görselden alır.")
 # 15
 CIZ["P15"]=tabloG(["Alg türü","Yağ oranı (%)","Hasat süresi (gün)","Uygun su sıcaklığı (°C)"],
  [["K","20","10","20-30"],["L","45","21","20-30"],["M","25","6","25-35"]],gen=(6,1.8))
@@ -328,8 +331,8 @@ q("dallanmis_agac","görselli","zor",
 "Bir öğretmen, gen tedavisinin geleceğiyle ilgili dersin sonunda tanılayıcı dallanmış ağaç etkinliği hazırlıyor. Öğrenci ilk ifadeden başlıyor; ifadeyi doğru bulursa D, yanlış bulursa Y okunu izleyerek bir çıkışa ulaşıyor.\n\n**İfadelerin hepsini doğru değerlendiren bir öğrenci hangi çıkışa ulaşır?**",
 ["1. çıkış","2. çıkış","3. çıkış","4. çıkış"],
 ["İkinci ifadeyi doğru sayan öğrenci buraya ulaşır; oysa vücut hücrelerindeki değişiklik çocuklara geçmez.",None,
- "İlk ifadeyi yanlış sayan öğrenci alt dala geçer; oysa gen tedavisinin amacı hatalı genin işlevini düzeltmektir.",
- "İlk ifadeyi yanlış, üçüncü ifadeyi de yanlış değerlendiren öğrenci buraya ulaşır; ilk adım hatalıdır."],
+ "İki değerlendirme de hatalıdır; gen tedavisi hatalı genin işlevini düzeltmeyi amaçlar ve bitkilerde değil insanlarda denenmektedir.",
+ "İlk ifadeyi yanlış sayan öğrenci alttaki ifadeyi doğru değerlendirse bile buraya ulaşır; hata ilk adımdadır."],
 "İlk ifade doğrudur; gen tedavisinde hastalığa yol açan hatalı genin işlevi düzeltilmeye çalışılır, D okuyla üstteki ifadeye geçilir. Bu ifade yanlıştır: yalnız akciğer gibi vücut hücrelerine yapılan değişiklik üreme hücrelerine ulaşmadığı için çocuklara aktarılmaz. Y okunu izleyen öğrenci 2. çıkışa ulaşır. 1. çıkışı seçen öğrenci, vücut hücresindeki değişikliğin kalıtsal olduğunu sanmıştır.","P17",sira=True,dogru="2. çıkış")
 # 18
 GEM["P18"]=("""One scene on a long white laboratory bench by a sunny window, side view. Four identical clear glass bottles of the same size stand in a row, each filled to the same level with bright green algae culture water. Bottle caps: bottles 1 and 3 have RED caps, bottles 2 and 4 have GREEN caps. Bottles 1, 2 and 3 stand directly in front of the window in bright sunlight, close together. Bottle 4 stands far away at the dark end of the bench, in shadow, clearly away from the window. Each bottle has a thin transparent air tube going into the water from a small white aquarium air pump, EXCEPT bottle 3, which has no air tube and no pump at all. The algae water colour is the same light green in all four bottles (start of experiment). No people, no text, no numbers.""",["1","2","3","4"])
@@ -354,15 +357,13 @@ q("neden_sonuc","uzun şıklı","zor",
 # 20
 CIZ["P20"]=cizgiG([0,4,8,12],[[100,100,99,99],[100,70,40,10],[100,90,80,70]],["Petrol kökenli plastik","Biyoplastik A","Biyoplastik B"],"Toprakta geçen süre (hafta)","Kalan kütle (%)",ylim=(0,110),stil=("-o","-s","-^"))
 q("karsilastirma","grafikli","orta",
-"Bir ambalaj firması, gelecekte kullanacağı malzemeyi seçmek için üç ambalaj örneğini aynı bahçe toprağına gömüyor ve dört haftada bir kalan kütlelerini ölçüyor.\n\n**Grafikteki üç ambalajla ilgili hangi karşılaştırma doğrudur?**",
-["A, B'den daha hızlı parçalanır; petrol kökenli plastik 12 haftada neredeyse hiç parçalanmaz.",
- "B, A'dan daha hızlı parçalanır; petrol kökenli plastik 12 haftada yarıya iner.",
- "A ile B aynı hızla parçalanır; petrol kökenli plastik ise hiç değişmez.",
- "Üç ambalaj da 12 hafta sonunda tamamen yok olur."],
-[None,"12. haftada A'nın %10'u, B'nin %70'i kalmıştır; daha hızlı parçalanan A'dır. Petrol kökenli plastik %99'da kalmıştır.",
- "8. haftada A %40, B %80'dedir; eğimler farklıdır, aynı hızla parçalanmazlar.",
- "12. haftada üç ambalajda da kalan kütle vardır; hiçbiri tamamen yok olmamıştır."],
-"Grafikte 12. haftanın sonunda A'dan %10, B'den %70, petrol kökenli plastikten %99 kalmıştır. A en hızlı parçalanan ambalajdır, B daha yavaş parçalanır, petrol kökenli plastik ise neredeyse hiç değişmemiştir. B seçeneği çizgileri karıştıran ya da kalan kütleyi parçalanan kütle sanan öğrencinin seçimidir.","P20")
+"Bir fidancılık firması, fideyle birlikte toprağa dikilecek saksılar için üç malzemeyi bahçe toprağına gömüp kalan kütleyi ölçüyor. Seçilecek malzeme, fide tutunana kadar geçen ilk 4 haftada kütlesinin en az %85'ini korumalı; 12. haftanın sonunda ise en az %25'i parçalanmış olmalıdır.\n\n**Firmanın iki koşulunu da sağlayan malzemeler hangileridir?**",
+["Yalnız biyoplastik B","Yalnız biyoplastik A","Biyoplastik A ve biyoplastik B","Yalnız petrol kökenli plastik"],
+[None,"A, 12 haftada en çok parçalanan malzemedir; ama 4. haftada %70'e indiği için ilk koşulu sağlamaz.",
+ "İkisi de 12 haftada yeterince parçalanır; ancak A'nın 4. haftadaki %70'lik değeri gözden kaçmıştır.",
+ "Petrol kökenli plastik ilk koşulu sağlar; ama 12 haftada yalnız %1'i parçalanmıştır."],
+"4. haftada A'nın %70'i, B'nin %90'ı, petrol kökenli plastiğin %100'ü kalmıştır; ilk koşul A'yı eler. 12. haftada B'nin %70'i kaldığına göre %30'u parçalanmıştır, petrol kökenli plastiğin ise yalnız %1'i parçalanmıştır; ikinci koşul onu eler. İki koşulu birden sağlayan B'dir. En hızlı parçalanan malzemeyi en iyi sanan öğrenci A'yı seçer.","P20",
+kurgu="KG8",islev="Öğrenci malzemelerin haftalara göre kalan kütlesini yalnız görselden alır.")
 # 21
 GEM["P21"]=("""One scene split into two halves by a vertical window frame. Left half, outside the window: a healthy adult brown-and-white cow grazing calmly on green grass in a sunny meadow; a veterinarian in a green coat kneels beside it holding a tiny syringe after taking a very small sample from the cow's shoulder (a small plaster on the shoulder, the cow is clearly unharmed and eating). Right half, inside a clean laboratory: two tall stainless steel cylindrical bioreactor tanks with small round glass windows showing pale-pink liquid inside; on the bench in front a glass petri dish with a small pink piece of meat tissue and a white plate with a small round pink meat patty. A scientist in a white coat and gloves checks one tank. No text, no numbers, no logos.""",[])
 q("gorus_degerlendirme","görselli","zor",
@@ -380,10 +381,10 @@ q("grafik_yorumlama","grafikli","zor",
  "Bakteriden üretime geçilir geçilmez hayvan dokusundan üretim aynı yıl tamamen sona erer.",
  "Bakteriden üretim başlasa bile toplam ilaç miktarı hiç değişmez.",
  "Bakteriden üretilen ilaç miktarı hiçbir zaman hayvan dokusundan üretilen miktarı geçemez."],
-[None,"Grafikte hayvan pankreasından üretim 1985'ten 2005'e kadar yavaş yavaş azalmıştır; aynı yıl bitmemiştir.",
+[None,"Bakteriden üretim başladıktan sonra hayvan pankreasından üretim yavaş yavaş azalmış, 2005'te bile bitmemiştir.",
  "Grafikte bakteriden üretim başladıktan sonra toplam üretim 10 birimden 41 birime çıkmıştır.",
  "1995'te bakteriden üretim (20) hayvan pankreasından üretimi (3) çoktan geçmiştir."],
-"Grafikte bakteriden insülin üretimi 1985'te başlamış ve 2005'e kadar 40 birime çıkmıştır; hayvan pankreasından üretim ise 10 birimden 1 birime inmiştir. Bu örnek, gen aktarımıyla üretime geçilen bir ilacın zamanla daha bol üretilebileceğini ve hayvan dokusuna bağımlılığın azalabileceğini düşündürür. B seçeneği eğilimi doğru sezse de grafikteki yavaş geçişi göz ardı eder.","P22")
+"Grafikte bakteriden insülin üretimi 1975'ten sonra başlamış, 1985'te 6 birime, 2005'te 40 birime çıkmıştır; hayvan pankreasından üretim ise 10 birimden 1 birime inmiştir. Bu örnek, gen aktarımıyla üretime geçilen bir ilacın zamanla daha bol üretilebileceğini ve hayvan dokusuna bağımlılığın azalabileceğini düşündürür. B seçeneği eğilimi doğru sezse de grafikteki yavaş geçişi göz ardı eder.","P22")
 # 23
 GEM["P23"]=("""Four identical terracotta flower pots in a row on a greenhouse table, front view, each with one young plant of the same species and the same size (about 20 cm tall, six broad leaves). Pot 1: dark moist clean soil; the plant's leaves are fully green. Pot 2: soil of the same dark colour but with small grey metallic flakes mixed visibly into the surface (polluted soil), moist; the plant's leaves are clearly bright red. Pot 3: clean dark soil but completely dry and cracked, no water; the plant's leaves are also turning red and slightly drooping. Pot 4: soil with the same grey metallic flakes, moist; leaves bright red. A watering can stands next to pots 1, 2 and 4 but not next to pot 3. No people, no text, no numbers.""",["1","2","3","4"])
 q("hipotez_sinama","görselli","orta",
@@ -450,7 +451,7 @@ CIZ["P29"]=tabloG(["Besin ortamı","1. hafta (mm²)","2. hafta (mm²)","3. hafta
  [["A","10","20","40"],["B","10","15","18"],["C","10","10","9"]],gen=(5.4,1.8))
 q("deney_yorumlama","tablolu","zor",
 "Yanık tedavisinde kullanılacak deri dokusunu gelecekte laboratuvarda büyük ölçekte üretmeyi hedefleyen bir ekip, aynı büyüklükteki deri hücresi örneklerini üç farklı besin ortamında büyütüyor ve doku alanını haftalık ölçüyor.\n\n**Çizelgedeki sonuçlardan yapılabilecek en uygun çıkarım hangisidir?**",
-["A ortamında doku en hızlı büyümüştür; büyük doku üretiminde bu ortamın geliştirilmesi tercih edilebilir.",
+["Dokuyu en hızlı A ortamı büyütmüştür; büyük üretim için bu ortam geliştirilebilir.",
  "C ortamındaki hücrelerin hepsi ilk haftada ölmüştür.",
  "B ortamı kullanılırsa doku 4. haftada kesinlikle 40 mm²'ye ulaşır.",
  "Besin ortamının türü dokunun büyümesini etkilememektedir."],
@@ -555,7 +556,7 @@ q("deney_tasarimi","uzun şıklı","zor",
 CIZ["P39"]=cubukG(["Soya","Kanola","Ayçiçeği","Alg"],[450,1200,950,9000],"Bir hektardan yıllık yağ (L, temsilî)",renk=["#a5d6a7","#fff176","#ffcc80","#4db6ac"],ylim=(0,10200))
 q("grafik_yorumlama","grafikli","orta",
 "Bir enerji dergisi, biyoyakıt üretiminde kullanılabilecek bitkilerle alglerin bir hektarlık alandan bir yılda verdiği yağ miktarlarını temsilî verilerle karşılaştırıyor. Dergide, biyoyakıt için tarım arazisi kullanmanın besin üretimini azaltabileceği de belirtiliyor.\n\n**Grafiğe göre gelecekte biyoyakıtın alglerden üretilmesi hangi soruna çözüm olabilir?**",
-["Yakıt için besin tarımına ayrılan alanın azalması sorununa; aynı miktarda yağ çok daha küçük alanda elde edilebilir.",
+["Besin tarımına ayrılan alanın azalması sorununa; aynı yağ daha küçük alandan elde edilir.",
  "Alglerin hiç su gerektirmemesi sayesinde kuraklık sorununa",
  "Algden elde edilen yağın besin olarak tüketilmesi sayesinde açlık sorununa",
  "Kanolanın en çok yağ veren bitki olması sayesinde enerji sorununa"],
@@ -586,15 +587,12 @@ q("surec_siralama","görselli","orta",
 "Şemadaki döngüde tahmin sınandıktan sonra 4. aşamada güncellenir ve döngü yeniden veri toplamaya döner. Ekip, bakterinin yavaş çalıştığını gördüğüne göre tahminini bu sonuca göre düzenlemeli (örneğin \"daha uzun sürede kullanılabilir\" demeli) ve yeni veriler toplamalıdır. B seçeneği, tahmini kesin bilgi sanıp beklenmedik sonucu görmezden gelen bir tutumdur.","P41")
 # 42
 q("hipotez_sinama","bağlam","kolay",
-"Bir biyoyakıt laboratuvarında çalışan Ömer, \"Genleri değiştirilmiş X mayası, aynı sürede normal mayadan daha fazla biyoetanol üretir.\" hipotezini sınıyor. İki mayayı aynı miktarda şeker içeren, aynı sıcaklıktaki iki tanka koyuyor ve 48 saat sonra oluşan biyoetanolü ölçüyor.\n\n**Aşağıdaki sonuçlardan hangisi Ömer'in hipotezini destekler?**",
-["X mayalı tankta 48 saatte normal mayalı tanktakinden daha fazla biyoetanol oluşması",
- "İki tankta 48 saatte eşit miktarda biyoetanol oluşması",
- "Normal mayalı tankta 48 saatte daha fazla biyoetanol oluşması",
- "X mayalı tankta 48 saatte hiç biyoetanol oluşmaması"],
-[None,"Eşit miktar, X mayasının daha fazla ürettiğini göstermez; hipotez desteklenmez.",
- "Bu sonuç hipotezin tam tersini gösterir; hipotezi çürütür.",
- "X mayası hiç ürün vermemişse daha fazla ürettiği söylenemez; hipotez çürür."],
-"Hipotez, aynı koşullarda X mayasının daha fazla biyoetanol üreteceğini öne sürer. Tanklardaki şeker miktarı, sıcaklık ve süre aynı tutulduğu için fark yalnız maya türüne bağlanabilir. X mayalı tankta daha fazla ürün oluşması hipotezi destekler; eşit ürün ya da normal mayanın üstün gelmesi hipotezi desteklemez.")
+"Kesilen mantarlar havayla temas edince kararır ve çoğu çöpe atılır. Gıda mühendisi Ömer, \"Genleri düzenlenmiş mantar, kesildikten sonra normal mantardan daha geç kararır.\" hipotezini kuruyor. İki mantarı aynı kalınlıkta dilimleyip aynı ortamda bekletiyor.\n\n**Hangi gözlem Ömer'in hipotezini çürütür?**",
+["İki mantarın dilimlerinin de ikinci günde kararması","Düzenlenmiş mantarın altıncı, normal mantarın ikinci günde kararması","Düzenlenmiş mantarın da on gün sonunda kararmış olması","Düzenlenmiş mantarın tadının normal mantara benzemesi"],
+[None,"Düzenlenmiş mantarın dört gün daha geç kararması hipotezin öngördüğü sonuçtur; onu destekler.",
+ "Hipotez hiç kararmayacağını değil, daha geç kararacağını söyler; sonunda kararması onu çürütmez.",
+ "Tat, kararma süresi hakkında bilgi vermez; hipotezi ne destekler ne de çürütür."],
+"Hipotez, düzenlenmiş mantarın normal mantardan daha geç kararacağını öngörür. Koşullar aynıyken iki mantar aynı günde kararırsa arada süre farkı yoktur ve hipotez çürür. Düzenlenmiş mantarın geç kararması ise hipotezi destekler. C seçeneğini işaretleyen öğrenci, \"daha geç\" ifadesini \"hiçbir zaman\" diye yorumlamıştır.",kurgu="KG10")
 # 43
 GEM["P43"]=("""Three panels side by side, three different towns, simple scenes. Panel 1: a farming village next to the sea where the fields close to the shore have a white salt crust and the wheat plants there are small and yellow; a farmer stands looking at the field. Panel 2: a fishing harbour where a large black oil slick covers the water and the beach, with oil-covered rocks and a worried fisherman on the pier. Panel 3: a small town hospital corridor where several adult patients wait on chairs beside a door, one of them carrying a medical folder showing a simple kidney drawing (no writing); a nurse stands nearby. No text, no numbers.""",["1. kasaba","2. kasaba","3. kasaba"])
 q("karar_tercih","görselli","kolay",
@@ -663,12 +661,12 @@ ONC,["II de söylenebilir; grafikteki kısa süre gelecek için veriye dayalı b
 "Grafikte kızamık aşısı yaklaşık 9, kabakulak 4, Ebola 5 yılda geliştirilmişken gen bilgisiyle geliştirilen aşı yaklaşık 1 yılda geliştirilmiştir; I söylenebilir. Bu yöntem geliştikçe yeni salgınlarda da aşıların kısa sürede hazırlanabileceği tahmin edilebilir; II söylenebilir. Grafikte koruyuculuk hakkında hiçbir veri yoktur; III söylenemez.","P48",sira=True,dogru="I ve II")
 # 49
 q("dy_dizisi","bağlam","kolay",
-"Fen dersinde öğrencilerden, bilimsel tahminle ilgili şu üç ifadeyi doğru (D) ya da yanlış (Y) olarak değerlendirmeleri isteniyor:\nI. Bilimsel tahmin, bugünkü bilimsel bilgi ve araştırmalardan yararlanılarak yapılır.\nII. Yapılan her bilimsel tahmin mutlaka gerçekleşir.\nIII. Bir tahmin, yeni araştırma sonuçlarına göre değiştirilebilir.\n\n**İfadelerin doğru değerlendirilmesi hangi seçenekte verilmiştir?**",
-["D, Y, D","D, D, D","Y, Y, D","D, Y, Y"],
-[None,"II yanlıştır; tahminler olasılık bildirir, gerçekleşmeleri garanti değildir.",
- "I doğrudur; bilimsel tahminin temelinde bugünkü bilgi ve araştırmalar vardır.",
- "III doğrudur; yeni veriler tahminlerin güncellenmesini sağlar."],
-"Bilimsel tahmin bugünkü bilgi ve araştırma verilerine dayanır; I doğrudur. Tahminler gelecekle ilgili olasılık bildirir, kesin değildir; her tahminin gerçekleşeceğini söylemek yanlıştır, II yanlıştır. Yeni araştırma sonuçları tahminleri değiştirebilir; III doğrudur. D, D, D seçeneği tahmini kesin bilgi sanan öğrencinin seçimidir.",None,sira=True,dogru="D, Y, D")
+"Bir haberde şunlar yazıyor: \"Genleri düzenlenmiş 40 inekle bir çiftlikte yapılan bir yıllık denemede, ineklerin çıkardığı metan gazı %15 azaldı. Araştırmacılar gelecek yıl 1000 inekle, farklı bölgelerde deneme yapacak.\" Haberi okuyan Defne üç yargı yazıyor:\nI. Bu yöntemin ülkedeki bütün ineklerde metanı %15 azaltacağı kanıtlanmıştır.\nII. Deneme, metan salımının ileride azaltılabileceği tahminine dayanak olur.\nIII. 1000 inekle farklı bir sonuç çıkarsa bugünkü tahmin değiştirilebilir.\n\n**Defne'nin yargıları doğru (D) ya da yanlış (Y) olarak sırayla nasıl değerlendirilir?**",
+["Y, D, D","D, D, D","Y, D, Y","Y, Y, D"],
+[None,"I yanlıştır; tek çiftlikteki 40 ineğin sonucu ülkedeki bütün inekler için kanıt sayılamaz.",
+ "III doğrudur; bilimsel tahminler değişmez değildir, yeni araştırma sonuçlarına göre güncellenir.",
+ "II doğrudur; deneme küçük olsa da ölçülmüş bir azalma gösterir ve ölçülü bir tahmine dayanak olur."],
+"40 inekle tek çiftlikte yapılan deneme bütün inekler için kanıt değildir; I yanlıştır. Yine de ölçülen %15'lik azalma, metan salımının ileride azaltılabileceği tahminine dayanak olur; II doğrudur. Daha büyük deneme farklı sonuç verirse tahmin güncellenir; III doğrudur. D, D, D seçeneği küçük bir denemenin sonucunu genelleyen öğrencinin seçimidir.",kurgu="KG18")
 # 50
 GEM["P50"]=("""One scene in a school laboratory, side view. A long wooden bench runs from a bright sunny window on the left to a dark corner on the right. Four identical rectangular seedling trays stand on the bench, each with twelve young rice seedlings of the same size. Trays 1 and 4 are BLUE plastic trays; trays 2 and 3 are ORANGE plastic trays. Trays 1, 2 and 3 stand side by side directly in front of the sunny window. Tray 4 stands far to the right in the dark corner, in shadow, clearly away from the light. Trays 2 and 4 have a visible thin white salt crust on the soil surface; trays 1 and 3 have dark moist soil with no salt. A watering can stands on the floor. No people, no text, no numbers.""",["1","2","3","4"])
 q("deney_tasarimi","görselli","zor",
@@ -737,13 +735,13 @@ o("gorus_degerlendirme","orta",
   "Araştırma yapılması gerektiğini yazıp nasıl bir araştırma olacağını (uzun süreli, kontrollü) belirtmeyen cevap 1 puan.")])
 # O6 — deney tasarlatan
 o("deney_tasarimi","zor",
-"Bir maden bölgesinde toprak kirliliğini ucuz yoldan izlemek için kirli toprakta yaprakları kızaran bir bitki geliştirilmiştir. Ancak araştırmacılar, susuz kalan bitkilerin yapraklarının da kızarabildiğini fark ediyor. Bitkinin gelecekte güvenle kullanılabilmesi için yeni bir deney yapılacaktır.",
-[("Yaprak kızarmasının susuzluktan mı yoksa kirleticiden mi kaynaklandığını ayırt edecek bir deney için saksı gruplarını yazınız.","Dört grup: 1) temiz toprak + düzenli sulama, 2) kirli toprak + düzenli sulama, 3) temiz toprak + susuz, 4) kirli toprak + susuz. Diğer koşullar (ışık, sıcaklık, saksı ve bitki boyu) aynı tutulur.",3,
-  "Kirliliği ve sulamayı ayrı ayrı değiştiren en az üç grup yazıp diğer koşulların aynı tutulacağını belirtmeyen cevap 2 puan; yalnız kirli ve temiz toprak karşılaştırması öneren cevap 1 puan."),
- ("Hangi sonuç elde edilirse bitkinin kirlilik göstergesi olarak kullanılabileceği söylenebilir?","Düzenli sulanan saksılardan yalnız kirli toprakta olanın yaprakları kızarırsa; bitki sulandığı sürece kızarma kirleticiyi gösterir.",2,
-  "Kirli toprakta kızarma gerektiğini yazıp temiz ve sulanan toprakta kızarmaması gerektiğini belirtmeyen cevap 1 puan."),
- ("Bu bitki doğaya ekilmeden önce araştırılması gereken bir olası riski yazınız.","Bitkinin çevredeki doğal bitkilerle tozlaşıp aktarılan geni onlara geçirmesi ya da kirleticiyi biriktiren yapraklarının hayvanlarca yenmesi gibi riskler araştırılmalıdır.",2,
-  "Bir risk yazıp bunun doğadaki canlılara nasıl etki edeceğini açıklamayan cevap 1 puan.")])
+"Köprülerde betonda oluşan ince çatlaklardan su sızar ve içteki demir paslanır. Bir araştırma ekibi, suyla temas edince çoğalan ve kireç üreten bir bakteriyi betona karıştırarak çatlakların kendiliğinden kapanmasını hedefliyor. Ekibin elinde aynı büyüklükte ve aynı genişlikte çatlağı olan sekiz beton blok vardır; blokların dördüne bakteri karıştırılmıştır.",
+[("Çatlakların kapanmasının bakteriden kaynaklanıp kaynaklanmadığını gösterecek deneyi, grupları ve ölçülecek değişkeni belirterek yazınız.","Bakterili dört blok ile bakterisiz dört blok aynı sıcaklıkta, eşit miktarda suyla aynı süre ıslatılır. Başlangıçta ve süre sonunda çatlak genişliği ölçülür; iki grubun ortalamaları karşılaştırılır.",3,
+  "Grupları ve ölçülecek değişkeni yazıp eşit tutulacak koşulları belirtmeyen cevap 2 puan; yalnız bakterili blokları gözlemeyi öneren cevap 1 puan."),
+ ("Deney sonunda çatlaklar iki grupta da aynı ölçüde daralırsa ulaşılacak sonucu gerekçesiyle yazınız.","Daralma bakteriye bağlanamaz; bakterisiz bloklar da aynı ölçüde daraldığına göre suyla temas gibi ortak bir etken yeterli olmuştur.",2,
+  "Bakterinin etkisi olmadığını yazıp bakterisiz grubu gerekçe göstermeyen cevap 1 puan."),
+ ("Bakterili çatlaklar iki ayda kapanırsa bu betonun köprülerde kullanımı için bilimsel bir tahmin ve önce araştırılması gereken bir konu yazınız.","Örnek: \"Bu beton ileride köprülerin bakım giderini azaltabilir.\" Önce bakterinin betonun içinde yıllarca canlı kalıp kalmadığı ya da betonun dayanıklılığının değişip değişmediği araştırılmalıdır.",2,
+  "Yalnız tahmini ya da yalnız araştırılacak konuyu yazan cevap 1 puan; \"köprüler artık hiç yıkılmayacak\" gibi kesin yargıya puan verilmez.")])
 # O7
 CIZ["P57"]=akis2(["Hastanın kemik iliğinden kan yapıcı hücreler alınır.","Hücrelere laboratuvarda sağlam gen aktarılır.","Sağlam geni taşıyan hücreler çoğaltılır.","Hücreler hastanın kanına geri verilir."],dikey=True,n=34,gen=(3.6,4.2))
 o("surec_siralama","orta",
@@ -770,20 +768,20 @@ o("karar_tercih","zor",
 "Soğuk bir kuzey denizinde yaşanan petrol sızıntısında, petrolü parçalayan bakteri içeren bir sıvı kıyıya püskürtülüyor (çizim). Laboratuvar denemelerinde bu bakterinin 25 °C'ta petrolün %80'ini, 5 °C'ta %15'ini bir haftada parçaladığı biliniyor.",
 [("Çizimdeki ortam koşullarına bakarak bu bakterinin burada beklenen etkiyi gösterip göstermeyeceğini tahmin ediniz ve gerekçenizi yazınız.","Göstermeyebilir; çizimde su buzlu ve soğuktur, bakteri 5 °C'ta petrolün yalnızca %15'ini parçalamaktadır.",2,
   "Etkinin az olacağını yazıp gerekçe olarak suyun soğukluğunu ve verilen yüzdeleri kullanmayan cevap 1 puan."),
- ("Çizimde suyun altında görülen canlılar düşünülerek bu uygulamadan önce hangi araştırmanın yapılması gerekir?","Bakterinin ya da sıvının balıklara ve balık yumurtalarına zarar verip vermediği araştırılmalıdır.",2,
+ ("Çizimde suyun altında görülen canlılar düşünülerek bu uygulamadan önce yapılması gereken bir araştırma öneriniz.","Bakterinin ya da sıvının balıklara ve balık yumurtalarına zarar verip vermediği araştırılmalıdır.",2,
   "Canlılara etki araştırılmalı deyip balık/yumurtayı ya da çizimdeki canlıları belirtmeyen genel cevap 1 puan."),
  ("Bu bölgede gelecekte kullanılmak üzere nasıl bir bakteri geliştirilmesini önerirsiniz? İki özellik yazınız.","Soğuk suda (ör. 5 °C) da yüksek oranda petrol parçalayabilen ve diğer deniz canlılarına zarar vermeyen bir bakteri.",2,
   "İki özellikten yalnız birini yazan cevap 1 puan.")],"P59")
 # O10
-CIZ["P60"]=cift_cubukG(["K bölgesi\n(kısır erkek bırakıldı)","L bölgesi\n(bırakılmadı)"],[[400,380],[120,390]],["Uygulamadan önceki yıl","Uygulamadan sonraki yıl"],"Sivrisinek kaynaklı hastalık vakası",ylim=(0,480),gen=(5.4,3.1))
+CIZ["P60"]=cizgiG([2008,2012,2016,2020,2024],[[100,40,12,6,3]],["Bir kişinin genlerini okuma maliyeti"],"Yıl","Maliyet (bin TL, temsilî)",ylim=(0,115),gen=(5.4,3.1),deger=(0,))
 o("grafik_yorumlama","orta",
-"Sağlık bakanlığı, genleri değiştirilmiş kısır erkek sivrisineklerin K bölgesine bırakıldığı bir uygulamanın sonuçlarını, benzer özellikteki L bölgesiyle karşılaştırarak grafikte veriyor.",
-[("Grafiğe göre uygulamanın hastalık vakalarına etkisini iki bölgedeki değişimi karşılaştırarak yazınız.","K'de vakalar 400'den 120'ye düşmüştür; L'de 380'den 390'a çıkmış, hemen hemen aynı kalmıştır. Azalma yalnız uygulama yapılan bölgede görüldüğü için uygulamanın vakaları azalttığı düşünülebilir.",3,
-  "Yalnız K bölgesindeki azalmayı yazıp L ile karşılaştırma yapmayan cevap 1 puan; karşılaştırmayı yapıp grafikten değer kullanmayan cevap 2 puan."),
- ("L bölgesinin bu araştırmadaki görevini yazınız.","Kontrol bölgesidir; aynı dönemde uygulama yapılmayan bölgedeki değişim, K'deki azalmanın mevsim ya da başka bir etkenden değil uygulamadan kaynaklanıp kaynaklanmadığını anlamayı sağlar.",2,
-  "\"Kontrol\" deyip neden gerektiğini açıklamayan cevap 1 puan."),
- ("Bu uygulama bütün ülkeye yayılmadan önce dikkate alınması gereken bir olası sonucu yazınız.","Sivrisinekleri besin olarak kullanan kuş, balık gibi canlıların besin kaynaklarının azalması ve besin zincirinin etkilenmesi araştırılmalıdır.",2,
-  "Olası bir sonuç yazıp nedenini açıklamayan cevap 1 puan.")],"P60")
+"Bir insanın bütün genlerinin okunması, hangi hastalıklara yatkın olduğunu göstermeye yardım eder. Bir şehir hastanesinin yöneticisi Cengiz Bey, bu incelemeyi ileride herkese sunup sunamayacaklarını düşünürken maliyetin yıllara göre değişimini inceliyor.",
+[("Maliyetin 2008-2012 ve 2020-2024 yılları arasında ne kadar azaldığını hesaplayarak azalmanın hızını karşılaştırınız.","2008-2012: 100 − 40 = 60 bin TL; 2020-2024: 6 − 3 = 3 bin TL. Maliyet iki dönemde de azalmış, ama azalma miktarı çok küçülmüştür.",3,
+  "İki azalmayı doğru hesaplayıp karşılaştırma yapmayan cevap 2 puan; yalnız bir dönemi doğru hesaplayan cevap 1 puan."),
+ ("Grafikteki eğilime dayanarak 2028 yılı maliyeti için bir tahmin yazınız ve tahmininizi gerekçelendiriniz.","Örnek: 2028'de maliyet 3 bin TL'nin biraz altına, 1-2 bin TL'ye inebilir; çünkü maliyet hâlâ azalmaktadır ama azalma yavaşlamıştır, sıfırlanması beklenmez.",2,
+  "3 bin TL'nin altında bir değer yazıp azalmanın yavaşladığını belirtmeyen cevap 1 puan; sıfır ya da artış yazan cevap 0 puan."),
+ ("Bu incelemenin ucuzlayıp yaygınlaşmasının doğurabileceği bir yararı ve bir sorunu yazınız.","Yarar: Hastalıklara yatkınlık erken öğrenilip önlem alınabilir. Sorun: Kişilerin genetik bilgileri izinsiz paylaşılabilir ya da ayrımcılık için kullanılabilir.",2,
+  "Yalnız yararı ya da yalnız sorunu açıklayan cevap 1 puan.")],"P60")
 # O11
 GEM["P61"]=("""Three panels side by side showing the same garden compost bin cut open in side view at three times. In each panel two cups are buried in the dark compost at the same depth: on the left a white bioplastic cup made from corn starch, on the right a transparent ordinary petroleum plastic cup. Panel 1 (start): both cups are whole and complete. Panel 2 (later): the white bioplastic cup is cracked, thinner and has several holes, about half of it missing; the transparent plastic cup is unchanged. Panel 3 (end): only a few small white fragments remain of the bioplastic cup; the transparent plastic cup is still whole and unchanged. Small earthworms visible in the compost. No text, no numbers.""",["Başlangıç","6. hafta","12. hafta"])
 o("deney_yorumlama","kolay",

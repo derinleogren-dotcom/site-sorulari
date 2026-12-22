@@ -203,17 +203,14 @@ q("deney_yorumlama","görselli","kolay",
  "Köpürme ve balonun şişmesi tepkimenin gerçekleştiğini gösterir."],
 "Terazi tepkimeden önce ve sonra 152,4 g göstermektedir. 2. düzenekte köpürme ve şişen balon, sirke ile karbonatın tepkimeye girip gaz oluşturduğunu gösterir. Oluşan gaz balonun içinde kaldığı için hiçbir madde düzenekten çıkmamış, toplam kütle korunmuştur. B seçeneği şişen balonu gözden kaçırır.","P03")
 # 4
-CIZ["P04"]=tarti([dict(kap="beher",toz=True,okuma="210,0 g",et="Önce"),dict(kap="beher",kopuk=True,okuma="206,5 g",et="Sonra")],gen=(4.6,2.8))
-q("neden_sonuc","görselli","kolay",
-"Emir, ağzı açık beherdeki sirke ile yanındaki kapta bulunan karbonatı terazinin üzerinde birlikte tartıyor. Sonra karbonatı sirkeye ekliyor; köpürme bitince terazide okunan değer azalmış oluyor.\n\n**Terazide okunan değerin azalmasının nedeni aşağıdakilerden hangisidir?**",
-["Tepkimede oluşan gazın ağzı açık beherden havaya karışması",
- "Tepkimede bazı atomların yok olması",
- "Karbonatın sirkede çözünerek görünmez olması",
- "Sirkenin tepkime sırasında hafiflemesi"],
-[None,"Kimyasal tepkimede atomlar yok olmaz; azalan kütle beherden çıkan gazın kütlesidir.",
- "Çözünme kütleyi azaltmaz; ayrıca burada bir tepkime olmuş ve gaz oluşmuştur.",
- "Maddeler kendi kendine hafiflemez; kütle değişimi gazın ortamdan ayrılmasından kaynaklanır."],
-"Terazi önce 210,0 g, sonra 206,5 g göstermiştir; 3,5 g azalma vardır. Sirke ile karbonat tepkimeye girerek karbondioksit gazı oluşturur; beherin ağzı açık olduğundan bu gaz havaya karışır ve tartılamaz. Tepkimeye girenlerin toplam kütlesi ürünlerin toplam kütlesine yine eşittir; azalma yalnızca ürünlerden birinin kaptan çıkmasından kaynaklanır.","P04")
+CIZ["P70"]=cift_cubuk(["Karbon","Oksijen","Karbondioksit"],[10,16,0],[4,0,22],"Kıvılcımdan önce","Ateş söndüğünde","Kütle (g)")
+q("neden_sonuc","grafikli","kolay",
+"Maden güvenliği eğitiminde Emir, kapalı bir çelik kaptaki kömür tozunun (karbonun) kıvılcımla tutuşturulduğu bir deneyi izliyor. Ateş kısa süre sonra kendiliğinden sönüyor. Kaptaki maddelerin kütleleri grafikte verilmiştir.\n\n**Ateşin sönmesine yol açan durum hangisidir?**",
+["Oksijenin tamamının harcanması","Karbonun tamamının harcanması","Kaptaki toplam kütlenin azalması","Karbondioksitin yeniden ayrışması"],
+[None,"Yanan maddenin bittiğini varsaymıştır; grafikte 4 g karbon hâlâ durmaktadır.",
+ "Yalnız azalan çubuklara bakmıştır; önce de sonra da toplam 26 g madde vardır.",
+ "Oluşan ürünü yeniden girenlere çevirmiştir; ürün kütlesi 22 g olarak kapta durmaktadır."],
+"Bir tepkimenin sürmesi için tepkimeye giren maddelerin hepsi ortamda bulunmalıdır. Ateş söndüğünde 4 g karbon kalmış, oksijen ise 16 g'dan 0 g'a inmiştir. Karbonla birleşecek oksijen kalmadığı için yanma durmuştur. Toplam kütle iki durumda da 26 g'dır (10 + 16 = 4 + 22).","P70",kurgu="KG17",islev="Öğrenci maddelerin iki durumdaki kütlesi bilgisini yalnız görselden alır.")
 # 5
 CIZ["P05"]=_cizgi_tek([0,2,4,6,8,10],[120,118,116.5,116,116,116],"Zaman (dk)","Tartıda okunan kütle (g)",renk="#00897b",ylim=(110,122))
 q("veri_yorumlama","grafikli","orta",
@@ -299,15 +296,12 @@ q("deney_tasarimi","görselli","kolay",
 "Kütlenin korunumunu terazide göstermek için hiçbir maddenin kaba girmemesi ve kaptan çıkmaması gerekir. 2. düzenekte erlenin ağzı balonla kapatılmıştır; oluşan gaz balonda tutulur ve terazideki değer değişmez. 1 ve 3'te kap açıktır: gazlar havaya karışır ya da havadan oksijen gelir, bu yüzden okunan değer değişir.","P09",sira=True,dogru="2")
 # 14
 q("karar","bağlam","orta",
-"Bir aşçı, salata sosuna katacağı sirkenin yanlışlıkla karbonatlı bir kaba döküldüğünü fark ediyor. Kapta köpürme oluyor. Aşçının yardımcısı, kabın kütlesinin neden azaldığını öğrenmek istiyor ve sorunu nasıl inceleyeceğine karar verecektir.\n\n**Yardımcının kütle azalmasının nedenini anlamak için yapması gereken en uygun inceleme hangisidir?**",
-["Aynı miktarda sirke ve karbonatı ağzı balonla kapatılmış bir kapta tepkimeye sokup önce ve sonra tartmak",
- "Aynı tepkimeyi daha büyük ağızlı bir kapta yapıp tartmak",
- "Köpüğün rengine bakarak hangi maddenin kaybolduğunu belirlemek",
- "Sirkeyi ısıtıp buharlaşan sıvının miktarını ölçmek"],
-[None,"Kabın ağzı büyüdükçe gaz daha kolay çıkar; kütle yine azalır ve neden anlaşılmaz.",
- "Renk, kaybolan kütlenin ne olduğunu ölçmeye yaramaz.",
- "Buharlaşma bu olaydaki kütle azalmasının nedeni değildir; asıl kayıp tepkimede oluşan gazdır."],
-"Kütlenin azalması, tepkimede oluşan karbondioksit gazının kaptan çıkmasından kaynaklanır. Bunu göstermek için aynı tepkime gazın kaçamayacağı kapalı bir düzenekte yapılmalıdır: balon şişer ve tartıda okunan değer değişmez. Bu karşılaştırma, kaybolan kütlenin kaçan gaza ait olduğunu açıkça gösterir.")
+"Bir atölyede demir ile kükürt ısıtılarak demir sülfür üretiliyor. 7 g demir, 4 g kükürtle hiçbiri artmadan tepkimeye giriyor. Usta, girenlerden artık kalmamasını ve bir seferde en az 40 g demir sülfür elde etmeyi istiyor.\n\n**Usta hangi karışımı hazırlamalıdır?**",
+["28 g demir ve 16 g kükürt","21 g demir ve 12 g kükürt","35 g demir ve 16 g kükürt","28 g demir ve 20 g kükürt"],
+[None,"Artık kalmama koşulunu sağlamış, ürünün 33 g'da kaldığını hesaplamamıştır.",
+ "Yalnız toplam kütleye bakmıştır; 16 g kükürt 28 g demirle birleşir, 7 g demir artar.",
+ "Yalnız toplam kütleye bakmıştır; 28 g demir 16 g kükürtle birleşir, 4 g kükürt artar."],
+"Artık kalmaması için demir ve kükürt, 7 g'a 4 g olacak biçimde alınmalıdır. 28 g demir bunun 4 katıdır ve 4 × 4 = 16 g kükürt gerektirir; hiçbiri artmaz. Kütle korunduğu için 28 + 16 = 44 g demir sülfür oluşur, bu da 40 g sınırını geçer.",kurgu="KG8")
 # 15
 CIZ["P10"]=tablo(["Deney","Kap","Önce (g)","Sonra (g)"],
    [["1","açık, sirke + karbonat","210,0","206,5"],["2","kapalı, sirke + karbonat","152,4","152,4"],
@@ -367,7 +361,7 @@ q("karsilastirma","tablolu","orta",
 CIZ["P14"]=model([("Önce",dizi("H2O",2,2),""),("Sonra",dag([("H2",4),("O2",2)],seed=24,g=3),"")],ok_=True,lejant=LJ[:2],gen=(4.2,2.5))
 q("model_benzetme","görselli","orta",
 "Bir laboratuvarda su, elektrik akımı verilerek ayrıştırılıyor. Teknisyen olayı tanecik modeliyle gösteriyor.\n\n**Modeldeki olaydan aşağıdaki sonuçlardan hangisi çıkarılabilir?**",
-["Bir bileşik, kimyasal tepkimeyle kendisini oluşturan elementlere ayrılabilir.",
+["Su bileşiği tepkimeyle elementlerine ayrılmıştır.",
  "Su molekülleri elektrik akımıyla yok olmuştur.",
  "Su, hidrojen ve oksijen gazlarının bir karışımıdır.",
  "Ayrışma sonunda atom sayısı iki katına çıkmıştır."],
@@ -431,12 +425,12 @@ q("hipotez_sinama","görselli","zor",
 "1'de 1 karbon ve 2 oksijen atomu, 1''de de 1 karbon ve 2 oksijen atomu vardır; atom sayısı korunmuştur. 2'de 4 hidrojen ve 2 oksijen atomu, 2''de ise 6 hidrojen ve 2 oksijen atomu vardır; ürün tarafına fazladan bir hidrojen molekülü çizilmiştir. Atomlar yoktan var olamayacağı için 2 → 2' modeli hatalıdır. Molekül sayısının değişmesi tek başına hata değildir.","P18")
 # 26
 q("surec_siralama","uzun şıklı","kolay",
-"Bir öğretmen, kömürün (karbonun) yanmasını tanecik düzeyinde dört cümleyle anlatıyor ama cümleleri karışık sırayla yazıyor:\n(1) Karbon atomu ile serbest oksijen atomları arasında yeni bağlar oluşur.\n(2) Oksijen moleküllerindeki iki oksijen atomu arasındaki bağ kopar.\n(3) Karbon atomları ve oksijen molekülleri birbirine yaklaşır.\n(4) Karbondioksit molekülleri oluşur.\n\n**Cümlelerin olayın gerçekleşme sırasına göre dizilişi hangisidir?**",
-["3 → 2 → 1 → 4","3 → 1 → 2 → 4","2 → 3 → 4 → 1","1 → 2 → 3 → 4"],
-[None,"Yeni bağların oluşması için önce oksijen molekülündeki bağın kopması gerekir.",
- "Karbondioksit molekülü, karbon ile oksijen arasında bağlar oluştuktan sonra ortaya çıkar; sonuç en sonda gelir.",
- "Bağ oluşumu ilk aşama olamaz; tanecikler önce birbirine yaklaşmalıdır."],
-"Tepkime, taneciklerin birbirine yaklaşmasıyla başlar (3). Ardından oksijen molekülündeki atomlar arasındaki bağ kopar (2), serbest kalan oksijen atomları karbon atomuyla yeni bağlar kurar (1) ve sonuçta karbondioksit molekülleri oluşur (4). Kimyasal tepkimede eski bağların kopup yeni bağların oluşması bu sırayla gerçekleşir.",sira=True,dogru="3 → 2 → 1 → 4")
+"Nil, karıştırıldığında sarı bir katı oluşturan iki renksiz çözeltiyle tepkimede toplam kütlenin değişmediğini gösterecektir. Çözeltiler ayrı bardaklardadır. Yapacaklarını not kâğıtlarına yazmış ama kâğıtlar karışmıştır:\n(1) Sarı katının oluşması bitene kadar beklemek\n(2) İki dolu bardağı birlikte tartıya koyup değeri yazmak\n(3) Boşalan bardak da tartıdayken değeri yeniden okumak\n(4) Bir bardaktaki çözeltiyi ötekine boşaltmak\n\n**Nil'in not kâğıtları hangi sırayla uygulanmalıdır?**",
+["4 → 2 → 1 → 3","2 → 3 → 4 → 1","2 → 4 → 1 → 3","4 → 1 → 2 → 3"],
+["Tepkimeyi ilk tartımdan önce başlatmıştır; karşılaştırılacak başlangıç değeri elde edilemez.",
+ "Boşalan bardağı içeren adımı, çözelti boşaltılmadan önceye koymuştur.",None,
+ "Bardakları tepkime bittikten sonra ilk kez tartmıştır; girenlerin kütlesi bilinmez."],
+"Kütlenin korunduğunu göstermek için girenler ve ürünler aynı eşyalarla birlikte tartılmalıdır. Önce iki dolu bardak tartılır (2), sonra çözeltiler birleştirilir (4) ve sarı katının oluşması beklenir (1). Boşalan bardak da tartıda bırakılarak ikinci değer okunur (3); iki değer eşit çıkar.",kurgu="KG11",sira=True,dogru="2 → 4 → 1 → 3")
 # 27
 q("varsayim","bağlam","orta",
 "Bir öğrenci, kapalı bir kapta 4 g hidrojen gazını 32 g oksijen gazıyla tamamen tepkimeye sokarak su elde ediyor.\n\n**Aynı miktarlar tepkime başlatılmadan yalnızca aynı kapta karıştırılsaydı, kaptaki maddeler için hangisi söylenebilirdi?**",
@@ -485,15 +479,15 @@ q("deney_yorumlama","görselli","orta",
 "Tartı önce 185,0 g, sonra 181,8 g göstermiştir; 3,2 g azalma vardır. Kap açık olduğu için tepkimede oluşan karbondioksitin kaptan çıkan kısmı tartılmamıştır. Gazın bir kısmı sıvıda kalmış olabileceği için oluşan toplam gaz en az 3,2 g'dır. Girenlerin ve ürünlerin toplam kütlesi yine eşittir.","P21")
 # 31
 q("neden_sonuc","bağlam","kolay",
-"Bir kâğıt parçası açık havada yakıldığında geriye kalan külün kütlesi, kâğıdın kütlesinden çok daha az ölçülüyor.\n\n**Bu durumun en doğru açıklaması aşağıdakilerden hangisidir?**",
-["Yanma sırasında oluşan karbondioksit ve su buharı gibi gazların havaya karışması",
- "Kâğıdın yanarken atomlarının yok olması",
- "Külün kâğıttan farklı olarak hiç kütlesinin olmaması",
- "Yanmanın kâğıdın yalnızca biçimini değiştiren bir olay olması"],
-[None,"Tepkimede atomlar yok olmaz; kâğıdın atomları gazlarda ve külde yer alır.",
- "Kül de madde olduğu için kütlesi vardır; yalnızca kâğıdınkinden azdır.",
- "Yanma, yeni maddelerin oluştuğu bir kimyasal tepkimedir."],
-"Kâğıt yanarken havadaki oksijenle tepkimeye girer; ürünlerin çoğu karbondioksit ve su buharı gibi gazlardır. Açık havada bu gazlar dağıldığı için yalnız kül tartılabilir. Kâğıt ile tepkimeye giren oksijenin toplam kütlesi, kül ve gazların toplam kütlesine eşittir; kütle korunmuştur.")
+"Bir belediyenin hidrojenle çalışan otobüslerinde egzozdan duman yerine su damladığını gören yolcular şaşırıyor. Şoför, depodaki hidrojenin araç çalışırken havadan alınan oksijenle tepkimeye girdiğini anlatıyor.\n\n**Egzozdan su çıkmasının nedeni hangisidir?**",
+["Hidrojen ve oksijen atomlarının bağlanıp su moleküllerini oluşturması",
+ "Depodaki hidrojenin soğuyarak sıvı suya dönüşmesi",
+ "Hidrojen ve oksijen gazlarının egzozda birbirine karışması",
+ "Hidrojen atomlarının oksijen atomlarına dönüşmesi"],
+[None,"Yeni madde oluşumunu hâl değişimi sanmıştır; soğuyup sıvılaşan hidrojen yine hidrojendir.",
+ "Karışımı bileşik sanmıştır; karışan gazlar tepkimeye girmezse su oluşmaz.",
+ "Atom türünün değiştiğini düşünmüştür; tepkimede atomların türü korunur."],
+"Kimyasal tepkimede atomlar arasındaki bazı bağlar kopar ve yeni bağlar kurulur. Araçta hidrojen ile oksijen moleküllerinin atomları ayrılıp birbirine bağlanır ve su molekülleri oluşur. Su, özellikleri iki gazdan da farklı bir bileşiktir; bu yüzden egzozdan su damlar.",kurgu="KG17")
 # 32
 CIZ["P22"]=cubuk(["Mg şerit","Beyaz toz"],[2.4,4.0],"Kütle (g)",renk="#90a4ae",ylim=(0,4.6))
 q("veri_yorumlama","grafikli","kolay",
@@ -521,27 +515,24 @@ q("deney_tasarimi","öncüllü","zor",
 "Hipotezi sınamak için aynı kapalı düzenek tepkimeden önce (I) ve sonra, hiçbir madde girip çıkmadan (II) tartılmalıdır; iki değer karşılaştırılır. Balonu çıkarıp tartmak (III) oluşan gazın kaçmasına izin verir; sistem artık kapalı olmadığı için okunan değer azalır ve hipotez yanlış sınanmış olur.",sira=True,dogru="I ve II")
 # 35
 q("model_benzetme","bağlam","kolay",
-"Bir öğretmen, kimyasal tepkimeyi bir kelime oyunuyla anlatıyor: \"KALEM\" kelimesinin harflerini kartlara yazıp kartların yerlerini değiştirerek \"KEMAL\" kelimesini oluşturuyor. Her kart bir atomu, kelime ise bir molekülü temsil etmektedir.\n\n**Bu benzetme kimyasal tepkimenin hangi özelliğini anlatmaktadır?**",
-["Atomların türü ve sayısı korunur, yalnızca düzenleri değişerek yeni bir madde oluşur.",
- "Tepkimede atom sayısı artar ve yeni bir madde oluşur.",
- "Tepkimede atomlar başka tür atomlara dönüşür.",
- "Tepkimede maddelerin kimliği değişmez."],
-[None,"Kartların sayısı değişmemiştir; aynı beş kart kullanılmıştır.",
- "Kartlardaki harfler değişmemiştir; yalnızca yerleri değişmiştir.",
- "Ortaya farklı anlamlı yeni bir kelime çıkmıştır; bu, maddenin kimliğinin değiştiğini anlatır."],
-"Benzetmede aynı beş harf kartı kullanılmış, kart eklenmemiş ya da atılmamıştır; bu, atomların türünün ve sayısının korunmasına karşılık gelir. Kartların dizilişi değişince farklı anlamda yeni bir kelime ortaya çıkmıştır; bu da atomların yeniden düzenlenmesiyle yeni bir maddenin oluşmasını anlatır. D seçeneği benzetmenin özünü, yeni bir şeyin oluşmasını gözden kaçırır.")
+"Kantinde soğuk sandviç hazırlayan Selma Öğretmen, bileşik oluşumunu şöyle anlatıyor: \"İki dilim ekmek ile bir dilim peynir bir araya gelip bir sandviç oluşturur; atomlar da böyle bir araya gelip bileşik oluşturur.\" Bir öğrenci, benzetmenin bir yönüyle yetersiz kaldığını fark ediyor.\n\n**Benzetmeyi yetersiz kılan durum hangisidir?**",
+["Ekmek ve peynirin sandviçte kendi özelliklerini koruması",
+ "Ekmek ve peynirin belirli sayıda kullanılması",
+ "Sandviçin kütlesinin dilimlerin toplamına eşit olması",
+ "Sandviç yapılırken hiçbir dilimin yok olmaması"],
+[None,"Benzeyen bir yönü seçmiştir; bir molekülde de atomlar belirli sayıda bulunur.",
+ "Kütlenin korunmasını fark saymıştır; tepkimede de girenler ile ürünün kütlesi eşittir.",
+ "Atomların korunmasına karşılık gelen yönü yetersizlik sanmıştır."],
+"Bir benzetmenin sınırı, anlatılan olaya uymayan yönüdür. Bileşik oluşurken elementler tepkimeye girer ve bileşik onlardan farklı özellikler taşır; sandviçte ise ekmek yine ekmek, peynir yine peynirdir. Belirli sayıda birleşme, parçaların yok olmaması ve toplam kütlenin eşitliği tepkimeye uyan yönlerdir.",kurgu="KG12")
 # 36
-CIZ["P23"]=model([("Girenler",[("C",.8,2.0,0),("C",2.2,2.0,0),("O2",.8,.9,0),("O2",2.2,.9,0)],""),("Ürünler",[("CO2",1.5,2.3,0),("CO2",1.5,1.5,0),("CO2",1.5,.7,0)][:3],"")],ok_=True,lejant=LJ[1:],gen=(4.2,2.5))
-q("hata_bulma","görselli","orta",
-"Kerem, ödevinde karbonun yanmasını tanecik modeliyle çiziyor. Öğretmeni modeli inceleyince \"Bu modelde bir şey yanlış.\" diyor.\n\n**Kerem'in modelindeki hata aşağıdakilerden hangisidir?**",
-["Ürünlerde girenlerden daha fazla karbon ve oksijen atomu çizilmiştir.",
- "Girenlerde karbon atomları tek başına çizilmiştir.",
- "Ürünlerde yeni tür bir molekül çizilmiştir.",
- "Oksijen moleküllerinde iki oksijen atomu çizilmiştir."],
-[None,"Karbon elementinin tanecikleri tek tek atomlar olarak çizilebilir; bu bir hata değildir.",
- "Tepkimede yeni tür molekül oluşması beklenir; karbondioksit oluşumu doğrudur.",
- "Oksijen gazı iki atomlu moleküllerden oluşur; bu çizim doğrudur."],
-"Girenlerde 2 karbon ve 4 oksijen atomu vardır. Ürünlerde 3 karbondioksit molekülü, yani 3 karbon ve 6 oksijen atomu çizilmiştir. Kimyasal tepkimede atomlar yoktan var olamayacağı için ürünlerde 2 karbondioksit molekülü bulunmalıdır. Modelin diğer bölümleri doğrudur.","P23")
+CIZ["P71"]=tablo(["Adım","Hesaplanan","Kerem'in işlemi"],[["1","Girenlerin toplam kütlesi","12 + 40 = 52 g"],["2","Kapta artan oksijen","8 g"],["3","Tepkimeye giren oksijen","40 + 8 = 48 g"],["4","Oluşan karbondioksit","12 + 48 = 60 g"]],gen=(5.2,2.1))
+q("hata_bulma","tablolu","orta",
+"Kerem, boş ve ağzı kapalı bir kaba 12 g karbon ile 40 g oksijen konulan bir deneyin sonucunu hesaplıyor. Karbonun tamamı harcanıyor, 8 g oksijen ise artıyor. Kerem'in bulduğu karbondioksit kütlesi, kaba konan maddelerin toplamından büyük çıkıyor.\n\n**Kerem'in ilk hatası ve karbondioksitin doğru kütlesi hangi seçenekte verilmiştir?**",
+["3. adım; 44 g","4. adım; 52 g","1. adım; 28 g","3. adım; 32 g"],
+[None,"4. adım kendi içinde doğrudur; ayrıca artan 8 g oksijen de ürüne eklenmiştir.",
+ "1. adımdaki toplam doğrudur; kaba gerçekten 52 g madde konmuştur.",
+ "Hatalı adımı bulmuş ama yalnız harcanan oksijeni ürünün kütlesi saymıştır."],
+"Artan oksijen, tepkimeye girmeyen oksijendir; bu yüzden toplamdan çıkarılmalıdır: 40 − 8 = 32 g. Kerem 3. adımda 8 g'ı eklemiştir, 4. adımdaki sonuç da bu yüzden büyük çıkmıştır. Karbondioksitin kütlesi 12 + 32 = 44 g'dır; artan oksijenle birlikte kapta yine 52 g madde bulunur.","P71",kurgu="KG4",islev="Öğrenci hesaplama adımlarındaki işlem bilgisini yalnız görselden alır.")
 # 37
 q("varsayim","bağlam","zor",
 "Bir öğrenci, ağzı balonla kapatılmış bir erlende sirke ile karbonatı tepkimeye sokuyor; tartıda okunan değer değişmiyor. Ardından balonu çıkarmadan iğneyle küçük bir delik açıyor.\n\n**Balon delindikten sonra tartıda okunan değer için ne söylenebilirdi?**",
@@ -561,24 +552,28 @@ ONC,["II de doğrudur; oluşumda su bileşiği oluşur, ayrışmada su hidrojen 
 "Suyun oluşumunda hidrojen ve oksijen moleküllerindeki bağlar kopar, su moleküllerindeki bağlar oluşur; ayrışmada ise su moleküllerindeki bağlar kopar, hidrojen ve oksijen molekülleri oluşur (I doğru). Oluşumda bir bileşik ortaya çıkar, ayrışmada bir bileşik elementlerine ayrılır (II doğru). İki olayda da yeni maddeler oluştuğu için ikisi de kimyasal değişimdir (III yanlış).",sira=True,dogru="I ve II")
 # 39
 q("dy","bağlam","orta",
-"Bir öğrenci, karbonun yanmasıyla ilgili defterine dört ifade yazıyor:\n• Karbon ve oksijen tepkimeye girenlerdir.\n• Oluşan karbondioksit bir elementtir.\n• Tepkimede karbon atomları oksijen atomlarına dönüşür.\n• Ağzı kapalı kapta tepkimeden önce ve sonra kütle eşittir.\n\n**İfadelerin sırasıyla doğru (D) ya da yanlış (Y) olarak değerlendirilmesi hangisidir?**",
-["D, Y, Y, D","D, D, Y, D","D, Y, D, D","Y, Y, Y, D"],
-[None,"Karbondioksit iki farklı element atomundan oluşan bir bileşiktir.",
- "Tepkimede atomların türü değişmez; karbon atomları karbon olarak kalır.",
- "Karbon ve oksijen gerçekten tepkimeye girenlerdir; ilk ifade doğrudur."],
-"Karbonun yanmasında karbon ve oksijen tepkimeye girer (D), ürün olan karbondioksit karbon ve oksijen atomlarından oluşan bir bileşiktir (Y). Atomlar başka tür atomlara dönüşmez (Y). Kapalı kapta madde girip çıkmadığından toplam kütle korunur (D).",sira=True,dogru="D, Y, Y, D")
+"Bir gübre fabrikasında kapalı bir kaba 28 g azot ile 6 g hidrojen konuyor. Bu iki gaz kokusuzdur. Tepkime başlatıldığında gazların tamamı harcanıyor ve keskin kokulu amonyak oluşuyor.\n• Tepkime başlamadan önce kapta azot ve hidrojenin karışımı vardır.\n• Amonyağın keskin kokusu, içindeki hidrojenden gelir.\n• Tepkime bittiğinde kapta 34 g amonyak bulunur.\n• Azot ve hidrojen atomlarının sayısı tepkimede değişmez.\n\n**Cümleler doğru (D) ya da yanlış (Y) olarak işaretlenirse hangi sıra elde edilir?**",
+["D, D, Y, D","D, Y, D, D","Y, Y, D, D","D, Y, D, Y"],
+["Bileşiğin elementlerinin özelliğini taşıdığını sanmış, kapalı kaptaki kütleyi de korunmamış saymıştır.",None,
+ "İki gazın yalnızca bir arada bulunmasını bileşik oluşumu saymıştır.",
+ "Yeni madde oluşmasını atom sayısının değişmesiyle karıştırmıştır."],
+"Tepkime başlamadan önce iki gaz yalnızca bir aradadır; bu bir karışımdır (D). Hidrojen kokusuzdur; keskin koku, yeni oluşan bileşiğin kendi özelliğidir (Y). Kap kapalı olduğu için 28 + 6 = 34 g amonyak oluşur (D). Tepkimede atomlar yeniden düzenlenir, sayıları değişmez (D).",kurgu="KG15",sira=True,dogru="D, Y, D, D")
 # 40
-CIZ["P24"]=tarti([dict(kap="erlen",tipa=True,kopuk=True,okuma="248,6 g",et="1 · tıpalı"),dict(kap="erlen",kopuk=True,okuma="245,1 g",et="2 · açık")],gen=(4.4,2.7))
-q("karsilastirma","görselli","zor",
-"İki öğrenci aynı miktarda sirke ve karbonatı özdeş erlenlerde tepkimeye sokuyor. Başlangıçta iki düzenek de 248,6 g gelmektedir. Biri erlenin ağzını sıkıca tıpayla kapatıyor, diğeri açık bırakıyor. Tepkime bitince terazilerde okunan değerler aşağıdadır.\n\n**Terazilerdeki değerlerin karşılaştırılmasından hangi sonuç çıkarılır?**",
-["Açık erlenden 3,5 g gaz çıkmış, tıpalı erlende ise gaz düzenekte kaldığı için kütle korunmuştur.",
- "Tıpalı erlende tepkime gerçekleşmemiş, açık erlende gerçekleşmiştir.",
- "Açık erlende tepkimeye girenlerin kütlesi ürünlerin kütlesinden 3,5 g azdır.",
- "Tıpalı erlende oluşan gazın kütlesi 248,6 g'dır."],
-[None,"İki erlende de köpürme görülmektedir; tepkime ikisinde de gerçekleşmiştir.",
- "Girenlerin ve ürünlerin toplam kütlesi eşittir; açık erlende fark kaçan gazdan kaynaklanır.",
- "248,6 g düzeneğin tamamının kütlesidir; gazın kütlesi bu kadar değildir."],
-"Tıpalı erlende terazi tepkimeden sonra da 248,6 g göstermektedir; oluşan gaz düzenekte kalmıştır. Açık erlende ise değer 245,1 g'a inmiştir; aradaki 3,5 g, havaya karışan gazın kütlesidir. İki düzenekte de köpürme görüldüğü için tepkime ikisinde de olmuştur; fark yalnızca gazın kaptan çıkıp çıkamamasıdır.","P24")
+def _p72(ax):
+    ax.plot([0,2,4,6,8,10],[40,30,20,10,0,0],"-o",c="#1565c0",label="K kabı"); ax.plot([0,2,4,6,8,10],[40,30,20,10,10,10],"--s",c="#e65100",label="L kabı")
+    ax.set_xlabel("Zaman (dk)"); ax.set_ylabel("Kalan girenlerin kütlesi (g)"); ax.set_xticks(range(0,11,2)); ax.set_ylim(-1,44); ax.grid(alpha=.3)
+    ax.legend(fontsize=9,loc="lower center",bbox_to_anchor=(.5,1.0),ncol=2,frameon=False); ax.spines[["top","right"]].set_visible(False)
+CIZ["P72"]=(_p72,(5,3))
+q("karsilastirma","grafikli","zor",
+"Bir ilaç fabrikasında ağzı kapalı iki kapta aynı tepkime başlatılıyor. Kaplara başta yalnız girenler konmuştur ve teknisyen, kaplarda henüz tepkimeye girmemiş maddelerin toplam kütlesini 10 dakika boyunca kaydetmiştir.\n\n**Kayıtlara göre 10. dakikada kapların durumu için ne söylenebilir?**",
+["K'de 40 g, L'de 30 g ürün vardır; iki kaptaki toplam madde kütlesi eşittir.",
+ "K'de hiç madde kalmamıştır; L'de toplam 10 g madde bulunmaktadır.",
+ "K'de 40 g, L'de 30 g ürün vardır; L'deki toplam madde kütlesi daha azdır.",
+ "İki kapta da 40 g ürün vardır; tepkime L'de daha erken bitmiştir."],
+[None,"Kalan girenlerin kütlesini kaptaki bütün maddenin kütlesi sanmış, ürünü hesaba katmamıştır.",
+ "Ürünleri doğru bulmuş ama L'de kalan 10 g gireni toplamda unutmuştur.",
+ "L'de tepkimenin 6. dakikada durmasını tüm girenlerin harcanması saymıştır."],
+"Kaplar kapalı olduğu için harcanan girenlerin kütlesi kadar ürün oluşur. K'de girenler 40 g'dan 0'a inmiştir, 40 g ürün oluşmuştur. L'de 10 g giren kalmış, 40 − 10 = 30 g ürün oluşmuştur. Toplam madde K'de 0 + 40, L'de 10 + 30 g'dır; ikisi de 40 g'dır.","P72",kurgu="KG7",islev="Öğrenci girenlerin kalan kütlesinin zamanla değişimi bilgisini yalnız görselden alır.")
 # 41
 CIZ["P25"]=agac(["Bileşikler fiziksel yolla elementlerine ayrılır.","Su ayrışınca hidrojen ve oksijen oluşur.","Tepkimede atomların türü korunur.",
   "Demir sülfürden demir mıknatısla ayrılır.","Açık kapta gaz çıkarsa tartı değeri azalır.","Bileşikler tek tür atomdan oluşur.","Tepkimede kütle korunur."])
@@ -592,24 +587,24 @@ q("agac","görselli","zor",
 "2 numaralı çıkışa giden yol: \"Bileşikler fiziksel yolla elementlerine ayrılır.\" (D) → \"Su ayrışınca hidrojen ve oksijen oluşur.\" (D) → \"Demir sülfürden demir mıknatısla ayrılır.\" (Y). İkinci ve üçüncü değerlendirmeler doğrudur. İlk ifade ise yanlıştır: bileşikler elementlerine fiziksel yollarla ayrılamaz. İrem bu ifadeyi D saydığı için yolu sapmıştır; doğru değerlendirseydi ağacın alt yarısından ilerleyip 5 numaralı çıkışa varacaktı.","P25")
 # 42
 q("gorus_degerlendirme","bağlam","kolay",
-"Ağzı kapalı bir kapta gerçekleşen bir tepkime hakkında iki öğrenci konuşuyor.\nBerk: \"Tepkimede yeni maddeler oluştuğu için kabın toplam kütlesi değişir.\"\nSena: \"Yeni maddeler oluşsa da atomlar korunduğu için kabın toplam kütlesi değişmez.\"\n\n**Öğrencilerin görüşleri için aşağıdakilerden hangisi doğrudur?**",
-["Yalnız Sena'nın görüşü doğrudur.","Yalnız Berk'in görüşü doğrudur.","İkisinin görüşü de doğrudur.","İkisinin görüşü de yanlıştır."],
-[None,"Yeni maddelerin oluşması kütleyi değiştirmez; atomlar korunur.",
- "Berk'in görüşü yanlıştır; kapalı kapta toplam kütle değişmez.",
- "Sena doğru söyler; atomların korunması kütlenin korunmasını açıklar."],
-"Kimyasal tepkimede yeni maddeler oluşur ama bu maddeler girenlerdeki atomların yeniden düzenlenmesiyle meydana gelir. Atomların türü ve sayısı değişmediği için ağzı kapalı kaptaki toplam kütle de değişmez (Sena). Berk, yeni madde oluşmasını kütlenin değişmesiyle karıştırmıştır.")
+"Şekerin bileşiminde siyah renkli karbon elementinin bulunduğunu okuyan dört arkadaş, şekerin neden beyaz olduğunu tartışıyor.\n\n**Hangi arkadaşın açıklaması bilime uygundur?**",
+["Sena: \"Karbon atomları başka atomlara bağlanıp yeni bir madde oluşturmuştur.\"",
+ "Berk: \"Karbon tozu şeker tanelerinin arasındadır; elenirse siyah toz ayrılır.\"",
+ "Naz: \"Karbon atomları şeker oluşurken beyaz renkli atomlara dönüşmüştür.\"",
+ "Ali: \"Karbon, şeker oluşurken yok olmuştur; şekerde yalnız adı kalmıştır.\""],
+[None,"Bileşiği karışım gibi düşünmüştür; bileşiğin elementleri eleyerek ayrılamaz.",
+ "Tepkimede atom türünün değiştiğini sanmıştır; karbon atomu karbon olarak kalır.",
+ "Atomların yok olabileceğini düşünmüştür; tepkimede atomların sayısı korunur."],
+"Şeker bir bileşiktir; karbon atomları hidrojen ve oksijen atomlarına bağlanmıştır. Bileşikler kendilerini oluşturan elementlerin özelliklerini taşımaz, bu yüzden karbonun siyah rengi şekerde görülmez. Karbon atomları yok olmaz, türü değişmez ve eleme gibi fiziksel bir yolla şekerden ayrılmaz.",kurgu="KG15",baglam=False)
 # 43
-GEM["P26"]=("""One panel: materials laid out on a laboratory table, seen from slightly above: a digital scale with a blank display, a glass conical flask, a bottle of clear vinegar, a small dish of white baking soda powder with a spoon, three red party balloons, a plastic funnel, and safety goggles. No people, no text, no numbers.""",["Malzemeler"])
-q("deney_tasarimi","görselli","orta",
-"Bir öğrenci, fotoğraftaki malzemelerle kütlenin korunumunu gösteren bir deney tasarlayacaktır.\n\n**Öğrencinin izlemesi gereken en uygun yol hangisidir?**",
-["Karbonatı huniyle balona doldurup balonu sirkeli erlenin ağzına geçirmek, düzeneği tartmak, karbonatı sirkeye döküp yeniden tartmak",
- "Sirkeyi erlene koyup tartmak, ardından karbonatı ekleyip erlenin ağzını açık bırakarak yeniden tartmak",
- "Balonu şişirip tartmak, sonra söndürüp yeniden tartmak",
- "Karbonatı tartıp sirkeye ekledikten sonra yalnızca sirkeyi yeniden tartmak"],
-[None,"Erlenin ağzı açık bırakılırsa oluşan gaz kaçar; kütle azalır ve korunum gösterilemez.",
- "Bu işlemde kimyasal tepkime yoktur; balonun içindeki hava çıkar.",
- "Girenlerin ve ürünlerin tamamı tartılmadığı için toplam kütle karşılaştırılamaz."],
-"Kütlenin korunumunu göstermek için tepkimeye girenlerin ve ürünlerin tamamı aynı kapalı düzenekte tartılmalıdır. Karbonatı balona koyup balonu erlenin ağzına geçirmek düzeneği kapatır; tepkimeden önce ve sonra yapılan tartımlar eşit çıkar. Açık kapta (B) gaz kaçar; D'de ise ürünlerin bir kısmı hiç tartılmaz.","P26")
+CIZ["P73"]=tablo(["Plan","Birinci kap","İkinci kap"],[["1","8 g kalay, içinde hava var, 10 dakika","8 g kalay, havası boşaltılmış, 10 dakika"],["2","8 g kalay, içinde hava var, 10 dakika","4 g kalay, havası boşaltılmış, 10 dakika"],["3","8 g kalay, içinde hava var, 10 dakika","8 g kalay, içinde hava var, 20 dakika"],["4","8 g kalay, içinde hava var, 10 dakika","8 g demir, havası boşaltılmış, 10 dakika"]],gen=(6,2.6))
+q("deney_tasarimi","tablolu","orta",
+"Lehimcilik kursunda Elif, ısıtılan kalay tozunun ağırlaştığını fark ediyor. \"Kütle artışının nedeni kalayın havadaki bir maddeyle birleşmesidir.\" diye düşünüyor ve bunu iki kaplı bir deneyle sınamak için dört plan hazırlıyor. Her planda ısıtmadan sonra yalnız kaplardaki tozlar tartılacaktır.\n\n**Elif'in düşüncesini adil biçimde sınayan plan hangisidir?**",
+["1. plan","2. plan","3. plan","4. plan"],
+[None,"Havanın yanında kalay miktarını da değiştirmiştir; farkın hangisinden geldiği anlaşılmaz.",
+ "Isıtma süresini değiştirmiştir; iki kapta da hava olduğundan havanın etkisi sınanmaz.",
+ "Havanın yanında metalin türünü de değiştirmiştir; sonuçlar karşılaştırılamaz."],
+"Sınanan etken havanın bulunup bulunmamasıdır; adil bir deneyde yalnız bu değiştirilir. 1. planda kalay miktarı ve ısıtma süresi aynıdır, yalnız ikinci kabın havası boşaltılmıştır. Havalı kaptaki toz ağırlaşır, havasız kaptaki aynı kalırsa artışın havadaki maddeyle birleşmeden geldiği anlaşılır.","P73",kurgu="KG11",islev="Öğrenci planlardaki madde, hava ve süre bilgisini yalnız görselden alır.")
 # 44
 CIZ["P27"]=tablo(["Kap","Ağzı","Tepkime","Tartıda gözlenen"],
    [["A","tıpalı","sirke + karbonat","değişmedi"],["B","açık","sirke + karbonat","azaldı"],["C","açık","çelik yünü yanması","arttı"],["D","tıpalı","mumun yanması","değişmedi"]],gen=(5.6,2.0))
@@ -625,15 +620,15 @@ q("karar","tablolu","zor",
 "Kütlenin korunumunu yanılgıya yer bırakmadan göstermek için kaba madde girmemeli ve kaptan madde çıkmamalıdır. Tabloda A ve D tıpalıdır ve okunan değer değişmemiştir; A ayrıca güvenli ve kısa süreli bir tepkimedir. B'de gaz kaçtığı için değer azalmış, C'de havadan oksijen girdiği için artmıştır; bu düzenekler ziyaretçileri yanıltabilir.","P27")
 # 45
 q("karar","uzun şıklı","kolay",
-"Bir öğrenci, bileşiklerin özelliklerinin onları oluşturan elementlerin özelliklerinden farklı olduğunu sınıfa bir örnekle anlatmak istiyor.\n\n**Öğrencinin seçmesi gereken en uygun örnek hangisidir?**",
-["Yanıcı hidrojen ile yanmayı destekleyen oksijenden oluşan suyun yangın söndürmede kullanılması",
- "Demir tozu ile kükürt tozu karıştırıldığında demirin mıknatısla ayrılabilmesi",
- "Tuzun suda çözündüğünde tuzlu tadın sürmesi",
- "Buzun eriyince yine su olarak kalması"],
-[None,"Bu örnek bir karışımı anlatır; karışımda bileşenler özelliklerini korur.",
- "Çözünmede tuz kimliğini korur; bu bir bileşik oluşumu değildir.",
- "Erime fiziksel bir değişimdir; bileşik oluşumunu anlatmaz."],
-"Su, hidrojen ve oksijenin tepkimesiyle oluşan bir bileşiktir. Hidrojen yanıcı, oksijen yanmayı destekleyen bir gaz olduğu hâlde su yanmaz ve yangın söndürmede kullanılır; bu, bileşiğin özelliklerinin elementlerinkinden farklı olduğunu açıkça gösterir. Diğer seçenekler karışımı, çözünmeyi ya da hâl değişimini anlatır.")
+"Okul dergisinin fen köşesini hazırlayan Mina, \"İki element birleşti, bambaşka bir madde doğdu!\" başlığının altına koyacağı deney notunu seçecektir. Elindeki dört not birer cümledir.\n\n**Başlığa uygun deney notu hangisidir?**",
+["Kızgın bakır tel klor gazına sokulunca sarı-kahverengi bir toz oluştu.",
+ "Demir ve bakır tozları karıştırıldı, mıknatıs yalnız demiri çekti.",
+ "Altın eritilip kalıba döküldü, parlak sarı bir külçe elde edildi.",
+ "Deniz suyu ısıtıldı, kabın dibinde beyaz tuz taneleri kaldı."],
+[None,"İki elementin yan yana gelmesini yeterli saymıştır; demir özelliğini koruduğu için bu bir karışımdır.",
+ "Biçim ve hâl değişimini yeni madde sanmıştır; külçe yine altındır.",
+ "Ortaya katı çıkmasını yeni madde saymıştır; tuz deniz suyunda zaten çözünmüş hâldedir."],
+"Başlık iki koşul ister: iki element tepkimeye girmeli ve onlardan farklı bir madde oluşmalıdır. Bakır kızıl renkli bir metal, klor sarı-yeşil bir gazdır; birleşince ikisine de benzemeyen katı bir bileşik oluşur. Demir ile bakır tozları yalnızca karışmıştır; altının erimesi ve suyun buharlaşması ise fiziksel değişimdir.",kurgu="KG18")
 # 46
 GEM["P28"]=("""Two panels side by side, straight side view, same scale. Panel 1: a balloon-shaped glass container filled with a pale yellow-green gas next to a small dish holding a shiny soft silver-grey metal lump being cut with a knife (no hands, knife on stand). Panel 2: a white ceramic salt shaker and a small heap of white cubic salt crystals on a dark plate beside a bowl of salad. No people, no text, no numbers.""",["1 · Klor ve sodyum","2 · Sofra tuzu"])
 q("hipotez_sinama","görselli","orta",
@@ -648,12 +643,12 @@ q("hipotez_sinama","görselli","orta",
 "1. fotoğrafta sarı-yeşil klor gazı ve gümüş renkli yumuşak sodyum, 2. fotoğrafta beyaz tuz kristalleri görülür. Sofra tuzu zehirli değildir, yemeklerde kullanılır ve suda tepkime vermeden çözünür; özellikleri onu oluşturan elementlerden çok farklıdır. Bu durum hipotezi çürütür: bileşikler, elementlerinin özelliklerini taşımaz.","P28")
 # 47
 q("surec_siralama","bağlam","kolay",
-"Bir öğrenci, demir ve kükürtten demir sülfür elde ettiği deneyin basamaklarını yazıyor ama sırayı karıştırıyor:\n(1) Karışımı deney tüpünde ısıtmak\n(2) Demir ve kükürt tozlarını tartıp karıştırmak\n(3) Oluşan siyah katıya mıknatıs yaklaştırmak\n(4) Karışıma mıknatıs yaklaştırıp demirin çekildiğini görmek\n\n**Deneyin basamaklarının doğru sırası hangisidir?**",
-["2 → 4 → 1 → 3","2 → 1 → 4 → 3","1 → 2 → 3 → 4","4 → 2 → 1 → 3"],
-[None,"Mıknatısla karışım testi ısıtmadan önce yapılmalıdır; ısıtmadan sonra karışım kalmaz.",
- "Isıtma, tozlar hazırlanıp karıştırıldıktan sonra yapılabilir.",
- "Karışım oluşmadan ona mıknatıs yaklaştırılamaz; önce tozlar karıştırılmalıdır."],
-"Önce demir ve kükürt tartılıp karıştırılır (2). Karışıma mıknatıs yaklaştırılarak demirin çekildiği, yani maddelerin özelliklerini koruduğu gösterilir (4). Ardından karışım ısıtılarak tepkime gerçekleştirilir (1). Son olarak oluşan siyah katının mıknatısa çekilmediği gözlenir (3); bu, yeni bir bileşiğin oluştuğunu gösterir.",sira=True,dogru="2 → 4 → 1 → 3")
+"Bilgisayar dersinde Tuna, hidrojen ile klordan hidrojen klorür oluşumunu anlatan bir animasyon hazırlıyor. Animasyonda dört sahne vardır:\n(K) Hidrojen ve klor molekülleri birbirine çarpıyor.\n(L) Hidrojen klorür molekülleri kapta dolaşıyor.\n(M) Moleküllerdeki bağlar kopuyor, atomlar ayrılıyor.\n(N) Her hidrojen atomu bir klor atomuna bağlanıyor.\nTuna yanlışlıkla animasyonu sondan başa doğru oynatıyor.\n\n**Ekranda sahneler hangi sırayla görülür?**",
+["K → M → N → L","L → M → N → K","L → N → M → K","N → L → K → M"],
+["Tepkimenin gerçek sırasını bulmuş, animasyonun tersten oynatıldığını unutmuştur.",
+ "Sondaki ve baştaki sahneyi doğru koymuş, aradaki iki sahneyi ters çevirmemiştir.",None,
+ "Bağ oluşumunu en sona koymuştur; oysa ürün molekülleri ancak bağlar kurulduktan sonra görülür."],
+"Tepkimede önce moleküller çarpışır (K), bağlar kopup atomlar ayrılır (M), atomlar yeni bağlarla birleşir (N) ve ürün molekülleri oluşur (L). Gerçek sıra K → M → N → L'dir. Animasyon sondan başa oynatıldığında bu sıra ters çevrilir: L → N → M → K.",kurgu="KG16",sira=True,dogru="L → N → M → K")
 # 48
 q("olumsuz_kok","uzun şıklı","zor",
 "Bir öğretmen, tepkime sonunda tartıda okunan değerin değiştiği deneylerle ilgili açıklamaları değerlendiriyor.\n\n**Aşağıdaki açıklamalardan hangisi bilimsel olarak <u>doğru değildir</u>?**",
@@ -698,15 +693,14 @@ def o(tip,z,k,p,g=None):
     if g: d["g"]=g
     O.append(d)
 # O1 — deney tasarlatan
-GEM["P31"]=("""One panel: materials laid out on a school laboratory table, seen from slightly above: a digital scale with a blank display, two identical glass conical flasks, a bottle of clear vinegar, a small dish of white baking soda with a spoon, two red balloons, a small plastic funnel, a rubber stopper, and safety goggles. No people, no text, no numbers.""",["Malzemeler"])
 o("deney_tasarimi","orta",
-"Bir öğrenci, fotoğraftaki malzemelerle \"Ağzı açık kapta gaz çıkışı olan tepkimede tartıda okunan değer azalır, ağzı kapalı kapta değişmez.\" düşüncesini sınayacaktır.",
-[("Bu düşünceyi sınamak için kuracağınız iki düzeneği tarif ediniz.","1. düzenek: Erlene sirke konur, karbonat ağzı açık erlene eklenir. 2. düzenek: Karbonat huniyle balona doldurulur, balon sirkeli ikinci erlenin ağzına geçirilir; karbonat balon kaldırılarak sirkeye dökülür.",3,
-  "İki düzeneği doğru tarif edip kapalı düzenekte gazın nasıl tutulduğunu açıklamayan cevap 2 puan; yalnız bir düzeneği tarif eden cevap 1 puan."),
- ("İki düzenekte de aynı tutulması gereken değişkenlerden ikisini yazınız.","Sirkenin ve karbonatın miktarı, erlenlerin özdeş olması, aynı tartının kullanılması.",2,
-  "Yalnız bir değişken yazan cevap 1 puan."),
- ("Her düzenekte tartıyı ne zaman okuyacağınızı ve hangi sonuçları beklediğinizi yazınız.","Her düzenek tepkimeden önce (bütün maddeler tartıdayken) ve tepkime bittikten sonra tartılır. Açık erlende ikinci değer daha küçük, balonlu erlende iki değer eşit çıkar.",2,
-  "Okuma zamanlarını doğru verip beklenen sonuçlardan yalnız birini yazan cevap 1 puan.")],"P31")
+"Kampçı Bora, demir tozu içeren el ısıtıcısının paketi açılınca ısındığını ve birkaç saat sonra ağırlaştığını fark ediyor. \"Demir tozu havadaki oksijenle birleştiği için ısıtıcı ağırlaşıyor.\" düşüncesini sınamak istiyor. Elinde iki özdeş el ısıtıcısı, hava geçirmeyen kilitli bir poşet, hassas bir tartı ve bir saat vardır.",
+[("Bora'nın düşüncesini sınayacak iki düzeneği tarif ediniz.","1. düzenek: Paketi açılan ısıtıcı açık havada bırakılır. 2. düzenek: Paketi açılan özdeş ısıtıcı hemen havası çıkarılmış kilitli poşete konur, böylece havayla teması kesilir.",3,
+  "İki düzeneği tarif edip poşetin havasının çıkarılması gerektiğini yazmayan cevap 2 puan; yalnız açık havadaki ısıtıcıyı anlatan cevap 1 puan."),
+ ("Deneyin adil olması için iki düzenekte aynı tutulması gereken iki etkeni yazınız.","Isıtıcıların özdeş olması (demir tozu miktarı) ve bekleme süresi; ayrıca aynı tartının kullanılması, ortam sıcaklığının aynı olması.",2,
+  "Bu etkenlerden yalnız birini yazan cevap 1 puan."),
+ ("Düşünce doğruysa iki ısıtıcının kütlesinde beklenen değişimi nedeniyle açıklayınız.","Açık havadaki ısıtıcının kütlesi artar; demir havadaki oksijenle birleşip yeni bir bileşik oluşturur ve oksijen de tartılır. Poşetteki ısıtıcı oksijen alamadığı için kütlesi neredeyse değişmez.",2,
+  "İki ısıtıcıdaki değişimi doğru yazıp oksijenin tartıya katılmasını belirtmeyen cevap 1 puan.")])
 # O2
 CIZ["P32"]=model([("Önce",dag([("X2",4),("Y2",2)],seed=61,g=3),""),("Sonra",dag([("X2Y",4)],seed=62,g=2),"")],ok_=True,gen=(4.2,2.3))
 def _p32(c=CIZ["P32"]):
@@ -724,17 +718,17 @@ o("model_benzetme","orta",
   "Sınıfları doğru verip gerekçe yazmayan cevap 1 puan."),
  ("Modeldeki X ve Y atomlarını tepkimeden önce ve sonra sayarak karşılaştırınız. Bu karşılaştırmadan hangi sonuca ulaşılır?","Önce 8 X ve 4 Y, sonra da 8 X ve 4 Y atomu vardır. Tepkimede atomların türü ve sayısı korunur; bu yüzden toplam kütle de korunur.",3,
   "Sayıları doğru verip sonucu kütleyle ilişkilendirmeyen cevap 2 puan; yalnız sayıları doğru veren ya da yalnız sonucu yazan cevap 1 puan."),
- ("Tepkimeden önce kaptaki maddelerin kütlesi 36 g ise tepkimeden sonra kabın içindeki maddelerin kütlesi kaç gramdır? Neden?","36 g; kap kapalıdır, madde girip çıkmaz ve atomlar korunur.",2,
+ ("Kaptaki maddelerin tepkimeden önceki kütlesi 36 g olduğuna göre tepkimeden sonraki kütleyi gerekçesiyle yazınız.","36 g; kap kapalıdır, madde girip çıkmaz ve atomlar korunur.",2,
   "36 g sonucunu gerekçesiz veren cevap 1 puan.")],"P32")
 # O3
 CIZ["P33"]=tarti([dict(kap="beher",toz=True,okuma="96,0 g",et="Önce"),dict(kap="beher",kopuk=True,okuma="93,8 g",et="Sonra")],gen=(4.6,2.8))
 o("hata_bulma","orta",
 "Bir öğrenci, ağzı açık beherdeki sirkeye yanındaki karbonatı ekleyip tepkimeden önce ve sonra tartıda okunan değerleri not ediyor. Ardından \"Kimyasal tepkimelerde kütle korunmaz.\" diye yazıyor.",
-[("Tepkime sırasında kaptan ne kadar gaz çıkmıştır?","96,0 − 93,8 = 2,2 g.",1,
+[("Tepkime sırasında kaptan çıkan gazın kütlesini hesaplayınız.","96,0 − 93,8 = 2,2 g.",1,
   "Bu madde tam ya da sıfır puanlanır."),
  ("Öğrencinin sonucundaki hatayı açıklayınız.","Kütle korunmuştur; tepkimede oluşan karbondioksit gazı açık beherden havaya karıştığı için tartılmamıştır. Girenlerin toplam kütlesi, sıvıda kalan ürünlerle havaya karışan gazın toplam kütlesine eşittir.",3,
   "Gazın kaçtığını yazıp kütlenin aslında korunduğunu açıkça belirtmeyen cevap 2 puan; yalnız \"gaz çıktı\" diyen cevap 1 puan."),
- ("Öğrenci aynı deneyi kütlenin korunduğunu gösterecek biçimde nasıl düzenlemelidir?","Tepkimeyi ağzı balonla ya da tıpayla kapatılmış bir kapta yapmalı, karbonatı sirkeye kap kapalıyken katmalı ve düzeneği tepkimeden önce ve sonra tartmalıdır.",3,
+ ("Aynı deneyin kütlenin korunduğunu gösterecek biçimde nasıl düzenlenmesi gerektiğini açıklayınız.","Tepkimeyi ağzı balonla ya da tıpayla kapatılmış bir kapta yapmalı, karbonatı sirkeye kap kapalıyken katmalı ve düzeneği tepkimeden önce ve sonra tartmalıdır.",3,
   "Kabın kapatılmasını önerip tartma adımlarını yazmayan cevap 2 puan; yalnız \"kapalı kap\" diyen cevap 1 puan.")],"P33")
 # O4
 CIZ["P34"]=cizgi([0,2,4,6,8],[[250,250,250,250,250],[250,247,245,244,244]],["Ağzı kapalı kap","Ağzı açık kap"],"Zaman (dk)","Tartıda okunan (g)")
@@ -746,7 +740,7 @@ o("veri_yorumlama","zor",
 "Grafikte, aynı miktarda sirke ve karbonatın biri ağzı kapalı, diğeri ağzı açık iki özdeş kapta tepkimeye girmesi sırasında tartıda okunan değerler gösterilmiştir.",
 [("Açık kapta tepkime kaçıncı dakikada sona ermiştir? Grafikten gerekçe gösteriniz.","6. dakikada; 6. dakikadan sonra tartıda okunan değer 244 g'da sabit kalmıştır, yani gaz çıkışı durmuştur.",2,
   "Doğru zamanı gerekçesiz veren cevap 1 puan."),
- ("Kapalı kapta tartıda okunan değerin hiç değişmemesinin nedeni nedir?","Kapalı kapta oluşan gaz kaptan çıkamaz; madde girip çıkmadığı için toplam kütle korunur ve tartı aynı değeri gösterir.",2,
+ ("Kapalı kapta tartıda okunan değerin değişmemesinin nedenini açıklayınız.","Kapalı kapta oluşan gaz kaptan çıkamaz; madde girip çıkmadığı için toplam kütle korunur ve tartı aynı değeri gösterir.",2,
   "Gazın çıkamadığını yazıp kütlenin korunmasıyla ilişkilendirmeyen cevap 1 puan."),
  ("Kapalı kapta oluşan gazın kütlesi kaç gramdır? Nasıl bulduğunuzu açıklayınız.","6 g. Aynı tepkime iki kapta aynı miktarda gaz oluşturur; açık kapta okunan değer 250 g'dan 244 g'a inmiştir, yani 6 g gaz oluşup kaçmıştır.",3,
   "6 g bulup iki kabın aynı tepkimeyi içerdiğini belirtmeyen cevap 2 puan; açık kaptaki azalmayı doğru hesaplayıp kapalı kapla ilişkilendirmeyen cevap 1 puan.")],"P34")
@@ -770,12 +764,12 @@ o("veri_yorumlama","kolay",
   "Yalnız birini doğru bulan cevap 1 puan."),
  ("2. deneyde tepkimeye giren oksijenin kütlesini bulunuz.","36 − 4 = 32 g.",1,
   "Bu madde tam ya da sıfır puanlanır."),
- ("Hesaplamalarınızda hangi bilgiyi kullandınız? 4. deneyin verileri bu bilgiyle uyumlu mudur?","Kütlenin korunumu: kapalı kapta girenlerin toplam kütlesi ürünlerin toplam kütlesine eşittir. 4. deney uyumludur: 12 + 8 = 20 g.",3,
+ ("Bu hesapların dayandığı ilkeyi yazınız ve 4. deneyin verilerinin ilkeyle uyumlu olup olmadığını belirtiniz.","Kütlenin korunumu: kapalı kapta girenlerin toplam kütlesi ürünlerin toplam kütlesine eşittir. 4. deney uyumludur: 12 + 8 = 20 g.",3,
   "Kütlenin korunumunu yazıp 4. deneyi kontrol etmeyen cevap 2 puan; yalnız 4. deneyin uyumlu olduğunu söyleyen cevap 1 puan.")],"P36")
 # O7
 o("gorus_degerlendirme","orta",
 "Sofra tuzu, zehirli bir gaz olan klor ile suyla şiddetli tepkime veren bir metal olan sodyumun tepkimesiyle oluşur. Üç öğrenci tuz hakkında konuşuyor.\nEge: \"Tuz, klor ve sodyumun karışımıdır; bu yüzden azıcık zehirlidir.\"\nYaren: \"Tuz bir bileşiktir; özellikleri klor ve sodyumdan farklıdır.\"\nKaan: \"Tuz, sodyum ve klor atomlarının belirli bir oranda tepkimeyle birleşmesinden oluşur.\"",
-[("Hangi öğrencilerin görüşleri doğrudur?","Yaren ve Kaan.",2,
+[("Görüşü bilimsel olarak doğru olan öğrencileri yazınız.","Yaren ve Kaan.",2,
   "İkisinden yalnız birini doğru seçen cevap 1 puan."),
  ("Ege'nin görüşündeki yanlışı açıklayınız.","Tuz karışım değil bileşiktir; sodyum ve klor tepkimeye girerek yeni bir madde oluşturmuştur. Bileşik, elementlerinin zehirlilik gibi özelliklerini taşımaz.",3,
   "Tuzun bileşik olduğunu yazıp özelliklerin farklılaştığını belirtmeyen cevap 2 puan; yalnız \"tuz zehirli değildir\" diyen cevap 1 puan."),
@@ -789,14 +783,14 @@ o("hata_bulma","orta",
   "Kutulardan yalnız birindeki sayıları doğru veren cevap 1 puan."),
  ("Modeldeki hatayı açıklayınız.","Ürünlerde girenlerden daha fazla atom vardır; oysa kimyasal tepkimede atomlar yoktan var olmaz, türü ve sayısı korunur.",2,
   "Atom sayısının farklı olduğunu yazıp korunum ilkesini belirtmeyen cevap 1 puan."),
- ("Modeli girenleri değiştirmeden düzeltmek için ürünler kutusunda nasıl bir değişiklik yapılmalıdır?","Ürünler kutusundaki su moleküllerinden biri silinmeli; ürünlerde 2 su molekülü (4 hidrojen, 2 oksijen atomu) bulunmalıdır.",3,
+ ("Girenleri değiştirmeden modeli düzeltmek için ürünler kutusunda yapılması gereken değişikliği yazınız.","Ürünler kutusundaki su moleküllerinden biri silinmeli; ürünlerde 2 su molekülü (4 hidrojen, 2 oksijen atomu) bulunmalıdır.",3,
   "Bir su molekülünün silinmesi gerektiğini yazıp atom sayılarıyla doğrulamayan cevap 2 puan; \"ürünler azaltılmalı\" gibi belirsiz cevap 1 puan.")],"P37")
 # O9 — deney tasarlatan
 o("deney_tasarimi","zor",
 "Bir öğrenci, demir tozu ve kükürt tozu kullanarak \"Bileşiklerin özellikleri, onları oluşturan elementlerin özelliklerinden farklıdır.\" bilgisini sınıfa göstermek istiyor. Elinde mıknatıs, deney tüpü, ispirto ocağı ve maşa vardır.",
 [("Deneyin adımlarını sırasıyla yazınız.","1) Demir ve kükürt tozlarını tartıp karıştırmak. 2) Karışımın bir bölümüne mıknatıs yaklaştırıp demirin çekildiğini göstermek. 3) Karışımın kalan bölümünü deney tüpünde ısıtmak. 4) Soğuyan siyah katıya mıknatıs yaklaştırıp çekilmediğini göstermek.",3,
   "Isıtmadan önce ve sonra mıknatıs testini içeren ama karışımın hazırlanmasını yazmayan cevap 2 puan; yalnız ısıtma adımını yazan cevap 1 puan."),
- ("Isıtmadan önceki mıknatıs testinin deneydeki görevi nedir?","Karışımda demirin özelliğini (mıknatısa çekilme) koruduğunu gösterir; sonraki sonuçla karşılaştırma yapılmasını sağlar.",2,
+ ("Isıtmadan önceki mıknatıs testinin deneydeki görevini açıklayınız.","Karışımda demirin özelliğini (mıknatısa çekilme) koruduğunu gösterir; sonraki sonuçla karşılaştırma yapılmasını sağlar.",2,
   "Karşılaştırma amacını belirtmeden yalnız \"demir çekilir\" diyen cevap 1 puan."),
  ("Beklenen sonucu ve bunun neyi gösterdiğini yazınız. Deneyde alınması gereken bir güvenlik önlemi ekleyiniz.","Isıtmadan sonra oluşan siyah katı mıknatısa çekilmez; demir kükürtle tepkimeye girip özellikleri farklı bir bileşik oluşturmuştur. Güvenlik: deney havalandırılan ortamda, koruyucu gözlükle ve tüp maşayla tutularak yapılmalıdır.",2,
   "Sonucu doğru yazıp güvenlik önlemi eklemeyen ya da yalnız güvenlik önlemi yazan cevap 1 puan.")])
@@ -804,11 +798,11 @@ o("deney_tasarimi","zor",
 GEM["P38"]=("""Two panels side by side, straight side view, same scale. Each shows an identical simple equal-arm balance (beam balance) on a stand. Panel 1: on the left pan a fluffy grey ball of steel wool, on the right pan a small brass weight; the beam is perfectly horizontal (balanced). Panel 2: the steel wool on the left pan has been burnt in open air and is now dark brown-black and slightly shrunken; the same brass weight on the right pan; the beam is clearly tilted with the LEFT pan lower. No people, no text, no numbers.""",["1 · Yakmadan önce","2 · Yaktıktan sonra"])
 o("deney_yorumlama","orta",
 "Eşit kollu bir terazinin sol kefesine çelik yünü, sağ kefesine bir ağırlık konuyor ve terazi dengeleniyor. Ardından çelik yünü kefede açık havada yakılıyor.",
-[("2. fotoğrafta terazinin sola yatması neyi gösterir?","Yanma sonunda sol kefedeki maddenin kütlesi artmıştır.",1,
+[("2. fotoğrafta terazinin sola yatmasının neyi gösterdiğini yazınız.","Yanma sonunda sol kefedeki maddenin kütlesi artmıştır.",1,
   "Bu madde tam ya da sıfır puanlanır."),
  ("Çelik yünündeki kütle artışının nedenini açıklayınız.","Çelik yünündeki demir havadaki oksijenle tepkimeye girerek yeni bir bileşik oluşturmuştur; havadan gelen oksijen atomları da kefedeki maddeye katıldığı için kütle artmıştır.",3,
   "Oksijenle birleşmeyi yazıp yeni bileşik oluştuğunu belirtmeyen cevap 2 puan; yalnız \"oksijen eklendi\" diyen cevap 1 puan."),
- ("Aynı deney, çelik yünü içinde yeterli hava bulunan ağzı kapalı bir cam kapta yakılıp kap kefeye konarak yapılsaydı terazi nasıl davranırdı? Neden?","Terazi dengede kalırdı; demirle birleşen oksijen kabın içindeki havadan gelir ve başlangıçta da tartılmıştır. Kaba madde girip çıkmadığı için toplam kütle değişmez.",3,
+ ("Aynı deney, çelik yünü içinde yeterli hava bulunan ağzı kapalı bir cam kapta yakılıp kap kefeye konarak yapılsaydı terazinin nasıl davranacağını nedeniyle açıklayınız.","Terazi dengede kalırdı; demirle birleşen oksijen kabın içindeki havadan gelir ve başlangıçta da tartılmıştır. Kaba madde girip çıkmadığı için toplam kütle değişmez.",3,
   "\"Dengede kalırdı\" deyip gerekçede yalnız \"kap kapalı\" diyen cevap 2 puan; gerekçesiz doğru cevap 1 puan.")],"P38")
 # O11
 CIZ["P39"]=model([("Önce",[("Mg",.8,2.2,0),("Mg",2.2,2.2,0),("O2",1.5,.9,0)],""),("Sonra",[("MgO",1.5,2.0,0),("MgO",1.5,1.0,0)],"")],ok_=True,gen=(4.2,2.3))
@@ -825,9 +819,9 @@ o("model_benzetme","kolay",
 "Modelde magnezyumun oksijenle tepkimesi tanecik düzeyinde gösterilmiştir.",
 [("Tepkimeye girenleri ve ürünü yazınız. Ürün element mi bileşik mi?","Girenler: magnezyum ve oksijen. Ürün: magnezyum oksit; farklı element atomlarından oluştuğu için bileşiktir.",2,
   "Girenleri ve ürünü doğru yazıp ürünün sınıfını belirtmeyen cevap 1 puan."),
- ("Tepkimede hangi bağlar kopmuş, hangi bağlar oluşmuştur?","Oksijen molekülündeki iki oksijen atomu arasındaki bağ kopmuş; magnezyum ve oksijen atomları arasında yeni bağlar oluşmuştur.",2,
+ ("Tepkimede kopan ve oluşan bağları yazınız.","Oksijen molekülündeki iki oksijen atomu arasındaki bağ kopmuş; magnezyum ve oksijen atomları arasında yeni bağlar oluşmuştur.",2,
   "Kopan ya da oluşan bağlardan yalnız birini doğru yazan cevap 1 puan."),
- ("Tepkimede 24 g magnezyum, 16 g oksijenle tamamen tepkimeye giriyorsa kaç gram magnezyum oksit oluşur?","24 + 16 = 40 g.",1,
+ ("24 g magnezyum 16 g oksijenle artan madde kalmadan tepkimeye girdiğinde oluşan magnezyum oksidin kütlesini hesaplayınız.","24 + 16 = 40 g.",1,
   "Bu madde tam ya da sıfır puanlanır.")],"P39")
 # O12 — deney tasarlatan
 GEM["P40"]=("""One panel: materials on a classroom table seen from slightly above: a small digital scale with a blank display, a short white candle on a small metal tray, a tall clear glass jar large enough to cover the candle and tray, a box of matches, and safety goggles. No people, no text, no numbers.""",["Malzemeler"])
@@ -835,30 +829,36 @@ o("deney_tasarimi","zor",
 "Yanma tepkimesinde de kütlenin korunduğunu göstermek isteyen bir öğrenci, fotoğraftaki malzemeleri kullanacaktır.",
 [("Deneyin adımlarını sırasıyla yazınız.","1) Tepsiyi, mumu ve cam kavanozu birlikte tartmak. 2) Mumu yakıp hemen kavanozla tepsinin üzerine kapatmak. 3) Mum sönene kadar beklemek. 4) Düzeneği açmadan yeniden tartmak ve iki değeri karşılaştırmak.",3,
   "Kapalı düzenekte önce ve sonra tartmayı içeren ama kavanozun da ilk tartıma katılmasını belirtmeyen cevap 2 puan; yalnız mumu yakıp tartmayı anlatan cevap 1 puan."),
- ("Deney kavanoz kullanılmadan yapılsaydı tartıda okunan değer nasıl değişirdi? Neden?","Azalırdı; mumun yanmasıyla oluşan karbondioksit ve su buharı havaya karışır ve tartılmaz.",2,
+ ("Deney kavanoz kullanılmadan yapılsaydı tartıda okunan değerin nasıl değişeceğini nedeniyle yazınız.","Azalırdı; mumun yanmasıyla oluşan karbondioksit ve su buharı havaya karışır ve tartılmaz.",2,
   "\"Azalırdı\" deyip gerekçe yazmayan cevap 1 puan."),
- ("Kavanozla yapılan deneyde mumun bir süre sonra sönmesinin nedeni nedir? Bu durum sonucu nasıl etkiler?","Kavanozdaki oksijen tükenmiştir; yanma için oksijen gerekir. Mumun sönmesi sonucu etkilemez; yanan kısım için girenlerin ve ürünlerin toplam kütlesi yine eşittir.",2,
+ ("Kavanozla yapılan deneyde mumun sönme nedenini yazınız ve bu durumun tartım sonucunu etkileyip etkilemediğini açıklayınız.","Kavanozdaki oksijen tükenmiştir; yanma için oksijen gerekir. Mumun sönmesi sonucu etkilemez; yanan kısım için girenlerin ve ürünlerin toplam kütlesi yine eşittir.",2,
   "Sönme nedenini doğru yazıp sonuca etkisini açıklamayan cevap 1 puan.")],"P40")
 # O13
-CIZ["P41"]=anahtar({"a":(5,6.2,"Tanecikler birbirine yaklaşır.","#fff8e1"),"b":(5,4.6,"Bazı bağlar kopar.","#fff8e1"),"c":(5,3.0,"Atomlar yeniden düzenlenir.","#fff8e1"),"d":(5,1.4,"Yeni moleküller oluşur.","#fff8e1")},
-   [("a","b",""),("b","c",""),("c","d","")],xl=(0,10),yl=(.6,7),gen=(3.6,3.4))
+def _p74(ax):
+    ad=["Çinko külçesi eritilir.","Sıvı çinko buhar hâline getirilir.","Çinko buharı havadaki oksijenle birleşir, beyaz toz oluşur.","Beyaz toz süzgeçlerde toplanır.","Toz, kreme karıştırılır."]
+    for i,a in enumerate(ad):
+        x=i*2.3; _kutu(ax,x,0,a,fc="#e8f5e9",ec="#2e7d32",fs=8.6,w=14)
+        ax.text(x,1.15,str(i+1),ha="center",va="center",fontsize=10,weight="bold",bbox=dict(boxstyle="circle,pad=.25",fc="#c8e6c9",ec="#555"))
+        if i<4: ax.annotate("",(x+1.38,0),(x+.92,0),arrowprops=dict(arrowstyle="-|>",lw=1.5))
+    ax.set_xlim(-1.1,10.3); ax.set_ylim(-1.2,1.6); ax.axis("off")
+CIZ["P74"]=(_p74,(6.2,2.0))
 o("surec_siralama","kolay",
-"Şemada bir kimyasal tepkimenin tanecik düzeyindeki aşamaları sırasıyla gösterilmiştir.",
-[("Şemadaki aşamaları, karbonun oksijenle yanarak karbondioksit oluşturmasına uyarlayarak açıklayınız.","Karbon atomları ve oksijen molekülleri birbirine yaklaşır; oksijen molekülündeki atomlar arasındaki bağ kopar; oksijen atomları karbon atomuyla yeni bağlar kurar; karbondioksit molekülleri oluşur.",3,
-  "Dört aşamadan üçünü doğru uyarlayan cevap 2 puan; ikisini doğru uyarlayan cevap 1 puan."),
- ("Şemadaki hangi aşamada maddenin kimliği değişmiş olur? Neden?","Yeni moleküllerin oluştuğu son aşamada; bu aşamada başlangıçtakinden farklı yapıda tanecikler, yani yeni madde ortaya çıkar.",2,
-  "Son aşamayı seçip gerekçe yazmayan cevap 1 puan."),
- ("Bu süreçte atom sayısının neden değişmediğini açıklayınız.","Atomlar yok olmaz ve yoktan var olmaz; yalnızca bağlar kopup yeniden oluşur ve atomlar farklı biçimde düzenlenir.",2,
-  "\"Atomlar korunur\" deyip açıklama yapmayan cevap 1 puan.")],"P41")
+"Güneş kreminin içindeki beyaz tozun nasıl üretildiğini araştıran Lara, fabrikanın üretim şemasını inceliyor. Fabrika görevlisi, bir üretimde 130 g çinkonun tamamının harcandığını ve 162 g beyaz toz elde edildiğini söylüyor.",
+[("Bileşiğin oluştuğu aşamayı şemadan bulup gerekçesiyle yazınız.","3. aşama; çinko ile oksijen elementleri tepkimeye girerek özellikleri ikisinden de farklı olan beyaz tozu (çinko oksidi) oluşturur.",3,
+  "3. aşamayı bulup yalnız \"oksijenle birleşir\" diyen, yeni maddeden söz etmeyen cevap 2 puan; gerekçesiz 3. aşama 1 puan."),
+ ("Çinkoyla birleşen oksijenin kütlesini hesaplayınız.","Kütle korunur: 162 − 130 = 32 g.",2,
+  "Kütlenin korunumunu yazıp çıkarma işleminde hata yapan cevap 1 puan."),
+ ("1 ve 2. aşamalarda yeni bir bileşik oluşmamasının nedenini açıklayınız.","Bu aşamalarda çinko yalnızca hâl değiştirir (katı, sıvı, gaz); çinko atomları başka bir elementin atomlarına bağlanmaz, madde çinko olarak kalır.",2,
+  "\"Hâl değişimi\" deyip çinkonun aynı madde olarak kaldığını yazmayan cevap 1 puan.")],"P74")
 # O14
 o("varsayim","zor",
-"Bir laboratuvarda kapalı bir kapta 2 g hidrojen ile 16 g oksijen tamamen tepkimeye girerek su oluşturuyor.",
-[("Oluşan suyun kütlesi kaç gramdır? Gerekçesiyle yazınız.","18 g; kapalı kapta girenlerin toplam kütlesi ürünün kütlesine eşittir (2 + 16).",2,
-  "18 g sonucunu gerekçesiz veren cevap 1 puan."),
- ("Aynı miktarlardaki gazlar tepkime başlatılmadan yalnızca karıştırılsaydı kapta hangi madde ya da maddeler bulunurdu?","Hidrojen ve oksijen gazlarından oluşan bir karışım bulunurdu; su oluşmazdı.",2,
-  "\"Su oluşmazdı\" deyip kapta ne bulunacağını belirtmeyen cevap 1 puan."),
- ("Bu iki durumda kapta bulunan maddelerin özelliklerini karşılaştırınız.","Karışımda hidrojen yanıcılığını, oksijen yanmayı destekleme özelliğini korur. Tepkimeden sonra oluşan su ise yanmaz ve yanmayı desteklemez; özellikleri elementlerinden farklıdır.",3,
-  "İki durumun özelliklerini doğru karşılaştırıp suyun elementlerinden farklı olduğunu vurgulamayan cevap 2 puan; yalnız bir durumu anlatan cevap 1 puan.")])
+"Bir kireç ocağında ağzı açık fırına konan kireç taşı ısıtılınca kireç ve karbondioksit gazına ayrışıyor. 100 g kireç taşının tamamı ayrıştığında fırında 56 g kireç kalıyor. Kirecin üzerine su dökülünce karışım çok ısınıyor, kireç taşına su dökülünce ise ısınma olmuyor.",
+[("100 g kireç taşı ayrıştığında havaya karışan karbondioksitin kütlesini hesaplayınız.","Kütle korunur: 100 − 56 = 44 g.",2,
+  "Kütlenin korunduğunu yazıp sonucu yanlış hesaplayan cevap 1 puan."),
+ ("Isıtma yarıda kesilseydi ve fırında 78 g katı kalsaydı ayrışan kireç taşının kaç gram olacağını hesaplayarak bulunuz.","Çıkan gaz 100 − 78 = 22 g'dır. 44 g gaz 100 g kireç taşından çıktığına göre 22 g gaz bunun yarısı olan 50 g kireç taşından çıkar.",3,
+  "Çıkan gazı 22 g bulup kireç taşıyla orantı kuramayan cevap 2 puan; yalnız 78 g katının içinde iki madde bulunduğunu yazan cevap 1 puan."),
+ ("Kireç ile kireç taşının farklı maddeler olduğunu gösteren gözlemi yazınız.","Su dökülünce kireç ısınır, kireç taşı ısınmaz; aynı işleme farklı davranmaları özelliklerinin, yani maddelerin farklı olduğunu gösterir.",2,
+  "Gözlemi yazıp farklı madde sonucuna bağlamayan cevap 1 puan.")])
 # O15
 GEM["P42"]=("""Two panels side by side, straight side view, same scale. Each panel shows an identical small digital scale with a blank display with a single iron nail lying on it. Panel 1: a new shiny grey iron nail. Panel 2: the same type of nail after weeks outdoors in damp air, covered with a flaky orange-brown rust layer, some rust flakes on the scale pan beside it. No people, no text, no numbers.""",["1 · Yeni çivi: 5,00 g","2 · Paslanmış çivi: 5,12 g"])
 o("karsilastirma","orta",

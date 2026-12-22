@@ -204,14 +204,15 @@ q("hata_bulma","bağlam","orta",
  "Erime süresi, özdeş ısıtıcılarla verilen ısıyı karşılaştırmanın doğru yoludur."],
 "Maddenin cinsinin etkisini görmek için yalnız cins değişmeli, kütle aynı tutulmalıdır. Kerem naftalinin kütlesini buzunkinin iki katı almıştır; naftalinin daha uzun sürede erimesi kütlesinin büyük olmasından da kaynaklanabilir. Eşit kütleler kullanılsaydı 100 g naftalin, 100 g buzdan daha kısa sürede eriyecekti.")
 # 6
-CIZ["P05"]=duzenek([dict(et="K",m=100,madde="buz",sv=.18,kati=3,alt="100 g buz"),dict(et="L",m=300,madde="buz",sv=.32,kati=9,alt="300 g buz"),dict(et="M",m=200,madde="buz",sv=.25,kati=6,alt="200 g buz")],ust="Buzların hepsi 0 °C'de")
+
+CIZ["P75"]=duzenek([dict(et="K",m=100,madde="buz",sv=.18,kati=3,alt="100 g buz"),dict(et="L",m=200,madde="su",sv=.45,kati=3,alt="100 g buz + 100 g su"),dict(et="M",m=200,madde="buz",sv=.25,kati=6,alt="200 g buz")],ust="Kaplardaki maddelerin hepsi 0 °C'de")
 q("karsilastirma","görselli","orta",
-"Bir dondurma atölyesinde çalışan Ece, 0 °C'deki buzları özdeş ısıtıcılarla eritiyor. Isıtıcıların hepsi aynı anda çalıştırılıyor.\n\n**Beherlerdeki buzların tamamen erime sürelerinin kısadan uzuna sıralaması hangisidir?**",
-["K, M, L","L, M, K","K, L, M","M, K, L"],
-[None,"Kütlesi en büyük buzun en kısa sürede eriyeceği sanılmıştır; ilişki ters kurulmuştur.",
- "L'de 300 g, M'de 200 g buz vardır; L, M'den daha uzun sürede erir.",
- "K'deki 100 g buz, M'deki 200 g buzdan daha az ısıyla erir; K en önce erir."],
-"Üç beherde de aynı madde (buz) aynı sıcaklıktadır ve özdeş ısıtıcılar eşit sürede eşit ısı verir. Buzu tamamen eritmek için gereken ısı kütleyle artar: K'de 100 g, M'de 200 g, L'de 300 g buz vardır. Bu yüzden önce K, sonra M, en son L'deki buz tamamen erir.","P05")
+"Bir dondurma atölyesinde çalışan Ece, üç beherdeki buzu özdeş ısıtıcılarla aynı anda ısıtmaya başlıyor ve her beherde son buz parçasının eridiği anı not ediyor.\n\n**Beherlerdeki buzun tamamen erime sürelerinin sıralaması hangisidir?**",
+["K = L < M","K < L = M","K < L < M","L < K < M"],
+[None,"Kaptaki toplam kütleye bakılmıştır; L'deki 100 g madde zaten sudur, erimesi gerekmez.",
+ "L'deki suyun da ısı çekip erimeyi geciktirdiği sanılmıştır; buz varken su 0 °C'de kalır ve ısınmaz.",
+ "L'deki 0 °C'lik suyun buza ısı verdiği düşünülmüştür; buz ile su aynı sıcaklıktadır, aralarında ısı akışı olmaz."],
+"Bir kaptaki buzun tamamen erimesi için gereken ısı, yalnız buzun kütlesine bağlıdır. K'de ve L'de 100 g, M'de 200 g buz vardır. L'deki 0 °C'lik su, buz bitene kadar ısınmadığı için erime süresini değiştirmez. Özdeş ısıtıcılarla K ile L'deki buz aynı sürede, M'deki buz bunun iki katı sürede erir.","P75",kurgu="KG9",islev="Öğrenci buz ve su kütleleri bilgisini yalnız görselden alır.")
 # 7
 CIZ["P06"]=tabw(["Deneme","Katı","Kütle (g)","Tamamen erime süresi (dk)"],[["1","Buz","100","8"],["2","Buz","200","16"],["3","Naftalin","100","3,5"],["4","Naftalin","200","7"]],gen=(5.4,2.1),gw=[.8,1.1,1,2.1])
 q("hipotez_sinama","tablolu","orta",
@@ -337,14 +338,14 @@ q("neden_sonuc","görselli","orta",
  "Buz erirken sıcaklığı düşmez, 0 °C'de sabit kalır."],
 "Şişedeki buz ile buz küpleri aynı maddedir (donmuş su) ve ikisi de 0 °C'de erir. Bir maddenin tamamen erimesi için gereken ısı kütlesiyle artar; büyük şişedeki buzun kütlesi birkaç buz küpününkinden çok büyüktür. Bu yüzden şişedeki buz, eriyene kadar çevresinden çok daha fazla ısı almak zorundadır ve içecekleri uzun süre soğuk tutar.","P12")
 # 18
-CIZ["P13"]=tabw(["Soğutucu paket","Erime sıcaklığı (°C)","1 g'ını eritmek için gereken ısı (J)"],[["A","2","120"],["B","3","330"],["C","2","210"],["D","3","180"]],gen=(5.8,2.1),gw=[1.4,1.6,2.6])
+CIZ["P13"]=tabw(["Soğutucu paket","Erime sıcaklığı (°C)","1 g'ını eritmek için gereken ısı (J)"],[["K","2","120"],["L","3","330"],["M","2","210"],["N","3","180"]],gen=(5.8,2.1),gw=[1.4,1.6,2.6])
 q("karar_tercih","tablolu","orta",
 "İlaç taşıyan bir firma, aşıları yol boyunca soğuk tutacak soğutucu paket seçiyor. Paketler dondurulup taşıma kutusuna konacak; eridikçe çevredeki ısıyı alacaklar. Firmanın elindeki eşit kütleli paketlerin bilgileri tablodadır.\n\n**Aşıları en uzun süre soğuk tutacak paket hangisidir?**",
-["B","A","C","D"],
-[None,"A'yı eritmek için en az ısı gerekir; en kısa sürede erir ve en az ısıyı alır.",
- "C'nin 1 g'ını eritmek için 210 J gerekir; B'ninkinden azdır.",
- "D'nin erime sıcaklığı B'ninkiyle aynıdır ama eritmek için gereken ısı daha azdır."],
-"Paketlerin kütleleri ve erime sıcaklıkları birbirine yakındır; fark, eritmek için gereken ısıdadır. B paketinin 1 g'ını eritmek için 330 J gerekir; bu, tablodaki en büyük değerdir. B eriyene kadar çevreden en çok ısıyı alacağı için aşıları en uzun süre soğuk tutar.","P13",sira=True,dogru="B")
+["K","L","M","N"],
+["K'yi eritmek için en az ısı gerekir; en kısa sürede erir ve en az ısıyı alır.",None,
+ "M'nin 1 g'ını eritmek için 210 J gerekir; L'ninkinden azdır.",
+ "N'nin erime sıcaklığı L'ninkiyle aynıdır ama eritmek için gereken ısı daha azdır."],
+"Paketlerin kütleleri eşit, erime sıcaklıkları birbirine yakındır; asıl fark, eritmek için gereken ısıdadır. L paketinin 1 g'ını eritmek için 330 J gerekir; bu, tablodaki en büyük değerdir. L eriyene kadar çevreden en çok ısıyı alacağı için aşıları en uzun süre soğuk tutar.","P13",sira=True,dogru="L",kurgu="KG8",islev="Öğrenci paketlerin erime özellikleri bilgisini yalnız görselden alır.")
 # 19
 CIZ["P14"]=cubukG(["100 g buz","200 g buz"],[4,8],"Tamamen erime süresi (dk)",birim=" dk",gen=(4.2,2.8),renk="#90caf9")
 q("varsayim","grafikli","zor",
@@ -451,38 +452,38 @@ q("deney_tasarimi","uzun şıklı","zor",
  "Bu plan aynı maddeyle yapıldığı için kütlenin etkisini sınar; cins değiştirilmemiştir."],
 "Buharlaşma için gereken ısının cinse bağlı olup olmadığını sınamak için yalnız sıvının cinsi değişmelidir. A planında kütle terazi ile eşitlenmiş, sıvılar kaynama sıcaklığından başlatılarak yalnız hâl değişimi ölçülmüş ve özdeş ısıtıcılar kullanılmıştır. B planı ısınmayı, C planı ısıtıcı gücünü, D planı ise kütleyi değiştirmektedir.")
 # 29
-GEM["P22"]=("""One panel, an early-morning fish market stall, side view. Fresh fish lie on a long sloping display. On the left half of the display, the fish are covered with one large, thick, clear block of ice the size of a suitcase that is only slightly wet on its surface. On the right half, a thin layer of small crushed ice pieces has almost completely melted into water dripping from the counter. A fishmonger in a rubber apron lifts another large ice block with ice tongs. Morning sun. No text, no numbers, no price tags.""",[])
+
+GEM["P70"]=("""One photorealistic panel: a juice stand counter with exactly TWO identical tall transparent glasses of cloudy orange juice, evenly spaced in two equal columns, both filled to exactly the same level. In the LEFT glass several ice cubes float in the juice; in the RIGHT glass there is only juice, no ice at all. In each glass stands one identical simple glass thermometer with a red liquid column and no scale: the red column in the LEFT glass is clearly SHORTER, the red column in the RIGHT glass is clearly TALLER. The ice cubes are partly melted, with rounded edges. No people, no text, no numbers, no scale marks, no letters.""",["K","L"])
 q("neden_sonuc","görselli","kolay",
-"Balıkçı Bora Bey, tezgâhındaki balıkları gün boyu soğuk tutmak için buz fabrikasından büyük buz kalıpları alıyor. Tezgâhın öbür yarısına ise az miktarda kırık buz serilmiş.\n\n**Büyük buz kalıbının gün boyu erimeden kalabilmesinin nedeni aşağıdakilerden hangisidir?**",
-["Kalıbın kütlesi büyük olduğu için tamamen erimesi için çok fazla ısı gerekir.",
- "Büyük buz kalıbının erime sıcaklığı kırık buzunkinden yüksektir.",
- "Büyük buz kalıbı çevresinden hiç ısı almaz.",
- "Büyük buz kalıbı erirken sıcaklığı düşer."],
-[None,"Aynı maddenin erime sıcaklığı miktarına bağlı değildir; ikisi de 0 °C'de erir.",
- "Buz kalıbı da çevresinden ısı alır; ancak tamamen erimesi için gereken ısı çok fazladır.",
- "Buz erirken sıcaklığı sabit kalır, düşmez."],
-"Büyük buz kalıbı ile kırık buz aynı maddedir ve aynı sıcaklıkta erir. Tamamen erimek için gereken ısı kütleyle artar; büyük kalıp, az miktardaki kırık buzdan çok daha fazla ısı almadan tamamen eriyemez. Bu yüzden kalıp gün boyunca balıklardan ve havadan ısı alarak onları soğuk tutar.","P22")
+"Büfeci Bora Bey, aynı sürahiden eşit miktarda meyve suyu doldurduğu iki bardaktan birine 0 °C'deki 50 g buzu, ötekine 0 °C'deki 50 g suyu ekliyor. Beş dakika sonra bardaklara bakan çırağı, \"İkisi de sıfır dereceydi, neden fark etti?\" diye soruyor.\n\n**Çırağın sorusunu en iyi açıklayan ifade hangisidir?**",
+["Buz, ısınmaya başlamadan önce erimek için de meyve suyundan ısı alır.",
+ "Buz, 0 °C'deki sudan daha soğuk olduğu için daha çok ısı alır.",
+ "Buz erirken bardağa soğukluk verir, su ise soğukluk veremez.",
+ "Buzun kütlesi erirken arttığı için meyve suyundan daha çok ısı alır."],
+[None,"İkisinin de sıcaklığı 0 °C'dir; fark sıcaklıktan değil, buzun hâl değiştirmesinden doğar.",
+ "Soğukluk aktarılan bir şey değildir; ısı sıcak meyve suyundan buza geçer.",
+ "Madde erirken kütlesi değişmez; 50 g buz eriyince yine 50 g su olur."],
+"Bardaklara konan buz ve su eşit kütlede ve aynı sıcaklıktadır. Buz önce tamamen erimek için ısı almak zorundadır; bu ısı meyve suyundan gelir. Su ise yalnız ısınırken ısı alır. Buzlu bardaktaki meyve suyu daha çok ısı kaybettiği için termometresi daha düşük bir değer gösterir.","P70",kurgu="KG17",islev="Öğrenci bardakların içeriği ve sıcaklık farkı bilgisini yalnız görselden alır.")
 # 30
-CIZ["P23"]=kartlar([("A","1 kg'lık tek buz kalıbı"),("B","500 g buz küpü"),("C","250 g kırık buz"),("D","100 g buz küpü")],sut=2,gen=(5.4,2.2),w=22,fs=10.5,renk="#e3f2fd",baslik="Dondurucudaki buzlar (hepsi aynı sıcaklıkta)")
-q("karar_tercih","görselli","kolay",
-"Yaz kampına gidecek olan Umut, termos kabındaki suyu yol boyunca olabildiğince uzun süre soğuk tutmak istiyor. Dondurucuda kartlardaki buzlar var ve termos kabına bunlardan yalnız birini koyabilecek.\n\n**Umut'un hangi buzu seçmesi en uygundur?**",
-["A","B","C","D"],
-[None,"500 g buz, 1 kg buzdan daha az ısıyla tamamen erir.",
- "Kırık buzun kütlesi 250 g'dır; daha az ısıyla erir ve kısa sürede tükenir.",
- "100 g buz en az ısıyla tamamen eriyen seçenektir; en kısa sürede tükenir."],
-"Buzlar aynı madde ve aynı sıcaklıktadır; tamamen erimeleri için gereken ısı kütlelerine bağlıdır. 1 kg'lık buz kalıbı tamamen eriyene kadar sudan en çok ısıyı alır. Bu yüzden A seçeneği suyu en uzun süre soğuk tutar.","P23",sira=True,dogru="A")
+
+CIZ["P71"]=cizgiG([0,100,200,300,400,500,600],[[0,10,20,30,40,50,60],[0,15,30,45,60,75,90]],["X paketi","Y paketi"],"Paketin kütlesi (g)","Tamamen erime süresi (dk)",ylim=(0,100),gen=(5.4,3.1))
+q("karar_tercih","grafikli","kolay",
+"Hastaneler arasında kan örneği taşıyan bir drone, 60 dakikalık uçuş yapacak. Örnekler ancak soğutucu paketin tamamı erimeden varırsa kullanılabilir. Drone en çok 500 g paket kaldırabilmektedir. Umut, iki paket türünün taşıma kutusundaki erime sürelerini grafikten inceliyor.\n\n**Umut'un hangi paketi seçmesi en uygundur?**",
+["450 g Y paketi","600 g X paketi","500 g X paketi","300 g Y paketi"],
+[None,"Süre ölçütü tam sınırdadır, üstelik kütle 500 g'ı aşar; drone bu paketi kaldıramaz.",
+ "Yalnız kütle sınırına bakılmıştır; 500 g X paketi 50 dakikada tamamen erir.",
+ "Hafif olması yeterli görülmüştür; 300 g Y paketi 45 dakikada tamamen erir."],
+"Paket hem 500 g'dan ağır olmamalı hem de 60 dakikadan uzun dayanmalıdır. 500 g X paketi 50 dakikada, 300 g Y paketi 45 dakikada erir; 600 g X ise kaldırılamaz. 400 g Y paketi 60 dakikada eridiğine göre 450 g Y paketi 60 dakikadan uzun dayanır ve kütlesi sınırın altındadır.","P71",kurgu="KG1",islev="Öğrenci kütleye göre erime süresi bilgisini yalnız görselden alır.")
 # 31
-CIZ["P24"]=cizgiG([0,2,4,6,8,10],[[60,80,100,100,100,100]],["Su"],"Isıtma süresi (dk)","Sıcaklık (°C)",ylim=(40,130),gen=(5.0,2.9))
+
+CIZ["P72"]=cizgiG([0,1,2,3,4,5,6],[[300,250,200,150,100,50,0]],[""],"Zaman (saat)","Donmamış su (g)",ylim=(0,330),gen=(5.2,3.1))
 q("varsayim","grafikli","zor",
-"Pelin, tenceredeki suyu kısık ateşte ısıtırken sıcaklığını ölçüp grafiğe geçiriyor. Su 4. dakikada kaynamaya başlıyor ve 10. dakikaya kadar kaynamaya devam ediyor.\n\n**Pelin 4. dakikadan sonra ocağı en yüksek ayara getirseydi grafiğin 4-10. dakikalar arası nasıl olurdu?**",
-["Sıcaklık 100 °C'de sabit kalırdı; ancak bu sürede daha çok su buharlaşırdı.",
- "Sıcaklık 100 °C'nin üstüne çıkarak artmaya devam ederdi.",
- "Sıcaklık 100 °C'de sabit kalırdı ve buharlaşan su miktarı değişmezdi.",
- "Sıcaklık önce düşer, sonra yeniden 100 °C'ye çıkardı."],
-[None,"Saf su kaynarken aldığı ısı buharlaşma için kullanılır; sıcaklık artmaz.",
- "Sıcaklık sabit kalır ama daha çok ısı alındığı için daha çok su buharlaşır.",
- "Alevi büyütmek suya daha çok ısı verir; sıcaklığın düşmesi için bir neden yoktur."],
-"Grafikte su 4. dakikada 100 °C'de kaynamaya başlamış ve sıcaklığı sabit kalmıştır. Alev büyütülürse su her dakika daha çok ısı alır ama bu ısı hâl değişimi için kullanıldığından sıcaklık yine 100 °C'de kalır. Fazladan alınan ısı, aynı sürede daha çok suyun buharlaşmasını sağlar.","P24")
+"Buz heykeli atölyesinde Pelin, 0 °C'deki 300 g suyu dondurucuya koyup donmadan kalan suyun kütlesini her saat ölçüyor. Dondurucu her saat eşit ısı çekmektedir. Aynı işi ertesi gün yinelerken 2. saatin sonunda kaba 0 °C'deki 100 g su daha ekliyor.\n\n**Ertesi gün kaptaki suyun tamamı kaçıncı saatin sonunda donar?**",
+["4","6","8","12"],
+["Yalnız 2. saatte kalan 200 g suyun donma süresi bulunmuştur; eklenen su ve geçen süre hesaba katılmamıştır.",
+ "Yalnız grafikteki ilk günün süresi okunmuştur; eklenen 100 g su için de ısı çekilmelidir.",None,
+ "300 g su için 6 saat gerektiğinden, eklenen su miktarı ne olursa olsun sürenin iki katına çıkacağı düşünülmüştür."],
+"Grafikte su her saat 50 g azalmaktadır; dondurucunun bir saatte çektiği ısı 50 g suyu dondurur. 2. saatin sonunda 200 g su kalmıştır; 100 g eklenince 300 g olur. 300 g suyun donması 300 ÷ 50 = 6 saat sürer. Baştaki 2 saatle birlikte su 8. saatin sonunda tamamen donar.","P72",sira=True,dogru="8",kurgu="KG5",islev="Öğrenci saatte donan su miktarı bilgisini yalnız görselden alır.")
 # 32
 q("model_benzetme","bağlam","kolay",
 "Fen öğretmeni Tarık Bey, okul kapısındaki turnikelerle bir benzetme yapıyor: \"Sınıftaki her öğrenci kartını okutarak içeri girer. Kalabalık bir sınıfın tamamının içeri girmesi daha uzun sürer.\" Bu benzetmede öğrencilerin içeri girmesi maddenin eriyip sıvıya dönüşmesini, okutulan her kart ise maddeye verilen ısıyı temsil ediyor.\n\n**Benzetmedeki sınıfın kalabalığı aşağıdakilerden hangisini temsil eder?**",
@@ -526,14 +527,15 @@ q("hipotez_sinama","grafikli","zor",
  "Özdeş ısıtıcılar kullanmak deneyin doğru bir parçasıdır; hipotezin sınanmasını engellemez."],
 "Grafikte iki karışımın sıcaklığı da buz bulunduğu sürece 0 °C'de sabit kalmıştır; buzun miktarı erime sıcaklığını değiştirmemiştir. 100 g buz 4. dakikada, 200 g buz 8. dakikada tamamen erimiş ve ardından sıcaklık artmaya başlamıştır. Buz miktarı yalnız erime için gereken ısıyı değiştirmiştir; sonuçlar hipotezi desteklemez.","P27")
 # 36
-GEM["P28"]=("""One panel, a large indoor ice-skating rink seen from the edge, a few children skating on the wide smooth ice surface. In the foreground, on the wooden rink barrier, a boy of about thirteen holds up a small plastic ice-cube tray from a home freezer with a few small ice cubes in it, comparing it with the huge rink behind him. Bright, clear style. No text, no numbers, no logos.""",[])
-q("karsilastirma","görselli","kolay",
-"Buz pateni pistine giden Yiğit, evden getirdiği buz kalıbındaki küçük buzlarla pistin buzunu karşılaştırıyor. Pistteki buz ile kalıptaki buzlar aynı sıcaklıktadır.\n\n**İkisinin tamamen erimesi için gereken ısılar için ne söylenebilir?**",
-["Pistteki buz için çok daha fazla ısı gerekir.","Kalıptaki buzlar için daha fazla ısı gerekir.","İkisi için eşit ısı gerekir.","Sıcaklıkları eşit olduğu için karşılaştırma yapılamaz."],
-[None,"Kalıptaki buzların kütlesi pistteki buzdan çok küçüktür; daha az ısıyla erir.",
- "Madde ve sıcaklık aynıdır ama kütleler farklıdır; gereken ısılar eşit olamaz.",
- "Sıcaklıkların eşit olması karşılaştırmayı engellemez; fark kütlededir."],
-"Pistteki buz ile kalıptaki buzlar aynı maddedir ve aynı sıcaklıktadır. Bir maddenin tamamen erimesi için gereken ısı kütlesine bağlıdır; pistteki buzun kütlesi birkaç buz küpününkinden binlerce kat büyüktür. Bu yüzden pistteki buzu tamamen eritmek için çok daha fazla ısı gerekir.","P28",sira=True,dogru="Pistteki buz için çok daha fazla ısı gerekir.")
+
+GEM["P73"]=("""One photorealistic panel, seen from above at a slight angle: an open insulated white foam ice box on a school lab bench. In it exactly FOUR identical ice cubes remain, clearly separated and countable, on the dry white floor of the box. The four cubes are whole, sharp-edged, equal in size and shape, no melted water. No other ice anywhere, no people, no text, no numbers, no letters, no thermometer.""",[])
+q("veri_yorumlama","görselli","kolay",
+"Yiğit, yalıtımlı kutudaki 0 °C'lik 12 özdeş buz küpünü bir kaba birer birer atıp eritiyor; biri tamamen eriyince ötekini atıyor. Isıtıcı her dakika eşit ısı vermektedir. 40. dakikada bir küp daha erimiş, Yiğit kutunun fotoğrafını çekmiştir.\n\n**Kutuda kalan buzun da erimesi için kaç dakika daha gerekir?**",
+["10","20","40","60"],
+["Her küpün 2,5 dakikada eridiği sanılmıştır; 40 dakika kalan 4 küpe değil, 8 küpe aittir.",None,
+ "İlk 40 dakikanın yineleneceği düşünülmüştür; kalan buz eriyenin yarısı kadardır.",
+ "12 küpün toplam erime süresi verilmiştir; bunun 40 dakikası zaten geçmiştir."],
+"Fotoğrafta 4 küp kaldığına göre 40 dakikada 12 − 4 = 8 küp erimiştir. Isıtıcı her dakika eşit ısı verdiğinden bir küpün erimesine yetecek ısı 40 ÷ 8 = 5 dakikada alınır. Kalan 4 küpün kütlesi eriyenlerin yarısıdır; tamamen erimeleri için 4 × 5 = 20 dakika daha gerekir.","P73",sira=True,dogru="20",kurgu="KG6",islev="Öğrenci kalan küp sayısı bilgisini yalnız görselden alır.")
 # 37
 CIZ["P29"]=tabw(["Deneme","Katı","Kütle (g)"],[["1","Buz","100"],["2","Naftalin","100"],["3","Naftalin","200"],["4","Parafin","100"],["5","Buz","200"]],gen=(4.0,2.4),gw=[.9,1.2,1])
 q("olumsuz_kok","tablolu","orta",
@@ -567,7 +569,7 @@ q("neden_sonuc","görselli","zor",
 q("onculu","öncüllü","kolay",
 "Seda, deney raporunun sonuç bölümüne \"Bir katının erime sıcaklığında tamamen erimesi için gereken ısı miktarı şunlara bağlıdır:\" diye yazıp bir liste oluşturuyor.\n\nI. Katının kütlesi\nII. Katının cinsi\nIII. Kullanılan ısıtıcının gücü\n\n**Seda'nın listesindeki maddelerden hangileri doğrudur?**",
 ONC,
-["Kütle de gereken ısıyı etkiler ama yalnız cins değil, kütle de listede doğrudur; II de doğrudur.",None,
+["II gözden kaçırılmıştır; eşit kütleli buz ve parafini eritmek için farklı miktarda ısı gerekir.",None,
  "III yanlıştır; ısıtıcının gücü gereken ısıyı değil, bu ısının ne kadar sürede verileceğini değiştirir.",
  "I de doğrudur; III ise erime süresini etkiler, gereken ısıyı etkilemez."],
 "Aynı katının kütlesi arttıkça tamamen erimesi için gereken ısı artar (I). Eşit kütleli farklı katıları eritmek için farklı miktarda ısı gerekir (II). Isıtıcının gücü yalnız bu ısının ne kadar sürede verileceğini belirler; güçlü ısıtıcı katıyı daha kısa sürede eritir ama gereken ısı aynıdır (III yanlış).",sira=True,dogru="I ve II")
@@ -604,26 +606,26 @@ q("hata_bulma","bağlam","zor",
  "Hatalı cümle doğru seçilmiştir ama gerekçe yanlıştır; buz erirken ısı verir değil, ısı alır."],
 "Elif II. cümlede sıcaklığın sabit kalmasını ısı alınmaması olarak yorumlamıştır. Isıtıcı çalıştığı sürece buz ısı alır; bu ısı buzun sıvıya dönüşmesi için kullanıldığından sıcaklık 0 °C'de kalır. D seçeneği hatalı cümleyi bulup erimeyi ısı veren bir olay sanan öğrenciyi yakalar.")
 # 44
-GEM["P33"]=("""One panel, close-up of a child's open palm holding a single ice cube on a warm sunny day outdoors; small drops of water drip from the ice cube between the fingers. The child (about ten years old, face partly visible) grimaces slightly because the palm feels cold. Bright, simple illustration. No text, no numbers.""",[])
-q("varsayim","görselli","kolay",
-"Sıcak bir yaz gününde Aslı, avucuna aldığı buz küpünün erimesini izliyor. Buz küpü birkaç dakikada eriyip parmaklarının arasından damlıyor.\n\n**Aslı'nın avucundaki buz, aynı sıcaklıkta ve iki katı kütlede olsaydı ne olurdu?**",
-["Tamamen erimesi için daha çok ısı alması gerekeceğinden daha uzun sürede erirdi.",
- "Erime sıcaklığı yükseleceği için daha uzun sürede erirdi.",
- "Büyük buz eline daha az ısı vereceği için daha kısa sürede erirdi.",
- "Kütlesi erimeyi etkilemediği için aynı sürede erirdi."],
-[None,"Aynı saf madde, miktarı ne olursa olsun aynı sıcaklıkta erir.",
- "Buz elden ısı alır, ele ısı vermez; büyük buz daha çok ısı almak zorundadır.",
- "Kütle arttıkça tamamen erimek için gereken ısı artar."],
-"Buz küpü avuçtan ve havadan ısı alarak erimektedir. Kütlesi iki katına çıkarsa tamamen erimesi için gereken ısı da artar. Avuç ve hava her dakika yaklaşık aynı miktarda ısı verdiği için büyük buz küpü daha uzun sürede erir ve Aslı'nın eli daha uzun süre üşür.","P33")
+
+q("varsayim","bağlam","kolay",
+"Uludağ eteklerinde yaşayan Aslı, karın ilkbaharda haftalarca yavaş yavaş eridiğini ve derelerin yaza kadar su taşıdığını görüyor. \"Karın 1 gramını eritmek için gereken ısı şimdikinin yüzde biri kadar olsaydı ne olurdu?\" diye düşünüyor.\n\n**Aslı'nın düşündüğü durumda ilkbaharda hangisi beklenirdi?**",
+["Kar birkaç güneşli günde erir, dereler taşıp sel riski artardı.",
+ "Kar 0 °C'den daha yüksek bir sıcaklıkta erimeye başlardı.",
+ "Kar daha az ısı aldığı için yaza kadar erimeden kalırdı.",
+ "Kar eridiğinde oluşan suyun kütlesi yüzde birine inerdi."],
+[None,"Eritmek için gereken ısı ile erime sıcaklığı karıştırılmıştır; varsayım erime sıcaklığını değiştirmez.",
+ "İlişki ters kurulmuştur; az ısı yeten kar daha geç değil, daha çabuk erir.",
+ "Değişen kütle değil ısıdır; eriyen karın kütlesi kadar su oluşur."],
+"Güneş ve hava, kara her gün belli bir miktar ısı verir. 1 g karı eritmek için gereken ısı yüzde birine inseydi aynı ısı yüz kat fazla karı eritirdi. Dağdaki kar haftalar yerine birkaç günde suya dönüşür, bu su derelere birden karışıp taşkına yol açabilirdi.",kurgu="KG5")
 # 45
-CIZ["P34"]=tabw(["Parti","Katı","Kütle (g)"],[["A","Buz","200"],["B","Buz","100"],["C","Parafin","100"],["D","Parafin","200"]],gen=(3.8,2.1),gw=[.8,1.2,1])
+CIZ["P34"]=tabw(["Parti","Katı","Kütle (g)"],[["K","Buz","200"],["L","Buz","100"],["M","Parafin","100"],["N","Parafin","200"]],gen=(3.8,2.1),gw=[.8,1.2,1])
 q("karar_tercih","tablolu","zor",
-"Bir mum atölyesinde çalışan Cem, erime sıcaklıklarındaki dört partiyi tek bir ısıtıcıyla sırayla tamamen eritecek. Isıtıcı her dakika eşit ısı vermektedir. Eşit kütleli parafini eritmek için buzu eritmekten daha az ısı gerekir.\n\n**Cem ısıtıcıyı en uzun süre meşgul edecek partiyi en sona bırakmak istiyorsa hangisini seçmelidir?**",
-["A","B","C","D"],
-[None,"B de buzdur ama kütlesi A'nınkinin yarısıdır; daha az ısıyla erir.",
- "C hem en küçük kütleli hem de 1 g'ı daha az ısıyla eriyen parafindir; en kısa sürede erir.",
- "D'nin kütlesi A'nınkine eşittir ama parafin eşit kütlede buzdan daha az ısıyla erir."],
-"En uzun süre gerektiren parti, tamamen erimesi için en çok ısı gereken partidir. A'yı diğerleriyle karşılaştıralım: B'den kütlesi büyüktür, D'den 1 g'ını eritmek için gereken ısısı büyüktür, C'den ise hem kütlesi hem bu ısısı büyüktür. Her karşılaştırmada A daha çok ısı gerektirdiği için en sona A bırakılmalıdır.","P34",sira=True,dogru="A")
+"Bir mum ve buz atölyesinde çalışan Cem, erime sıcaklıklarındaki dört partiyi tek bir ısıtıcıyla sırayla tamamen eritecek. Isıtıcı her dakika eşit ısı vermektedir. Eşit kütleli parafini eritmek için buzu eritmekten daha az ısı gerekir.\n\n**Cem ısıtıcıyı en uzun süre meşgul edecek partiyi en sona bırakmak istiyorsa hangisini seçmelidir?**",
+["K","L","M","N"],
+[None,"L de buzdur ama kütlesi K'ninkinin yarısıdır; daha az ısıyla erir.",
+ "M hem küçük kütleli hem de 1 g'ı daha az ısıyla eriyen parafindir; en kısa sürede erir.",
+ "N'nin kütlesi K'ninkine eşittir ama parafin eşit kütlede buzdan daha az ısıyla erir."],
+"En uzun süre gerektiren parti, tamamen erimesi için en çok ısı gereken partidir. K'yi diğerleriyle karşılaştıralım: L'den kütlesi büyüktür, N'den 1 g'ını eritmek için gereken ısı fazladır, M'den ise hem kütlesi hem bu ısı büyüktür. Her karşılaştırmada K daha çok ısı gerektirdiği için en sona K bırakılmalıdır.","P34",sira=True,dogru="K",kurgu="KG8",islev="Öğrenci partilerin cins ve kütlesi bilgisini yalnız görselden alır.")
 # 46
 q("deney_tasarimi","öncüllü","kolay",
 "Dilan, \"Erime sıcaklığındaki bir katıyı tamamen eritmek için gereken ısı katının cinsine bağlıdır.\" hipotezini sınamak için bir deney planlıyor.\n\nI. Katıların kütlesi\nII. Katıların cinsi\nIII. Isıtıcıların gücü\n\n**Dilan'ın deneyinde yukarıdakilerden hangilerini sabit tutması gerekir?**",
@@ -679,15 +681,16 @@ def o(tip,z,k,p,g=None):
     if g: d["g"]=g
     O.append(d)
 # O1 — deney tasarlatan
-GEM["P38"]=("""Top-down view of a school laboratory bench with materials neatly laid out and clearly separated: a large glass bowl full of ice cubes with a little melt water; three identical empty glass beakers; three identical small electric hot plates; one glass laboratory thermometer; a digital stopwatch; a digital kitchen scale with a flat weighing pan. No people, no text, no numbers, no readable labels or scales.""",[])
+
+GEM["P74"]=("""One photorealistic panel, slightly from above, a white school lab bench: exactly THREE identical glass beakers containing only crushed ice at three clearly different amounts (left: one quarter full, centre: half full, right: three quarters full), standing in a row NEXT TO three identical small electric hot plates that are switched off; also a digital kitchen scale with a blank display, a digital stopwatch with a blank display, a glass stirring rod and one glass thermometer without readable marks. The ice is not melting yet; no water in the beakers. No people, no text, no numbers, no letters.""",[])
 o("deney_tasarimi","orta",
-"Fen kulübü danışmanı Kadir Bey, öğrencilerden \"Buzun kütlesi, tamamen erimesi için gereken ısıyı nasıl etkiler?\" sorusunu fotoğraftaki malzemelerle araştırmalarını istiyor.",
-[("Bu araştırma için sınanabilir bir hipotez yazınız.","Örnek: 0 °C'deki buzun kütlesi arttıkça özdeş ısıtıcılarla tamamen erimesi için geçen süre (gereken ısı) da artar.",2,
-  "Kütle ile erime süresi ya da ısı arasında ilişki kurup ölçülecek niceliği belirtmeyen, yalnız \"kütle erimeyi etkiler\" diyen cevap 1 puan."),
- ("Deneyin bağımsız, bağımlı ve kontrol değişkenlerini yazınız.","Bağımsız: buzun kütlesi (örneğin 100 g, 200 g, 300 g). Bağımlı: buzun tamamen erimesi için geçen süre. Kontrol: buzun ilk sıcaklığı (0 °C), ısıtıcıların gücü, beherlerin cinsi ve büyüklüğü, maddenin cinsi.",3,
+"Soğuk hava deposunda buz kalıplarının neden farklı sürelerde eridiğini merak eden Kadir, okul laboratuvarında fotoğraftaki malzemeleri hazırlıyor. Beherlerdeki buzların hepsi erime sıcaklığındadır.",
+[("Kadir'in bu malzemelerle araştırabileceği sınanabilir bir araştırma sorusu yazınız.","Örnek: Buzun kütlesi arttıkça tamamen erimesi için geçen süre (gereken ısı) nasıl değişir?",2,
+  "Kütleye değinip ölçülecek niceliği (süre ya da ısı) belirtmeyen soru 1 puan."),
+ ("Deneyin bağımsız, bağımlı ve kontrol değişkenlerini yazınız.","Bağımsız: buzun kütlesi. Bağımlı: buzun tamamen erimesi için geçen süre. Kontrol: maddenin cinsi, buzun ilk sıcaklığı (0 °C), buz parçalarının büyüklüğü, ısıtıcıların gücü, beherlerin cinsi.",3,
   "Bağımsız ve bağımlı değişkeni doğru yazıp tek kontrol değişkeni yazan cevap 2 puan; yalnız bağımsız değişkeni doğru yazan cevap 1 puan."),
- ("Buzların ilk sıcaklığının 0 °C olduğundan nasıl emin olunur ve bu neden önemlidir?","Buzlar bir süre erimeye bırakılıp beherde buz-su karışımı oluşunca termometreyle 0 °C ölçülür. Buz 0 °C'nin altında olursa önce ısınması için ısı harcanır; ölçülen süre yalnız erimeyi göstermez.",3,
-  "Ölçüm yöntemini doğru yazıp önemini açıklamayan ya da önemini açıklayıp yöntem önermeyen cevap 2 puan; yalnız \"termometreyle ölçülür\" diyen cevap 1 puan.")],"P38")
+ ("Kronometrenin hangi anda başlatılıp hangi anda durdurulacağını nedeniyle birlikte yazınız.","Kronometre, 0 °C'deki buzların altındaki ısıtıcılar aynı anda açılınca başlatılır; her beher için son buz parçası eridiği anda okunur. Böylece ölçülen süre yalnız erimeye aittir; suyun sonradan ısınması süreye katılmaz.",3,
+  "Başlatma ve durdurma anını doğru yazıp nedenini açıklamayan cevap 2 puan; yalnız bir anı doğru yazan cevap 1 puan.")],"P74")
 # O2
 CIZ["P39"]=cubukG(["Buz","Parafin","Naftalin","Kalay"],[25,40,57,100],"2 dakikada eriyen kütle (g)",birim=" g",gen=(5.2,3.0),renk="#ffe082")
 o("veri_yorumlama","orta",
@@ -704,7 +707,7 @@ o("neden_sonuc","kolay",
 "Hilal, dedesiyle parkta yürürken yol üstündeki su birikintisinin buzunun erimeye başladığını, göletin üstündeki kalın buz tabakasının ise hâlâ yerinde durduğunu görüyor.",
 [("Birikintideki buz ile göletteki buzun tamamen erimesi için gereken ısıları karşılaştırınız. Nedenini yazınız.","Göletteki buz için çok daha fazla ısı gerekir; iki buz da aynı maddedir ama göletteki buzun kütlesi çok büyüktür. Tamamen erimek için gereken ısı kütleyle artar.",3,
   "Karşılaştırmayı doğru yapıp aynı madde ya da kütle gerekçesinden yalnız birini yazan cevap 2 puan; yalnız \"gölet büyük\" diyen cevap 1 puan."),
- ("Göletteki buz erirken buz ile suyun sınırındaki sıcaklık kaç °C olur? Neden?","0 °C olur; buz erirken aldığı ısı hâl değişimi için kullanılır ve buz-su karışımının sıcaklığı buz bitene kadar 0 °C'de sabit kalır.",2,
+ ("Göletteki buz erirken buz ile suyun sınırındaki sıcaklığın kaç °C olduğunu nedeniyle birlikte yazınız.","0 °C olur; buz erirken aldığı ısı hâl değişimi için kullanılır ve buz-su karışımının sıcaklığı buz bitene kadar 0 °C'de sabit kalır.",2,
   "Sıcaklığı doğru yazıp nedenini açıklamayan cevap 1 puan."),
  ("Hilal, \"Göletin buzu birikintininkinden daha soğuk olduğu için geç eriyor.\" diyor. Bu düşünceyi değerlendiriniz.","Düşünce yanlıştır. İki buz da erirken 0 °C'dedir; göletteki buzun geç erimesinin nedeni sıcaklığı değil, kütlesinin büyük olması ve tamamen erimek için çok daha fazla ısıya ihtiyaç duymasıdır.",2,
   "\"Yanlış\" deyip gerekçeyi kütleyle açıklamayan cevap 1 puan.")],"P40")
@@ -712,7 +715,7 @@ o("neden_sonuc","kolay",
 CIZ["P41"]=tabw(["Malzeme","Erime sıcaklığı (°C)","1 g'ını eritmek için gereken ısı (J)","Fiyat"],[["Su (buz)","0","334","Çok ucuz"],["Jel A","−5","180","Ucuz"],["Jel B","3","280","Orta"],["Jel C","20","250","Orta"]],gen=(6.0,2.1),gw=[1.2,1.5,2.4,1])
 o("cozum_tasarimi","zor",
 "Bir köy kooperatifi, sağdığı sütü merkeze götürürken yol boyunca soğuk tutmak istiyor; süt 4 °C'nin altında, ama donmadan taşınmalıdır. Kooperatif başkanı Halil Bey, süt kaplarının çevresine yerleştirilecek dondurulmuş soğutucu paketler için tablodaki malzemeleri inceliyor.",
-[("Tablodaki malzemelerden hangisi bu iş için uygun değildir? İki malzeme seçip gerekçelendiriniz.","Jel C uygun değildir; 20 °C'de erir, sütü 4 °C'nin altında tutamaz. Jel A da uygun değildir; −5 °C'de eridiği için çevresini 0 °C'nin altına soğutup sütü dondurabilir.",2,
+[("Tablodaki malzemelerden bu iş için uygun olmayan ikisini belirleyiniz ve gerekçelendiriniz.","Jel C uygun değildir; 20 °C'de erir, sütü 4 °C'nin altında tutamaz. Jel A da uygun değildir; −5 °C'de eridiği için çevresini 0 °C'nin altına soğutup sütü dondurabilir.",2,
   "Uygun olmayan malzemelerden yalnız birini doğru gerekçeyle yazan cevap 1 puan."),
  ("Kalan iki malzemeden hangisini seçersiniz? Erime ısısı ve erime sıcaklığıyla gerekçelendiriniz.","Su (buz) seçilebilir: 0 °C'de erir, 1 g'ı için 334 J ile en çok ısıyı alır, en ucuzdur; ancak süt kabına doğrudan değerse sütü dondurabileceği için kaplarla arasına ince bir katman konmalıdır. Jel B de 3 °C'de erir ve 280 J ile çok ısı alır; sütü donma riski olmadan soğuk tutar. Gerekçeli her iki seçim de kabul edilir.",3,
   "Seçimi hem erime sıcaklığı hem 1 g için gereken ısıyla gerekçelendirmeyen, yalnız birine değinen cevap 2 puan; yalnız fiyatla gerekçelendiren cevap 1 puan."),
@@ -722,7 +725,7 @@ o("cozum_tasarimi","zor",
 CIZ["P42"]=tabw(["Deneme","Katı","Kütle (g)","Tamamen erime süresi (dk)"],[["1","Buz","100","8"],["2","Buz","200","16"],["3","Parafin","100","5"],["4","Parafin","300","15"]],gen=(5.4,2.1),gw=[.8,1.1,1,2.1])
 o("hipotez_sinama","orta",
 "Yusuf, erime sıcaklıklarındaki katıları özdeş ısıtıcılarla tamamen eritip sonuçları tabloya yazıyor. Arkadaşı Derya, \"Bir katıyı eritmek için gereken ısı yalnız kütlesine bağlıdır; hangi madde olduğunun önemi yoktur.\" diyor.",
-[("Derya'nın görüşünü sınamak için tablodaki hangi iki deneme karşılaştırılmalıdır? Neden?","1 ve 3. denemeler; ikisinde de kütle 100 g'dır, yalnız katının cinsi farklıdır.",2,
+[("Derya'nın görüşünü sınamak için karşılaştırılması gereken iki denemeyi nedeniyle birlikte yazınız.","1 ve 3. denemeler; ikisinde de kütle 100 g'dır, yalnız katının cinsi farklıdır.",2,
   "Doğru çifti seçip gerekçede kütlenin eşit olduğunu belirtmeyen cevap 1 puan."),
  ("Seçtiğiniz denemelerin sonuçları Derya'nın görüşünü destekliyor mu? Açıklayınız.","Desteklemiyor. Kütleler eşit olduğu hâlde buz 8, parafin 5 dakikada erimiştir; eşit kütleli farklı maddeleri eritmek için farklı ısı gerekir.",3,
   "\"Desteklemez\" deyip verileri kullanmadan açıklayan cevap 2 puan; yalnız \"desteklemez\" diyen cevap 1 puan."),
@@ -736,7 +739,7 @@ o("karsilastirma","orta",
   "Karşılaştırmayı doğru yapıp kütleyle açıklamayan cevap 1 puan."),
  ("K ve M beherlerinden hangisindeki katı önce tamamen erir? Açıklayınız.","M'deki naftalin önce erir. Kütleler eşittir (100 g); naftalinin 1 g'ını eritmek için buzunkinden daha az ısı gerektiği için özdeş ısıtıcıyla daha kısa sürede erir.",3,
   "Doğru beheri seçip gerekçede kütlelerin eşit olduğunu belirtmeyen cevap 2 puan; maddenin cinsine değinip yanlış beheri seçen cevap 1 puan."),
- ("Erime sırasında K ve M beherlerindeki termometrelerin göstereceği değerler hakkında ne söylenebilir?","Her beherin termometresi, içindeki katı tamamen eriyene kadar o katının erime sıcaklığında sabit kalır: K'de 0 °C, M'de naftalinin erime sıcaklığı (yaklaşık 80 °C).",2,
+ ("Erime sırasında K ve M beherlerindeki termometrelerin göstereceği değerleri karşılaştırınız.","Her beherin termometresi, içindeki katı tamamen eriyene kadar o katının erime sıcaklığında sabit kalır: K'de 0 °C, M'de naftalinin erime sıcaklığı (yaklaşık 80 °C).",2,
   "Sıcaklıkların sabit kalacağını yazıp değerlerin farklı olduğunu belirtmeyen cevap 1 puan.")],"P43")
 # O7 — deney tasarlatan
 CIZ["P44"]=kartlar([("A","Su ve etil alkol (aynı kaplarda)"),("B","İki özdeş elektrikli ısıtıcı plaka (açık alev yok)"),("C","İki beher, terazi, termometre"),("D","Kronometre, koruyucu gözlük, havalandırmalı ortam")],sut=2,gen=(6.0,2.3),w=28,baslik="Kullanılabilecek malzemeler",renk="#fff3e0")
@@ -746,7 +749,7 @@ o("deney_tasarimi","zor",
   "Hipotezi yazıp ölçülecek niceliği belirtmeyen ya da niceliği yazıp sınanabilir hipotez kurmayan cevap 1 puan."),
  ("Deneyin adımlarını yazınız; sıvıların kütlesi ve başlangıç sıcaklıkları için ne yapılacağını belirtiniz.","Terazi ile iki behere eşit kütlede (örneğin 50 g) su ve etil alkol konur. Sıvılar özdeş plakalarda kaynama sıcaklıklarına getirilir; termometre kaynama başladığını gösterince kronometre başlatılır. Her sıvının tamamen buharlaştığı an kaydedilir ya da belirli bir süre sonra kalan sıvılar tartılıp buharlaşan kütleler karşılaştırılır.",3,
   "Eşit kütle ve kaynama sıcaklığından başlatma koşullarından birini atlayan cevap 2 puan; yalnız \"ikisini ısıtıp bakarız\" diyen cevap 1 puan."),
- ("Kartlarda açık alev yerine elektrikli ısıtıcı ve havalandırmalı ortam seçilmesinin nedeni nedir?","Etil alkol buharı kolay tutuşur; açık alev yangına yol açabilir. Havalandırma, ortamda biriken alkol buharının solunmasını ve tutuşmasını önler.",2,
+ ("Kartlarda açık alev yerine elektrikli ısıtıcı ve havalandırmalı ortam seçilmesinin nedenini açıklayınız.","Etil alkol buharı kolay tutuşur; açık alev yangına yol açabilir. Havalandırma, ortamda biriken alkol buharının solunmasını ve tutuşmasını önler.",2,
   "Yalnız tutuşma tehlikesine ya da yalnız buharın solunmasına değinen cevap 1 puan.")],"P44")
 # O8
 CIZ["P45"]=duzenek([dict(et="1",m=100,madde="buz",sv=.001,kati=3,isitici="500 W",alt="100 g buz\nilk sıcaklık −10 °C"),dict(et="2",m=150,madde="naftalin",sv=.25,kati=5,kati_cins="naftalin",isitici="1000 W",alt="150 g naftalin\nilk sıcaklık 80 °C")],gen=(4.6,3.0))
@@ -754,14 +757,14 @@ o("hata_bulma","orta",
 "Reyhan, \"Erimek için gereken ısı maddenin cinsine bağlı mıdır?\" sorusunu araştırmak için iki düzenek kuruyor. Naftalin daha önce eriyince \"Naftalini eritmek için daha az ısı gerekir.\" sonucuna varıyor.",
 [("Reyhan'ın düzeneklerindeki üç hatayı yazınız.","1) Katıların kütleleri farklıdır (100 g ve 150 g). 2) Isıtıcıların güçleri farklıdır (500 W ve 1000 W). 3) Buz erime sıcaklığında değildir (−10 °C); önce 0 °C'ye ısınması gerekir, naftalin ise erime sıcaklığındadır.",3,
   "İki hatayı doğru yazan cevap 2 puan, bir hatayı doğru yazan cevap 1 puan."),
- ("Buzun −10 °C'den başlatılması ölçülen süreyi nasıl etkiler?","Buz önce −10 °C'den 0 °C'ye ısınır; bu sürede alınan ısı erime için değil ısınma için harcanır. Ölçülen süre erime süresinden uzun olur ve karşılaştırma yanlış olur.",2,
+ ("Buzun −10 °C'den başlatılmasının ölçülen süreyi nasıl etkilediğini açıklayınız.","Buz önce −10 °C'den 0 °C'ye ısınır; bu sürede alınan ısı erime için değil ısınma için harcanır. Ölçülen süre erime süresinden uzun olur ve karşılaştırma yanlış olur.",2,
   "Sürenin uzayacağını yazıp nedenini (önce ısınma) açıklamayan cevap 1 puan."),
- ("Reyhan'ın vardığı sonuç bilimsel olarak doğru olsa bile bu deneyle neden kanıtlanmış sayılmaz?","Birden fazla değişken aynı anda değiştiği için naftalinin önce erimesinin nedeni bilinemez; sonuç, gücü iki kat olan ısıtıcıdan ya da buzun önce ısınmasından kaynaklanmış olabilir.",2,
+ ("Reyhan'ın vardığı sonucun, bilimsel olarak doğru olsa bile bu deneyle neden kanıtlanmış sayılmadığını açıklayınız.","Birden fazla değişken aynı anda değiştiği için naftalinin önce erimesinin nedeni bilinemez; sonuç, gücü iki kat olan ısıtıcıdan ya da buzun önce ısınmasından kaynaklanmış olabilir.",2,
   "Birden fazla değişkenin değiştiğini belirtip örnek vermeyen cevap 1 puan.")],"P45")
 # O9
 o("model_benzetme","orta",
 "Fen öğretmeni Selim Bey hâl değişimini şu modelle anlatıyor: \"Bir sınıf dolusu öğrenci, okul bahçesinden spor salonuna geçecek. Her öğrenci kapıda bir bilet vermeden geçemez. Bilet görevlisi ise dakikada belli sayıda bilet dağıtabiliyor.\" Modelde öğrencilerin salona geçmesi maddenin eriyip sıvı hâle geçmesini temsil ediyor.",
-[("Modeldeki bilet görevlisinin dakikada dağıttığı bilet sayısı ve öğrenci sayısı neyi temsil eder?","Dakikada dağıtılan bilet sayısı ısıtıcının birim zamanda verdiği ısıyı (gücünü), öğrenci sayısı ise maddenin kütlesini temsil eder.",2,
+[("Modeldeki bilet görevlisinin dakikada dağıttığı bilet sayısının ve öğrenci sayısının neyi temsil ettiğini yazınız.","Dakikada dağıtılan bilet sayısı ısıtıcının birim zamanda verdiği ısıyı (gücünü), öğrenci sayısı ise maddenin kütlesini temsil eder.",2,
   "İki eşleştirmeden yalnız birini doğru yapan cevap 1 puan."),
  ("Bu okulda bazı salonlara girmek için öğrenci başına iki bilet gerekiyor. Bu kural hâl değişiminde neye karşılık gelir? Açıklayınız.","Maddenin cinsine karşılık gelir. Bazı maddelerin 1 g'ını eritmek için daha çok ısı gerekir; öğrenci başına daha çok bilet gereken salona geçiş, eşit sayıda öğrenci için daha uzun sürer.",3,
   "Cinsi doğru belirleyip benzerliği açıklamayan cevap 2 puan; \"erime sıcaklığı\" yazıp benzerliği yine de açıklamaya çalışan cevap 1 puan."),
@@ -771,17 +774,17 @@ o("model_benzetme","orta",
 GEM["P46"]=("""One panel, a family kitchen in the evening, side view. On a gas stove, a large steel pot of water is boiling with lots of steam, the flame at medium size. The pot is drawn slightly cut-away and shows that the water level has dropped to about one third of the pot's height, with a faint ring mark on the inner wall showing where the water level was originally near the top. A teenage boy in school clothes looks at the pot in surprise, holding a mobile phone in his hand as if he had forgotten the pot. A wall clock in the background. No text, no numbers.""",[])
 o("varsayim","kolay",
 "Barış, makarna için ocağa koyduğu suyu unutup telefonla oynuyor. Döndüğünde tenceredeki suyun resimdeki gibi azaldığını görüyor. Su bu süre boyunca kaynamıştır.",
-[("Tenceredeki su kaynarken sıcaklığı nasıl değişmiştir? Kaybolan su nereye gitmiştir?","Sıcaklığı değişmemiş, kaynama sıcaklığında sabit kalmıştır. Su ocaktan aldığı ısıyla buharlaşıp su buharı olarak havaya karışmıştır.",2,
+[("Tenceredeki suyun kaynarken sıcaklığının nasıl değiştiğini ve kaybolan suyun nereye gittiğini açıklayınız.","Sıcaklığı değişmemiş, kaynama sıcaklığında sabit kalmıştır. Su ocaktan aldığı ısıyla buharlaşıp su buharı olarak havaya karışmıştır.",2,
   "İki sorudan yalnız birini doğru cevaplayan cevap 1 puan."),
  ("Tencerede başlangıçta iki katı su olsaydı ve Barış aynı süre sonra dönseydi tenceredeki suyun durumu nasıl olurdu? Açıklayınız.","Aynı ocakta aynı sürede aynı miktarda ısı alınır ve yaklaşık aynı miktarda su buharlaşır; bu yüzden tencerede daha çok su kalırdı. Çok suyun tamamen buharlaşması için daha çok ısı, yani daha uzun süre gerekir.",3,
   "Daha çok su kalacağını yazıp ısı ile ilişkilendirmeyen cevap 2 puan; yalnız \"daha geç biter\" diyen cevap 1 puan."),
- ("Ocağın alevi büyütülseydi suyun sıcaklığı ve buharlaşan su miktarı nasıl değişirdi?","Sıcaklık değişmez, kaynama sıcaklığında kalırdı; alınan ısı arttığı için aynı sürede daha çok su buharlaşırdı.",2,
+ ("Ocağın alevi büyütülseydi suyun sıcaklığının ve buharlaşan su miktarının nasıl değişeceğini açıklayınız.","Sıcaklık değişmez, kaynama sıcaklığında kalırdı; alınan ısı arttığı için aynı sürede daha çok su buharlaşırdı.",2,
   "İki değişimden yalnız birini doğru yazan cevap 1 puan.")],"P46")
 # O11
 CIZ["P47"]=cizgiG([0,10,20,30,40,50,60,70,80],[[200,150,100,50,0,0,0,0,0],[400,350,300,250,200,150,100,50,0]],["200 g buz","400 g buz"],"Isıtma süresi (dk)","Kalan buz kütlesi (g)",ylim=(0,440),gen=(5.2,3.0))
 o("veri_yorumlama","zor",
 "Belediyede çalışan Sevgi Hanım, buz pistinin bakımı için yaptığı bir denemede 0 °C'deki 200 g ve 400 g buzu özdeş ısıtıcılarla eritiyor ve kalan buz kütlesini her 10 dakikada bir ölçüyor.",
-[("Her iki kapta da 10 dakikada kaç gram buz erimektedir? Bu sonuç neden iki kapta aynıdır?","Her iki kapta da 10 dakikada 50 g buz erimektedir. Isıtıcılar özdeş olduğu için kaplar eşit sürede eşit ısı alır ve aynı madde olduğu için bu ısı eşit kütlede buzu eritir.",3,
+[("Her iki kapta 10 dakikada kaç gram buz eridiğini bulunuz ve sonucun iki kapta neden aynı olduğunu açıklayınız.","Her iki kapta da 10 dakikada 50 g buz erimektedir. Isıtıcılar özdeş olduğu için kaplar eşit sürede eşit ısı alır ve aynı madde olduğu için bu ısı eşit kütlede buzu eritir.",3,
   "Değeri doğru okuyup nedenini açıklamayan cevap 1 puan; nedeni özdeş ısıtıcıyla açıklayıp aynı maddeye değinmeyen cevap 2 puan."),
  ("İki kaptaki buzların tamamen erime sürelerini grafikten okuyup karşılaştırınız. Bu sonuç ne gösterir?","200 g buz 40 dakikada, 400 g buz 80 dakikada tamamen erimiştir. Kütle iki katına çıkınca tamamen erimek için gereken ısı da iki katına çıkmıştır.",2,
   "Süreleri doğru okuyup kütleyle ilişkilendirmeyen cevap 1 puan."),
@@ -800,7 +803,7 @@ o("karar_tercih","zor",
 "Bir girişimci olan Hakan Bey, öğrencilerin öğle yemeğini saatlerce ılık tutacak bir sefer tası tasarlıyor. Tasın çeperindeki bölmeye konan malzeme sabah eritilecek, gün boyunca donarken yemeğe ısı verecek. Yemeğin 50-60 °C arasında tutulması isteniyor.",
 [("Tablodaki malzemelerden hangilerinin erime sıcaklığı bu iş için uygundur? Gerekçesiyle yazınız.","Parafin ve sodyum asetat; ikisi de 58 °C'de donar, donarken sıcaklıkları sabit kaldığı için yemeği 50-60 °C arasında tutabilirler. Mum yağı ve çikolata yağı daha düşük sıcaklıkta donar, yemeği istenen sıcaklıkta tutamaz.",3,
   "İki uygun malzemeyi seçip gerekçede donma sırasında sıcaklığın sabit kalmasına değinmeyen cevap 2 puan; yalnız bir uygun malzemeyi doğru gerekçeyle seçen cevap 1 puan."),
- ("Uygun iki malzemeden eşit kütlede kullanılacaksa hangisini seçersiniz? Neden?","Sodyum asetat; 1 g'ı donarken 265 J ısı verir, parafinden (200 J) daha çok ısı verdiği için yemeği daha uzun süre ılık tutar.",2,
+ ("Uygun iki malzemeden eşit kütlede kullanılacak olanı nedeniyle birlikte belirleyiniz.","Sodyum asetat; 1 g'ı donarken 265 J ısı verir, parafinden (200 J) daha çok ısı verdiği için yemeği daha uzun süre ılık tutar.",2,
   "Doğru malzemeyi seçip tablodaki değerle gerekçelendirmeyen cevap 1 puan."),
  ("Tas daha uzun süre ılık kalsın diye tasarımda başka ne değiştirilebilir? Kütle ile açıklayınız.","Bölmeye konan malzemenin kütlesi artırılabilir; kütle büyüdükçe malzemenin tamamen donarken verdiği ısı da artar ve yemek daha uzun süre ılık kalır.",2,
   "Kütleyi artırmayı önerip verilen ısıyla ilişkilendirmeyen cevap 1 puan.")],"P48")
@@ -810,10 +813,10 @@ o("neden_sonuc","zor",
 "Mersin'de narenciye üreticisi Ahmet Bey, don beklenen gecelerde ağaçları ince ince sulayan fıskiyeleri çalıştırıyor. Sabah meyvelerin üstünde ince bir buz tabakası oluşmuş ama meyvelerin içi donmamış oluyor.",
 [("Meyvelerin üstündeki su donarken ısı alır mı, verir mi? Bu durumun meyveleri nasıl koruduğunu açıklayınız.","Su donarken ısı verir. Donan su bu ısıyı meyveye ve yaprağa verir; buz tabakası oluştuğu sürece meyvenin yüzeyi 0 °C'de kalır, meyvenin içi daha düşük sıcaklıklara inip donmaz.",3,
   "Donmanın ısı verdiğini yazıp meyvenin korunmasıyla ilişkilendirmeyen cevap 1 puan; ilişkiyi kurup 0 °C'de sabit kalmaya değinmeyen cevap 2 puan."),
- ("Ahmet Bey'e göre gece boyunca fıskiyelerin sürekli çalışması gerekiyor. Neden yalnız bir kez sulamak yetmez?","Bir kez verilen suyun kütlesi azdır; donarken verebileceği ısı da azdır ve kısa sürede tamamen donar. Fıskiyeler sürekli su verdikçe yeni su donar ve ısı vermeye devam eder.",2,
+ ("Ahmet Bey fıskiyelerin gece boyunca sürekli çalışması gerektiğini söylüyor. Yalnız bir kez sulamanın neden yetmediğini açıklayınız.","Bir kez verilen suyun kütlesi azdır; donarken verebileceği ısı da azdır ve kısa sürede tamamen donar. Fıskiyeler sürekli su verdikçe yeni su donar ve ısı vermeye devam eder.",2,
   "Kütle ile verilen ısı arasında ilişki kurmayan, yalnız \"su biter\" diyen cevap 1 puan."),
- ("Bu yöntemin don dışında hangi olumsuz sonucu olabilir? Bir örnek yazınız.","Örnek: Biriken buzun ağırlığı dalları kırabilir; çok fazla su kullanımı toprağı çamurlaştırıp kökleri zarar görebilir ya da su israfına yol açabilir. (Gerekçeli her uygun örnek kabul edilir.)",2,
-  "Örnek verip nedenini açıklamayan cevap 1 puan.")],"P49")
+ ("Fıskiyelerden püskürtülen su 0 °C'de ve iki katı kütlede olsaydı, tamamı donarken meyvelere verilecek ısının nasıl değişeceğini açıklayınız.","Verilen ısı iki katına çıkardı. Madde aynıdır (su) ve donma sıcaklığındadır; donarken verilen ısı donan suyun kütlesiyle artar.",2,
+  "Isının artacağını yazıp bunu donan suyun kütlesine bağlamayan cevap 1 puan.")],"P49")
 # O15
 CIZ["P50"]=cizgiG([0,2,4,6,8,10],[[0,0,0,0,8,16]],["Buz-su karışımı"],"Isıtma süresi (dk)","Sıcaklık (°C)",ylim=(-2,20),gen=(5.0,2.9))
 o("deney_yorumlama","kolay",
@@ -822,7 +825,7 @@ o("deney_yorumlama","kolay",
   "Dakikayı doğru yazıp gerekçe yazmayan cevap 1 puan."),
  ("İlk 6 dakikada karışım ısı almış mıdır? Sıcaklığın değişmemesini açıklayınız.","Almıştır; ısıtıcı sürekli çalışmaktadır. Alınan ısı buzun erimesi için kullanıldığından sıcaklık 0 °C'de sabit kalmıştır.",3,
   "\"Almıştır\" deyip sabit sıcaklığı açıklamayan cevap 1 puan; açıklamayı yapıp ısının buzu eritmek için kullanıldığını belirtmeyen cevap 2 puan."),
- ("Karışımdaki buz miktarı iki katına çıkarılsaydı grafiğin 0 °C'deki yatay bölümü nasıl değişirdi?","Yatay bölüm uzardı (yaklaşık 12. dakikaya kadar sürerdi); buzun kütlesi arttığı için tamamen erimesi için daha çok ısı, aynı ısıtıcıyla daha uzun süre gerekir.",2,
+ ("Karışımdaki buz miktarı iki katına çıkarılsaydı grafiğin 0 °C'deki yatay bölümünün nasıl değişeceğini açıklayınız.","Yatay bölüm uzardı (yaklaşık 12. dakikaya kadar sürerdi); buzun kütlesi arttığı için tamamen erimesi için daha çok ısı, aynı ısıtıcıyla daha uzun süre gerekir.",2,
   "Uzayacağını yazıp kütle ile gereken ısıyı ilişkilendirmeyen cevap 1 puan.")],"P50")
 
 # ---- çözümlerdeki seçenek harflerini kurucunun dağıttığı son harflere çevir (kur2.py harfler() ile aynı tohum)

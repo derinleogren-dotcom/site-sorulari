@@ -333,15 +333,15 @@ q("karar","görselli","kolay",
 "Güvenilir bir kaynak, bilgiyi kimin verdiği belli olan, konuyu doğrudan bilen ve denetlenebilen kaynaktır. Rafineriyi işleten şirketin resmî sitesindeki tarihçe (L) bu özellikleri taşır. Adı bilinmeyen paylaşım (K), forum tahminleri (M) ve kulaktan dolma bilgi (N) denetlenemez. Nehir bu kaynaktan Batman Rafinerisi'nin 1955'te üretime başladığını öğrenebilir.","P07",sira=True,dogru="L")
 # 11
 q("deney_tasarimi","uzun şıklı","orta",
-"Berk, Osmanlı'daki boyahanelerde kullanılan kök boya ile günümüz fabrikalarında üretilen sentetik boyayı karşılaştırmak istiyor. Araştırma sorusu şudur: \"Kumaşa uygulanan boyanın türü, yıkandıkça rengin solmasını etkiler mi?\"\n\n**Berk'in planlarından hangisi bu soruyu sınamaya en uygundur?**",
-["Aynı tür ve büyüklükteki iki pamuklu kumaşın birini kök boyayla, ötekini sentetik boyayla boyamak; ikisini aynı sıcaklıktaki suda aynı sayıda yıkayıp renklerini karşılaştırmak",
- "Pamuklu bir kumaşı kök boyayla, yünlü bir kumaşı sentetik boyayla boyamak; ikisini aynı sıcaklıktaki suda aynı sayıda yıkayıp renklerini karşılaştırmak",
- "İki pamuklu kumaşı aynı sentetik boyayla boyamak; birini sıcak, ötekini soğuk suda aynı sayıda yıkayıp renklerini karşılaştırmak",
- "Kök boyalı pamuklu kumaşı 10 kez, sentetik boyalı pamuklu kumaşı 3 kez yıkayıp renklerini karşılaştırmak"],
-[None,"Kumaşın türü de değiştiği için renk farkının boyadan mı kumaştan mı kaynaklandığı anlaşılamaz.",
- "Bu planda boya türü değişmemiştir; suyun sıcaklığının etkisi sınanır, araştırma sorusu cevaplanmaz.",
- "Yıkama sayısı da değiştiği için solma farkı boya türüne bağlanamaz."],
-"Araştırma sorusunda bağımsız değişken boyanın türü, bağımlı değişken rengin solma miktarıdır. Geçerli bir sınama için yalnız boya türü değiştirilmeli; kumaş türü, kumaş büyüklüğü, su sıcaklığı ve yıkama sayısı iki kumaşta da aynı tutulmalıdır. Bu koşulları yalnız A planı sağlar.")
+"Yerli bir ambalaj şirketi, nişastadan yapılmış yeni bir torba geliştiriyor. Şirkette staj yapan Berk, \"Torbanın yapıldığı madde, toprakta parçalanma hızını etkiler mi?\" sorusunu petrol türevi plastik torbayla karşılaştırarak araştıracak.\n\n**Berk'in planlarından hangisi bu soruyu sınamaya en uygundur?**",
+["Eşit büyüklük ve kalınlıkta birer nişasta ve plastik torba parçasını aynı nemli toprağa gömüp altı ay boyunca ayda bir tartmak",
+ "Nişasta torbayı nemli bahçe toprağına, plastik torbayı kuru kuma gömüp altı ay sonra ikisinin de kütlesini tartmak",
+ "Eşit büyüklükte iki nişasta torba parçasının birini ıslak, ötekini kuru toprağa gömüp altı ay boyunca ayda bir tartmak",
+ "Nişasta torbayı altı ay, plastik torbayı bir ay aynı nemli toprakta bekletip ikisinin de son kütlesini tartmak"],
+[None,"Torbayla birlikte toprağın türü ve nemi de değişmiştir; fark maddeye bağlanamaz.",
+ "Torbanın maddesi hiç değişmemiştir; bu plan toprağın neminin etkisini sınar.",
+ "Bekleme süreleri farklıdır; nişasta torba yalnız uzun beklediği için daha çok parçalanmış olabilir."],
+"Soruda değiştirilen, torbanın yapıldığı madde; ölçülen, torbanın zamanla kaybettiği kütledir. Adil bir karşılaştırma için parçaların büyüklüğü ve kalınlığı, toprağın türü ve nemi ile bekleme süresi aynı kalmalıdır. Ayda bir tartmak parçalanma hızını da gösterir. Böyle Ar-Ge çalışmaları, petrol türevi ham maddelere olan ihtiyacı azaltabilir.",kurgu="KG11")
 # 12
 CIZ["P08"]=pasta(["Plastik ham maddeleri","Organik kimyasallar","İlaç ve etken maddeler","Boya ve diğerleri"],[35,25,20,20])
 q("veri_grafik","grafikli","kolay",
@@ -420,7 +420,7 @@ q("hipotez_sinama","tablolu","zor",
 GEM["P14"]=("""One panel: a bright, modern paint research and development laboratory. Two researchers in white lab coats and safety glasses work at a long bench. The first researcher brushes paint samples of different colours onto rows of small identical metal test panels. The second researcher places finished painted panels into a large transparent test cabinet in which very bright lamps shine strongly on the panels, imitating strong sunlight. On the shelves behind them stand many small sample cans of paint in many colours and a few glass beakers. Clean, professional atmosphere. No text, no labels, no numbers, no logos.""",[])
 q("neden_sonuc","görselli","kolay",
 "Selin'in annesi, yerli bir boya şirketinin Ar-Ge laboratuvarında çalışıyor. Annesinin ekibi, yeni geliştirdikleri boyaları güneş ışığını taklit eden güçlü lambalar altında aylarca bekletip renklerin solup solmadığını izliyor.\n\n**Fotoğraftaki gibi Ar-Ge çalışmalarının şirkete ve ülkeye en önemli katkısı hangisidir?**",
-["Daha dayanıklı yeni boyalar geliştirerek ithal boyalara olan ihtiyacı azaltmak ve ihracat olanağını artırmak",
+["Nitelikli yerli boya geliştirerek ithalatı azaltıp ihracatı artırmak",
  "Boyanın ham maddesi olan ham petrolü laboratuvarda üretmek",
  "Boyaları fabrikada üretmek yerine yalnız laboratuvarda üretip satmak",
  "Boyaların satış fiyatını belirleyip mağazalara duyurmak"],
@@ -453,18 +453,15 @@ q("karsilastirma","görselli","orta",
  "1'de şişeler ağızla üflenerek tek tek biçimlendirilmiştir ve boyutları birbirinden biraz farklıdır."],
 "1 numaralı fotoğrafta her işçi şişeyi borusuyla tek tek üflemekte, masadaki şişelerin biçimleri birbirinden biraz farklı görünmektedir. 2'de ise otomatik üretim hattından birbirinin aynısı yüzlerce şişe çıkmaktadır. İki fotoğrafta da cam yüksek sıcaklıkta işlenmektedir. Bu değişim, kimya endüstrisinde el emeğinden makineleşmeye geçişi ve üretim miktarının artışını gösterir.","P16")
 # 21
-CIZ["P17"]=zaman([("1933","Sümerbank kuruldu."),("1935","Etibank ve MTA kuruldu."),("1955","Batman Rafinerisi üretime başladı."),
- ("1965","Petkim kuruldu."),("1983","Tüpraş kuruldu.")],gen=(6.6,3.0))
-q("surec_siralama","görselli","kolay",
-"İpek, kimya endüstrisinin gelişiminde önemli olan bazı kuruluşları zaman şeridine yerleştiriyor.\n\n**İpek'in hazırladığı zaman şeridine göre hangi ifade doğrudur?**",
-["Ülkemizin ilk rafinerisi, Petkim kurulmadan önce üretime başlamıştır.",
- "Tüpraş, Sümerbank'tan önce kurulmuştur.",
- "Maden yataklarını araştıran MTA, Petkim'den sonra kurulmuştur.",
- "Batman Rafinerisi, Etibank'tan önce üretime başlamıştır."],
-[None,"Tüpraş 1983'te, Sümerbank 1933'te kurulmuştur; sıra terstir.",
- "MTA 1935'te, Petkim 1965'te kurulmuştur; MTA daha öncedir.",
- "Etibank 1935'te kurulmuş, Batman Rafinerisi 1955'te üretime başlamıştır."],
-"Zaman şeridinde Batman Rafinerisi 1955'te, Petkim 1965'te yer almaktadır; ilk rafineri Petkim'den önce çalışmaya başlamıştır. Bu sıra mantıklıdır: plastik gibi petrokimya ürünlerinin ham maddeleri rafinerilerde işlenen petrolden elde edilir. Diğer seçeneklerdeki sıralamalar şeritteki yıllarla çelişmektedir.","P17")
+
+CIZ["P70"]=tablo(["Üretim aşaması","Olması gereken","O gün ölçülen"],[["1. Kum, soda ve kireç taşını tartma","1000 kg","1000 kg"],["2. Fırında eritme","1500 °C","1250 °C"],["3. Kalıpta şişirme","1000 °C","850 °C"],["4. Yavaş soğutma","60 dk","60 dk"]],gen=(6.0,2.3))
+q("surec_siralama","tablolu","kolay",
+"Bir cam şişe fabrikasında o gün çıkan şişelerin içinde erimemiş kum taneleri görülüyor. Vardiya sorumlusu İpek, üretimin dört aşamasında ölçülen değerleri olması gerekenlerle karşılaştırıyor. Her aşamadan çıkan malzeme bir sonrakine geçmektedir.\n\n**İpek sorunu gidermek için önce hangi aşamaya müdahale etmelidir?**",
+["1. aşama","2. aşama","3. aşama","4. aşama"],
+["Ham maddeler doğru miktarda tartılmıştır; kum tanelerinin kalması fazla kumdan değil, erimemesinden kaynaklanır.",None,
+ "Kalıptaki düşük sıcaklık, fırından zaten soğuk çıkan camın sonucudur; kum fırında erimiş olmalıydı.",
+ "Soğutma süresi olması gerektiği gibidir; soğutma ayrıca kumun erimesinden sonra gelir."],
+"Olması gerekenden ilk sapma fırındadır: 1500 °C yerine 1250 °C ölçülmüştür. Kum bu sıcaklıkta tamamen erimediği için şişelerde kum taneleri kalmıştır. Kalıptaki düşük sıcaklık da fırından gelen camın yeterince sıcak olmamasından doğar. İlk hata düzeltilirse sonraki aşama da düzelir.","P70",sira=True,dogru="2. aşama",kurgu="KG4",islev="Öğrenci ölçülen değerler bilgisini yalnız görselden alır.")
 # 22
 CIZ["P18"]=zaman([("1926","Alpullu'da şeker fabrikası açıldı."),("1936","K"),("1955","L"),("1965","Petkim kuruldu."),("1983","M")],gen=(6.6,3.0))
 q("surec_siralama","görselli","zor",
@@ -478,19 +475,28 @@ q("surec_siralama","görselli","zor",
  "Tüpraş kurulduğunda ülkede rafineriler vardı; ilk rafineriden önce kurulamaz."],
 "Petrol 1940'ta bulunduğuna göre 1936'daki K kutusunda bir rafineri olamaz; K, İzmit'teki kâğıt fabrikasıdır. Tüpraş kurulduğunda Petkim çalıştığına göre Tüpraş 1965'ten sonradır; bu da 1983'teki M kutusudur. Geriye kalan ilk rafineri L'ye (1955) yerleşir. Soru, ipuçlarını zaman şeridindeki yıllarla birlikte kullanmayı gerektirir.","P18")
 # 23
-CIZ["P19"]=kartlar(["TÜBİTAK: Araştırma projelerini destekleyen devlet kurumu",
- "MTA: Maden yataklarını araştıran devlet kurumu",
- "Bir boya şirketi: Boya üretip yurt içinde ve dışında satan şirket",
- "Türk Kimya Derneği: Gönüllü üyeleriyle kimyayı tanıtan, bilimsel toplantılar düzenleyen dernek",
- "Bir çevre vakfı: Gönüllülerle çevre bilinci kampanyaları yürüten vakıf",
- "TSE: Ürünlerin uyması gereken standartları belirleyen devlet kurumu"],sutun=2,w=30,gen=(6.4,3.3),fc="#e3f2fd",ec="#1565c0")
-q("olumsuz_kok","görselli","orta",
-"Ceren, kimya endüstrisine katkı sağlayan kuruluşları resmî kurum, özel kuruluş ve sivil toplum kuruluşu olarak sınıflandırmak için bilgi kartları hazırlıyor.\n\n**Bilgi kartlarındaki kuruluşlarla ilgili hangi sınıflandırma <u>yanlıştır</u>?**",
-["Türk Kimya Derneği – resmî kurum","MTA – resmî kurum","Boya şirketi – özel kuruluş","Çevre vakfı – sivil toplum kuruluşu"],
-[None,"MTA bir devlet kurumudur; resmî kurum olarak sınıflandırılması doğrudur.",
- "Ürün üretip satan şirket özel kuruluştur; sınıflandırma doğrudur.",
- "Gönüllülerle kampanya yürüten vakıf sivil toplum kuruluşudur; sınıflandırma doğrudur."],
-"Devlet tarafından kurulan ve yürütülen TÜBİTAK, MTA ve TSE resmî kurumlardır. Kâr amacıyla üretim yapan boya şirketi özel kuruluştur. Gönüllü üyelerle çalışan dernek ve vakıflar ise sivil toplum kuruluşudur. Türk Kimya Derneği bir dernek olduğu için resmî kurum değil, sivil toplum kuruluşudur.","P19")
+
+def _p71(ax):
+    R=["#90caf9","#ffcc80","#a5d6a7"]; V=[("K",92,5,3),("L",4,95,1),("M",6,10,84)]
+    for e,*v in V:
+        x=0
+        for a,r in zip(v,R):
+            ax.barh(e,a,left=x,color=r,ec="#333",height=.55)
+            if a>=10: ax.text(x+a/2,e,f"%{a}",ha="center",va="center",fontsize=9.5)
+            x+=a
+    ax.invert_yaxis(); ax.set_xlim(0,100); ax.set_xlabel("Yıllık gelirin payı (%)",fontsize=9.5); ax.tick_params(labelsize=10); ax.spines[["top","right"]].set_visible(False)
+    ax.legend(handles=[mp.Patch(fc=r,ec="#333",label=t) for r,t in zip(R,("Devlet bütçesi","Ürün satışı","Üye aidatı ve bağış"))],ncol=3,fontsize=9,loc="lower center",bbox_to_anchor=(.5,1.0),frameon=False)
+CIZ["P71"]=(_p71,(5.8,2.6))
+q("olumsuz_kok","grafikli","orta",
+"Ceren, kimya endüstrisiyle ilgili K, L ve M kuruluşlarının yıllık gelirlerinin nereden geldiğini temsilî değerlerle grafikte gösteriyor. Bu kuruluşlardan biri resmî kurum, biri özel kuruluş, biri de sivil toplum kuruluşudur.\n\n**Ceren'in grafiğine göre aşağıdaki eşleştirmelerden hangisi <u>yapılamaz</u>?**",
+["L – temizlik ürünlerini denetleyen bir bakanlık",
+ "K – araştırma projelerine destek veren TÜBİTAK",
+ "M – üyelerine bilimsel toplantılar düzenleyen bir kimya derneği",
+ "L – yurt içinde ve dışında boya satan bir şirket"],
+[None,"K'nin gelirinin %92'si devlet bütçesindendir; TÜBİTAK gibi resmî bir kurum olabilir, eşleştirme yapılabilir.",
+ "M'nin gelirinin çoğu üye aidatı ve bağıştır; dernekler böyle çalışır, eşleştirme yapılabilir.",
+ "L'nin gelirinin %95'i ürün satışındandır; bir özel şirketle eşleştirilebilir."],
+"Grafikte K büyük ölçüde devlet bütçesiyle, L ürün satışıyla, M üye aidatı ve bağışla gelir sağlamaktadır. Buna göre K resmî kurum, L özel kuruluş, M sivil toplum kuruluşudur. Bakanlık bir resmî kurumdur ve ürün satarak kâr elde etmez; bu yüzden L ile eşleştirilemez.","P71",kurgu="KG3",islev="Öğrenci kuruluşların gelir kaynağı bilgisini yalnız görselden alır.")
 # 24
 CIZ["P20"]=kumbara()
 q("model_benzetme","görselli","kolay",
@@ -504,17 +510,15 @@ q("model_benzetme","görselli","kolay",
  "Bu durum, ülkenin hiç dış ticaret yapmadığını gösterir."],
 "Modelde ihracat kumbaraya para girişi, ithalat para çıkışıdır. Dış ticaret açığı, ithalatın ihracattan fazla olmasıdır; modelde bu, kumbaradan çıkan paranın giren paradan fazla olmasıyla gösterilir. Örneğin ham petrolün büyük bölümünü ithal eden ülkemizde kimya ürünlerinde böyle bir açık vardır; ihracatı artırmak açığı küçültür.","P20")
 # 25
-GEM["P21"]=("""Two panels side by side. Panel 1: a traditional 19th-century herbal shop (an old Ottoman 'aktar') with wooden shelves full of glass jars and sacks of dried herbs, roots, flowers and seeds; an elderly shopkeeper with a brass hand scale weighs dried leaves for a customer; bundles of herbs hang from the ceiling. Panel 2: a modern pharmaceutical factory clean room: workers in full white protective suits, masks and gloves monitor a stainless-steel machine that presses thousands of identical white tablets which move along a conveyor into blister packs. No text, no labels, no numbers, no logos.""",["1","2"])
+
+GEM["P72"]=("""One photorealistic panel: a museum display table with TWO rows of objects, seen from the front and slightly above. BACK ROW, three raw materials in three identical glass bowls: a heap of fine white sand; two whole freshly harvested sugar beets with some soil; a bowl of green olives. FRONT ROW, four finished products placed evenly in four equal columns from left to right: an empty clear glass jar; a small white bowl full of white sugar cubes; a plain blue plastic bucket; two bars of plain greenish olive-oil soap. Nothing else on the table: no oil, no petroleum, no pellets, no wood, no bottles. No people, no text, no labels, no numbers, no letters.""",["1","2","3","4"])
 q("karsilastirma","görselli","kolay",
-"Oğuz, \"İlaçların dünü ve bugünü\" konulu bir pano hazırlıyor. Panoya geçmişteki bir aktar dükkânının ve günümüzdeki bir ilaç fabrikasının fotoğraflarını ekliyor.\n\n**Fotoğraflardaki iki ortam için yapılan karşılaştırmalardan hangisi doğrudur?**",
-["1'de bitkiler doğrudan ya da az işlenerek satılırken 2'de ilaçlar, temiz ve denetimli bir ortamda eşit miktarlarda tabletlere dönüştürülür.",
- "1'deki ürünler fabrikada üretildiği için 2'dekilerden daha çok kimyasal işlem görmüştür.",
- "2'deki üretimde hijyene dikkat edilmez; çalışanlar koruyucu giysi giymez.",
- "İki ortamda da ürünler tartılmadan, rastgele miktarlarda hazırlanır."],
-[None,"1'deki ürünler kurutulmuş bitkilerdir; fabrikada değil, dükkânda tartılarak satılmaktadır.",
- "2'de çalışanlar koruyucu giysi, maske ve eldiven giymektedir.",
- "1'de bitkiler terazide tartılmakta, 2'de makine birbirinin aynısı tabletler üretmektedir."],
-"1 numaralı fotoğrafta kurutulmuş bitkiler terazide tartılarak doğrudan satılmaktadır. 2'de ise ilaçlar, koruyucu giysili çalışanların denetlediği temiz bir ortamda makinelerle birbirinin aynısı tabletler hâline getirilmektedir. Bu karşılaştırma, ilaç üretiminin bitkilere dayalı geleneksel yöntemlerden ölçülü ve denetimli fabrika üretimine geçtiğini gösterir.","P21")
+"Bir sanayi müzesinde çalışan Oğuz, ziyaretçiler ürünleri ham maddeleriyle eşleştirsin diye sergi masası hazırlıyor. Arka sıraya ham maddeleri, ön sıraya ürünleri diziyor. Masaya bakan bir ziyaretçi, ürünlerden birinin ham maddesinin eksik olduğunu söylüyor.\n\n**Oğuz masayı tamamlamak için arka sıraya hangisini eklemelidir?**",
+["Bir kavanoz ham petrol","Bir parça odun","Bir avuç bor cevheri","Bir avuç güherçile"],
+[None,"Odun kâğıt üretiminde kullanılır; ön sırada kâğıt yoktur.",
+ "Bor cevherinden boraks ve borik asit üretilir; ön sırada bu ürünler yoktur.",
+ "Güherçile barut yapımında kullanılırdı; ön sıradaki ürünlerin ham maddesi değildir."],
+"Masadaki kum cam kavanozun, şeker pancarı şekerin, zeytin de sabunun ham maddesidir. Geriye plastik kova kalır. Plastik, rafineride işlenen ham petrolden elde edilen maddelerle petrokimya tesislerinde üretilir. Eksik olan ham madde bu yüzden ham petroldür.","P72",kurgu="KG9",islev="Öğrenci sergilenen ham madde ve ürünler bilgisini yalnız görselden alır.")
 # 26
 GEM["P22"]=("""Four panels side by side, each a clear realistic photograph. Panel 1: close-up of two cupped hands holding many small, round, translucent white plastic pellets (granules). Panel 2: a colourful display of finished plastic products: buckets, water pipes, toy blocks, food containers and a garden chair. Panel 3: a large oil tanker ship at sea carrying crude oil, seen from the side. Panel 4: a big petrochemical plant with tall steel reactor towers, many pipes and flare stack, seen from a distance. No text, no numbers, no logos.""",["1","2","3","4"])
 q("surec_siralama","görselli","orta",
@@ -645,7 +649,7 @@ q("veri_grafik","grafikli","zor",
 GEM["P28"]=("""One panel: a traditional olive-oil soap workshop in an old stone building in a western Anatolian coastal town. In the centre a huge metal cauldron over a fire; two workers stir the hot soap mixture with long wooden paddles. In the foreground the hot liquid soap has been poured into a large shallow wooden frame on the floor to harden, and a worker cuts the hardened greenish-cream soap into bars by hand with a long knife. Freshly cut soap bars are stacked in tall hollow towers to dry. Large clay jars of olive oil stand along the wall, and olive trees are visible through an open door. Only hand tools, no machines. No text, no numbers, no logos.""",[])
 q("hata_bulma","görselli","kolay",
 "Eylül, Ayvalık'taki eski bir sabunhaneyi canlandıran fotoğrafın altına üç açıklama yazıyor:\n\nI. Sabunun ham maddesi olarak zeytinyağı kullanılmaktadır.\nII. Sıcak sabun karışımı kalıplarda katılaştırılıp kesilmektedir.\nIII. Üretim tamamen makinelerle yapılmakta, el emeği kullanılmamaktadır.\n\n**Eylül'ün açıklamalarındaki hata ve düzeltmesi hangisidir?**",
-["III hatalıdır; fotoğrafta sabun el emeğiyle, karıştırma küreği ve bıçak gibi basit araçlarla üretilmektedir.",
+["III hatalıdır; fotoğrafta sabun, basit araçlar ve el emeğiyle üretilmektedir.",
  "I hatalıdır; fotoğraftaki sabunun ham maddesi ham petroldür.",
  "II hatalıdır; sabun kalıba dökülmeden önce kesilmektedir.",
  "III hatalıdır; fotoğrafta sabun değil, deterjan üretilmektedir."],
@@ -689,12 +693,12 @@ ONC,["II de doğrudur; ham petrol ve plastik ham maddesi yurt içi üretim yetme
 "Tabloda ihtiyaçtan fazla üretilen bor ürünleri ve cam şişe ihraç edilmektedir (I doğru). Yurt içi üretimi ihtiyacın yalnız bir bölümünü karşılayan ham petrol ve plastik ham maddesi ithal edilmektedir (II doğru). Bu ürünler ülkede az da olsa üretildiği hâlde ithal edilmektedir; bu yüzden III yanlıştır.","P30",sira=True,dogru="I ve II")
 # 41
 q("oncullu","öncüllü","zor",
-"Bir öğrenci, Osmanlı döneminde ülkemizdeki kimyasal üretim hakkında üç bilgi yazıyor:\n\nI. Baruthanelerde ordunun ihtiyaç duyduğu barut üretilirdi.\nII. Petrokimya tesislerinde plastik ürünler yaygın olarak üretilirdi.\nIII. Zeytinyağının bol olduğu bölgelerde sabun üretilirdi.\n\n**Öğrencinin yazdığı bilgilerden hangileri doğrudur?**",
-ONC,["III de doğrudur; zeytinyağının bol olduğu bölgelerde sabunhaneler bulunurdu.",
- "II yanlıştır; ülkemizde petrokimya tesisleri Cumhuriyet döneminde, 1960'lardan sonra kurulmuştur.",
- None,
- "II yanlıştır; Osmanlı döneminde petrokimya tesisi yoktu ve plastik ürünler yaygın değildi."],
-"Osmanlı döneminde baruthanelerde barut (I), zeytinyağının bol olduğu bölgelerdeki sabunhanelerde sabun (III) üretilirdi; kök boya gibi doğal boyalar da kullanılırdı. Ülkemizde ilk petrokimya kuruluşu Petkim 1965'te kurulmuştur; Osmanlı döneminde plastik ürünler üreten petrokimya tesisleri yoktu (II yanlış).",sira=True,dogru="I ve III")
+"Bir müzede, 1890'lı yıllardan kalma bir atölyenin defterini canlandıran şu temsilî kayıtlar sergileniyor:\n\n• Çevre köylerden 8 ton zeytinyağı alındı.\n• Kazan için 5 araba odun alındı.\n• Fransa'ya giden gemiye 3 ton kalıp yüklendi, 5 ton kalıp yurt içindeki tüccarlara satıldı.\n\nZiyaretçiler üç çıkarım yapıyor:\n\nI. Atölyenin ana ham maddesi yakın çevreden sağlanan doğal bir üründür.\nII. Atölyenin ürünlerinin bir bölümü ihraç edilmiştir.\nIII. O yıllarda ülkemizdeki sabun üretiminin tamamı bu atölyede yapılmıştır.\n\n**Kayıtlara göre çıkarımlardan hangileri yapılabilir?**",
+ONC,
+["II gözden kaçırılmıştır; Fransa'ya giden gemiye yüklenen 3 ton ürün yurt dışına satılmıştır.",None,
+ "III yapılamaz; defter tek bir atölyenin kaydıdır, ülkedeki öteki atölyeler hakkında bilgi vermez.",
+ "I de yapılabilir; zeytinyağı çevre köylerden alınmıştır. III ise tek atölyeden yapılan bir genellemedir."],
+"Zeytinyağı ve kalıp hâlindeki ürün, atölyenin sabunhane olduğunu gösterir. Zeytinyağı doğal bir üründür ve çevre köylerden alınmıştır (I). Ürünün 3 tonu Fransa'ya gönderilmiştir; bu bir ihracattır (II). Tek bir atölyenin defterinden bütün ülkenin üretimi hakkında sonuç çıkarılamaz (III yapılamaz).",sira=True,dogru="I ve II",kurgu="KG18")
 # 42
 q("karar","bağlam","zor",
 "Bir ülke, ilaç üretiminde kullandığı etken maddelerin çoğunu yurt dışından almaktadır. Ülkenin uzmanları, bu bağımlılığı uzun vadede azaltmak için çözüm arıyor.\n\n**Uzmanların önerebileceği en uygun çözüm hangisidir?**",
@@ -732,7 +736,7 @@ q("deney_tasarimi","uzun şıklı","zor",
 # 45
 q("varsayim","bağlam","kolay",
 "Ülkemizde petrokimya ürünleri üretmek için 1965'te Petkim kuruldu ve tesisler 1970'lerde plastik ham maddesi üretmeye başladı. Bir öğrenci, \"Bu tesisler hiç kurulmasaydı ne olurdu?\" sorusunu düşünüyor.\n\n**Petrokimya tesisleri hiç kurulmasaydı hangisi beklenirdi?**",
-["Plastik ürün fabrikaları ham maddenin neredeyse tamamını yurt dışından almak zorunda kalır, dışa bağımlılık artardı.",
+["Plastik ürün fabrikaları ham maddeyi yurt dışından almak zorunda kalırdı.",
  "Ülkemizde plastik ürünlere hiç ihtiyaç duyulmazdı.",
  "Ham petrol ithalatı tamamen sona ererdi.",
  "Plastik ham maddesi yurt içinde daha ucuza ve daha çok üretilirdi."],
@@ -781,7 +785,7 @@ q("model_benzetme","uzun şıklı","zor",
 GEM["P34"]=("""Two panels side by side, close-up photographs on a white lab bench, same light, same background. Each panel shows one identical clear plastic bottle, half filled with water, standing upright just after being shaken, with a ruler standing beside it. Panel 1: only a very thin layer of foam on top of the water, and the water is cloudy, with small white flakes and a greyish scum floating on the surface and sticking to the bottle walls. Panel 2: a tall thick layer of white foam fills almost the whole upper half of the bottle; the water below is clear. No text, no labels, no numbers on the ruler, no logos.""",["1","2"])
 q("deney_yorumlama","görselli","orta",
 "Selim, eşit miktarda kireçli (sert) su bulunan iki özdeş şişeden 1'e bir çay kaşığı rendelenmiş zeytinyağı sabunu, 2'ye bir çay kaşığı sıvı deterjan ekliyor. Şişeleri aynı sürede çalkaladıktan sonra fotoğraflıyor.\n\n**Fotoğraftaki sonuçlara göre hangi yorum doğrudur?**",
-["Sert suda deterjan sabundan çok daha fazla köpük oluşturmuştur; sabun ise suda beyaz tortular bırakmıştır.",
+["Sert suda deterjan sabundan daha çok köpürmüş, sabun tortu bırakmıştır.",
  "Sabun sert suda deterjandan daha fazla köpük oluşturmuştur.",
  "Deterjan suyun sertliğini artırmış ve suyu bulandırmıştır.",
  "Deney yumuşak suyla yapılsaydı da kesinlikle aynı sonuç elde edilirdi."],
@@ -790,17 +794,20 @@ q("deney_yorumlama","görselli","orta",
  "Deney yalnız sert suyla yapılmıştır; yumuşak sudaki sonuç bu deneyden çıkarılamaz."],
 "1 numaralı şişede (sabun) çok az köpük oluşmuş, su bulanmış ve beyaz tortular oluşmuştur. 2 numaralı şişede (deterjan) yüksek bir köpük tabakası vardır ve su berraktır. Bu sonuç, sert suda deterjanın sabundan daha iyi köpürdüğünü gösterir. Sanayide deterjanların geliştirilmesinin bir nedeni de sert sularda daha etkili temizlik yapabilmektir.","P34")
 # 50
-CIZ["P35"]=cbk(["0","1","2","3"],[200,320,410,420],"Taşınan en büyük ağırlık (g)",xl="Eklenen nişasta (g)",renk="#a5d6a7",gen=(4.6,2.9))
+
+def _p73(ax):
+    ax.axis("off"); t=[0,2,4,6,8]
+    for x0,y,l,r,yt in((.08,[3,4,5,7,10],"Kuruma süresi (saat)","#c62828",range(0,13,2)),(.61,[4,6,8,9,9.5],"Dayanma süresi (yıl)","#1565c0",range(0,13,2))):
+        a=ax.inset_axes([x0,.18,.38,.78]); a.plot(t,y,"o-",color=r,lw=2); a.set_xticks(t); a.set_yticks(list(yt)); a.set_ylim(0,12); a.grid(alpha=.35)
+        a.set_xlabel("Katkı oranı (%)",fontsize=9); a.set_ylabel(l,fontsize=9); a.tick_params(labelsize=9); a.spines[["top","right"]].set_visible(False)
+CIZ["P73"]=(_p73,(6.2,2.8))
 q("deney_yorumlama","grafikli","zor",
-"Emre, eşit miktarda kâğıt hamuruna farklı miktarlarda nişasta ekleyerek aynı büyüklükte ve kalınlıkta dört kâğıt yapıyor. Kurutulan kâğıtların yırtılmadan taşıyabildiği en büyük ağırlığı ölçüp sütun grafiğine geçiriyor.\n\n**Sütun grafiğindeki sonuçlarla ilgili hangi yorum doğrudur?**",
-["Nişasta miktarı arttıkça kâğıt daha dayanıklı olmuş, ancak 2 gramdan sonra artış çok azalmıştır.",
- "Nişasta miktarı ile kâğıdın dayanıklılığı arasında bir ilişki yoktur.",
- "3 gramdan fazla nişasta eklenirse kâğıt kesinlikle zayıflar.",
- "Kâğıdın kalınlığı arttıkça kâğıt daha çok ağırlık taşımıştır."],
-[None,"Nişasta miktarı arttıkça taşınan ağırlık 200 g'dan 420 g'a çıkmıştır; bir ilişki vardır.",
- "Grafikte 3 gramdan fazla nişasta denenmemiştir; böyle kesin bir yargıya varılamaz.",
- "Kalınlık bu deneyde değiştirilmemiş, bütün kâğıtlarda aynı tutulmuştur."],
-"Nişastasız kâğıt 200 g, 1 gramlı 320 g, 2 gramlı 410 g, 3 gramlı 420 g taşımıştır. Dayanıklılık nişastayla artmış, fakat 2 ile 3 gram arasında artış yalnız 10 g olmuştur; nişastanın etkisi giderek azalmaktadır. Denenmeyen miktarlar ve değiştirilmeyen kalınlık hakkında yargıya varılamaz.","P35")
+"Yerli bir boya şirketinin Ar-Ge ekibindeki Emre, yeni dış cephe boyasına farklı oranlarda katkı maddesi ekleyip sonuçları iki grafikte topluyor. İhracat yapılacak ülke, boyanın en geç 6 saatte kurumasını ve en az 8 yıl dayanmasını istiyor.\n\n**Emre'nin sonuçlarına göre hangi katkı oranı bu koşulları sağlar?**",
+["%2","%4","%6","%8"],
+["Yalnız kuruma süresine bakılmıştır; %2 katkılı boya 4 saatte kurur ama 6 yıl dayanır.",None,
+ "Yalnız dayanma süresine bakılmıştır; %6 katkılı boya 9 yıl dayanır ama 7 saatte kurur.",
+ "En dayanıklı boya seçilmiştir; %8 katkılı boya 10 saatte kurur, süre sınırını aşar."],
+"Kuruma süresi en çok 6 saat olmalıdır; bu koşulu %0, %2 ve %4 oranları sağlar. Dayanma süresi en az 8 yıl olmalıdır; bu koşulu %4, %6 ve %8 oranları sağlar. İki koşulu birlikte sağlayan tek oran %4'tür: boya 5 saatte kurur ve 8 yıl dayanır.","P73",sira=True,dogru="%4",kurgu="KG1",islev="Öğrenci kuruma ve dayanma süresi bilgisini yalnız görselden alır.")
 # ================================================================ OYSS
 # O1
 GEM["P36"]=("""One panel: materials laid out neatly on a white school lab bench next to a bright sunny window, seen slightly from above. Items: eight identical small squares of plain white cotton fabric; a small bowl of dry brown onion skins; a beaker of deep orange-brown liquid dye made from onion skins; a small closed jar of bright blue synthetic fabric dye powder (no label); two identical cooking pots; a pair of scissors; clothes pegs; a piece of thick black cardboard; a sunny windowsill in the background. No text, no labels, no numbers, no logos.""",[])
@@ -810,13 +817,13 @@ o("deney_tasarimi","orta",
   "Boya türü ile solma arasında ilişki kurup hangi boyanın daha çok solacağını belirtmeyen cevap 1 puan; \"güneş kumaşı soldurur\" gibi boya türünü içermeyen cevap 0 puan."),
  ("Deneyin bağımsız, bağımlı ve sabit tutulması gereken değişkenlerini yazınız.","Bağımsız: boyanın türü (doğal / sentetik). Bağımlı: belirli süre sonra kumaştaki renk solması. Sabit: kumaş türü ve büyüklüğü, boyama süresi, güneşte bekletme süresi ve yeri, yıkama yapılmaması.",3,
   "Bağımsız ve bağımlı değişkeni doğru verip yalnız bir sabit değişken yazan cevap 2 puan; yalnız bağımsız değişkeni doğru veren cevap 1 puan."),
- ("Siyah kartonu deneyde nasıl kullanırsınız? Deneyin adımlarıyla birlikte açıklayınız.","1) Kumaşların yarısını doğal, yarısını sentetik boyayla aynı süre boyayıp kurutmak. 2) Her kumaşın yarısını siyah kartonla örtüp pencere önüne aynı süre koymak. 3) Örtülü (güneş görmeyen) ve açık kalan bölümlerin rengini karşılaştırmak; örtülü bölüm başlangıç rengini gösteren kontroldür.",3,
+ ("Siyah kartonun deneyde nasıl kullanılacağını, deneyin adımlarıyla birlikte açıklayınız.","1) Kumaşların yarısını doğal, yarısını sentetik boyayla aynı süre boyayıp kurutmak. 2) Her kumaşın yarısını siyah kartonla örtüp pencere önüne aynı süre koymak. 3) Örtülü (güneş görmeyen) ve açık kalan bölümlerin rengini karşılaştırmak; örtülü bölüm başlangıç rengini gösteren kontroldür.",3,
   "Adımları sıralayıp kartonun kontrol amacıyla kullanıldığını belirtmeyen cevap 2 puan; yalnız \"kumaşları güneşe koyarım\" düzeyinde kalan cevap 1 puan.")],"P36")
 # O2
 CIZ["P37"]=cift(["Plastik ham maddesi","Plastik ürünler"],[("İthalat",[10,2]),("İhracat",[1,6])],"Değer (milyar dolar)",gen=(5.0,3.0),leg="upper center")
 o("veri_grafik","orta",
 "Bir ülkenin bir yıllık plastik ham maddesi ve plastik ürün (kova, boru, ambalaj gibi) ticareti temsilî değerlerle sütun grafiğinde gösterilmiştir. Bu ülke, ithal ettiği plastik ham maddesinin önemli bir bölümünü kendi fabrikalarında ürüne dönüştürmektedir.",
-[("Grafikteki verilere göre hangi ürün grubunda dış ticaret açığı, hangisinde dış ticaret fazlası vardır? Değerleri kullanarak gösteriniz.","Plastik ham maddesinde açık vardır: ithalat 10, ihracat 1 milyar dolar, açık 9 milyar dolar. Plastik ürünlerde fazla vardır: ihracat 6, ithalat 2 milyar dolar, fazla 4 milyar dolar.",2,
+[("Grafikteki değerleri kullanarak dış ticaret açığı ve dış ticaret fazlası olan ürün gruplarını gösteriniz.","Plastik ham maddesinde açık vardır: ithalat 10, ihracat 1 milyar dolar, açık 9 milyar dolar. Plastik ürünlerde fazla vardır: ihracat 6, ithalat 2 milyar dolar, fazla 4 milyar dolar.",2,
   "İki grubu doğru adlandırıp değer kullanmayan cevap 1 puan."),
  ("Ülkenin ham maddeyi ithal edip ürünü ihraç edebilmesini kimya endüstrisinin işleyişiyle açıklayınız.","Ham madde yurt dışından alınır, ülkedeki fabrikalarda eritilip kalıplanarak kova, boru, ambalaj gibi ürünlere dönüştürülür. İşlenen ürünün değeri ham maddeden fazladır; bu ürünler yurt dışına satılarak ham maddeye ödenen paranın bir kısmı geri kazanılır.",3,
   "İthal edilen ham maddenin işlenip ürüne dönüştürüldüğünü söyleyip katma değere değinmeyen cevap 2 puan; yalnız \"ham madde alıp ürün satar\" diyen cevap 1 puan."),
@@ -841,7 +848,7 @@ o("karar","zor",
   "Doğru arsayı seçip yalnız ham maddeye ya da yalnız ulaşıma değinen cevap 2 puan; gerekçesiz doğru seçim 1 puan."),
  ("3 numaralı arsanın neden uygun olmadığını çevre ve insan sağlığı açısından açıklayınız.","Kimya fabrikalarında kullanılan maddeler, atıklar ve olası kazalar çevredeki insanlar için risk oluşturur. Konutlar ve okul arasında kurulan bir fabrika bu riskleri artırır; ayrıca kent trafiğinde ham madde taşımak zordur.",2,
   "Yalnız \"kalabalık\" diyerek insan sağlığına ya da çevreye yönelik bir risk belirtmeyen cevap 1 puan."),
- ("Ürünlerin büyük bölümü yurt dışına satılacaksa seçtiğiniz arsanın bir dezavantajı nedir? Bu dezavantaj nasıl giderilebilir?","Seçilen arsa limandan uzaktır; ürünlerin gemilere ulaşması zaman ve masraf gerektirir. Bu dezavantaj, ürünlerin demir yoluyla limana taşınmasıyla azaltılabilir.",2,
+ ("Ürünlerin büyük bölümü yurt dışına satılacaksa bu arsanın bir dezavantajını ve bunun nasıl giderilebileceğini yazınız.","Seçilen arsa limandan uzaktır; ürünlerin gemilere ulaşması zaman ve masraf gerektirir. Bu dezavantaj, ürünlerin demir yoluyla limana taşınmasıyla azaltılabilir.",2,
   "Dezavantajı doğru belirtip çözüm önermeyen cevap 1 puan.")],"P39")
 # O5
 GEM["P40"]=("""One panel: an 18th-century Ottoman gunpowder works (baruthane) beside a calm lake, far outside a city whose domes and minarets are only faintly visible on the distant horizon. Several separate low stone buildings stand far apart from each other with open ground between them. A large wooden water wheel turns beside one building, driving heavy stone grinding wheels inside (visible through a wide doorway). Workers in period clothing carry small wooden barrels; sacks and baskets of whitish crystals, yellow powder and black charcoal stand under a shelter. Soldiers guard the gate. No text, no numbers.""",[])
@@ -876,7 +883,7 @@ o("deney_tasarimi","orta",
 CIZ["P42"]=pasta(["Plastik ürünler","Boya ve vernik","Temizlik ürünleri","Bor ürünleri","Diğer"],[30,15,15,10,30])
 o("veri_grafik","orta",
 "Bir yılda ülkemizden ihraç edilen kimya ürünlerinin gruplara göre dağılımı temsilî değerlerle daire grafiğinde gösterilmiştir.",
-[("Daire grafiğindeki gruplardan hangisinin ihracattaki payı en büyüktür? Boya-vernik ile temizlik ürünlerinin payları birlikte ne kadardır?","En büyük pay %30 ile plastik ürünlere aittir (\"Diğer\" dilimi tek bir ürün grubu değildir). Boya-vernik ile temizlik ürünlerinin payları birlikte %30'dur.",2,
+[("İhracattaki payı en büyük olan ürün grubunu ve boya-vernik ile temizlik ürünlerinin toplam payını yazınız.","En büyük pay %30 ile plastik ürünlere aittir (\"Diğer\" dilimi tek bir ürün grubu değildir). Boya-vernik ile temizlik ürünlerinin payları birlikte %30'dur.",2,
   "İki sorudan yalnız birini doğru cevaplayan cevap 1 puan."),
  ("Plastik ham maddesinin önemli bir bölümü ithal edildiği hâlde plastik ürünlerin ihracatta büyük pay almasını açıklayınız.","İthal edilen ham madde ülkedeki fabrikalarda işlenip kova, boru, ambalaj gibi ürünlere dönüştürülür. Bu ürünlerin değeri ham maddeden fazladır ve yurt dışına satılır.",3,
   "Ham maddenin işlendiğini söyleyip ürünün değer kazanmasına değinmeyen cevap 2 puan; yalnız \"plastik çok üretiliyor\" diyen cevap 1 puan."),
@@ -939,15 +946,16 @@ o("karar","zor",
  ("Tüketici hakları derneğinin şirketten bağımsız olmasının neden önemli olduğunu açıklayınız.","Dernek şirketten bağımsız olursa boyanın gerçekten etkili ve zararsız olup olmadığını tarafsız biçimde izleyip halka bildirebilir; şirketin çıkarına göre davranmaz.",2,
   "Tarafsızlığı belirtip halkın bilgilendirilmesine ya da tüketicinin korunmasına değinmeyen cevap 1 puan.")],"P47")
 # O14
-CIZ["P48"]=zaman([("Osmanlı","Baruthaneler"),("1926","İlk şeker fabrikaları"),("1955","Petkim kuruldu"),("1965","İlk rafineri Batman'da"),("1983","Tüpraş kuruldu")],gen=(6.6,3.0))
+
+CIZ["P74"]=tablo(["Yıl","Gübre ihtiyacı (bin ton)","Yurt içi üretim (bin ton)","İthalat (bin ton)"],[["1","500","100","400"],["2","560","200","360"],["3","640","300","340"]],gen=(6.0,2.0))
 o("hata_bulma","orta",
-"Toprak, kimya endüstrisinin gelişimini gösteren bir zaman şeridi hazırlamıştır. Öğretmeni, şeritte iki olayın yerinin karıştığını söylemiştir. Toprak, petrokimya tesislerinin ham maddesini rafinerilerde işlenen petrolden aldığını bilmektedir.",
-[("Zaman şeridindeki hatalı olayları belirleyip doğru biçimde düzeltiniz.","1955 ve 1965'teki olaylar yer değiştirmelidir: İlk rafineri 1955'te Batman'da üretime başlamış, Petkim 1965'te kurulmuştur.",2,
-  "Hatalı olayları bulup düzeltmeyi yapmayan cevap 1 puan."),
- ("Toprak'ın bildiği bilgiyi kullanarak bu hatanın neden mantıksız olduğunu açıklayınız.","Petrokimya tesisi ham maddesini rafinerilerde işlenen petrolden alır. Ülkede rafineri olmadan petrokimya kuruluşunun kurulması mantıklı değildir; önce rafineri kurulmalıdır.",3,
-  "Rafineri ile petrokimya arasındaki ham madde bağını kurup sıralamaya bağlamayan cevap 2 puan; yalnız \"rafineri önce gelir\" diyen cevap 1 puan."),
- ("Toprak, tarihleri doğrulamak için hangi kaynakları kullanmalıdır? İki örnek veriniz ve neden güvenilir olduklarını belirtiniz.","Kuruluşların resmî internet sitelerindeki tarihçe sayfaları, ders kitapları, bilimsel kitaplar ya da resmî kurumların yayınları. Bu kaynaklarda bilgiyi kimin verdiği bellidir ve bilgiler denetlenebilir.",2,
-  "İki uygun kaynak yazıp güvenilirlik gerekçesini vermeyen cevap 1 puan.")],"P48")
+"Bir kentte yeni bir gübre fabrikası açılıyor. Yerel gazete, fabrikanın açılışından sonraki üç yılı şöyle özetliyor: \"Gübre üretimimiz üç katına çıktı. Artık gübre ithal etmiyoruz. Çiftçimizin gübre ihtiyacı da azaldı.\" Toprak, haberi temsilî veriler içeren tabloyla karşılaştırıyor.",
+[("Haberdeki üç cümleden tabloyla uyuşmayan ikisini belirleyip tablodaki değerlerle düzeltiniz.","\"Artık gübre ithal etmiyoruz\" cümlesi yanlıştır; 3. yılda 340 bin ton gübre ithal edilmiştir. \"İhtiyaç azaldı\" cümlesi de yanlıştır; ihtiyaç 500 bin tondan 640 bin tona çıkmıştır.",3,
+  "İki cümleyi belirleyip yalnız birini değerle düzelten cevap 2 puan; yalnız bir cümleyi belirleyip düzelten cevap 1 puan."),
+ ("Üretim 200 bin ton arttığı hâlde ithalatın neden yalnız 60 bin ton azaldığını açıklayınız.","Aynı sürede ihtiyaç da 140 bin ton artmıştır. Üretimdeki artışın 140 bin tonu yeni ihtiyacı karşılamış, ithalat ancak kalan 60 bin ton kadar azalmıştır.",2,
+  "İhtiyacın arttığını söyleyip değerlerle ilişki kurmayan cevap 1 puan."),
+ ("Gazetenin verileri doğrulamak için başvurabileceği iki güvenilir kaynak yazınız.","Resmî istatistik kurumunun dış ticaret verileri, ilgili bakanlığın raporları ya da fabrikanın yayımlanmış üretim raporu. Bu kaynaklarda bilgiyi verenin kim olduğu bellidir ve bilgi denetlenebilir.",2,
+  "Yalnız bir uygun kaynak yazan cevap 1 puan.")],"P74")
 # O15
 o("varsayim","zor",
 "Ülkemiz dünya bor rezervlerinin yaklaşık %73'üne sahiptir. Bor; cam, seramik, deterjan ve tarım gibi pek çok alanda kullanılır. Bor ürünleri ülkemizin önemli ihraç ürünleri arasındadır.",

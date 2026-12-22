@@ -452,11 +452,11 @@ q("olumsuz_kok","bağlam","orta",
 ["Kırmızı yüzgeç renginin balığın görünüşünü belirgin biçimde değiştirmesi",
  "Balığın yavrularının, normal balıkların yavrularıyla aynı havuzda büyütüldüğünde de kırmızı yüzgeçli olması",
  "Balığın DNA'sı incelendiğinde yüzgeç rengiyle ilgili bir gende baz değişikliği bulunması",
- "Balık başka bir havuza taşındığında ve yemi değiştirildiğinde de yüzgeçlerinin kırmızı kalması"],
+ "Balığın yavrularının farklı yem ve sıcaklıktaki havuzlarda büyütüldüğünde de kırmızı yüzgeçli olması"],
 [None,"Aynı ortamda yetiştirilen yavrularda da görülmesi özelliğin kalıtsal olduğunu, yani mutasyon olduğunu gösterir.",
  "DNA'da bir değişiklik bulunması mutasyonun doğrudan kanıtıdır.",
- "Ortam ve besin değişince de kalıcı olması, değişikliğin çevreden kaynaklanmadığını gösterir."],
-"Mutasyonu modifikasyondan ayırmak için DNA'nın değişip değişmediğine, değişikliğin aynı koşullarda yetişen yavrularda görülüp görülmediğine ve ortam değişince sürüp sürmediğine bakılır. Görünüşün değişmesi ise iki değişiklikte de görülebilir; bronzlaşma da albinizm de görünüşü değiştirir. Bu nedenle A tek başına bir kanıt değildir.")
+ "Özelliğin farklı ortamlarda büyüyen yavrularda da görülmesi, çevreden değil kalıtılan bir değişiklikten kaynaklandığını gösterir."],
+"Mutasyonu modifikasyondan ayırmak için DNA'nın değişip değişmediğine, değişikliğin normal balıklarla aynı ya da farklı koşullarda yetişen yavrularda görülüp görülmediğine bakılır. Görünüşün değişmesi ise iki değişiklikte de görülebilir; bronzlaşma da albinizm de görünüşü değiştirir. Bu nedenle A tek başına bir kanıt değildir.")
 # 28
 CIZ["P28"]=cizgi2([0,5,10,15,20],[[1,4,9,15,22]],[""],"UV ışınına maruz kalma süresi (saniye)","Mutant koloni sayısı",ylim=(0,25),gen=(5.2,3))
 q("neden_sonuc","grafikli","zor",
@@ -622,15 +622,15 @@ q("deney_tasarimi","görselli","zor",
 "Bir özelliğin kalıtsal olup olmadığını anlamak için farklı ebeveynlerin yavruları aynı koşullarda büyütülüp karşılaştırılmalıdır. K planında uzun yüzgeçli balığın yavruları ile kısa yüzgeçlilerin yavruları aynı akvaryumda, aynı yemle büyütülür; tek fark ebeveyndir. Uzun yüzgeç yavrularda da görülürse özellik kalıtsaldır. M planı yavruları karşılaştırsa da ortamı da değiştirdiği için iki değişkenin etkisini ayıramaz.","P42")
 # 43
 q("deney_tasarimi","bağlam","orta",
-"Bilim insanları, bir tarım ilacının mutasyona yol açıp açmadığını araştırmak için meyve sineklerini iki gruba ayırıyor. Birinci gruba ilaç katılmış besin, ikinci gruba aynı besinin ilaçsız hâli veriliyor. Birkaç kuşak sonra iki gruptaki yavrularda görülen farklı kanat biçimleri sayılıyor.\n\n**İlaçsız besin verilen ikinci grubun bu deneydeki işlevi aşağıdakilerden hangisidir?**",
-["Kendiliğinden oluşan mutasyonlarla ilacın etkisini birbirinden ayırt etmeye yarar.",
- "İlacın sineklerde yalnız modifikasyona yol açtığını kanıtlar.",
- "Sineklerin zamanla ilaca alışmasını sağlar.",
- "Deneyde ölçülen bağımlı değişkeni oluşturur."],
-[None,"İkinci grup ilaç almadığı için ilacın hangi türde değişikliğe yol açtığını kanıtlayamaz; karşılaştırma için vardır.",
- "İkinci gruba ilaç hiç verilmez; bu grupta ilaca alışma söz konusu değildir.",
- "Bağımlı değişken farklı kanat biçimlerinin sayısıdır; ikinci grup kontrol grubudur."],
-"Mutasyonlar bir etken olmadan da kendiliğinden oluşabildiği için ilaçsız grupta da az sayıda farklı kanatlı sinek görülebilir. İkinci grup kontrol grubudur; ilaçlı gruptaki farklı kanatlı sinek sayısı kontrol grubundakinden belirgin biçimde fazlaysa artışın ilaçtan kaynaklandığı söylenebilir. D seçeneği kontrol grubu ile bağımlı değişkeni karıştıran öğrencinin çeldiricisidir.")
+"Rizeli çay üreticisi Havva Hanım, bahçesindeki bir çay fidesinin yapraklarında beyaz çizgiler olduğunu görüyor. Çizgiler topraktaki magnezyum eksikliğinden de bir mutasyondan da kaynaklanabilir. Ziraat mühendisi, bu fideden ve yaprakları yeşil bir fideden birer çelik alarak bir deneme kurmayı öneriyor.\n\n**Çizgilerin nedenini ayırt etmek için çelikler nasıl yetiştirilmelidir?**",
+["İki çelik de magnezyumu yeterli, aynı toprakta yetiştirilip yeni çıkan yaprakları karşılaştırılmalıdır.",
+ "İki çelik de magnezyumu eksik, aynı toprakta yetiştirilip yeni çıkan yaprakları karşılaştırılmalıdır.",
+ "Çizgili fidenin çeliği magnezyumu eksik, yeşil fideninki magnezyumu yeterli toprakta yetiştirilmelidir.",
+ "Yalnız çizgili fidenin çeliği yetiştirilip bir ay sonra yapraklarının uzunluğu ölçülmelidir."],
+[None,"Magnezyum eksikse yeşil fidenin çeliğinde de çizgi çıkabilir; iki neden birbirinden ayrılamaz.",
+ "Hem fidenin kalıtsal yapısı hem toprak değişir; çizginin hangisinden kaynaklandığı anlaşılamaz.",
+ "Yaprak uzunluğu çizgilerin nedeni hakkında bilgi vermez; ayrıca karşılaştırılacak bir çelik de yoktur."],
+"Çevreden gelebilecek neden magnezyum eksikliğidir; bu neden ortadan kaldırılınca çizgilerin sürüp sürmediğine bakılır. İki çelik de magnezyumu yeterli toprakta büyütülür. Çizgili fidenin çeliği yine çizgili yaprak verirse neden kalıtsaldır, yeşil yaprak verirse çizgiler modifikasyondur. C seçeneğinde iki etken birlikte değiştiği için sonuç yorumlanamaz.",kurgu="KG11")
 # 44
 CIZ["P44"]=kartlar([("1","Farklı canlının ve normal canlıların yavrularını aynı ortamda yetiştirmek"),("2","Bir canlıda dikkat çeken bir farklılık gözlemlemek"),
                     ("3","Yavruların özelliklerini karşılaştırıp sonuca varmak"),("4","\"Bu farklılık kalıtsaldır.\" diye bir hipotez kurmak"),
@@ -660,14 +660,14 @@ q("model_benzetme","tablolu","orta",
 # 46
 CIZ["P46"]=tab(["Özellik","Ne zaman ortaya çıktı?","Ailede başka kimde görülüyor?"],
    [["Kırmızı-yeşil renk körlüğü","Doğuştan","Dayısında"],["Kısa ve kalın başparmak","Doğuştan","Annesinde ve teyzesinde"],
-    ["Koyu ten rengi","Yaz boyunca açık havada inşaatta çalışınca","Kimsede görülmüyor"],["Albinizm","Doğuştan","Büyükbabasında"]],w=[22,22,18])
+    ["Koyu ten rengi","Yaz boyunca açık havada inşaatta çalışınca","Kimsede görülmüyor"],["Ellerinde altı parmak","Doğuştan","Dedesinde"]],w=[22,22,18])
 q("olumsuz_kok","tablolu","kolay",
 "Bir aile hekimi, 25 yaşındaki Efe'nin bazı özelliklerini ve bu özelliklerin ailede kimlerde görüldüğünü tabloya kaydediyor.\n\n**Tablodaki özelliklerden hangisi Efe'nin çocuklarına kalıtımla <u>geçemez</u>?**",
-["Koyu ten rengi","Renk körlüğü","Kısa başparmak","Albinizm"],
+["Koyu ten rengi","Renk körlüğü","Kısa başparmak","Altı parmaklılık"],
 [None,"Doğuştan olan ve ailede başka kişilerde de görülen bu özellik kalıtsaldır.",
  "Doğuştandır ve annesiyle teyzesinde de görülür; kalıtsal bir özelliktir.",
- "Albinizm, büyükbabada da görülen kalıtsal bir mutasyondur."],
-"Tablodaki renk körlüğü, kısa başparmak ve albinizm doğuştan olan ve ailede başka kişilerde de görülen özelliklerdir; bunlar genlerden kaynaklanır ve çocuklara geçebilir. Koyu ten rengi ise Efe'nin yaz boyunca güneş altında çalışmasıyla sonradan ortaya çıkmıştır; ailede kimsede görülmez. Bu bir modifikasyondur ve DNA'yı değiştirmediği için çocuklara kalıtımla geçmez.","P46")
+ "Fazla parmak doğuştandır ve dedede de görülmüştür; çalışma ya da güneş etkisiyle oluşmamıştır."],
+"Tablodaki renk körlüğü, kısa başparmak ve altı parmaklılık doğuştan olan ve ailede başka kişilerde de görülen özelliklerdir; bunlar genlerden kaynaklanır ve çocuklara geçebilir. Koyu ten rengi ise Efe'nin yaz boyunca güneş altında çalışmasıyla sonradan ortaya çıkmıştır; ailede kimsede görülmez. Bu bir modifikasyondur ve DNA'yı değiştirmediği için çocuklara kalıtımla geçmez.","P46")
 # 47
 CIZ["P47"]=tab(["Grup","Tohumlar","Yetiştirildiği yer","Fidelerin yaprak rengi"],
    [["1","Işınlanmamış","Güneşli sera","Koyu yeşil"],["2","X ışınıyla ışınlanmış","Gölgeli oda","Soluk sarı"],["3","X ışınıyla ışınlanmış","Gölgeli oda","Soluk sarı"]],w=[5,20,14,16])
@@ -776,13 +776,13 @@ o("deney_tasarimi","zor",
   "İlaç ile kanat değişikliği arasında ilişki kuran ama karşılaştırma ya da yavrulardan söz etmeyen hipotez 1 puan."),
  ("Deneyde kontrol grubunu ve sabit tutulacak üç değişkeni yazınız.","Kontrol grubu: ilaçsız besinle beslenen sinekler. Sabit: başlangıçtaki sinek sayısı, besin türü ve miktarı, kavanoz büyüklüğü, sıcaklık, ışık, süre.",3,
   "Kontrol grubunu doğru belirtip yalnız iki sabit değişken yazan cevap 2 puan; kontrol grubunu belirtmeyip üç sabit değişken yazan cevap 1 puan."),
- ("Kanat biçimindeki bir değişikliğin mutasyon olduğundan emin olmak için yavrularla ilgili ne yapılmalıdır?","Kıvrık kanatlı sinekler ilaçsız besinle beslenen kavanozlara alınıp çoğaltılmalı; onların yavrularında da kıvrık kanat görülürse değişiklik kalıtsaldır, yani mutasyondur.",2,
+ ("Kanat biçimindeki bir değişikliğin mutasyon olduğundan emin olmak için yavrularla yapılması gerekeni açıklayınız.","Kıvrık kanatlı sinekler ilaçsız besinle beslenen kavanozlara alınıp çoğaltılmalı; onların yavrularında da kıvrık kanat görülürse değişiklik kalıtsaldır, yani mutasyondur.",2,
   "Yavruların incelenmesi gerektiğini yazıp ilaçsız ortamda yetiştirilmesi gerektiğini belirtmeyen cevap 1 puan.")])
 # O7
 GEM["P57"]=("""One panel: a hospital X-ray room seen from the side. On the left, a radiology technician stands behind a protective wall with a small window, wearing a heavy lead apron that covers the chest, abdomen and upper legs, and a thyroid collar around the neck. In the centre, a patient lies on the X-ray table; a lead apron is placed over the patient's lower abdomen and pelvis while the X-ray machine head points at the patient's knee. A yellow-black radiation warning symbol (trefoil only, no letters) is on the door on the right. No text, no numbers.""",[])
 o("neden_sonuc","kolay",
 "Bir hastanenin röntgen odasında çalışan teknisyen, bir hastanın diz röntgenini çekmeye hazırlanıyor. Odadaki düzenleme görseldeki gibidir.",
-[("Teknisyenin ve hastanın kurşun önlük kullanmasının nedeni nedir?","X ışınları DNA'da değişikliğe, yani mutasyona yol açabilir; kurşun önlük X ışınlarının vücuda ulaşmasını engelleyerek mutasyon riskini azaltır.",2,
+[("Teknisyenin ve hastanın kurşun önlük kullanmasının nedenini açıklayınız.","X ışınları DNA'da değişikliğe, yani mutasyona yol açabilir; kurşun önlük X ışınlarının vücuda ulaşmasını engelleyerek mutasyon riskini azaltır.",2,
   "\"Zararlı ışınlardan korur\" deyip X ışınının mutasyona yol açabildiğini belirtmeyen cevap 1 puan."),
  ("Hastanın dizi çekilirken önlüğün özellikle karın ve kalça bölgesine konmasının nedeni ne olabilir? Açıklayınız.","Üreme organları bu bölgededir; üreme hücrelerinde oluşacak bir mutasyon çocuklara geçebileceği için bu bölge özellikle korunur.",3,
   "Üreme organlarının korunduğunu yazıp mutasyonun çocuklara geçebileceğini belirtmeyen cevap 2 puan; yalnız \"önemli organlar orada\" diyen cevap 1 puan."),
@@ -796,7 +796,7 @@ o("model_benzetme","orta",
 "Bir öğrenci, mutasyon ve modifikasyonu açıklamak için fotokopi makinesini model olarak kullanıyor ve modeldeki durumları tabloya yazıyor. Tablodaki (1), (2) ve (3) numaralı yerler doldurulacaktır.",
 [("(1) ve (2) numaralı yerlere yazılması gereken olayları gerekçesiyle belirtiniz.","(1) Mutasyon: asıl belge (DNA) değişmiş ve değişiklik kopyalara aktarılmıştır. (2) Modifikasyon: asıl belge (DNA) değişmeden ortam (toner ayarı) görünüşü değiştirmiştir.",3,
   "İki eşleştirmeyi doğru yapıp gerekçe yazmayan cevap 2 puan; yalnız birini doğru yapıp gerekçelendiren cevap 1 puan."),
- ("(3) numaralı durum, vücut hücresinde oluşan mutasyona neden benzetilebilir?","Değişiklik yalnız bir kopyada (bir hücrede) olmuş, asıl belge ve diğer kopyalar etkilenmemiştir; vücut hücresindeki mutasyon da yalnız o hücreyi ve ondan bölünen hücreleri etkiler, yavrulara geçmez.",2,
+ ("(3) numaralı durumun vücut hücresinde oluşan mutasyona neden benzetilebileceğini açıklayınız.","Değişiklik yalnız bir kopyada (bir hücrede) olmuş, asıl belge ve diğer kopyalar etkilenmemiştir; vücut hücresindeki mutasyon da yalnız o hücreyi ve ondan bölünen hücreleri etkiler, yavrulara geçmez.",2,
   "Değişikliğin yalnız bir kopyada kaldığını belirtip yavrulara geçmemeyle ilişkilendirmeyen cevap 1 puan."),
  ("Bu modelin mutasyonu açıklamada eksik kaldığı bir yönü yazınız.","Fotokopide değişikliği bilerek bir kişi yapar; mutasyonlar ise rastgele oluşur. Ayrıca fotokopi makinesi canlı değildir, kopyalar kendi kendine çoğalmaz.",2,
   "Model ile gerçek arasında bir fark yazan ama farkı mutasyonla ilişkilendirmeyen cevap 1 puan.")],"P58")
@@ -806,7 +806,7 @@ o("surec_siralama","orta",
 "Bir genetik danışman, ailede daha önce görülmemiş bir özelliğin bebekte nasıl ortaya çıkabileceğini akış şemasıyla anlatıyor.",
 [("Şemadaki değişiklik mutasyon mudur, modifikasyon mudur? Şemadan bir bilgiyle gerekçelendiriniz.","Mutasyondur; çünkü şemanın ilk adımında DNA değişmiş ve bu değişiklik yumurta yoluyla bebeğe aktarılmıştır.",2,
   "\"Mutasyon\" deyip şemadan DNA değişikliğini ya da aktarımı gerekçe olarak göstermeyen cevap 1 puan."),
- ("İlk adımdaki değişiklik annenin bir deri hücresinde oluşsaydı şemadaki hangi adımlar gerçekleşmezdi? Neden?","2-5. adımlar gerçekleşmezdi; deri hücresi yumurta oluşturmaz, bu yüzden değişiklik zigota ve bebeğe aktarılmaz.",3,
+ ("İlk adımdaki değişiklik annenin bir deri hücresinde oluşsaydı şemadaki hangi adımların gerçekleşmeyeceğini nedeniyle yazınız.","2-5. adımlar gerçekleşmezdi; deri hücresi yumurta oluşturmaz, bu yüzden değişiklik zigota ve bebeğe aktarılmaz.",3,
   "Değişikliğin bebeğe geçmeyeceğini yazıp hangi adımların gerçekleşmeyeceğini belirtmeyen cevap 2 puan; yalnız \"bebekte görülmez\" diyen cevap 1 puan."),
  ("Bu bebek büyüyüp çocuk sahibi olduğunda özellik onun çocuklarına geçebilir mi? Açıklayınız.","Geçebilir; değişiklik zigotta bulunduğu için bebeğin üreme hücreleri dahil bütün hücrelerinde vardır.",2,
   "\"Geçebilir\" deyip üreme hücrelerinin de değişmiş DNA'yı taşıdığını belirtmeyen cevap 1 puan.")],"P59")
@@ -828,7 +828,7 @@ o("karar_tasarim","orta",
 "Bir köy kooperatifi süt verimini artırmak istiyor. Kooperatif başkanı, bölgedeki dört çiftlikten topladığı bilgileri tabloya yazıyor.",
 [("Tablodaki hangi iki çiftliğin karşılaştırılması yemin süt verimine etkisini gösterir? Gerekçesiyle yazınız.","1 ve 2 (ya da 3 ve 4); bu çiftliklerde inek ırkı aynı, yalnız yem farklıdır.",2,
   "Doğru çifti verip ırkın aynı olduğunu belirtmeyen cevap 1 puan."),
- ("Yerli ırk ineklere en iyi yem verildiğinde bile süt veriminin kaba yemle beslenen kültür ırkına ulaşamaması neyi gösterir?","Süt verimi ırkın genleriyle sınırlıdır; yem (çevre) verimi artırabilir ama genlerin izin verdiği sınırın ötesine taşıyamaz.",2,
+ ("Yerli ırk ineklere en iyi yem verildiğinde bile süt veriminin kaba yemle beslenen kültür ırkına ulaşamamasının nedenini açıklayınız.","Süt verimi ırkın genleriyle sınırlıdır; yem (çevre) verimi artırabilir ama genlerin izin verdiği sınırın ötesine taşıyamaz.",2,
   "Genlerin etkisinden söz edip modifikasyonun sınırlı olduğunu belirtmeyen cevap 1 puan."),
  ("Kooperatif yalnız yerli ırk inekler besliyor ve kısa sürede verimi artırmak istiyor. Tabloya dayanarak bir öneri yazınız ve bu önerinin yavru buzağıların verimini değiştirip değiştirmeyeceğini açıklayınız.","Yerli ırk ineklere dengeli yem verilmesi önerilir; verim 6 L'den 10 L'ye çıkabilir. Bu artış yemden kaynaklanan bir modifikasyon olduğu için buzağılara kalıtımla geçmez; buzağılar da iyi beslenirse yüksek verim verir.",3,
   "Doğru öneriyi yazıp artışın kalıtsal olmadığını belirtmeyen cevap 2 puan; yalnız \"daha çok yem verilmeli\" diyen cevap 1 puan.")],"P61")
@@ -854,16 +854,16 @@ o("cozum_tasarimi","zor",
  ("Bir vatandaş \"Ben her yaz bronzlaşırım, kışın geçer; demek ki güneş bana kalıcı bir şey yapmaz.\" diyor. Bu düşünceyi değerlendiriniz.","Bronzlaşma bir modifikasyondur ve kışın kaybolur; ancak aynı UV ışını deri hücrelerinde kalıcı mutasyonlar da oluşturabilir. Bronzluğun geçmesi DNA'daki hasarın da geçtiği anlamına gelmez.",2,
   "Bronzlaşmanın modifikasyon olduğunu belirtip UV'nin kalıcı mutasyon riskinden söz etmeyen cevap 1 puan.")],"P63")
 # O14
-CIZ["P64"]=tab(["Bitki parçası","Dikildiği yer","Bitki boyu (cm)","Yaprak uzunluğu (cm)","Kök uzunluğu (cm)"],
-   [["1. parça","Ova (500 m)","30","20","15"],["2. parça","Dağ (2000 m)","5","4","40"],["2. parçanın tohumu","Ova (500 m)","29","19","16"],["1. parçanın tohumu","Dağ (2000 m)","6","4","38"]],w=[11,11,8,10,9])
+CIZ["P64"]=tab(["Grup","Su pirelerinin kaynağı","Yaşadığı su","Ortalama başlık uzunluğu (mm)"],
+   [["1","Tek bir dişinin yavruları","Temiz su","0,2"],["2","Aynı dişinin yavruları","Yırtıcı kokulu su","0,9"],["3","2. gruptakilerin torunları","Temiz su","0,2"],["4","1. gruptakilerin torunları","Yırtıcı kokulu su","0,9"]],w=[6,18,14,14])
 o("hipotez_sinama","zor",
-"Bir bilim insanı, tek bir karahindiba bitkisinin kökünü boyuna ikiye bölüyor; parçaları ovaya ve dağa dikiyor. Bir yıl sonra her parçadan gelişen bitkinin tohumlarını bu kez diğer bölgeye ekiyor. Ölçüm sonuçları tablodadır.",
-[("\"Dağda gelişen bitkinin kısa boyu ve uzun kökü kalıtsaldır.\" hipotezi tablodaki veriler tarafından desteklenir mi? Hangi satırı kullandığınızı belirterek açıklayınız.","Desteklenmez; 2. parçanın tohumu ovaya ekildiğinde 29 cm boylu ve 16 cm köklü, yani ovadaki bitkiye benzer bir bitki gelişmiştir.",3,
-  "\"Desteklenmez\" deyip 3. satırı kullanmayan cevap 1 puan; satırı kullanıp yalnız bir ölçümü yorumlayan cevap 2 puan."),
- ("1. ve 2. parçalardan gelişen bitkilerin genleri için ne söylenebilir? Neden?","Aynıdır; iki parça da aynı bitkinin kökünden alınmıştır.",2,
-  "\"Aynıdır\" deyip gerekçe yazmayan cevap 1 puan."),
- ("Dağdaki bitkinin uzun kökünün bitkiye o ortamda nasıl bir yarar sağlayabileceğini yazınız.","Uzun kök, kayalık ve kuru dağ toprağında suya ve tutunacak derin toprağa ulaşmayı kolaylaştırır.",2,
-  "Yalnız \"bitkiyi tutar\" ya da yalnız \"su alır\" diyen ve dağ ortamıyla ilişkilendirmeyen cevap 1 puan.")],"P64")
+"Göllerde yaşayan bazı su piresi türlerinde başın üstünde sivri bir başlık uzayabilir; uzun başlık, su piresinin böcek larvalarınca yutulmasını zorlaştırır. Araştırmacı Elvan Hanım, eşeysiz üreyen tek bir dişi su piresinin soyunu, içinde larva beklemiş (yırtıcı kokulu) suda ve temiz suda yetiştiriyor. Ölçümleri tablodadır.",
+[("\"Uzun başlık, su pirelerinde kalıtsal bir değişiklik sonucu oluşmuştur.\" hipotezinin desteklenip desteklenmediğini, karşılaştırdığınız grupları belirterek açıklayınız.","Desteklenmez; uzun başlıklı 2. grubun torunları (3. grup) temiz suda 0,2 mm başlıklı, yani 1. gruptakiler gibi gelişmiştir. Uzun başlık sonraki kuşaklara kalıtılmamıştır.",3,
+  "2 ve 3. grupları karşılaştırıp özelliğin kalıtılmadığını yazmayan cevap 2 puan; grup belirtmeden \"desteklenmez\" diyen cevap 1 puan."),
+ ("Araştırmacının deneye 4. grubu eklemesinin hangi bilgiyi sağladığını yazınız.","Kısa başlıklı bireylerin torunlarının da yırtıcı kokulu suda uzun başlık geliştirebildiğini gösterir; başlık uzunluğunu belirleyen kalıtsal bir fark değil, ortamdır.",2,
+  "4. grubun başlığının uzadığını yazıp bunu ortamın etkisiyle ilişkilendirmeyen cevap 1 puan."),
+ ("Uzun başlıklı su pireleri daha az yavru verir. Başlığın yalnız yırtıcı kokulu suda uzamasının su pirelerine sağladığı yararı açıklayınız.","Yırtıcı varken uzun başlık yutulmayı zorlaştırıp hayatta kalmayı artırır; yırtıcı yokken başlık kısa kaldığı için daha çok yavru verilebilir.",2,
+  "Yalnız yırtıcıdan korunmayı ya da yalnız yavru sayısını açıklayan cevap 1 puan.")],"P64")
 # O15 — deney tasarlatan
 GEM["P65"]=("""One panel: laboratory materials laid out neatly on a white table, seen from slightly above. From left to right: six identical small empty plastic plant pots in a row; one pot-grown pink hydrangea mother plant with several stems; a pair of garden pruning shears; a bag of neutral potting soil; a small bottle of plain white vinegar; a small sack of garden lime (white powder); a roll of pH indicator paper strips; a watering can. Nothing else on the table. No people, no text, no numbers, no labels readable.""",[])
 o("deney_tasarimi","orta",
@@ -872,5 +872,5 @@ o("deney_tasarimi","orta",
   "Değişkenlerden yalnız birini doğru yazan cevap 1 puan."),
  ("Görseldeki malzemeleri kullanarak deneyin adımlarını yazınız.","1) Ana ortanca bitkisinden makasla eşit büyüklükte altı çelik kesilir. 2) Altı saksıya aynı topraktan eşit miktarda konur. 3) Üç saksının toprağına sirkeli su, üçüne kireç karıştırılır; pH kâğıdıyla toprakların asitli ve kireçli olduğu doğrulanır. 4) Çelikler dikilir, aynı ışık ve sulamayla yetiştirilir. 5) Çiçek açınca renkler karşılaştırılır.",3,
   "Çeliklerin aynı bitkiden alınması ile toprakların farklı hazırlanması adımlarını yazıp sabit tutulacak koşulları (ışık, sulama) belirtmeyen cevap 2 puan; yalnız \"farklı topraklara dikip bakarım\" diyen cevap 1 puan."),
- ("Çeliklerin aynı ana bitkiden alınmasının deney için önemi nedir?","Çeliklerin genleri aynı olur; böylece çiçek rengindeki farkın genlerden değil topraktan kaynaklandığı anlaşılır.",2,
+ ("Çeliklerin aynı ana bitkiden alınmasının deney için önemini açıklayınız.","Çeliklerin genleri aynı olur; böylece çiçek rengindeki farkın genlerden değil topraktan kaynaklandığı anlaşılır.",2,
   "\"Aynı bitki olsun diye\" deyip genlerin aynı olmasının önemini açıklamayan cevap 1 puan.")],"P65")

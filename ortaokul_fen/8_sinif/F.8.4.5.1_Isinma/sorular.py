@@ -197,12 +197,12 @@ q("hata_bulma","bağlam","orta",
 # 6
 CIZ["P05"]=duzenek([dict(et="K",m=100,sv=.35,alt="100 g su\n20 °C → 30 °C"),dict(et="L",m=100,sv=.35,alt="100 g su\n20 °C → 50 °C"),dict(et="M",m=300,sv=.75,alt="300 g su\n20 °C → 30 °C")],gen=(5.4,3.0))
 q("karsilastirma","görselli","orta",
-"Ece, özdeş ısıtıcılar üzerindeki üç beherdeki suyu ısıtıyor ve her beheri, altlarında yazan son sıcaklığa ulaşınca ısıtıcıdan alıyor.\n\n**Hangi beherdeki suya en az ısı verilmiştir?**",
-["K","L","M","K ve M'ye eşit ısı verilmiştir"],
-[None,"L'de kütle K ile aynıdır ama sıcaklık 30 °C artmıştır; daha büyük sıcaklık değişimi daha çok ısı gerektirir.",
- "M'de sıcaklık K'deki kadar artmıştır ama kütle üç kat büyüktür; daha büyük kütle daha çok ısı gerektirir.",
- "K ile M'nin sıcaklık değişimleri eşittir ama kütleleri farklıdır; eşit ısı verilmemiştir."],
-"K ile L'de kütleler eşittir; K'deki suyun sıcaklığı 10 °C, L'dekinin 30 °C artmıştır, bu yüzden K daha az ısı almıştır. K ile M'de sıcaklık değişimleri eşittir (10 °C); K'nin kütlesi daha küçük olduğu için yine K daha az ısı almıştır. Hem kütlesi hem sıcaklık değişimi en küçük olan K, en az ısıyı almıştır.","P05",sira=True,dogru="K")
+"Ece, özdeş ısıtıcılar üzerindeki üç beherdeki suyu ısıtıyor ve her beheri, altında yazan son sıcaklığa ulaşınca ısıtıcıdan alıyor. Sonra beherleri aldıkları ısıya göre dizmek istiyor.\n\n**Beherlerdeki suların aldığı ısıların doğru sıralaması hangisidir?**",
+["K < L = M","K = M < L","K = L < M","K < L < M"],
+[None,"Yalnız sıcaklık değişimine bakılmıştır; K ile M aynı miktarda ısınsa da M'nin kütlesi üç kat büyüktür.",
+ "Yalnız kütleye bakılmıştır; K ile L'nin kütlesi eşittir ama L'nin sıcaklığı üç kat fazla artmıştır.",
+ "M'deki büyük kütlenin tek başına belirleyici olduğu sanılmıştır; L'deki üç kat sıcaklık artışı bu farkı dengeler."],
+"L'nin kütlesi K'ninkine eşittir ama sıcaklık artışı üç katıdır (30 °C ve 10 °C); L, K'nin üç katı ısı almıştır. M'nin sıcaklık artışı K'ninkine eşittir ama kütlesi üç katıdır (300 g ve 100 g); M de K'nin üç katı ısı almıştır. Bu yüzden L ile M eşit, K onlardan az ısı almıştır.","P05",kurgu="KG1",islev="Öğrenci kütle ve sıcaklık değişimi bilgisini yalnız görselden alır.")
 # 7
 CIZ["P06"]=tabw(["Deneme","Madde","Kütle (g)","Sıcaklık artışı (°C)","Isıtma süresi (dk)"],[["1","Su","100","20","4"],["2","Zeytinyağı","100","20","2"],["3","Su","200","20","8"],["4","Su","300","20","12"]],gen=(6,2.1),gw=[.8,1.2,.9,1.5,1.4])
 q("hipotez_sinama","tablolu","orta",
@@ -392,14 +392,15 @@ q("olumsuz_kok","grafikli","zor",
  "L'nin sıcaklığı 28 °C'yi 4 dakikada, K'ninki yaklaşık 2 dakikada artar; bu yargıya ulaşılır."],
 "Grafikte eşit kütleli iki sıvı eşit sürede eşit ısı almış, K'nin sıcaklığı daha hızlı artmıştır; buradan K'nin öz ısısının daha küçük olduğu ve L'yi aynı miktar ısıtmanın daha uzun süreceği sonuçlarına ulaşılır. Sıvılar deney boyunca kaynamadığı için grafikte kaynama sıcaklıklarıyla ilgili hiçbir bilgi yoktur. Öz ısının küçük olması kaynama sıcaklığının düşük olduğunu göstermez.","P18")
 # 25
-GEM["P19"]=("""One panel, a home kitchen, side view. On a stove, two identical steel pots stand on two identical gas burners with identical blue flames of the same size. The left pot is filled with water only up to one fifth of its height; the right pot is filled with water up to four fifths of its height (the pots are drawn slightly cut-away so the water levels are clearly visible). A mother stands behind the stove talking to two children, a boy and a girl, who look at the pots. No steam yet, no text, no numbers.""",["1. tencere","2. tencere"])
+
+GEM["P70"]=("""One photorealistic panel: a school charity fair table outdoors. Exactly THREE identical small stainless-steel pots, each standing on its own identical small electric hot plate, evenly spaced in three equal columns (left, centre, right). In front of the LEFT pot stands exactly ONE empty drinking glass; in front of the CENTRE pot stand exactly TWO empty drinking glasses; in front of the RIGHT pot stand exactly FOUR empty drinking glasses. All seven glasses are identical, empty and clearly countable, with a drop or two of water left inside. The pots are opaque, so the water inside cannot be seen; no thermometers, no steam, no lids. No people, no text, no numbers, no letters.""",["1. kap","2. kap","3. kap"])
 q("gorus_degerlendirme","görselli","orta",
-"Annesi makarna ve çorba için iki tencerede su ısıtırken Kerem ile Lale tahminde bulunuyor. Tencerelerdeki suyun ilk sıcaklıkları aynıdır.\nKerem: \"İki tencere eşit sürede eşit ısı alır ama 1. tenceredeki suyun sıcaklığı daha hızlı artar.\"\nLale: \"2. tencerede daha çok su olduğu için oradaki su daha çabuk kaynar.\"\n\n**Resimdeki duruma göre öğrencilerin tahminleri için ne söylenebilir?**",
-["Yalnız Kerem'in tahmini doğrudur.","Yalnız Lale'nin tahmini doğrudur.","İkisinin tahmini de doğrudur.","İkisinin tahmini de yanlıştır."],
-[None,"Lale kütle ile ısınma arasındaki ilişkiyi ters kurmuştur; çok su daha geç ısınır.",
- "Lale'nin tahmini yanlıştır; 2. tenceredeki daha büyük kütleli su daha uzun sürede kaynar.",
- "Kerem'in tahmini doğrudur; özdeş ocaklar eşit ısı verir ve az olan su daha hızlı ısınır."],
-"Resimde iki tencere özdeş ocaklarda aynı büyüklükteki alevle ısıtılmaktadır; bu yüzden eşit sürede eşit ısı alırlar. 1. tencerede az, 2. tencerede çok su vardır; aynı ısı küçük kütledeki suyun sıcaklığını daha çok artırır. Kerem haklıdır; Lale ise kütle arttıkça aynı sıcaklık artışı için daha çok ısı gerektiğini gözden kaçırmıştır.","P19",sira=True,dogru="Yalnız Kerem'in tahmini doğrudur.")
+"Kermes için su ısıtan öğrenciler, özdeş çelik kaplara önlerindeki bardaklar dolusu su boşaltıyor ve özdeş ocakları aynı anda açıyor. Suların ilk sıcaklığı aynıdır; 1. kaptaki su 4 dakikada 20 °C ısınıyor.\nNil: \"2. kaptaki su aynı 4 dakikada yalnız 10 °C ısınır.\"\nKaan: \"3. kaptaki suyun 20 °C ısınması 16 dakika sürer.\"\nEce: \"3. kap en geç ısınır, çünkü oradaki suyun öz ısısı daha büyüktür.\"\n\n**Hangi öğrencilerin düşünceleri doğrudur?**",
+["Nil ve Kaan","Yalnız Nil","Kaan ve Ece","Nil, Kaan ve Ece"],
+[None,"Kaan'ın hesabı da doğrudur; dört kat kütle aynı sıcaklık artışı için dört kat süre ister.",
+ "Ece kütle ile öz ısıyı karıştırmıştır; ayrıca Nil'in tahmini de doğrudur.",
+ "Ece yanılmaktadır; üç kapta da su vardır, öz ısı su miktarıyla değişmez."],
+"Boş bardak sayısı kaplardaki su kütlesini gösterir: 1, 2 ve 4 bardak. 2. kapta kütle iki kat olduğundan aynı sürede alınan eşit ısı suyu yarısı kadar, 10 °C ısıtır (Nil doğru). 3. kapta kütle dört kat olduğundan 20 °C artış için 4 × 4 = 16 dakika gerekir (Kaan doğru). Öz ısı maddenin cinsine bağlıdır; üç kapta da su olduğu için aynıdır (Ece yanlış).","P70",kurgu="KG6",islev="Öğrenci kaplardaki su miktarı bilgisini yalnız görselden alır.")
 # 26
 CIZ["P20"]=tabw(["Sıvı (100 g)","5 dakikadaki sıcaklık artışı (°C)"],[["Su","10"],["Etil alkol","17"],["Zeytinyağı","21"],["Gliserin","17"]],gen=(4.6,2.0),gw=[1.4,2.4])
 q("veri_yorumlama","tablolu","orta",
@@ -442,14 +443,15 @@ q("neden_sonuc","görselli","kolay",
  "Kaynama sıcaklığı da maddenin miktarına bağlı değildir; fark ısınma hızındadır."],
 "Resimde iki tava özdeş ocaklarda aynı büyüklükteki alevle ısıtılmaktadır; eşit sürede eşit ısı alırlar. İki tavada da aynı cins yağ vardır, fark yalnız yağın miktarındadır. Aynı ısı, kütlesi küçük olan yağın sıcaklığını daha çok artırır; C seçeneği öz ısının miktara bağlı olduğunu sanan öğrenciyi yakalar.","P22")
 # 30
-GEM["P23"]=("""One panel, inside a plastic-covered vegetable greenhouse in late afternoon, wide view. Rows of young tomato plants grow in soil beds. Along the sunny south wall stands a line of six large dark-painted metal barrels with open tops; a farmer in work clothes holds a garden hose and is filling one of the barrels, water visibly flowing in. Through the plastic wall the sky is orange and frost-covered fields are visible outside, suggesting a cold night coming. No text, no numbers.""",[])
+
+GEM["P73"]=("""One photorealistic panel: a campsite kitchen counter with exactly FOUR identical transparent glass cooking pots in a row, evenly spaced in four equal columns. Each pot holds clear water and one identical simple glass thermometer with a red liquid column standing in it. From left to right: pot 1 is one quarter full and its red column is very SHORT; pot 2 is one quarter full (same level as pot 1) and its red column is TALL; pot 3 is three quarters full and its red column is very SHORT; pot 4 is three quarters full (same level as pot 3) and its red column is TALL (same height as pot 2). The two water levels and the two column heights must be clearly different and easy to compare. No flames, no steam, no bubbles, no people, no text, no numbers, no scale marks, no letters.""",["K","L","M","N"])
 q("karar_tercih","görselli","kolay",
-"Seracı Bora Bey, kış gecelerinde seranın içi çok soğumasın diye güneş alan duvarın önüne büyük variller diziyor. Variller gündüz güneşte ısınacak, gece soğurken seraya ısı verecek.\n\n**Bora Bey'in varilleri eşit kütlede hangi maddeyle doldurması en uygundur?**",
-["Su","Kuru kum","Demir talaşı","Bakır parçaları"],
-[None,"Kumun öz ısısı suyunkinin beşte biri kadardır; aynı sıcaklık düşüşünde çok daha az ısı verir.",
- "Demirin öz ısısı küçüktür; gündüz çabuk ısınır ama gece verdiği ısı azdır.",
- "Bakırın öz ısısı en küçüklerdendir; soğurken seraya en az ısıyı verir."],
-"Bir madde soğurken verdiği ısı, ısınırken aldığı ısı gibi öz ısısına bağlıdır. Eşit kütleli maddelerden öz ısısı en büyük olan su, gündüz ısınırken en çok ısıyı depolar ve gece aynı sıcaklık düşüşünde en çok ısıyı verir. Resimde de Bora Bey varilleri hortumla suyla doldurmaktadır.","P23")
+"Kampın aşçısı Bora Bey'in tüpünde çok az gaz kalmış. Sabah, içinde su bulunan dört özdeş tencereden yalnız birini ocağa koyup suyunu kaynatacak; en az gazla kaynayacak olanı arıyor.\n\n**Bora Bey'in hangi tencereyi seçmesi en uygundur?**",
+["K","L","M","N"],
+["K'de su azdır ama soğuktur; kaynayana kadar L'dekinden daha fazla ısınması gerekir.",None,
+ "M'de su hem çok hem soğuktur; kaynaması için en çok ısı gereken tencere budur.",
+ "N'de su ılıktır ama miktarı L'dekinin üç katıdır; aynı sıcaklık artışı için daha çok ısı ister."],
+"Kaynatmak için gereken ısı, suyun kütlesi ve kaynayana kadarki sıcaklık değişimi küçüldükçe azalır. L'deki su hem az hem de başlangıçta ılıktır; K'de yalnız kütle, N'de yalnız ilk sıcaklık elverişlidir. İki ölçütü birlikte sağlayan L, en az ısıyla ve en az gazla kaynar.","P73",sira=True,dogru="L",kurgu="KG8",islev="Öğrenci su miktarı ve ilk sıcaklık bilgisini yalnız görselden alır.")
 # 31
 CIZ["P24"]=cizgiG([0,1,2,3],[[20,25,30,35],[20,30,40,50],[20,22.5,25,27.5],[20,40,60,80]],["200 g su (deney)","K","M","N"],"Isıtma süresi (dk)","Sıcaklık (°C)",stil=("-o","--s","--^","--D"),ylim=(0,90),gen=(5.0,3.1))
 q("varsayim","grafikli","zor",
@@ -501,14 +503,15 @@ q("hipotez_sinama","grafikli","zor",
  "Hipotezdeki değişken ilk sıcaklıktır; kütlenin sabit tutulması deneyin doğru bir parçasıdır."],
 "Grafikteki üç çizgi birbirine paraleldir: 1. kap 10 °C'den 40 °C'ye, 2. kap 30 °C'den 60 °C'ye, 3. kap 50 °C'den 80 °C'ye çıkmıştır. Eşit kütleli sular eşit sürede eşit ısı almış ve hepsinin sıcaklığı 30 °C artmıştır. İlk sıcaklık ısınma hızını değiştirmediği için sonuçlar Ceren'in hipotezini desteklemez.","P27")
 # 36
-GEM["P28"]=("""One panel, a bright family bathroom, side view. A large white bathtub is filled nearly to the top with clear water. On the wide edge of the bathtub stands a single small drinking glass filled with clear water. A boy of about thirteen stands beside the bathtub, one hand pointing at the bathtub and the other hand pointing at the small glass, with a thoughtful expression. No steam, no text, no numbers.""",[])
+
+GEM["P71"]=("""One photorealistic panel, front cut-away view: a long rectangular block of white paraffin wax with a clean transparent front face so the inside is visible, on a laboratory bench. Exactly THREE metal balls of similar size have melted their way down into the wax from the top, evenly spaced in three equal columns, each at the bottom of its own narrow vertical channel. LEFT ball (silvery, light metal): sunk VERY DEEP, near the bottom of the block. CENTRE ball (dark grey metal): sunk to about HALF the depth. RIGHT ball (reddish-grey metal): sunk only a LITTLE, just below the top surface. The three depths must be clearly different. No thermometers, no flames, no people, no text, no numbers, no letters, no arrows.""",["K","L","M"])
 q("karsilastirma","görselli","kolay",
-"Yiğit, akşam banyo yapmadan önce küvetteki suya ve küvetin kenarındaki su bardağına bakıyor. İkisindeki suyun sıcaklığı da 20 °C'dir.\n\n**İki kaptaki suyun sıcaklığını 10 °C artırmak için gereken ısı miktarları için ne söylenebilir?**",
-["Küvetteki su için daha çok ısı gerekir.","Bardaktaki su için daha çok ısı gerekir.","İkisi için eşit ısı gerekir.","İlk sıcaklıklar eşit olduğu için karşılaştırma yapılamaz."],
-[None,"Bardaktaki suyun kütlesi küvettekinden çok küçüktür; aynı sıcaklık artışı için daha az ısı gerekir.",
- "Madde ve sıcaklık artışı aynıdır ama kütleler farklıdır; gereken ısılar eşit olmaz.",
- "İlk sıcaklıkların eşit olması karşılaştırmayı engellemez; fark kütlededir."],
-"Küvette de bardakta da aynı madde (su) vardır ve sıcaklıklarının aynı miktarda (10 °C) artırılması istenmektedir. Bu durumda gereken ısıyı kütle belirler; küvetteki suyun kütlesi bardaktakinden çok büyüktür. Bu yüzden küvetteki suyu ısıtmak için çok daha fazla ısı gerekir.","P28",sira=True,dogru="Küvetteki su için daha çok ısı gerekir.")
+"Bir bilim merkezindeki gösteride eşit kütleli üç metal bilye aynı kaynar suda bekletilip aynı anda parafin kalıbının üstüne bırakılıyor. Bilyeler soğurken verdikleri ısıyla parafini eritip kalıba batıyor ve soğuyunca duruyor.\n\n**Bilyelerin öz ısılarının büyükten küçüğe sıralaması hangisidir?**",
+["K > L > M","M > L > K","L > K > M","K = L = M"],
+[None,"Az batan bilyenin ısısını içinde sakladığı düşünülmüştür; oysa az batan bilye az ısı vermiştir.",
+ "Derinlikler yanlış karşılaştırılmıştır; en derine batan bilye L değil K'dir.",
+ "Kütle ve ilk sıcaklık eşittir ama batma derinlikleri farklıdır; öz ısılar eşit olsaydı üçü de aynı derinliğe batardı."],
+"Bilyelerin kütleleri ve başlangıç sıcaklıkları eşittir; bu yüzden soğurken verdikleri ısının farkı öz ısılarından gelir. Daha çok ısı veren bilye daha çok parafin eritir ve daha derine iner. En derine K, sonra L, en az M battığına göre öz ısıların sıralaması K > L > M olur.","P71",kurgu="KG17",islev="Öğrenci bilyelerin batma derinliği bilgisini yalnız görselden alır.")
 # 37
 CIZ["P29"]=tabw(["Deneme","Madde","Kütle (g)","İlk sıcaklık (°C)"],[["1","Su","100","20"],["2","Zeytinyağı","100","20"],["3","Zeytinyağı","200","20"],["4","Gliserin","100","20"],["5","Su","200","20"]],gen=(5.2,2.4),gw=[.9,1.3,1,1.4])
 q("olumsuz_kok","tablolu","orta",
@@ -530,7 +533,7 @@ q("gorus_degerlendirme","bağlam","zor",
 GEM["P30"]=("""One panel, a home kitchen, side view. Two identical gas burners with identical medium blue flames. On the left burner sits an empty black cast-iron frying pan; a thin wisp of smoke rises from its dry surface and the air above it shimmers with heat. On the right burner sits a large steel pot filled with water nearly to the top; the water surface is completely calm, with no bubbles and no steam. A teenage girl stands between them holding her hand a safe distance above the empty pan with a surprised expression. A wall clock is visible in the background. No text, no numbers.""",[])
 q("neden_sonuc","görselli","zor",
 "Mine, makarna suyu için tencereyi ve sos için boş döküm tavayı özdeş ocaklara koyup ocakları aynı anda yakıyor. İki dakika sonra mutfakta resimdeki durumla karşılaşıyor.\n\n**Boş tavanın sıcaklığının tenceredeki sudan çok daha fazla artmasını en iyi açıklayan ifade hangisidir?**",
-["Tavanın kütlesi tenceredeki sudan küçük ve demirin öz ısısı suyunkinden küçük olduğu için aynı ısıyla sıcaklığı çok daha fazla artmıştır.",
+["Tavanın hem kütlesi hem öz ısısı tenceredeki sudan küçük olduğu için eşit ısı onu daha çok ısıtmıştır.",
  "Demir ısıyı iyi ilettiği için tava ocaktan tenceredeki sudan daha çok ısı almıştır.",
  "Tavanın öz ısısı suyunkinden büyük olduğu için tava ısıyı daha çok depolamıştır.",
  "Su ısıyı aldıkça hemen buharlaştırıp kaybettiği için suyun sıcaklığı artmamıştır."],
@@ -540,12 +543,12 @@ q("neden_sonuc","görselli","zor",
 "Özdeş ocaklar iki dakikada tava ile tencereye eşit ısı vermiştir. Tavadaki demirin kütlesi tenceredeki sudan küçüktür ve demirin öz ısısı suyunkinden küçüktür; iki etki de aynı ısının tavanın sıcaklığını çok daha fazla artırmasına yol açar. Bu soru, ısınmanın hem kütleye hem maddenin cinsine bağlı olduğunu birlikte düşünmeyi gerektirir.","P30")
 # 40
 q("onculu","öncüllü","kolay",
-"Seda, kış tatilinde yaptığı gözlemleri ısınma konusuyla ilişkilendirerek fen defterine şu notu yazıyor: \"Bir maddenin sıcaklığını artırmak için gereken ısı miktarı şunlara bağlıdır:\"\n\nI. Maddenin kütlesi\nII. Maddenin cinsi\nIII. İstenen sıcaklık değişimi\n\n**Seda'nın listesindeki maddelerden hangileri doğrudur?**",
+"Sabun atölyesinde çalışan Seda, 2 kg suyu 20 °C'den 60 °C'ye çıkarmak için ocağı 10 dakika çalıştırıyor. Aynı ocakla bu süreyi kısaltmak için üç değişiklik düşünüyor:\n\nI. Tarifi yarıya indirip 1 kg su ısıtmak\nII. 20 °C yerine 40 °C'deki 2 kg suyla başlamak\nIII. Su yerine öz ısısı daha küçük olan 2 kg yağı 20 °C'den 60 °C'ye ısıtmak\n\n**Seda'nın düşündüğü değişikliklerden hangileri ısıtma süresini kısaltır?**",
 ONC2,
-["Isınma kütleye de bağlıdır, ancak cins ve sıcaklık değişimi de gereken ısıyı etkiler.",
- "Maddenin cinsi de gereken ısıyı etkiler; eşit kütleli su ile zeytinyağı aynı sıcaklık artışı için farklı ısı ister.",
- "Kütle de gereken ısıyı etkiler; çok suyu ısıtmak az suyu ısıtmaktan daha çok ısı gerektirir.",None],
-"Aynı maddenin kütlesi büyüdükçe aynı sıcaklık artışı için daha çok ısı gerekir (I). Eşit kütleli farklı maddeler öz ısıları farklı olduğu için aynı sıcaklık artışında farklı ısı ister (II). Aynı maddenin aynı kütlesinde sıcaklık 10 °C yerine 30 °C artırılmak istenirse daha çok ısı gerekir (III).",sira=True,dogru="I, II ve III")
+["Yalnız sıcaklık değişiminin azalması dikkate alınmıştır; kütlenin ve öz ısının küçülmesi de süreyi kısaltır.",
+ "II gözden kaçırılmıştır; 40 °C'den başlayan su 40 °C yerine yalnız 20 °C ısıtılacaktır.",
+ "I gözden kaçırılmıştır; yarısı kadar suyu aynı sıcaklığa çıkarmak yarısı kadar ısı ister.",None],
+"Ocak her dakika eşit ısı verdiği için gereken ısı azalırsa süre kısalır. I'de kütle yarıya iner, II'de sıcaklık değişimi 40 °C yerine 20 °C olur, III'te öz ısı küçülür. Üç değişiklikte de öteki iki etken aynı kalır; bu yüzden üçü de ısıtma süresini kısaltır.",sira=True,dogru="I, II ve III",kurgu="KG5")
 # 41
 CIZ["P31"]=cubukG(["20 °C → 30 °C","20 °C → 40 °C","20 °C → 50 °C","20 °C → 60 °C"],[2,4,6,8],"Isıtma süresi (dk)",birim=" dk",gen=(5.4,3.0),renk="#ef9a9a")
 q("deney_yorumlama","grafikli","orta",
@@ -561,12 +564,15 @@ q("deney_yorumlama","grafikli","orta",
 # 42
 CIZ["P32"]=duzenek([dict(et="K",m=100,madde="su",sv=.35,t=40),dict(et="L",m=200,madde="su",sv=.7,t=30),dict(et="M",m=100,madde="zeytinyağı",sv=.4,t=60),dict(et="N",m=200,madde="zeytinyağı",sv=.78,t=40)],gen=(6.0,2.9),ust="Hepsinin ilk sıcaklığı 20 °C, özdeş ısıtıcılarla 2 dakika ısıtıldı")
 q("veri_yorumlama","görselli","zor",
-"Kimya laboratuvarında Buse, dört behere farklı kütlelerde su ve zeytinyağı koyup özdeş ısıtıcılarla aynı süre ısıtıyor. Isıtma sonunda termometreler resimdeki değerleri gösteriyor.\n\n**N beherindeki zeytinyağının sıcaklık artışı hangi beherdeki maddenin sıcaklık artışına eşittir?**",
-["K","L","M","Hiçbirine eşit değildir"],
-[None,"L'de de 200 g madde vardır ama su olduğu için sıcaklığı yalnız 10 °C artmıştır.",
- "M'de de zeytinyağı vardır ama kütlesi küçük olduğu için sıcaklığı 40 °C artmıştır.",
- "N'nin sıcaklığı 20 °C artmıştır; K'deki suyun sıcaklığı da 20 °C artmıştır."],
-"Tüm beherler eşit ısı almıştır. Termometrelere göre sıcaklık artışları K'de 20 °C, L'de 10 °C, M'de 40 °C, N'de 20 °C'dir. 200 g zeytinyağının sıcaklık artışı 100 g suyunkine eşittir; zeytinyağının öz ısısı sudan küçük olduğu için iki katı kütledeki zeytinyağı, aynı ısıyla sudaki kadar ısınmıştır.","P32",sira=True,dogru="K")
+"Kimya laboratuvarında Buse, dört behere farklı kütlelerde su ve zeytinyağı koyup özdeş ısıtıcılarla aynı süre ısıtıyor. Sıvıların hepsi başlangıçta 20 °C'dedir. Isıtma sonunda termometreler resimdeki değerleri gösteriyor.\n\n**Buse'nin sonuçlarından hangi çıkarım yapılabilir?**",
+["200 g zeytinyağını 20 °C ısıtan ısı, 100 g suyu da 20 °C ısıtır.",
+ "N'deki zeytinyağı, K'deki sudan daha çok ısı almıştır.",
+ "Kütleleri eşit olan L ve N, aynı miktarda ısınmıştır.",
+ "Zeytinyağının kütlesi iki katına çıkınca öz ısısı da artmıştır."],
+[None,"Kütlesi büyük olanın çok ısı aldığı sanılmıştır; özdeş ısıtıcılar aynı süre çalıştığı için dört beher eşit ısı almıştır.",
+ "Yalnız kütleye bakılmıştır; L'deki su 10 °C, N'deki zeytinyağı 20 °C ısınmıştır.",
+ "M ile N aynı maddedir; sıcaklık artışının yarıya inmesi öz ısıdan değil, kütlenin iki katına çıkmasındandır."],
+"Bütün beherler eşit ısı almıştır. Sıcaklık artışları K'de 20 °C, L'de 10 °C, M'de 40 °C, N'de 20 °C'dir. K'deki 100 g su ile N'deki 200 g zeytinyağı aynı ısıyla aynı miktarda ısınmıştır; suyun öz ısısı zeytinyağınınkinden büyük olduğu için bunun yarısı kadar su yeterli olmuştur.","P32",kurgu="KG3",islev="Öğrenci kütle ve son sıcaklık bilgisini yalnız görselden alır.")
 # 43
 q("hata_bulma","bağlam","zor",
 "Elif, özdeş ısıtıcılarla 100 g su ve 100 g zeytinyağını 3 dakika ısıttığı deneyin raporuna şu cümleleri yazıyor:\nI. İki sıvı 3 dakikada eşit miktarda ısı almıştır.\nII. Suya 15 °C, zeytinyağına 30 °C ısı verilmiştir.\nIII. Zeytinyağının sıcaklığı daha çok arttığı için öz ısısı daha küçüktür.\n\n**Elif'in raporundaki hatalı cümle ve hatanın nedeni aşağıdakilerden hangisidir?**",
@@ -588,14 +594,14 @@ q("varsayim","görselli","kolay",
  "Madde ve kütle aynıdır ama istenen sıcaklık değişimi büyümüştür; gereken ısı değişir."],
 "Su ısıtıcısındaki suyun kütlesi (80 kg) ve cinsi değişmemiştir. Değişen, istenen sıcaklık değişimidir: önceden 20 °C olan artış şimdi 40 °C'dir. Aynı maddenin aynı kütlesinde sıcaklık değişimi büyüdükçe gereken ısı da artar; bu yüzden ısıtıcı daha uzun çalışır.","P33")
 # 45
-CIZ["P34"]=tabw(["Parti","Madde","Kütle (g)","İlk → son sıcaklık (°C)"],[["A","Su","200","20 → 50"],["B","Su","100","20 → 60"],["C","Zeytinyağı","100","20 → 50"],["D","Zeytinyağı","200","20 → 50"]],gen=(5.4,2.1),gw=[.8,1.3,1,1.9])
+CIZ["P34"]=tabw(["Parti","Madde","Kütle (g)","İlk → son sıcaklık (°C)"],[["K","Su","200","20 → 50"],["L","Su","100","20 → 60"],["M","Zeytinyağı","100","20 → 50"],["N","Zeytinyağı","200","20 → 50"]],gen=(5.4,2.1),gw=[.8,1.3,1,1.9])
 q("karar_tercih","tablolu","zor",
 "Bir hazır yemek mutfağında çalışan Cem, tek bir ocakla dört partiyi sırayla ısıtacak. Ocağın her dakika verdiği ısı aynıdır. Partilerin bilgileri tabloda verilmiştir ve zeytinyağının öz ısısı suyunkinden küçüktür.\n\n**Cem ocağı en kısa süre meşgul edecek partiyi önce ısıtmak istiyorsa hangisini seçmelidir?**",
-["C","A","B","D"],
-[None,"A'da madde su ve kütle 200 g'dır; C'den hem kütlesi hem öz ısısı büyüktür.",
- "B'nin kütlesi C'ninkine eşittir ama B sudur ve sıcaklık değişimi daha büyüktür (40 °C).",
- "D, C ile aynı madde ve aynı sıcaklık değişimine sahiptir ama kütlesi iki katıdır."],
-"En kısa sürede ısınacak parti, en az ısı gerektiren partidir. C'yi diğerleriyle karşılaştıralım: A'dan kütlesi ve öz ısısı küçüktür, B'den öz ısısı ve sıcaklık değişimi küçüktür, D'den ise yalnız kütlesi küçüktür. Her karşılaştırmada C daha az ısı gerektirdiği için Cem önce C partisini ısıtmalıdır.","P34",sira=True,dogru="C")
+["K","L","M","N"],
+["K'de madde su ve kütle 200 g'dır; M'den hem kütlesi hem öz ısısı büyüktür.",
+ "L'nin kütlesi M'ninkine eşittir ama L sudur ve sıcaklık değişimi daha büyüktür (40 °C).",None,
+ "N, M ile aynı madde ve aynı sıcaklık değişimine sahiptir ama kütlesi iki katıdır."],
+"En kısa sürede ısınacak parti, en az ısı gerektiren partidir. M'yi diğerleriyle karşılaştıralım: K'den kütlesi ve öz ısısı küçüktür, L'den öz ısısı ve sıcaklık değişimi küçüktür, N'den ise yalnız kütlesi küçüktür. Her karşılaştırmada M daha az ısı gerektirdiği için Cem önce M partisini ısıtmalıdır.","P34",sira=True,dogru="M",kurgu="KG8",islev="Öğrenci parti özellikleri bilgisini yalnız görselden alır.")
 # 46
 q("deney_tasarimi","öncüllü","kolay",
 "Dilan, \"Kütle arttıkça maddenin sıcaklığını aynı miktar artırmak için gereken ısı artar.\" hipotezini sınamak için bir deney planlıyor.\n\nI. Isıtılan maddenin cinsi\nII. Isıtıcıların gücü\nIII. Isıtılan maddenin kütlesi\n\n**Dilan'ın deneyinde yukarıdakilerden hangilerini sabit tutması gerekir?**",
@@ -605,17 +611,18 @@ ONC,
  "Kütle bağımsız değişkendir, değiştirilmelidir; maddenin cinsi ise sabit tutulmalıdır."],
 "Dilan'ın hipotezinde araştırılan değişken kütledir; bu nedenle kütle bilerek değiştirilir (III). Sonucun yalnız kütleden kaynaklandığından emin olmak için maddenin cinsi (I) ve ısıtıcıların gücü (II) aynı tutulmalıdır. Bu iki değişken sabit tutulmazsa süre farkının nedeni ayırt edilemez.",sira=True,dogru="I ve II")
 # 47
-CIZ["P35"]=duzenek([dict(et="1",m=150,madde="su",sv=.5,t=40,alt="150 g su"),dict(et="2",m=150,madde="gliserin",sv=.42,t=55,alt="150 g gliserin")],gen=(4.6,3.2),ust="İkisinin de ilk sıcaklığı 20 °C, ısıtma süresi 4 dakika")
-q("deney_yorumlama","görselli","kolay",
-"Fen kulübündeki Alp, eşit kütleli su ve gliserini özdeş ısıtıcılarda aynı anda ısıtmaya başlıyor. Dört dakika sonra termometrelere bakıyor.\n\n**Alp'in gözleminden çıkarılabilecek sonuç aşağıdakilerden hangisidir?**",
-["Eşit kütleli su ve gliserin eşit ısıyla farklı miktarda ısınmıştır.",
- "Gliserin sudan daha çok ısı almıştır.",
- "Gliserinin kütlesi sudan büyüktür.",
- "Su ve gliserinin öz ısıları eşittir."],
-[None,"Isıtıcılar özdeş, süreler eşittir; iki sıvı eşit ısı almıştır.",
- "Kütleler eşittir (150 g); fark kütleden kaynaklanmaz.",
- "Öz ısılar eşit olsaydı eşit ısı alan eşit kütleli sıvıların sıcaklıkları da eşit artardı."],
-"Termometrelere göre suyun sıcaklığı 20 °C, gliserinin sıcaklığı 35 °C artmıştır. Kütleleri eşit olan iki sıvı özdeş ısıtıcılarla aynı süre ısıtıldığı için eşit ısı almıştır. Eşit ısıyla farklı miktarda ısınmaları, ısınmanın maddenin cinsine bağlı olduğunu gösterir.","P35")
+
+CIZ["P72"]=cizgiG([0,2,4,6,8],[[80,60,45,34,26],[80,71,63,56,50]],["K sıvısı","L sıvısı"],"Soğuma süresi (dk)","Sıcaklık (°C)",ylim=(0,90),gen=(5.2,3.1))
+q("deney_yorumlama","grafikli","kolay",
+"Fen kulübündeki Alp, eşit kütleli K ve L sıvılarını özdeş kaplarda 80 °C'den başlayarak aynı masada soğumaya bırakıyor ve ölçümlerini grafiğe geçiriyor. Ertesi gün aynı sıvıları 20 °C'den başlayıp özdeş ısıtıcılarla ısıtacak.\n\n**Alp'in ertesi gün gözlemesi beklenen durum hangisidir?**",
+["L'nin sıcaklığı K'ninkinden daha yavaş artar.",
+ "L'nin sıcaklığı K'ninkinden daha hızlı artar.",
+ "İki sıvının sıcaklığı aynı hızla artar.",
+ "K'nin sıcaklığı hiç değişmez, yalnız L ısınır."],
+[None,"Yavaş soğuyanın hızlı ısınacağı sanılmıştır; öz ısısı büyük madde hem yavaş soğur hem yavaş ısınır.",
+ "Kütlelerin ve ısıtıcıların eşit olması yeterli görülmüştür; soğuma çizgileri sıvıların cinsinin farklı olduğunu gösterir.",
+ "Hızlı soğuyan sıvının ısı alamadığı düşünülmüştür; K de ısı alır ve L'den daha çabuk ısınır."],
+"Grafikte L, K'den daha yavaş soğumuştur. Kütleler ve ortam aynı olduğundan bu fark, L'nin öz ısısının daha büyük olduğunu gösterir. Öz ısısı büyük maddenin sıcaklığı ısı verirken de alırken de az değişir; bu yüzden özdeş ısıtıcılarla ısıtılınca L'nin sıcaklığı daha yavaş artar.","P72",kurgu="KG5",islev="Öğrenci sıvıların soğuma hızı bilgisini yalnız görselden alır.")
 # 48
 CIZ["P36"]=cizgiG([0,2,4,6,8],[[20,30,40,50,60],[20,25,30,35,40]],["150 g su","300 g su"],"Isıtma süresi (dk)","Sıcaklık (°C)",ylim=(0,70),gen=(5.0,3.0))
 q("hipotez_sinama","grafikli","orta",
@@ -651,15 +658,16 @@ def o(tip,z,k,p,g=None):
     if g: d["g"]=g
     O.append(d)
 # O1 — deney tasarlatan
-GEM["P38"]=("""Top-down view of a school laboratory bench with materials neatly laid out and clearly separated: three identical empty glass beakers; three identical small electric hot plates; three glass laboratory thermometers; a digital stopwatch; a digital kitchen scale with a flat weighing pan; a large transparent jug of tap water. No people, no text, no numbers, no readable labels or scales.""",[])
+
+GEM["P74"]=("""One photorealistic panel, slightly from above: a sunny school garden with a wooden table in full sunlight. Laid out separately on the table: two identical EMPTY shallow white metal trays; an open small bag of dry sand; a clear jug of water; a digital kitchen scale with a blank display; two identical glass thermometers without readable marks; a wristwatch-style stopwatch with a blank display; a notebook and pencil. The trays are empty and nothing is being measured yet. No people, no text, no numbers, no letters.""",[])
 o("deney_tasarimi","orta",
-"Fen kulübü danışmanı Kadir Bey, öğrencilerden \"Kütle, suyun ısınmasını nasıl etkiler?\" sorusunu fotoğraftaki malzemelerle araştırmalarını istiyor.",
-[("Bu araştırma için sınanabilir bir hipotez yazınız.","Örnek: Suyun kütlesi arttıkça sıcaklığını 20 °C artırmak için geçen süre (gereken ısı) da artar.",2,
-  "Kütle ile süre ya da ısı arasında ilişki kurup ölçülecek niceliği belirtmeyen, yalnız \"kütle ısınmayı etkiler\" diyen cevap 1 puan."),
- ("Deneyin bağımsız, bağımlı ve kontrol değişkenlerini yazınız.","Bağımsız: suyun kütlesi (örneğin 100 g, 200 g, 300 g). Bağımlı: sıcaklığın belirli bir miktar artması için geçen süre. Kontrol: maddenin cinsi (su), ilk sıcaklık, ısıtıcıların gücü, beherlerin cinsi.",3,
+"Yaz tatilinde deniz kıyısında kumun ayağını yaktığını, suyun ise serin olduğunu fark eden Kadir, \"Güneş altında kum mu su mu daha çabuk ısınır?\" sorusunu okul bahçesinde fotoğraftaki malzemelerle araştıracak.",
+[("Kadir'in sorusuna uygun, sınanabilir bir hipotez yazınız.","Örnek: Eşit kütledeki kum ve su güneş altında aynı süre bekletilirse kumun sıcaklığı sudan daha çok artar.",2,
+  "Kum ile suyu karşılaştırıp ölçülecek niceliği (sıcaklık artışı) belirtmeyen cevap 1 puan."),
+ ("Deneyin bağımsız, bağımlı ve kontrol değişkenlerini yazınız.","Bağımsız: maddenin cinsi (kum, su). Bağımlı: aynı sürede oluşan sıcaklık artışı. Kontrol: kütle, ilk sıcaklık, tepsinin büyüklüğü ve rengi, güneşte kalma süresi ve yeri.",3,
   "Bağımsız ve bağımlı değişkeni doğru yazıp tek kontrol değişkeni yazan cevap 2 puan; yalnız bağımsız değişkeni doğru yazan cevap 1 puan."),
- ("Deneyin adımlarını sırasıyla yazınız ve fotoğraftaki terazinin hangi adımda kullanılacağını belirtiniz.","1) Terazi ile üç behere 100 g, 200 g ve 300 g su tartılır. 2) Suların ilk sıcaklıkları ölçülüp eşit olduğu kontrol edilir. 3) Beherler özdeş ısıtıcılara konup ısıtıcılar ve kronometre aynı anda başlatılır. 4) Her beherdeki suyun sıcaklığı 20 °C arttığında geçen süre not edilir ve süreler karşılaştırılır.",3,
-  "Tartma, ilk sıcaklık ölçme, eşzamanlı ısıtma ve süre ölçme adımlarından üçünü doğru sırada yazan cevap 2 puan; terazinin kullanım adımını belirtmeyen ya da yalnız iki adım yazan cevap 1 puan.")],"P38")
+ ("Deneyin adımlarını sırasıyla yazınız ve fotoğraftaki terazinin hangi adımda kullanılacağını belirtiniz.","1) Terazi ile tepsilere eşit kütlede kum ve su konur. 2) İki maddenin ilk sıcaklığı ölçülür; eşit değilse gölgede bekletilip eşitlenir. 3) Tepsiler aynı anda güneşe, yan yana konur ve saat başlatılır. 4) Eşit aralıklarla sıcaklıklar okunup yazılır, artışlar karşılaştırılır.",3,
+  "Tartma, ilk sıcaklık ölçme, birlikte güneşe koyma ve düzenli ölçme adımlarından üçünü yazan cevap 2 puan; terazinin yerini belirtmeyen ya da yalnız iki adım yazan cevap 1 puan.")],"P74")
 # O2
 CIZ["P39"]=cizgiG([0,1,2,3,4],[[20,25,30,35,40],[20,30,40,50,60],[20,32,44,56,68]],["Su","Zeytinyağı","X sıvısı"],"Isıtma süresi (dk)","Sıcaklık (°C)",ylim=(0,80),gen=(5.0,3.0))
 o("veri_yorumlama","orta",
@@ -686,19 +694,19 @@ o("cozum_tasarimi","zor",
 "Bir köy okulunun sınıfı gündüz güneşle ısınıyor ama gece çok soğuduğu için sabah dersleri soğuk geçiyor. Fen öğretmeni Halil Bey, gündüz güneşin ısısını depolayıp gece sınıfa geri veren ucuz bir sistem tasarlamayı öneriyor. Kullanılabilecek malzemelerin bilgileri tablodadır.",
 [("Sistemde ısı depolamak için tablodaki malzemelerden hangisini seçersiniz? Seçiminizi öz ısıyla gerekçelendiriniz.","Su seçilmelidir. Öz ısısı en büyük olan sudur; eşit kütlede ve eşit sıcaklık değişiminde en çok ısıyı depolar ve gece soğurken en çok ısıyı sınıfa verir. Ayrıca her yerde bulunur ve çok ucuzdur.",3,
   "Suyu seçip gerekçede öz ısıya değinmeyen (yalnız ucuzluğu yazan) cevap 1 puan; suyu seçip öz ısıyla gerekçelendiren ama gecenin ısı verme işlevine değinmeyen cevap 2 puan."),
- ("Seçtiğiniz malzemeyi kullanarak sistemi tasarlayınız: malzemeyi nereye, hangi kaplarda ve nasıl yerleştireceğinizi yazınız.","Örnek tasarım: Koyu renge boyanmış kapaklı bidonlar ya da variller suyla doldurulur ve gün boyu güneş alan pencerenin önüne dizilir. Gündüz güneşte ısınan su, gece sınıf soğudukça ısısını sınıfa verir. Kapların sayısı (su kütlesi) artırılırsa depolanan ısı da artar.",3,
+ ("İlk soruda seçilen malzemeyle sistemi tasarlayınız; malzemenin nereye, hangi kaplarda ve nasıl yerleştirileceğini yazınız.","Örnek tasarım: Koyu renge boyanmış kapaklı bidonlar ya da variller suyla doldurulur ve gün boyu güneş alan pencerenin önüne dizilir. Gündüz güneşte ısınan su, gece sınıf soğudukça ısısını sınıfa verir. Kapların sayısı (su kütlesi) artırılırsa depolanan ısı da artar.",3,
   "Kapların güneş alan yere konacağını ve gece ısı vereceğini yazıp kütle ile depolanan ısı ilişkisine değinmeyen cevap 2 puan; yalnız \"su bidonları koyarız\" diyen cevap 1 puan."),
- ("Tasarımınızın işe yarayıp yaramadığını nasıl sınarsınız?","Birkaç gün sistem kullanılmadan, birkaç gün sistemle sabah ilk dersten önce sınıfın sıcaklığı aynı saatte termometreyle ölçülür ve karşılaştırılır; hava koşulları benzer günler seçilmelidir.",2,
+ ("Tasarımınızın işe yarayıp yaramadığını sınamak için yapılacak ölçümü yazınız.","Birkaç gün sistem kullanılmadan, birkaç gün sistemle sabah ilk dersten önce sınıfın sıcaklığı aynı saatte termometreyle ölçülür ve karşılaştırılır; hava koşulları benzer günler seçilmelidir.",2,
   "Sistemli ve sistemsiz ölçüm karşılaştırmasını önerip ölçüm koşullarını (aynı saat, benzer hava) belirtmeyen cevap 1 puan.")],"P41")
 # O5
 CIZ["P42"]=tabw(["Deneme","Madde","Kütle (g)","Sıcaklık artışı (°C)","Süre (dk)"],[["1","Su","100","10","2"],["2","Su","100","20","4"],["3","Su","100","30","6"],["4","Su","200","10","4"]],gen=(5.8,2.1),gw=[.8,.9,.9,1.6,.9])
 o("hipotez_sinama","orta",
 "Yusuf, özdeş ısıtıcılarla yaptığı dört denemenin sonuçlarını tabloya yazıyor. Arkadaşı Derya, \"Suyu ısıtmak için gereken ısı yalnız suyun kütlesine bağlıdır; ne kadar ısıtmak istediğimizin önemi yoktur.\" diyor.",
-[("Derya'nın görüşünü sınamak için tablodaki hangi denemeler karşılaştırılmalıdır? Neden?","1, 2 ve 3. denemeler karşılaştırılmalıdır. Bu denemelerde madde ve kütle aynıdır; yalnız istenen sıcaklık artışı değişmiştir.",2,
+[("Derya'nın görüşünü sınamak için karşılaştırılması gereken denemeleri nedeniyle birlikte yazınız.","1, 2 ve 3. denemeler karşılaştırılmalıdır. Bu denemelerde madde ve kütle aynıdır; yalnız istenen sıcaklık artışı değişmiştir.",2,
   "Doğru denemeleri seçip gerekçede kütlenin sabit olduğunu belirtmeyen ya da yalnız iki denemeyi (örneğin 1 ve 2) seçip doğru gerekçe yazan cevap 1 puan."),
  ("Tablodaki veriler Derya'nın görüşünü destekliyor mu? Verilerle açıklayınız.","Desteklemiyor. Kütle 100 g'da sabitken sıcaklık artışı 10 °C'den 30 °C'ye çıkınca süre 2 dakikadan 6 dakikaya çıkmıştır; özdeş ısıtıcıyla daha uzun süre daha çok ısı demektir. Gereken ısı sıcaklık değişimine de bağlıdır.",3,
   "\"Desteklemez\" deyip verilerden yalnız birini kullanarak açıklayan cevap 2 puan; yalnız \"desteklemez\" diyen cevap 1 puan."),
- ("1 ve 4. denemeler hangi değişkenin etkisini gösterir? Bu iki denemeden çıkan sonucu yazınız.","Kütlenin etkisini gösterir. Aynı sıcaklık artışı (10 °C) için 200 g su 100 g suyun iki katı süre (4 dk) ısıtılmıştır; kütle arttıkça gereken ısı artar.",2,
+ ("1 ve 4. denemeleri karşılaştırınız ve hangi değişkenin etkisini gösterdiklerini açıklayınız.","Kütlenin etkisini gösterir. Aynı sıcaklık artışı (10 °C) için 200 g su 100 g suyun iki katı süre (4 dk) ısıtılmıştır; kütle arttıkça gereken ısı artar.",2,
   "Değişkeni doğru belirleyip sonucu yazmayan cevap 1 puan.")],"P42")
 # O6
 CIZ["P43"]=duzenek([dict(et="K",m=100,madde="su",sv=.35,t=50,alt="100 g su"),dict(et="L",m=300,madde="su",sv=.8,t=50,alt="300 g su"),dict(et="M",m=100,madde="gliserin",sv=.3,t=50,alt="100 g gliserin")],gen=(5.4,3.2),ust="İlk sıcaklıklar 20 °C; her beher 50 °C'ye ulaşınca ısıtıcı kapatıldı")
@@ -718,7 +726,7 @@ o("deney_tasarimi","zor",
   "Soruyu doğru yazıp sınanabilir bir hipotez yazmayan ya da hipotezi yazıp soruyu yazmayan cevap 1 puan."),
  ("Deneyin adımlarını ve kontrol değişkenlerini yazınız.","Bloklar teraziyle tartılıp kütlelerinin eşit olduğu doğrulanır; ilk sıcaklıklar ölçülür. Bloklar özdeş plakalara konup plakalar ve kronometre aynı anda başlatılır; örneğin her dakika iki termometre okunup kaydedilir. Kontrol değişkenleri: kütle, ilk sıcaklık, ısıtıcı plakaların gücü, ısıtma süresi.",3,
   "Adımları doğru yazıp kontrol değişkenlerinden ikisini yazan cevap 2 puan; yalnız \"ikisini ısıtıp bakarız\" diyen, ölçüm yöntemi içermeyen cevap 1 puan."),
- ("Deney sonunda bakırın sıcaklığı alüminyumunkinden daha çok artmışsa iki metalin öz ısıları hakkında ne söylenebilir? Bu sonuç tencere tasarımında nasıl kullanılabilir?","Bakırın öz ısısı alüminyumunkinden küçüktür. Çabuk ısınması istenen tencerelerin tabanında öz ısısı küçük olan bakır kullanılabilir; aynı ısıyla sıcaklığı daha çabuk artar.",2,
+ ("Deney sonunda bakırın sıcaklığı alüminyumunkinden daha çok artmışsa iki metalin öz ısılarını karşılaştırınız ve bu bilginin tencere tasarımında nasıl kullanılabileceğini yazınız.","Bakırın öz ısısı alüminyumunkinden küçüktür. Çabuk ısınması istenen tencerelerin tabanında öz ısısı küçük olan bakır kullanılabilir; aynı ısıyla sıcaklığı daha çabuk artar.",2,
   "Öz ısı karşılaştırmasını doğru yapıp tasarımla ilişkilendirmeyen cevap 1 puan.")],"P44")
 # O8
 CIZ["P45"]=duzenek([dict(et="1",m=100,madde="su",sv=.35,isitici="500 W",alt="100 g su\nilk sıcaklık 20 °C"),dict(et="2",m=150,madde="zeytinyağı",sv=.6,isitici="1000 W",alt="150 g zeytinyağı\nilk sıcaklık 30 °C")],gen=(4.6,3.0))
@@ -726,9 +734,9 @@ o("hata_bulma","orta",
 "Reyhan, \"Isınma maddenin cinsine bağlı mıdır?\" sorusunu araştırmak için iki düzenek kuruyor. Zeytinyağının sıcaklığının daha hızlı arttığını görünce \"Zeytinyağının öz ısısı küçüktür.\" sonucuna varıyor.",
 [("Reyhan'ın düzeneklerindeki üç hatayı yazınız.","1) Sıvıların kütleleri farklıdır (100 g ve 150 g). 2) Isıtıcıların güçleri farklıdır (500 W ve 1000 W). 3) İlk sıcaklıklar farklıdır (20 °C ve 30 °C).",3,
   "İki hatayı doğru yazan cevap 2 puan, bir hatayı doğru yazan cevap 1 puan."),
- ("Bu hatalar Reyhan'ın vardığı sonucu neden güvenilmez kılar?","Birden fazla değişken aynı anda değiştiği için zeytinyağının daha hızlı ısınmasının nedeni bilinemez; fark cinsten değil, örneğin gücü iki kat olan ısıtıcıdan kaynaklanmış olabilir.",2,
+ ("Bu hataların Reyhan'ın vardığı sonucu neden güvenilmez kıldığını açıklayınız.","Birden fazla değişken aynı anda değiştiği için zeytinyağının daha hızlı ısınmasının nedeni bilinemez; fark cinsten değil, örneğin gücü iki kat olan ısıtıcıdan kaynaklanmış olabilir.",2,
   "Birden fazla değişkenin değiştiğini belirtip örnek vermeyen cevap 1 puan."),
- ("Deneyi düzeltmek için düzeneklerde neleri değiştirirsiniz?","İki behere eşit kütlede (örneğin 100 g) su ve zeytinyağı konur, ilk sıcaklıklar eşitlenir ve iki düzenekte de özdeş ısıtıcılar (aynı güçte) kullanılır; yalnız sıvının cinsi farklı kalır.",2,
+ ("Deneyi düzeltmek için düzeneklerde yapılması gereken değişiklikleri yazınız.","İki behere eşit kütlede (örneğin 100 g) su ve zeytinyağı konur, ilk sıcaklıklar eşitlenir ve iki düzenekte de özdeş ısıtıcılar (aynı güçte) kullanılır; yalnız sıvının cinsi farklı kalır.",2,
   "Üç düzeltmeden ikisini yazan cevap 1 puan.")],"P45")
 # O9
 o("model_benzetme","orta",
@@ -745,7 +753,7 @@ o("varsayim","kolay",
 "Barış sabah kahvaltısı için özdeş iki çaydanlığa farklı miktarda su koyup aynı anda ocağa koyuyor. Birkaç dakika sonra mutfakta resimdeki durum görülüyor. Çaydanlıklardaki suyun ilk sıcaklığı aynıdır.",
 [("Soldaki çaydanlıktaki suyun daha önce kaynamasının nedenini yazınız.","Ocaklar özdeş olduğu için çaydanlıklar eşit sürede eşit ısı alır. Soldaki suyun kütlesi küçük olduğu için aynı ısıyla sıcaklığı daha çabuk artar ve önce kaynama sıcaklığına ulaşır.",2,
   "Nedeni kütleyle açıklayıp eşit ısı alındığını belirtmeyen cevap 1 puan."),
- ("Sağdaki çaydanlık, ocağın alevi büyütülmüş bir göze konsaydı suyun kaynama süresi nasıl değişirdi? Neden?","Kısalırdı; büyük alev birim zamanda daha çok ısı verir, suyun kaynama sıcaklığına ulaşması için gereken ısı daha kısa sürede sağlanır.",2,
+ ("Sağdaki çaydanlık, ocağın alevi büyütülmüş bir gözüne konsaydı kaynama süresinin nasıl değişeceğini nedeniyle açıklayınız.","Kısalırdı; büyük alev birim zamanda daha çok ısı verir, suyun kaynama sıcaklığına ulaşması için gereken ısı daha kısa sürede sağlanır.",2,
   "Süre değişimini doğru tahmin edip birim zamanda verilen ısıyla açıklamayan cevap 1 puan."),
  ("Sağdaki çaydanlığa soğuk su yerine aynı miktarda ılık su konsaydı kaynama süresi nasıl değişirdi? Açıklayınız.","Kısalırdı; ılık suyun kaynama sıcaklığına kadar olan sıcaklık değişimi daha küçüktür, daha küçük sıcaklık değişimi için daha az ısı gerekir.",3,
   "Doğru tahmini yapıp sıcaklık değişimiyle açıklamayan cevap 2 puan; \"ılık su daha çabuk ısınır\" gibi hızla ilgili yanlış bir gerekçe yazan cevap 1 puan.")],"P46")
@@ -772,9 +780,9 @@ o("karar_tercih","zor",
 "Restoran mutfağında çalışan şef Hakan Bey, iki farklı iş için tava seçecek: sabah kahvaltısında yumurtaları çok çabuk pişirmek ve akşam masaya kızgın hâlde gelip uzun süre sıcak kalacak et servisi yapmak. Elindeki tavaların bilgileri tablodadır.",
 [("Hızlı ısınması gereken iş için hangi tavayı seçersiniz? Gerekçesini öz ısı ve kütleyle yazınız.","3 numaralı bakır tava. Öz ısısı en küçük olan bakırdır ve kütlesi döküm tavadan çok küçüktür; aynı ısıyla sıcaklığı en çabuk artar.",3,
   "Bakırı seçip yalnız öz ısıyla ya da yalnız kütleyle gerekçelendiren cevap 2 puan; alüminyumu seçip kütlenin küçüklüğüyle gerekçelendiren cevap 1 puan."),
- ("Akşam servisinde tava ocaktan alındıktan sonra uzun süre sıcak kalmalıdır. Döküm demir tava öz ısısı küçük olduğu hâlde neden uygun olabilir?","Döküm tavanın kütlesi çok büyüktür (2000 g). Kütle büyük olduğu için aynı sıcaklık düşüşünde tava çok daha fazla ısı verir; bu yüzden geç soğur ve yemeği uzun süre sıcak tutar.",3,
+ ("Akşam servisinde tava ocaktan alındıktan sonra uzun süre sıcak kalmalıdır. Döküm demir tavanın, öz ısısı küçük olduğu hâlde buna neden uygun olabileceğini açıklayınız.","Döküm tavanın kütlesi çok büyüktür (2000 g). Kütle büyük olduğu için aynı sıcaklık düşüşünde tava çok daha fazla ısı verir; bu yüzden geç soğur ve yemeği uzun süre sıcak tutar.",3,
   "Kütlenin büyük olduğunu belirtip verilen ısıyla ilişkilendirmeyen cevap 2 puan; yalnız \"demir ağırdır\" diyen cevap 1 puan."),
- ("Döküm tavanın ısınması için gereken süre hakkında ne söylenebilir? Bu durum hangi işte dezavantajdır?","Döküm tava, kütlesi büyük olduğu için uzun sürede ısınır; hızlı pişirilmesi gereken sabah kahvaltısında dezavantajdır.",1,
+ ("Döküm tavanın ısınma süresini öteki tavalarla karşılaştırınız ve bunun hangi işte dezavantaj olduğunu yazınız.","Döküm tava, kütlesi büyük olduğu için uzun sürede ısınır; hızlı pişirilmesi gereken sabah kahvaltısında dezavantajdır.",1,
   "Bu madde tam puan ya da sıfır puanla değerlendirilir; uzun ısınma süresi ve kahvaltı işi birlikte yazılmalıdır.")],"P48")
 # O14
 GEM["P49"]=("""One panel, a car repair workshop, side view of an open car bonnet. A mechanic in blue overalls pours a clear liquid from a plain unlabelled jug into the car's radiator filler cap at the front of the engine. The front radiator with its thin metal fins is visible behind the grille, connected by black rubber hoses to the engine block. A young apprentice stands beside him watching attentively. Bright, clear, simple illustration. No text, no numbers, no brand logos.""",[])
@@ -790,11 +798,11 @@ o("neden_sonuc","zor",
 CIZ["P50"]=cizgiG([0,1,2,3,4,5],[[20,28,36,44,52,60]],["P sıvısı"],"Isıtma süresi (dk)","Sıcaklık (°C)",ylim=(0,70),gen=(5.0,3.0))
 o("deney_yorumlama","kolay",
 "Ahmet Bey, 200 g P sıvısını bir ısıtıcıyla ısıtıp sıcaklığını her dakika ölçüyor. Sıvı deney boyunca kaynamıyor ve ısıtıcı her dakika eşit miktarda ısı veriyor.",
-[("P sıvısının sıcaklığı 1 dakikada kaç °C artmaktadır? 20 °C'den 60 °C'ye çıkması ne kadar sürmüştür?","Her dakika 8 °C artmaktadır; 20 °C'den 60 °C'ye çıkması 5 dakika sürmüştür.",2,
+[("P sıvısının sıcaklığının 1 dakikada kaç °C arttığını ve 20 °C'den 60 °C'ye kaç dakikada çıktığını yazınız.","Her dakika 8 °C artmaktadır; 20 °C'den 60 °C'ye çıkması 5 dakika sürmüştür.",2,
   "İki değerden yalnız birini doğru yazan cevap 1 puan."),
  ("Ahmet Bey deneyi aynı ısıtıcıyla 100 g P sıvısıyla tekrarlarsa sıvının sıcaklığı 1 dakikada kaç °C artar? Açıklayınız.","16 °C artar. Kütle yarıya inince aynı ısı sıvının sıcaklığını iki kat artırır.",3,
   "Sıcaklığın daha çok artacağını belirtip değeri bulamayan ya da yanlış bulan cevap 2 puan; değeri doğru yazıp açıklama yapmayan cevap 1 puan."),
- ("Grafikteki çizginin düz olması (sıcaklığın her dakika eşit artması) ne gösterir?","Sıvı her dakika eşit ısı aldığı için sıcaklığı her dakika eşit miktarda artmıştır; aynı maddenin aynı kütlesinde eşit ısı eşit sıcaklık artışı sağlar.",2,
+ ("Grafikteki çizginin düz olmasının (sıcaklığın her dakika eşit artmasının) ne gösterdiğini açıklayınız.","Sıvı her dakika eşit ısı aldığı için sıcaklığı her dakika eşit miktarda artmıştır; aynı maddenin aynı kütlesinde eşit ısı eşit sıcaklık artışı sağlar.",2,
   "Eşit ısı ile eşit sıcaklık artışını ilişkilendirmeyen, yalnız \"düzenli ısınmıştır\" diyen cevap 1 puan.")],"P50")
 
 # ---- çözümlerdeki seçenek harflerini kurucunun dağıttığı son harflere çevir (kur2.py harfler() ile aynı tohum)

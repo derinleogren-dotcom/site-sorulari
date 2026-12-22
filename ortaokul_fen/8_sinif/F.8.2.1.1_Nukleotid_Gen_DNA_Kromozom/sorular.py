@@ -281,39 +281,32 @@ q("veri_yorumlama","grafikli","orta",
  "Patates (bitki) 48 kromozomla insandan (46) fazla kromozoma sahiptir."],
 "Grafikte köpek 78 kromozomla insandan (46) fazla, patates ve şempanze ise eşit (48) kromozoma sahiptir. Bu veriler kromozom sayısıyla canlının gelişmişliği ya da büyüklüğü arasında bir ilişki olmadığını gösterir. C seçeneği güçlü çeldiricidir; aynı sayıda kromozom taşıyan canlılar farklı türlerden olabilir, çünkü kromozomlardaki genler farklıdır.","P06")
 # 7
-CIZ["P07"]=bolunme_hucre()
-q("deney_yorumlama","görselli","orta",
-"Selin, öğretmeninin hazırladığı soğan kökü preparatını mikroskopta inceliyor ve gördüğü iki hücreyi defterine çiziyor. K hücresinin çekirdeğinde ince iplikler, L hücresinde ise kısa ve kalın yapılar dikkatini çekiyor.\n\n**Selin'in çizimindeki farkın en uygun açıklaması hangisidir?**",
-["L hücresi bölünmeye hazırlanmaktadır; DNA paketlenerek kromozomlar belirginleşmiştir.",
- "K hücresinde DNA yoktur; DNA yalnızca bölünen hücrelerde bulunur.",
- "L hücresinde DNA, K hücresindekinden farklı bir kalıtsal bilgi taşır.",
- "K hücresindeki iplikler kromozom değil, hücre zarının parçalarıdır."],
-[None,"K'deki ince iplikler de DNA'dır; DNA bütün canlı hücrelerin çekirdeğinde bulunur.",
- "Aynı soğanın hücreleri aynı DNA'yı taşır; değişen DNA'nın içeriği değil, paketlenme durumudur.",
- "Çekirdeğin içindeki ince iplikler, henüz paketlenmemiş kalıtsal maddedir; hücre zarı çekirdeğin dışındadır."],
-"Selin'in çizimindeki K hücresinin çekirdeğinde ince iplik biçiminde dağınık DNA, L hücresinde ise kısa ve kalın kromozomlar görülür. Hücre bölünmeye hazırlanırken DNA proteinlerle paketlenir, kısalıp kalınlaşır ve kromozom olarak mikroskopta belirginleşir. B seçeneği yaygın bir yanılgıdır; bölünmeyen hücrede de DNA vardır, yalnızca ince ve dağınık olduğu için ayırt edilmesi zordur.","P07")
+CIZ["P70"]=tab(["Özellik","DNA açılmış\nhâldeyken","DNA paketlenmiş\nhâldeyken"],[["Kapladığı uzunluk","85 mm","0,01 mm"],["Nükleotid çifti sayısı","249 milyon","249 milyon"],["Taşıdığı gen sayısı","Yaklaşık 2000","Yaklaşık 2000"]],gen=(5.6,1.9))
+q("veri_yorumlama","tablolu","orta",
+"Bilim müzesinde çalışan Selin, insanın en büyük kromozomunu tanıtacağı pano için bu kromozomdaki tek DNA molekülünün açılmış ve paketlenmiş hâllerini karşılaştırıyor.\n\n**Selin'in tablosuna göre DNA paketlenirken ne olmuştur?**",
+["DNA sıkıca katlanıp kısalmış, taşıdığı kalıtsal bilgi değişmemiştir.","Nükleotidlerin çoğu DNA'dan ayrılmış, kalan DNA kısalmıştır.","Genler birleşerek daha az sayıda ama daha uzun gene dönüşmüştür.","DNA kısalmış, bu yüzden taşıdığı gen sayısı da azalmıştır."],
+[None,"Kısalmayı parça kaybına bağlar; tabloda nükleotid çifti sayısı iki hâlde de 249 milyondur.",
+ "Paketlenmeyi genlerin birleşmesi sanır; gen sayısı iki hâlde de yaklaşık 2000'dir.",
+ "Uzunluk azalınca bütün değerlerin azalacağını düşünür; tabloda yalnız kaplanan uzunluk değişmiştir."],
+"Tabloda değişen ve değişmeyen ayrılır. Kaplanan uzunluk 85 mm'den 0,01 mm'ye inmiştir; nükleotid çifti ve gen sayısı ise aynıdır. DNA proteinlere sarılıp katlanarak kısalır ve kalınlaşır, böylece kromozom olarak görünür. Nükleotidler kaybolmadığı ve genler azalmadığı için kalıtsal bilgi değişmez.","P70",kurgu="KG2",islev="Öğrenci paketlenme sırasında hangi özelliğin değiştiği bilgisini yalnız görselden alır.")
 # 8
-CIZ["P08"]=tab(["Canlı","Vücut hücresindeki kromozom sayısı"],[["Şempanze","48"],["Patates","48"],["Köpek","78"],["Tavuk","78"],["İnsan","46"]],gen=(4.6,2.2))
+CIZ["P71"]=tab(["Tüp","Kapsüllü bakterilerden\nalınan sıvıya yapılan işlem","Kapsülsüz bakterilerde\nkapsül oluşumu"],[["1","İşlem yapılmadı","Oluştu"],["2","Proteinler parçalandı","Oluştu"],["3","DNA parçalandı","Oluşmadı"]],gen=(6,2.0))
 q("hipotez_sinama","tablolu","orta",
-"Baran, \"Kromozom sayıları eşit olan iki canlının kalıtsal özellikleri de aynıdır.\" diye düşünüyor. Öğretmeni ona tablodaki verileri gösteriyor.\n\n**Tablodaki veriler Baran'ın düşüncesi için ne söyler?**",
-["Düşünceyi çürütür; şempanze ile patatesin kromozom sayısı aynı olduğu hâlde özellikleri çok farklıdır.",
- "Düşünceyi destekler; köpek ile tavuğun kromozom sayıları eşittir.",
- "Düşünceyi çürütür; insanın kromozom sayısı en küçüktür ama en gelişmiş canlıdır.",
- "Düşünce hakkında bilgi vermez; tabloda yalnızca hayvanlar vardır."],
-[None,"Köpek ile tavuğun kromozom sayısı eşittir ama biri memeli, öteki kuştur; özellikleri aynı değildir, bu veri düşünceyi çürütür.",
- "Sonuç doğru olsa da gerekçe yanlıştır; tablo gelişmişlikle ilgili bilgi vermez ve düşünceyi bu yolla sınamaz.",
- "Tabloda patates bir bitkidir; ayrıca veriler düşünceyi sınamak için yeterlidir."],
-"Baran'ın düşüncesini sınamak için kromozom sayısı aynı olan canlılara bakılır. Tabloda şempanze ile patatesin 48, köpek ile tavuğun 78 kromozomu vardır; bu çiftlerin özellikleri birbirinden çok farklıdır. Özellikleri belirleyen kromozom sayısı değil, kromozomlardaki DNA'nın taşıdığı genlerdir. B seçeneği aynı verileri ters yorumlar.","P08")
+"1940'lı yıllarda bilim insanları, kapsüllü bakterilerden elde ettikleri sıvıyı kapsülsüz bakterilerin bulunduğu tüplere ekliyor. Kapsülsüz bakterilerin kapsül oluşturmaya başlayıp başlamadığını gözlüyorlar.\n\n**Deneyin sonuçları \"Kapsül oluşturma bilgisini DNA taşır.\" hipotezi için ne gösterir?**",
+["Destekler; kapsül oluşturma bilgisi yalnız DNA parçalandığında aktarılamamıştır.","Çürütür; proteinler parçalandığında da bakteriler kapsül oluşturmuştur.","Destekler; DNA parçalandığında bakteriler daha çok kapsül oluşturmuştur.","Bilgi vermez; üç tüpe farklı işlem yapıldığı için sonuçlar karşılaştırılamaz."],
+[None,"2. tüpün sonucunu ters yorumlar; proteinsiz de kapsül oluşması bilginin proteinde olmadığını gösterir ve hipotezi destekler.",
+ "Doğru yargıya yanlış veriyle ulaşır; tabloda DNA'sı parçalanan 3. tüpte kapsül oluşmamıştır.",
+ "Farklı işlemi deneyin hatası sanır; değiştirilen etken zaten sıvıya yapılan işlemdir, sonuçlar bu yüzden karşılaştırılır."],
+"1. tüp, bilginin sıvıyla aktarılabildiğini gösterir. Proteinler parçalanınca kapsül yine oluşmuş, DNA parçalanınca oluşmamıştır. Demek ki kapsül oluşturma bilgisi proteinde değil DNA'dadır; hipotez desteklenir. Kalıtsal özelliklerin bilgisini DNA'nın belirli bölümleri olan genler taşır.","P71",kurgu="KG18",islev="Öğrenci hangi işlemden sonra kapsül oluşmadığı bilgisini yalnız görselden alır.")
 # 9
-CIZ["P09"]=harita({"c":(1.0,3.0,"Kromozom","#ede7f6"),"d":(4.6,3.0,"K","#fff9c4"),"g":(4.6,1.2,"L","#fff9c4"),"n":(1.0,1.2,"M","#fff9c4")},
-  [("c","d","paketlenmiş\nhâlidir"),("d","g","belirli bölümü"),("g","n","yapı birimi")],gen=(5.4,2.8),xl=(-.2,5.8),yl=(.6,3.6))
+CIZ["P72"]=tab(["Yapı","Bir insanın vücut hücresindeki\nyaklaşık miktarı"],[["K","46"],["L","20 000 farklı çeşit"],["M","6 milyar çift"]],gen=(4.6,1.9))
 q("kavram_iliskisi","görselli","kolay",
-"Nehir, kalıtım konusunu tekrar ederken bir kavram haritası çiziyor ve bazı kutuları harflerle bırakıyor. Okların üzerine kutular arasındaki ilişkiyi yazıyor.\n\n**Nehir'in haritasında K, L ve M yerine sırasıyla hangi kavramlar gelmelidir?**",
-["DNA – Gen – Nükleotid","Gen – DNA – Nükleotid","DNA – Nükleotid – Gen","Nükleotid – Gen – DNA"],
-[None,"Kromozom genin değil DNA'nın paketlenmiş hâlidir; K ile L yer değiştirmiştir.",
- "DNA'nın belirli bölümü gendir, nükleotid değildir; L ile M yer değiştirmiştir.",
- "Sıralama ters kurulmuştur; nükleotid en küçük yapı birimidir, kromozomun paketlenmiş hâli değildir."],
-"Haritadaki okları sırayla okumak yeterlidir: kromozom DNA'nın paketlenmiş hâlidir, bu yüzden K DNA'dır. DNA'nın belirli bir özelliği belirleyen bölümü gendir (L); genin yapı birimi ise nükleotiddir (M). B seçeneği kromozom ile gen arasında doğrudan paketlenme ilişkisi kurduğu için yanlıştır.","P09")
+"Nehir, bilim şenliğindeki standına \"Hücremizde kaç tane var?\" başlıklı bir bilmece hazırlıyor. Kromozom, gen ve nükleotidin adlarını gizleyip yalnız miktarlarını yazıyor.\n\n**Nehir'in bilmecesindeki K, L ve M sırasıyla hangi yapılardır?**",
+["Kromozom – Gen – Nükleotid","Gen – Kromozom – Nükleotid","Kromozom – Nükleotid – Gen","Nükleotid – Gen – Kromozom"],
+[None,"Bir kromozomda çok sayıda gen bulunduğunu atlar; gen sayısı kromozom sayısından az olamaz.",
+ "Bir genin çok sayıda nükleotidden oluştuğunu atlar; nükleotidler genlerden çok daha fazladır.",
+ "Büyük yapının sayısını da büyük sanır; en küçük yapı birimi olan nükleotid en çok bulunandır."],
+"Büyük yapı küçük yapılardan oluştuğu için küçük olanın sayısı daha fazladır. İnsanın vücut hücrelerinde 46 kromozom vardır (K). Kromozomlardaki DNA üzerinde yaklaşık 20 000 çeşit gen bulunur (L). Her gen çok sayıda nükleotidden oluştuğu için miktarı en fazla olan nükleotiddir (M).","P72",kurgu="KG3",islev="Öğrenci yapıların hücredeki miktarı bilgisini yalnız görselden alır.")
 # 10
 q("olumsuz_kok","bağlam","kolay",
 "Fen öğretmeni Gül Hanım, tahtaya DNA ile ilgili beş bilgi kartı asmış, öğrencilerinden yanlış olan kartı bulmalarını istiyor.\n\n**Gül Hanım'ın kartlarından hangisindeki bilgi <u>yanlıştır</u>?**",
@@ -406,14 +399,14 @@ q("surec_siralama","bağlam","kolay",
 # 18
 q("varsayim","bağlam","zor",
 "Bir bilim kurgu öyküsünde, başka bir gezegendeki canlıların DNA'sının dört değil yalnızca iki çeşit nükleotidden oluştuğu anlatılıyor. Öyküdeki canlıların genleri de Dünya'daki canlılarınki kadar uzun.\n\n**Öyküdeki durum gerçek olsaydı Dünya'daki canlılarla karşılaştırıldığında ne beklenirdi?**",
-["Aynı uzunluktaki genlerle oluşturulabilecek farklı nükleotid dizilişlerinin sayısı azalırdı.",
+["Aynı uzunluktaki genlerle kurulabilecek farklı diziliş sayısı azalırdı.",
  "Canlıların kromozom sayısı yarıya inerdi.",
  "Genler nükleotidlerden oluşmaz, doğrudan bazlardan oluşurdu.",
  "Canlıların hepsi aynı özelliklere sahip olurdu."],
 [None,"Nükleotid çeşidi ile kromozom sayısı arasında doğrudan bir ilişki yoktur.",
  "Nükleotid çeşidi azalsa da genler yine fosfat, şeker ve bazdan oluşan nükleotidlerle kurulur.",
  "İki çeşit nükleotidle de farklı diziler oluşturulabilir; çeşitlilik azalır ama tamamen ortadan kalkmaz."],
-"Genlerin taşıdığı bilgi nükleotidlerin diziliş sırasından gelir. Dört çeşit yerine iki çeşit nükleotid kullanılırsa aynı uzunluktaki bir gende kurulabilecek farklı dizilerin sayısı çok azalır; bu da taşınabilecek bilgi çeşitliliğini kısıtlar. D seçeneği güçlü çeldiricidir ama iki çeşitle de farklı sıralamalar yapılabildiği için bütün canlıların aynı olması beklenmez.")
+"Genlerin taşıdığı bilgi nükleotidlerin diziliş sırasından gelir. Dört çeşit yerine iki çeşit nükleotid kullanılırsa aynı uzunluktaki bir gende kurulabilecek farklı dizilerin sayısı çok azalır; bu da taşınabilecek bilgi çeşitliliğini kısıtlar. D seçeneği güçlü çeldiricidir ama iki çeşitle de farklı sıralamalar yapılabildiği için bütün canlıların aynı olması beklenmez.",kurgu="KG5")
 # 19
 def _bant(ax):
     _krom(ax,1.0,1.1,h=2.6,w=.42,fc="#b39ddb",ec="#311b92",bant=[(.88,"#e53935"),(.62,"#43a047"),(.2,"#1e88e5")],sent=.45)
@@ -557,7 +550,7 @@ def _acilim(ax):
     _lad(ax,3.4,1.2,"GTACCAGT",s=.42)
     ax.add_patch(mp.Rectangle((3.4+1*.42-.3,1.2-.62),4*.42+.05,1.24,fc="none",ec="#c62828",lw=1.8,ls="--",zorder=9))
     ax.add_patch(mp.Rectangle((3.4+6*.42-.3,1.2+.05),.44,.65,fc="none",ec="#1565c0",lw=1.8,zorder=9))
-    _no(ax,.8,-.3,"1"); _no(ax,3.4,-.1,"2"); ax.plot([3.4,3.4],[.08,.62],c="#555",lw=.8)
+    _no(ax,.8,-.3,"1"); _no(ax,4.85,-.1,"2"); ax.plot([4.85,4.85],[.08,.4],c="#555",lw=.8); ax.plot([3.15,3.15,6.5,6.5],[.5,.4,.4,.5],c="#555",lw=1.2)
     _no(ax,4.2,2.25,"3"); ax.plot([4.2,4.2],[1.86,2.08],c="#555",lw=.8); _no(ax,5.95,2.25,"4"); ax.plot([5.95,5.95],[1.67,2.08],c="#555",lw=.8)
     ax.set_xlim(0,7.0); ax.set_ylim(-.6,2.6); ax.set_aspect("equal"); ax.axis("off")
 CIZ["P29"]=(_acilim,(5.2,2.4))
@@ -569,13 +562,13 @@ q("kavram_iliskisi","görselli","kolay",
  "4 numaralı yapı tek bir nükleotiddir; bir özellik birçok nükleotidden oluşan bir bölümle belirlenir."],
 "Şemada 1 kromozomu, 2 kromozomdan açılan çift zincirli DNA'yı, 3 DNA'nın kesikli kırmızı çerçeveyle ayrılmış bir bölümünü, 4 ise mavi çerçeve içindeki tek bir nükleotidi gösterir. Belirli bir özelliği belirleyen, DNA'nın birçok nükleotidden oluşan bölümü olan gendir (3). D seçeneği nükleotidi tek başına bir özelliği belirleyen birim sanan öğrencinin seçimidir.","P29")
 # 30
-q("olumsuz_kok","bağlam","kolay",
-"Biyoloji kulübü, \"Kromozomları tanıyalım\" başlıklı bir bilgi panosu hazırlıyor. Kulüp başkanı panoya asılacak cümleleri kontrol ediyor.\n\n**Aşağıdakilerden hangisi kromozomlar için <u>söylenemez</u>?**",
-["Bütün canlıların vücut hücrelerinde sayısı aynıdır.","DNA ve proteinlerden oluşur.","Hücre bölünmesi sırasında belirgin hâle gelir.","Üzerinde çok sayıda gen bulunur."],
-[None,"Kromozom, DNA'nın proteinlerle paketlenmesiyle oluşur; bu doğru bir bilgidir.",
- "Bölünme sırasında DNA kısalıp kalınlaştığı için kromozomlar belirginleşir; doğru bir bilgidir.",
- "Bir kromozomdaki DNA, farklı özellikleri belirleyen çok sayıda gen taşır; doğru bir bilgidir."],
-"Kromozom sayısı türe özgüdür ve türden türe değişir; örneğin insanın vücut hücrelerinde 46, sirke sineğinde 8 kromozom vardır. Diğer üç ifade kromozomun yapısını, ne zaman belirginleştiğini ve gen taşıdığını doğru anlatır. Aynı türün bireylerinde sayı aynı olsa da bütün canlılarda aynı değildir.")
+q("karsit_ornek","bağlam","kolay",
+"Kemal, bir horozun deri, kas ve karaciğer hücrelerindeki kromozomları sayan bir araştırma okuyor; üçünde de 78 kromozom var. Kemal buradan \"Horozun bütün hücrelerinde 78 kromozom bulunur.\" genellemesini çıkarıyor.\n\n**Bu genellemenin yanlış olduğunu göstermek için hangi hücrenin kromozomları sayılmalıdır?**",
+["Sperm hücresinin","Kemik hücresinin","Sinir hücresinin","Böbrek hücresinin"],
+[None,"Sert dokudaki hücrelerin farklı olacağını sanır; kemik hücresi de vücut hücresidir ve 78 kromozom taşır.",
+ "Görevi farklı olan hücrenin kromozom sayısının da farklı olacağını sanır; sinir hücresinde de 78 kromozom vardır.",
+ "Araştırmada adı geçmeyen her hücreyi karşı örnek sayar; böbrek hücresi de aynı sayıda kromozom taşıyan bir vücut hücresidir."],
+"Bir genellemeyi çürütmek için ona uymayan tek bir örnek yeterlidir. Deri, kas, karaciğer, kemik, sinir ve böbrek hücreleri vücut hücresidir; hepsinde 78 kromozom vardır. Sperm ise üreme hücresidir ve vücut hücresindeki sayının yarısını, 39 kromozomu taşır. Kemal'in genellemesi yalnız vücut hücreleri için geçerlidir.",kurgu="KG10")
 # 31
 def _iki_tur(ax):
     A=[(-.5,.38,.5,"#7e57c2",0),(0,.38,.5,"#7e57c2",0),(.5,.38,.38,"#26a69a",0),(-.5,-.38,.38,"#26a69a",0),(0,-.38,.26,"#ef6c00",0),(.5,-.38,.26,"#ef6c00",0)]
@@ -605,15 +598,12 @@ q("deney_yorumlama","görselli","zor",
 "İki tüp arasındaki tek fark deterjandır: 1. tüpte deterjan vardır ve iki katmanın sınırında beyaz iplikler toplanmıştır, 2. tüpte deterjan yoktur ve iplik görülmez. Deterjan hücre zarını ve çekirdek zarını parçalar; böylece DNA sıvıya geçer ve alkol eklenince toplanarak görünür olur. C seçeneği güçlü çeldiricidir ama 2. tüpte DNA yok değildir; hücrelerin içinde kaldığı için açığa çıkmamıştır.","P32")
 # 33
 q("karar_tercih","uzun şıklı","kolay",
-"Fen öğretmeni, öğrencilerine kromozomları mikroskopta göstermek için bir bitki preparatı hazırlayacak.\n\n**Öğretmenin hangi örneği seçmesi en uygundur?**",
-["Hızla büyüyen soğan kökünün uç kısmı; çünkü bu bölgede bölünmekte olan çok sayıda hücre bulunur.",
- "Olgun bir soğan yaprağı; çünkü hücreleri en büyük ve kromozomları her zaman belirgindir.",
- "Kuru soğan kabuğu; çünkü ince olduğu için ışık kolayca geçer ve kromozomlar görülür.",
- "Herhangi bir hücre; çünkü kromozomlar hücrenin her döneminde aynı belirginlikte görülür."],
-[None,"Olgun yaprak hücreleri çoğunlukla bölünmez; DNA ince ve dağınık hâldedir, kromozomlar belirgin görülmez.",
- "Kuru kabuk hücreleri canlılığını yitirmiştir ve bölünmez; incelik kromozomları görünür kılmaz.",
- "Kromozomlar yalnız hücre bölünürken DNA'nın paketlenmesiyle belirgin hâle gelir."],
-"Kromozomlar, hücre bölünmeye başlarken DNA'nın paketlenip kısalıp kalınlaşmasıyla belirgin hâle gelir. Bu nedenle en uygun örnek, hücrelerin hızla bölündüğü kök ucudur. Olgun yaprak ve kuru kabuk hücreleri bölünmediği için bu hücrelerde kromozomlar ayırt edilemez; D seçeneği kromozomların her zaman belirgin olduğu yanılgısına dayanır.")
+"Sibirya'da çalışan araştırmacılar, binlerce yıl önce yaşamış bir mamutun genlerini incelemek istiyor. Müzedeki dört örnekten yalnız birini laboratuvara gönderebilecekler.\n\n**Araştırmacıların hangi örneği seçmesi en uygundur?**",
+["Donmuş toprakta kalmış bir kas parçası; çünkü hücrelerinin çekirdeğindeki DNA soğukta korunmuş olabilir.","Çamurda kalmış bir ayak izi; çünkü izin biçimi mamutun bütün kalıtsal özelliklerini üzerinde taşır.","Mamutun yediği otların kalıntısı; çünkü canlının DNA'sı yediği besinlerin DNA'sıyla aynı olur.","Gerçek boyutta bir balmumu heykel; çünkü dış görünüşü aynı olan varlıkların genleri de aynıdır."],
+[None,"Ayak izini kalıtsal madde sanır; izde mamuta ait hücre ve DNA bulunmaz, yalnız ayağın biçimi görülür.",
+ "Besinin DNA'sının canlının DNA'sına dönüştüğünü sanır; otların hücrelerinde otun kendi genleri bulunur.",
+ "Görünüş benzerliğini gen benzerliği sanır; balmumu heykelin hücresi, dolayısıyla DNA'sı yoktur."],
+"Gen, DNA'nın bir bölümüdür ve DNA hücrelerin çekirdeğinde bulunur. Bu yüzden mamutun kendi hücrelerini taşıyan bir örnek gerekir. Kas parçası hücrelerden oluşur; donmuş toprak da bozulmayı yavaşlatır. Ayak izi ve heykelde hücre yoktur, ot kalıntısındaki hücreler ise mamuta değil bitkiye aittir.",kurgu="KG8")
 # 34
 GEM["P34"]=("""Two panels side by side, clean educational illustration on a plain light background. Panel 1: a very long, thin, single red wool thread lying loosely and tangled all over a large table top, spreading across almost the whole table; it is hard to see where it starts and ends. Panel 2: the same red thread neatly and tightly wound around a small wooden spool, forming a compact thick bundle that easily fits in one hand; a hand is picking the spool up. The thread colour and thickness are identical in both panels. No text, no numbers.""",["1","2"])
 q("model_benzetme","görselli","orta",
@@ -703,20 +693,20 @@ q("olumsuz_kok","görselli","kolay",
 "Bir nükleotid bir fosfat, bir şeker ve bir organik bazdan oluşur. 1, 2 ve 4. modellerde bu üç parça da vardır; yalnız bazları farklıdır. 3. modelde fosfat yerine ikinci bir şeker kullanılmıştır; fosfatı olmadığı için bir nükleotidi doğru göstermez. Bazının timin olması ise sorun değildir, çünkü timin DNA'da bulunan dört bazdan biridir.","P41")
 # 42
 q("deney_tasarimi","bağlam","orta",
-"Ali, \"Çilek mi muz mu daha fazla DNA verir?\" sorusunu araştırıyor. Planı şöyledir:\n1. tüp: 100 g çilek + 10 mL deterjanlı tuzlu su + 10 mL soğuk alkol\n2. tüp: 50 g muz + 20 mL deterjanlı tuzlu su + 10 mL soğuk alkol\n\n**Ali'nin planındaki eksikliği gidermek için yapılması gereken değişiklik hangisidir?**",
-["İki tüpte meyve kütlesini ve deterjanlı tuzlu su miktarını eşitlemek","İki tüpe de aynı meyveyi koymak","Alkol miktarını tüplerden birinde artırmak","Deterjanlı tuzlu suyu iki tüpten de çıkarmak"],
-[None,"Araştırılan değişken meyve çeşididir; aynı meyve kullanılırsa soru yanıtlanamaz.",
- "Alkol miktarı zaten eşittir; birinde artırmak yeni bir değişken ekler.",
- "Deterjan olmadan hücre ve çekirdek zarları parçalanmaz, iki tüpte de DNA açığa çıkmaz."],
-"Ali'nin bağımsız değişkeni meyve çeşididir; bu yüzden yalnız meyve çeşidi farklı olmalı, diğer koşullar eşit tutulmalıdır. Planda meyve kütlesi (100 g ve 50 g) ve deterjanlı tuzlu su miktarı (10 mL ve 20 mL) da farklıdır; bu durumda sonuçtaki farkın meyve çeşidinden mi bu farklardan mı kaynaklandığı anlaşılamaz. B seçeneği bağımsız değişkeni ortadan kaldırır.")
+"Ali, \"Soğan kökündeki hücreler günün hangi saatlerinde daha çok bölünür?\" sorusunu araştırıyor. Elinde aynı ortamda köklendirilmiş özdeş soğanlar, boya ve mikroskop var.\n\n**Ali'nin sorusuna cevap bulabilmesi için hangi planı uygulaması gerekir?**",
+["Üç saatte bir kök ucundan örnek alıp kromozomları belirgin hücrelerin oranını bulmak","Üç saatte bir kök ucundan örnek alıp hücrelerde DNA bulunup bulunmadığına bakmak","Yalnız öğle saatinde çok sayıda kökten örnek alıp kromozomları belirgin hücreleri saymak","Her saatte başka bir bitki türünden örnek alıp kromozomları belirgin hücreleri saymak"],
+[None,"DNA'nın yalnız bölünen hücrede bulunduğunu sanır; DNA her saatte bütün kök hücrelerinde vardır, ölçüm fark göstermez.",
+ "Örnek sayısını artırmayı yeterli sanır; saat değiştirilmediği için günün saatleri karşılaştırılamaz.",
+ "Saatle birlikte bitki türünü de değiştirir; farkın hangisinden kaynaklandığı anlaşılamaz."],
+"Araştırılan etken günün saatidir; bu yüzden örnekler farklı saatlerde ama aynı tür ve aynı ortamdaki köklerden alınmalıdır. Bölünen hücre, DNA'sı paketlenip kromozomları belirginleşmiş hücredir; bu hücrelerin oranı bölünmenin ölçüsüdür. DNA'nın varlığına bakmak işe yaramaz, çünkü bölünmeyen hücrelerde de DNA vardır.",kurgu="KG11")
 # 43
 q("varsayim","bağlam","orta",
-"Bir belgeselde, Dünya'daki bütün canlıların DNA'sının aynı dört çeşit nükleotidden oluştuğu ama nükleotidlerin diziliş sırasının canlıdan canlıya değiştiği anlatılıyor.\n\n**Bütün canlıların DNA'sındaki nükleotid dizilişi tamamen aynı olsaydı ne beklenirdi?**",
-["Canlıların kalıtsal özellikleri arasında farklılık görülmezdi.","Canlıların DNA'sı farklı nükleotid çeşitlerinden oluşurdu.","Canlıların hücrelerinde kromozom bulunmazdı.","Canlıların DNA'sında hiç gen bulunmazdı."],
-[None,"Varsayımda yalnız diziliş aynılaşır; nükleotid çeşitleri zaten bütün canlılarda aynıdır.",
- "Kromozomlar DNA'nın paketlenmiş hâlidir; dizilişin aynı olması kromozomları ortadan kaldırmaz.",
- "Genler yine bulunurdu; yalnız her canlıda aynı genler aynı dizilişle yer alırdı."],
-"Canlıları birbirinden ayıran kalıtsal farklılıklar, DNA'daki nükleotidlerin diziliş sırasından kaynaklanır. Bütün canlılarda diziliş aynı olsaydı genler de aynı bilgiyi taşır ve canlıların kalıtsal özellikleri arasında fark kalmazdı. D seçeneği güçlü bir çeldiricidir ama aynı dizilişte de genler bulunur; yalnız bütün canlılarda aynı olurlardı.")
+"Arkeologlar 5000 yıllık bir mezarda iki iskelet buluyor ve bunların kardeş olabileceğini düşünüyor. Genetik uzmanı, iki iskeletin kemik hücrelerinden DNA elde edip nükleotid dizilişlerini karşılaştırıyor.\n\n**Uzmanın bu karşılaştırmayla akrabalığı araştırabilmesi hangi bilgiye dayanır?**",
+["Yakın akrabaların DNA'sındaki nükleotid dizilişleri birbirine daha çok benzer.","Yakın akrabaların vücut hücrelerindeki kromozom sayısı öteki insanlardan farklıdır.","Yalnız yakın akrabaların DNA'sında aynı dört çeşit nükleotid bulunur.","Kemik hücreleri vücudun öteki hücrelerinden farklı bir DNA taşır."],
+[None,"Kromozom sayısının ailelere göre değiştiğini sanır; bütün insanların vücut hücrelerinde 46 kromozom vardır.",
+ "Nükleotid çeşidini aileye özgü sanır; aynı dört çeşit bütün canlılarda bulunduğu için akrabalığı göstermez.",
+ "Hücrenin görevi değişince DNA'sının da değiştiğini sanır; bir insanın vücut hücrelerinin DNA'sı aynıdır."],
+"Kardeşler genlerini aynı anne ve babadan alır; bu nedenle nükleotid dizilişleri, akraba olmayan iki insanınkinden daha çok benzer. Kromozom sayısı ve nükleotid çeşidi bütün insanlarda aynı olduğu için akrabalığı ayırt etmez. Kemik hücresinin DNA'sı da kişinin öteki vücut hücrelerindekiyle aynıdır.",kurgu="KG9")
 # 44
 GEM["P44"]=("""Four panels side by side forming an analogy sequence, clean educational illustration, plain light background, all made of ONE single-colour plain blue wool yarn (the same blue everywhere, no other yarn colours). Panel 1: an extreme close-up of one single knitted loop (stitch) of blue yarn. Panel 2: a blue knitted scarf lying flat; one short section in the middle of the scarf has a different knitting texture (a raised cable pattern band), while the rest is plain knit, all in the same blue colour. Panel 3: a very long blue yarn strand unwound and laid in loose wavy lines across a table. Panel 4: the same blue yarn tightly wound into a compact round yarn ball. No text, no numbers.""",["1","2","3","4"])
 q("model_benzetme","görselli","zor",
@@ -813,14 +803,20 @@ q("karar_tercih","görselli","orta",
  "4. afişte kromozom DNA'nın yapısına katılıyormuş gibi gösterilmiştir; oysa kromozom DNA'nın paketlenmiş hâlidir."],
 "Doğru ilişkide nükleotidler genlerin, genler DNA'nın, DNA da kromozomun yapısına katılır. Bu sıralama yalnız 1. afişte vardır. 3. afiş en güçlü çeldiricidir; nükleotid ve kromozomu doğru yerlere koyar ama DNA ile geni ters sıralar. Oysa bir DNA molekülü çok sayıda gen içerir, gen DNA'yı içermez.","P49")
 # 50
-CIZ["P50"]=kartlar(["K\nATGGCTAC","L\nATGGATAC","M\nATCGCTAC","N\nATGGCTAC"],fs=11,w=2.3,h=1.3,gen=(6,1.5))
-q("karsilastirma","görselli","kolay",
-"Bir araştırmacı, aynı gene ait DNA parçalarını dört kişide inceliyor ve her kişinin bu gendeki bir zincirinin ilk sekiz bazını birer karta yazıyor.\n\n**Kartlara göre hangi iki kişinin bu genin incelenen bölümündeki nükleotid dizilişi tamamen aynıdır?**",
-["K ve N","K ve L","L ve M","M ve N"],
-[None,"K'de beşinci baz C, L'de A'dır; dizilişler farklıdır.",
- "L ile M arasında hem üçüncü hem beşinci bazlar farklıdır.",
- "M'de üçüncü baz C, N'de G'dir; dizilişler farklıdır."],
-"Kartlardaki bazlar sırayla karşılaştırılır. K ve N kartlarının ikisinde de diziliş ATGGCTAC'dir; sekiz bazın hepsi aynı sıradadır. L'de beşinci baz A, M'de üçüncü baz C olduğu için bu kişilerin dizilişi K ve N'den ayrılır. Aynı gende tek bir bazın farklı olması bile dizilişi değiştirir.","P50")
+def _p73(ax):
+    x=np.arange(4); K=[30,20,25,25]
+    for j,(ad,c) in enumerate((("K geni","#5c6bc0"),("L geni","#ffb74d"))):
+        ax.bar(x+(j-.5)*.36,K,.34,color=c,ec="#222",label=ad)
+        for i,v in enumerate(K): ax.text(i+(j-.5)*.36,v+.6,str(v),ha="center",fontsize=9)
+    ax.set_xticks(x); ax.set_xticklabels(["Adenin","Timin","Guanin","Sitozin"]); ax.set_ylim(0,40); ax.set_ylabel("Bir zincirdeki\nnükleotid sayısı"); ax.legend(fontsize=9,ncol=2,loc="upper right"); ax.spines[["top","right"]].set_visible(False)
+CIZ["P73"]=(_p73,(5.4,2.8))
+q("karsilastirma","grafikli","orta",
+"Bir araştırmacı, iki genin birer zincirindeki nükleotidleri çeşitlerine göre sayıp grafik çiziyor. Grafiğe bakan asistanı, \"Bu iki gen aynı bilgiyi taşıyor.\" diyor.\n\n**Asistanın yargısıyla ilgili hangi değerlendirme doğrudur?**",
+["Kesin değildir; sayılar eşit olsa da nükleotidlerin diziliş sırası farklı olabilir.","Doğrudur; aynı çeşitten eşit sayıda nükleotid taşıyan genlerin bilgisi aynıdır.","Doğrudur; iki gende de dört çeşit nükleotidin bulunması aynı bilgi için yeterlidir.","Yanlıştır; grafikteki iki genin nükleotid çeşitleri birbirinden farklıdır."],
+[None,"Bilginin nükleotid sayısında saklı olduğunu sanır; aynı harflerle farklı sözcükler yazılabildiği gibi sıra değişince bilgi de değişir.",
+ "Dört çeşidin bulunmasını ayırt edici sanır; bütün genler aynı dört çeşit nükleotidden oluşur.",
+ "Yargıya karşı çıkar ama grafiği yanlış okur; iki gende de adenin, timin, guanin ve sitozin bulunur."],
+"Grafikte iki genin de 30 adenin, 20 timin, 25 guanin ve 25 sitozin nükleotidi taşıdığı görülür. Ancak genin bilgisi nükleotidlerin sayısından değil diziliş sırasından gelir. Örneğin ATG ile GTA aynı nükleotidlerden oluşur ama dizilişleri farklıdır. Grafik sıra hakkında bilgi vermediği için yargı kesin sayılamaz.","P73",kurgu="KG9",islev="Öğrenci iki gendeki nükleotid sayılarının eşit olduğu bilgisini yalnız görselden alır.")
 
 # ===================== OYSS =====================
 # O1 — deney tasarlatan
@@ -831,7 +827,7 @@ o("deney_tasarimi","orta",
   "Ezme, deterjanlı tuzlu suyla karıştırma, süzme ve soğuk alkol ekleme adımlarından en az üçünü doğru sırayla yazan cevap 2 puan; alkolün süzmeden önce eklendiği ya da yalnız iki adımın verildiği cevap 1 puan."),
  ("Deterjanın bu deneydeki görevini açıklayınız.","Deterjan, hücre zarını ve çekirdek zarını parçalayarak çekirdekteki DNA'nın sıvıya geçmesini sağlar.",2,
   "\"Hücreyi parçalar\" deyip çekirdek zarına ya da DNA'nın açığa çıkmasına değinmeyen cevap 1 puan."),
- ("Tüpte toplanan beyaz ipliklerin tek bir DNA molekülü olmadığını gerekçesiyle yazınız.","Ezilen çilekte çok sayıda hücre vardır; görülen iplikler bu hücrelerden çıkan milyonlarca DNA molekülünün bir araya toplanmasıyla oluşur. Tek bir DNA molekülü çıplak gözle görülemez.",2,
+ ("Tüpte toplanan beyaz ipliklerin tek bir DNA molekülü olup olmadığını gerekçesiyle belirleyiniz.","Ezilen çilekte çok sayıda hücre vardır; görülen iplikler bu hücrelerden çıkan milyonlarca DNA molekülünün bir araya toplanmasıyla oluşur. Tek bir DNA molekülü çıplak gözle görülemez.",2,
   "Yalnız \"çok küçük olduğu için tek DNA görülmez\" diyen ya da yalnız \"çok sayıda hücre vardır\" diyen cevap 1 puan.")],"P51")
 # O2 — model tasarlatan
 GEM["P52"]=("""One panel: craft materials spread on a wooden classroom table, top view, clean illustration. A pile of white pipe cleaners; a pile of brown pipe cleaners; a small bowl of purple round beads; a small bowl of orange pentagon-shaped beads; four small bowls of short straw pieces in four colours (red, blue, green, yellow); a roll of sticky tape; several empty thread spools; a pair of scissors. No people, no text, no numbers.""",[])
@@ -848,14 +844,14 @@ CIZ["P53"]=tab(["Canlı","Vücut hücresindeki\nkromozom sayısı","Yetişkin bi
  [["Sirke sineği","8","0,001 g"],["Kedi","38","4 kg"],["İnsan","46","70 kg"],["At","64","500 kg"],["Köpek","78","30 kg"],["Mısır","20","1 kg"]],gen=(5.0,2.7),sut=[.3,.36,.34])
 o("hipotez_sinama","zor",
 "Tolga, \"Kromozom sayısı arttıkça canlının vücut kütlesi de artar.\" hipotezini sınamak için bir kaynaktan altı canlıya ait verileri tabloya geçiriyor.",
-[("Tablodaki verilerden hipotezi çürüten bir karşılaştırma yazınız.","Köpeğin 78 kromozomu atınkinden (64) fazladır ama köpeğin kütlesi (30 kg) atınkinden (500 kg) çok azdır. (Kedi-mısır ya da insan-köpek karşılaştırması da kabul edilir.)",2,
+[("Tablodaki verilerden hipotezi çürüten bir karşılaştırma yazınız.","Köpeğin 78 kromozomu atınkinden (64) fazladır ama köpeğin kütlesi (30 kg) atınkinden (500 kg) çok azdır. (İnsan-köpek karşılaştırması da kabul edilir: köpeğin kromozomu daha fazla, kütlesi daha azdır.)",2,
   "Çürüten bir çift seçip iki canlının hem kromozom sayısını hem kütlesini birlikte kullanmayan cevap 1 puan."),
  ("Tolga'nın hipotezini daha güvenilir sınaması için nasıl bir veri toplaması gerektiğini açıklayınız.","Çok sayıda ve farklı gruplardan (bitki, hayvan, böcek) canlının kromozom sayısını ve kütlesini güvenilir kaynaklardan toplamalı; verileri tabloda ya da grafikte karşılaştırıp kromozom sayısı arttıkça kütlenin düzenli artıp artmadığına bakmalıdır.",3,
   "Örnek sayısını artırmayı önerip farklı canlı gruplarına ya da karşılaştırma yöntemine değinmeyen cevap 2 puan; yalnız \"daha çok araştırma yapmalı\" diyen cevap 1 puan."),
  ("Bir canlının özelliklerini kromozom sayısının değil neyin belirlediğini yazınız.","Kromozomlardaki DNA'nın taşıdığı genler, yani genlerdeki nükleotidlerin diziliş sırası belirler.",2,
   "\"Genler\" deyip nükleotid dizilişine değinmeyen ya da yalnız \"DNA\" diyen cevap 1 puan.")],"P53")
 # O4
-CIZ["P54"]=harita({"h":(.9,3.2,"Hücre\nçekirdeği","#ede7f6"),"k":(4.3,3.2,"K","#fff9c4"),"d":(7.7,3.2,"DNA","#e3f2fd"),"g":(7.7,1.2,"L","#fff9c4"),"n":(4.3,1.2,"M","#fff9c4"),"b":(.9,1.2,"Organik baz","#e8f5e9")},
+CIZ["P54"]=harita({"h":(.9,3.2,"Hücre\nçekirdeği","#ede7f6"),"k":(4.3,3.2,"K","#fff9c4"),"d":(7.7,3.2,"DNA","#e3f2fd"),"g":(7.7,1.2,"L","#fff9c4"),"n":(4.3,1.2,"M","#fff9c4"),"b":(.7,1.2,"Organik\nbaz","#e8f5e9")},
  [("h","k","içinde\nbulundurur"),("k","d","paketlenmiş\nhâlidir"),("d","g","belirli\nbölümü"),("g","n","yapı birimi"),("n","b","yapısında\nbulundurur")],gen=(6,2.9),xl=(-.3,8.8),yl=(.5,3.9))
 o("kavram_iliskisi","kolay",
 "Deren, kalıtsal yapılarla ilgili bir kavram haritası hazırlamış ve üç kutuyu K, L ve M harfleriyle bırakmış.",
@@ -883,7 +879,7 @@ o("karsilastirma","orta",
   "Farklı bitkiyi doğru bulup farkın yerini belirtmeyen cevap 1 puan."),
  ("Çiçek rengi farkını bu kartlardaki verilerle ilişkilendirerek açıklayınız.","Çiçek rengini belirleyen gendeki nükleotid dizilişi değiştiği için gen farklı bilgi taşır; bu yüzden 3. bitkinin çiçeği beyaz, aynı dizilişe sahip 1. ve 2. bitkilerin çiçekleri mordur.",3,
   "Diziliş farkını çiçek rengiyle ilişkilendirip 1. ve 2. bitkilerin aynı diziliş sayesinde aynı renkte olduğuna değinmeyen cevap 2 puan; yalnız \"genleri farklı\" diyen cevap 1 puan."),
- ("Üç bitkinin DNA'sında bulunan nükleotid çeşitleri hakkında ne söylenebilir?","Üçünde de aynı dört çeşit nükleotid (adenin, timin, guanin, sitozin) bulunur; bitkileri ayıran çeşit değil diziliş sırasıdır.",2,
+ ("Üç bitkinin DNA'sında bulunan nükleotid çeşitlerini karşılaştırınız.","Üçünde de aynı dört çeşit nükleotid (adenin, timin, guanin, sitozin) bulunur; bitkileri ayıran çeşit değil diziliş sırasıdır.",2,
   "Çeşitlerin aynı olduğunu söyleyip farkın dizilişten geldiğini belirtmeyen cevap 1 puan.")],"P56")
 # O7
 def _iki_hucre(ax):
@@ -924,7 +920,7 @@ o("neden_sonuc","zor",
   "Vücut hücrelerinin aynı DNA'yı taşıdığını söyleyip karşılaştırmanın nükleotid dizilişiyle yapıldığını belirtmeyen cevap 2 puan; yalnız \"DNA'ları karşılaştırılır\" diyen cevap 1 puan."),
  ("Kan lekesinden (3) DNA elde edilebilmesini, notta yazan bilgiyle birlikte açıklayınız.","Olgun alyuvarlar çekirdeksiz olduğu için DNA taşımaz; ancak kanda çekirdekli akyuvarlar da bulunur ve DNA bu hücrelerden elde edilir.",2,
   "Akyuvarlardan DNA elde edildiğini yazıp alyuvarların çekirdeksiz olduğunu kullanmayan cevap 1 puan."),
- ("Kökü olmayan kesilmiş saç uçlarının (4) bu inceleme için neden uygun olmadığını yazınız.","Kesilmiş saç ucu canlı, çekirdekli hücre içermez; DNA'nın bulunduğu çekirdekli hücreler saç kökündedir.",2,
+ ("Kökü olmayan kesilmiş saç uçlarının (4) bu inceleme için uygun olup olmadığını nedeniyle yazınız.","Kesilmiş saç ucu canlı, çekirdekli hücre içermez; DNA'nın bulunduğu çekirdekli hücreler saç kökündedir.",2,
   "\"Kök yok\" deyip çekirdekli hücre/DNA bağlantısını kurmayan cevap 1 puan.")],"P59")
 # O10
 GEM["P60"]=("""One panel: a student-made model on a classroom table, clean illustration. The model is a long flexible ladder made of two white pipe-cleaner side rails connected by many short coloured straw rungs (red, blue, green, yellow); along each rail there are alternating purple round beads and orange pentagon beads. The ladder is gently twisted like a spiral staircase for most of its length. At the right end, a long part of the same ladder is tightly coiled and wound into a short, thick X-shaped bundle. In the middle of the straight twisted part, a short section of about six rungs is wrapped with a band of red tape. No people, no text, no numbers.""",[])
@@ -941,7 +937,7 @@ o("neden_sonuc","zor",
 "Tek yumurta ikizi olan iki kardeş, ailelerinin geçmişini araştırmak için DNA testi yaptırıyor. Laboratuvar, iki kardeşin DNA sonuçlarının birbirinden ayırt edilemediğini bildiriyor.",
 [("İkizlerin DNA'larının ayırt edilememesinin nedenini açıklayınız.","Tek yumurta ikizleri aynı zigotun ikiye ayrılmasıyla oluşur; bu yüzden DNA'larındaki nükleotid dizilişi aynıdır.",2,
   "\"Aynı zigottan gelirler\" ya da \"DNA'ları aynıdır\" ifadelerinden yalnız birini kullanan cevap 1 puan."),
- ("İkizlerin kromozom sayılarının, ikiz olmayan iki kardeşinkiyle karşılaştırılmasının neden onları ayırt etmeye yaramayacağını yazınız.","Bütün insanların vücut hücrelerinde 46 kromozom vardır; kromozom sayısı aynı türdeki bireyleri ayırt etmez. Bireyleri ayıran nükleotid dizilişidir.",2,
+ ("Yalnız kromozom sayılarına bakılarak bu ikizlerin, ikiz olmayan iki kardeşten ayırt edilip edilemeyeceğini nedeniyle yazınız.","Bütün insanların vücut hücrelerinde 46 kromozom vardır; kromozom sayısı aynı türdeki bireyleri ayırt etmez. Bireyleri ayıran nükleotid dizilişidir.",2,
   "Kromozom sayısının herkeste aynı olduğunu söyleyip ayırt edicinin diziliş olduğunu belirtmeyen cevap 1 puan."),
  ("DNA'ları aynı olan bu ikizlerden birinin kilo, ten rengi gibi özelliklerde zamanla diğerinden ayrılabilmesi için bir neden yazınız.","Beslenme, güneş ışığı, spor gibi çevre koşulları farklı olabilir; DNA aynı olsa da çevre etkisiyle bazı özellikler farklılaşabilir.",2,
   "Çevre etkisini söyleyip somut bir örnek vermeyen cevap 1 puan.")])
@@ -986,7 +982,7 @@ o("karar_tasarim","zor",
 "Biyoloji öğretmeni, sınıfta öğrencilere kromozomları mikroskopta göstermek istiyor ve elindeki örneklerle ilgili bilgileri bir tabloya yazıyor.",
 [("Öğretmenin hangi örneği seçmesi gerektiğini gerekçesiyle yazınız.","Soğan kök ucu seçilmelidir; kromozomlar yalnız bölünen hücrelerde belirgin görülür ve kök ucunda çok sayıda bölünen hücre vardır.",2,
   "Doğru örneği seçip gerekçede bölünme ile kromozomların belirginleşmesi arasındaki ilişkiyi kurmayan cevap 1 puan."),
- ("Kuru soğan kabuğu en kolay hazırlanan örnek olduğu hâlde neden uygun değildir? Açıklayınız.","Kuru kabuktaki hücreler canlı değildir ve bölünmez; DNA paketlenip kromozom oluşturmadığı için kromozomlar görülemez.",2,
+ ("En kolay hazırlanan örnek olan kuru soğan kabuğunun bu iş için uygun olup olmadığını nedeniyle açıklayınız.","Kuru kabuktaki hücreler canlı değildir ve bölünmez; DNA paketlenip kromozom oluşturmadığı için kromozomlar görülemez.",2,
   "Hücrelerin bölünmediğini söyleyip kromozom oluşumuyla ilişkilendirmeyen cevap 1 puan."),
  ("Preparatta kromozomları daha belirgin görmek için öğretmenin uygulayabileceği iki önlemi yazınız.","Örneği uygun bir boyayla boyamak; kök ucunun yalnızca en uçtaki birkaç milimetresini kullanıp ince ve tek katlı preparat hazırlamak; büyük büyütmeli objektifle incelemek.",3,
   "Yalnız bir uygun önlem yazan cevap 2 puan; önlem yerine yalnız \"dikkatli bakılmalı\" gibi genel bir ifade yazan cevap 1 puan.")],"P62")

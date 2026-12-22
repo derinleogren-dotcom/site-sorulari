@@ -263,7 +263,7 @@ cel=[None,"Deri hücresinde oluşan mutasyonlar zaten yavrulara aktarılmaz; ön
      "Önlemlerin temel amacı su kaybını önlemek değil, deriyi UV ışınlarından korumaktır."],
 coz="Fotoğrafta Defne şemsiyenin altında oturmakta, şapka, güneş gözlüğü ve uzun kollu giysi kullanmakta ve güneş kremi sürmektedir. Bu önlemler deriye ulaşan UV ışınlarını azaltır. UV ışınları deri hücrelerinin DNA'sında mutasyonlara yol açabilir ve bu da deri kanseri riskini artırır. B seçeneği çekicidir; ancak deri hücresindeki mutasyonlar kalıtsal değildir.")
 # 8
-CIZ["P07"]=kartlar([("Oya'nın notları",["1. Mutasyon, DNA'da meydana gelen kalıcı bir değişikliktir.","2. Mutasyonlar kendiliğinden de oluşabilir.","3. Deri hücresindeki mutasyonlar yavrulara aktarılır.","4. Mutasyonlar bütün canlılarda görülebilir."])],w=6.4,h=2.7,gen=(5,2.1),fs=9.5)
+CIZ["P07"]=kartlar([("Oya'nın notları",["1. Mutasyon, DNA'da meydana gelen kalıcı bir değişikliktir.","2. Mutasyonlar kendiliğinden de oluşabilir.","3. Deri hücresindeki mutasyonlar yavrulara aktarılır.","4. Mutasyonlar bütün canlılarda görülebilir."])],w=8.2,h=2.7,gen=(5.8,2.1),fs=9.5)
 t(tip="hata_bulma",kalip="görselli",z="orta",g="P07",
 k="Oya, mutasyon konusunu tekrar ederken dört bilgiyi not kâğıdına yazıyor. Öğretmeni notlardan birinin hatalı olduğunu söylüyor.\n\n**Oya'nın notlarındaki hatalı bilgi hangisidir?**",
 s=["3. bilgi","1. bilgi","2. bilgi","4. bilgi"],
@@ -272,13 +272,13 @@ cel=[None,"Mutasyon DNA'nın yapısında meydana gelen kalıcı değişikliktir;
      "Mutasyonlar bakterilerden bitkilere ve hayvanlara kadar bütün canlılarda görülebilir; bilgi doğrudur."],
 coz="Deri hücresi bir vücut hücresidir; vücut hücrelerinde oluşan mutasyonlar yalnız o bireyi etkiler ve yavrulara aktarılmaz. Yavrulara yalnız üreme hücrelerinde (sperm ve yumurta) oluşan mutasyonlar geçer. Bu nedenle 3. bilgi hatalıdır. 2. bilgi, mutasyonun mutlaka bir dış etkenle oluşacağını düşünen öğrenciye yanlış gibi görünebilir.")
 # 9
-t(tip="onculu",kalip="öncüllü",z="orta",sira=True,dogru="I ve III",
-k="Bilim dergisindeki bir yazıda mutasyonlarla ilgili üç bilgi veriliyor:\n\nI. Mutasyon, DNA'nın yapısında meydana gelen kalıcı bir değişikliktir.\nII. Mutasyonlar yalnız insanlarda görülür.\nIII. Mutasyonlar herhangi bir dış etken olmadan da oluşabilir.\n\n**Dergideki bilgilerden hangileri doğrudur?**",
-s=ONC,
-cel=["III de doğrudur; DNA eşlenirken kendiliğinden hatalar oluşabilir.",
-    "II yanlıştır; mutasyonlar bakteri, bitki ve hayvanlar dahil bütün canlılarda görülür.",None,
-    "I doğrudur; mutasyon DNA'daki kalıcı değişikliktir. II ise yanlıştır."],
-coz="Mutasyon, DNA'nın yapısında meydana gelen kalıcı değişikliktir (I doğru). Albino hayvanlar, meyve sineklerinde göz rengi değişiklikleri ya da bakterilerde oluşan mutant koloniler mutasyonların bütün canlılarda görülebildiğini gösterir (II yanlış). Mutasyonlar radyasyon ve bazı kimyasallar gibi etkenlerle oluşabildiği gibi, DNA eşlenirken kendiliğinden de oluşabilir (III doğru).")
+t(tip="onculu",kalip="öncüllü",z="orta",kurgu="KG18",
+k="19. yüzyılda yaşamış bir bilim insanı, yirmiden fazla kuşak boyunca farelerin kuyruklarını kesmiş ve bu fareleri kendi aralarında çiftleştirmiştir. Her kuşakta doğan yavruların kuyrukları yine normal uzunlukta olmuştur. Bu deneyi okuyan Sarp, şu yargıları yazıyor:\n\nI. Kuyruğun kesilmesi farelerde bir mutasyona yol açmıştır.\nII. Kuyruğu kesilen farelerin kuyruk gelişimini sağlayan genleri değişmemiştir.\nIII. Kuyruksuzluk, üreme hücrelerindeki bir mutasyondan kaynaklansaydı yavrulara aktarılabilirdi.\n\n**Deneyin sonucu Sarp'ın yargılarından hangilerini destekler ya da onlarla uyumludur?**",
+s=["Yalnız II","I ve II","I ve III","II ve III"],sira=True,dogru="II ve III",
+cel=["III de uygundur; üreme hücrelerindeki gen değişiklikleri döllenmeyle yavrulara geçebilir.",
+     "I uygun değildir; kuyruğun kesilmesi DNA'yı değiştirmez, yavruların kuyruklu doğması da bunu gösterir.",
+     "I yanlıştır; kesilme sonucu oluşan kayıp bir yaralanmadır, DNA'daki kalıcı bir değişiklik değildir.",None],
+coz="Yavruların hepsi normal kuyrukla doğduğuna göre kuyruk gelişimini sağlayan genler kesilme işleminden etkilenmemiştir (II). Mutasyon DNA'daki kalıcı değişikliktir; bir organın kesilmesi DNA'yı değiştirmez (I uygun değil). Kuyruksuzluğa bir gen değişikliği yol açsaydı ve bu değişiklik üreme hücrelerinde bulunsaydı yavrulara aktarılabilirdi (III). Canlıda görülen her değişikliğin mutasyon sayılması yaygın bir yanılgıdır.")
 # 10
 GEM["P08"]=("""One panel, close-up of a grey tabby mother cat lying on a blanket with four kittens in front of her. The mother cat's front paws are clearly visible and each front paw has an EXTRA toe (six toes instead of five, so the paws look wide like mittens). Of the four kittens, kitten 1 and kitten 3 also have clearly visible extra toes on their front paws; kitten 2 and kitten 4 have normal paws. All front paws facing the viewer so the toes can be counted. No people, no text, no numbers.""",["Anne kedi ve dört yavrusu"])
 t(tip="varsayim",kalip="görselli",z="zor",g="P08",
@@ -305,7 +305,7 @@ coz="Grafikte mutasyonların %70'i zararlı, %25'i etkisiz ve %5'i yararlıdır.
 GEM["P10"]=("""One panel, a school laboratory bench seen from the front. Four identical transparent petri dishes with a pale yellow agar layer are lined up in a row; small white bacterial colonies are visible in all four. Above the row hangs a small bench lamp emitting violet ultraviolet light (shown as a violet glow). The FIRST dish on the left is completely wrapped in shiny aluminium foil so no light reaches it; the other three dishes are open to the lamp. Beside them: a digital timer and a pair of protective goggles. No people, no text, no numbers.""",["1","2","3","4"])
 t(tip="deney_tasarimi",kalip="görselli",z="orta",g="P10",
 k="Elif, UV ışınının bakterilerde mutasyon oluşturup oluşturmadığını araştırmak için dört petri kabı hazırlıyor. 2, 3 ve 4 numaralı kapları farklı sürelerde UV lambasının altında bekletecek; 1 numaralı kabı ise düzenekteki gibi hazırlıyor.\n\n**Elif'in düzeneğinde 1 numaralı kabın görevi aşağıdakilerden hangisidir?**",
-s=["UV ışını almadan kendiliğinden oluşan mutasyonları göstererek karşılaştırma yapılmasını sağlamak",
+s=["Kendiliğinden oluşan mutasyonları göstererek karşılaştırma sağlamak",
    "Bakterilerin UV ışınından daha çok etkilenmesini sağlamak",
    "Kaptaki bakterilerin sayısını artırarak sonucu hızlandırmak",
    "Deneyde bağımlı değişkenin ölçülmesini engellemek"],
@@ -314,7 +314,7 @@ cel=[None,"Folyo ışığı engeller; bakteriler ışından daha az değil, hiç
      "1. kapta da mutant koloniler sayılacaktır; bağımlı değişken bu kapta da ölçülür."],
 coz="Düzenekte 1 numaralı kap alüminyum folyoyla tamamen sarılmıştır; bu kaba UV ışını ulaşmaz. Bu kap kontrol grubudur: ışın almadığı hâlde içinde oluşan mutant koloniler, kendiliğinden oluşan mutasyonların sayısını gösterir. Diğer kaplardaki koloni sayıları bununla karşılaştırılınca UV ışınının etkisi ayırt edilebilir.")
 # 13
-CIZ["P11"]=kromozom_seti([("19",2,1.0,False),("20",2,.95,False),("21",3,.8,True),("22",2,.8,False),("X",2,1.4,False)],gen=(5,2.0))
+CIZ["P11"]=kromozom_seti([("19",2,1.0,False),("20",2,.95,False),("21",3,.8,False),("22",2,.8,False),("X",2,1.4,False)],gen=(5,2.0))
 t(tip="model_benzetme",kalip="görselli",z="zor",g="P11",
 k="Bir genetik laboratuvarında Down sendromlu bir çocuğun hücresindeki kromozomların bir bölümü sıralanarak modellenmiştir. Model, kromozomları numaralarına göre gruplar hâlinde göstermektedir; insanda normal bir vücut hücresinde 46 kromozom bulunur.\n\n**Kromozom modeline göre bu çocuğun hücrelerindeki durum için aşağıdakilerden hangisi doğrudur?**",
 s=["21. kromozomdan üç tane bulunduğu için hücrede 47 kromozom vardır; bu bir mutasyondur.",
@@ -323,24 +323,24 @@ s=["21. kromozomdan üç tane bulunduğu için hücrede 47 kromozom vardır; bu 
    "Kromozomların hepsi çift hâlindedir; hücrede kromozom sayısı bakımından bir değişiklik yoktur."],
 cel=[None,"Modelde 21. grupta üç kromozom vardır; eksik değil fazla kromozom bulunur.",
      "İki X kromozomu bir kızda olağan durumdur; kromozom sayısını 48 yapmaz.",
-     "Kesik çerçeveli 21. grupta çift değil üç kromozom bulunmaktadır."],
-coz="Modelde 19, 20 ve 22. kromozomlar ikişer tanedir; kesik çerçeveli 21. grupta ise üç kromozom vardır. Normalde 46 olan kromozom sayısı bu fazla kromozomla 47'ye çıkar. Kromozom sayısındaki bu kalıcı değişiklik bir mutasyondur ve Down sendromuna yol açar. C seçeneğindeki iki X kromozomu kız bireylerde olağandır; değişiklik 21. kromozom grubundadır.")
+     "Modeldeki 21. grupta çift değil üç kromozom bulunmaktadır."],
+coz="Modelde 19, 20 ve 22. kromozomlar ikişer tanedir; 21. grupta ise üç kromozom vardır. Normalde 46 olan kromozom sayısı bu fazla kromozomla 47'ye çıkar. Kromozom sayısındaki bu kalıcı değişiklik bir mutasyondur ve Down sendromuna yol açar. C seçeneğindeki iki X kromozomu kız bireylerde olağandır; değişiklik 21. kromozom grubundadır.")
 # 14
-t(tip="surec_siralama",kalip="bağlam",z="orta",
-k="Bir dermatoloji uzmanı, yıllarca korunmadan güneşte kalmanın deride nasıl bir sorun oluşturabileceğini hastasına anlatıyor. Hastanın aldığı notlar karışık sıradadır.\nK: Hücre kontrolsüz biçimde bölünmeye başlar.\nL: UV ışınları deri hücresine ulaşır.\nM: Deride anormal bir leke ya da yumru oluşur.\nN: Hücrenin DNA'sında kalıcı bir değişiklik oluşur.\n\n**Hastanın notlarındaki olayların doğru sıralaması hangisidir?**",
-s=["L, N, K, M","N, L, K, M","L, K, N, M","L, N, M, K"],
-cel=[None,"DNA'daki değişiklik, UV ışınının hücreye ulaşmasının sonucudur; önce gelemez.",
-     "Kontrolsüz bölünme, DNA'daki değişikliğin sonucudur; DNA değişmeden önce başlamaz.",
-     "Deride leke ya da yumru, hücrelerin kontrolsüz bölünmesi sonucu oluşur; bölünmeden önce gelemez."],
-coz="Önce güneşin UV ışınları deri hücresine ulaşır (L) ve hücrenin DNA'sında kalıcı bir değişiklik, yani mutasyon oluşur (N). Bu değişiklik hücre bölünmesini düzenleyen bir geni etkilerse hücre kontrolsüz bölünmeye başlar (K) ve zamanla deride anormal bir leke ya da yumru oluşur (M). Her adım bir öncekinin sonucudur.")
+t(tip="surec_siralama",kalip="bağlam",z="orta",kurgu="KG17",
+k="Bir tarım enstitüsü, kısa saplı ve rüzgârda yatmayan yeni bir arpa çeşidini mutasyondan yararlanarak geliştiriyor. Enstitünün tanıtım yazısındaki adımlar baskı sırasında karışmıştır.\nK: Seçilen bitkilerin tohumları ekilip kısa saplı olma özelliğinin yavrularda da görülüp görülmediğine bakılır.\nL: Arpa tohumlarına belirli dozda gama ışını uygulanır.\nM: Özelliğin kuşaklar boyunca korunduğu bitkilerin tohumları çiftçilere dağıtılır.\nN: Işın uygulanan tohumlardan yetişen bitkiler arasından kısa saplı olanlar seçilir.\n\n**Enstitünün yeni çeşidi geliştirirken izlediği yol hangi sırayla ilerler?**",
+s=["L, N, K, M","L, K, N, M","N, L, K, M","L, N, M, K"],
+cel=[None,"K'de \"seçilen bitkilerin\" tohumları ekilir; seçim yapılan N basamağı bundan önce gelmelidir.",
+     "Kısa saplı bitkiler ışın uygulanan tohumlardan yetişenler arasından seçilir; ışın uygulaması önce yapılır.",
+     "Özelliğin yavrulara aktarıldığı görülmeden dağıtım yapılmaz; kısalık çevre koşullarından da kaynaklanmış olabilir."],
+coz="Önce tohumlara gama ışını uygulanarak mutasyon oluşma olasılığı artırılır (L). Mutasyonlar rastlantısal olduğundan yetişen bitkiler arasından istenen özelliği gösterenler seçilir (N). Kısalığın genlerden mi çevreden mi kaynaklandığını anlamak için bu bitkilerin yavruları incelenir (K). Özelliğin aktarıldığı görülünce tohumlar çiftçilere verilir (M). D seçeneği, kısa görünen her bitkiyi mutant sayarak sınama basamağını sona bırakır.")
 # 15
-t(tip="gorus_degerlendirme",kalip="bağlam",z="kolay",
-k="Fen kulübündeki üç öğrenci mutasyonlar hakkında konuşuyor.\nEge: \"Mutasyonların hepsi canlıya zarar verir.\"\nSıla: \"Bazı mutasyonlar canlıda hiçbir etki göstermez, çok azı ise yararlı olabilir.\"\nArda: \"Mutasyonlar yalnız radyasyona maruz kalan canlılarda oluşur.\"\n\n**Öğrencilerden hangisinin görüşü bilimsel olarak doğrudur?**",
-s=["Yalnız Sıla","Yalnız Ege","Ege ve Arda","Sıla ve Arda"],
-cel=[None,"Mutasyonların çoğu zararlıdır ama etkisiz ve yararlı mutasyonlar da vardır; \"hepsi\" ifadesi yanlıştır.",
-     "İki görüş de yanlıştır; mutasyonların hepsi zararlı değildir ve kendiliğinden ya da kimyasallarla da oluşabilir.",
-     "Arda yanılmaktadır; mutasyonlar bazı kimyasallarla ya da kendiliğinden de oluşabilir."],
-coz="Mutasyonların çoğu zararlı olsa da bir kısmı canlıda gözle görülür bir etki yaratmaz, çok azı da canlıya yarar sağlayabilir; Sıla haklıdır. Ege'nin görüşü \"mutasyon her zaman kötüdür\" yanılgısıdır. Arda'nın görüşü de yanlıştır; çünkü radyasyon dışında bazı kimyasallar da mutasyona yol açabilir ve mutasyonlar kendiliğinden de oluşabilir.")
+t(tip="gorus_degerlendirme",kalip="bağlam",z="kolay",kurgu="KG12",
+k="Bir filmde laboratuvardaki kazada radyasyona maruz kalan genç, birkaç saniye içinde duvarlara tırmanma gücü kazanıyor. Filmden çıkan üç arkadaş bu sahneyi tartışıyor.\nEge: \"Radyasyon DNA'yı değiştirebilir ama hangi genin nasıl değişeceği önceden belirlenemez.\"\nSıla: \"Radyasyon, canlının o anda ihtiyaç duyduğu özelliği kazandıran mutasyonları oluşturur.\"\nArda: \"Radyasyon alan bir kişinin bütün hücrelerinde aynı mutasyon oluşur.\"\n\n**Film sahnesini değerlendiren arkadaşlardan hangisinin sözü bilimsel olarak doğrudur?**",
+s=["Yalnız Ege","Yalnız Arda","Ege ve Sıla","Sıla ve Arda"],
+cel=[None,"Radyasyon hücrelerin DNA'sında farklı yerlerde değişiklik oluşturabilir; bütün hücrelerde aynı mutasyon beklenmez.",
+     "Sıla yanılmaktadır; mutasyonlar canlının ihtiyacına göre değil, rastlantısal olarak ortaya çıkar.",
+     "İki söz de yanlıştır; mutasyonlar ne ihtiyaca göre oluşur ne de her hücrede aynıdır."],
+coz="Radyasyon mutasyona yol açabilen bir etkendir ancak DNA'nın neresinin değişeceği rastlantıya bağlıdır; Ege'nin sözü doğrudur. Mutasyonlar canlının ihtiyaç duyduğu özelliği kazandırmak için oluşmaz ve her hücrede farklı olabilir. Radyasyonun yol açtığı mutasyonların çoğu zararlı ya da etkisizdir. Filmdeki gibi bir anda yararlı bir güç kazanılması bilimsel bilgiyle uyuşmaz.")
 # 16
 t(tip="dy_dizi",kalip="bağlam",z="orta",
 k="Kaan, mutasyon konusunun sonunda kendini değerlendirmek için aşağıdaki ifadeleri doğru (D) ya da yanlış (Y) olarak işaretleyecek.\n\n• Üreme hücresinde oluşan bir mutasyon yavruya aktarılabilir.\n• Güneşte yanan deri hücresindeki mutasyon çocuklara geçer.\n• Down sendromu, kromozom sayısındaki bir değişiklikle ilgilidir.\n• Mutasyonlar yalnız insanlarda görülür.\n\n**Kaan'ın ifadeleri yukarıdan aşağıya doğru işaretlemesi hangisi olmalıdır?**",
@@ -365,7 +365,7 @@ coz="İlk ifade doğrudur; mutasyon DNA'daki kalıcı değişikliktir ve D oku i
 GEM["P13"]=("""One panel, a hospital X-ray room, side view. A teenage patient stands in front of an upright chest X-ray panel. The patient wears a heavy dark-grey lead apron that covers the lower abdomen and pelvis (the area of the reproductive organs). The radiographer stands in a separate small control area behind a protective wall with a lead-glass window, pressing a button on the control panel. A yellow-black radiation warning trefoil symbol (the standard three-blade symbol, without any text) hangs on the door. No other text, no numbers.""",[])
 t(tip="neden_sonuc",kalip="görselli",z="orta",g="P13",
 k="Göğüs röntgeni çekilecek bir hastaya, görüntülenecek bölge göğsü olduğu hâlde karnının alt kısmını ve kalçasını örten kurşun bir önlük giydiriliyor. Görevli ise çekim sırasında odadaki koruyucu duvarın arkasına geçiyor.\n\n**Röntgen odasında hastaya kurşun önlüğün bu bölgeyi örtecek biçimde giydirilmesinin en önemli nedeni aşağıdakilerden hangisidir?**",
-s=["X ışınlarının üreme organlarındaki hücrelerde yavrulara aktarılabilecek mutasyonlara yol açmasını önlemek",
+s=["Üreme hücrelerini X ışınlarının yol açabileceği mutasyonlardan korumak",
    "Hastanın vücut ısısının çekim sırasında düşmesini engellemek",
    "Röntgen görüntüsünün daha net çıkmasını sağlamak",
    "X ışınlarının göğüs bölgesine ulaşmasını tamamen engellemek"],
@@ -501,23 +501,28 @@ cel=[None,"Karşılaştırma (kontrol) grubu yoktur; kendiliğinden oluşan muta
      "Bu düzenekte boya maddesi hiç kullanılmamıştır; araştırılan değişken sınanmaz."],
 coz="Bu deneyde bağımsız değişken boya maddesinin varlığı, bağımlı değişken mutant koloni sayısıdır. Doğru düzenekte kapların bir kısmına boya eklenir, diğerleri kontrol grubu olarak boyasız bırakılır ve bütün kaplar aynı sıcaklık, ışık ve sürede bekletilir. Boyalı kaplarda mutant koloni sayısı kontrolden belirgin biçimde fazla çıkarsa boyanın mutasyona yol açtığı sonucuna varılır. B seçeneği kontrol grubunu atladığı için yetersizdir.")
 # 31
-CIZ["P21"]=dna_dizi([("Normal gen","TACGGATTC"),("1. birey","TACGGATTC"),("2. birey","TACGCATTC"),("3. birey","TACGGATTC")],gen=(5.6,3.0))
-t(tip="karsilastirma",kalip="görselli",z="kolay",g="P21",
-k="Bir adli tıp laboratuvarında üç bireyden alınan aynı gen bölümünün baz dizilişleri, bu genin normal dizilişiyle karşılaştırılıyor.\n\n**Laboratuvarın karşılaştırmasına göre hangi bireyin geninde mutasyon vardır?**",
-s=["Yalnız 2. birey","Yalnız 1. birey","1. ve 3. birey","Üç birey de"],
-cel=[None,"1. bireyin dizilişi normal genle bütünüyle aynıdır.",
-     "1. ve 3. bireylerin dizilişleri normal genle aynıdır; değişiklik yoktur.",
-     "Yalnız bir bireyin dizilişi farklıdır; diğer ikisi normal genin aynısıdır."],
-coz="Dizilişler soldan sağa baz baz karşılaştırıldığında 1. ve 3. bireylerin dizilişi normal genle tamamen aynıdır. 2. bireyde ise beşinci baz guanin (G) yerine sitozindir (C). Bu kalıcı baz değişikliği bir mutasyondur ve yalnız 2. bireyde vardır.")
+
+CIZ["P71"]=tablo(["Özellik","Ana çeşit","Mutasyonlu çeşit"],[["Meyvedeki çekirdek","10-15 tane","Yok"],["Meyvenin satış fiyatı","Düşük","Yüksek"],["Tohumla çoğalma","Çoğalabilir","Çoğalamaz"],["Aşıyla çoğaltma","Yapılabilir","Yapılabilir"]],gen=(5,2.1))
+t(tip="karsilastirma",kalip="tablolu",z="orta",g="P71",kurgu="KG1",islev="Öğrenci iki portakal çeşidinin özelliklerini yalnız görselden alır.",
+k="Bir portakal bahçesinde yıllar önce tek bir ağacın dalında mutasyon sonucu farklı meyveler oluşmuş, bu daldan alınan aşılarla yeni bir çeşit üretilmiştir. Ziraat öğrencisi Nil, ana çeşit ile mutasyonlu çeşidi tabloda karşılaştırıyor.\n\n**Nil'in tablosundan mutasyonun etkisiyle ilgili hangi sonuç çıkarılabilir?**",
+s=["Üretici için yararlı olan bir mutasyon, bitkinin kendi başına üremesini engelleyebilir.",
+   "Mutasyon, bitkinin hem insan yardımı olmadan üremesini hem satış değerini artırmıştır.",
+   "Mutasyon, yeni çeşidin insanlar tarafından çoğaltılmasını olanaksız hâle getirmiştir.",
+   "Mutasyon meyvede bir değişikliğe yol açmadığı için etkisiz mutasyonlara örnektir."],
+cel=[None,"Satış değeri artmıştır; ancak yeni çeşit çekirdeksiz olduğundan tohumla çoğalamaz.",
+     "Tabloda mutasyonlu çeşidin aşıyla çoğaltılabildiği görülmektedir; insanlar bu çeşidi üretebilir.",
+     "Çekirdek sayısı ve satış fiyatı değişmiştir; meyvede gözlenen bir etki vardır."],
+coz="Tabloda mutasyonlu çeşidin çekirdeksiz olduğu ve daha yüksek fiyata satıldığı görülür; bu, üretici için yararlıdır. Aynı çeşit tohum oluşturamadığı için kendi başına çoğalamaz; bu ise bitkinin üremesi bakımından olumsuzdur. Çeşidin sürmesi insanların aşı yapmasına bağlıdır. Bir mutasyonun yararlı mı zararlı mı olduğu, hangi ölçüte göre bakıldığına bağlı olarak değişebilir.")
 # 32
-GEM["P22"]=("""Two circular microscope views side by side, as seen through a light microscope eyepiece (black round border), showing human red blood cells on a pale background at the same magnification. View 1: about twenty normal red blood cells, round, disc-shaped with a lighter centre. View 2: about twenty red blood cells of which most are clearly SICKLE (crescent) shaped and elongated, a few of them stuck together in a small clump, and only three or four round cells. Same light red colour. No text, no numbers, no scale bar.""",["Sağlıklı kişi","Orak hücre anemisi olan kişi"])
-t(tip="onculu",kalip="öncüllü",z="zor",g="P22",sira=True,dogru="I ve II",
-k="Hematoloji uzmanı, tıp öğrencilerine sağlıklı bir kişinin ve orak hücre anemisi olan bir kişinin kan örneklerini mikroskopta gösteriyor. Orak hücre anemisi, alyuvarlarda oksijen taşıyan molekülü yapan gendeki bir mutasyondan kaynaklanır.\n\nI. Hasta kişinin alyuvarlarının çoğu, sağlıklı kişininkilerden farklı biçimdedir.\nII. Alyuvarların biçimindeki bu fark, DNA'daki bir değişikliğin canlının özelliğine yansımasıdır.\nIII. Hasta kişinin DNA'sındaki bu değişiklik, kişi kan nakli alırsa düzelir.\n\n**Mikroskop görüntüleri ve uzmanın bilgisine göre yukarıdakilerden hangileri doğrudur?**",
-s=ONC,
-cel=["II de doğrudur; orak biçim, gendeki değişikliğin sonucudur.",None,
-    "III yanlıştır; kan nakli alyuvar eksikliğini geçici olarak giderir ama DNA'daki değişikliği düzeltmez.",
-    "I doğrudur; hasta kişinin görüntüsünde alyuvarların çoğu orak biçimlidir."],
-coz="Görüntülerde sağlıklı kişinin alyuvarları yuvarlak, hasta kişinin alyuvarlarının çoğu ise orak biçimlidir (I doğru). Bu fark, oksijen taşıyıcı molekülü yapan gendeki mutasyonun molekülü ve dolayısıyla alyuvarın biçimini değiştirmesinden kaynaklanır (II doğru). Mutasyon DNA'da kalıcı bir değişikliktir; kan nakli belirtileri hafifletse de kişinin kendi hücrelerindeki genetik değişikliği düzeltmez (III yanlış).")
+
+GEM["P70"]=("""One panel, an apple orchard in autumn, a single mature apple tree seen from the front so that the whole crown is clearly visible. The tree has several main branches carrying many ripe RED apples. Exactly ONE main branch, on the right side of the tree, carries only bright YELLOW apples; no red apple is on that branch and no yellow apple is on any other branch. Leaves, bark and the size of the apples look the same on all branches, sunlight is even over the whole tree. Do not show graft scars, tape, tools, labels, sprayers, disease spots or any sign that hints at the cause of the difference. No people, no text, no numbers, no letters.""",[])
+t(tip="onculu",kalip="öncüllü",z="zor",g="P70",kurgu="KG3",islev="Öğrenci farklı meyvelerin ağacın yalnız bir dalında bulunduğunu görselden alır.",
+k="Meyve üreticisi Halil Bey, hiç aşı yapılmamış elma ağacındaki farklılığı fark edip ağacı fotoğraflıyor. İncelemede, farklı meyvelerin kabuk rengini sağlayan gende bir mutasyon bulunuyor. Aynı gen, ağacın öteki dallarında değişmemiştir. Halil Bey şu yargıları yazıyor:\n\nI. Mutasyon, farklı meyve veren dalı oluşturan hücrelerden birinde başlamıştır.\nII. Bu daldan alınan bir parça başka bir ağaca aşılanırsa aşılı dal da farklı renkte meyve verebilir.\nIII. Mutasyon öteki dallara yayılacağı için gelecek yıl bütün elmalar farklı renkte olur.\n\n**Fotoğrafa ve inceleme sonucuna göre Halil Bey'in yargılarından hangileri doğrudur?**",
+s=ONC,sira=True,dogru="I ve II",
+cel=["II de doğrudur; aşılanan parçanın hücreleri değişmiş geni taşır ve bölünerek aynı geni aktarır.",None,
+     "III yanlıştır; vücut hücresindeki mutasyon yalnız o hücrenin bölünmesiyle oluşan hücrelerde bulunur.",
+     "I doğrudur; farklı elmalar yalnız bir daldadır. III ise yanlıştır, mutasyon komşu dallara bulaşmaz."],
+coz="Fotoğrafta sarı elmalar yalnız bir daldadır; öteki dallar kırmızı elma verir. Bu durum, mutasyonun o dalı oluşturan bir hücrede başladığını ve bölünmeyle dalın hücrelerine geçtiğini gösterir (I). Daldan alınan parça değişmiş geni taşıdığı için aşılandığı yerde de sarı elma verebilir (II). Mutasyon hücreden hücreye bulaşmaz; öteki dalların hücreleri bu hücreden oluşmadığından onların meyvesi değişmez (III yanlış).")
 # 33
 CIZ["P23"]=kartlar([("K",["Yavru, değişmiş","geni taşır."]),("L",["X ışını, babanın","sperm hücresine ulaşır."]),("M",["Bu sperm yumurtayı","döller."]),("N",["Sperm hücresinin","DNA'sı değişir."])],w=3.0,h=1.5,gen=(5,2.6),ncol=2)
 t(tip="surec_siralama",kalip="görselli",z="kolay",g="P23",
@@ -552,14 +557,13 @@ cel=[None,"X ışınlarının etkisi diş çürüğü değil, hücrelerin DNA's�
      "Röntgen cihazının çalışması kişinin vücut ısısından etkilenmez."],
 coz="Fotoğrafta hamile olan Selma Hanım röntgen cihazı hazırlanırken hekime durumunu anlatmaktadır. X ışınları hücrelerin DNA'sında mutasyonlara yol açabilir; hızla bölünen ve gelişen bebek hücreleri bu etkiye karşı özellikle hassastır. Bu yüzden gebelikte röntgen ancak gerekliyse ve kurşun önlük gibi koruyucularla çekilir.")
 # 36
-t(tip="varsayim",kalip="bağlam",z="kolay",
-k="DNA eşlenirken bazen kendiliğinden küçük hatalar oluşur; ayrıca radyasyon ve bazı kimyasallar da DNA'yı değiştirebilir. Bir bilim kulübü, bu iki kaynağın da hiç bulunmadığı hayalî bir dünyayı tartışıyor.\n\n**Kulübün tartıştığı hayalî dünyada canlılar için aşağıdakilerden hangisi beklenirdi?**",
-s=["Canlıların DNA'sında mutasyonlar oluşmazdı.","Canlıların hepsi albino olurdu.",
-   "Canlılarda mutasyonlar daha sık görülürdü.","Canlılar yavru oluşturamazdı."],
-cel=[None,"Albinizm bir mutasyonun sonucudur; mutasyon olmayan bir dünyada albinizm ortaya çıkmazdı.",
-     "Mutasyonlara yol açan kaynakların ortadan kalkması mutasyonları artırmaz, ortadan kaldırır.",
-     "Üreme, mutasyon olmadan da gerçekleşir; DNA eşlenir ve yavrulara aktarılır."],
-coz="Mutasyonlar ya DNA eşlenirken kendiliğinden oluşan hatalardan ya da radyasyon ve bazı kimyasallar gibi etkenlerden kaynaklanır. Bu iki kaynağın da bulunmadığı bir dünyada DNA'da kalıcı değişiklik oluşmaz, yani mutasyon görülmezdi. Canlılar ürer ve DNA'larını yavrularına aktarırdı; ancak mutasyonla ortaya çıkan yeni özellikler görülmezdi.")
+t(tip="varsayim",kalip="bağlam",z="orta",kurgu="KG5",
+k="DNA eşlenirken bazen kendiliğinden küçük hatalar oluşur; ayrıca UV ışınları, radyasyon ve bazı kimyasallar da DNA'yı değiştirebilir. Bir bilim kulübü, DNA'nın her zaman hatasız eşlendiği ama öteki etkenlerin bugünkü gibi sürdüğü hayalî bir dünyayı tartışıyor.\n\n**Kulübün tartıştığı hayalî dünyada mutasyonlar için aşağıdakilerden hangisi beklenirdi?**",
+s=["Mutasyonlar azalırdı ama tamamen ortadan kalkmazdı.","Mutasyonlar tamamen ortadan kalkardı.","Mutasyonların görülme sıklığı bugünküyle aynı kalırdı.","Yalnız üreme hücrelerinde mutasyon görülmezdi."],
+cel=[None,"Eşlenme hataları tek kaynak değildir; UV ışınları, radyasyon ve bazı kimyasallar DNA'yı değiştirmeyi sürdürürdü.",
+     "Mutasyonların bir bölümü eşlenme hatalarından oluşur; bu kaynak ortadan kalkınca toplam sayı azalırdı.",
+     "Hatasız eşlenme bütün hücreleri etkiler; radyasyon ise üreme hücrelerinde de mutasyon oluşturabilir."],
+coz="Mutasyonların iki kaynağı vardır: DNA eşlenirken kendiliğinden oluşan hatalar ve UV ışını, radyasyon, bazı kimyasallar gibi dış etkenler. Hayalî dünyada yalnız ilk kaynak yoktur. Bu nedenle kendiliğinden oluşan mutasyonlar görülmez, dış etkenlerin yol açtığı mutasyonlar sürer; toplam azalır ama sıfır olmaz. B seçeneği, eşlenme hatalarını mutasyonların tek nedeni sayan öğrencinin seçimidir.")
 # 37
 CIZ["P26"]=sutun(["Düzenli güneş\nkoruyucu kullanan","Bazen\nkullanan","Hiç\nkullanmayan"],[3,7,12],"Deri kanseri vakası\n(her 1000 kişide)",renk=["#81c784","#ffb74d","#e57373"],gen=(4.8,3.1))
 t(tip="veri_yorumlama",kalip="grafikli",z="kolay",g="P26",
@@ -604,7 +608,7 @@ cel=[None,"Üreme hücresindeki mutasyon döllenmeyle yavruya geçebilir; bilgi 
 coz="Vücut hücresinde oluşan mutasyonlar döllenmeye katılan hücrelerde bulunmadığı için yavrulara aktarılmaz; yalnız o bireyi etkiler. Bu yüzden vücut hücresi bölümündeki 4 numaralı \"Yavruya aktarılır.\" bilgisi hatalıdır. 1 ve 2 numaralı bilgiler üreme hücresindeki mutasyonlara, 5 numaralı bilgi vücut hücresindeki mutasyonlara, 3 numaralı bilgi ise ikisine ortaktır.")
 # 40
 t(tip="olumsuz_kok",kalip="bağlam",z="orta",
-k="Bir televizyon programında genetik uzmanı mutasyonlar hakkında soruları yanıtlıyor. Program sonunda izleyicilere bilgilerini sınayan bir soru yöneltiliyor.\n\n**Mutasyonlarla ilgili aşağıdakilerden hangisi söylenemez?**",
+k="Bir televizyon programında genetik uzmanı mutasyonlar hakkında soruları yanıtlıyor. Program sonunda izleyicilere bilgilerini sınayan bir soru yöneltiliyor.\n\n**Mutasyonlarla ilgili aşağıdakilerden hangisi <u>söylenemez</u>?**",
 s=["Mutasyon geçiren her hücre kısa sürede kanser hücresine dönüşür.",
    "Mutasyonlar DNA'nın baz dizilişinde ya da kromozomların sayısında olabilir.",
    "Bazı mutasyonlar canlıda gözle görülür bir değişikliğe yol açmaz.",
@@ -625,7 +629,7 @@ coz="Radyasyon vücut hücrelerinde mutasyona yol açarsa yalnız o canlıyı et
 GEM["P29"]=("""One panel, top view of a seedling tray in a greenhouse with twenty young corn (maize) seedlings of the same age in a grid of small cells. Seventeen seedlings are normal, healthy and bright GREEN. Three seedlings scattered in the tray are completely WHITE (albino), with no green colour at all, and look slightly weaker. Same size soil cells, same lighting. No people, no text, no numbers.""",[])
 t(tip="neden_sonuc",kalip="görselli",z="kolay",g="P29",
 k="Bir tohum firmasının serasında aynı paketten çıkan mısır tohumları ekiliyor. Bir süre sonra fidelerin bazılarının farklı göründüğü fark ediliyor; bu fideler tohumdaki besin tükenince birkaç gün içinde kuruyup ölüyor. İnceleme, bu fidelerde klorofil yapımını sağlayan genin değişmiş olduğunu gösteriyor.\n\n**Seradaki farklı görünen fidelerin kısa sürede ölmesinin nedeni aşağıdakilerden hangisidir?**",
-s=["Mutasyon nedeniyle klorofil üretemedikleri için fotosentez yapıp besin üretememeleri",
+s=["Klorofil yapamadıkları için besin üretememeleri",
    "Diğer fidelerden daha az su almaları",
    "Seradaki ışığın bu fidelere ulaşmaması",
    "Tohumlarının diğerlerinden daha büyük olması"],
@@ -646,34 +650,34 @@ cel=[None,"1. bireyin dizisi de dokuz bazdır; bir baz eksilmemiş, beşinci baz
      "3. bireyin dizisi normal diziyle baz baz aynıdır."],
 coz="Normal dizi dokuz bazdan oluşur. 1. bireyde baz sayısı aynıdır, ancak beşinci sıradaki C yerine A bulunur; bir baz değişmiştir. 2. bireyin dizisi sekiz bazdır; beşinci sıradaki C kaybolmuştur. 3. bireyin dizisi normal diziyle aynıdır. Bazın değişmesi de eksilmesi de DNA'daki kalıcı değişiklik, yani mutasyondur.")
 # 44
-t(tip="onculu",kalip="öncüllü",z="kolay",sira=True,dogru="II ve III",
-k="Biyoloji öğretmeni sınıfa üç durum anlatıyor ve hangilerinin mutasyon örneği olduğunu soruyor:\n\nI. Yaz boyunca güneşte kalan bir kişinin derisinin bronzlaşması\nII. Bir ailede kuşaklar boyunca bazı bireylerde albinizm görülmesi\nIII. Bir bebeğin hücrelerinde 21. kromozomdan üç tane bulunması\n\n**Öğretmenin anlattığı durumlardan hangileri mutasyon örneğidir?**",
-s=ONC2,
-cel=["III de mutasyondur; kromozom sayısındaki değişiklik DNA'daki kalıcı bir değişikliktir.",
-    "I mutasyon değildir; bronzlaşma güneş ışığının etkisiyle oluşur ve DNA değişmez.",None,
-    "I mutasyon değildir; bronzlaşan kişinin DNA'sı değişmez, deri rengi zamanla eski hâline döner."],
-coz="Albinizm, renk maddesi yapımını sağlayan gendeki bir değişiklikten kaynaklanır ve kuşaktan kuşağa aktarılabilir (II mutasyondur). 21. kromozomdan üç tane bulunması kromozom sayısındaki bir değişikliktir ve Down sendromuna yol açar (III mutasyondur). Bronzlaşma ise güneş ışığına karşı oluşan geçici bir değişikliktir; DNA'da kalıcı bir değişiklik olmadığı için mutasyon değildir (I).")
+t(tip="onculu",kalip="öncüllü",z="zor",kurgu="KG14",
+k="Bakterileri inceleyen bir ekip, belirli bir gende DNA her eşlendiğinde yaklaşık milyonda 1 olasılıkla mutasyon oluştuğunu biliyor. Karanlıkta ve mutajen madde içermeyen bir ortamda tutulan bakteri topluluğunda aynı anda 10 milyon hücrenin DNA'sı eşleniyor. Ekipteki görevli şu tahminleri yapıyor:\n\nI. Bu eşlenmelerde söz konusu gende yaklaşık 10 yeni mutasyon beklenir.\nII. Ortamda dış etken bulunmadığı için hiç mutasyon beklenmez.\nIII. Topluluk UV ışığı altında tutulsaydı yeni mutasyon sayısının artması beklenirdi.\n\n**Görevlinin tahminlerinden hangileri verilen bilgilerle uyumludur?**",
+s=ONC,sira=True,dogru="I ve III",
+cel=["III de uyumludur; UV ışığı mutasyona yol açabilen bir etkendir ve mutasyon sıklığını artırır.",
+     "II uyumlu değildir; verilen milyonda 1 olasılığı, dış etken yokken eşlenme sırasında oluşan hataları anlatır.",None,
+     "II uyumlu değildir; I ise uyumludur, 10 milyon eşlenmede milyonda 1 olasılıkla yaklaşık 10 mutasyon beklenir."],
+coz="Her milyon eşlenmede yaklaşık 1 mutasyon olduğuna göre 10 milyon eşlenmede yaklaşık 10 yeni mutasyon beklenir (I). Bu mutasyonlar dış etken olmadan, DNA eşlenirken oluşan hatalardan kaynaklanır; dolayısıyla II uyumlu değildir. UV ışığı DNA'yı değiştirebildiği için sayıyı artırması beklenir (III). Olasılığın çok küçük olması, hücre sayısı çok büyükken mutasyon görülmeyeceği anlamına gelmez.")
 # 45
-t(tip="karar",kalip="bağlam",z="zor",
-k="Nermin Hanım bir hastanenin röntgen bölümünde teknisyen olarak çalışıyor. Yeni hamile olduğunu öğrenince ne yapması gerektiğini düşünüyor. Bir arkadaşı ona \"Radyasyonun yol açtığı mutasyonlar senin vücut hücrelerinde oluşur, bebeğine geçmez; bir şey yapmana gerek yok.\" diyor.\n\n**Nermin Hanım için bilimsel bilgiye en uygun karar aşağıdakilerden hangisidir?**",
-s=["Hamileliği süresince radyasyonla çalışılmayan bir göreve geçmek; çünkü radyasyon gelişmekte olan bebeğin hızla bölünen hücrelerinde de mutasyonlara yol açabilir.",
-   "Arkadaşının önerisine uyarak koruyucu önlem almadan çalışmaya devam etmek; çünkü vücut hücresindeki mutasyonlar kalıtsal değildir.",
-   "Bebeğin gelişimini izlemek için sık sık kendi karnının röntgenini çekmek; çünkü röntgen mutasyonları erkenden gösterir.",
-   "Yalnız doğumdan sonra dikkatli olmak; çünkü radyasyon anne karnındaki bebeği etkilemez."],
-cel=[None,"Bebeğin hücreleri annenin değil, bebeğin kendi vücut hücreleridir; radyasyon bu hücrelerde doğrudan mutasyona yol açabilir.",
-     "Röntgen çekimi bebeği ek radyasyona maruz bırakır; riski azaltmaz, artırır.",
-     "Radyasyon anne karnındaki bebeğe ulaşabilir; gelişim döneminde hücreler hızla bölündüğü için etkisi büyük olabilir."],
-coz="Arkadaşının söylediği, yalnız annenin kendi vücut hücreleri için doğrudur. Anne karnındaki bebeğin hücreleri hızla bölünür ve radyasyon bu hücrelerde de mutasyonlara yol açabilir; bu da gelişim bozukluklarına neden olabilir. Bu yüzden en uygun karar hamilelik süresince radyasyonla çalışılmayan bir göreve geçmektir. B seçeneği, \"vücut hücresindeki mutasyon kalıtsal değildir\" bilgisini bebeğin de ayrı bir canlı olduğunu unutarak uygulayan öğrencinin seçimidir.")
+CIZ["P72"]=tablo(["Görev planı","Uçuş süresi\n(saat)","Bir saatte alınan\nradyasyon (birim)"],[["K","12","6"],["L","9","6"],["M","20","3"],["N","7","8"]],gen=(4.8,2.2))
+t(tip="karar",kalip="tablolu",z="zor",g="P72",kurgu="KG13",islev="Öğrenci uçuş sürelerini ve saatlik radyasyon miktarlarını yalnız görselden alır.",
+k="Uzaydan gelen ışınlar yükseklere çıkıldıkça daha güçlüdür; bu nedenle uçuş görevlileri yeryüzündekilerden daha çok radyasyon alır. Bir hava yolu şirketi, radyasyonun yol açabileceği mutasyon riskini en düşük düzeyde tutmak için dört görev planını karşılaştırıyor. Veriler temsilîdir.\n\n**Şirketin amacına göre bir görevli için seçilmesi gereken plan hangisidir?**",
+s=["L planı","N planı","M planı","K planı"],
+cel=[None,"Uçuş süresi en kısa plandır; ancak saatlik radyasyon yüksek olduğundan toplam 7 × 8 = 56 birim alınır.",
+     "Saatlik radyasyonu en düşük plandır; ancak uçuş uzun sürdüğü için toplam 20 × 3 = 60 birim alınır.",
+     "Saatlik radyasyon L ile aynıdır ama uçuş daha uzundur; toplam 12 × 6 = 72 birimle en yüksek değerdir."],
+coz="Radyasyonun mutasyona yol açma riski alınan toplam miktarla artar. Toplam, uçuş süresi ile saatlik miktarın çarpımıdır: K 72, L 54, M 60, N 56 birimdir. En düşük toplam L planındadır. Yalnız süreye bakan öğrenci N'yi, yalnız saatlik miktara bakan öğrenci M'yi seçer; oysa iki değer birlikte değerlendirilmelidir.")
 # 46
-CIZ["P31"]=tablo(["Grup","UV ışığı\nsüresi (saniye)","Sıcaklık\n(°C)","Besin\nortamı","Sayılacak olan"],
-                 [["1","0","30","Aynı","Renk değiştiren koloni"],["2","20","30","Aynı","Renk değiştiren koloni"],["3","40","30","Aynı","Renk değiştiren koloni"]],gen=(6,1.9))
-t(tip="deney_tasarimi",kalip="tablolu",z="kolay",g="P31",
-k="Emre, maya hücrelerinde UV ışığının mutasyonlara etkisini araştırmak için bir deney planlıyor. Üç kaba aynı miktarda maya hücresi ekleyip kapları farklı sürelerde UV ışığına tutacak ve oluşan kolonileri sayacak.\n\n**Emre'nin plan tablosuna göre deneyin bağımsız değişkeni aşağıdakilerden hangisidir?**",
-s=["UV ışığı süresi","Sıcaklık","Besin ortamı","Renk değiştiren koloni sayısı"],
-cel=[None,"Sıcaklık üç grupta da 30 °C'dir; sabit tutulan değişkendir.",
-     "Besin ortamı üç grupta da aynıdır; sabit tutulan değişkendir.",
-     "Renk değiştiren koloni sayısı deney sonunda ölçülecek olandır; bağımlı değişkendir."],
-coz="Tabloda gruplar arasında farklı olan tek değişken UV ışığı süresidir (0, 20 ve 40 saniye); bu bağımsız değişkendir. Sıcaklık ve besin ortamı bütün gruplarda aynıdır; bunlar sabit tutulan değişkenlerdir. Renk değiştiren koloni sayısı ise sonuçta ölçülecek bağımlı değişkendir. 1. grup, UV ışığı almadığı için kontrol grubudur.")
+
+t(tip="deney_tasarimi",kalip="uzun şıklı",z="zor",kurgu="KG11",
+k="Bir bahçıvan, ayçiçekleri arasında ötekilerden çok daha kısa bir bitki görüyor. Bu bitkinin büyüdüğü köşede toprak taşlı ve kurudur. Bahçıvan, kısalığın bir mutasyondan mı yoksa kötü yetişme koşullarından mı kaynaklandığını bulmak istiyor.\n\n**Bahçıvanın sorusuna en güvenilir cevabı veren deney aşağıdakilerden hangisidir?**",
+s=["Kısa bitkinin ve normal bitkilerin tohumlarını aynı verimli toprakta, aynı koşullarda yetiştirmek",
+   "Kısa bitkinin tohumlarını taşlı toprakta, normal bitkilerin tohumlarını verimli toprakta yetiştirmek",
+   "Kısa bitkinin tohumlarını yeniden aynı taşlı ve kuru köşeye ekip bitkilerin boyunu ölçmek",
+   "Yalnız normal bitkilerin tohumlarını verimli toprağa ekip bitkilerin boyunu ölçmek"],
+cel=[None,"Hem tohum hem toprak farklı olur; boy farkının hangisinden kaynaklandığı anlaşılamaz.",
+     "Bitkiler yine kısa kalırsa nedenin toprak mı gen mi olduğu ayırt edilemez.",
+     "Kısa bitkinin yavruları yetiştirilmediği için kısalığın aktarılıp aktarılmadığı görülemez."],
+coz="Mutasyon genlerdeki kalıcı değişikliktir; koşullar iyileşse de etkisi yavrularda görülebilir. Kötü koşulların yol açtığı kısalık ise iyi koşullarda yetişen yavrularda görülmez. İki grubun tohumları aynı verimli toprakta yetiştirilirse tek fark tohumların geldiği bitkidir. Kısa bitkinin yavruları yine kısa kalırsa mutasyon olasılığı güçlenir, normal boya ulaşırlarsa neden çevredir. B seçeneğinde iki değişken birden değiştiği için sonuç yorumlanamaz.")
 # 47
 CIZ["P32"]=tablo(["Bölge","Santrale\nuzaklık (km)","İncelenen\nkırlangıç","Beyaz tüy lekesi\nolan kırlangıç"],
                  [["A","5","120","18"],["B","50","300","18"],["C","250","250","5"]],gen=(5.6,1.9))
@@ -778,7 +782,7 @@ p=[("Kulübün sınayabileceği bir hipotez yazınız.","Örnek: Maya hücreleri
    ("Sabit tutulması gereken iki değişken yazınız ve neden sabit tutulmaları gerektiğini açıklayınız.","Maya miktarı, besin ortamı, sıcaklık, bekletme süresi. Bunlar değişirse koloni sayısındaki farkın UV'den mi yoksa bu etkenlerden mi kaynaklandığı anlaşılamaz.",2,
     "İki değişkeni doğru yazıp nedenini açıklamayan cevap 1 puan.")])
 # O2 — grafik
-CIZ["P36"]=cizgi_g([0,1,2,3,4],[[3,4,3,4,3],[3,9,16,24,31]],["Normal besin ortamı","Kimyasal madde eklenmiş ortam"],"Bekletme süresi (gün)","Mutant koloni sayısı",ylim=(0,36),gen=(5.4,3.1))
+CIZ["P36"]=cizgi_g([0,1,2,3,4],[[3,4,3,4,3],[3,9,16,24,31]],["Normal besin ortamı","Katkı maddesi eklenmiş ortam"],"Bekletme süresi (gün)","Mutant koloni sayısı",ylim=(0,36),gen=(5.4,3.1))
 o(tip="deney_yorumlama",z="orta",g="P36",
 k="Bir gıda güvenliği laboratuvarı, bir boya katkı maddesinin bakterilerde mutasyona yol açıp açmadığını inceliyor. Aynı bakteri türü, biri normal besin ortamı, diğeri katkı maddesi eklenmiş besin ortamı olan iki kapta yetiştiriliyor ve her gün mutant koloniler sayılıyor. Veriler temsilîdir.",
 p=[("İki ortamdaki mutant koloni sayılarının zamanla nasıl değiştiğini karşılaştırınız.","Normal ortamda mutant koloni sayısı 3-4 civarında sabit kalmıştır; katkı maddesi eklenmiş ortamda ise 3'ten 31'e kadar düzenli olarak artmıştır.",2,
@@ -825,7 +829,7 @@ p=[("Babanın yaşı ile çocukta bulunan yeni mutasyon sayısı arasındaki ili
     "İlişkiyi doğru yazıp tablodaki artış miktarını belirtmeyen cevap 1 puan."),
    ("Erkeklerde sperm hücreleri yaşam boyunca bölünmeyle üretilir. Bu bilgiyi kullanarak tablodaki ilişkiyi açıklayınız.","Her bölünmede DNA eşlenir ve eşlenme sırasında kendiliğinden hatalar oluşabilir. Yaşlı babaların sperm üreten hücreleri daha fazla bölünmüş olduğu için bu hücrelerde daha fazla mutasyon birikmiş olur ve bunlar çocuğa aktarılır.",3,
     "Bölünme sayısının yaşla arttığını söyleyip DNA eşlenmesindeki hatalarla ilişkilendirmeyen cevap 2 puan; yalnız \"yaşlandıkça hücreler yıpranır\" diyen cevap 1 puan."),
-   ("Çocuklarda yeni mutasyonların çoğu hiçbir hastalığa yol açmaz. Bunun nedeni ne olabilir?","Mutasyonların bir kısmı etkisizdir; DNA'nın protein yapımında görev almayan bölgelerinde oluşabilir ya da proteinin işlevini değiştirmeyebilir.",2,
+   ("Çocuklarda yeni mutasyonların çoğu hiçbir hastalığa yol açmaz. Bunun olası nedenini açıklayınız.","Mutasyonların bir kısmı etkisizdir; DNA'nın protein yapımında görev almayan bölgelerinde oluşabilir ya da proteinin işlevini değiştirmeyebilir.",2,
     "\"Etkisiz mutasyonlar vardır\" deyip nedenini açıklamayan cevap 1 puan.")])
 # O7 — deri kanseri süreci
 CIZ["P40"]=akis2([["Güneşten gelen UV ışınları","Deri hücresinin DNA'sında hasar","Hasar onarılamaz: ?","Hücre denetimsiz bölünür","Ben ya da tümör oluşur"]],gen=(6,1.4),fs=9,w=1.75)
@@ -914,14 +918,14 @@ p=[("Arda'nın sonuçları hipotezini destekliyor mu? Grafikteki verileri kullan
    ("Deneyin üç kez tekrarlanmasının sonuca katkısını açıklayınız.","Tek bir denemede rastlantısal farklar yanıltıcı olabilir; tekrarlarda benzer sonuçların elde edilmesi sonucun güvenilir olduğunu gösterir.",2,
     "Yalnız \"daha doğru olur\" diyen cevap 1 puan.")])
 # O14 — saç boyası deney tasarımı
-o(tip="deney_tasarimi",z="kolay",
-k="Bir tüketici derneği, piyasadaki bir saç boyasının mutasyona yol açıp açmadığını araştırmak istiyor. Dernek, bir laboratuvarda bakterilerle çalışabileceğini ve mutasyon geçiren bakterilerin farklı renkli koloniler oluşturduğu bir bakteri türünü kullanabileceğini öğreniyor.",
-p=[("Bu araştırma için bir deney grubu ve bir kontrol grubu tanımlayınız.","Deney grubu: besin ortamına saç boyası eklenmiş kaplar. Kontrol grubu: saç boyası eklenmemiş, diğer her şeyi aynı kaplar.",2,
-    "Grupları doğru yazıp kontrol grubunun diğer koşullarının aynı olacağını belirtmeyen cevap 1 puan."),
-   ("Deneyde ölçülecek bağımlı değişkeni yazınız.","Farklı renkli (mutant) koloni sayısı.",1,
-    "Kısmi puan yoktur; \"bakteri sayısı\" gibi genel bir ifade 0 puandır."),
-   ("Hangi sonuç saç boyasının mutasyona yol açtığını gösterir? Açıklayınız.","Saç boyalı kaplardaki farklı renkli koloni sayısı kontrol kaplarındakinden belirgin biçimde fazla olursa saç boyasının mutasyon sıklığını artırdığı söylenebilir.",2,
-    "Yalnız \"farklı renkli koloni görülürse\" diyen cevap 1 puan; kontrol grubunda da mutant koloni görülebileceği dikkate alınmalıdır.")])
+o(tip="neden_sonuc",z="orta",kurgu="KG17",
+k="UV ışınları deri hücrelerinin DNA'sında sık sık değişiklik oluşturur; hücreler bu değişikliklerin çoğunu onarır. Çok seyrek görülen kalıtsal bir hastalıkta onarımı sağlayan gen, bir mutasyon yüzünden çalışmaz. Bu hastalığa sahip çocuklar gündüz koruyucu giysi olmadan dışarı çıkamadığı için \"ay çocukları\" olarak anılır.",
+p=[("Aynı süre güneşte kalan iki çocuktan ay çocuğunun deri hücrelerinde daha çok mutasyon birikmesinin nedenini açıklayınız.","İki çocuğun DNA'sında da UV ışınları değişiklik oluşturur. Sağlıklı çocukta bunların çoğu onarılır; ay çocuğunda onarımı sağlayan gen çalışmadığı için değişiklikler kalıcı hâle gelir ve birikir.",2,
+    "Onarımın yapılamadığını yazıp bunu değişikliklerin kalıcı olmasıyla ilişkilendirmeyen cevap 1 puan."),
+   ("Bu çocukların deri hücrelerinde güneş nedeniyle oluşan mutasyonlar ile onarım genindeki mutasyonu, sonraki kuşaklara aktarılabilme bakımından karşılaştırınız.","Güneşin deri hücrelerinde oluşturduğu mutasyonlar vücut hücrelerindedir, çocuklara aktarılmaz. Onarım genindeki mutasyon ise anne ve babadan üreme hücreleriyle gelmiştir; vücudun bütün hücrelerinde bulunur ve üreme hücreleriyle aktarılabilir.",3,
+    "İki mutasyonun aktarılma durumunu doğru yazıp hücre türüyle açıklamayan cevap 2 puan; yalnız birini doğru yazan cevap 1 puan."),
+   ("Okula giden bir ay çocuğu için sınıfta alınabilecek bir önlem önerip bu önlemin hangi etkeni azalttığını yazınız.","Örnek: Sınıf pencereleri UV ışınlarını geçirmeyen filmle kaplanabilir. Böylece deri hücrelerine ulaşan ve DNA'yı değiştiren UV ışınları azalır.",2,
+    "Uygun bir önlem yazıp UV ışınlarıyla ilişkisini belirtmeyen cevap 1 puan.")])
 # O15 — görüş değerlendirme
 o(tip="gorus_degerlendirme",z="kolay",
 k="Okulun bilim gününde düzenlenen bir münazarada bir öğrenci, \"Mutasyonlar her zaman canlıya zarar verir; bu yüzden mutasyonlardan hiçbir canlı yarar sağlamaz.\" görüşünü savunuyor.",

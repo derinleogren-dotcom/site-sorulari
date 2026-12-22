@@ -195,6 +195,62 @@ def o(tip,z,k,p,g=None):
 # ================================================================ TEST
 # 1
 CIZ["P01"]=cizgi_kirik([0,1,2,3,4],[0,35,70,105,140],"Kolinin yer değiştirmesi (m)","Hakan'ın koliye yaptığı iş (J)")
+# ---- v3 denetim (22.12.2026): yeni görseller
+
+def _basamak():
+    def f(ax):
+        S=[(0,2,60,"I"),(2,6,40,"II"),(6,7,80,"III"),(7,12,0,"IV")]
+        for a,b,F,h in S:
+            ax.fill_between([a,b],[F,F],color="#bbdefb",alpha=.5); ax.plot([a,b],[F,F],c="#1565c0",lw=2.6); ax.text((a+b)/2,F+4,h,ha="center",fontsize=11,weight="bold")
+        for x,a,b in ((2,60,40),(6,40,80),(7,80,0)): ax.plot([x,x],[0,max(a,b)],c="#888",lw=1,ls="--")
+        ax.set_xlim(0,12.3); ax.set_ylim(0,98); ax.set_xticks(range(0,13)); ax.set_yticks(range(0,81,20)); ax.grid(alpha=.3)
+        ax.set_xlabel("Konteynerin yer değiştirmesi (m)"); ax.set_ylabel("İtme kuvveti (N)"); ax.spines[["top","right"]].set_visible(False)
+    return (f,(5.8,3.0))
+CIZ["P70"]=_basamak()
+CIZ["P71"]=tbl(["Sporcu","Kaldırılan ağırlık (N)","Her kaldırışta yükselme (m)","Kaldırış sayısı","Yukarıda bekletme (s)"],
+    [["K","300","0,4","10","5"],["L","200","0,5","15","1"]],gen=(6.0,1.6),gw=[9,14,16,12,14])
+def _kova():
+    def f(ax):
+        x=[0,1,2,3,4]
+        ax.plot(x,[100]*5,"-s",c="#1565c0",label="Sağlam kova"); ax.plot(x,[100,90,80,70,60],"-o",c="#c62828",label="Delik kova")
+        ax.set_xticks(x); ax.set_ylim(0,130); ax.set_yticks(range(0,121,20)); ax.set_xlabel("Kovanın yükseldiği uzaklık (m)"); ax.set_ylabel("Yukarı çekme kuvveti (N)")
+        ax.grid(alpha=.35); ax.legend(fontsize=9,loc="lower left"); ax.spines[["top","right"]].set_visible(False)
+    return (f,(5.2,3.0))
+CIZ["P72"]=_kova()
+def _drone():
+    def f(ax):
+        t=[0,10,25,35]; y=[0,20,20,30]
+        ax.plot(t,y,"-o",c="#6a1b9a",lw=2)
+        for x in (10,25): ax.axvline(x,c="#aaa",ls="--",lw=1)
+        for x,h in ((5,"K"),(17.5,"L"),(30,"M")): ax.text(x,34,h,ha="center",fontsize=12,weight="bold")
+        ax.set_xticks([0,5,10,15,20,25,30,35]); ax.set_yticks([0,10,20,30]); ax.set_ylim(0,38); ax.set_xlim(0,36); ax.grid(alpha=.3)
+        ax.set_xlabel("Zaman (s)"); ax.set_ylabel("Paketin yerden\nyüksekliği (m)"); ax.spines[["top","right"]].set_visible(False)
+    return (f,(5.6,2.9))
+CIZ["P73"]=_drone()
+def _yollar():
+    def f(ax):
+        Y=[("K",0,[(0,0),(2,0),(2,4)],"#c62828"),("L",4,[(0,0),(8,0),(8,3)],"#1565c0"),("M",14,[(0,0),(0,4),(6,4)],"#2e7d32")]
+        for i in range(22): ax.plot([i,i],[0,5],c="#d5d5d5",lw=.6)
+        for j in range(6): ax.plot([0,21],[j,j],c="#d5d5d5",lw=.6)
+        for h,x0,P,c in Y:
+            P=[(x0+a,b) for a,b in P]
+            for a,b in zip(P,P[1:]): ax.annotate("",b,a,arrowprops=dict(arrowstyle="-|>",lw=2,color=c,shrinkA=0,shrinkB=0))
+            ax.add_patch(Rectangle((P[0][0]-.3,P[0][1]-.3),.6,.6,fc="#ffcc80",ec="#e65100",zorder=4))
+            ax.text(sum(p[0] for p in P)/3,5.35,h,ha="center",fontsize=12,weight="bold",color=c)
+        ax.text(10.5,-.75,"Duvarın önden görünüşü (1 kare kenarı = 1 m)",ha="center",va="top",fontsize=9)
+        ax.set_xlim(-.6,21.4); ax.set_ylim(-1.6,6.1); ax.set_aspect("equal"); ax.axis("off")
+    return (f,(6.2,2.4))
+CIZ["P74"]=_yollar()
+CIZ["P75"]=cizgi_kirik([0,10,20,30],[0,100,100,300],"Zaman (s)","Dolaba yapılan toplam iş (J)")
+CIZ["P76"]=tbl(["Kart","Kuvvet","Kuvvetin yönü","Cismin hareketi"],
+    [["1","20 N","Sağa","Sağa 3 m"],["2","50 N","Yukarı","Yatay 4 m"],["3","30 N","Sağa","Sağa (uzaklık yazılmamış)"],["4","80 N","Sağa","Kıpırdamadı"]],gen=(5.6,2.0),gw=[8,10,16,28])
+CIZ["P77"]=tbl(["Hamle","Kutuya uygulanan kuvvet","Kutunun kuvvet yönünde ilerlediği kare","Umay'ın ödediği jeton"],
+    [["1","20 N","3","6"],["2","30 N","0","3"],["3","40 N","2","8"]],gen=(6.0,1.8),gw=[8,16,22,16])
+CIZ["P78"]=tbl(["Deneme","Takoz sayısı","Yüzey","Çekme uzaklığı"],
+    [["1","1","Tahta","1 m"],["2","2","Halı","1 m"],["3","3","Tahta","2 m"]],gen=(5.0,1.7),gw=[10,14,12,16])
+
+_KUL.update(k for k in list(CIZ)+list(GEM) if k>='P70')
+
 q("veri yorumlama","grafikli","orta",
 "Bir markette çalışan Hakan, ağır bir su kolisini depo zemininde hep aynı büyüklükteki kuvvetle iterek kaydırıyor. Koli her metre ilerlediğinde Hakan'ın koliye yaptığı iş hesaplanıp grafiğe işleniyor.\n\n**Grafikteki verilere göre Hakan'ın koliye uyguladığı kuvvet kaç newtondur?**",
 ["35","140","4","105"],
@@ -221,7 +277,7 @@ q("veri yorumlama","görselli","orta",
 "Tabloda üç sütunun da 'Evet' olduğu satırlar K ve N'dir: bu durumlarda kuvvet uygulanmış ve cisim kuvvetle aynı doğrultuda yer değiştirmiştir. P'de iki koşul sağlansa da son sütun 'Hayır'dır; tepsiyi tutan yukarı yönlü kuvvet yatay harekete iş yapmaz. Bu nedenle 'K, N ve P' en güçlü çeldiricidir.")
 
 # 4
-CIZ["P04"]=tbl(["Deneme","Kuvvet (N)","Yer değiştirme (m)","Yapılan iş (J)"],[["1","10","2","20"],["2","10","4","40"],["3","20","2","40"],["4","30","3","90"]],gen=(5.0,2.0))
+CIZ["P04"]=tbl(["Deneme","Kuvvet (N)","Yer değiştirme (m)","Yapılan iş (J)"],[["1","10","2","20"],["2","10","4","40"],["3","20","2","40"],["4","30","3","90"]],gw=[11, 12, 17, 15],gen=(5.0,2.0))
 q("deney tasarımı","görselli","kolay",
 "Selin, yapılan işin yer değiştirmeye bağlı olup olmadığını sınamak istiyor. Laboratuvar defterinde dört denemenin kayıtları bulunuyor.\n\n**Selin, tablodaki denemelerden hangi ikisini karşılaştırmalıdır?**",
 ["1 ve 2","1 ve 3","2 ve 3","3 ve 4"],
@@ -332,12 +388,24 @@ q("olumsuz kök","görselli","orta",
 "2. fotoğrafta kamyonun tekerleğinin önünde bir taş vardır ve kamyon kıpırdamamaktadır. Adam kuvvet uygulasa da kamyon yer değiştirmediği için yaptığı fiziksel iş sıfırdır. Diğer karelerde cisimler uygulanan kuvvetin doğrultusunda yer değiştirmektedir. Çeldiricilerin çekiciliği, 'çaba gösteren her kişi iş yapar' yanılgısından gelir.")
 
 # 17
-CIZ["P15"]=iki_dogru()
-q("veri yorumlama","grafikli","orta",
-"Bir kargo deposunda K ve L kutuları, her biri hep aynı büyüklükte bir kuvvetle zeminde itilerek kaydırılıyor. Depo sorumlusu yapılan işleri grafikte gösterdi.\n\n**Grafiğe göre K kutusuna uygulanan kuvvet, L kutusuna uygulanan kuvvetin kaç katıdır?**",
-["2","1/2","3","1"],
-[None,"Oran ters kurulmuştur; aynı yer değiştirmede K'ye yapılan iş L'ninkinin iki katıdır.","3 m'deki 90 J ile 30 J karşılaştırılmış olabilir; ama aynı yer değiştirmeler karşılaştırılmalıdır.","Kutular aynı yolu aldığı için kuvvetlerin eşit olduğu sanılmıştır; işler farklıdır."],
-"Grafikte 2 m yer değiştirmede K'ye 60 J, L'ye 30 J iş yapılmıştır. Yer değiştirme aynıyken iş kuvvetle doğru orantılı olduğundan K'ye uygulanan kuvvet 30 N, L'ye uygulanan 15 N'dur; oran 2'dir. '1/2' çeldiricisi, oranı ters kuran öğrenciyi yakalar.")
+
+T.append({'tip': 'veri yorumlama',
+ 'kalip': 'grafikli',
+ 'z': 'orta',
+ 'g': 'P70',
+ 'kurgu': 'KG1',
+ 'islev': 'Öğrenci her bölümdeki kuvveti ve uzaklığı yalnız görselden alır.',
+ 'k': 'Belediye görevlisi İlyas, geri dönüşüm konteynerini düz yolda dört bölümde ilerletiyor. Zemin değiştikçe konteynere uyguladığı yatay kuvvet de değişiyor; son '
+      'bölümde konteyner kendi kendine kayıyor.\n'
+      '\n'
+      '**İlyas konteynere en çok işi hangi bölümde yapmıştır?**',
+ 's': ['II', 'I', 'III', 'IV'],
+ 'cel': [None,
+         "I. bölümde kuvveti II'dekinden büyük bulup yola bakmaz; 60 N × 2 m = 120 J, II'deki 160 J'den azdır.",
+         "En büyük kuvvetin en çok işi yaptığını sanır; III'te yol yalnız 1 m'dir, iş 80 N × 1 m = 80 J'dür.",
+         "En uzun yola bakar; IV'te konteyner 5 m ilerlese de İlyas kuvvet uygulamadığı için iş sıfırdır."],
+ 'coz': 'Her bölümde iş, kuvvet ile kuvvet yönündeki yer değiştirmenin çarpımıdır: I için 60 × 2 = 120 J, II için 40 × 4 = 160 J, III için 80 × 1 = 80 J, IV için 0 × 5 '
+        '= 0. En çok iş II. bölümdedir; ne en büyük kuvvet ne de en uzun yol tek başına yeterlidir.'}); _KUL.add('P70')
 
 # 18
 CIZ["P16"]=tbl(["No","İfade","Nehir'in cevabı"],
@@ -352,11 +420,20 @@ q("D-Y değerlendirme","görselli","zor",
 "3. ifade yanlıştır: çantayı tutan kuvvet yukarı yönlü, yürüyüş yataydır; bu kuvvet çantaya iş yapmaz, Nehir'in D demesi hatalıdır. 4. ifade joule'ün doğru tanımıdır; Nehir'in Y demesi de hatalıdır. Diğer ifadeler doğrudur ve D işaretlenmiştir. 'Yalnız 3' en güçlü çeldiricidir; birim tanımını yanlış işaretleyen 4. satır gözden kaçmıştır.")
 
 # 19
-q("varsayım","bağlam","zor",
-"Bir depo görevlisi, bir yük arabasını 20 N'luk kuvvetle kuvvet yönünde 6 m iterek arabaya 120 J iş yapıyor. Ertesi gün aynı arabaya daha fazla yük konuyor ve görevli arabayı 40 N'luk kuvvetle itiyor.\n\n**Görevli ikinci gün de arabaya yine 120 J iş yapmış olsaydı araba kaç metre yer değiştirirdi?**",
-["3","12","6","2"],
-[None,"Kuvvet artınca yolun da arttığı düşünülmüştür; iş aynı kaldığında kuvvet iki katına çıkarsa yol yarıya iner.","Yer değiştirmenin değişmeyeceği varsayılmıştır; bu durumda iş 240 J olurdu.","Kuvvetler arasındaki farka göre hesap yapılmıştır; doğru hesap 120 ÷ 40'tır."],
-"İş, kuvvet ile kuvvet yönündeki yer değiştirmenin çarpımıdır: 120 J = 40 N × yer değiştirme. Buradan yer değiştirme 3 m bulunur. Kuvvet iki katına çıkıp iş aynı kaldığına göre yol yarıya inmiştir. '12 m' çeldiricisi, kuvvet artınca yolun da artacağını düşünen öğrenciyi yakalar.")
+T.append({'tip': 'varsayım',
+ 'kalip': 'bağlam',
+ 'z': 'zor',
+ 'k': "Bir depo görevlisi, bir yük arabasını 20 N'luk kuvvetle kuvvet yönünde 6 m iterek arabaya 120 J iş yapıyor. Ertesi gün aynı arabaya daha fazla yük konuyor ve "
+      "görevli arabayı 40 N'luk kuvvetle itiyor.\n"
+      '\n'
+      '**Görevli ikinci gün de arabaya yine 120 J iş yapmış olsaydı araba kaç metre yer değiştirirdi?**',
+ 's': ['3', '12', '6', '2'],
+ 'cel': [None,
+         'Kuvvet artınca yolun da arttığı düşünülmüştür; iş aynı kaldığında kuvvet iki katına çıkarsa yol yarıya iner.',
+         'Yer değiştirmenin değişmeyeceği varsayılmıştır; bu durumda iş 240 J olurdu.',
+         "İki günün kuvvetleri toplanıp 120 J 60 N'a bölünmüştür; ikinci gün yalnız 40 N uygulanmaktadır."],
+ 'coz': 'İş, kuvvet ile kuvvet yönündeki yer değiştirmenin çarpımıdır: 120 J = 40 N × yer değiştirme. Buradan yer değiştirme 3 m bulunur. Kuvvet iki katına çıkıp iş '
+        "aynı kaldığına göre yol yarıya inmiştir. '12 m' çeldiricisi, kuvvet artınca yolun da artacağını düşünen öğrenciyi yakalar."})
 
 # 20
 CIZ["P17"]=dinamometre_cetvel()
@@ -367,15 +444,31 @@ q("deney yorumlama","görselli","orta",
 "Dinamometrenin göstergesi 6 N'dadır. Takozun ön yüzü cetvelde 10 cm'den 60 cm'ye gelmiştir; yer değiştirme 50 cm = 0,5 m'dir. İş = 6 N × 0,5 m = 3 J bulunur. '300' çeldiricisi en güçlüsüdür; birim dönüştürmeyi atlayan öğrenci 6 × 50 işlemini yapar.")
 
 # 21
-GEM["P18"]=("""Single scene on a quiet village road, side view: a teenage girl in casual clothes pushes with both hands and great effort against the back of a small old car; she leans forward, her feet slipping slightly. A large grey rock lies on the road directly in front of the car's front wheel and touches the tyre, blocking it. The car's wheels are not turning; there are no motion lines anywhere. Three other students stand at the roadside watching. No text, letters or numbers.""",[])
-q("görüş değerlendirme","görselli","orta",
-"Bir köy yolunda Sena'nın arabayı ittiği an fotoğraflanmış. Fotoğrafı inceleyen öğrenciler şu yorumları yaptı:\nTolga: Sena çok yorulduğu için arabaya iş yapmıştır.\nHira: Sena arabaya kuvvet uygulamıştır ama arabaya yaptığı fiziksel iş sıfırdır.\nYasin: Sena arabaya hiç kuvvet uygulamadığı için iş yapılmamıştır.\nAlya: Taş kaldırılıp araba itme yönünde ilerlese bile Sena arabaya iş yapmış olmaz.\n\n**Fotoğraftaki durumla ilgili hangi öğrencinin yorumu doğrudur?**",
-["Hira","Tolga","Yasin","Alya"],
-[None,"Yorgunluk günlük dildeki çabayı anlatır; araba yer değiştirmediği için fiziksel iş yoktur.","Sena'nın arabayı ittiği, eğilmiş duruşundan bellidir; kuvvet vardır ama yer değiştirme yoktur.","Taş kaldırılıp araba kuvvet yönünde ilerlerse Sena arabaya iş yapmış olur."],
-"Fotoğrafta tekerleğin önündeki taş arabayı durdurmaktadır; tekerlekler dönmez, hareket çizgisi yoktur. Sena kuvvet uygulamakta ama araba yer değiştirmemektedir; bu yüzden fiziksel iş sıfırdır. Tolga'nın yorumu en güçlü çeldiricidir; çaba ve yorgunluk fiziksel işin ölçütü değildir.")
+
+T.append({'tip': 'görüş değerlendirme',
+ 'kalip': 'görselli',
+ 'z': 'orta',
+ 'g': 'P71',
+ 'kurgu': 'KG15',
+ 'islev': 'Öğrenci ağırlık, yükselme ve kaldırış sayısını yalnız görselden alır.',
+ 'k': 'Spor salonundaki akıllı alet, K ve L sporcularının ağırlık kaldırma çalışmasını kaydetti. Kayıtlara bakan dört arkadaş, sporcuların ağırlıkları yukarı '
+      'kaldırırken yaptığı toplam işi yorumluyor:\n'
+      'Sarp: K daha ağırını kaldırdığı için daha çok iş yapmıştır.\n'
+      "Eylül: L'nin toplam işi daha fazladır.\n"
+      'Kuzey: K ağırlığı yukarıda daha uzun tuttuğu için daha çok iş yapmıştır.\n'
+      'Mira: Her kaldırışta L daha çok iş yapmıştır.\n'
+      '\n'
+      '**Kayıtlar hangi arkadaşın yorumunu destekler?**',
+ 's': ['Eylül', 'Sarp', 'Kuzey', 'Mira'],
+ 'cel': [None,
+         'Yalnız ağırlığa bakar; K 300 × 0,4 × 10 = 1200 J, L 200 × 0,5 × 15 = 1500 J iş yapmıştır.',
+         'Bekletme süresini işe katar; ağırlık yukarıda dururken yer değiştirmediği için o sürede iş yapılmaz.',
+         'Toplam işteki üstünlüğü her kaldırışa taşır; tek kaldırışta K 120 J, L 100 J iş yapmıştır.'],
+ 'coz': 'Bir kaldırışta iş, ağırlık ile yükselmenin çarpımıdır: K 300 × 0,4 = 120 J, L 200 × 0,5 = 100 J. Kaldırış sayılarıyla toplam iş K için 1200 J, L için 1500 J '
+        'olur; Eylül haklıdır. Ağırlığın yukarıda bekletildiği sürede yer değiştirme olmadığından bu süre işi artırmaz.'}); _KUL.add('P71')
 
 # 22
-CIZ["P19"]=tbl(["Görev","Kuvvet (N)","Kuvvet yönünde yer değiştirme (m)"],[["1","20","2"],["2","15","4"],["3","25","2"],["4","30","3"]],gen=(5.0,2.0))
+CIZ["P19"]=tbl(["Görev","Kuvvet (N)","Kuvvet yönünde yer değiştirme (m)"],[["1","20","2"],["2","15","4"],["3","25","2"],["4","30","3"]],gw=[9, 12, 24],gen=(5.0,2.0))
 q("karar-tercih","görselli","zor",
 "Bir fabrikadaki depo robotunun pili, şarj edildikten sonra tam 100 J'lük iş yapmaya yetecek enerji veriyor. Mühendis Sibel, robotun yapacağı görevleri tabloya yazdı ve robota iki görev verecek.\n\n**Robotun pilinin iki görevin sonunda tam olarak bitmesi için Sibel hangi görevleri seçmelidir?**",
 ["1 ve 2","1 ve 3","2 ve 3","3 ve 4"],
@@ -401,12 +494,27 @@ q("karşılaştırma","görselli","kolay",
 "Desteyi kaldırmak için gereken kuvvet, destenin ağırlığına eşittir ve üç durumda aynıdır. İş, bu kuvvetin doğrultusundaki yer değiştirmeye, yani yükseltilme miktarına bağlıdır. Fotoğraflarda en yüksek raf 2. fotoğraftaki raftır; en çok iş bu durumda yapılır. 'Üçünde de eşittir' çeldiricisi, yalnız aynı kitapların kullanıldığına bakıp yüksekliği gözden kaçıran öğrenciyi yakalar.")
 
 # 25
-GEM["P21"]=("""Three equal panels in one row on a grass football pitch, side view, showing the same boy in a plain football kit and the same white ball. Panel 1: the boy's right foot is in contact with the ball and pushes it forward at the moment of the kick; the ball is squashed slightly against the foot. Panel 2: the ball flies through the air in an arc to the right, clearly separated from the boy, who stands behind with his kicking leg lowered; a dashed curved line shows the ball's path. Panel 3: the ball rolls along the grass far to the right near the goal; the boy is far behind and not touching it. No text, letters or numbers; leave an empty band under the panels.""",["1. kare","2. kare","3. kare"])
-q("neden-sonuç","görselli","kolay",
-"Beden eğitimi dersinde Arda'nın şutu ardışık üç karede görüntülendi.\n\n**Karelere göre Arda'nın ayağı topa hangi karede fiziksel anlamda iş yapmaktadır?**",
-["Yalnız 1. karede","Yalnız 2. karede","1. ve 2. karelerde","Üç karede de"],
-[None,"2. karede ayak toptan ayrılmıştır; topa kuvvet uygulanmadığı için ayak iş yapmaz.","Top havada ilerlerken ayakla teması yoktur; ayağın kuvveti yalnız 1. karede vardır.","3. karede top yuvarlanırken Arda ona dokunmamaktadır."],
-"Ayağın topa kuvvet uygulayabilmesi için topa değmesi gerekir. 1. karede ayak topa değip onu ileri iterken top bu kuvvetin yönünde yer değiştirir; iş yapılır. 2. ve 3. karelerde top ilerlese de ayak topa değmez; kuvvet olmadığı için ayak iş yapmaz. '1. ve 2. karelerde' çeldiricisi, kuvvetin vuruştan sonra da topla birlikte gittiğini sanan öğrenciyi yakalar.")
+
+T.append({'tip': 'neden-sonuç',
+ 'kalip': 'görselli',
+ 'z': 'kolay',
+ 'g': 'P72',
+ 'kurgu': 'KG17',
+ 'islev': 'Öğrenci iki kovaya uygulanan kuvveti ve yükselmeyi yalnız görselden alır.',
+ 'k': 'Köy evinin kuyusundan su çeken Halil, aynı miktarda su dolu iki özdeş kovayı sabit hızla yukarı çekti. Kovalardan birinin dibinde delik vardı ve yol boyunca su '
+      'sızdırdı. Halil sonunda delik kovaya daha az iş yaptığını hesapladı.\n'
+      '\n'
+      '**Delik kovaya daha az iş yapılmasının nedeni hangisidir?**',
+ 's': ['Kova yükseldikçe çekmek için gereken kuvvetin azalması',
+       'Delik kovanın sağlam kovadan daha az yükseltilmesi',
+       'Delik kovanın baştan beri daha hafif olması',
+       'Delik kovayı çeken kuvvetin yukarı yönlü olmaması'],
+ 'cel': [None,
+         'İşteki farkı yükselmeye bağlar; grafikte iki kova da 4 m yükselmiştir.',
+         "Başlangıçtaki durumu gözden kaçırır; iki kova da başta 100 N'luk kuvvetle çekilmektedir.",
+         'Yönün değiştiğini sanır; iki kovada da çekme kuvveti yukarı yönlüdür ve kova yukarı gider.'],
+ 'coz': "İki kova da 4 m yükselmiş ve başta 100 N'luk kuvvetle çekilmiştir. Delik kovadan su sızdıkça kova hafifler; grafikte çekme kuvveti 100 N'dan 60 N'a iner. Yer "
+        'değiştirme aynı kalırken kuvvet azaldığı için delik kovaya daha az iş yapılmıştır.'}); _KUL.add('P72')
 
 # 26
 GEM["P22"]=("""Single scene on a school sports field, side view: a tug-of-war between two teams of four students each, all wearing similar plain sports clothes. The thick rope is stretched tight and perfectly horizontal; a red ribbon tied at the middle of the rope is exactly above a white line painted on the ground. Both teams lean back with equal effort, feet firmly planted; nobody is stepping or sliding. A teacher stands beside the white line watching. No text, letters or numbers.""",[])
@@ -433,12 +541,29 @@ q("deney tasarımı","görselli","orta",
 "Düzeneklerde başlangıç ve bitiş çizgileri aynı konumdadır; yani yer değiştirme sabittir. Takoz sayısı arttıkça onları çekmek için gereken kuvvet artmaktadır; değiştirilen değişken uygulanan kuvvettir. 'Yer değiştirmenin' çeldiricisi, takozların hepsinin hareket ettiğini görüp sabit tutulan mesafeyi gözden kaçıran öğrenciyi yakalar.")
 
 # 29
-GEM["P25"]=("""Three equal panels in one row at a building construction site, side view, showing the same construction worker in a hard hat carrying a stack of red bricks in a wooden hod on his right shoulder, holding it with one hand. Panel 1: the worker climbs a vertical ladder leaning against a scaffold, halfway up; a short dashed arrow beside him points up. Panel 2: the worker walks along the flat wooden platform of the scaffold at the top; a short dashed arrow beside him points horizontally to the right. Panel 3: the worker stands still on the same platform talking to a foreman who points at a drawing; no motion lines. The bricks stay on the shoulder in all panels. No text, letters or numbers; leave an empty band under the panels.""",["1. kare","2. kare","3. kare"])
-q("öncüllü çıkarım","öncüllü","zor",
-"Bir inşaat işçisi, omzundaki tuğlaları iskeleye taşıyor. İşçinin tuğlaları tutan kuvveti yukarı yönlüdür. Bir öğrenci üç kareyi inceleyip şu çıkarımları yaptı:\nI. 1. karede tuğlaları tutan kuvvet tuğlalara iş yapar.\nII. 2. karede işçi yürüdüğü için tuğlaları tutan kuvvet tuğlalara iş yapar.\nIII. 3. karede tuğlaları tutan kuvvetin yaptığı iş sıfırdır.\n\n**Karelere göre öğrencinin çıkarımlarından hangileri doğrudur?**",
-ONC,
-["III de doğrudur; 3. karede tuğlalar hiç yer değiştirmez.","II yanlıştır; 2. karede yer değiştirme yatay, tutan kuvvet yukarı yönlüdür.",None,"II yanlış, I ise doğrudur; 1. karede tuğlalar yukarı yer değiştirir."],
-"1. karede işçi merdivenden çıkarken tuğlalar yukarı yönlü kuvvetin doğrultusunda yükselir; I doğrudur. 2. karede tuğlalar yalnız yatay ilerler, yukarı yönlü kuvvetin doğrultusunda yer değiştirme yoktur; II yanlıştır. 3. karede tuğlalar hareketsizdir; iş sıfırdır, III doğrudur. 'I ve II' çeldiricisi, işçinin yürüyerek yorulmasını tuğlalara yapılan iş sanan öğrenciyi yakalar.",sira=True,dogru="I ve III")
+
+T.append({'tip': 'öncüllü çıkarım',
+ 'kalip': 'öncüllü',
+ 'z': 'zor',
+ 'g': 'P73',
+ 'kurgu': 'KG3',
+ 'islev': 'Öğrenci paketin yüksekliğinin nasıl değiştiğini yalnız görselden alır.',
+ 'k': 'Dağ köyüne ilaç götüren bir drone, altındaki 30 N ağırlığındaki paketi iple taşıyor. Drone K bölümünde sabit hızla yükseliyor, L bölümünde yatay ilerliyor, M '
+      "bölümünde yeniden sabit hızla yükseliyor. İpin pakete uyguladığı kuvvet yukarı yönlü ve 30 N'dur.\n"
+      "I. K bölümünde ipin pakete yaptığı iş 600 J'dür.\n"
+      'II. L bölümünde ipin pakete yaptığı iş sıfırdır.\n'
+      "III. M bölümünde ipin pakete yaptığı iş 900 J'dür.\n"
+      '\n'
+      '**Yükseklik grafiğine göre hangi yargılar doğrudur?**',
+ 's': ['Yalnız I', 'I ve II', 'I ve III', 'II ve III'],
+ 'sira': True,
+ 'dogru': 'I ve II',
+ 'cel': ["Paket ilerlediği için L'de iş yapıldığını sanır; ilerleme yatay, ipin kuvveti yukarı yönlüdür, iş sıfırdır.",
+         None,
+         "M'de son yüksekliği (30 m) yer değiştirme sayar; paket bu bölümde 20 m'den 30 m'ye, yani 10 m yükselmiştir.",
+         "K'deki işi yanlış bulur; paket 0'dan 20 m'ye yükselir, iş 30 N × 20 m = 600 J'dür."],
+ 'coz': "İpin kuvveti yukarı yönlü olduğu için yalnız yükselme işe katılır. K'de 30 N × 20 m = 600 J iş yapılır; I doğrudur. L'de yükseklik 20 m'de sabit kalır, iş "
+        "sıfırdır; II doğrudur. M'de yükselme 30 − 20 = 10 m, iş 300 J'dür; III yanlıştır."}); _KUL.add('P73')
 
 # 30
 GEM["P26"]=("""Two equal panels side by side in a school music room, side view, showing the same upright piano standing on small wheels on a smooth floor. Panel 1: two students stand on the LEFT side of the piano and both push it to the right with both hands; the piano rolls to the right; a short dashed arrow under the piano points right. Panel 2: one student stands on the LEFT side pushing the piano to the right and the other student stands on the RIGHT side pushing it to the left; both lean forward with similar effort; the piano does not move; no motion lines. No text, letters or numbers; leave an empty band under the panels.""",["1. durum","2. durum"])
@@ -552,22 +677,43 @@ q("hipotez sınama","görselli","kolay",
 "Fotoğrafta üç araba aynı başlangıç çizgisinden başlamakta, bayraklar ise farklı uzaklıklarda durmaktadır; değiştirilen değişken yer değiştirmedir. Arabalar özdeş, zemin aynı ve kuvvet aynı olduğu için bu düzenek yalnız yer değiştirmenin işe etkisini sınar. 'Kütle' çeldiricisi, düzenekte sabit tutulan bir değişkeni bağımsız değişken sanan öğrenciyi yakalar.")
 
 # 41
-q("hipotez sınama","bağlam","kolay",
-"Yağmur, 'Bir cisme kuvvet uygulanıyorsa o cisme mutlaka fiziksel iş yapılır.' hipotezini ileri sürdü. Arkadaşları bu hipotezi günlük yaşam gözlemleriyle sınamak istiyor.\n\n**Hangi gözlem Yağmur'un hipotezini çürütür?**",
-["Bir öğrencinin, sıkışmış pencereyi bütün gücüyle ittiği hâlde pencerenin açılmaması",
- "Bir işçinin el arabasını iterek bahçenin öbür ucuna götürmesi",
- "Bir annenin bebek arabasını parkta iterek ilerletmesi",
- "Bir çocuğun uçurtmasını ipinden çekerek kendine yaklaştırması"],
-[None,"El arabası itme yönünde ilerlemiştir; bu gözlem hipotezle çelişmez.","Bebek arabası kuvvet yönünde yer değiştirmiştir; hipotezle çelişmez.","Uçurtma çekme yönünde yaklaşmıştır; hipotezle çelişmez."],
-"Hipotezi çürütmek için kuvvet uygulandığı hâlde iş yapılmayan bir örnek gerekir. Sıkışmış pencereye kuvvet uygulanmış ama pencere yer değiştirmemiştir; fiziksel iş sıfırdır. Diğer üç gözlemde cisim kuvvet yönünde yer değiştirdiği için iş yapılmıştır; bunlar hipotezi desteklese de onu kanıtlamaz.")
+T.append({'tip': 'hipotez sınama',
+ 'kalip': 'bağlam',
+ 'z': 'kolay',
+ 'kurgu': 'KG10',
+ 'k': 'Okul bahçesinde eşya taşıyan Yağmur, notlarına şu kuralı yazdı: "Bir cismin itildiği uzaklık iki katına çıkarsa yapılan iş her zaman iki katına çıkar." '
+      'Arkadaşları bu kuralı bozan bir örnek arıyor; bütün itmeler hareket yönündedir.\n'
+      '\n'
+      "**Yağmur'un kuralını hangi örnek bozar?**",
+ 's': ['Önce 50 N ile 2 m, sonra 25 N ile 4 m itilen dolap',
+       'Önce 20 N ile 3 m, sonra 20 N ile 6 m itilen sıra',
+       'Önce 10 N ile 1 m, sonra 10 N ile 2 m itilen kutu',
+       'Önce 30 N ile 2 m, sonra 30 N ile 4 m itilen masa'],
+ 'cel': [None,
+         "Kurala uyan örneği seçer; iş 60 J'den 120 J'ye, yani iki katına çıkmıştır.",
+         "Küçük sayılara takılır; iş 10 J'den 20 J'ye çıkmıştır, kural bu örnekte bozulmaz.",
+         "Büyük kuvvetin kuralı bozduğunu sanır; iş 60 J'den 120 J'ye çıkarak kurala uymaktadır."],
+ 'coz': "Dolapta uzaklık 2 m'den 4 m'ye çıkmış ama kuvvet yarıya inmiştir: 50 × 2 = 100 J, 25 × 4 = 100 J. Uzaklık iki katına çıktığı hâlde iş değişmemiştir; bu örnek "
+        'kuralı bozar. Öteki örneklerde kuvvet aynı kaldığı için iş iki katına çıkar. Kural yalnız kuvvet sabitken geçerlidir.'})
 
 # 42
 CIZ["P35"]=sim_ekranlar([("1. ekran",20,3,60),("2. ekran",20,6,120),("3. ekran",40,3,120)])
-q("model-benzetme","görselli","orta",
-"Pınar, bir bilgisayar simülasyonunda kuvvet ve yer değiştirme sürgülerini kaydırarak bir kutuya yapılan işi inceliyor. Denediği üç ayarın ekran görüntülerini kaydetti.\n\n**Ekran görüntülerine göre Pınar kuvveti 40 N, yer değiştirmeyi 6 m yaparsa iş göstergesinde hangi değer görünür?**",
-["240 J","120 J","160 J","46 J"],
-[None,"120 J, yalnız bir değişkenin iki katına çıktığı ayarlarda görülür; burada iki değişken birlikte iki katına çıkmıştır.","İki ekrandaki işler toplanıp bir fazlası alınmıştır; iş kuvvet ile yer değiştirmenin çarpımıdır.","Kuvvet ile yer değiştirme toplanmıştır."],
-"1. ekranla 2. ekran karşılaştırıldığında yer değiştirme iki katına çıkınca iş 60 J'den 120 J'ye; 1. ekranla 3. ekran karşılaştırıldığında kuvvet iki katına çıkınca iş yine iki katına çıkmıştır. Kuvvet de yer değiştirme de iki katına çıkarsa iş dört katına çıkar: 60 J × 4 = 240 J (40 N × 6 m). '120 J' çeldiricisi, iki değişikliğin etkisini birleştiremeyen öğrenciyi yakalar.")
+T.append({'tip': 'model-benzetme',
+ 'kalip': 'görselli',
+ 'z': 'orta',
+ 'k': 'Pınar, bir bilgisayar simülasyonunda kuvvet ve yer değiştirme sürgülerini kaydırarak bir kutuya yapılan işi inceliyor. Denediği üç ayarın ekran görüntülerini '
+      'kaydetti.\n'
+      '\n'
+      '**Ekran görüntülerine göre Pınar kuvveti 40 N, yer değiştirmeyi 6 m yaparsa iş göstergesinde hangi değer görünür?**',
+ 's': ['240 J', '120 J', '180 J', '46 J'],
+ 'cel': [None,
+         '120 J, yalnız bir değişkenin iki katına çıktığı ayarlarda görülür; burada iki değişken birlikte iki katına çıkmıştır.',
+         '1. ve 2. ekranda görünen işler (60 J + 120 J) toplanmıştır; yeni ayarın işi eski işlerin toplamı değildir.',
+         'Kuvvet ile yer değiştirme toplanmıştır.'],
+ 'coz': "1. ekranla 2. ekran karşılaştırıldığında yer değiştirme iki katına çıkınca iş 60 J'den 120 J'ye; 1. ekranla 3. ekran karşılaştırıldığında kuvvet iki katına "
+        "çıkınca iş yine iki katına çıkmıştır. Kuvvet de yer değiştirme de iki katına çıkarsa iş dört katına çıkar: 60 J × 4 = 240 J (40 N × 6 m). '120 J' çeldiricisi, "
+        'iki değişikliğin etkisini birleştiremeyen öğrenciyi yakalar.',
+ 'g': 'P35'}); _KUL.add('P35')
 
 # 43
 CIZ["P36"]=cizgi_kirik([0,1,2,3,4,5,6],[0,50,100,150,200,200,200],"Kızağın yer değiştirmesi (m)","Deniz'in kızağa yaptığı iş (J)",gen=(5.4,3.0))
@@ -578,14 +724,22 @@ q("veri yorumlama","grafikli","zor",
 "Grafikte iş, ilk 4 metrede her metre için 50 J artmıştır; kuvvet 50 N'dur. 4. metreden sonra kızak ilerlediği hâlde iş 200 J'de sabit kalmıştır; bu, Deniz'in artık kuvvet uygulamadığını, yani ipi 4. metrede bıraktığını gösterir. '50 N – 6. metre' çeldiricisi, yer değiştirmenin sürdüğünü görüp işin de sürdüğünü sanan öğrenciyi yakalar.")
 
 # 44
-q("hata bulma","bağlam","kolay",
-"Mina ödevinde şu çözümü yazdı: 'Kutuya 25 N'luk kuvvet uygulandı ve kutu kuvvet yönünde 4 m ilerledi. Yapılan iş = 25 + 4 = 29 N.'\n\n**Mina'nın çözümündeki hatalar için hangisi doğrudur?**",
-["Kuvvet ile yer değiştirme çarpılmalı ve sonuç joule ile yazılmalıdır; iş 100 J'dür.",
- "Yalnız birim yanlıştır; iş 29 J'dür.",
- "Yalnız işlem yanlıştır; iş 100 N'dur.",
- "Kuvvet yer değiştirmeye bölünmelidir; iş 6,25 J'dür."],
-[None,"İşlem de yanlıştır; iş toplamayla değil çarpmayla bulunur.","Birim de yanlıştır; newton kuvvetin birimidir.","Bölme işlemi kuvveti ya da yolu bulmak için kullanılır; iş çarpımla bulunur."],
-"İş, kuvvet ile kuvvet yönündeki yer değiştirmenin çarpımıdır: 25 N × 4 m = 100 J. Mina hem toplama yapmış hem de sonucu kuvvetin birimi olan newtonla yazmıştır. 'Yalnız birim yanlıştır' çeldiricisi, işlemdeki hatayı fark etmeyen öğrenciyi yakalar.")
+T.append({'tip': 'hata bulma',
+ 'kalip': 'bağlam',
+ 'z': 'kolay',
+ 'k': "Mina ödevinde şu çözümü yazdı: 'Kutuya 25 N'luk kuvvet uygulandı ve kutu kuvvet yönünde 4 m ilerledi. Yapılan iş = 25 + 4 = 29 N.'\n"
+      '\n'
+      "**Mina'nın çözümündeki hatalar için hangisi doğrudur?**",
+ 's': ["Kuvvet ile yol çarpılmalıdır; iş 100 J'dür.",
+       "Yalnız birim yanlıştır; iş 29 J'dür.",
+       "Yalnız işlem yanlıştır; iş 100 N'dur.",
+       "Kuvvet yer değiştirmeye bölünmelidir; iş 6,25 J'dür."],
+ 'cel': [None,
+         'İşlem de yanlıştır; iş toplamayla değil çarpmayla bulunur.',
+         'Birim de yanlıştır; newton kuvvetin birimidir.',
+         'Bölme işlemi kuvveti ya da yolu bulmak için kullanılır; iş çarpımla bulunur.'],
+ 'coz': 'İş, kuvvet ile kuvvet yönündeki yer değiştirmenin çarpımıdır: 25 N × 4 m = 100 J. Mina hem toplama yapmış hem de sonucu kuvvetin birimi olan newtonla '
+        "yazmıştır. 'Yalnız birim yanlıştır' çeldiricisi, işlemdeki hatayı fark etmeyen öğrenciyi yakalar."})
 
 # 45
 GEM["P37"]=("""Two equal panels side by side in a garage, side view. Both panels show an identical metal wall shelf mounted at exactly the same height (at about the chest height of an adult) and an identical closed cardboard box. Panel 1: a tall adult man lifts the box quickly from the floor onto the shelf; show a few short speed lines next to the box to suggest fast motion. Panel 2: a 12-year-old boy lifts the identical box slowly from the floor onto the identical shelf, standing on his toes; no speed lines. Keep the shelf height the same in both panels and draw a faint horizontal dashed line across both panels at the shelf height. No text, letters or numbers; leave an empty band under the panels.""",["Babası","Ege"])
@@ -597,13 +751,24 @@ q("karşılaştırma","görselli","orta",
 "Kutular özdeş olduğu için ikisini de kaldırmak için gereken kuvvet aynıdır. Fotoğraflarda raflar aynı yüksekliktedir; kutular aynı miktarda yükseltilmiştir. Kuvvet ve yer değiştirme aynı olduğundan işler eşittir. 'Babası daha hızlı kaldırdığı için' çeldiricisi, işi hız ya da süreyle ilişkilendiren öğrenciyi yakalar.")
 
 # 46
-CIZ["P38"]=sahneler([dict(kuvvet=("yukari","30 N"),hareket=("sag","4 m"),et="K"),dict(kuvvet=("sag","30 N"),hareket=("sag","4 m"),et="L"),
-                     dict(kuvvet=("yukari","30 N"),hareket=("yukari","2 m"),et="M")],sutun=3,gen=(6.0,2.1))
-q("karşılaştırma","görselli","zor",
-"Bir fizik etkinliğinde üç özdeş kutuya 30 N'luk kuvvetler uygulanıyor. Şemalarda kırmızı oklar kuvveti, mavi kesikli oklar kutunun yer değiştirmesini gösteriyor.\n\n**Şemalardaki 30 N'luk kuvvetlerin kutulara yaptığı işler büyükten küçüğe nasıl sıralanır?**",
-["L, M, K","K = L, M","M, L, K","L, K, M"],
-[None,"K'de kuvvet yukarı, yer değiştirme yataydır; K'deki iş sıfırdır, L'ye eşit değildir.","M'de yer değiştirme 2 m'dir; L'deki 4 m'den küçük olduğu için iş de küçüktür.","K'deki iş sıfırdır; M'deki 60 J'den büyük olamaz."],
-"L'de kuvvet ve yer değiştirme sağa doğrudur: 30 × 4 = 120 J. M'de ikisi de yukarı doğrudur: 30 × 2 = 60 J. K'de kuvvet yukarı, yer değiştirme yatay olduğu için bu kuvvetin yaptığı iş sıfırdır. Sıralama L, M, K'dir. 'K = L, M' çeldiricisi, K'deki 4 m'lik yer değiştirmeyi kuvvetin doğrultusuna bakmadan hesaba katan öğrenciyi yakalar.")
+
+T.append({'tip': 'karşılaştırma',
+ 'kalip': 'görselli',
+ 'z': 'zor',
+ 'g': 'P74',
+ 'kurgu': 'KG2',
+ 'islev': 'Öğrenci paketin izlediği yolları yalnız görselden alır.',
+ 'k': 'Depodaki bir robot kol, 40 N ağırlığındaki özdeş paketleri duvar önünde üç farklı yoldan sabit hızla taşıyor. Kolun paketi tutan kuvveti her an yukarı yönlü ve '
+      "40 N'dur. Turuncu kareler paketlerin başlangıç yerini gösteriyor.\n"
+      '\n'
+      '**Tutma kuvvetinin K, L ve M yollarında yaptığı işler nasıl sıralanır?**',
+ 's': ['K = M > L', 'L > M > K', 'M > K > L', 'K = L = M'],
+ 'cel': [None,
+         "Toplam yolu hesaba katar; K 6 m, L 11 m, M 10 m'dir ama yatay bölümlerde yukarı yönlü kuvvet iş yapmaz.",
+         "K ile M'nin yükselmesinin aynı olduğunu görür ama M'nin uzun yatay yolunu da işe ekler.",
+         "Paketler ve kuvvetler aynı olduğu için işleri eşit sayar; L'de yükselme 3 m, ötekilerde 4 m'dir."],
+ 'coz': "Kuvvet yukarı yönlü olduğundan yalnız dikey yer değiştirmede iş yapılır; yatay bölümlerin işe katkısı sıfırdır. K ve M'de paket 4 m yükselir: 40 × 4 = 160 J. "
+        "L'de 3 m yükselir: 40 × 3 = 120 J. Yolun toplam uzunluğu ve yatay bölümün önce ya da sonra gelmesi sonucu değiştirmez."}); _KUL.add('P74')
 
 # 47
 GEM["P39"]=("""Two equal panels side by side showing the same astronaut in a white spacesuit with helmet. Panel 1: on the grey, cratered surface of the Moon under a black sky, the astronaut lifts a closed metal sample box from the ground onto the flat cargo platform of a lunar rover; the platform is at the astronaut's waist height. Panel 2: in a bright training hall on Earth, the same astronaut lifts an identical metal box from the floor onto an identical platform of a rover model; the platform is at the same waist height. Draw a faint horizontal dashed line across both panels at the platform height to show they are equal. No text, letters or numbers; leave an empty band under the panels.""",["Ay","Dünya"])
@@ -615,14 +780,24 @@ q("neden-sonuç","görselli","zor",
 "Kutuyu sabit hızla kaldırmak için ağırlığı kadar kuvvet uygulanır. Ay'da ağırlık Dünya'dakinin yaklaşık altıda biri olduğundan gereken kuvvet de küçüktür. Görüntülerde iki platform aynı yükseklikte olduğu için yer değiştirme eşittir; işteki fark yalnız kuvvetten kaynaklanır. 'Kütlesi daha küçüktür' çeldiricisi, kütle ile ağırlığı karıştıran öğrenciyi yakalar.")
 
 # 48
-q("varsayım","bağlam","zor",
-"Bir mobilya mağazasında çalışan Levent, bir dolabı 30 N'luk kuvvetle kuvvet yönünde 4 m iterek dolaba 120 J iş yapıyor.\n\n**Levent kuvveti iki katına çıkarıp dolabı kuvvet yönünde yarı uzaklığa itseydi yaptığı iş nasıl değişirdi?**",
-["Değişmezdi; yine 120 J olurdu.","İki katına çıkardı; 240 J olurdu.","Yarıya inerdi; 60 J olurdu.","Dört katına çıkardı; 480 J olurdu."],
-[None,"Kuvvetin artması dikkate alınmış, yer değiştirmenin yarıya indiği unutulmuştur.","Yer değiştirmenin azalması dikkate alınmış, kuvvetin arttığı unutulmuştur.","İki değişken de artıyormuş gibi hesap yapılmıştır."],
-"Yeni durumda kuvvet 60 N, yer değiştirme 2 m olur: 60 N × 2 m = 120 J. Kuvvet iki katına çıkıp yer değiştirme yarıya indiğinde iş değişmez. '240 J' çeldiricisi, yalnız kuvvetteki değişime bakan öğrenciyi yakalar.")
+T.append({'tip': 'varsayım',
+ 'kalip': 'bağlam',
+ 'z': 'zor',
+ 'kurgu': 'KG5',
+ 'k': "Mağazada bir vitrin dolabı düz bir çizgide 5 m itiliyor. Yolun ilk 3 m'si halı kaplıdır ve burada 40 N'luk, kalan 2 m'si parkedir ve burada 15 N'luk kuvvet "
+      'gerekiyor. Kuvvetler hareket yönündedir.\n'
+      '\n'
+      '**Halı kaldırılıp yolun tamamı parke olsaydı dolaba yapılan toplam iş kaç joule azalırdı?**',
+ 's': ['75', '45', '120', '25'],
+ 'cel': [None,
+         'İlk 3 m için parkedeki yeni işi (15 × 3) bulup durur; azalma, eski iş ile yeni iş arasındaki farktır.',
+         "Halıda yapılan işin tamamının ortadan kalkacağını sanır; o 3 m yine itilir, yalnız kuvvet 15 N'a iner.",
+         'Yalnız kuvvetlerin farkını (40 − 15) alır; bu fark 3 m boyunca geçerli olduğu için yolla çarpılmalıdır.'],
+ 'coz': "Halılı durumda toplam iş 40 × 3 + 15 × 2 = 120 + 30 = 150 J'dür. Yolun tamamı parke olsaydı 15 × 5 = 75 J iş yapılırdı. Azalma 150 − 75 = 75 J'dür. Son 2 m'de "
+        "hiçbir şey değişmez; bütün fark ilk 3 m'deki 25 N'luk kuvvet azalmasından gelir: 25 × 3 = 75 J."})
 
 # 49
-CIZ["P40"]=tbl(["Yüzey","Dinamometredeki değer (N)","Yer değiştirme (m)","Yapılan iş (J)"],[["Cam","4","2","8"],["Tahta","6","2","12"],["Halı","10","2","20"]],gen=(5.6,1.8))
+CIZ["P40"]=tbl(["Yüzey","Dinamometredeki değer (N)","Yer değiştirme (m)","Yapılan iş (J)"],[["Cam","4","2","8"],["Tahta","6","2","12"],["Halı","10","2","20"]],gw=[9, 20, 17, 15],gen=(5.6,1.8))
 q("deney yorumlama","görselli","zor",
 "Gökay, aynı takozu üç farklı yüzeyde dinamometreyle sabit hızla çekti ve ölçümlerini tabloya yazdı.\n\n**Tablodaki ölçümlere göre aşağıdaki çıkarımlardan hangisi doğrudur?**",
 ["Takoz halıda 3 m çekilseydi yapılan iş 30 J olurdu.",
@@ -633,13 +808,27 @@ q("deney yorumlama","görselli","zor",
 "Halıda takozu çekmek için 10 N gerekmiştir; takoz 3 m çekilseydi iş 10 N × 3 m = 30 J olurdu. Camda 5 m çekme 4 × 5 = 20 J eder ve halıdaki 2 m'lik çekmeyle eşittir. Tablo, aynı yer değiştirme için daha büyük kuvvet gereken yüzeyde daha çok iş yapıldığını gösterir. 'Camda 5 m' çeldiricisi, cam kaygan olduğu için her zaman daha az iş yapılacağını sanan öğrenciyi yakalar.")
 
 # 50
-CIZ["P41"]=kartlar([("K","Kuvvetin ve hareketin yönlerini matris tabloya kaydetmek"),("L","Günlük yaşam görsellerindeki örnekleri incelemek"),
-                    ("M","Tablodaki verilere göre hangi örneklerde iş yapıldığına karar vermek"),("N","Fiziksel iş ile günlük dildeki iş arasındaki farkı tartışmak")])
-q("süreç sıralama","görselli","kolay",
-"Fen dersinde Ayşe'nin grubu, fiziksel işle ilgili bir etkinliğin basamaklarını kartlara yazdı. Kartlar masaya karışık sırayla dizildi.\n\n**Grubun etkinlik basamaklarını hangi sırayla yürütmesi uygun olur?**",
-["L - K - M - N","K - L - M - N","L - M - K - N","N - L - K - M"],
-[None,"Örnekler incelenmeden tabloya veri kaydedilemez.","Karar, tabloya kaydedilen verilere dayanmalıdır; kayıt karardan önce gelir.","Fark tartışması, veriler toplanıp yorumlandıktan sonra yapılır."],
-"Önce günlük yaşam örnekleri incelenir (L), gözlenen kuvvet ve hareket yönleri matris tabloya kaydedilir (K). Ardından tablodaki verilere bakılarak hangi örneklerde iş yapıldığına karar verilir (M). En son, fiziksel iş ile günlük dildeki iş arasındaki fark tartışılır (N). 'L - M - K - N' çeldiricisi, veriyi kaydetmeden karar vermeye çalışan öğrenciyi yakalar.")
+
+T.append({'tip': 'süreç sıralama',
+ 'kalip': 'görselli',
+ 'z': 'kolay',
+ 'g': 'P75',
+ 'kurgu': 'KG7',
+ 'islev': 'Öğrenci işin arttığı ve sabit kaldığı aralıkları yalnız görselden alır.',
+ 'k': 'Evin salonunu düzenleyen Zübeyde, dolabı yerine götürürken üç olay yaşadı. Kızı, dolaba yapılan toplam işi grafiğe aktardı ama olayların sırasını yazmayı '
+      'unuttu:\n'
+      'K: Dolap halının kenarına takıldı, itildiği hâlde kıpırdamadı.\n'
+      "L: Dolap 40 N'luk kuvvetle kuvvet yönünde 5 m itildi.\n"
+      "M: Dolap 20 N'luk kuvvetle kuvvet yönünde 5 m itildi.\n"
+      '\n'
+      '**Grafiğe göre olaylar hangi sırayla gerçekleşmiştir?**',
+ 's': ['M - K - L', 'L - K - M', 'K - M - L', 'M - L - K'],
+ 'cel': [None,
+         "Büyük kuvvetli itmeyi başa koyar; ilk 10 saniyede iş 100 J artmıştır, bu 20 N × 5 m'ye uyar.",
+         'Takılmayı en başa koyar; dolap başta kıpırdamasaydı iş ilk 10 saniyede sıfır kalırdı.',
+         'Takılmayı sona koyar; grafikte iş 10 - 20. saniyeler arasında sabittir, sonda ise artmaktadır.'],
+ 'coz': 'İlk 10 saniyede iş 100 J artar: 20 N × 5 m = 100 J, yani M olayı. 10 - 20. saniyeler arasında iş değişmez; kuvvet uygulansa da dolap yer değiştirmemiştir, K '
+        "olayı. Son bölümde iş 100 J'den 300 J'ye, 200 J artar: 40 N × 5 m = 200 J, L olayı."}); _KUL.add('P75')
 
 # ================================================================ OYSS
 # O1 — deney tasarlatan
@@ -716,25 +905,43 @@ def bina():
         ax.set_xlim(-1.4,6.0); ax.set_ylim(-.2,5.2); ax.set_aspect("equal"); ax.axis("off")
     return (f,(4.0,3.4))
 CIZ["P46"]=bina()
-o("hesaplama-yorum","orta",
-"Bir apartmanın yük asansörü, toplam ağırlığı 2000 N olan eşyaları zemin kattan yukarı katlara sabit hızla taşıyor. Apartmanın kesit şemasında katlar ve kat yüksekliği verilmiştir.",
-[("Asansör eşyaları zemin kattan 4. kata çıkarırken eşyalara kaç joule iş yapar?","4 kat × 3 m = 12 m; 2000 N × 12 m = 24 000 J.",4,
-  "Yüksekliği doğru bulup çarpımda hata yapan 2 puan; kat sayısını yükseklik yerine kullanan (2000 × 4) cevap 1 puan alır."),
- ("Aynı eşyalar 2. kata çıkarılsaydı yapılan iş 4. kata çıkarmadaki işin kaçta kaçı olurdu? Gerekçesiyle yazınız.","Yarısı (12 000 J) olurdu; kuvvet aynı, yükseklik 6 m ile yarıya iner, iş de yarıya iner.",3,
-  "'Yarısı' deyip gerekçe yazmayan 2 puan alır."),
- ("Asansör 4. katta kapıları açık beklerken eşyalara iş yapar mı? Açıklayınız.","Yapmaz; asansör eşyaları yukarıda tutmak için kuvvet uygulasa da eşyalar yer değiştirmediği için iş sıfırdır.",3,
-  "'Yapmaz' deyip gerekçesini yalnız 'asansör duruyor' diye yazan 2 puan alır.")],"P46")
+O.append({'tip': 'hesaplama-yorum',
+ 'z': 'orta',
+ 'k': 'Bir apartmanın yük asansörü, toplam ağırlığı 2000 N olan eşyaları zemin kattan yukarı katlara sabit hızla taşıyor. Apartmanın kesit şemasında katlar ve kat '
+      'yüksekliği verilmiştir.',
+ 'p': [('Asansörün eşyaları zemin kattan 4. kata çıkarırken eşyalara yaptığı işi joule cinsinden hesaplayınız.',
+        '4 kat × 3 m = 12 m; 2000 N × 12 m = 24 000 J.',
+        4,
+        'Yüksekliği doğru bulup çarpımda hata yapan 2 puan; kat sayısını yükseklik yerine kullanan (2000 × 4) cevap 1 puan alır.'),
+       ('Aynı eşyalar 2. kata çıkarılsaydı yapılan iş 4. kata çıkarmadaki işin kaçta kaçı olurdu? Gerekçesiyle yazınız.',
+        'Yarısı (12 000 J) olurdu; kuvvet aynı, yükseklik 6 m ile yarıya iner, iş de yarıya iner.',
+        3,
+        "'Yarısı' deyip gerekçe yazmayan 2 puan alır."),
+       ('Asansör 4. katta kapıları açık beklerken eşyalara iş yapar mı? Açıklayınız.',
+        'Yapmaz; asansör eşyaları yukarıda tutmak için kuvvet uygulasa da eşyalar yer değiştirmediği için iş sıfırdır.',
+        3,
+        "'Yapmaz' deyip gerekçesini yalnız 'asansör duruyor' diye yazan 2 puan alır.")],
+ 'g': 'P46'}); _KUL.add('P46')
 
 # O7 — deney tasarlatan
 GEM["P47"]=("""Single top-down view of materials laid out on a white laboratory table, each object separate: one wooden block with a small metal hook; three equal-size flat boards lying side by side, the first covered with coarse sandpaper, the second covered with carpet, the third covered with a smooth glass sheet; a spring scale (force meter); a measuring tape; a roll of masking tape. No people, no hands. No text, letters or numbers readable anywhere.""",[])
-o("deney tasarımı","zor",
-"Yunus, 'Bir takoz farklı yüzeylerde aynı uzaklığa çekildiğinde takoza yapılan iş değişir mi?' sorusunu araştırmak istiyor. Hazırladığı malzemeler fotoğraflandı.",
-[("Yunus'un deneyinde bağımsız, bağımlı ve kontrol değişkenleri neler olmalıdır?","Bağımsız: yüzeyin cinsi (zımpara, halı, cam). Bağımlı: takoza yapılan iş (ölçülen kuvvet ile uzaklıktan hesaplanır). Kontrol: aynı takoz, aynı çekme uzaklığı, dinamometrenin yatay tutulması, sabit hızla çekme.",4,
-  "Bağımsız ve bağımlı değişkenleri doğru yazan 2 puan; kontrol değişkenlerinden ikisini yazan 2 puan, birini yazan 1 puan alır."),
- ("Yunus her yüzeyde takoza yapılan işi nasıl bulmalıdır? Ölçmesi gereken iki büyüklüğü ve kullanacağı araçları yazınız.","Takozu sabit hızla çekerken dinamometreden kuvveti okur, takozun aldığı yolu şerit metreyle ölçer; iş = kuvvet × yer değiştirme ile hesaplar.",3,
-  "İki büyüklükten birini aracıyla doğru yazan 1 puan; ikisini yazıp hesaplama yöntemini belirtmeyen 2 puan alır."),
- ("Deney sonunda en çok işin hangi yüzeyde yapılmasını beklersiniz? Nedenini açıklayınız.","Zımpara kaplı yüzeyde; sürtünme en fazla olduğundan takozu çekmek için en büyük kuvvet gerekir. Uzaklık aynı olduğu için en çok iş burada yapılır.",3,
-  "Zımparayı seçip gerekçeyi yalnız 'pürüzlü' diye veren 2 puan; halıyı seçip sürtünmeyle gerekçelendiren 1 puan alır.")],"P47")
+O.append({'tip': 'deney tasarımı',
+ 'z': 'zor',
+ 'k': "Yunus, 'Bir takoz farklı yüzeylerde aynı uzaklığa çekildiğinde takoza yapılan iş değişir mi?' sorusunu araştırmak istiyor. Hazırladığı malzemeler fotoğraflandı.",
+ 'p': [("Yunus'un deneyindeki bağımsız, bağımlı ve kontrol değişkenlerini yazınız.",
+        'Bağımsız: yüzeyin cinsi (zımpara, halı, cam). Bağımlı: takoza yapılan iş (ölçülen kuvvet ile uzaklıktan hesaplanır). Kontrol: aynı takoz, aynı çekme uzaklığı, '
+        'dinamometrenin yatay tutulması, sabit hızla çekme.',
+        4,
+        'Bağımsız ve bağımlı değişkenleri doğru yazan 2 puan; kontrol değişkenlerinden ikisini yazan 2 puan, birini yazan 1 puan alır.'),
+       ('Yunus her yüzeyde takoza yapılan işi nasıl bulmalıdır? Ölçmesi gereken iki büyüklüğü ve kullanacağı araçları yazınız.',
+        'Takozu sabit hızla çekerken dinamometreden kuvveti okur, takozun aldığı yolu şerit metreyle ölçer; iş = kuvvet × yer değiştirme ile hesaplar.',
+        3,
+        'İki büyüklükten birini aracıyla doğru yazan 1 puan; ikisini yazıp hesaplama yöntemini belirtmeyen 2 puan alır.'),
+       ('Deney sonunda en çok işin hangi yüzeyde yapılmasını beklersiniz? Nedenini açıklayınız.',
+        'Zımpara kaplı yüzeyde; sürtünme en fazla olduğundan takozu çekmek için en büyük kuvvet gerekir. Uzaklık aynı olduğu için en çok iş burada yapılır.',
+        3,
+        "Zımparayı seçip gerekçeyi yalnız 'pürüzlü' diye veren 2 puan; halıyı seçip sürtünmeyle gerekçelendiren 1 puan alır.")],
+ 'g': 'P47'}); _KUL.add('P47')
 
 # O8
 def defter():
@@ -763,36 +970,62 @@ o("hata bulma","zor",
 
 # O9
 GEM["P49"]=("""Two equal panels side by side showing the same girl in a school uniform at the heavy iron gate of a school garden, side view. Panel 1: she pushes the closed gate with both hands, leaning forward with effort; the gate's lower edge is stuck against a raised paving stone, and the gate stays closed; no motion lines. Panel 2: the paving stone has been removed and lies to the side; she pushes the gate and it swings open away from her; a short curved dashed arrow shows the gate's motion in the direction of her push. No text, letters or numbers; leave an empty band under the panels.""",["1. an","2. an"])
-o("neden-sonuç","orta",
-"Okul bahçesinin ağır demir kapısını açmaya çalışan Asya'nın iki farklı anı görüntülenmiştir.",
-[("Hangi anda Asya kapıya fiziksel anlamda iş yapmıştır? Görüntülerden kanıt göstererek açıklayınız.","2. anda; kapı Asya'nın itme yönünde açılmıştır, yani kuvvet doğrultusunda yer değiştirmiştir. 1. anda kapı taşa takıldığı için kıpırdamamıştır.",4,
-  "2. anı seçip kanıt göstermeyen 2 puan; iki anı karşılaştırıp yalnız birini açıklayan 3 puan alır."),
- ("1. anda Asya'nın kapıya yaptığı iş neden sıfırdır?","Asya kuvvet uygulamış ama kapı yer değiştirmemiştir; yer değiştirme olmadan iş yapılmaz.",3,
-  "Yalnız 'kapı açılmadı' diyen cevap 2 puan alır."),
- ("Asya kapıyı daha geniş açarak aynı kuvvetle daha uzun bir yol boyunca itseydi kapıya yaptığı iş nasıl değişirdi?","Artardı; kuvvet aynı kalırken kuvvet doğrultusundaki yer değiştirme arttığı için iş artar.",3,
-  "'Artar' deyip gerekçe yazmayan 2 puan alır.")],"P49")
+O.append({'tip': 'neden-sonuç',
+ 'z': 'orta',
+ 'k': "Okul bahçesinin ağır demir kapısını açmaya çalışan Asya'nın iki farklı anı görüntülenmiştir.",
+ 'p': [('Hangi anda Asya kapıya fiziksel anlamda iş yapmıştır? Görüntülerden kanıt göstererek açıklayınız.',
+        "2. anda; kapı Asya'nın itme yönünde açılmıştır, yani kuvvet doğrultusunda yer değiştirmiştir. 1. anda kapı taşa takıldığı için kıpırdamamıştır.",
+        4,
+        '2. anı seçip kanıt göstermeyen 2 puan; iki anı karşılaştırıp yalnız birini açıklayan 3 puan alır.'),
+       ("1. anda Asya'nın kapıya yaptığı işin sıfır olmasının nedenini açıklayınız.",
+        'Asya kuvvet uygulamış ama kapı yer değiştirmemiştir; yer değiştirme olmadan iş yapılmaz.',
+        3,
+        "Yalnız 'kapı açılmadı' diyen cevap 2 puan alır."),
+       ('Asya kapıyı daha geniş açarak aynı kuvvetle daha uzun bir yol boyunca itseydi kapıya yaptığı işin nasıl değişeceğini gerekçesiyle yazınız.',
+        'Artardı; kuvvet aynı kalırken kuvvet doğrultusundaki yer değiştirme arttığı için iş artar.',
+        3,
+        "'Artar' deyip gerekçe yazmayan 2 puan alır.")],
+ 'g': 'P49'}); _KUL.add('P49')
 
 # O10
-CIZ["P50"]=tbl(["Durum","Kuvvetin yönü","Cismin hareketi"],[["1. Kovayı kuyudan çekmek","Yukarı","Yukarı"],["2. Sırt çantasıyla düz yolda yürümek (çantayı tutan kuvvet)","Yukarı","Yatay"],
- ["3. Kapıyı itip açmak","İleri","İleri"],["4. Kitabı elde hareketsiz tutmak","Yukarı","Hareket yok"],["5. Alışveriş arabasını çekmek","İleri","İleri"]],gen=(6.0,2.3))
-o("sınıflandırma","kolay",
-"Fen dersinde öğrenciler, günlük yaşamdan beş durumu gözlemleyip kuvvetin yönünü ve cismin hareketini bir matris tabloya kaydetti.",
-[("Matris tablodaki verilere göre fiziksel anlamda iş yapılan durumları yazınız.","1, 3 ve 5. durumlar.",3,
-  "Üç durumdan ikisini yazan ya da üçünü yazıp yanlış bir durum ekleyen 2 puan; yalnız birini yazan 1 puan alır."),
- ("2. durumda iş yapılmamasının nedenini tablodaki verilere dayanarak açıklayınız.","Çantayı tutan kuvvet yukarı, çantanın hareketi yataydır; cisim kuvvetin doğrultusunda yer değiştirmediği için bu kuvvet iş yapmaz.",4,
-  "Yönlerin farklı olduğunu belirtip doğrultu koşuluna değinmeyen 2 puan; yalnız 'yürümek iş değildir' diyen 0 puan alır."),
- ("4. durumu iş yapılan bir duruma dönüştürmek için ne yapılmalıdır?","Kitap yukarı doğru kaldırılmalıdır (örneğin raftan daha yüksek bir rafa konmalıdır); böylece kitap kuvvet yönünde yer değiştirir.",3,
-  "Kitabın hareket ettirilmesi gerektiğini söyleyip yönü belirtmeyen 2 puan alır.")],"P50")
+
+O.append({'tip': 'sınıflandırma',
+ 'z': 'kolay',
+ 'g': 'P76',
+ 'kurgu': 'KG9',
+ 'islev': 'Öğrenci kuvvet ve hareket bilgilerini yalnız görselden alır.',
+ 'k': 'Bir bilgi yarışmasında takımlara dört kayıt kartı veriliyor. Takımlar kartları "iş hesaplanır", "iş sıfırdır" ve "bilgi eksik" kutularına atacak. Hangi bilginin '
+      'gerekli olduğunu bilen takım puan alıyor.',
+ 'p': [('Dört kartı üç kutuya ayırınız.',
+        'İş hesaplanır: 1. İş sıfırdır: 2 ve 4. Bilgi eksik: 3.',
+        3,
+        'Üç kartı doğru kutuya atan öğrenciye 2 puan, iki kartı doğru atan öğrenciye 1 puan verilir.'),
+       ('2 ve 4. kartların aynı kutuya atılma nedenlerini ayrı ayrı açıklayınız.',
+        '2. kartta kuvvet yukarı, hareket yataydır; cisim kuvvetin doğrultusunda yer değiştirmez. 4. kartta kuvvet vardır ama cisim hiç yer değiştirmemiştir.',
+        4,
+        'Yalnız bir kartın nedenini doğru yazan öğrenciye 2 puan; iki kart için de yalnız "hareket yok" diyen öğrenciye 1 puan verilir.'),
+       ('3. karttaki işin 90 J çıkması için eksik uzaklığın kaç metre olması gerektiğini hesaplayınız.',
+        '90 J ÷ 30 N = 3 m.',
+        3,
+        'Bölme işlemini kurup sonucu yanlış bulan öğrenciye 2 puan; sonucu işlem göstermeden yazan öğrenciye 2 puan verilir.')]}); _KUL.add('P76')
 
 # O11
-o("hesaplama-karar","zor",
-"Bir okulda sınıflar 3. kattadır ve zemin kat ile 3. kat arasındaki yükseklik 9 m'dir. Okul aile birliği, öğrencilerin her gün sırtlarında taşıdıkları çantaların ağırlığını tartışıyor. Ağırlığı 40 N olan bir çanta ile 25 N olan bir çanta karşılaştırılacaktır.",
-[("40 N'luk çantayı zemin kattan 3. kata çıkaran öğrencinin çantaya yaptığı işi hesaplayınız.","40 N × 9 m = 360 J.",3,
-  "İşlemi doğru kurup birimi yazmayan ya da yanlış yazan 2 puan alır."),
- ("Öğrenci çantasını 25 N'a hafifletirse beş günlük okul haftasında (her gün bir kez çıkış) çantaya yaptığı toplam iş ne kadar azalır?","Günlük fark: (40 − 25) × 9 = 135 J; haftalık azalma 135 × 5 = 675 J.",4,
-  "Günlük farkı doğru bulup haftalığa çevirmeyen 2 puan; iki çantanın haftalık işini ayrı ayrı doğru bulup farkı almayan 3 puan alır."),
- ("Öğrenci 3. kattaki koridorda çantasıyla 20 m yürüdüğünde çantaya ek iş yapar mı? Açıklayınız.","Yapmaz; çantayı tutan kuvvet yukarı yönlü, koridordaki hareket yataydır. Çanta kuvvet doğrultusunda yer değiştirmediği için iş yapılmaz.",3,
-  "'Yapmaz' deyip doğrultu farkına değinmeyen 1 puan alır.")])
+O.append({'tip': 'hesaplama-karar',
+ 'z': 'zor',
+ 'k': "Bir okulda sınıflar 3. kattadır ve zemin kat ile 3. kat arasındaki yükseklik 9 m'dir. Okul aile birliği, öğrencilerin her gün sırtlarında taşıdıkları çantaların "
+      'ağırlığını tartışıyor. Ağırlığı 40 N olan bir çanta ile 25 N olan bir çanta karşılaştırılacaktır.',
+ 'p': [("40 N'luk çantayı zemin kattan 3. kata çıkaran öğrencinin çantaya yaptığı işi hesaplayınız.",
+        '40 N × 9 m = 360 J.',
+        3,
+        'İşlemi doğru kurup birimi yazmayan ya da yanlış yazan 2 puan alır.'),
+       ("Öğrenci çantasını 25 N'a hafifletirse beş günlük okul haftasında (her gün bir kez çıkış) çantaya yaptığı toplam işin ne kadar azalacağını hesaplayınız.",
+        'Günlük fark: (40 − 25) × 9 = 135 J; haftalık azalma 135 × 5 = 675 J.',
+        4,
+        'Günlük farkı doğru bulup haftalığa çevirmeyen 2 puan; iki çantanın haftalık işini ayrı ayrı doğru bulup farkı almayan 3 puan alır.'),
+       ('Öğrenci 3. kattaki koridorda çantasıyla 20 m yürüdüğünde çantaya ek iş yapar mı? Açıklayınız.',
+        'Yapmaz; çantayı tutan kuvvet yukarı yönlü, koridordaki hareket yataydır. Çanta kuvvet doğrultusunda yer değiştirmediği için iş yapılmaz.',
+        3,
+        "'Yapmaz' deyip doğrultu farkına değinmeyen 1 puan alır.")]})
 
 # O12
 GEM["P51"]=("""Three equal panels in one row at a bowling alley, side view. Panel 1: a young woman in casual clothes swings a bowling ball forward in her hand just before release; her arm is moving forward; a short dashed arrow beside the ball points forward. Panel 2: the ball rolls alone along the polished wooden lane, halfway to the pins; the woman stands far behind at the line with her arm lowered; nothing touches the ball. Panel 3: the ball hits the front pins; several pins are being knocked backward and flying apart, with small motion lines. No text, letters or numbers; leave an empty band under the panels.""",["1. kare","2. kare","3. kare"])
@@ -806,34 +1039,67 @@ o("gözlem yorumlama","zor",
   "'Yapar' deyip yalnız 'lobutlar hareket etti' diyen 2 puan; yalnız 'top çarptı' diyen 1 puan alır.")],"P51")
 
 # O13
-CIZ["P52"]=kareli_model([("K",3,4,1)])
-o("model-benzetme","orta",
-"Kerem'in fiziksel işi kareli kâğıtta dikdörtgenle modellediği çalışma tahtaya asıldı. Modelde dikdörtgenin yatay kenarı yer değiştirmeyi, dikey kenarı kuvveti, alanı ise yapılan işi temsil ediyor. Tahtadaki kâğıtta yalnız K durumu çizilmiş.",
-[("K durumundaki kuvveti, yer değiştirmeyi ve yapılan işi yazınız.","Kuvvet 40 N, yer değiştirme 3 m, iş 40 × 3 = 120 J.",3,
-  "Kuvveti ve yer değiştirmeyi doğru okuyup işi hesaplamayan 2 puan; birinden birini yanlış okuyup işi buna göre doğru hesaplayan 1 puan alır."),
- ("Aynı işi 6 m'lik yer değiştirmeyle gösteren dikdörtgenin kenarlarını kare sayısıyla belirtiniz. Bu durumda kuvvet kaç newton olur?","Yatay kenar 6 kare, dikey kenar 2 kare; kuvvet 20 N olur (20 × 6 = 120 J).",4,
-  "Kuvveti doğru bulup kare sayılarını yazmayan 2 puan; kare sayılarını doğru yazıp kuvveti yazmayan 3 puan alır."),
- ("Modelde iş neden dikdörtgenin çevresiyle değil alanıyla temsil edilir?","İş kuvvet ile yer değiştirmenin çarpımıdır; dikdörtgenin alanı da iki kenarın çarpımıdır. Çevre ise kenarların toplamıdır, işe karşılık gelmez.",3,
-  "Yalnız 'iş çarpımdır' diyen 2 puan alır.")],"P52")
+
+O.append({'tip': 'model-benzetme',
+ 'z': 'orta',
+ 'g': 'P77',
+ 'kurgu': 'KG12',
+ 'islev': 'Öğrenci hamlelerdeki kuvvet, ilerleme ve ödenen jeton bilgisini yalnız görselden alır.',
+ 'k': "Öğrencilerin tasarladığı bir masa oyununda piyonlar kutu itiyor. Oyuncu, kutuya yaptığı her 10 J'lük fiziksel iş için kasaya 1 jeton ödüyor; tahtadaki 1 kare 1 m "
+      'sayılıyor. Umay üç hamlesini çizelgeye yazdı.',
+ 'p': [("Umay'ın jeton ödemesinde hata yaptığı hamleyi bulup doğru ödemeyi gerekçesiyle yazınız.",
+        '2. hamlede hata vardır; kutu ilerlemediği için iş sıfırdır, hiç jeton ödememelidir. Öteki hamleler 60 J (6 jeton) ve 80 J (8 jeton) ile doğrudur.',
+        3,
+        '2. hamleyi bulup gerekçe yazmayan öğrenciye 1 puan; gerekçeyi yazıp doğru ödemeyi (0 jeton) belirtmeyen öğrenciye 2 puan verilir.'),
+       ("Elinde 12 jeton olan bir oyuncunun kutuyu 30 N'luk kuvvetle en çok kaç kare itebileceğini hesaplayınız.",
+        "12 jeton 120 J'ye karşılık gelir; 120 ÷ 30 = 4 kare.",
+        4,
+        "Jetonu joule'e doğru çevirip kare sayısını bulamayan öğrenciye 2 puan; 4 kareyi işlemsiz yazan öğrenciye 2 puan verilir."),
+       ('Oyunun, kıpırdamayan bir cismi iten insanla ilgili gerçeği yansıtmayan bir yönünü yazınız.',
+        'Oyunda kutu ilerlemezse jeton harcanmaz; gerçekte cismi kıpırdatamayan insan da yorulur ve vücudu enerji harcar, ama cisme fiziksel iş yapmaz.',
+        3,
+        'İnsanın yorulduğunu yazıp cisme iş yapılmadığını belirtmeyen öğrenciye 2 puan verilir.')]}); _KUL.add('P77')
 
 # O14 — deney tasarlatan
-GEM["P53"]=("""Single scene in a school laboratory, front view: a wooden shelf fixed on the wall at about the chest height of a student; on the floor in front of it, two identical closed cardboard boxes side by side; on the table next to them, a spring scale (force meter), a metre stick and a digital stopwatch. Two students stand ready next to the boxes, one tall and one short. No text, letters or numbers readable anywhere.""",[])
-o("deney tasarımı","zor",
-"Sınıfta 'Bir kutuyu hızlı kaldıran kişi, yavaş kaldırana göre kutuya daha çok iş yapar.' görüşü ortaya atıldı. İrem bu görüşü sınamak için laboratuvarda bir düzenek hazırladı.",
-[("İrem'in sınayacağı görüşü bir hipotez olarak yazınız ve bağımsız, bağımlı değişkenleri belirtiniz.","Hipotez: Kutunun kaldırılma hızı arttıkça kutuya yapılan iş artar. Bağımsız: kaldırma hızı (süresi). Bağımlı: kutuya yapılan iş.",3,
-  "Hipotezi yazıp değişkenlerden yalnız birini doğru belirten 2 puan; yalnız değişkenleri yazan 1 puan alır."),
- ("Laboratuvardaki malzemelerle bu hipotezi sınayan bir deneyin adımlarını yazınız; sabit tutulması gerekenleri belirtiniz.","Özdeş kutular aynı rafa kaldırılır; bir öğrenci kutuyu hızlı, öteki yavaş kaldırır, süreler kronometreyle ölçülür. Kutunun ağırlığı dinamometreyle, raf yüksekliği metreyle ölçülür ve iş = ağırlık × yükseklik ile hesaplanır. Sabit: kutu ağırlığı, raf yüksekliği.",4,
-  "Hız farkı yaratılıp işin ağırlık × yükseklikle hesaplanacağı yazılmış ama sabit tutulanlar belirtilmemişse 2 puan; yalnız 'biri hızlı biri yavaş kaldırır' diyen 1 puan alır."),
- ("Deneyin sonucunda hipotez desteklenir mi? Nedenini açıklayınız.","Desteklenmez; iki durumda da kuvvet (kutunun ağırlığı) ve yükseklik aynı olduğu için iş eşit çıkar. İş, hıza ya da süreye bağlı değildir.",3,
-  "'Desteklenmez' deyip gerekçe yazmayan 1 puan alır.")],"P53")
+
+O.append({'tip': 'deney tasarımı',
+ 'z': 'zor',
+ 'g': 'P78',
+ 'kurgu': 'KG11',
+ 'islev': 'Öğrenci denemelerin koşullarını yalnız görselden alır.',
+ 'k': 'Bilim uygulamaları dersinde İrem, "Çekilen takoz sayısı arttıkça yapılan iş artar." iddiasını sınamak istiyor. Takozları üst üste koyup dinamometreyle sabit '
+      'hızla çekecek; deneme planını arkadaşlarına gösterdi.',
+ 'p': [('Planın bu iddiayı sınamaya uygun olmamasının nedenini iki değişken göstererek açıklayınız.',
+        'Takoz sayısıyla birlikte 2. denemede yüzey, 3. denemede çekme uzaklığı da değişmiştir. İşteki değişimin hangisinden kaynaklandığı anlaşılamaz.',
+        3,
+        'Değişen koşullardan yalnız birini yazan öğrenciye 1 puan; ikisini yazıp sonucu nasıl etkilediğini belirtmeyen öğrenciye 2 puan verilir.'),
+       ('Yalnız takoz sayısının etkisini gösterecek üç denemelik yeni bir plan yazınız.',
+        'Örneğin 1, 2 ve 3 takoz; hepsi tahta yüzeyde ve 1 m çekilir. Her denemede kuvvet dinamometreden okunur.',
+        4,
+        'Yüzey ve uzaklıktan yalnız birini sabit tutan öğrenciye 2 puan; ikisini sabit tutup kuvvetin ölçüleceğini yazmayan öğrenciye 3 puan verilir.'),
+       ('Yeni planda her çekme 1 m iken kuvvetler 2 N, 4 N ve 6 N okunuyor. İddianın desteklenip desteklenmediğini yapılan işleri hesaplayarak yazınız.',
+        "İşler 2 J, 4 J ve 6 J'dür; takoz sayısı arttıkça iş artmıştır, iddia desteklenir.",
+        3,
+        'İşleri doğru hesaplayıp iddiayla ilişkilendirmeyen öğrenciye 2 puan; hesap yapmadan desteklendiğini yazan öğrenciye 1 puan verilir.')]}); _KUL.add('P78')
 
 # O15
 CIZ["P54"]=(cubuk(["Pazartesi","Salı","Çarşamba","Perşembe","Cuma"],[9000,6750,0,11250,4500],"Çuvallara yapılan iş (J)",renk="#a1887f",ylim=(0,13000))[0],(6.0,3.0))
-o("veri yorumlama","zor",
-"Bir değirmende çalışan Hasan, her biri 300 N ağırlığındaki un çuvallarını yerden 1,5 m yükseklikteki kamyon kasasına sabit hızla kaldırıyor. Değirmen sahibi, Hasan'ın bir hafta boyunca çuvallara yaptığı işleri sütun grafiğinde gösterdi.",
-[("Bir çuvalı kasaya kaldırırken yapılan işi hesaplayınız ve buna göre Pazartesi günü kaç çuval kaldırıldığını bulunuz.","Bir çuval: 300 N × 1,5 m = 450 J. Pazartesi: 9000 ÷ 450 = 20 çuval.",4,
-  "Bir çuvalın işini doğru bulup çuval sayısını hesaplamayan 2 puan; çuval sayısını işlem göstermeden doğru yazan 2 puan alır."),
- ("Çarşamba günü grafikte iş sıfır görünmektedir. Bu durumu açıklayabilecek iki farklı olası neden yazınız.","Hasan o gün hiç çuval kaldırmamış olabilir (izinli olabilir); ya da çuvalları yalnız yerde tutmuş, kaldırmadan beklemiş olabilir; yer değiştirme olmadığı için iş sıfırdır.",3,
-  "Tek bir olası neden yazan 2 puan alır; 'Hasan çalıştı ama iş sıfır' çelişkisini açıklamadan bırakan cevap 1 puan alır."),
- ("Cuma günü kasa 3 m yükseklikte olsaydı aynı sayıda çuval için yapılan iş kaç joule olurdu?","Cuma 4500 ÷ 450 = 10 çuval; her çuval için 300 × 3 = 900 J; toplam 9000 J.",3,
-  "Yüksekliğin iki katına çıktığını görüp işi iki katına çıkaran (9000 J) ama çuval sayısını yazmayan cevap da tam puan alır; çuval sayısını doğru bulup işi yanlış hesaplayan 1 puan alır.")],"P54")
+O.append({'tip': 'veri yorumlama',
+ 'z': 'zor',
+ 'k': 'Bir değirmende çalışan Hasan, her biri 300 N ağırlığındaki un çuvallarını yerden 1,5 m yükseklikteki kamyon kasasına sabit hızla kaldırıyor. Değirmen sahibi, '
+      "Hasan'ın bir hafta boyunca çuvallara yaptığı işleri sütun grafiğinde gösterdi.",
+ 'p': [('Bir çuvalı kasaya kaldırırken yapılan işi hesaplayınız ve buna göre Pazartesi günü kaç çuval kaldırıldığını bulunuz.',
+        'Bir çuval: 300 N × 1,5 m = 450 J. Pazartesi: 9000 ÷ 450 = 20 çuval.',
+        4,
+        'Bir çuvalın işini doğru bulup çuval sayısını hesaplamayan 2 puan; çuval sayısını işlem göstermeden doğru yazan 2 puan alır.'),
+       ('Çarşamba günü grafikte iş sıfır görünmektedir. Bu durumu açıklayabilecek iki farklı olası neden yazınız.',
+        'Hasan o gün hiç çuval kaldırmamış olabilir (izinli olabilir); ya da çuvalları yalnız yerde tutmuş, kaldırmadan beklemiş olabilir; yer değiştirme olmadığı için '
+        'iş sıfırdır.',
+        3,
+        "Tek bir olası neden yazan 2 puan alır; 'Hasan çalıştı ama iş sıfır' çelişkisini açıklamadan bırakan cevap 1 puan alır."),
+       ('Cuma günü kasa 3 m yükseklikte olsaydı aynı sayıda çuval için yapılacak işi joule cinsinden hesaplayınız.',
+        'Cuma 4500 ÷ 450 = 10 çuval; her çuval için 300 × 3 = 900 J; toplam 9000 J.',
+        3,
+        'Yüksekliğin iki katına çıktığını görüp işi iki katına çıkaran (9000 J) ama çuval sayısını yazmayan cevap da tam puan alır; çuval sayısını doğru bulup işi '
+        'yanlış hesaplayan 1 puan alır.')],
+ 'g': 'P54'}); _KUL.add('P54')

@@ -5,7 +5,11 @@
 #   s [doğru, ç1, ç2, ç3], cel [None, g1, g2, g3], coz (ayrıntılı çözüm), g (görsel anahtarı, isteğe bağlı), sira/dogru.
 # OYSS sözlüğü: tip, z, k, p [(alt kök, beklenen, puan, kısmi puan ölçütü), ...], g.
 # g: CIZ anahtarı ya da GEM anahtarı. GEM görseli PNG'si /mnt/project-files/gemini_kuyruk/fen/<KOD>_<anahtar>.png
-#   adıyla gelince kullanılır; gelmeyene "hazırlanıyor" yer tutucusu basılır. GEM değeri: (istem, [alt etiketler]).
+#   ya da <klasör>/ham/<anahtar>.jpg adıyla gelince kullanılır; gelmeyene "hazırlanıyor" yer tutucusu basılır.
+#   GEM değeri: (istem, [alt etiketler]). İstemler tek listede toplanır: istem_listesi.py.
+# v3 (22.12.2026, soru-yazim-motoru §4-5): şık uzunluğu, çeldirici gerekçesi, çözüm uzunluğu ve OYSS görev
+#   cümlesi de denetlenir. İsteğe bağlı alanlar: kurgu (KG1-KG18), islev (görselin işlevi), baglam (varsayılan True).
+#   --denetle: yalnız denetler, dosya yazmaz. --pdfsiz: PDF basmaz.
 # Kurallar (kurucu denetler, ihlalde durur):
 #   - Her görsel anahtarı tek soruda kullanılır (test + OYSS birlikte).
 #   - Kalın soru cümlesi en çok 2 kez, kökün ilk üç kelimesi en çok 2 kez tekrar eder.
@@ -16,7 +20,7 @@ from PIL import Image, ImageDraw, ImageFont
 plt.rcParams["font.family"] = "DejaVu Sans"
 d = os.path.abspath(sys.argv[1]); spec = importlib.util.spec_from_file_location("s", os.path.join(d, "sorular.py"))
 S = importlib.util.module_from_spec(spec); sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); spec.loader.exec_module(S)
-GQ = "/mnt/project-files/gemini_kuyruk/fen"; STIL = open("/mnt/project-files/gemini_kuyruk/_relay/00_STIL_EKI_VEKTOR.txt").read().strip()
+GQ = "/mnt/project-files/gemini_kuyruk/fen"
 FB = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"; FN = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 L = "ABCD"; G = os.path.join(d, "gorseller"); os.makedirs(G, exist_ok=True)
 CIZ = getattr(S, "CIZ", {}); GEM = getattr(S, "GEM", {})
@@ -39,6 +43,25 @@ gor = sum(1 for x in S.T if x.get("g"))
 if gor < 0.6 * len(S.T): hata.append(f"görselli oran %{100*gor//len(S.T)}")
 for i, x in enumerate(S.T, 1):
     if len(x["s"]) != 4 or len(set(x["s"])) != 4: hata.append(f"T{i} şık sayısı/tekrar")
+def duz(s): return re.sub(r"\s+", " ", re.sub(r"<[^>]+>|\*\*|__", " ", str(s or ""))).strip()
+EMIR = re.compile(r"\w+(?:ınız|iniz|unuz|ünüz)\b", re.I)
+for i, x in enumerate(S.T, 1):
+    s = [duz(v) for v in x["s"]]; di = x["s"].index(x["dogru"]) if x.get("sira") else 0
+    kal = max(len(v) for j, v in enumerate(s) if j != di)
+    if len(s[di]) > 25 and len(s[di]) > 1.5 * kal: hata.append(f"T{i} doğru şık belirgin uzun ({len(s[di])}/{kal})")
+    c = [duz(v).lower() for j, v in enumerate(x["cel"]) if j != di]
+    if any(len(v.split()) < 4 for v in c) or len(set(c)) < 3: hata.append(f"T{i} çeldirici gerekçesi eksik, kısa ya da aynı")
+    if len(duz(x["coz"]).split()) < 15: hata.append(f"T{i} çözüm kısa")
+    if " ".join(re.findall(r"\*\*(.+?)\*\*", x["k"], re.S)).count("?") > 1: hata.append(f"T{i} kökte birden çok soru")
+    if x.get("baglam", True) and len(duz(x["k"]).split()) < 18: hata.append(f"T{i} bağlam çok kısa (doğrudan soruysa baglam=False, sette en çok %10)")
+if sum(1 for x in S.T if not x.get("baglam", True)) > .1 * len(S.T): hata.append("bağlamsız soru %10'u aşıyor")
+for i, x in enumerate(S.O, 1):
+    for j, p in enumerate(x["p"], 1):
+        k = duz(p[0]); e = len(EMIR.findall(k))
+        if not e: hata.append(f"O{i}.{j} görev cümlesi emir kipinde değil")
+        if e > 2 or k.count("?") > 1: hata.append(f"O{i}.{j} ikiden çok görev")
+if "--denetle" in sys.argv:
+    print(S.KOD, "TEMİZ" if not hata else "HATA:\n  " + "\n  ".join(hata)); sys.exit(bool(hata))
 if hata and "--zorla" not in sys.argv:
     print("DENETİM HATASI:\n  " + "\n  ".join(hata)); sys.exit(1)
 
@@ -63,12 +86,14 @@ def etiketle(src, et, p):
             cx = W * (i + .5) / n; tw = dr.textlength(t, font=f); dr.text((cx - tw / 2, im.height + 18), t, font=f, fill="#222")
         im = yeni
     im.save(p)
+def ham(ad):
+    y = [f"{d}/ham/{ad}.jpg", f"{d}/ham/{ad}.png"] + [f"{GQ}/{S.KOD}_{ad}.{e}" for e in ("png", "jpeg", "jpg")]
+    return next((p for p in y if os.path.exists(p)), None)
 def ciz(ad):
     p = f"{G}/{ad}.png"
     if ad in GEM:
         istem, et = GEM[ad] if isinstance(GEM[ad], tuple) else (GEM[ad], [])
-        kod = f"{S.KOD}_{ad}"; open(f"{GQ}/{kod}.txt", "w").write(istem.strip() + "\n\n" + STIL + "\n")
-        png = next((f"{GQ}/{kod}.{e}" for e in ("png", "jpeg", "jpg") if os.path.exists(f"{GQ}/{kod}.{e}")), None)
+        kod = f"{S.KOD}_{ad}"; png = ham(ad)
         etiketle(png, et, p) if png else yer_tutucu(p, kod, istem)
     else:
         c = CIZ[ad]; fn, gen = c if isinstance(c, tuple) else (c, (5, 3))
@@ -98,8 +123,10 @@ for i, (x, h) in enumerate(zip(S.T, H), 1):
         rx = re.compile(r"\b([ABCD])\b(?=(?:\)?(?:,| ve| ile| veya) [ABCD]\b)*\)? (?:seçene|şık))")
         x = dict(x, coz=rx.sub(lambda m: es[m.group(1)], x["coz"])); cel = {k: (rx.sub(lambda m: es[m.group(1)], v) if v else v) for k, v in cel.items()}
     q = dict(no=i, kazanim=S.KOD, kaynak="özgün (FeWrite, Maarif tarzı, v2)", kalip=x["kalip"], tip=x["tip"], zorluk=x["z"],
-             baglam=True, kok=x["k"], secenekler=sec, cevap=h, cozum=x["coz"], celdiriciler=cel)
+             baglam=x.get("baglam", True), kok=x["k"], secenekler=sec, cevap=h, cozum=x["coz"], celdiriciler=cel)
+    if x.get("kurgu"): q["kurgu"] = x["kurgu"]
     if x.get("g"): q["gorsel"] = ciz(x["g"])
+    if x.get("islev"): q["gorsel_islev"] = x["islev"]
     T.append(q)
 O = []
 for i, x in enumerate(S.O, 1):
@@ -116,13 +143,13 @@ for f in os.listdir(G):
 meta = dict(kademe="ortaokul", ders="Fen Bilimleri", ders_kod="fen", sinif=int(re.search(r"\.(\d)\.", S.KOD).group(1)), kazanim=S.KOD, ad=S.AD)
 json.dump(dict(meta, sorular=T), open(f"{d}/site.json", "w"), ensure_ascii=False, indent=1)
 json.dump(dict(meta, sorular=O), open(f"{d}/oyss.json", "w"), ensure_ascii=False, indent=1)
-gem_bek = [k for k in kul if k in GEM and not any(os.path.exists(f"{GQ}/{S.KOD}_{k}.{e}") for e in ("png", "jpeg", "jpg"))]
+gem_bek = [k for k in kul if k in GEM and not ham(k)]
 print(S.KOD, "test", len(T), "oyss", len(O), "görselli %", round(100 * gor / len(T)), "| kodla", sum(1 for k in kul if k in CIZ),
       "gemini", sum(1 for k in kul if k in GEM), "(bekleyen", len(gem_bek), ") | harf", collections.Counter(q["cevap"] for q in T),
       "| zorluk", collections.Counter(q["zorluk"] for q in T), "| kalıp", collections.Counter(q["kalip"] for q in T), "| mantık sayısı", len(tip))
 if hata: print("UYARI (zorla):", hata)
 A = os.path.join(os.path.dirname(os.path.abspath(__file__)), "a_duzeni_puanlama.py")
-if os.path.exists(os.path.join(os.path.dirname(A), "fonts")) or os.path.exists("/tmp/ad/fonts"):
+if "--pdfsiz" not in sys.argv and (os.path.exists(os.path.join(os.path.dirname(A), "fonts")) or os.path.exists("/tmp/ad/fonts")):
     if not os.path.exists(os.path.join(os.path.dirname(A), "fonts")): A = "/tmp/ad/a_duzeni_puanlama.py"
     for src, arg, out in (("site.json", [], "ogrenci.pdf"), ("site.json", ["--cozumlu"], "cozumlu.pdf"), ("oyss.json", ["--cozumlu"], "oyss_cozumlu.pdf")):
         subprocess.run([sys.executable, A, f"{d}/{src}", *arg, "-o", f"{d}/{out}"], check=True, capture_output=True)

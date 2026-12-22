@@ -374,16 +374,17 @@ q("dallanmis_agac","görselli","zor",
  "Ozan ilk ifadeyi doğru bulduğu için üst dala geçmiştir; ilk ifade gerçekten doğrudur."],
 "İlk ifade doğrudur; dikey sütunlar gruptur ve Ozan D okuyla üst daldaki ikinci ifadeye geçer. İkinci ifadeyi de doğru bulup D okunu izlediği için 1. çıkışa ulaşır. Oysa aynı periyottaki elementlerin kimyasal özellikleri birbirinden farklıdır; benzerlik aynı grupta görülür. Bu yüzden Ozan'ın ikinci değerlendirmesi hatalıdır; doğru yol 2. çıkışa çıkar.","P16",sira=True,dogru="1. çıkışa ulaşır; ikinci değerlendirmesi hatalıdır.")
 # 17
-q("deney_tasarimi","uzun şıklı","zor",
-"Bir fen öğretmeni, öğrencilerinin \"aynı gruptaki elementlerin kimyasal özellikleri benzerdir\" sonucuna kendileri ulaşmasını istiyor. Elinde ilk 20 elementin bilgi kartları var; kartlarda atom numarası, oda koşullarındaki hâl ve elementin suyla ya da başka maddelerle tepkime verme durumu yazılıdır.\n\n**Öğretmenin bu amaca en uygun etkinlik planı hangisidir?**",
-["Öğrencilere önce kartları atom numarasına göre periyodik tablodaki yerlerine dizdirmek, ardından her sütundaki ve her satırdaki elementlerin tepkime bilgilerini karşılaştırıp hangisinde benzerlik olduğunu yazdırmak",
- "Öğrencilere kartları atom numarasına göre periyodik tablodaki yerlerine dizdirmek, ardından yalnızca her satırdaki elementlerin tepkime bilgilerini karşılaştırıp benzerlikleri yazdırmak",
- "Öğrencilere \"aynı gruptaki elementler benzerdir\" bilgisini önce söyleyip ardından kartları atom numarası sırasıyla tek bir uzun satır hâlinde dizdirmek",
- "Öğrencilere kartları oda koşullarındaki hâllerine göre üç kümeye ayırtmak ve her kümedeki elementlerin atom numaralarını küçükten büyüğe sıralatmak"],
-[None,"Yalnız satırlar karşılaştırılırsa grupların benzerliği fark edilemez; sütunlar da incelenmelidir.",
- "Sonucu baştan söylemek, öğrencilerin kendilerinin ulaşması amacına uymaz; tek satırlık dizi de grup oluşturmaz.",
- "Hâle göre gruplama periyodik tablonun düzenini oluşturmaz ve grup benzerliğini göstermez."],
-"Öğrencilerin sonuca kendilerinin ulaşması için önce elementleri periyodik tablodaki yerlerine dizmeleri gerekir. Ardından hem sütunlardaki hem satırlardaki elementlerin tepkime bilgilerini karşılaştırırlarsa benzerliğin sütunlarda (gruplarda) görüldüğünü, satırlarda (periyotlarda) görülmediğini kendileri fark eder. B seçeneği yalnız satırlara baktırdığı için karşılaştırma yapma imkânı vermez.")
+q("deney_tasarimi","uzun şıklı","orta",
+"Bir müzenin deposunda, 1900'lerden kalma etiketi silinmiş kapalı bir şişede saf bir element bulunuyor. Müzede çalışan kimyacı Neslihan, elementin periyodik tablonun hangi grubunda yer aldığını anlamak istiyor. Laboratuvarda grupları bilinen elementlerin örnekleri de var.\n\n**Neslihan'ın amacına en uygun inceleme hangisidir?**",
+["Elementin suyla ve oksijenle tepkimesini, grupları bilinen elementlerinkiyle karşılaştırmak",
+ "Elementin rengini ve kokusunu, grupları bilinen elementlerinkiyle karşılaştırmak",
+ "Elementten alınan parçanın kütlesini, bilinen elementlerden alınan parçalarınkiyle karşılaştırmak",
+ "Şişenin yapıldığı yılı, bilinen elementlerin keşfedildiği yıllarla karşılaştırmak"],
+[None,"Aynı gruptaki elementlerin rengi farklı olabilir; ayrıca bilinmeyen madde koklanmaz.",
+ "Parçanın kütlesi ne kadar madde alındığına bağlıdır; elementin grubunu göstermez.",
+ "Şişenin ya da keşfin yılı, elementin tablodaki yerini belirleyen bir özellik değildir."],
+"Aynı gruptaki elementlerin kimyasal özellikleri birbirine benzer. Bu yüzden bilinmeyen elementin grubunu bulmak için kimyasal davranışına, örneğin suyla ve oksijenle tepkimesine bakmak ve bunu grupları bilinen elementlerle karşılaştırmak gerekir. Renk ve parçanın kütlesi fiziksel bilgilerdir; aynı grupta bile farklı çıkabilir ya da alınan miktara göre değişir.",kurgu="KG9")
+
 # 18
 CIZ["P18"]=tabloG(["Benzer elementler","Atom kütleleri","İlk ile sonuncunun ortalaması"],
  [["Lityum, sodyum, potasyum","7 – 23 – 39","23"],["Kalsiyum, stronsiyum, baryum","40 – 88 – 137","88,5"],["Klor, brom, iyot","35,5 – 80 – 127","81,25"]],gen=(6,1.9),fs=9.5,n=26)
@@ -423,17 +424,14 @@ q("hipotez_sinama","tablolu","zor",
  "Aynı gruptaki elementler zaten farklı periyotlardadır; çizelge hipotezi sınamaya uygundur."],
 "İlk iki çiftte numaralar arasındaki fark 8'dir ve özellikler benzerdir; bu çiftler hipotezle uyumludur. Ancak klor–brom ve potasyum–rubidyum çiftlerinde fark 18 olduğu hâlde özellikler yine benzerdir. Bunun nedeni 4. ve 5. periyotların 18 element içermesidir. Bu yüzden \"her zaman 8 fark\" hipotezi yalnızca ilk periyotlar için geçerlidir.","P20")
 # 21
-CIZ["P21"]=iskelet(dolu={(7,18):"118"},kalin={(7,18)})
-q("varsayim","görselli","zor",
-"Günümüz periyodik tablosu 7. periyodun son hücresindeki 118 numaralı elementle tamamlanmıştır. Bir bilim kurgu öyküsünde bilim insanları, atom numarası 119 olan yeni bir element elde ediyor.\n\n**Bu element gerçekten elde edilseydi iskelette nereye yerleştirilirdi?**",
-["Yeni bir 8. periyot açılır ve bu periyodun 1. grubuna yerleşirdi.",
- "7. periyodun sonuna 19. sütun olarak eklenirdi.",
- "Yeni bir 8. periyot açılır ve bu periyodun 18. grubuna yerleşirdi.",
- "7. periyotta 118'in yanındaki hücreyle aynı hücreye yerleşirdi."],
-[None,"Tabloda 18 sütun vardır; periyot dolunca yeni sütun açılmaz, yeni periyoda geçilir.",
- "Yeni periyot soldan, 1. gruptan başlar; 18. grup periyodun son hücresidir.",
- "Her hücrede yalnızca bir element bulunur."],
-"Periyodik tabloda elementler artan atom numarasına göre dizilir ve bir periyot son hücreye (18. gruba) ulaşınca bir alt satırda yeni periyoda geçilir. Her periyot 1. grupla başladığı için 119 numaralı element 8. periyodun 1. grubuna yerleşirdi. Örneğin 18 numaralı argondan sonra gelen 19 numaralı potasyum da 4. periyodun 1. grubundadır.","P21")
+q("varsayim","bağlam","zor",
+"Oyun tasarımcısı Mete, yalnız 10 elementin bulunduğu kurgusal bir gezegen için periyodik tablo hazırlıyor. Elementler artan atom numarasına göre soldan sağa diziliyor ve benzer kimyasal özellik gösterenler alt alta geliyor. Bu gezegende 1. periyotta 2, 2. ve 3. periyotların her birinde 4 element bulunuyor.\n\n**Mete'nin tablosunda 5 numaralı elementle benzer kimyasal özellik göstermesi beklenen element hangisidir?**",
+["4 numaralı element","6 numaralı element","9 numaralı element","10 numaralı element"],
+["4 numaralı element, 5 numaralı elementin solundadır; aynı periyottadır ama farklı gruptadır.",
+ "6 numaralı element, 5 numaralı elementin sağındadır; yan yana olmak benzerlik göstermez.",None,
+ "10 numaralı element 3. periyodun son elementidir; 6 numaralı elementin altında yer alır."],
+"Birinci periyotta 1 ve 2, ikinci periyotta 3, 4, 5 ve 6, üçüncü periyotta 7, 8, 9 ve 10 numaralı elementler bulunur. 5 numaralı element 2. periyodun üçüncü elementidir. Üçüncü periyodun üçüncü elementi 9 numaralıdır ve 5'in tam altına gelir. Benzer özellik alt alta duranlarda görüldüğü için beklenen element 9 numaralıdır.",sira=True,dogru="9 numaralı element",kurgu="KG14")
+
 # 22
 q("gorus_degerlendirme","bağlam","orta",
 "Fen dersinde \"Bu tabloya neden periyodik tablo denir?\" sorusu tartışılıyor.\nBerk: \"Elementler artan atom numarasına göre dizildiğinde benzer özellikler belirli aralıklarla tekrarlanır.\"\nDuru: \"Tablodaki her satıra periyot dendiği için bu adı almıştır; benzerliklerle ilgisi yoktur.\"\nTuna: \"Lityum, sodyum ve potasyum gibi benzer elementler belirli aralıklarla ortaya çıkıp alt alta gelir.\"\n\n**Tartışmada hangi öğrencilerin açıklaması doğrudur?**",
@@ -526,25 +524,27 @@ q("grafik_yorumlama","grafikli","orta",
  "Bilinen element sayısı 1750'de yaklaşık 17 iken sürekli artmıştır."],
 "Grafiğe göre 1800'de yaklaşık 31 olan bilinen element sayısı 1869'da yaklaşık 63'e çıkarak iki katına ulaşmıştır. Bu kadar çok elementi ve özelliklerini düzenleyecek bir sisteme ihtiyaç duyulması periyodik tablonun oluşturulmasını hızlandırmıştır. 1869'dan sonra da yeni elementler bulunmuş ve tablo bugünkü 118 elemente ulaşmıştır.","P29")
 # 30
-CIZ["P30"]=cizgiG(list(range(1,21)),[[1,1,2,2,2,2,2,2,2,2,3,3,3,3,3,3,3,3,4,4]],[""],"Atom numarası","Periyot",stil=("o",),ylim=(0,4.6),xt=list(range(1,21)),gen=(5.6,2.6))
-q("grafik_yorumlama","grafikli","kolay",
-"Bir öğrenci, ilk 20 elementin hangi periyotta bulunduğunu atom numaralarına göre bir grafikte gösteriyor.\n\n**Grafiğe göre atom numarası 13 olan element kaçıncı periyottadır ve bu periyotta kaç element gösterilmiştir?**",
-["3. periyot; 8 element","2. periyot; 8 element","3. periyot; 13 element","4. periyot; 2 element"],
-[None,"2. periyot 10 numaralı elementle biter; 13, 3. periyottadır.",
- "13 atom numarasıdır; 3. periyotta 11'den 18'e kadar 8 element vardır.",
- "4. periyot 19 numaralı elementle başlar; 13 bu periyotta değildir."],
-"Grafikte 11'den 18'e kadar olan atom numaraları 3. periyot hizasındadır; atom numarası 13 olan element bu aralıktadır. 3. periyotta 11, 12, 13, 14, 15, 16, 17 ve 18 numaralı olmak üzere 8 element gösterilmiştir.","P30")
+CIZ["P71"]=cizgiG(list(range(3,13)),[[1,2,3,4,5,6,7,8,1,2]],[""],"Atom numarası","A grubu numarası",stil=("-o",),ylim=(0,8.8),xt=list(range(3,13)),gen=(5.4,2.9))
+q("grafik_yorumlama","grafikli","zor",
+"Kimya kulübündeki Yaren, atom numarası 3'ten 12'ye kadar olan elementlerin A grubu numaralarını grafiğe geçiriyor. Noktaların oluşturduğu düzenin 18 numaralı elemente kadar aynı biçimde sürdüğünü öğreniyor ve grafiği tamamlamak istiyor.\n\n**Yaren'in ekleyeceği 17 numaralı elementin noktası, hangi atom numaralı elementin noktasıyla aynı yükseklikte olur?**",
+["7","8","9","10"],
+["17'den 10 çıkarılmıştır; düzen 10 değil, 8 elementte bir tekrarlanmaktadır.",
+ "Tekrarlanan element sayısı olan 8, atom numarası sanılmıştır.",None,
+ "10 numaralı element 8A grubundadır; onunla aynı yüksekliğe gelecek nokta 18 numaralı elementindir."],
+"Grafikte grup numarası 3 numaralı elementten başlayarak 1'den 8'e kadar artmış, 11 numaralı elementte yeniden 1'e dönmüştür. Yani düzen 8 elementte bir tekrarlanmaktadır. 11 numaralı element 1A'da olduğuna göre 17 numaralı element 7A'da olur. Grafikte 7A yüksekliğindeki nokta 9 numaralı elemente aittir; 17 − 8 = 9 işlemi de bunu verir.","P71",sira=True,dogru="9",kurgu="KG14",islev="Öğrenci grup numaralarının tekrarlanma düzeni bilgisini yalnız görselden alır.")
+
 # 31
 q("hata_bulma","bağlam","zor",
-"Bir yazılı sınavda \"Periyodik tabloda grup ve periyotlar nasıl oluşturulmuştur?\" sorusu soruluyor. Selin şu cevabı yazıyor: \"Günümüz periyodik tablosunda elementler artan atom numarasına göre dizilir. Yatay sıralara grup, dikey sütunlara periyot denir. Aynı dikey sütundaki elementlerin kimyasal özellikleri birbirine benzer.\"\n\n**Selin'in cevabındaki hata ve doğrusu hangisidir?**",
-["Adlandırma ters yapılmıştır; yatay sıralar periyot, dikey sütunlar gruptur.",
- "Sıralama ölçütü yanlıştır; elementler artan atom kütlesine göre dizilir.",
- "Benzerlik yanlış yerde aranmıştır; aynı sütundaki elementler farklı özellik gösterir.",
- "Sıralama ölçütü yanlıştır; elementler adlarına göre alfabetik dizilir."],
-[None,"Günümüz tablosunda sıralama ölçütü atom numarasıdır; cevabın bu kısmı doğrudur.",
- "Aynı sütundaki (gruptaki) elementlerin özellikleri benzerdir; cevabın bu kısmı doğrudur.",
- "Periyodik tabloda alfabetik bir sıralama yoktur; cevabın ilk cümlesi doğrudur."],
-"Selin sıralama ölçütünü (atom numarası) ve benzerliğin aynı dikey sütunda görüldüğünü doğru yazmıştır. Ancak adlandırmayı ters yapmıştır: periyodik tabloda yatay sıralara periyot, dikey sütunlara grup denir. Bu yüzden cevabın ikinci cümlesi hatalıdır.")
+"Efe, atom numarası 15 olan elementin periyodik tablodaki yerini bulmak için defterine şu adımları yazıyor:\n1. adım: İlk iki periyotta 2 + 8 = 10 element vardır.\n2. adım: 15 − 10 = 5 olduğundan element, 3. periyodun soldan beşinci elementidir.\n3. adım: 3. periyodun beşinci elementi tablonun 5. sütununda yer alır.\n4. adım: Element, 5. sütundaki elementlerle benzer kimyasal özellik gösterir.\n\n**Efe'nin çözümünde ilk hata hangi adımdadır ve nedeni nedir?**",
+["3. adım; 3. periyotta ikinci elementten sonra 13. sütuna geçilir.",
+ "1. adım; ilk iki periyotta toplam 16 element bulunur.",
+ "2. adım; 15 numaralı element 2. periyodun son elementidir.",
+ "4. adım; benzer özellik aynı sütunda değil, aynı satırda görülür."],
+[None,"1. periyotta 2, 2. periyotta 8 element bulunur; toplamın 10 yazılması doğrudur.",
+ "2. periyot 10 numaralı elementle biter; 15 numaralı element 3. periyottadır.",
+ "Benzer kimyasal özellik aynı sütundaki elementlerde görülür; bu adım yalnız önceki hatayı sürdürür."],
+"İlk iki periyotta 10 element bulunduğu için 15 numaralı element 3. periyodun beşinci elementidir; ilk iki adım doğrudur. Ancak 3. periyotta B grubu elementi yoktur. İlk iki element 1 ve 2. sütunlarda, üçüncüsü 13. sütunda yer alır; beşinci element 15. sütuna (5A) gelir. Efe ortadaki boşluğu hesaba katmadığı için 3. adımda hata yapmıştır.",kurgu="KG4")
+
 # 32
 CIZ["P32"]=iskelet(kisa=True,num="A",isaret={(2,1):"X",(2,7):"Y",(3,7):"Z",(4,1):"T"})
 q("oncullu_cikarim","öncüllü","orta",
@@ -552,13 +552,14 @@ q("oncullu_cikarim","öncüllü","orta",
 ONC2,["I ve III de doğrudur; X ile T aynı sütunda, X ile Y arasındaki fark 6'dır.","II de doğrudur; Y ve Z 7A sütununda alt alta yer alır, özellikleri benzerdir.","I de doğrudur; X ve T 1A sütununda alt alta yer alır.",None],
 "X ve T 1A sütunundadır, aynı gruptadır; I doğrudur. Y ve Z 7A sütununda alt alta bulunur; aynı gruptaki elementlerin kimyasal özellikleri benzer olduğu için II doğrudur. X 2. periyodun ilk elementi (3), Y aynı periyodun 7A grubundaki elementidir (9); aralarındaki fark 6'dır, III de doğrudur.","P32",sira=True,dogru="I, II ve III")
 # 33
-q("dy_dizisi","bağlam","kolay",
-"Fen öğretmeni Cemre Hanım, ders başında periyodik tabloyla ilgili üç ifadeyi tahtaya yazıyor ve öğrencilerden her birini doğru (D) ya da yanlış (Y) olarak değerlendirmelerini istiyor.\nI. Periyodik tabloda 7 periyot vardır.\nII. Periyodik tabloda 18 sütun vardır.\nIII. Aynı periyottaki elementlerin kimyasal özellikleri benzerdir.\n\n**Tahtadaki ifadelerin doğru değerlendirilmesi hangisidir?**",
+q("dy_dizisi","bağlam","orta",
+"Bulmaca dergisi hazırlayan Cemre, okurlarına adlarını vermediği üç element hakkında ipuçları yazıyor. X elementi 3. periyodun 2A grubundadır. Y elementi X'in hemen altında, Z elementi ise X'in hemen solunda yer almaktadır. Okurlar aşağıdaki ifadeleri doğru (D) ya da yanlış (Y) olarak değerlendirecektir:\nI. Y'nin atom numarası X'inkinden büyüktür.\nII. Z'nin atom numarası X'inkinden bir eksiktir.\nIII. X ile Z'nin kimyasal özellikleri birbirine benzer.\n\n**Cemre'nin ipuçlarına göre ifadelerin değerlendirilmesi hangisidir?**",
 ["D, D, Y","D, D, D","D, Y, Y","Y, D, Y"],
-[None,"III yanlıştır; benzer kimyasal özellik aynı grupta görülür.",
- "II doğrudur; günümüz tablosunda 1'den 18'e kadar numaralanan 18 sütun vardır.",
- "I doğrudur; tabloda 7 yatay sıra, yani 7 periyot bulunur."],
-"Günümüz periyodik tablosunda 7 periyot (yatay sıra) ve 18 sütun bulunur; I ve II doğrudur. Kimyasal özellikleri birbirine benzeyen elementler aynı periyotta değil, aynı grupta yer alır; III yanlıştır.",None,sira=True,dogru="D, D, Y")
+[None,"III yanlıştır; X ile Z yan yanadır, benzer kimyasal özellik ise alt alta duranlarda görülür.",
+ "II doğrudur; aynı periyotta soldaki komşunun atom numarası bir eksiktir.",
+ "I doğrudur; Y bir sonraki periyotta olduğu için atom numarası X'inkinden büyüktür."],
+"Elementler artan atom numarasına göre soldan sağa ve yukarıdan aşağıya dizilir. Y, X'in altındaki periyotta olduğundan atom numarası daha büyüktür; I doğrudur. Z, X'in hemen solunda olduğundan atom numarası bir eksiktir; II doğrudur. X ile Z aynı periyotta ama farklı gruplardadır; X'in benzeri Z değil Y'dir, III yanlıştır.",None,sira=True,dogru="D, D, Y",kurgu="KG16")
+
 # 34
 CIZ["P34"]=agac("Günümüz periyodik tablosunda elementler artan atom kütlesine göre dizilir.",
  "Periyodik tabloda 18 grup bulunur.",
@@ -655,17 +656,15 @@ q("hipotez_sinama","görselli","kolay",
  "Hâl farkı benzerliği değil farklılığı gösterir; kimyasal davranışla ilgili değildir."],
 "Klor, brom ve iyot 7A grubunda alt alta yer alır. Videoda üçü de ısıtılmış sodyumla tepkime vermiş ve benzer beyaz katılar oluşturmuştur; bu benzer kimyasal davranış, aynı gruptaki elementlerin kimyasal özelliklerinin benzer olduğu düşüncesini destekler. Renk ve hâl gibi fiziksel özellikler ise aynı grupta da farklı olabilir.","P42")
 # 43
-GEM["P43"]=("""Two panels side by side, a school library, front view of two identical wooden bookshelves, each with four vertical sections and four shelf levels. The books have coloured spines in four colours (red, blue, green, yellow). Panel 1: every vertical section holds books of only one colour, stacked from the top shelf to the bottom shelf (one red column, one blue column, one green column, one yellow column); on each shelf the books are lined up neatly from left to right. Panel 2: the same books are mixed so that colours are scattered randomly across sections and shelves. No text on spines, no numbers, no labels.""",["1. öneri","2. öneri"])
-q("karar_tercih","görselli","orta",
-"Okul kütüphanesinin sorumlusu Hatice Hanım, kitapların kolay bulunması için iki yerleştirme önerisini değerlendiriyor. Kitap sırtlarının renkleri kitapların türünü gösteriyor. Hatice Hanım periyodik tablonun mantığına en çok benzeyen öneriyi seçmek istiyor.\n\n**Hatice Hanım'ın seçmesi gereken öneri ve gerekçesi hangisidir?**",
-["1. öneri; aynı türdeki kitaplar periyodik tablodaki gruplar gibi aynı dikey bölümde üst üste toplanmıştır.",
- "2. öneri; farklı türdeki kitaplar periyodik tablodaki periyotlar gibi aynı rafta karışık bulunmuştur.",
- "1. öneri; aynı türdeki kitaplar periyodik tablodaki periyotlar gibi aynı dikey bölümde toplanmıştır.",
- "2. öneri; kitaplar periyodik tablodaki elementler gibi hiçbir ölçüt kullanılmadan yerleştirilmiştir."],
-[None,"Periyotlarda elementler gelişigüzel değil, atom numarasına göre sıralıdır; karışık raflar tabloya benzemez.",
- "Seçim doğru, gerekçe yanlıştır; dikey bölümler periyoda değil gruba karşılık gelir.",
- "Periyodik tabloda elementler belirli bir ölçüte, atom numarasına göre yerleştirilir."],
-"1. öneride aynı renkteki, yani aynı türdeki kitaplar aynı dikey bölümde üst üste toplanmıştır. Bu düzen, benzer özellikteki elementlerin aynı dikey sütunda, yani aynı grupta yer aldığı periyodik tabloya benzer. 2. öneride ise hiçbir düzen yoktur. C seçeneği doğru öneriyi seçse de dikey bölümleri periyotla karıştırır.","P43")
+CIZ["P70"]=tabloG(["Element","Periyot","Grup"],[["Kullanılan element","3","2A"],["K","2","2A"],["L","3","3A"],["M","4","2A"],["N","4","1A"]],gen=(4.6,2.6))
+q("karar_tercih","tablolu","orta",
+"Bir araştırma ekibi, geliştirdiği malzemede kullandığı elementin yerine başka bir element deneyecek. Yeni element iki ölçüte uymalıdır: kimyasal özellikleri kullanılan elementinkine benzemeli ve atom numarası onunkinden büyük olmalıdır. Ekip, aday elementlerin yerlerini çizelgede topluyor.\n\n**Ekibin seçmesi gereken aday hangisidir?**",
+["K","L","M","N"],
+["K aynı gruptadır ve benzer özellik gösterir; ancak bir üst periyotta olduğu için atom numarası daha küçüktür.",
+ "L'nin atom numarası daha büyüktür; ancak aynı periyotta ve farklı grupta olduğu için benzerlik beklenmez.",None,
+ "N'nin atom numarası daha büyüktür; ancak 1A grubunda olduğu için birinci ölçüte uymaz."],
+"Benzer kimyasal özellik aynı gruptaki elementlerde görülür; 2A grubunda K ve M vardır. Atom numarası aynı grupta aşağı inildikçe arttığından 4. periyottaki M'nin atom numarası kullanılan elementinkinden büyük, 2. periyottaki K'ninki küçüktür. İki ölçüte birden uyan aday M'dir. L ve N yalnız atom numarası ölçütünü karşılar.","P70",sira=True,dogru="M",kurgu="KG8",islev="Öğrenci adayların periyot ve grup bilgisini yalnız görselden alır.")
+
 # 44
 GEM["P44"]=("""A close view of a piano keyboard from above, showing about three octaves of white and black keys. On every octave, the same key position (the white key just to the left of each group of two black keys) is highlighted with a soft yellow glow, so the highlighted keys repeat at regular intervals along the keyboard; every eighth white key is highlighted. A pair of hands rests at the side. No letters, no numbers, no text, no musical notation.""",[])
 q("model_benzetme","görselli","zor",
@@ -715,10 +714,11 @@ q("hata_bulma","tablolu","orta",
  "18. sütun soy gazların bulunduğu 8A grubudur."],
 "1A grubu tablonun en solundaki 1. sütundur. 3 ile 12 arasındaki sütunlar B gruplarıdır; 11. sütun 1B, 12. sütun 2B grubudur. Bu yüzden 11. sütuna 1A yazılması hatalıdır. Diğer satırlar doğrudur: 8. sütun 8B, 13. sütun 3A, 18. sütun 8A grubudur.","P47")
 # 48
-q("oncullu_cikarim","öncüllü","kolay",
-"Bilim tarihi kulübündeki Elif, periyodik sistemin gelişimine katkıda bulunan bilim insanları hakkında okuduklarını özetleyip üç yargı yazıyor.\n\nI. Mendeleyev, henüz bulunmamış bazı elementlerin özelliklerini tahmin etmiştir.\nII. Moseley, elementlerin atom numarasına göre sıralanması gerektiğini göstermiştir.\nIII. Döbereiner, bilinen bütün elementleri 18 gruba ayırmıştır.\n\n**Elif'in yazdığı yargılardan hangileri doğrudur?**",
-ONC,["II de doğrudur; günümüzdeki atom numarası sıralaması Moseley'in çalışmasına dayanır.",None,"III yanlıştır; Döbereiner yalnızca benzer elementlerden oluşan üçlüleri incelemiştir.","I de doğrudur; Mendeleyev ekasilisyumun (germanyum) özelliklerini önceden tahmin etmiştir."],
-"Mendeleyev tablosunda boşluklar bırakıp bu yerlere gelecek elementlerin özelliklerini tahmin etmiştir; I doğrudur. Moseley 1913'te elementlerin atom numarasına göre sıralanması gerektiğini göstermiştir; II doğrudur. Döbereiner ise yalnızca benzer özellikteki elementlerden oluşan üçlüleri incelemiştir; 18 gruplu düzen günümüz tablosuna aittir, III yanlıştır.",None,sira=True,dogru="I ve II")
+q("oncullu_cikarim","öncüllü","orta",
+"Kemik sağlığını araştıran Doktor Elif, kemiklerde bol bulunan kalsiyumun yerine az miktarda stronsiyumun geçebildiğini okuyor. Yazıda bunun nedeni, iki elementin kimyasal davranışlarının birbirine çok benzemesi olarak açıklanıyor. Kalsiyum 4. periyotta, stronsiyum 5. periyottadır. Elif üç çıkarım yapıyor:\n\nI. Kalsiyum ile stronsiyum aynı grupta yer alır.\nII. Stronsiyumun atom numarası kalsiyumunkinden büyüktür.\nIII. Kalsiyumla aynı periyottaki her element kemikte kalsiyumun yerine geçebilir.\n\n**Elif'in çıkarımlarından hangileri doğrudur?**",
+ONC,["II de doğrudur; stronsiyum bir sonraki periyotta olduğu için atom numarası daha büyüktür.",None,"III yanlıştır; aynı periyotta olmak elementlerin benzer davranacağını göstermez.","I de doğrudur; kimyasal davranışları çok benzeyen bu iki element 2A grubundadır."],
+"Kimyasal davranışların çok benzemesi iki elementin aynı grupta olduğunu gösterir; ikisi de 2A grubundadır, I doğrudur. Atom numarası periyotlar boyunca arttığından 5. periyottaki stronsiyumun atom numarası daha büyüktür, II doğrudur. Yer değiştirmeyi sağlayan benzerlik gruptan kaynaklanır; aynı periyottaki elementler farklı davranır, III yanlıştır.",None,sira=True,dogru="I ve II",kurgu="KG17")
+
 # 49
 CIZ["P49"]=iskelet(sutun_renk={2:"#fff59d"},satir_renk={4:"#bbdefb"},renkli={(4,2):"#c5e1a5"})
 q("dy_dizisi","görselli","zor",
@@ -729,14 +729,13 @@ q("dy_dizisi","görselli","zor",
  "I doğrudur; sarı sütun bir gruptur ve aynı gruptaki elementler benzer özellik gösterir."],
 "Sarı sütun 2. gruptur; aynı gruptaki elementlerin kimyasal özellikleri benzerdir, I doğrudur. Mavi satır 4. periyottur ve iskelette 18 hücreden oluşur; II yanlıştır. İlk üç periyotta 2 + 8 + 8 = 18 element olduğu için 4. periyot 19 ile başlar; yeşil hücre bu periyodun ikinci hücresi olduğundan atom numarası 20'dir, III doğrudur.","P49",sira=True,dogru="D, Y, D")
 # 50
-CIZ["P50"]=zaman([("1829","Döbereiner'in üçlüleri"),("1865","Newlands'in sekizlileri"),("1869","Mendeleyev'in tablosu"),("1894-1898","Soy gazların bulunması"),("1913","Moseley: atom numarası")],gen=(6,2.2),n=12,fs=9)
-q("gorus_degerlendirme","görselli","orta",
-"Bilim tarihi haftasında periyodik sistemin gelişimini gösteren zaman şeridi tahtaya asılıyor. Öğrenciler şeride bakarak bilimin doğası hakkında görüş bildiriyor.\nAylin: \"Periyodik tablo, tek bir bilim insanının bir seferde tamamladığı bir çalışmadır.\"\nRüzgar: \"Yeni keşifler, tablonun zaman içinde değiştirilmesine yol açmıştır.\"\nDeniz: \"Bilim insanları önceki çalışmalardan yararlanarak tabloyu geliştirmiştir.\"\n\n**Zaman şeridine göre hangi öğrencilerin görüşü doğrudur?**",
-["Rüzgar ve Deniz","Yalnız Rüzgar","Aylin ve Deniz","Aylin ve Rüzgar"],
-[None,"Deniz'in görüşü de doğrudur; şeritte birbirini izleyen çalışmalar görülmektedir.",
- "Aylin'in görüşü yanlıştır; şeritte farklı yıllarda farklı bilim insanlarının katkıları vardır.",
- "Aylin'in görüşü şeritle çelişir; tablo yaklaşık yüz yılda birçok katkıyla gelişmiştir."],
-"Zaman şeridinde 1829'dan 1913'e kadar farklı bilim insanlarının katkıları görülmektedir; tablo tek bir kişinin bir seferde yaptığı bir çalışma değildir, Aylin yanılmaktadır. Soy gazların bulunması ve atom numarasının keşfi tabloda değişikliklere yol açmıştır; Rüzgar haklıdır. Her çalışma öncekilerin üzerine kurulmuştur; Deniz de haklıdır. Bilimsel bilgi yeni kanıtlarla değişebilir ve birikerek gelişir.","P50")
+q("gorus_degerlendirme","bağlam","orta",
+"Fen sınıfında öğrenciler, atom numarası 2 olan helyumun periyodik tabloda neden 2. sütunda değil de en sağdaki 18. sütunda gösterildiğini tartışıyor.\nAylin: \"Sütunu atom numarası belirler; helyum aslında 2. sütunda olmalıydı.\"\nRüzgar: \"Helyumun kimyasal davranışı 2. sütundakilere değil, neon ve argona benzer.\"\nDeniz: \"1. periyotta iki element olduğundan helyumun hangi sütunda gösterildiğinin önemi yoktur.\"\n\n**Tartışmadaki görüşlerden hangisi ya da hangileri doğrudur?**",
+["Yalnız Rüzgar","Yalnız Aylin","Rüzgar ve Deniz","Aylin ve Deniz"],
+[None,"Atom numarası dizilişteki sırayı verir; sütunu belirlemek için kimyasal benzerliğe de bakılır.",
+ "Deniz'in görüşü yanlıştır; sütunlar benzer elementleri topladığı için helyumun yeri rastgele seçilemez.",
+ "İki görüş de sütunların kimyasal benzerliği gösterdiğini gözden kaçırmaktadır."],
+"Periyodik tabloda atom numarası elementlerin sırasını, sütunlar ise kimyasal benzerliği gösterir. Helyum, neon ve argon gibi başka maddelerle kolay tepkime vermez; 2. sütundaki magnezyum ve kalsiyum ise tepkime verir. Bu yüzden helyum 18. sütunda gösterilir ve Rüzgar haklıdır. Aylin sıra ile sütunu karıştırmış, Deniz sütunların anlamını göz ardı etmiştir.",kurgu="KG10")
 
 # ===================== OYSS =====================
 # O1 — deney tasarlatan
@@ -768,7 +767,7 @@ o("karsilastirma","zor",
   "Kartları doğru satırlara ayırıp atom numarası aralıklarını gerekçe göstermeyen cevap 1 puan."),
  ("Aynı gruba konması gereken kart çiftlerini yazınız ve her çift için çizelgeden bir kanıt gösteriniz.","P ve T: ikisi de yumuşak metal, suyla tepkime verip gaz çıkarır (1A). R ve U: ikisi de çok etkin gaz, metallerle hızla tepkime verir (7A). S ve V: ikisi de hiçbir maddeyle tepkime vermez (8A).",3,
   "Her doğru çift kanıtıyla 1 puan; kanıtı yazılmamış doğru çift 0,5 puandır."),
- ("Atom numarası 19 olan bir elementin kartı gelseydi bu kart hangi kartların bulunduğu gruba konmalıydı? Bu elementin suyla davranışı hakkında ne tahmin edersiniz?","19, 4. periyodun ilk elementidir; P ve T ile aynı gruba (1A) konmalıdır. Bu element de suyla tepkime verip gaz çıkarır; tepkimesi büyük olasılıkla T'ninkinden de hızlıdır.",2,
+ ("Atom numarası 19 olan bir elementin kartı gelseydi bu kartın hangi kartlarla aynı gruba konacağını yazınız ve elementin suyla davranışını tahmin ediniz.","19, 4. periyodun ilk elementidir; P ve T ile aynı gruba (1A) konmalıdır. Bu element de suyla tepkime verip gaz çıkarır; tepkimesi büyük olasılıkla T'ninkinden de hızlıdır.",2,
   "Doğru grubu seçip davranışı tahmin etmeyen cevap 1 puan; tahminde yalnızca \"tepkime verir\" yazmak da tam puan alır.")],"P53")
 # O4
 CIZ["P54"]=zaman([("1829","Döbereiner: benzer elementlerden üçlüler"),("1865","Newlands: her sekizinci element benzer"),("1869","Mendeleyev: atom kütlesine göre tablo, boşluklar"),("1894-1898","Soy gazlar bulunur, yeni grup eklenir"),("1913","Moseley: atom numarasına göre sıralama")],gen=(6,2.4),n=12,fs=9)
@@ -787,7 +786,7 @@ o("hipotez_sinama","orta",
 "Mendeleyev, alüminyumun altındaki boş yere gelecek elementi \"ekaalüminyum\" diye adlandırmış ve özelliklerini tahmin etmişti. 1875'te galyum keşfedildi. Çizelgede tahminler ile galyumun ölçülen özellikleri verilmiştir.",
 [("Çizelgedeki verilere göre Mendeleyev'in tahminleri ne ölçüde doğrulanmıştır? İki veriyle açıklayınız.","Tahminler büyük ölçüde doğrulanmıştır: tahmin edilen atom kütlesi (68) ölçülene (69,7) çok yakındır; tahmin edilen yoğunluk (5,9) ölçülenle aynıdır; galyumun erime noktası da tahmin edildiği gibi düşüktür.",2,
   "Tahminlerin doğrulandığını yazıp tek veriyle destekleyen cevap 1 puan."),
- ("Mendeleyev bu tahminleri hangi bilgilere dayanarak yapmış olabilir?","Boş yerin çevresindeki, özellikle aynı gruptaki (alüminyum gibi) elementlerin bilinen özelliklerine dayanarak; benzer özelliklerin grupta düzenli değiştiği varsayımıyla.",2,
+ ("Mendeleyev'in bu tahminleri yaparken dayandığı bilgileri yazınız.","Boş yerin çevresindeki, özellikle aynı gruptaki (alüminyum gibi) elementlerin bilinen özelliklerine dayanarak; benzer özelliklerin grupta düzenli değiştiği varsayımıyla.",2,
   "Yalnızca \"komşu elementlere bakarak\" yazan cevap 1 puan; aynı gruptaki elementlerin benzerliğini belirten cevap 2 puan."),
  ("Tahminlerin doğru çıkması, Mendeleyev'in tablosuna olan güveni nasıl etkilemiştir? Bilimsel bilginin özellikleriyle ilişkilendiriniz.","Tahminlerin deneylerle doğrulanması tablonun güvenilirliğini artırmış ve kabul görmesini sağlamıştır. Bilimsel bilgi kanıtlarla desteklendikçe güçlenir; tahmin yapabilen bir model daha çok kabul görür.",2,
   "Güvenin arttığını yazıp kanıtla desteklenme fikrini kurmayan cevap 1 puan.")],"P55")
@@ -809,7 +808,7 @@ o("hata_bulma","zor",
   "Doğru ifadeyi yazan 1 puan; kartlardan doğru bir çifti (Te-I ya da Ar-K) seçen 1 puan; numara ve kütle karşılaştırmasını açıkça yapan 1 puan alır."),
  ("Elementler atom kütlesine göre dizilseydi argon ile potasyum hangi gruplara düşerdi? Bunun neden sorun olacağını açıklayınız.","Potasyum argondan önce gelir; potasyum soy gazların (8A) sütununa, argon 1A sütununa düşerdi. Potasyum soy gazlara değil lityum ve sodyuma benzediği için benzer elementler aynı grupta toplanamazdı.",2,
   "Yer değişimini yazıp benzerlik sorununu açıklamayan cevap 1 puan."),
- ("Mendeleyev atom numarasını bilmediği hâlde tellür ile iyotun sırasını nasıl doğru kurmuş olabilir?","Atom kütlesi sırasına uymayıp elementlerin özelliklerine bakmıştır; iyotu, benzer olduğu flor, klor ve bromun grubuna yerleştirmek için tellürden sonraya koymuştur.",2,
+ ("Mendeleyev'in, atom numarasını bilmediği hâlde tellür ile iyotun sırasını nasıl doğru kurduğunu açıklayınız.","Atom kütlesi sırasına uymayıp elementlerin özelliklerine bakmıştır; iyotu, benzer olduğu flor, klor ve bromun grubuna yerleştirmek için tellürden sonraya koymuştur.",2,
   "\"Özelliklerine bakarak\" yazıp benzer olduğu grubu belirtmeyen cevap 1 puan.")],"P57")
 # O8
 CIZ["P58"]=kartlar([("1","Periyodik tablodaki yatay sıralara grup, dikey sütunlara periyot denir."),
@@ -838,11 +837,11 @@ o("varsayim","zor",
 CIZ["P60"]=iskelet(kisa=True,num="A",dolu={(1,1):"1",(2,1):"3",(2,3):"5",(2,8):"10",(3,1):"11",(3,5):"15",(4,2):"20"},soru={(2,6):"?1",(3,8):"?2",(4,1):"?3"},gen=(4.4,2.9))
 o("karsilastirma","kolay",
 "Periyodik tablonun A gruplarını ve ilk dört periyodunu gösteren bir iskelette bazı hücrelere elementlerin atom numaraları yazılmış, üç hücre ise ?1, ?2 ve ?3 ile işaretlenmiştir.",
-[("?1, ?2 ve ?3 ile gösterilen hücrelere yazılması gereken atom numaralarını bulunuz.","?1 = 8 (2. periyot 6A), ?2 = 18 (3. periyot 8A), ?3 = 19 (4. periyot 1A).",3,
+[("İşaretli üç hücreye yazılması gereken atom numaralarını sırasıyla bulunuz.","?1 = 8 (2. periyot 6A), ?2 = 18 (3. periyot 8A), ?3 = 19 (4. periyot 1A).",3,
   "Her doğru atom numarası 1 puan."),
- ("?1'e gelen element ile hangi atom numarasına sahip element aynı gruptadır? İskeletten yararlanarak bulunuz ve gerekçesini yazınız.","16; ?1 (8) 2. periyodun 6A grubundadır. 3. periyodun 6A grubundaki element 11, 12, 13, 14, 15, 16 sırasıyla 16'dır; ikisi aynı sütunda alt alta yer alır.",2,
+ ("3. periyotta ?1 ile aynı grupta bulunan elementin atom numarasını gerekçesiyle yazınız.","16; ?1 (8) 2. periyodun 6A grubundadır. 3. periyodun 6A grubundaki element 11, 12, 13, 14, 15, 16 sırasıyla 16'dır; ikisi aynı sütunda alt alta yer alır.",2,
   "16'yı bulup gerekçe yazmayan cevap 1 puan."),
- ("İskelette 1 numaralı elementin bulunduğu periyotta neden yalnızca iki hücre vardır? Bu periyodun ikinci elementinin atom numarasını yazınız.","1. periyotta yalnızca iki element (atom numarası 1 ve 2) bulunur; bu yüzden iki hücre vardır. İkinci elementin atom numarası 2'dir ve 8A grubundadır.",2,
+ ("1 numaralı elementin bulunduğu periyotta iki hücre olmasının nedenini açıklayınız ve bu periyodun ikinci elementinin atom numarasını yazınız.","1. periyotta yalnızca iki element (atom numarası 1 ve 2) bulunur; bu yüzden iki hücre vardır. İkinci elementin atom numarası 2'dir ve 8A grubundadır.",2,
   "Atom numarasını doğru yazıp periyodun iki element içerdiğini açıklamayan cevap 1 puan.")],"P60")
 # O11
 GEM["P61"]=("""A tall apartment building seen straight from the front, simple flat illustration. The top floor has only two flats, one at the far left and one at the far right, with empty space (a rooftop terrace) between them. The next two floors each have two flats on the left and six flats on the right, with a wide inner courtyard gap in the middle. The lower floors are complete with a continuous row of many flats from left to right. Each vertical column of flats has balconies painted in the same colour from top to bottom (each column a different colour). No text, no numbers, no signs.""",[])
@@ -850,7 +849,7 @@ o("model_benzetme","orta",
 "Mimarlık öğrencisi Pınar, periyodik tablodan esinlenerek çizimdeki apartmanı tasarlıyor. Apartmanda aynı dikey sıradaki dairelerin balkonları aynı renge boyanmıştır.",
 [("Apartmandaki katlar ve aynı renkli dikey daire sıraları periyodik tablodaki hangi kavramlara karşılık gelir? Açıklayınız.","Katlar periyotlara (yatay sıralar), aynı renkli dikey daire sıraları gruplara (dikey sütunlar) karşılık gelir. Aynı renk, aynı gruptaki elementlerin benzer özelliklerini temsil eder.",2,
   "İki eşleştirmeden yalnız birini doğru yapan cevap 1 puan."),
- ("Apartmanın en üst katında iki daire bulunması ve alttaki iki katın ortasında boşluk olması, periyodik tablonun hangi özelliklerini yansıtır?","En üst kat 1. periyodu yansıtır; bu periyotta yalnızca iki element vardır. Alttaki iki kattaki boşluk, 2. ve 3. periyotlarda 8'er element bulunduğu, B gruplarının bu periyotlarda yer almadığı için oluşur.",3,
+ ("Apartmanın en üst katında iki daire bulunması ve alttaki iki katın ortasında boşluk olması, periyodik tablonun hangi özelliklerini yansıttığını açıklayınız.","En üst kat 1. periyodu yansıtır; bu periyotta yalnızca iki element vardır. Alttaki iki kattaki boşluk, 2. ve 3. periyotlarda 8'er element bulunduğu, B gruplarının bu periyotlarda yer almadığı için oluşur.",3,
   "En üst katı doğru açıklayan 1,5 puan; ortadaki boşluğu doğru açıklayan 1,5 puan alır."),
  ("Bu benzetmenin periyodik tabloyu açıklamakta yetersiz kaldığı bir noktayı yazınız.","Örnek: Apartmanda daireler ve kişiler değişebilir, bir daireye istenen kişi taşınabilir; periyodik tabloda bir elementin yeri atom numarasıyla kesin olarak belirlenir. Ya da apartmandaki aynı renkli balkonlar gerçek bir benzerliği göstermez; gruptaki elementler gerçekten benzer kimyasal özellik gösterir.",2,
   "Yetersizliği yazıp periyodik tablodaki doğru durumu belirtmeyen cevap 1 puan.")],"P61")
@@ -868,27 +867,27 @@ o("karsilastirma","orta",
 # O13
 o("varsayim","zor",
 "Bir bilim dergisinde, araştırmacıların gelecekte atom numarası 119 ve 120 olan elementleri elde etmeye çalıştığı yazıyor. Dergiyi okuyan Sude, bu elementlerin periyodik tabloya nasıl yerleştirileceğini merak ediyor.",
-[("119 ve 120 numaralı elementler elde edilseydi tabloda hangi periyoda ve hangi gruplara yerleşirdi? Gerekçesiyle yazınız.","7. periyot 118 ile tamamlandığı için 119 yeni bir 8. periyodun ilk elementi olarak 1A (1. sütun), 120 ise 2A (2. sütun) grubuna yerleşirdi. Her periyot 1. grupla başlar.",3,
+[("119 ve 120 numaralı elementler elde edilseydi tabloda yerleşecekleri periyodu ve grupları gerekçesiyle yazınız.","7. periyot 118 ile tamamlandığı için 119 yeni bir 8. periyodun ilk elementi olarak 1A (1. sütun), 120 ise 2A (2. sütun) grubuna yerleşirdi. Her periyot 1. grupla başlar.",3,
   "Yeni periyot açılacağını yazan 1 puan; her elementin grubunu doğru yazan 1'er puan alır."),
- ("119 numaralı elementin kimyasal davranışı hakkında hangi elementlere bakarak tahmin yapılabilir? Neden?","1A grubundaki lityum, sodyum, potasyum gibi elementlere bakılarak tahmin yapılabilir; çünkü aynı gruptaki elementlerin kimyasal özellikleri benzerdir.",2,
+ ("119 numaralı elementin kimyasal davranışını tahmin etmek için bakılması gereken elementleri nedeniyle yazınız.","1A grubundaki lityum, sodyum, potasyum gibi elementlere bakılarak tahmin yapılabilir; çünkü aynı gruptaki elementlerin kimyasal özellikleri benzerdir.",2,
   "Grubu doğru belirtip gerekçe yazmayan cevap 1 puan."),
- ("Bu durum, Mendeleyev'in yaptığı tahminlere nasıl benzer?","Mendeleyev de tablosundaki boş yerlere gelecek elementlerin özelliklerini, aynı gruptaki komşu elementlere bakarak tahmin etmişti. Periyodik tablo, henüz bulunmamış elementler hakkında tahmin yapmaya imkân verir.",2,
+ ("Bu tahminin, Mendeleyev'in yaptığı tahminlere benzeyen yönünü açıklayınız.","Mendeleyev de tablosundaki boş yerlere gelecek elementlerin özelliklerini, aynı gruptaki komşu elementlere bakarak tahmin etmişti. Periyodik tablo, henüz bulunmamış elementler hakkında tahmin yapmaya imkân verir.",2,
   "Benzerliği yazıp grup komşularına dayalı tahmin fikrini kurmayan cevap 1 puan.")])
 # O14 — deney tasarlatan
 o("deney_tasarimi","orta",
 "Fen öğretmeni Gamze Hanım, sınıfın periyodik tablonun nasıl oluşturulduğunu kendi deneyimleriyle anlaması için bir etkinlik tasarlamalarını istiyor. Sınıfın elinde ilk 20 elementin kartları var; her kartta yalnızca atom numarası, oda koşullarındaki hâli ve tepkime verme durumu yazılıdır, adlar ve semboller yazılı değildir.",
 [("Kartlarla periyodik tabloya benzer bir düzen kurmak için izlenecek adımları sırasıyla yazınız.","1) Kartları atom numarasına göre küçükten büyüğe sıralamak. 2) Kartları sırayla soldan sağa dizmek; benzer özellikte bir element geldiğinde yeni satıra geçip onu benzer olduğu kartın altına koymak. 3) Satırları (periyotları) ve sütunları (grupları) adlandırmak.",3,
   "Atom numarasına göre sıralamayı yazan 1 puan; benzer özellikte yeni satıra geçmeyi yazan 1 puan; satır ve sütunları periyot-grup olarak adlandıran 1 puan alır."),
- ("Etkinliğin sonunda öğrencilerin \"aynı sütundaki elementler benzerdir\" sonucuna ulaşıp ulaşmadığını anlamak için hangi soruları sorarsınız? İki soru yazınız.","Örnek: \"Aynı sütundaki kartlarda hangi özellikler ortak?\", \"Aynı satırdaki kartların özellikleri benzer mi?\", \"Atom numarası 19 olan yeni bir kart hangi sütuna gider, neden?\"",2,
+ ("Öğrencilerin \"aynı sütundaki elementler benzerdir\" sonucuna ulaşıp ulaşmadığını anlamak için sorulabilecek iki soru yazınız.","Örnek: \"Aynı sütundaki kartlarda hangi özellikler ortak?\", \"Aynı satırdaki kartların özellikleri benzer mi?\", \"Atom numarası 19 olan yeni bir kart hangi sütuna gider, neden?\"",2,
   "Her uygun soru 1 puan; sonucu doğrudan söyleyen ya da evet-hayır ile yanıtlanıp gerekçe istemeyen soru 0,5 puandır."),
- ("Kartlarda adlar ve semboller yazılı olmamasının etkinliğe katkısı nedir?","Öğrenciler ezberledikleri bilgilere dayanmak yerine yalnızca verilere (atom numarası ve özellikler) bakarak düzen kurar; bu, bilim insanlarının tabloyu verilerden oluşturma sürecine benzer.",2,
+ ("Kartlarda adların ve sembollerin yazılı olmamasının etkinliğe katkısını açıklayınız.","Öğrenciler ezberledikleri bilgilere dayanmak yerine yalnızca verilere (atom numarası ve özellikler) bakarak düzen kurar; bu, bilim insanlarının tabloyu verilerden oluşturma sürecine benzer.",2,
   "Ezberden uzaklaşmayı yazıp bilim insanlarının süreciyle ilişki kurmayan cevap 1 puan.")])
 # O15 — çözüm tasarlatan
 o("deney_tasarimi","zor",
 "Okul laboratuvarında kapalı tüplerde saklanan 20 element örneği bir dolapta karışık biçimde duruyor. Laboratuvar sorumlusu öğretmen İbrahim Bey, öğrencilerden örneklerin hem kolay bulunacağı hem de periyodik tablonun mantığını öğreteceği bir dolap düzeni tasarlamalarını istiyor. Dolabın raflarına istenen sayıda bölme yapılabiliyor.",
-[("Dolabın raflarını ve bölmelerini periyodik tabloya göre nasıl düzenlersiniz? Raf sayısını ve her raftaki bölme sayısını gerekçesiyle yazınız.","Atom numarası 1-20 olan elementler için 4 raf: en üst rafta 2 bölme (1 ve 2), ikinci ve üçüncü raflarda 8'er bölme (3-10, 11-18), dördüncü rafta 2 bölme (19, 20). Bölmeler, aynı gruptaki elementler alt alta gelecek biçimde hizalanır; raflar periyotlara, dikey hizalar gruplara karşılık gelir.",3,
+[("Periyodik tabloya uygun dolap düzenindeki raf sayısını ve her raftaki bölme sayısını gerekçesiyle yazınız.","Atom numarası 1-20 olan elementler için 4 raf: en üst rafta 2 bölme (1 ve 2), ikinci ve üçüncü raflarda 8'er bölme (3-10, 11-18), dördüncü rafta 2 bölme (19, 20). Bölmeler, aynı gruptaki elementler alt alta gelecek biçimde hizalanır; raflar periyotlara, dikey hizalar gruplara karşılık gelir.",3,
   "Raf-periyot eşleştirmesini yapan 1 puan; raflardaki element sayılarını doğru veren 1 puan; aynı gruptakilerin alt alta hizalanacağını belirten 1 puan alır."),
- ("Tasarımınızda bir örneğin yerinin kolay bulunması için hangi iki bilgiyi etiketlere yazarsınız? Neden?","Periyot (raf) numarası ve grup (sütun) numarası; bu iki bilgi bir elementin tablodaki yerini tek başına belirler. Ayrıca atom numarası yazılabilir.",2,
+ ("Bir örneğin yerinin kolay bulunması için etiketlere yazılması gereken iki bilgiyi nedeniyle belirtiniz.","Periyot (raf) numarası ve grup (sütun) numarası; bu iki bilgi bir elementin tablodaki yerini tek başına belirler. Ayrıca atom numarası yazılabilir.",2,
   "İki bilgiyi yazıp gerekçe göstermeyen cevap 1 puan."),
- ("İleride okula 21 numaralı bir element örneği gelirse tasarımınızda nasıl bir değişiklik yapmanız gerekir?","21 numaralı element 4. periyotta, 2. sütundan sonraki ilk B grubundadır (3B). Dördüncü rafta 2A bölmesinin yanına, A gruplarının arasına B grupları için yeni bölmeler eklemek gerekir.",2,
+ ("İleride okula 21 numaralı bir element örneği gelirse dolap düzeninde yapılması gereken değişikliği yazınız.","21 numaralı element 4. periyotta, 2. sütundan sonraki ilk B grubundadır (3B). Dördüncü rafta 2A bölmesinin yanına, A gruplarının arasına B grupları için yeni bölmeler eklemek gerekir.",2,
   "4. rafa ekleneceğini yazıp B grubu için yeni bölme gerektiğini belirtmeyen cevap 1 puan.")])

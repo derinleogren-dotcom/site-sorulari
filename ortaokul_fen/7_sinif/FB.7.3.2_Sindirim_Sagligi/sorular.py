@@ -118,7 +118,7 @@ def izgara(hucre,gen=(6.2,4.0),sut=3):
 def takip(gunler,satir,gen=(6.4,2.4)):
     """Alışkanlık takip çizelgesi: satir [(ad,[1/0...])]"""
     def f(ax):
-        n=len(gunler); m=len(satir); ax.set_xlim(-4.2,n); ax.set_ylim(-.2,m+1); ax.axis("off")
+        n=len(gunler); m=len(satir); ax.set_xlim(-4.2,n+.05); ax.set_ylim(-.2,m+1); ax.axis("off")
         for j,g in enumerate(gunler): ax.text(j+.5,m+.45,g,ha="center",va="center",fontsize=9,weight="bold")
         for i,(ad,v) in enumerate(satir):
             y=m-1-i; ax.text(-.15,y+.5,ad,ha="right",va="center",fontsize=9)
@@ -178,6 +178,31 @@ def iki_tabak(t1,t2,b1,b2):
 
 _ISARET="Markers are small solid dark-grey geometric symbols (star, triangle, circle, square), each placed beside the object with a thin dark-grey leader line whose end touches it; use each symbol only once."
 
+_cubuk0=cubuk
+def cubuk(*a,adim=None,**k):
+    """adim verilirse düşey eksen tam sayı aralıklarla çizilir"""
+    f0,gen=_cubuk0(*a,**k)
+    if adim is None: return (f0,gen)
+    def f(ax):
+        f0(ax); lo,hi=ax.get_ylim(); ax.set_yticks(range(int(lo),int(hi)+1,adim))
+    return (f,gen)
+def lif_grafigi():
+    """Ekseni 49'dan başlayan yanıltıcı paylaşım grafiği (P63)."""
+    def f(ax):
+        ax.bar(["Ürünü\nkullanmayanlar","Ürünü\nkullananlar"],[50,52],color=["#b0bec5","#43a047"],ec="k",width=.55)
+        ax.set_ylim(49,52.6); ax.set_yticks([49,50,51,52]); ax.set_ylabel("Bağırsakları düzenli\nçalışanlar (%)")
+        ax.set_title("LİFMAX FARKI ORTADA!",fontsize=11,weight="bold",color="#1b5e20"); ax.spines[["top","right"]].set_visible(False)
+    return (f,(4.6,3.2))
+def etiket(satir,gen=(4.6,1.9)):
+    """Ambalaj etiketi: [(ad, bilgi)]"""
+    def f(ax):
+        n=len(satir); ax.set_xlim(0,10); ax.set_ylim(0,n+.4); ax.axis("off")
+        ax.add_patch(mp.FancyBboxPatch((.15,.12),9.7,n+.16,boxstyle="round,pad=0,rounding_size=.3",fc="#fffde7",ec="#455a64",lw=1.8))
+        for i,(a,b) in enumerate(satir):
+            y=n-i-.3; ax.text(.5,y,a,va="center",fontsize=9.5,weight="bold"); ax.text(4.5,y,b,va="center",fontsize=9.5)
+            if i<n-1: ax.plot([.4,9.6],[y-.5,y-.5],c="#b0bec5",lw=.8)
+    return (f,gen)
+
 # ---------------------------------------------------------------- kodla çizilen veri görselleri
 CIZ={
  "P01":ekran("sindirim sistemi sağlığı",[
@@ -193,17 +218,10 @@ CIZ={
      ["2","Yemekten hemen sonra koşmak\nsindirimi hızlandırır.","Sosyal medya videosu","Video 2 milyon kez izlenmiş."],
      ["3","Yemekten önce el yıkamak mikrop\nbulaşmasını azaltır.","Sağlık Bakanlığı sitesi","Okul hemşiresine soruldu."],
      ["4","Yeterli su içmek sindirimi\nkolaylaştırır.","Diyetisyenle görüşme","Basılı beslenme rehberiyle\nkarşılaştırıldı."]],gen=(6.0,2.9)),
- "P07":tablo(["Düzenek","Şekerin biçimi","Su miktarı","Su sıcaklığı","Karıştırma"],
-    [["1","Bütün küp","200 mL","20 °C","Yok"],["2","Toz şeker","200 mL","40 °C","Yok"],["3","Toz şeker","200 mL","20 °C","Yok"],["4","Bütün küp","100 mL","20 °C","Var"]],gen=(5.8,2.1)),
- "P10":takip(["Pzt","Sal","Çar","Per","Cum","Cmt","Paz"],
-    [("Kahvaltı yaptım",[1,1,0,1,1,0,1]),("En az 6 bardak su içtim",[0,0,1,0,0,1,0]),("Yemekte ekran kullanmadım",[1,1,1,1,1,1,0]),("30 dakika hareket ettim",[1,0,1,1,0,1,1])]),
  "P11":cizgi([1,2,3,4,5,6],[[1,2,3,4,5,5],[2,3,4,5,6,6]],["Günlük lifli besin (porsiyon)","Bağırsakların düzenli çalıştığı gün (haftada)"],"Hafta","Sayı",stil=("-o","-s")),
 
  "P12":tablo(["100 g'daki miktar","K gevreği","L gevreği","M gevreği"],
     [["Lif (g)","2","9","10"],["Eklenmiş şeker (g)","30","8","25"],["Tuz (g)","1,2","0,4","0,5"],["Tam tahıllı mı?","Hayır","Evet","Evet"]],gen=(5.4,2.0)),
- "P14":izgara(["Yemeği ekran karşısında hızlıca yemek","Lokmaları iyice çiğnemek","Gün içinde yeterli su içmek",
-               "Yemekten hemen sonra uzanmak","Sebze ve meyveleri yemeden önce yıkamak","Sabah kahvaltısını atlamak",
-               "Her gün kızartma yemek","Düzenli spor yapmak","Dişleri günde iki kez fırçalamak"]),
  "P15":zaman_serit([(7.5,"Kahvaltı yok","#c62828"),(10,"Paketli cips","#ef6c00"),(13,"Öğle yemeği\n(10 dakikada)","#6a1b9a"),
                     (17,"Gazlı içecek","#ef6c00"),(22.5,"Akşam yemeği","#1565c0"),(23.0,"Yatma","#455a64")],gen=(6.4,2.2)),
  "P17":karar_akis("Bilgiyi veren kaynak resmî bir kurum, üniversite ya da alan uzmanı mı?","Bilgi başka bir güvenilir kaynakta da aynı biçimde yer alıyor mu?",
@@ -220,9 +238,7 @@ CIZ={
  "P27":tablo(["Site","Yazarı belli","Kaynakça var","Satış amacı yok","Son 3 yılda güncellenmiş"],
     [["K","✓","✓","✗","✓"],["L","✓","✓","✓","✓"],["M","✗","✗","✗","✓"],["N","✓","✗","✓","✗"]],gen=(6.0,2.0)),
  "P28":sindirim_sema({"agiz":"K","mide":"L","ince":"M","kalin":"N"}),
- "P29":kartlar([("K","Lifli besinler sindirim sistemine nasıl yardımcı olur?"),("L","Günde ne kadar su içmemizi önerirsiniz?"),
-                ("M","Sizce en lezzetli tatlı hangisidir?"),("N","Yemekten ne kadar sonra spor yapmak uygundur?")]),
- "P31":cubuk(["Sosyal\nmedya","Ders\nkitabı","Resmî\nsağlık\nsiteleri","Uzman\ngörüşmesi","Aile\nbüyükleri"],[14,6,4,2,4],"Öğrenci sayısı",renk="#7986cb",ylim=(0,16)),
+ "P31":cubuk(["Sosyal\nmedya","Ders\nkitabı","Resmî\nsağlık\nsiteleri","Uzman\ngörüşmesi","Aile\nbüyükleri"],[14,6,4,2,4],"Öğrenci sayısı",renk="#7986cb",ylim=(0,16),adim=2),
  "P32":tablo(["Öğün","Selim","Eda"],
     [["Kahvaltı","Atladı","Yumurta, tam buğday ekmeği, domates"],["Ara öğün","Cips, gazlı içecek","Elma, su"],
      ["Öğle","Hamburger, patates kızartması","Mercimek yemeği, salata, ayran"],["Akşam","Makarna (saat 23.00)","Sebze yemeği, yoğurt (saat 19.00)"]],gen=(6.2,2.1)),
@@ -275,16 +291,14 @@ t(tip="veri yorumlama",kalip="grafikli",z="orta",g="P02",
        "Gruplar eşit büyüklüktedir; en yüksek oran (%60) 10 dakikadan kısa sürede yiyen gruptadır."],
   coz="Grafikte yeme süresi uzadıkça şişkinlik hissedenlerin oranı %60'tan %45'e, %25'e ve %15'e düşmektedir. Her grupta 20 öğrenci olduğundan oranlar doğrudan karşılaştırılabilir. 'Tek nedeni hızlı yemektir' seçeneği en güçlü çeldiricidir; anket iki durumun birlikte değiştiğini gösterir ama başka etkenleri incelemediği için tek neden hakkında karar verdirmez.")
 
-t(tip="neden-sonuç",kalip="bağlam",z="kolay",
-  k="Diş hekimi Selin Hanım, okulda yaptığı söyleşide öğrencilere lokmaları acele etmeden ve iyice çiğneyerek yutmalarını öneriyor.\n\n**Selin Hanım'ın önerisinin sindirim sistemine sağladığı yarar hangisidir?**",
-  s=["Besinler küçük parçalara ayrılır; mide ve bağırsakta sindirim kolaylaşır.",
-     "Besinlerin kimyasal sindirimi ağızda tamamlanır; midede sindirim gerekmez.",
-     "Besinler ağızda emilerek mideye uğramadan kana geçer.",
-     "Mide, besinleri parçalamak için daha çok çalışmak zorunda kalır."],
-  cel=[None,"Ağızda sindirim yalnız başlar; besinlerin kimyasal sindirimi mide ve ince bağırsakta sürer.",
-       "Sindirilmiş besinlerin kana geçişi (emilim) ince bağırsakta olur, ağızda olmaz.",
-       "Bu, iyi çiğnemenin değil, iyi çiğnememenin sonucudur; iyi çiğnenen besin mideyi daha az yorar."],
-  coz="Dişlerle çiğneme fiziksel sindirimdir: besinler küçük parçalara ayrılır ve tükürükle karışır. Küçük parçalar mide ve ince bağırsakta sindirim sıvılarıyla daha kolay karışır, bu da sindirimi kolaylaştırır. 'Kimyasal sindirim ağızda tamamlanır' çeldiricisi, sindirimin ağızda başlayıp ince bağırsakta tamamlandığını gözden kaçırır.")
+t(tip='karşılaştırma',
+  kalip='bağlam',
+  z='orta',
+  k='Bir huzurevinin aşçısı, dişleri eksik olduğu için sert besinleri çiğneyemeyen sakinlere öğle yemeği hazırlayacak. Diyetisyen, menünün hem az çiğneme gerektirmesini hem de lif içermesini istiyor.\n\n**Aşçı, diyetisyenin iki isteğini de karşılamak için hangi menüyü hazırlamalıdır?**',
+  s=['Mercimek çorbası ve rendelenmiş elma', 'Beyaz ekmek içi ve pirinç lapası', 'Çiğ havuç dilimleri ve bütün badem', 'Muhallebi ve süzülmüş meyve suyu'],
+  cel=[None, 'Yalnız yumuşaklığa bakar; beyaz ekmek ve pirinç lapası lif bakımından fakirdir.', 'Yalnız life bakar; çiğ havuç ve badem sert olduğu için iyi çiğneme gerektirir.', 'Meyveden yapılan her içeceği lifli sanır; süzülen meyve suyunda lifin çoğu kalmaz.'],
+  coz='Mercimek ve elma lif içerir; çorba yapılınca ve rendelenince az çiğneme gerektirir. Beyaz ekmek içi, lapa, muhallebi ve süzülmüş meyve suyu yumuşak ama lifçe fakirdir. Çiğ havuç ile badem lifli ama serttir.',
+  kurgu='KG1')
 
 t(tip="sıralama-süreç",kalip="görselli",z="kolay",g="P03",
   k="Yedinci sınıf öğrencisi Baran, sindirim sağlığı afişi hazırlarken yapacağı işleri kartlara yazdı, ancak kartlar masada karıştı.\n\n**Baran'ın kartlarının doğru iş sırası hangisidir?**",
@@ -305,13 +319,14 @@ t(tip="hata bulma",kalip="görselli",z="zor",g="P04",
        "Uzman görüşünü basılı bir rehberle karşılaştırmak iki bağımsız kaynakla doğrulama demektir."],
   coz="2. satırdaki bilgi yanlıştır: yemekten hemen sonra koşmak sindirimi hızlandırmaz, kanın kaslara yönelmesiyle sindirimi zorlaştırabilir. Ayrıca 'video 2 milyon kez izlenmiş' bir doğrulama değildir; bir bilginin çok izlenmesi doğru olduğunu göstermez. Diğer satırlarda bilgi doğru ve bir uzman ya da ikinci güvenilir kaynakla doğrulanmıştır; 3. satırı seçen öğrenci, doğrulamayı gereksiz bir işlem sanmaktadır.")
 
-t(tip="görüş değerlendirme",kalip="bağlam",z="orta",
-  k="Biyoloji kulübünde öğrenciler, 'Lifli besinler bağırsakların düzenli çalışmasına yardımcı olur.' bilgisini nasıl doğrulayacaklarını tartışıyor:\nAda: Bu bilgiyi paylaşan videonun beğeni sayısına bakarız.\nEge: Ders kitabı ve resmî bir beslenme rehberiyle karşılaştırır, okul hemşiresine de sorarız.\nNil: Lifli besin yiyen bir arkadaşımıza bağırsaklarının nasıl çalıştığını sorarız.\nTuna: Lifli bir ürünün reklamında bu bilgi yazıyorsa doğrudur.\n\n**Hangi öğrencinin önerdiği doğrulama yolu bilimsel açıdan en uygundur?**",
-  s=["Ege","Ada","Nil","Tuna"],
-  cel=[None,"Beğeni sayısı yalnız bir içeriğin ne kadar sevildiğini gösterir; doğruluğu hakkında bilgi vermez.",
-       "Tek bir kişinin deneyimi genellenemez; arkadaş alan uzmanı değildir.",
-       "Reklamın amacı ürün satmaktır; reklamdaki bilgi tarafsız kabul edilemez."],
-  coz="Bir bilgi, birbirinden bağımsız güvenilir kaynaklarla karşılaştırılarak ve alan uzmanına danışılarak doğrulanır. Ege hem iki basılı ya da resmî kaynağı karşılaştırmayı hem de okul hemşiresine danışmayı önermiştir. Nil'in önerisi en güçlü çeldiricidir; gerçek bir kişiye dayansa da tek kişinin deneyimi bilimsel doğrulama yerine geçmez.")
+t(tip='bilgi doğrulama',
+  kalip='bağlam',
+  z='orta',
+  k="Kerem, bir yapay zekâ uygulamasına sindirim sağlığı için ne yapması gerektiğini soruyor. Uygulama, 'Bağırsakların düzenli çalışması için yeterli su içilmelidir.' diye başlayan akıcı bir metin yazıyor ama hiçbir kaynak göstermiyor. Kerem bu cümleyi ödevinde kullanmak istiyor.\n\n**Kerem, cümleyi kullanmadan önce hangisini yapmalıdır?**",
+  s=['Cümledeki bilgiyi bir sağlık kurumunun rehberinde arayıp karşılaştırmalıdır.', 'Aynı soruyu aynı uygulamaya birkaç kez sorup cevapları karşılaştırmalıdır.', 'Metnin yazım kurallarına uygun ve ayrıntılı olduğunu kontrol etmelidir.', 'Aynı cevabı alan arkadaşlarının sayısını öğrenip buna göre karar vermelidir.'],
+  cel=[None, 'Aynı kaynağı yeniden kullanmayı doğrulama sanır; uygulama aynı yanlışı her seferinde yineleyebilir.', 'İyi yazılmış metni doğru bilgi sanır; akıcı bir anlatım bilginin doğru olduğunu göstermez.', 'Aynı bilgiyi gören kişi sayısını kanıt sayar; hepsi aynı uygulamayı kullandığı için bu bağımsız bir kaynak değildir.'],
+  coz='Bilgi, onu veren kaynaktan bağımsız ve güvenilir başka bir kaynakla karşılaştırılarak doğrulanır. Sağlık kurumunun rehberi buna uygundur. Uygulamaya yeniden sormak aynı kaynağa geri dönmektir; anlatımın düzgünlüğü de doğruluk kanıtı değildir.',
+  kurgu='KG8')
 
 t(tip="karar-tercih",kalip="görselli",z="kolay",g="P05",
   k="Okul kantini için menü hazırlayan diyetisyen, bağırsakların düzenli çalışmasını desteklemek amacıyla lif ve su bakımından zengin bir tepsi seçecek.\n\n**Diyetisyenin seçmesi gereken tepsi ve gerekçesi hangi seçenekte doğru verilmiştir?**",
@@ -322,7 +337,7 @@ t(tip="karar-tercih",kalip="görselli",z="kolay",g="P05",
   cel=[None,"Kızartma, gazlı içecek ve çikolata lif bakımından fakirdir; tepsinin enerjisi yüksek olsa da diyetisyenin ölçütü lif ve sudur.",
        "Meyve suyu yapılırken lifin büyük bölümü ayrılır; bütün meyve kadar lif içermez.",
        "Tepsi doğru seçilmiş ama gerekçe yanlıştır; bu besinler de sindirilir, lifler bağırsak hareketlerini destekler."],
-  coz="Lifli besinler (sebze, baklagil, tam tahıl, bütün meyve) ve yeterli su, kalın bağırsakta atıkların kolay ilerlemesine yardım eder. Görseldeki 2. tepside mercimek çorbası, tohumlu tam tahıllı ekmek, salata, elma ve su vardır. Son seçenek tepsiyi doğru seçtiği hâlde 'hiç sindirilmez' gerekçesiyle yanılgıya dayanır.")
+  coz="Lifli besinler (sebze, baklagil, tam tahıl, bütün meyve) ve yeterli su, kalın bağırsakta atıkların kolay ilerlemesine yardım eder. Görseldeki 2. tepside mercimek çorbası, tohumlu tam tahıllı ekmek, salata, elma ve su vardır. D seçeneği tepsiyi doğru seçtiği hâlde 'hiç sindirilmez' gerekçesiyle yanılgıya dayanır.")
 
 t(tip="model-benzetme",kalip="görselli",z="orta",g="P06",
   k="Fen öğretmeni Gülsüm Hanım, iyi çiğnemenin önemini anlatmak için iki bardakla bir model kurdu. Bardaklardaki su miktarı ve sıcaklığı aynıdır; birkaç dakika sonra bardaklar çizimdeki gibi görünmektedir.\n\n**Bu modelde şekerin havanda ezilmesi neyi temsil eder ve model hangi sonucu destekler?**",
@@ -335,13 +350,14 @@ t(tip="model-benzetme",kalip="görselli",z="orta",g="P06",
        "Şekerin suda çözünmesi emilimi değil, sindirim sıvılarının küçük parçalarla daha kolay karışmasını temsil eder."],
   coz="Modelde iki bardak arasındaki tek fark şekerin parça büyüklüğüdür; havan, besinleri parçalayan dişlerin yerini tutar. Çizimde ezilmiş şekerin neredeyse tamamı çözünmüş, bütün küp ise hemen hiç çözünmemiştir. Bu, iyi çiğnenen besinin sindirim sıvılarıyla daha kolay karışıp daha kolay sindirileceğini destekler; 'kimyasal sindirim' çeldiricisi ezmenin fiziksel bir işlem olduğunu gözden kaçırır.")
 
-t(tip="deney tasarımı",kalip="görselli",z="zor",g="P07",
-  k="Kaan, şeker modelini evde kendisi denemek için dört düzenek planladı ve planını tabloya yazdı.\n\n**Kaan, parçalanmanın (çiğnemenin) çözünmeye etkisini sınamak için hangi iki düzeneği karşılaştırmalıdır?**",
-  s=["1 ve 3","1 ve 2","2 ve 3","3 ve 4"],
-  cel=[None,"1 ile 2 arasında hem şekerin biçimi hem su sıcaklığı farklıdır; sonucun hangisinden kaynaklandığı anlaşılamaz.",
-       "2 ile 3'te şeker biçimi aynıdır; yalnız sıcaklık değiştiği için parçalanmanın etkisi sınanamaz.",
-       "3 ile 4 arasında biçim, su miktarı ve karıştırma birlikte değişmektedir."],
-  coz="Bir değişkenin etkisini sınamak için yalnız o değişken farklı, öbür bütün koşullar aynı olmalıdır. Tabloda 1. ve 3. düzeneklerde su miktarı (200 mL), sıcaklık (20 °C) ve karıştırma (yok) aynıdır; yalnız şekerin biçimi farklıdır. '1 ve 2' en güçlü çeldiricidir; şeker biçimi farklı olsa da sıcaklık da değiştiği için sonuç yorumlanamaz.")
+t(tip='deney tasarımı',
+  kalip='bağlam',
+  z='zor',
+  k="Kaan, yiyeceklerin bozulmasında sıcaklığın etkisini inceleyecek. İlk düzeneği hazır: Kapağı kapalı bir kutuda 100 g pişmiş makarna, 25 °C'deki odada iki gün bekleyecek. Karşılaştırma için ikinci bir düzenek kuracak.\n\n**Kaan'ın ikinci düzeneği nasıl olmalıdır?**",
+  s=["Kapalı kutuda 100 g makarna, 4 °C'de iki gün", "Açık kutuda 100 g makarna, 4 °C'de iki gün", "Kapalı kutuda 50 g makarna, 4 °C'de iki gün", "Açık kutuda 100 g makarna, 25 °C'de iki gün"],
+  cel=[None, 'Sıcaklığı değiştirmeyi yeterli bulur; kapağın da açılması ikinci bir fark oluşturur.', 'Miktarın önemsiz olduğunu düşünür; makarna yarıya indiği için sonuç yalnız sıcaklığa bağlanamaz.', 'Kapağın etkisini sınayan düzeneği seçer; burada sıcaklık değişmemiştir.'],
+  coz="Sıcaklığın etkisini görmek için yalnız sıcaklık değişmeli; makarna miktarı, kapağın durumu ve bekleme süresi aynı kalmalıdır. Kapalı kutudaki 100 g makarnayı 4 °C'de iki gün bekletmek bu koşulu sağlar.",
+  kurgu='KG11')
 
 t(tip="hata bulma",kalip="görselli",z="kolay",g="P08",
   k="Aşçılık kursuna giden Hatice Hanım, mutfakta besin temizliğiyle ilgili dört davranışı işaretlerle gösteren bir çizim hazırladı.\n\n**Çizimde işaretlenen davranışlardan hangisi sindirim sistemi sağlığını tehlikeye atar?**",
@@ -351,16 +367,14 @@ t(tip="hata bulma",kalip="görselli",z="kolay",g="P08",
        "Kare, pişmiş yemeklerin buzdolabında kapalı kaplarda saklandığını gösterir; bu da doğru bir uygulamadır."],
   coz="Üçgenle işaretlenen kesme tahtasında çiğ tavuk parçaları ile çiğ yenecek marul ve domates aynı yüzeyde doğranmaktadır. Çiğ etteki mikroplar pişirilmeden yenecek sebzelere geçebilir ve sindirim sistemi sağlığını bozabilir. Diğer işaretler el yıkama, meyve yıkama ve yemekleri kapalı kapta soğukta saklama gibi doğru davranışları gösterir.")
 
-t(tip="olumsuz kök",kalip="bağlam",z="kolay",
-  k="Okul koridorundaki sağlık panosu için öğrencilerin getirdiği bilgi notları kulüp öğretmeni tarafından inceleniyor.\n\n**Bilimsel olarak <u>yanlış</u> olduğu için panoya asılmaması gereken not hangisidir?**",
-  s=["Yemekten hemen sonra ağır spor yapmak sindirimi hızlandırır.",
-     "Düzenli kahvaltı, öğün düzeninin korunmasına yardımcı olur.",
-     "Meyve ve sebzeler yenmeden önce iyice yıkanmalıdır.",
-     "Dişlerin sağlıklı olması besinlerin iyi çiğnenmesini sağlar."],
-  cel=[None,"Bu not doğrudur; düzenli öğünler sindirim sisteminin düzenli çalışmasına yardım eder.",
-       "Bu not doğrudur; yıkama, yüzeydeki toprak ve mikropları uzaklaştırır.",
-       "Bu not doğrudur; çiğneme dişlerle yapılır, dişleri sağlıksız olan kişi iyi çiğneyemez."],
-  coz="Yemekten hemen sonra ağır egzersiz yapıldığında kanın önemli bir bölümü kaslara yönelir; sindirim hızlanmaz, tersine zorlaşabilir. Bu nedenle uzmanlar yemekten sonra ağır spor için bir süre beklemeyi, gerekirse hafif yürüyüş yapmayı önerir. Diğer üç not sindirim sağlığıyla ilgili doğru bilgilerdir.")
+t(tip='hipotez sınama',
+  kalip='bağlam',
+  z='orta',
+  k="Yaylada yürüyüş yapan izciler bir dereye rastlıyor. Tuna, 'Berrak görünen her su temizdir, içilebilir.' diyor. İzci lideri, bu genellemenin yanlış olduğunu bir gözlemle göstermek istiyor.\n\n**Tuna'nın genellemesini hangi gözlem çürütür?**",
+  s=['Berrak bir su örneğinde mikroskopla mikrop görülmesi', 'Bulanık bir su örneğinde mikroskopla mikrop görülmesi', 'Kaynatılan berrak suda canlı mikrop bulunmaması', 'Kapalı şişedeki berrak suda mikrop bulunmaması'],
+  cel=[None, 'Mikrop görülen her örneği karşı örnek sayar; genelleme berrak sularla ilgilidir, bulanık su onu çürütmez.', 'Kaynatmanın yararıyla genellemeyi karıştırır; bu sonuç berrak suyun içilebilir olduğu görüşüyle çelişmez.', 'Genellemeye uyan örneği seçer; berrak ve temiz su genellemeyi destekler görünür.'],
+  coz='Genellemeyi çürütmek için berrak olduğu hâlde temiz olmayan bir su gerekir. Mikroplar gözle görülmediği için su berrak görünse de sindirim sistemi sağlığını bozabilir. Bulanık su örneği ise genellemenin konusu değildir.',
+  kurgu='KG10')
 
 t(tip="hata bulma",kalip="görselli",z="orta",g="P09",
   k="Rehberlik servisi, öğrencilerin akşam ve sabah alışkanlıklarını anlatan üç karelik bir çizgi resim hazırladı. Karelerde aynı öğrencinin bir gecesi ve ertesi sabahı gösteriliyor.\n\n**Çizgi resimdeki hangi karelerde sindirim sağlığı için değiştirilmesi gereken davranış vardır?**",
@@ -370,13 +384,17 @@ t(tip="hata bulma",kalip="görselli",z="orta",g="P09",
        "K karesinde geç saatte, ekrana bakarak ve büyük porsiyonla yemek yenmektedir; bu da değiştirilmelidir."],
   coz="K karesinde saat 22.30 civarında, telefona bakarak ve büyük bir porsiyonla yemek yenmektedir; L karesinde yemekten hemen sonra yatılmış, M karesinde kahvaltı masada bırakılmıştır. Geç ve dikkatsiz yemek, yemekten hemen sonra uzanmak ve öğün atlamak sindirim sağlığını olumsuz etkiler. 'K ve L' en güçlü çeldiricidir; kahvaltının atlanması da öğün düzenini bozan bir davranıştır.")
 
-t(tip="veri yorumlama",kalip="görselli",z="orta",g="P10",
-  k="Defne, bir hafta boyunca dört alışkanlığını izlemek için çizelge tuttu. Her gün yaptığı davranışı ✓, yapmadığını ✗ ile işaretledi.\n\n**Defne'nin çizelgesine göre öncelikle geliştirmesi gereken alışkanlık hangisidir?**",
-  s=["Yeterli su içmek","Kahvaltı yapmak","Yemekte ekran kullanmamak","Her gün hareket etmek"],
-  cel=[None,"Defne yedi günün beşinde kahvaltı yapmıştır; bu alışkanlık büyük ölçüde yerleşmiştir.",
-       "Yemekte ekran kullanmama hedefine yedi günün altısında uymuştur.",
-       "30 dakika hareket etme hedefini yedi günün beşinde gerçekleştirmiştir."],
-  coz="Çizelgede 'En az 6 bardak su içtim' satırında yalnız çarşamba ve cumartesi ✓ vardır; Defne yedi günün yalnız ikisinde yeterli su içmiştir. Diğer alışkanlıklarda ✓ sayısı 5 ya da 6'dır. Yeterli su, sindirimin ve kalın bağırsaktaki atık hareketinin kolaylaşmasına yardım ettiği için öncelikli hedef budur.")
+CIZ["P55"]=tablo(["Besin","Lif (g)"],[["Süzülmüş elma suyu (1 bardak)","0"],["Elma (1 adet)","4"],["Beyaz ekmek (2 dilim)","1"],["Tam buğday ekmeği (2 dilim)","4"],["Pirinç pilavı (1 tabak)","1"],["Bulgur pilavı (1 tabak)","4"],["Mercimek yemeği (1 tabak)","10"]])
+t(tip='karar-tercih',
+  kalip='görselli',
+  z='zor',
+  k="Defne'nin öğle öğünü şöyledir: bir bardak süzülmüş elma suyu, iki dilim beyaz ekmek, bir tabak pirinç pilavı ve bir tabak mercimek yemeği. Defne, tek bir değişiklikle öğünündeki lif miktarını en az 16 grama çıkarmak istiyor.\n\n**Defne hangi değişikliği yapmalıdır?**",
+  s=['Elma suyunun yerine bir elma yemelidir.', 'Beyaz ekmeğin yerine tam buğday ekmeği yemelidir.', 'Pirinç pilavının yerine bulgur pilavı yemelidir.', 'Elma suyunu iki bardağa çıkarmalıdır.'],
+  cel=[None, 'Tam buğday ekmeğinin lifini ekler ama çıkan beyaz ekmeğin 1 gramını unutur; öğün 15 gramda kalır.', 'Bulgurun lifini ekler ama çıkan pirincin 1 gramını hesaba katmaz; öğün 15 gramda kalır.', 'Elma suyunun da elma kadar lif içerdiğini sanır; süzülmüş elma suyunda lif yoktur, toplam 12 gramda kalır.'],
+  coz="Öğünde 0 + 1 + 1 + 10 = 12 g lif vardır. Elma suyu (0 g) yerine elma (4 g) yenirse toplam 16 g olur. Beyaz ekmek ya da pirinç pilavı değiştirildiğinde ise 1 g çıkıp 4 g girdiği için toplam 15 g'dır.",
+  g='P55',
+  kurgu='KG8',
+  islev='Öğrenci besinlerin lif miktarlarını yalnız görselden alır.')
 
 t(tip="veri yorumlama",kalip="grafikli",z="zor",g="P11",
   k="Bir diyetisyen, danışanının altı haftalık beslenme değişikliğini izledi. Her hafta günlük ortalama lifli besin porsiyonunu ve bağırsakların düzenli çalıştığı gün sayısını kaydedip çizgi grafiğe aktardı.\n\n**Grafiğe dayanarak yapılabilecek en uygun yorum hangisidir?**",
@@ -420,21 +438,28 @@ t(tip="neden-sonuç",kalip="görselli",z="orta",g="P13",
        "Ekran ışığının midedeki sindirime doğrudan bir etkisi yoktur; sorun hareketsizliktir."],
   coz="Çizimde K'de öğrenciler top oynayıp ip atlarken, L'de bankta oturup telefonlarına bakmaktadır. Düzenli fiziksel etkinlik bağırsak hareketlerini destekler; uzun süre hareketsiz kalmak ise sindirimi yavaşlatabilir. 'Ekran ışığı' çeldiricisi teknolojinin olumsuz etkisini yanlış bir nedene bağlar; asıl etki hareketsizlik ve dikkatsiz yemedir.")
 
-t(tip="öncüllü çıkarım",kalip="öncüllü",z="kolay",sira=True,dogru="I ve III",
-  k="Sağlık bilgisi dersinde Hira, sindirim sağlığıyla ilgili şu notları aldı:\nI. Meyve ve sebzeleri yıkamadan yemek mikrop alma olasılığını artırır.\nII. Gazlı ve şekerli içecekler suyun yerine tercih edilmelidir.\nIII. Öğünleri düzenli saatlerde yemek sindirim sistemine yardımcı olur.\n\n**Hira'nın notlarından hangileri doğrudur?**",
-  s=ONC,
-  cel=["III. not da doğrudur; düzenli öğünler sindirim sisteminin düzenli çalışmasını destekler.",
-       "II. not yanlıştır; şekerli ve gazlı içecekler suyun yerini tutmaz.",None,
-       "I. not doğrudur; II. not ise yanlıştır."],
-  coz="Yıkanmamış meyve ve sebzelerin yüzeyinde toprak ve mikroplar bulunabilir; bu nedenle I doğrudur. Öğünlerin düzenli saatlerde yenmesi sindirim sisteminin düzenli çalışmasını destekler; III de doğrudur. Gazlı ve şekerli içecekler suyun yerini tutmaz ve fazla şeker içerir; II'yi doğru sayan öğrenci, her sıvının su ihtiyacını aynı biçimde karşıladığını sanmaktadır.")
+t(tip='öncüllü çıkarım',
+  kalip='öncüllü',
+  z='orta',
+  k='Hira, bir kahvaltılık gevreğin kutusunda şu ifadeleri okuyor:\nI. 100 gramında 9 gram lif vardır.\nII. Kahvaltının en keyifli hâlidir.\nIII. Bir porsiyonu, günlük lif ihtiyacının onda birini karşılar.\n\n**Bu ifadelerden hangileri ölçümle ya da güvenilir bir kaynakla doğrulanabilir?**',
+  s=['Yalnız I', 'I ve II', 'I ve III', 'II ve III'],
+  cel=['Yalnız sayı ve birim içeren ifadeyi doğrulanabilir sanır; III de porsiyondaki lif, günlük ihtiyaçla karşılaştırılarak denetlenir.', 'Kutuda yazan her ifadeyi bilgi sayar; II kişiden kişiye değişen bir görüştür, III ise dışarıda kalmıştır.', None, 'Reklam cümlesini doğrulanabilir sanır; keyif ölçülerek kanıtlanamaz, I ise laboratuvarda ölçülebilir.'],
+  coz="I'deki lif miktarı laboratuvarda ölçülebilir. III'teki oran, porsiyondaki lif ile sağlık kurumlarının önerdiği günlük lif miktarı karşılaştırılarak denetlenebilir. II ise kişisel beğeni bildirir; doğrulanacak bir bilgi içermez.",
+  kurgu='KG9',
+  sira=True,
+  dogru='I ve III')
 
-t(tip="sınıflandırma",kalip="görselli",z="orta",g="P14",
-  k="Yapılandırılmış grid etkinliğinde dokuz kutuya günlük davranışlar yazıldı. Öğrencilerden sindirim sağlığına yararlı olan davranışların bulunduğu kutuları seçmeleri istendi.\n\n**Grid'deki davranışlardan sindirim sağlığına yararlı olanların tamamı hangi seçenekte verilmiştir?**",
-  s=["2, 3, 5, 8 ve 9","2, 3, 5 ve 8","1, 2, 3, 5 ve 9","2, 3, 4, 5, 8 ve 9"],
-  cel=[None,"9. kutudaki diş fırçalama da sindirim sağlığına yararlıdır; sağlıklı dişler iyi çiğnemeyi sağlar.",
-       "1. kutudaki ekran karşısında hızlı yemek, iyi çiğnemeyi ve dikkatli yemeyi engeller.",
-       "4. kutudaki yemekten hemen sonra uzanmak sindirim sağlığına zararlıdır."],
-  coz="Grid'de iyi çiğnemek (2), yeterli su içmek (3), meyve ve sebzeleri yıkamak (5), düzenli spor (8) ve dişleri günde iki kez fırçalamak (9) sindirim sağlığını destekler. Ekran karşısında hızlı yemek (1), yemekten hemen sonra uzanmak (4), kahvaltıyı atlamak (6) ve her gün kızartma yemek (7) zararlıdır. 9. kutuyu dışarıda bırakan öğrenci, ağız ve diş sağlığının sindirimin ilk basamağı olduğunu gözden kaçırmıştır.")
+CIZ["P56"]=cift_cubuk(["5. sınıf","6. sınıf","7. sınıf","8. sınıf"],[5,10,15,20],[23,18,13,8],"Sırada bekleme","Yemek yeme","Süre (dakika)")
+t(tip='veri yorumlama',
+  kalip='grafikli',
+  z='zor',
+  k='Bir okulda bütün sınıflar öğle arasına aynı anda çıkıyor ve sırayla yemek alıyor. Beslenme kulübü, her sınıf düzeyinin sırada bekleme ve masada yemek yeme sürelerini ölçtü. Kulüp, öğrencilerin lokmalarını acele etmeden çiğneyebilmesini istiyor.\n\n**Kulübün yönetime yapacağı en uygun öneri hangisidir?**',
+  s=['Sınıfların yemekhaneye farklı saatlerde alınması', '8. sınıfların yemeklerini ayakta yiyip zaman kazanması', '5. sınıfların masada kalma süresinin kısaltılması', 'Öğle arasının sonuna bir koşu etkinliği eklenmesi'],
+  cel=[None, 'Zaman kazanmayı yavaş yemek sanır; ayakta yemek 8. sınıfların masada geçirdiği süreyi uzatmaz.', 'Bir grubun süresini azaltmanın öbürüne yarayacağını düşünür; asıl sorun olan sıra beklemesi değişmez.', 'Hareketin her durumda yararlı olduğunu sanır; yemekten hemen sonra koşmak önerilmez, yemek süresini de uzatmaz.'],
+  coz='Sınıf düzeyi yükseldikçe sırada bekleme 5 dakikadan 20 dakikaya çıkmış, yemek yeme süresi 23 dakikadan 8 dakikaya inmiştir. Yemek süresini kısaltan şey sıradır; sınıflar farklı saatlerde alınırsa bekleme azalır, yavaş yemek için süre kalır.',
+  g='P56',
+  kurgu='KG17',
+  islev='Öğrenci bekleme ve yemek yeme sürelerini yalnız görselden alır.')
 
 t(tip="karar-tercih",kalip="görselli",z="orta",g="P15",
   k="Arda'nın diyetisyeni, bir okul gününde ne zaman ne yediğini gösteren bir zaman şeridi hazırladı.\n\n**Zaman şeridine göre diyetisyenin Arda'ya önereceği en uygun düzenleme hangisidir?**",
@@ -469,13 +494,16 @@ t(tip="karar-tercih",kalip="görselli",z="zor",g="P17",
        "2. bilgi iki güvenilir kaynakta yer aldığından şemada doğrudan 'kaydet ve kullan' sonucuna gider."],
   coz="Şemadaki ilk soru kaynağın resmî kurum, üniversite ya da alan uzmanı olup olmadığıdır. Takviye satıcısı bunlardan biri olmadığı için 1. bilgi 'Hayır' okuyla 'Bilgiyi kullanma' sonucuna gider. 2. bilgi Sağlık Bakanlığından alındığı ve ders kitabında da aynı biçimde geçtiği için iki sorudan da 'Evet' alarak 'Bilgiyi kaydet ve kullan' sonucuna ulaşır.")
 
-t(tip="görüş değerlendirme",kalip="bağlam",z="kolay",
-  k="Sınıf tartışmasında 'Yemek yerken telefon ya da televizyon izlemek sindirim sağlığını etkiler mi?' sorusu konuşuluyor:\nBatu: Etkilemez; sindirim midede olduğu için gözlerin ne yaptığı önemli değildir.\nLara: Etkileyebilir; ekrana odaklanan kişi lokmaları iyi çiğnemeden ve fark etmeden fazla yiyebilir.\nMete: Etkiler; çünkü ekran ışığı besinlerin midede sindirilmesini durdurur.\nSu: Etkilemez; yeter ki yemekten sonra hemen yatılsın.\n\n**Hangi öğrencinin görüşü bilimsel bilgilerle desteklenebilir?**",
-  s=["Lara","Batu","Mete","Su"],
-  cel=[None,"Sindirim ağızda çiğnemeyle başlar; dikkat dağınıklığı çiğnemeyi ve yenen miktarı etkiler.",
-       "Ekran ışığının midedeki sindirimi durdurduğuna dair bilimsel bir bilgi yoktur.",
-       "Yemekten hemen sonra yatmak sindirim sağlığı için önerilmez."],
-  coz="Ekrana odaklanan kişi lokmalarını iyi çiğnemeden yutabilir ve tokluğunu fark etmeden gereğinden fazla yiyebilir; bu nedenle Lara'nın görüşü bilimsel bilgilerle uyumludur. Batu'nun görüşü en güçlü çeldiricidir; sindirimin ağızda, çiğnemeyle başladığını unutmaktadır. Mete etkiyi yanlış bir nedene bağlamış, Su ise sağlıksız bir davranışı önermiştir.")
+t(tip='görüş değerlendirme',
+  kalip='bağlam',
+  z='orta',
+  k='Bir diyetisyen iftar için üç öneride bulunuyor: acele etmeden yemek, lifli besinlere yer vermek ve suyu sahura kadar bölerek içmek. Dört kuzen iftarını şöyle anlatıyor:\nBatu: Yavaş yedim, sebze yemeği aldım, suyumun tamamını iftarda içtim.\nLara: Çorbadan sonra ara verdim, sebze yemeği aldım, suyumu geceye yaydım.\nMete: Uzun uzun çiğnedim, kızartma ve beyaz ekmek yedim, suyumu bölerek içtim.\nSu: Sebze yemeğimi beş dakikada bitirdim, suyumu sahura kadar bölerek içtim.\n\n**Diyetisyenin üç önerisine de uyan kuzen hangisidir?**',
+  s=['Batu', 'Lara', 'Mete', 'Su'],
+  cel=['Yeterli su içmeyi yeterli bulur; Batu suyunu bölerek değil, tek seferde içmiştir.', None, 'Yavaş yemeyi ve suyu görür; kızartma ile beyaz ekmeğin lif bakımından fakir olduğunu kaçırır.', 'Lifi ve suyu görür; yemeğini beş dakikada bitirmesi acele yediğini gösterir.'],
+  coz='Lara çorbadan sonra ara vererek yavaş yemiş, lifli olan sebze yemeğini seçmiş ve suyunu geceye yaymıştır. Batu suyu tek seferde içmiş, Mete lifli besin yememiş, Su ise yemeğini çok hızlı bitirmiştir.',
+  kurgu='KG8',
+  sira=True,
+  dogru='Lara')
 
 t(tip="veri yorumlama",kalip="grafikli",z="zor",g="P18",
   k="7-A sınıfında 28 öğrenci vardır. Sınıf, 'Sağlıklı Sindirim Haftası' kampanyasından önce ve sonra üç davranışı gösteren öğrencileri saydı.\n\n**Grafiğe göre kampanyanın etkisiyle ilgili hangi yorum doğrudur?**",
@@ -541,15 +569,15 @@ t(tip="gözlem yorumlama",kalip="görselli",z="kolay",g="P22",
   coz="1. aşamada eller simle kaplıdır; 2. aşamada yalnız suyla çalkalandığında simlerin yaklaşık yarısı avuç içinde, parmak aralarında ve tırnak çevresinde kalmıştır. 3. aşamada sabunla ovalanarak yıkanan ellerde neredeyse hiç sim kalmamıştır. Yemekten önce elleri sabunla yıkamak, ağız yoluyla sindirim sistemine mikrop girmesini azaltır.")
 
 t(tip="veri yorumlama",kalip="grafikli",z="orta",g="P23",
-  k="Beslenme uzmanı, ortaokul öğrencilerine gün içinde yaklaşık 6-8 bardak su içmelerini öneriyor. Ece ve Tolga, bir gün boyunca o saate kadar içtikleri toplam su miktarını grafiğe işledi.\n\n**Grafiğe göre Ece ile Tolga'nın gün sonundaki su tüketimi için hangisi doğrudur?**",
-  s=["Ece önerilen aralıktadır; Tolga önerilenin altında kalmıştır.",
-     "İkisi de önerilen aralığın altında kalmıştır.",
-     "Tolga önerilen aralıktadır; Ece önerilenin üstüne çıkmıştır.",
-     "İkisi de gün boyunca eşit miktarda su içmiştir."],
-  cel=[None,"Ece'nin toplamı 7 bardaktır; bu değer 6-8 bardak aralığındadır.",
-       "Tolga gün sonunda 3 bardağa ulaşmıştır; önerilen aralığın altındadır.",
-       "Ece 7, Tolga 3 bardak içmiştir; miktarlar farklıdır."],
-  coz="Grafik o saate kadar içilen toplam suyu gösterdiği için gün sonundaki değer saat 20.00'deki noktadır. Ece'nin toplamı 7 bardak, Tolga'nınki 3 bardaktır. 6-8 bardak önerisine göre Ece önerilen aralıktadır; Tolga ise önerilenin altında kalmıştır ve özellikle sabah saatlerinde hiç su içmemiştir.")
+  k="Beslenme uzmanı, ortaokul öğrencilerine gün içinde yaklaşık 6-8 bardak su içmelerini öneriyor. Ece ve Tolga, bir gün boyunca o saate kadar içtikleri toplam su miktarını grafiğe işledi.\n\n**Tolga saat 14.00'ten sonra Ece'yle aynı hızda su içseydi gün sonunda ne olurdu?**",
+  s=["Toplamı 4 bardak olur, önerilenin altında kalırdı.",
+     "Toplamı 7 bardak olur, önerilen aralığa girerdi.",
+     "Toplamı 3 bardak olur, önerilenin altında kalırdı.",
+     "Toplamı 6 bardak olur, önerilen aralığa girerdi."],
+  cel=[None,"Tolga'nın Ece'nin toplamına yetişeceğini sanır; aynı hızda içmek aradaki 3 bardaklık farkı kapatmaz.",
+       "Ya gerçek durumu okur ya da yalnız eklenen 3 bardağı alır; 14.00'e kadar içilen 1 bardağı unutur.",
+       "Eklenecek suyu saat sayısı kadar, yani 6 saatte 6 bardak sanır; Ece 2 saatte 1 bardak içmektedir."],
+  coz="Ece her 2 saatte 1 bardak içmektedir; 14.00 ile 20.00 arasında toplamı 4'ten 7'ye, yani 3 bardak artmıştır. Tolga'nın 14.00'teki toplamı 1 bardaktır; aynı hızda içseydi 1 + 3 = 4 bardağa ulaşırdı. Bu değer önerilen 6-8 bardağın altındadır.",kurgu='KG5')
 
 t(tip="karar-tercih",kalip="görselli",z="orta",g="P24",
   k="Diyetisyen, Kuzey'in akşam tabağının içeriğini önerilen tabak modeliyle karşılaştıran iki daire grafiği hazırladı.\n\n**Kuzey'in tabağını önerilen tabağa yaklaştırmak için yapılacak en uygun değişiklik hangisidir?**",
@@ -600,13 +628,19 @@ t(tip="neden-sonuç",kalip="görselli",z="orta",g="P28",
        "Besinlerin kana geçişi ince bağırsakta olur; öneri ise atıkların düzenli atılmasıyla ilgilidir."],
   coz="Şemada K ağzı, L mideyi, M ince bağırsağı, N kalın bağırsağı gösterir. Kalın bağırsakta sindirilemeyen atıklardan su emilir ve atıklar dışarı atılmak üzere ilerler. Yeterli su atıkların yumuşak kalmasını, lifler ise bağırsak hareketlerinin desteklenmesini sağlar; M'yi seçen öğrenci emilimi atıkların ilerlemesiyle karıştırmaktadır.")
 
-t(tip="olumsuz kök",kalip="görselli",z="kolay",g="P29",
-  k="Sınıf gazetesi için okul diyetisyeniyle röportaj yapacak olan dört öğrenci, sormak istedikleri soruları kartlara yazdı.\n\n**Kartlardaki sorulardan hangisi sindirim sağlığı hakkında bilgi toplamak için <u>uygun değildir</u>?**",
-  s=["M","K","L","N"],
-  cel=[None,"K kartı, lifli besinlerin sindirime etkisini soran bilgi odaklı bir sorudur.",
-       "L kartı, su tüketimiyle ilgili uzman önerisini sormaktadır.",
-       "N kartı, yemek ve egzersiz arasındaki süreyle ilgili bilimsel bilgi istemektedir."],
-  coz="Röportajda alan uzmanından bilgi toplanacağı için sorular sindirim sağlığıyla ilgili bilgi ve öneri istemelidir. K, L ve N kartları lif, su ve yemek sonrası egzersizle ilgili uzman bilgisine yöneliktir. M kartı ise diyetisyenin kişisel zevkini sorar; cevabı sindirim sağlığı hakkında bilimsel bilgi sağlamaz.")
+CIZ["P57"]=kartlar([("K","Su içmeyi sever misiniz?"),("L","Dün kaç bardak su içtiniz?"),("M","Su içmek sindirime nasıl yardım eder?"),("N","Az su içmek kötü bir alışkanlık değil mi?")])
+t(tip='gerekli bilgi',
+  kalip='görselli',
+  z='orta',
+  k='Sınıf gazetesi için araştırma yapan dört öğrenci, 7. sınıfların bir günde içtiği su miktarını sayılarla gösteren bir grafik çizmek istiyor. Her biri ankete konacak bir soru önerdi ve sorusunu bir karta yazdı.\n\n**Grafik için gereken veriyi hangi karttaki soru sağlar?**',
+  s=['K', 'L', 'M', 'N'],
+  cel=["Konunun su olmasını yeterli bulur; bu sorunun cevabı 'evet' ya da 'hayır'dır, miktar bildirmez.", None, 'Bilgi ölçen soruyu alışkanlık ölçen soru sanır; suyun yararını bilmek ne kadar içildiğini göstermez.', 'Cevabı içine yerleştirilmiş soruyu uygun bulur; bu soru cevaplayanı yönlendirir ve miktar sormaz.'],
+  coz='Grafik için her öğrenciden bir sayı alınmalıdır. L kartı belirli bir gün için bardak sayısını sorar; cevaplar karşılaştırılıp grafiğe aktarılabilir. K beğeniyi, M bilgiyi sorar; N ise cevaplayanı belirli bir cevaba yönlendirir.',
+  g='P57',
+  kurgu='KG9',
+  islev='Öğrenci anket sorularını yalnız görselden okur.',
+  sira=True,
+  dogru='L')
 
 t(tip="karşılaştırma",kalip="görselli",z="kolay",g="P30",
   k="Bir spor kulübü antrenörü, 'Yemekten sonra hafif hareket yararlıdır ama ağır egzersiz için beklemek gerekir.' bilgisini anlatmak üzere üç durum çizdi.\n\n**Antrenörün bilgisine göre çizimdeki hangi çocuğun davranışı sindirim sağlığına uygundur?**",
@@ -675,13 +709,19 @@ t(tip="varsayım",kalip="grafikli",z="orta",g="P37",
        "Yalnız ayranın şeker miktarına bakılmış, gazlı içeceğin şekeri hesaba katılmamıştır."],
   coz="Grafikte bir kutu gazlı içecekte yaklaşık 35 g, bir bardak ayranda yaklaşık 4 g şeker vardır. Gazlı içecek yerine ayran içildiğinde günlük şeker alımı 35 - 4 = 31 g azalır. Fazla şeker hem diş sağlığını hem de beslenme dengesini bozduğu için bu değişiklik sindirim sağlığını destekler.")
 
-t(tip="öncüllü çıkarım",kalip="öncüllü",z="zor",sira=True,dogru="I ve II",
-  k="Rehber öğretmen, uzun süre ekran başında kalan öğrencilerle ilgili gözlemlerini veli toplantısında paylaştı:\nI. Öğünlerini bilgisayar başında, ne yediklerine dikkat etmeden yiyorlar.\nII. Gün içinde hareket etme süreleri azalıyor.\nIII. Arkadaşlarıyla spor yapma süreleri artıyor.\n\n**Bu gözlemlerden hangileri sindirim sağlığını olumsuz etkileyebilecek durumlardır?**",
-  s=ONC,
-  cel=["II. gözlem de olumsuzdur; hareketsizlik bağırsakların çalışmasını yavaşlatabilir.",None,
-       "III. gözlem olumlu bir durumdur; spor yapmak sindirim sağlığını destekler.",
-       "I. gözlem de olumsuzdur; dikkatsiz yemek iyi çiğnemeyi ve tokluğun fark edilmesini engeller."],
-  coz="Ekran başında dikkatsiz yemek iyi çiğnemeyi ve tokluğun fark edilmesini zorlaştırır (I). Hareket süresinin azalması bağırsakların çalışmasını yavaşlatabilir (II). Arkadaşlarla spor yapma süresinin artması ise sindirim sağlığını destekleyen olumlu bir durumdur; III'ü olumsuz sayan öğrenci soruyu 'doğru olan gözlemler' gibi okumuştur.")
+CIZ["P58"]=etiket([("Ürün","Günlük süt (1 L)"),("Son tüketim tarihi","12 Mart"),("Saklama","2 - 6 °C arasında"),("Kutu açıldıktan sonra","2 gün içinde tüketiniz")])
+t(tip='öncüllü çıkarım',
+  kalip='görselli',
+  z='zor',
+  k="Cem, 5 Mart'ta açıp hemen buzdolabına koyduğu sütü 9 Mart'ta bardağına doldurmak üzere. Kutunun üzerindeki etiketi okuyunca şu sonuçları çıkarıyor:\nI. Etiketteki son tüketim tarihi henüz geçmemiştir.\nII. Kutu açıldıktan sonra tüketilmesi gereken süre aşılmıştır.\nIII. Buzdolabında beklediği için süt güvenle içilebilir.\n\n**Cem'in çıkardığı sonuçlardan hangileri doğrudur?**",
+  s=['Yalnız I', 'I ve II', 'I ve III', 'II ve III'],
+  cel=['Yalnız son tüketim tarihine bakar; süt açılalı 4 gün olmuştur, etiketteki 2 günlük süre aşılmıştır.', None, 'Son tüketim tarihi ile buzdolabını yeterli bulur; açılan kutuda mikroplar soğukta da yavaşça çoğalabilir.', "Sürenin aşıldığını görür ama III'le çeliştiğini fark etmez; süresi aşan süt güvenli sayılmaz."],
+  coz="9 Mart, son tüketim tarihi olan 12 Mart'tan öncedir (I doğru). Süt 5 Mart'ta açılmıştır; 4 gün geçmiş, etiketteki 2 günlük süre aşılmıştır (II doğru). Soğuk ortam mikropların çoğalmasını yavaşlatır ama durdurmaz; III yanlıştır.",
+  g='P58',
+  kurgu='KG15',
+  islev='Öğrenci tarih ve saklama bilgilerini yalnız görselden alır.',
+  sira=True,
+  dogru='I ve II')
 
 t(tip="neden-sonuç",kalip="uzun şıklı",z="zor",
   k="Karaciğerin ürettiği safra, yağların sindirimine yardım eder. Bir beslenme uzmanı ise çok yağlı ve kızartılmış yiyeceklerin sık tüketilmesinin midede ağırlık hissine yol açabileceğini söylüyor.\n\n**Uzmanın uyarısının bilimsel açıklaması hangisidir?**",
@@ -694,16 +734,14 @@ t(tip="neden-sonuç",kalip="uzun şıklı",z="zor",
        "Yağlı besinler safra üretimini durdurmaz; safra tam da yağların sindirimine yardım etmek için salgılanır."],
   coz="Yağların sindirimi büyük ölçüde ince bağırsakta, karaciğerin ürettiği safra ve pankreas sıvısı yardımıyla gerçekleşir ve diğer besinlere göre daha uzun sürer. Bu nedenle çok yağlı yiyecekler midede daha uzun süre kalarak ağırlık hissi oluşturabilir. 'Safra üretimi durur' çeldiricisi safranın görevini tersine çeviren bir yanılgıdır.")
 
-t(tip="varsayım",kalip="bağlam",z="kolay",
-  k="Okul aile birliği, kantinde paketli cips ve gazlı içecek yerine meyve, ayran ve tam tahıllı simit satılması için okul yönetimine öneride bulundu.\n\n**Öneri kabul edilseydi öğrencilerin sindirim sağlığı açısından beklenen olumlu sonuç hangisi olurdu?**",
-  s=["Lif ve besin değeri yüksek atıştırmalık tüketimi artardı.",
-     "Öğrencilerin su içme ihtiyacı tamamen ortadan kalkardı.",
-     "Öğrencilerin hiç öğün atlamaması kesinleşirdi.",
-     "Öğrencilerin dişlerini fırçalamasına gerek kalmazdı."],
-  cel=[None,"Ayran sıvı sağlasa da su ihtiyacını tamamen karşılamaz; su içmek gerekmeye devam eder.",
-       "Kantin ürünlerinin değişmesi öğün düzenini garanti etmez; bu, kişinin alışkanlığına bağlıdır.",
-       "Sağlıklı atıştırmalıklar diş fırçalamanın yerini tutmaz."],
-  coz="Meyve, ayran ve tam tahıllı simit; cips ve gazlı içeceğe göre lif ve besin öğeleri bakımından daha zengindir, daha az şeker ve tuz içerir. Bu değişiklik öğrencilerin atıştırmalık tercihlerini sağlıklı yönde etkiler. Diğer seçenekler kantin değişikliğinin tek başına sağlayamayacağı abartılı sonuçlardır.")
+t(tip='neden-sonuç',
+  kalip='bağlam',
+  z='zor',
+  k="Derya, bağırsaklarının düzenli çalışması için yediği kepekli ekmeği ve kuru baklagili üç katına çıkarıyor. Ancak günde yalnız iki bardak su içmeyi sürdürüyor. Bir hafta sonra tuvalete çıkmakta daha çok zorlandığını söylüyor.\n\n**Derya'nın yaşadığı durumun nedeni hangisidir?**",
+  s=['Lifler atıklarda su tutar; su az olunca atıklar yumuşak kalmaz.', 'Lifler ince bağırsakta emilir; kalın bağırsağa atık ulaşmaz.', 'Lifler mide öz suyunun üretimini durdurur; besinler sindirilmez.', 'Lifler kalın bağırsağın su emmesini durdurur; atıklar sulu kalır.'],
+  cel=[None, 'Lifin de öbür besinler gibi kana geçtiğini sanır; lifler sindirilmeden kalın bağırsağa ulaşır.', 'Lifin sindirimi durduran bir madde olduğunu düşünür; lif mide öz suyunun üretimini durdurmaz.', 'Etkiyi tersine çevirir; atıklar sulu kalsaydı ilerlemeleri zorlaşmaz, kolaylaşırdı.'],
+  coz='Lifler sindirilmeden kalın bağırsağa ulaşır, su tutarak atıkların yumuşak ve kolay ilerler olmasını sağlar. Su az içildiğinde bu etki gerçekleşemez, hacmi artan atıklar sertleşir. Bu yüzden lif artırılırken su da artırılmalıdır.',
+  kurgu='KG17')
 
 t(tip="hata bulma",kalip="uzun şıklı",z="orta",
   k="Kerem, beş kişiyle yaptığı görüşmede düzenli kahvaltı yapan üç kişinin hiç mide şikâyeti olmadığını öğrendi ve araştırma raporuna 'Kahvaltı yapan hiç kimse mide şikâyeti yaşamaz.' cümlesini yazdı.\n\n**Kerem'in raporundaki hata hangisidir?**",
@@ -716,14 +754,17 @@ t(tip="hata bulma",kalip="uzun şıklı",z="orta",
        "Sosyal medya, doğrulama için uzmandan daha güvenilir değildir."],
   coz="Kerem yalnız beş kişiyle görüşmüş ve bunlardan üçüne dayanarak 'hiç kimse' diye kesin bir genelleme yapmıştır. Bu kadar küçük bir gruptan bütün insanlar için kesin sonuç çıkarılamaz; ayrıca mide şikâyetinin başka nedenleri de olabilir. Doğru bir rapor, 'Görüştüğüm kişilerde...' gibi sınırlı bir ifade kullanmalı ve bilgiyi güvenilir kaynaklarla doğrulamalıdır.")
 
-t(tip="olumsuz kök",kalip="bağlam",z="kolay",
-  k="Araştırmasında bulduğu bilgileri kayıt formuna geçiren Lale, form için hangi bilgileri not edeceğini düşünüyor.\n\n**Lale'nin kayıt formuna yazmasına <u>gerek olmayan</u> bilgi hangisidir?**",
-  s=["Bilgiyi bulduğu sırada dinlediği şarkının adı","Bilginin alındığı kaynağın adı",
-     "Bilgiye ulaştığı tarih","Bilgiyi hangi yolla doğruladığı"],
-  cel=[None,"Kaynağın adı yazılırsa bilgi daha sonra kontrol edilebilir.",
-       "Tarih, özellikle genel ağ kaynaklarında bilginin güncelliğini gösterir.",
-       "Doğrulama yolu, bilginin neden güvenilir sayıldığını belgeler."],
-  coz="Bir bilgi kaydedilirken başkalarının da kontrol edebilmesi için kaynağı, erişim tarihi ve nasıl doğrulandığı yazılır. Bu bilgiler kaydı güvenilir ve izlenebilir yapar. Dinlenen şarkının adı bilginin doğruluğu ya da kaynağıyla ilgili hiçbir şey söylemediği için kayıt formunda gerekli değildir.")
+CIZ["P59"]=etiket([("Bilgi","Lifli besinler tokluk hissini uzatır."),("Kaynak","Bir internet sitesi"),("Erişim tarihi","3 Mart 2026"),("Doğrulama","Fen bilimleri ders kitabı")],gen=(5.2,1.9))
+t(tip='hata bulma',
+  kalip='görselli',
+  z='kolay',
+  k='Lale, sindirim sağlığı araştırmasında bulduğu bir bilgiyi kayıt fişine yazıyor. Fişi okuyan arkadaşı, bilginin alındığı yazıyı bulup kendisi de okumak istiyor ama fişteki bilgiyle yazıya ulaşamıyor.\n\n**Lale, arkadaşının yazıya ulaşabilmesi için fişin hangi bölümünü düzeltmelidir?**',
+  s=['Kaynak bölümüne sitenin ve yazının adını eklemelidir.', 'Bilgi bölümündeki cümleyi kısaltıp bir başlık yazmalıdır.', 'Tarih bölümünden gün ve ayı silip yalnız yılı bırakmalıdır.', 'Doğrulama bölümüne ders kitabı yerine bir video yazmalıdır.'],
+  cel=[None, 'Sorunu cümlenin uzunluğunda arar; bilgi kısaltılınca kaynağın nerede olduğu yine bilinmez.', 'Tarihi gereksiz ayrıntı sanır; erişim tarihi, değişebilen sitelerde bilginin izini sürmeyi kolaylaştırır.', 'Doğrulamayı kaynakla karıştırır; ders kitabı uygun bir doğrulama yoludur ve değiştirilmesi yazıyı buldurmaz.'],
+  coz="Fişte bilgi, erişim tarihi ve doğrulama yolu açıkça yazılmıştır; kaynak için ise yalnız 'Bir internet sitesi' denmiştir. Sitenin ve yazının adı eklenirse başkaları da yazıyı bulup bilgiyi kontrol edebilir.",
+  g='P59',
+  kurgu='KG9',
+  islev='Öğrenci kayıt fişinin bölümlerini yalnız görselden okur.')
 
 t(tip="hipotez sınama",kalip="görselli",z="zor",g="P38",
   k="Ozan, 'Lifli kahvaltı yapan öğrenciler öğle yemeğine kadar daha az atıştırmalık yer.' hipotezini sınamak için 40 öğrenciyle anket yaptı ve sonuçları tabloya yazdı.\n\n**Tablodaki anket sonuçları Ozan'ın hipotezi hakkında ne söyler?**",
@@ -746,13 +787,9 @@ CIZ.update({
  "P41":takip(["Pzt","Sal","Çar","Per","Cum","Cmt","Paz"],
     [("Kahvaltı yaptım",[0,0,1,0,0,1,1]),("Sebze ya da meyve yedim",[1,0,0,1,0,0,1]),("En az 6 bardak su içtim",[1,1,1,1,1,1,0]),
      ("Yemekte ekran kullanmadım",[1,1,1,0,1,1,1])],gen=(6.4,2.6)),
- "P42":tablo(["Deneme","Şekerin biçimi","Su miktarı","Su sıcaklığı","Tamamen çözünme süresi"],
-    [["1","Bütün küp","200 mL","20 °C","240 s"],["2","Dört parçaya bölünmüş küp","200 mL","20 °C","150 s"],["3","Toz hâline getirilmiş küp","200 mL","20 °C","60 s"]],gen=(6.4,1.6)),
  "P44":cubuk(["Ekrana\nbakarak","Ailesiyle\nsohbet ederek","Ayakta ya da\nyürürken","Sessizce,\nyalnız"],[12,9,5,4],"Öğrenci sayısı",renk="#a1887f",ylim=(0,15)),
  "P45":kartlar([("K","Limonlu su içmek mideyi bir günde tamamen temizler."),("L","Yeterli su içmek sindirime yardım eder."),
                 ("M","Akşam altıdan sonra yenen her şey sindirilmeden yağa dönüşür.")],gen=(5.2,2.6)),
- "P47":zaman_serit([(10.5,"Kahvaltı\n(ilk öğün)","#1565c0"),(12,"Cips ve\ngazlı içecek","#ef6c00"),(15,"Öğle yemeği\n(film izlerken)","#6a1b9a"),
-                    (19,"Paketli kek","#ef6c00"),(23.25,"Akşam\nyemeği","#1565c0"),(23.75,"Yatma","#455a64")],gen=(6.4,2.2)),
  "P49":tablo(["Röportaj sorusu","Diyetisyenin cevabı"],
     [["Günde kaç öğün yemeliyiz?","Üç ana öğün düzenli saatlerde yenmeli; gerekirse sağlıklı ara öğün eklenebilir."],
      ["Lifli besinler neden önemli?","Bağırsak hareketlerini destekler, tokluk hissini uzatır."],
@@ -775,10 +812,10 @@ o(tip="kaynak değerlendirme",z="orta",g="P39",
   p=[("Arama sonuçlarından en güvenilir iki tanesinin numarasını yazınız ve seçiminizi iki ölçüte dayanarak açıklayınız.",
       "2 ve 3. 2. sonuç Sağlık Bakanlığının resmî sitesidir; 3. sonuç üniversite hastanesindeki bir spor hekiminin kaynaklı yazısıdır. Yazarı ya da kurumu bellidir, kaynak gösterilmiştir ve satış amacı yoktur.",4,
       "2 ve 3'ü seçip tek bir ölçüt (ör. yalnız 'resmî kurum') yazan öğrenciye 2 puan; ölçüt yazmadan yalnız doğru numaraları veren öğrenciye 1 puan verilir."),
-     ("1. ve 4. sonuçlardaki bilgileri afişte neden doğrudan kullanmamalıdır? Her biri için bir gerekçe yazınız.",
+     ("1. ve 4. sonuçlardaki bilgilerin afişte doğrudan kullanılmamasının nedenini her biri için ayrı ayrı yazınız.",
       "1. sonuç yazarı belli olmayan, reklam içeren bir blogdur; ürün satma amacı taşıyabilir. 4. sonuç tek bir kişinin deneyimidir; izlenme sayısının yüksek olması bilginin doğru olduğunu göstermez.",3,
       "Yalnız bir sonuç için doğru gerekçe yazan öğrenciye 2 puan; 4. sonuç için yalnız 'çok izlenmiş ama doğru değil' diyip nedenini açıklamayan öğrenciye o kısım için 1 puan verilir."),
-     ("Ahmet bulduğu bilgiyi hangi iki yolla doğrulayabilir?",
+     ("Ahmet'in bulduğu bilgiyi doğrulayabileceği iki yol yazınız.",
       "Bilgiyi başka bir güvenilir kaynakla (ders kitabı, resmî rehber) karşılaştırabilir; beden eğitimi öğretmenine, okul hemşiresine ya da bir hekime danışabilir.",3,
       "Tek bir uygun doğrulama yolu yazan öğrenciye 2 puan; 'internetten tekrar bakmak' gibi kaynağı belirtilmemiş bir yol yazana 1 puan verilir.")])
 
@@ -790,16 +827,16 @@ o(tip="araştırma tasarımı",z="zor",
      ("Simge'nin bilgiye ulaşmak için kullanabileceği üç farklı türde araç yazınız ve her birinden ne tür bilgi elde edebileceğini belirtiniz.",
       "Güvenilir genel ağ adresi (ör. Sağlık Bakanlığı sitesi): beslenme ve öğün önerileri. Basılı kaynak (ders kitabı, beslenme rehberi): sindirim organları ve sağlıklı alışkanlıklar. Alan uzmanıyla görüşme (diyetisyen, okul hemşiresi): kişisel sorulara uzman cevabı.",4,
       "Üç türü doğru adlandırıp ne elde edeceğini yalnız birinde açıklayan öğrenciye 2 puan; iki türü açıklamalı yazana 3 puan; araç türü yerine aynı türden üç örnek (ör. üç site) yazana 1 puan verilir."),
-     ("Simge bulduğu bilgileri nasıl doğrulamalı ve kayıt formuna hangi başlıkları koymalıdır?",
+     ("Simge'nin bulduğu bilgileri doğrulama yolunu ve kayıt formuna koyacağı başlıkları yazınız.",
       "Bilgiyi en az iki bağımsız güvenilir kaynakla karşılaştırmalı ya da öğretmene, alan uzmanına danışmalıdır. Kayıt formunda bilgi, kaynak, erişim tarihi ve doğrulama yolu başlıkları bulunmalıdır.",4,
       "Doğrulama yolunu doğru yazıp kayıt başlıklarından yalnız 1-2'sini veren öğrenciye 2 puan; yalnız kayıt başlıklarını eksiksiz yazana 2 puan verilir.")])
 
 o(tip="gözlem yorumlama",z="kolay",g="P40",
   k="Hafta sonu pazara giden Dilan, bir tezgâhın çevresinde gördüğü dört durumu işaretleyerek çizdi.",
-  p=[("İşaretli durumlardan hangi ikisi sindirim sistemi sağlığı için risk oluşturur?",
+  p=[("İşaretli durumlardan sindirim sistemi sağlığı için risk oluşturan ikisini yazınız.",
       "Yıldız (güneşte açıkta bekleyen, sinek konmuş dilimlenmiş meyveler) ve üçgen (parayı tuttuğu eliyle ekmeğe dokunan satıcı).",2,
       "Risklerden yalnız birini doğru gösteren öğrenciye 1 puan verilir."),
-     ("Seçtiğiniz her durumun sindirim sistemi sağlığını nasıl etkileyebileceğini açıklayınız.",
+     ("Seçilen her durumun sindirim sistemi sağlığını nasıl etkileyebileceğini açıklayınız.",
       "Açıkta ve sıcakta bekleyen dilimlenmiş meyvelerde mikroorganizmalar çoğalır, sinekler mikrop taşır. Paraya dokunan el mikrop taşıyabilir; bu el ile tutulan ekmek yenince mikroplar ağız yoluyla sindirim sistemine girer.",4,
       "Yalnız bir durumun etkisini doğru açıklayan öğrenciye 2 puan; 'sağlıksızdır' gibi gerekçesiz cevaplara 1 puan verilir."),
      ("Satıcıya bu riskleri azaltmak için iki öneride bulununuz.",
@@ -811,24 +848,19 @@ o(tip="veri yorumlama",z="orta",g="P41",
   p=[("Çizelgeye göre Umut'un geliştirmesi gereken iki alışkanlığı, kaç gün yaptığını belirterek yazınız.",
       "Kahvaltı yapmak (7 günün 3'ünde) ve sebze ya da meyve yemek (7 günün 3'ünde). Su içme 6 gün, ekransız yemek 6 gün gerçekleşmiştir.",3,
       "İki alışkanlığı doğru seçip gün sayılarını yazmayan öğrenciye 2 puan; yalnız birini gün sayısıyla yazana 1 puan verilir."),
-     ("Seçtiğiniz alışkanlıklardan biri için Umut'a ölçülebilir bir hedef ve bu hedefe ulaşmasını kolaylaştıracak bir yöntem öneriniz.",
+     ("Bu alışkanlıklardan biri için Umut'a ölçülebilir bir hedef ve bu hedefe ulaşmasını kolaylaştıracak bir yöntem öneriniz.",
       "Örnek: 'Önümüzdeki hafta her gün kahvaltı yapacağım.' Yöntem: Akşamdan kahvaltılığı hazırlamak, 15 dakika erken kalkmak.",3,
       "Hedefi ölçülebilir olmayan biçimde ('daha çok kahvaltı yapsın') yazıp yöntem öneren öğrenciye 2 puan; yalnız hedef yazana 1 puan verilir."),
-     ("Umut'un, önerdiğiniz değişikliğin işe yarayıp yaramadığını nasıl anlayabileceğini açıklayınız.",
+     ("Umut'un, önerilen değişikliğin işe yarayıp yaramadığını nasıl anlayabileceğini açıklayınız.",
       "Çizelgeyi aynı biçimde birkaç hafta daha tutup ✓ sayılarını karşılaştırır; hedeflenen alışkanlığın gün sayısı artmışsa değişiklik işe yaramıştır.",4,
       "Karşılaştırma yapılacağını yazıp neyin karşılaştırılacağını (✓ sayısı) belirtmeyen öğrenciye 2 puan verilir.")])
 
-o(tip="model-deney yorumlama",z="zor",g="P42",
-  k="Bilim şenliğinde Batuhan, iyi çiğnemenin sindirime etkisini göstermek için aynı büyüklükteki üç şeker küpünü farklı biçimlerde suya attı ve tamamen çözünme sürelerini ölçtü.",
-  p=[("Batuhan'ın deneyinde bağımsız değişkeni, bağımlı değişkeni ve sabit tuttuğu bir değişkeni yazınız.",
-      "Bağımsız değişken: şekerin biçimi (parça büyüklüğü). Bağımlı değişken: tamamen çözünme süresi. Sabit: su miktarı (200 mL) ya da su sıcaklığı (20 °C) ya da şeker miktarı.",3,
-      "İki değişkeni doğru yazan öğrenciye 2 puan, birini doğru yazana 1 puan verilir."),
-     ("Tablodaki sonuçları yorumlayınız ve bu sonucu ağızdaki çiğneme ile ilişkilendiriniz.",
-      "Şeker ne kadar küçük parçalara ayrıldıysa o kadar kısa sürede çözünmüştür (240 s → 150 s → 60 s). Çiğneme de besinleri küçük parçalara ayırır; küçük parçalar sindirim sıvılarıyla daha kolay karışır ve daha kolay sindirilir.",4,
-      "Sonucu doğru yorumlayıp çiğnemeyle ilişkilendirmeyen öğrenciye 2 puan; ilişkiyi kurup tablodan veri kullanmayana 3 puan verilir."),
-     ("Bu modelin gerçek sindirimi tam olarak yansıtmadığı bir yönü yazınız.",
-      "Örnek: Ağızda su yerine tükürük ve sindirim enzimleri vardır; vücut sıcaklığı 20 °C değil yaklaşık 37 °C'dir; besinler şeker gibi suda çözünmez, kimyasal olarak sindirilir.",3,
-      "Modelin sınırlılığını belirtip neden farklı olduğunu açıklamayan öğrenciye 1 puan verilir.")])
+CIZ["P60"]=cizgi([0,2,4,6],[[1,4,16,64],[1,1,1,2]],["K kabı (25 °C)","L kabı (4 °C)"],"Süre (saat)","1 gramdaki mikrop\nsayısı (bin)")
+o(tip='veri yorumlama',
+  z='zor',
+  k="Gıda laboratuvarında çalışan Batuhan, pişmiş köfteyi iki eşit parçaya ayırıp aynı tür kapalı kaplara koydu. K kabı 25 °C'deki odada, L kabı 4 °C'deki buzdolabında bekledi. Batuhan, 1 gram köftedeki mikrop sayısını iki saatte bir ölçüp temsilî bir grafik çizdi.",
+  p=[('K ve L kaplarındaki köftelerin 6 saat içindeki değişimini grafikten sayı kullanarak karşılaştırınız.', "K'de 1 gramdaki mikrop sayısı 1000'den 64 000'e çıkmıştır. L'de ise 1000'den 2000'e çıkmış, çok az değişmiştir.", 3, 'İki kabı doğru karşılaştırıp grafikten sayı yazmayan 1 puan; yalnız bir kabın değişimini sayıyla yazan 2 puan alır.'), ('Pişirdiği köfteyi 4 saat sonra piknikte yiyecek bir aileye, köfteyi taşıma biçimiyle ilgili bir öneriyi grafikten kanıtla yazınız.', "Köfte buz kalıplı, kapalı bir soğutucu çantada taşınmalıdır. 4. saatte 25 °C'deki köftede 16 000, 4 °C'dekinde yaklaşık 1000 mikrop vardır; soğuk, çoğalmayı yavaşlatır.", 4, "Uygun öneri yazıp grafikten kanıt göstermeyen 2 puan; yalnız 'soğukta mikrop az olur' deyip taşıma önerisi yazmayan 1 puan alır."), ("Batuhan'ın kardeşi, 6 saat sonra 'K'deki köftenin kokusu değişmemiş, yenebilir.' diyor. Bu görüşün doğru olup olmadığını gerekçesiyle değerlendiriniz.", 'Doğru değildir. Mikroplar gözle görülmez ve sayıları arttığı hâlde koku ya da görünüş değişmeyebilir. Köftedeki mikrop sayısı 64 katına çıkmıştır; yenirse sindirim sistemi sağlığı bozulabilir.', 3, "Görüşün yanlış olduğunu yazıp yalnız 'mikrop vardır' diyen 1 puan; görünüşle mikrop sayısının ilişkisini kurup grafikle desteklemeyen 2 puan alır.")],
+  g='P60')
 
 o(tip="karar-tercih",z="kolay",g="P43",
   k="Aile sağlığı merkezindeki diyetisyen, bir velinin hazırladığı üç kahvaltı tabağının çizimini inceliyor.",
@@ -844,7 +876,7 @@ o(tip="karar-tercih",z="kolay",g="P43",
 
 o(tip="veri yorumlama",z="orta",g="P44",
   k="Bir ortaokulun 30 öğrencisine 'Akşam yemeğini genellikle nasıl yersiniz?' diye soruldu; sonuçlar sütun grafikle gösterildi.",
-  p=[("Grafiğe göre en yaygın yemek yeme biçimi hangisidir? Bu biçimde yiyen öğrenciler sınıfın yüzde kaçıdır?",
+  p=[("Grafiğe göre en yaygın yemek yeme biçimini belirleyiniz ve bu biçimde yiyenlerin yüzdesini hesaplayınız.",
       "Ekrana bakarak yemek; 30 öğrenciden 12'si, yani %40.",3,
       "Biçimi doğru yazıp yüzdeyi hesaplamayan ya da yanlış hesaplayan öğrenciye 1 puan verilir."),
      ("Ekrana bakarak ve ayakta ya da yürürken yemenin sindirim sağlığını nasıl etkileyebileceğini iki nedenle açıklayınız.",
@@ -862,19 +894,19 @@ o(tip="deney tasarımı",z="zor",
      ("Deneyin nasıl yapılacağını, bağımsız değişkeni, bağımlı değişkeni ve sabit tutulacak iki değişkeni belirterek yazınız.",
       "Eşit kütlede (ör. 20 g) yulaf kepeği ve beyaz un iki özdeş kaba konur, ikisine de eşit miktarda ve aynı sıcaklıkta su eklenir; 30 dakika sonra karışımların hacmi ya da süzülünce geriye kalan su miktarı ölçülür. Bağımsız değişken: malzeme türü. Bağımlı değişken: tutulan su miktarı (şişme). Sabit: malzeme kütlesi, su miktarı, su sıcaklığı, bekleme süresi.",5,
       "Uygun yöntemi yazıp değişkenlerden yalnız ikisini doğru belirten öğrenciye 3 puan; yalnız değişkenleri doğru belirten öğrenciye 2 puan; yöntemi bir değişkeni kontrol etmeden yazana 1 puan verilir."),
-     ("Hipotezi destekleyen bir sonuç elde ederse, bu sonucu sindirim sağlığıyla nasıl ilişkilendirmelidir?",
+     ("Deneyin hipotezi destekleyen sonucunu sindirim sağlığıyla ilişkilendirerek açıklayınız.",
       "Yulaf kepeği daha çok su tutuyorsa lifli besinlerin kalın bağırsakta atıkların daha yumuşak kalmasına ve kolay ilerlemesine yardım edebileceği düşünülür; bu nedenle lifli besinlerle birlikte yeterli su içmek önerilir.",3,
       "İlişkiyi kurup su içmenin gerekliliğine değinmeyen öğrenciye 2 puan verilir.")])
 
 o(tip="bilgi doğrulama",z="orta",g="P45",
   k="Nehir, sosyal medyada sindirim sağlığıyla ilgili paylaşılan üç iddiayı kartlara yazdı ve hangilerini afişinde kullanabileceğini araştırıyor.",
-  p=[("Kartlardaki iddialardan hangileri abartılı ya da şüphelidir? Her biri için şüphe duyma nedeninizi yazınız.",
+  p=[("Kartlardaki abartılı ya da şüpheli iddiaları, şüphe duyma nedeniyle birlikte yazınız.",
       "K ve M. K'de 'bir günde tamamen temizler' gibi kesin ve mucizevi bir sonuç vaat edilmektedir. M'de 'her şey sindirilmeden yağa dönüşür' denmektedir; besinler saat fark etmeksizin sindirilir.",4,
       "İki iddiayı doğru seçip yalnız birinin nedenini yazan öğrenciye 3 puan; nedensiz doğru seçime 2 puan; yalnız birini nedeniyle seçene 2 puan verilir."),
      ("Nehir'in L kartındaki bilgiyi doğrulamak için izleyebileceği bir yol yazınız.",
       "Bilgiyi ders kitabı ya da Sağlık Bakanlığı rehberi gibi güvenilir bir kaynakla karşılaştırabilir veya okul hemşiresine, diyetisyene danışabilir.",2,
       "Yalnız 'başka bir siteye bakmak' gibi kaynağın güvenilirliğini belirtmeyen öğrenciye 1 puan verilir."),
-     ("Nehir doğruladığı bilgiyi afişte kullanırken kaynağını da yazmalı mıdır? Nedenini açıklayınız.",
+     ("Doğrulanmış bir bilginin kaynağını da afişe yazmanın gerekli olup olmadığını nedeniyle açıklayınız.",
       "Evet. Kaynağın yazılması bilginin nereden alındığını gösterir; okuyanlar bilgiyi kontrol edebilir ve afişin güvenilirliği artar.",4,
       "'Evet' deyip yalnız 'kural olduğu için' gibi yüzeysel bir gerekçe yazan öğrenciye 1 puan; gerekçenin yalnız bir yönünü (kontrol edilebilirlik) açıklayana 3 puan verilir.")])
 
@@ -886,43 +918,32 @@ o(tip="afiş değerlendirme",z="orta",g="P46",
      ("Afişe eklenmesi gereken, sindirim sağlığıyla ilgili bir mesaj daha öneriniz ve önemini açıklayınız.",
       "Örnek: 'Yemekleri yavaş ve iyice çiğneyerek yiyin.' Çiğneme besinleri küçük parçalara ayırarak sindirimi kolaylaştırır. Ya da 'Dişlerinizi günde iki kez fırçalayın; sağlıklı dişler iyi çiğnemeyi sağlar.'",3,
       "Uygun mesaj önerip önemini açıklamayan öğrenciye 1 puan verilir."),
-     ("Afiş sunulurken bilgilerin hangi kaynaklardan alındığının belirtilmesi neden gereklidir?",
+     ("Afiş sunulurken bilgilerin alındığı kaynakların belirtilmesinin nedenini açıklayınız.",
       "Bilginin güvenilir kaynaklardan alındığını gösterir, izleyenlerin bilgiyi kontrol etmesine olanak verir ve yanlış bilginin yayılmasını önler.",3,
       "Tek bir uygun gerekçe yazan öğrenciye 2 puan verilir.")])
 
-o(tip="hata bulma",z="orta",g="P47",
-  k="Mina'nın annesi, kızının bir cumartesi günü ne zaman ne yediğini ve ne zaman yattığını zaman şeridine işledi.",
-  p=[("Zaman şeridinde sindirim sağlığına uygun olmayan üç davranışı belirtiniz.",
-      "Kahvaltının çok geç (10.30) yapılması ya da öğün düzeninin bozulması; cips, gazlı içecek ve paketli kek gibi atıştırmalıklar; öğle yemeğinin film izlerken yenmesi; akşam yemeğinin 23.15'te yenip yarım saat sonra yatılması.",3,
-      "Her doğru davranış 1 puandır; en çok 3 puan verilir."),
-     ("Mina'nın aynı gününü sindirim sağlığına uygun olacak biçimde saatleriyle yeniden düzenleyiniz.",
-      "Örnek: 08.30 kahvaltı; 11.00 meyve ara öğün; 13.00 ekransız öğle yemeği; 16.00 yoğurt ya da kuru yemiş; 19.00 akşam yemeği; 22.00 yatma.",4,
-      "Öğün saatlerini düzenleyip atıştırmalıkları değiştirmeyen ya da akşam yemeği ile uyku arasında en az 2-3 saat bırakmayan öğrenciye 2 puan verilir."),
-     ("Akşam yemeği ile yatma saati arasında süre bırakılmasının nedenini açıklayınız.",
-      "Midenin besinleri sindirebilmesi için zaman gerekir; yemekten hemen sonra uzanmak midede ağırlık ve yanma hissine yol açabilir.",3,
-      "'Sağlıksız olduğu için' gibi gerekçesiz cevaplara 1 puan verilir.")])
+CIZ["P61"]=lif_grafigi()
+o(tip='hata bulma',
+  z='zor',
+  k="Mina, sosyal medyada 'LİFMAX' adlı bir ürünü tanıtan grafiği görüyor. Paylaşımda 'Kullananların bağırsakları kat kat daha düzenli!' yazıyor. Mina, grafiği babasıyla birlikte inceliyor.",
+  p=[('İki grup arasındaki farkın kaç puan olduğunu hesaplayınız ve grafikte çok daha büyük görünmesinin nedenini açıklayınız.', "52 - 50 = 2 puandır. Düşey eksen 0'dan değil 49'dan başladığı için ikinci sütun birincinin üç katı gibi görünmektedir.", 4, "Farkı doğru hesaplayıp eksenin 49'dan başladığını belirtmeyen 2 puan; ekseni fark edip farkı hesaplamayan 2 puan alır."), ("Mina'nın bu sonuca güvenebilmesi için paylaşımda bulunması gereken iki bilgiyi yazınız.", 'Araştırmaya kaç kişinin katıldığı, araştırmayı kimin yaptığı, grupların beslenme ve su tüketiminin benzer olup olmadığı ya da sonucun hangi kaynakta yayımlandığı.', 3, 'Uygun bir bilgi yazan 2 puan; yalnız ürünün fiyatı ya da tadı gibi sonuçla ilgisiz bilgi yazan 0 puan alır.'), ('Paylaşımdaki cümleyi, grafikteki verileri doğru yansıtacak biçimde yeniden yazınız.', "Örnek: 'Ürünü kullananların %52'sinin, kullanmayanların %50'sinin bağırsakları düzenli çalışıyor; iki grup arasındaki fark yalnız 2 puandır.'", 3, 'Farkın küçük olduğunu belirtip yüzdeleri yazmayan 2 puan; ürünün kesin etkili olduğunu söylemeyi sürdüren cümle 0 puan alır.')],
+  g='P61')
 
-o(tip="karşılaştırma",z="kolay",g="P48",
-  k="İki kardeşin okul beslenme çantaları masada açık duruyor; anneleri hangisinin sindirim sağlığına daha uygun olduğunu düşünüyor.",
-  p=[("Sindirim sağlığına daha uygun beslenme çantası hangisidir? İki gerekçe yazınız.",
-      "2. beslenme çantası. Tam tahıllı ekmek, havuç ve elma lif sağlar; içecek olarak su vardır; şekerli ve gazlı ürün yoktur.",4,
-      "Doğru çantayı seçip tek gerekçe yazan öğrenciye 2 puan; gerekçesiz seçime 1 puan verilir."),
-     ("1. beslenme çantasındaki ürünlerden ikisi yerine hangi besinler konulabilir?",
-      "Gazlı içecek yerine su ya da ayran; paketli kek yerine meyve ya da kuru yemiş; çikolatalı sandviç yerine peynirli tam tahıllı sandviç.",3,
-      "Tek uygun değişiklik yazan öğrenciye 2 puan verilir."),
-     ("Beslenme çantasındaki yiyecekleri yemeden önce ve yerken nelere dikkat edilmelidir? İki öneri yazınız.",
-      "Yemekten önce eller sabunla yıkanmalı; yiyecekler yavaş yenmeli ve iyice çiğnenmelidir; yemek ekrana bakmadan yenmelidir.",3,
-      "Tek uygun öneri yazan öğrenciye 2 puan verilir.")])
+o(tip='görüş değerlendirme',
+  z='kolay',
+  k="İki kardeşin okul beslenme çantaları masada açık duruyor. Küçük kardeş Kerem çantalara bakıp 'İkisinde de bir sandviç, bir yiyecek, bir içecek var; sindirim sağlığı için aralarında fark yok.' diyor.",
+  p=[("Kerem'in görüşünün doğru olup olmadığını, çantalardan iki kanıt göstererek değerlendiriniz.", 'Doğru değildir. 2. çantadaki tam tahıllı ekmek, havuç ve elma lif sağlar, içecek olarak su vardır. 1. çantada ise beyaz ekmek, paketli kek ve gazlı içecek bulunur; bunlar lifçe fakir, şekerce zengindir.', 4, "Görüşün yanlış olduğunu tek kanıtla açıklayan 2 puan; kanıtsız 'yanlış' diyen 0 puan alır."), ('1. çantada yalnız bir ürün değiştirilebilseydi yapılacak değişikliği gerekçesiyle yazınız.', 'Örnek: Gazlı içecek yerine su konabilir; şeker alımı azalır, su atıkların yumuşak kalmasına yardım eder. Ya da paketli kek yerine meyve konabilir; lif artar.', 3, 'Uygun değişikliği yazıp sindirim sağlığıyla ilgili gerekçe göstermeyen 1 puan alır.'), ('2. çantadaki peynirli sandviç, sıcak bir sınıfta öğleye kadar bekleyecek. Bozulmaması için alınabilecek bir önlemi nedeniyle yazınız.', 'Çantaya buz kalıbı koymak ya da sandviçi buzdolabında bekletmek gerekir; soğuk ortamda mikroplar daha yavaş çoğalır.', 3, 'Uygun önlemi yazıp mikropların çoğalmasıyla ilişkilendirmeyen 1 puan alır.')],
+  g='P48')
 
 o(tip="bilgi kaydetme",z="orta",g="P49",
   k="Sınıf gazetesinin muhabiri Barış, okul diyetisyeniyle yaptığı röportajda sorduğu soruları ve aldığı cevapları bir tabloya geçirdi.",
-  p=[("Röportaj tablosundaki bilgilere göre, akşam yemeğini 21.30'da yiyen bir öğrenci en erken saat kaçta yatmalıdır? Gerekçesini tablodan göstererek yazınız.",
+  p=[("Akşam yemeğini 21.30'da yiyen bir öğrencinin en erken kaçta yatması gerektiğini, röportaj tablosundan gerekçe göstererek yazınız.",
       "En erken 23.30-24.00 civarında; diyetisyen akşam yemeği ile uyku arasında en az 2-3 saat olması gerektiğini söylemiştir.",3,
       "Saati doğru bulup tablodaki gerekçeyi yazmayan öğrenciye 2 puan verilir."),
-     ("Barış, bir videoda 'Gazlı içecek sindirime yardım eder, su yerine içilebilir.' bilgisini gördü. Bu bilgi röportajdaki hangi cevapla çelişir? Hangisine güvenmesi gerektiğini nedeniyle yazınız.",
+     ("Barış, bir videoda 'Gazlı içecek sindirime yardım eder, su yerine içilebilir.' bilgisini gördü. Bu bilginin çeliştiği röportaj cevabını ve hangisine güvenilmesi gerektiğini nedeniyle yazınız.",
       "Dördüncü sorunun cevabıyla çelişir. Diyetisyen alan uzmanıdır; kaynağı belirsiz bir videoya göre daha güvenilirdir. Bu nedenle diyetisyenin bilgisine güvenmelidir.",4,
       "Çelişkiyi doğru gösterip güvenme gerekçesini yazmayan öğrenciye 2 puan verilir."),
-     ("Barış, röportajını gazetede yayımlarken bilgilerin güvenilirliğini göstermek için hangi bilgileri eklemelidir? İki tane yazınız.",
+     ("Barış'ın, röportajın güvenilirliğini göstermek için gazeteye eklemesi gereken iki bilgiyi yazınız.",
       "Röportaj yapılan kişinin adı ve unvanı (diyetisyen), röportajın tarihi, gerekiyorsa bilgilerin hangi kaynakla karşılaştırıldığı.",3,
       "Tek uygun bilgi yazan öğrenciye 2 puan verilir.")])
 
@@ -934,7 +955,7 @@ o(tip="örnek olay",z="orta",
      ("Bu alışkanlıklardan ikisi için Bora'ya uygulanabilir birer öneri yazınız.",
       "Örnek: Akşamdan hazırlık yapıp 15 dakika erken kalkarak kahvaltı etmek; kantinden meyve, ayran ya da tam tahıllı simit almak; yemeği en az 20 dakikada, iyice çiğneyerek yemek; spor kursuna yeniden başlamak.",4,
       "Tek uygun öneri yazan öğrenciye 2 puan verilir."),
-     ("Bora önerilerin doğruluğunu kendisi araştırmak isterse hangi güvenilir bilgi kaynağına başvurabilir?",
+     ("Bora'nın önerilerin doğruluğunu araştırmak için başvurabileceği güvenilir bir kaynağı yazınız.",
       "Sağlık Bakanlığının resmî sitesi, ders kitabı ya da basılı beslenme rehberi, okul hemşiresi veya diyetisyen.",2,
       "Kaynak türünü belirtmeden 'internet' gibi genel bir cevap verene puan verilmez; uygun tek örnek 2 puandır.")])
 
@@ -946,6 +967,6 @@ o(tip="etkinlik tasarımı",z="zor",
      ("Mesajların bilimsel olarak doğru olduğundan emin olmak için kulübün izleyeceği yolu yazınız.",
       "Mesajlar güvenilir kaynaklarla (Sağlık Bakanlığı rehberi, ders kitabı) karşılaştırılır ve okul hemşiresi ya da bir diyetisyene danışılarak doğrulanır.",3,
       "Tek bir doğrulama yolu yazan öğrenciye 2 puan verilir."),
-     ("Haftanın öğrencilerin alışkanlıklarını değiştirip değiştirmediğini anlamak için kulüp nasıl bir ölçme yapmalıdır?",
+     ("Haftanın öğrencilerin alışkanlıklarını değiştirip değiştirmediğini gösterecek bir ölçme planı yazınız.",
       "Haftadan önce ve sonra aynı öğrencilere aynı anket uygulanır (ör. kahvaltı yapan, yeterli su içen öğrenci sayısı); sonuçlar karşılaştırılır.",3,
       "Yalnız haftadan sonra anket yapılacağını yazıp öncesiyle karşılaştırmayı belirtmeyen öğrenciye 1 puan verilir.")])

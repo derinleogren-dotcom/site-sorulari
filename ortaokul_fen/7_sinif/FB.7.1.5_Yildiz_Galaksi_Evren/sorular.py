@@ -228,9 +228,6 @@ CIZ={
  "P10":venn(["Gaz ve toz içerir","Kütle çekimiyle\nbir arada durur","Örneği: Samanyolu"],["Yıldızlar\niçerir"],
             ["Gökyüzündeki\ngörünüşe göre\nadlandırılır","Yıldızları birbirinden\nçok uzak olabilir","Örneği: Andromeda"],"Galaksi","Takımyıldız"),
  "P11":kavram_7115(),
- "P12":tablo(["Gök cismi","Dünya'ya yaklaşık uzaklığı"],
-             [["Güneş","8 ışık dakikası"],["Proxima Centauri","4,2 ışık yılı"],["Kutup Yıldızı","430 ışık yılı"],
-              ["Samanyolu'nun merkezi","26 000 ışık yılı"],["Andromeda","2 500 000 ışık yılı"]],gen=(5.0,2.4)),
  "P13":(cizgi([0,1,2,3,4],[[0,9.5,19,28.5,38]],["Işığın aldığı yol"],"Işığın yolculuk süresi (yıl)","Işığın aldığı yol\n(trilyon km)",stil=("-o",))[0],(5.4,3.2)),
  "P14":istasyon([("1. istasyon: Yıldız","Kendi ışığını ve ısısını üreten gök cismidir. Örnek: Güneş, Sirius."),
                  ("2. istasyon: Takımyıldız","Gökyüzünde birbirine yakın görünen yıldızların oluşturduğu şekildir. Örnek: Kraliçe."),
@@ -257,10 +254,8 @@ CIZ={
  "P33":zoom_paneller(),
  "P34":gorus_hatti(),
  # OYSS
- "P36":cift_ic_ice(),
  "P37":tablo(["Gök cismi","Dünya'ya yaklaşık uzaklığı","Samanyolu'nun içinde mi?"],
              [["Ay","1,3 ışık saniyesi","?"],["Güneş","8 ışık dakikası","?"],["Sirius","8,6 ışık yılı","?"],["Andromeda","2 500 000 ışık yılı","?"]],gen=(6.0,2.2)),
- "P39":kavram_7115(bos=True),
  "P41":(cubuk(["Dubhe","Merak","Phecda","Megrez","Alioth","Mizar","Alkaid"],[123,79,84,81,83,83,104],"Dünya'ya uzaklık (ışık yılı)",renk="#90caf9")[0],(6.0,3.2)),
  "P42":lamba_duzenek(),
  "P44":tablo(["İstasyon","Konu","Grubun yapacağı iş","Kullanılacak malzeme"],
@@ -268,10 +263,7 @@ CIZ={
               ["2","Takımyıldız","Büyükayı, Küçükayı, Kraliçe ve Avcı'yı gök atlasında bulup çizmek","Gök atlası, siyah karton, yıldız etiketi"],
               ["3","Galaksi","Samanyolu ve Andromeda için bilgi kartı hazırlamak","Fotoğraflar, bilgi kartı"],
               ["4","Evren","?","?"]],gen=(6.4,2.8),w=14,fs=8.6),
- "P45":tablo(["Işığın yolculuk süresi","Işığın aldığı yol (km)"],
-             [["1 saniye","300 000"],["1 dakika","?"],["1 saat","1 080 000 000"],["1 gün","?"],["1 yıl (365 gün)","yaklaşık 9,5 trilyon"]],gen=(4.8,2.4)),
- "P47":(takim_ozel(["buyukayi","kucukayi"],["X","Y"]),(5.0,2.2)),
-}
+ }
 
 # ---------------------------------------------------------------- Gemini istemleri
 _ISARET="Markers are small solid light-grey geometric symbols with a dark outline (star, triangle, circle, square), each placed beside the object with a thin light-grey leader line whose end touches the indicated object; use each symbol only once."
@@ -296,6 +288,36 @@ GEM={
 T=[]
 def t(**k): T.append(k)
 
+# ---- v3 denetim (22.12.2026): yeni görseller
+
+CIZ["P10"]=venn(["Gaz ve toz içerir","Kütle çekimiyle\nbir arada durur","Örneği: Samanyolu"],["Yıldızlar\niçerir"],["Gökyüzündeki\ngörünüşe göre\nadlandırılır","Dünya'dan bakınca\nbir şekle benzetilir","Örneği: Andromeda"],"Galaksi","Takımyıldız")
+CIZ["P70"]=tablo(["Galaksi","Çapı","Samanyolu'na uzaklığı"],
+    [["Samanyolu","100 000 ışık yılı","-"],["Andromeda","220 000 ışık yılı","2 500 000 ışık yılı"],["Üçgen","60 000 ışık yılı","2 700 000 ışık yılı"],["Büyük Macellan","30 000 ışık yılı","160 000 ışık yılı"]],w=24,gen=(6.0,2.4))
+def _klasor():
+    def f(ax):
+        S=[(0,"Evren",1),(1,"Samanyolu Galaksisi",1),(2,"Güneş Sistemi",1),(3,"Dünya",0),(3,"Mars",0),(3,"Kutup Yıldızı",0),(2,"Sirius",0),(2,"Andromeda",0)]
+        ax.set_xlim(-.3,8.2); ax.set_ylim(-len(S)+.3,.7); ax.axis("off")
+        for i,(d,t,kl) in enumerate(S):
+            x=d*1.1; y=-i
+            if d:
+                u=max(j for j in range(i) if S[j][0]==d-1); ax.plot([x-.78,x-.78,x-.1],[-u-.3,y,y],c="#888",lw=1.1,zorder=1)
+            if kl:
+                ax.add_patch(Rectangle((x,y-.25),.6,.46,fc="#ffe082",ec="#8d6e63",lw=1.1)); ax.add_patch(Rectangle((x,y+.21),.28,.1,fc="#ffe082",ec="#8d6e63",lw=1.1))
+            else:
+                ax.add_patch(Rectangle((x+.08,y-.28),.44,.56,fc="white",ec="#1565c0",lw=1.1)); ax.plot([x+.18,x+.42],[y+.08,y+.08],c="#1565c0",lw=1); ax.plot([x+.18,x+.42],[y-.08,y-.08],c="#1565c0",lw=1)
+            ax.text(x+.8,y,t,va="center",fontsize=10,weight="bold" if kl else "normal")
+        ax.add_patch(Rectangle((6.2,-1.25),.5,.4,fc="#ffe082",ec="#8d6e63")); ax.text(6.85,-1.05,"klasör",va="center",fontsize=9)
+        ax.add_patch(Rectangle((6.25,-2.28),.4,.5,fc="white",ec="#1565c0")); ax.text(6.85,-2.03,"fotoğraf",va="center",fontsize=9)
+    return (f,(5.8,3.4))
+CIZ["P71"]=_klasor()
+CIZ["P72"]=tablo(["Satırdaki yapı, sütundaki yapıyı kapsar mı?","K","L","M","N"],
+    [["K","-","Hayır","Evet","Hayır"],["L","Evet","-","Evet","Evet"],["M","Hayır","Hayır","-","Hayır"],["N","Evet","Hayır","Evet","-"]],w=22,gen=(5.8,2.4))
+CIZ["P73"]=tablo(["Sinyalin gönderildiği yer","Dünya'ya uzaklığı"],
+    [["Ay","1,3 ışık saniyesi"],["Mars (mesajın gönderildiği gün)","12 ışık dakikası"],["Proxima Centauri yıldızı","4,2 ışık yılı"]],w=32,gen=(5.4,1.9))
+CIZ["P74"]=tablo(["Yer","Aynı yedi yıldıza verilen ad"],
+    [["Eski Türkler","Yedigen"],["Fransa","Tencere"],["İngiltere","Saban"],["Kuzey Amerika","Büyük Kepçe"]],w=30,gen=(4.8,2.1))
+
+
 t(tip="hiyerarşi kurma",kalip="görselli",z="kolay",g="P01",
   k="Fen dersinde Duru, Dünya'nın evrendeki yerini iç içe kutularla gösteren bir çizim yaptı; iki kutunun adını yazmak yerine K ve L harflerini kullandı.\n\n**Duru'nun çiziminde K ve L ile gösterilen yapılar sırasıyla hangileridir?**",
   s=["Evren - Güneş Sistemi","Güneş Sistemi - Evren","Evren - Andromeda Galaksisi","Takımyıldız - Güneş Sistemi"],
@@ -304,14 +326,22 @@ t(tip="hiyerarşi kurma",kalip="görselli",z="kolay",g="P01",
        "Takımyıldız, gökyüzündeki görünüşe göre adlandırılan yıldız topluluğudur; galaksileri kapsayan bir yapı değildir."],
   coz="En dıştaki K kutusu Samanyolu Galaksisi'ni de içine aldığına göre bütün galaksileri kapsayan evrendir. Samanyolu ile Dünya arasındaki L kutusu, Güneş'i ve çevresinde dolanan gezegenleri içeren Güneş Sistemi'dir. 'Güneş Sistemi - Evren' en güçlü çeldiricidir; harflerin yerini karıştırıp büyükten küçüğe sırayı ters kuran öğrenciyi yakalar.")
 
-t(tip="model-benzetme",kalip="görselli",z="zor",g="P02",
-  k="Kerem, evinin Türkiye'deki konumu ile Dünya'nın evrendeki konumu arasında bir benzetme kurdu ve bunu tabloya aktardı. Tablonun her satırında birbirine karşılık gelen yapılar yer alıyor.\n\n**Kerem'in tablosundaki benzetmeye göre Türkiye'deki diğer mahallelerin evrendeki karşılığı hangisidir?**",
-  s=["Samanyolu'ndaki diğer yıldızlar ve çevrelerindeki gök cisimleri","Güneş Sistemi'ndeki diğer gezegenler",
-     "Evrendeki diğer galaksiler","Dünya'nın uydusu Ay"],
-  cel=[None,"Diğer gezegenler, mahalledeki diğer evlere karşılık gelir; çünkü Dünya da Güneş Sistemi'ndeki gezegenlerden biridir.",
-       "Diğer galaksiler, Türkiye'nin karşılığı Samanyolu olduğuna göre Dünya'daki diğer ülkelere karşılık gelir.",
-       "Ay, Dünya'nın çevresinde dolanır; benzetmede evin bir parçası ya da bahçesi gibi düşünülebilir, başka bir mahalle değildir."],
-  coz="Tabloda mahalle Güneş Sistemi'ne, Türkiye ise Samanyolu Galaksisi'ne karşılık gelmektedir. Türkiye'de birçok mahalle olduğu gibi Samanyolu'nda da Güneş gibi çok sayıda yıldız ve bu yıldızların çevresindeki gök cisimleri vardır. 'Güneş Sistemi'ndeki diğer gezegenler' en güçlü çeldiricidir; benzetmede bir basamak aşağıda kalarak mahalleyi değil evleri karşılaştıran öğrenciyi yakalar.")
+T.append({'tip': 'model-benzetme',
+ 'kalip': 'görselli',
+ 'z': 'zor',
+ 'g': 'P02',
+ 'k': "Kerem, evinin Türkiye'deki konumu ile Dünya'nın evrendeki konumu arasında bir benzetme kurdu ve bunu tabloya aktardı. Tablonun her satırında birbirine karşılık "
+      'gelen yapılar yer alıyor.\n'
+      '\n'
+      "**Kerem'in tablosundaki benzetmeye göre Türkiye'deki diğer mahallelerin evrendeki karşılığı hangisidir?**",
+ 's': ["Samanyolu'ndaki başka yıldız sistemleri", "Güneş Sistemi'ndeki diğer gezegenler", 'Evrendeki diğer galaksiler', "Dünya'nın uydusu Ay"],
+ 'cel': [None,
+         "Diğer gezegenler, mahalledeki diğer evlere karşılık gelir; çünkü Dünya da Güneş Sistemi'ndeki gezegenlerden biridir.",
+         "Diğer galaksiler, Türkiye'nin karşılığı Samanyolu olduğuna göre Dünya'daki diğer ülkelere karşılık gelir.",
+         "Ay, Dünya'nın çevresinde dolanır; benzetmede evin bir parçası ya da bahçesi gibi düşünülebilir, başka bir mahalle değildir."],
+ 'coz': "Tabloda mahalle Güneş Sistemi'ne, Türkiye ise Samanyolu Galaksisi'ne karşılık gelmektedir. Türkiye'de birçok mahalle olduğu gibi Samanyolu'nda da Güneş gibi "
+        "çok sayıda yıldız ve bu yıldızların çevresindeki gök cisimleri vardır. 'Güneş Sistemi'ndeki diğer gezegenler' en güçlü çeldiricidir; benzetmede bir basamak "
+        'aşağıda kalarak mahalleyi değil evleri karşılaştıran öğrenciyi yakalar.'})
 
 t(tip="veri yorumlama",kalip="grafikli",z="orta",g="P03",
   k="On üç yaşındaki Nisa, gözlem kulübünde beş yıldızın Dünya'ya uzaklığını sütun grafiğine aktardı. Işık yılı, ışığın bir yılda aldığı yoldur.\n\n**Nisa'nın grafiğine göre bu gece Nisa'nın gözüne ulaşan ışığı, Nisa doğmadan önce yola çıkmış olan yıldızlar hangileridir?**",
@@ -358,13 +388,22 @@ t(tip="sınıflandırma",kalip="görselli",z="kolay",g="P07",
        "Andromeda (5) ve Samanyolu (9) birer galaksidir; milyarlarca yıldızdan oluşurlar ama tek bir yıldız değildirler."],
   coz="Yıldızlar kendi ışığını ve ısısını üreten gök cisimleridir: Güneş (1), Kutup Yıldızı (3) ve Sirius (7). Ay ve gezegenler (Venüs, Mars) Güneş'ten aldıkları ışığı yansıtır; Andromeda ile Samanyolu galaksidir. '1, 3, 4 ve 7' en güçlü çeldiricidir; adında 'yıldız' geçen Venüs'ü yıldız sanan öğrenciyi yakalar.")
 
-t(tip="eşleştirme",kalip="görselli",z="kolay",g="P08",
-  k="Kart eşleştirme oyununda numaralı kartlarda kavramlar, harfli kartlarda ise tanımlar yazıyor.\n\n**Kartlar doğru eşleştirildiğinde hangisi elde edilir?**",
-  s=["1-c, 2-a, 3-d, 4-b","1-c, 2-d, 3-a, 4-b","1-a, 2-c, 3-d, 4-b","1-c, 2-a, 3-b, 4-d"],
-  cel=[None,"Takımyıldız kütle çekimiyle bir arada duran bir yapı değildir; d tanımı galaksiye aittir.",
-       "a tanımı takımyıldıza aittir; yıldız kendi ışığını üreten tek bir gök cismidir (c).",
-       "Galaksiler evrenin içindeki yapılardır; bütün galaksileri kapsayan b tanımı evrene aittir."],
-  coz="Yıldız kendi ışığını ve ısısını üreten gök cismidir (c). Takımyıldız gökyüzünde bir şekil oluşturuyormuş gibi görünen yıldız topluluğudur (a). Galaksi kütle çekimiyle bir arada tutulan milyarlarca yıldız, gaz ve tozdur (d); evren ise bütün galaksileri kapsar (b). '1-c, 2-d, 3-a, 4-b' en güçlü çeldiricidir; takımyıldızı gerçek bir yıldız topluluğu sanıp galaksiyle karıştıran öğrenciyi yakalar.")
+T.append({'tip': 'eşleştirme',
+ 'kalip': 'görselli',
+ 'z': 'kolay',
+ 'g': 'P08',
+ 'k': 'Fen dersinde kart eşleştirme oyunu oynanıyor. Takımlar, üzerinde kavram yazan numaralı kartları, üzerinde tanım yazan harfli kartlarla eşleştirip öğretmene tek '
+      'bir cevap söyleyecek.\n'
+      '\n'
+      '**Kartlar doğru eşleştirildiğinde hangisi elde edilir?**',
+ 's': ['1-c, 2-a, 3-d, 4-b', '1-c, 2-d, 3-a, 4-b', '1-a, 2-c, 3-d, 4-b', '1-c, 2-a, 3-b, 4-d'],
+ 'cel': [None,
+         'Takımyıldız kütle çekimiyle bir arada duran bir yapı değildir; d tanımı galaksiye aittir.',
+         'a tanımı takımyıldıza aittir; yıldız kendi ışığını üreten tek bir gök cismidir (c).',
+         'Galaksiler evrenin içindeki yapılardır; bütün galaksileri kapsayan b tanımı evrene aittir.'],
+ 'coz': 'Yıldız kendi ışığını ve ısısını üreten gök cismidir (c). Takımyıldız gökyüzünde bir şekil oluşturuyormuş gibi görünen yıldız topluluğudur (a). Galaksi kütle '
+        "çekimiyle bir arada tutulan milyarlarca yıldız, gaz ve tozdur (d); evren ise bütün galaksileri kapsar (b). '1-c, 2-d, 3-a, 4-b' en güçlü çeldiricidir; "
+        'takımyıldızı gerçek bir yıldız topluluğu sanıp galaksiyle karıştıran öğrenciyi yakalar.'})
 
 t(tip="D-Y değerlendirme",kalip="görselli",z="zor",g="P09",
   k="Ünite sonunda fen öğretmeni bir tanılayıcı dallanmış ağaç hazırladı. Öğrenci ilk ifadeden başlıyor; ifadeyi doğru bulursa D, yanlış bulursa Y okunu izliyor.\n\n**Bütün ifadeleri doğru değerlendiren bir öğrenci hangi çıkışa ulaşır?**",
@@ -374,13 +413,21 @@ t(tip="D-Y değerlendirme",kalip="görselli",z="zor",g="P09",
        "Güneş Sistemi'nin Samanyolu'nun içinde olmadığını düşünen ve Samanyolu'nun Güneş Sistemi'nin parçası olmadığını bilen öğrenci 4. çıkışa ulaşır."],
   coz="'Güneş bir yıldızdır.' doğrudur; D okuyla 'Güneş Sistemi, Samanyolu Galaksisi'nin içindedir.' ifadesine geçilir. Bu da doğrudur; D okuyla 'Andromeda, Samanyolu'nda bulunan bir yıldızdır.' ifadesine ulaşılır. Andromeda Samanyolu'nun dışında ayrı bir galaksidir; bu ifade yanlıştır ve Y okuyla 2. çıkışa varılır. '1' en güçlü çeldiricidir; Andromeda'yı gökyüzündeki bir yıldız sanan öğrenciyi yakalar.")
 
-t(tip="karşılaştırma",kalip="görselli",z="orta",g="P10",
-  k="Can, galaksi ile takımyıldızı karşılaştırmak için bir Venn şeması hazırladı; ancak bir bilgiyi yanlış bölüme yazdı.\n\n**Can'ın Venn şemasında yanlış bölüme yazılmış bilgi hangisidir?**",
-  s=["Örneği: Andromeda","Yıldızlar içerir","Örneği: Samanyolu","Yıldızları birbirinden çok uzak olabilir"],
-  cel=[None,"Hem galaksiler hem takımyıldızlar yıldızlardan oluştuğu için bu bilgi kesişimde doğru yerdedir.",
-       "Samanyolu bir galaksidir; yalnız galaksi bölümünde olması doğrudur.",
-       "Takımyıldızdaki yıldızlar yan yana görünse de Dünya'dan çok farklı uzaklıklarda olabilir; bu bilgi doğru bölümdedir."],
-  coz="Andromeda, Samanyolu gibi milyarlarca yıldız, gaz ve tozdan oluşan bir galaksidir; yalnız galaksi bölümüne yazılmalıdır. Takımyıldızlar ise gökyüzündeki görünüşe göre adlandırılan yıldız topluluklarıdır; örneğin Kraliçe ya da Avcı. 'Yıldızları birbirinden çok uzak olabilir' en güçlü çeldiricidir; takımyıldızdaki yıldızların uzayda da yan yana olduğunu sanan öğrenciyi yakalar.")
+T.append({'tip': 'karşılaştırma',
+ 'kalip': 'görselli',
+ 'z': 'orta',
+ 'g': 'P10',
+ 'k': 'Can, galaksi ile takımyıldızı karşılaştırmak için bir Venn şeması hazırladı; ancak bir bilgiyi yanlış bölüme yazdı.\n'
+      '\n'
+      "**Can'ın Venn şemasında yanlış bölüme yazılmış bilgi hangisidir?**",
+ 's': ['Örneği: Andromeda', 'Yıldızlar içerir', 'Örneği: Samanyolu', "Dünya'dan bakınca bir şekle benzetilir"],
+ 'cel': [None,
+         'Hem galaksiler hem takımyıldızlar yıldızlardan oluştuğu için bu bilgi kesişimde doğru yerdedir.',
+         'Samanyolu bir galaksidir; yalnız galaksi bölümünde olması doğrudur.',
+         "Bir şekle benzetilme yalnız takımyıldızın özelliğidir; galaksi, Dünya'dan nasıl göründüğüne bağlı olmayan gerçek bir yapıdır."],
+ 'coz': 'Andromeda, Samanyolu gibi milyarlarca yıldız, gaz ve tozdan oluşan bir galaksidir; yalnız galaksi bölümüne yazılmalıdır. Takımyıldızlar ise gökyüzündeki '
+        "görünüşe göre adlandırılan yıldız topluluklarıdır; örneğin Kraliçe ya da Avcı. 'Yıldızlar içerir' en güçlü çeldiricidir; takımyıldızı tek bir gök cismi sanan "
+        'öğrenci bu bilgiyi kesişimden çıkarmak ister.'})
 
 t(tip="kavram ilişkilendirme",kalip="görselli",z="zor",g="P11",
   k="Yıldız, galaksi ve evren kavramları arasındaki ilişkileri kavram haritasıyla gösteren Ece, üç kutuyu harflerle bıraktı.\n\n**Ece'nin kavram haritasında K, L ve M yerine sırasıyla hangi kavramlar yazılmalıdır?**",
@@ -391,13 +438,26 @@ t(tip="kavram ilişkilendirme",kalip="görselli",z="zor",g="P11",
        "Samanyolu bir takımyıldız değil galaksidir; Kraliçe de Samanyolu'nun komşusu değil, gökyüzündeki bir yıldız topluluğudur."],
   coz="Evren çok sayıda galaksi (K) içerir; Samanyolu bunların bir örneğidir. Samanyolu'na en yakın büyük komşu galaksi Andromeda'dır (L). Samanyolu yüz milyarlarca yıldız (M) içerir; Güneş bunlardan biridir ve Dünya Güneş'in çevresinde dolanır. 'Takımyıldızlar - Kraliçe - Yıldızlar' en güçlü çeldiricidir; gökyüzünde gördüğümüz yıldız topluluklarını galaksiyle karıştıran öğrenciyi yakalar.")
 
-t(tip="veriye dayalı çıkarım",kalip="görselli",z="orta",g="P12",
-  k="Planetaryum rehberi, bazı gök cisimlerinin Dünya'ya uzaklıklarını bir tabloda gösterdi ve Samanyolu Galaksisi'nin çapının yaklaşık 100 000 ışık yılı olduğunu söyledi.\n\n**Rehberin tablosundaki gök cisimlerinden hangisi Samanyolu Galaksisi'nin dışındadır?**",
-  s=["Andromeda","Samanyolu'nun merkezi","Kutup Yıldızı","Proxima Centauri"],
-  cel=[None,"26 000 ışık yılı büyük bir sayıdır, ancak galaksinin çapından (100 000 ışık yılı) küçüktür; merkez de galaksinin içindedir.",
-       "Kutup Yıldızı 430 ışık yılı uzaklıktadır; Samanyolu'ndaki yıldızlardan biridir.",
-       "Proxima Centauri Güneş'e en yakın yıldızdır; Samanyolu'nun içindedir."],
-  coz="Samanyolu'nun çapı yaklaşık 100 000 ışık yılıdır. Andromeda ise yaklaşık 2 500 000 ışık yılı uzaklıktadır; bu uzaklık galaksinin çapından çok büyük olduğundan Andromeda Samanyolu'nun dışında ayrı bir galaksidir. 'Samanyolu'nun merkezi' en güçlü çeldiricidir; tablodaki büyük sayıya bakıp bunu galaksinin dışı sanan öğrenciyi yakalar.")
+T.append({'tip': 'veriye dayalı çıkarım',
+ 'kalip': 'görselli',
+ 'z': 'orta',
+ 'g': 'P70',
+ 'kurgu': 'KG12',
+ 'islev': 'Öğrenci galaksilerin çapını ve uzaklığını yalnız görselden alır.',
+ 'k': "Spor salonunda galaksi maketi kuracak bir sınıf, Samanyolu'nu 10 cm çapında bir karton diskle gösterecek. Bu maketteki 1 cm, gerçekte 10 000 ışık yılına karşılık "
+      'geliyor. Öteki galaksiler de aynı ölçekle kesilip yerleştirilecek.\n'
+      '\n'
+      '**Maketteki hangi yerleştirme ölçeğe uygundur?**',
+ 's': ["Andromeda için 22 cm'lik disk, 2,5 m uzağa",
+       "Andromeda için 2,2 cm'lik disk, 25 cm uzağa",
+       "Üçgen için 6 cm'lik disk, 27 cm uzağa",
+       "Büyük Macellan için 3 cm'lik disk, 1,6 m uzağa"],
+ 'cel': [None,
+         "Çapı da uzaklığı da 10 000 yerine 100 000'e böler; iki değer de on kat küçük çıkar.",
+         "Diski doğru keser ama 2 700 000 : 10 000 = 270 cm'yi 27 cm okur; doğrusu 2,7 m'dir.",
+         "Diski doğru keser ama 160 000 : 10 000 = 16 cm'yi 1,6 m sanır; bu galaksi Samanyolu'na çok yakındır."],
+ 'coz': "Her değer 10 000'e bölünür. Andromeda'nın çapı 220 000 : 10 000 = 22 cm, uzaklığı 2 500 000 : 10 000 = 250 cm = 2,5 m olur. Üçgen 270 cm, Büyük Macellan 16 cm "
+        'uzağa konmalıdır. Maket, galaksilerin ayrı yapılar olduğunu ve aralarındaki uzaklığın çaplarından çok büyük olabildiğini gösterir.'})
 
 t(tip="veriye dayalı tahmin",kalip="grafikli",z="orta",g="P13",
   k="Matematik ve fen öğretmenleri birlikte, ışığın 1, 2, 3 ve 4 yılda aldığı yolu çizgi grafiğinde gösterdi. Güneş'e en yakın yıldız olan Proxima Centauri, Dünya'dan yaklaşık 4,2 ışık yılı uzaktadır.\n\n**Çizgi grafiğindeki verilere göre Proxima Centauri'nin Dünya'ya uzaklığı yaklaşık kaç kilometredir?**",
@@ -456,15 +516,25 @@ t(tip="gözlem yorumlama",kalip="görselli",z="orta",g="P18",
        "Güneş Sistemi'ndeki gök cisimleri ışık yılları değil, ışık dakikaları ya da saatleri kadar uzaktadır."],
   coz="Andromeda, Samanyolu'na en yakın büyük galaksilerden biridir; milyarlarca yıldız, gaz ve tozdan oluşur. Çok uzakta olduğu için çıplak gözle yalnız soluk bir leke, dürbünle oval bir ışık bulutu olarak görülür. 'Kraliçe takımyıldızının en parlak yıldızıdır' en güçlü çeldiricidir; gökyüzünde yan yana görünen cisimleri aynı topluluğun parçası sanan öğrenciyi yakalar.")
 
-t(tip="model-benzetme",kalip="görselli",z="zor",g="P19",
-  k="Ada, Dünya'nın evrendeki yerini anlatmak için iç içe geçen dört matruşka bebeğini kullandı: 1 numaralı en büyük bebek evreni, 2 Samanyolu'nu, 3 Güneş Sistemi'ni, 4 ise Dünya'yı temsil ediyor.\n\n**Ada'nın matruşka modelinin gerçeği yansıtmayan yönü hangisidir?**",
-  s=["Her bebeğin içinde yalnız bir bebek vardır; oysa evrende çok sayıda galaksi, Samanyolu'nda da çok sayıda yıldız bulunur.",
-     "En küçük bebek Dünya'yı temsil etmektedir.","En büyük bebek bütün yapıları içine alan evreni temsil etmektedir.",
-     "Bebekler, yapıların birbirinin içinde olduğunu göstermektedir."],
-  cel=[None,"Modeldeki yapılar arasında en küçüğü Dünya'dır; bu yönü gerçeğe uygundur.",
-       "Evren bütün galaksileri kapsar; en dıştaki bebekle gösterilmesi gerçeğe uygundur.",
-       "Dünya Güneş Sistemi'nin, Güneş Sistemi Samanyolu'nun, Samanyolu evrenin içindedir; iç içelik gerçeğe uygundur."],
-  coz="Matruşka modeli, yapıların birbirinin içinde olduğunu ve büyüklük sırasını iyi gösterir. Ancak her bebeğin içinde yalnız bir bebek vardır; gerçekte evrende sayısız galaksi, Samanyolu'nda yüz milyarlarca yıldız, Güneş Sistemi'nde de birden çok gezegen bulunur. 'Bebekler yapıların birbirinin içinde olduğunu gösterir' en güçlü çeldiricidir; modelin güçlü yönünü sınırlılık sanan öğrenciyi yakalar.")
+T.append({'tip': 'model-benzetme',
+ 'kalip': 'görselli',
+ 'z': 'zor',
+ 'g': 'P19',
+ 'k': "Ada, Dünya'nın evrendeki yerini anlatmak için iç içe geçen dört matruşka bebeğini kullandı: 1 numaralı en büyük bebek evreni, 2 Samanyolu'nu, 3 Güneş Sistemi'ni, "
+      "4 ise Dünya'yı temsil ediyor.\n"
+      '\n'
+      "**Ada'nın matruşka modelinin gerçeği yansıtmayan yönü hangisidir?**",
+ 's': ['Her bebekte tek bebek vardır; evrende ise çok sayıda galaksi bulunur.',
+       "En küçük bebek Dünya'yı temsil etmektedir.",
+       'En büyük bebek bütün yapıları içine alan evreni temsil etmektedir.',
+       'Bebekler, yapıların birbirinin içinde olduğunu göstermektedir.'],
+ 'cel': [None,
+         "Modeldeki yapılar arasında en küçüğü Dünya'dır; bu yönü gerçeğe uygundur.",
+         'Evren bütün galaksileri kapsar; en dıştaki bebekle gösterilmesi gerçeğe uygundur.',
+         "Dünya Güneş Sistemi'nin, Güneş Sistemi Samanyolu'nun, Samanyolu evrenin içindedir; iç içelik gerçeğe uygundur."],
+ 'coz': 'Matruşka modeli, yapıların birbirinin içinde olduğunu ve büyüklük sırasını iyi gösterir. Ancak her bebeğin içinde yalnız bir bebek vardır; gerçekte evrende '
+        "sayısız galaksi, Samanyolu'nda yüz milyarlarca yıldız, Güneş Sistemi'nde de birden çok gezegen bulunur. 'Bebekler yapıların birbirinin içinde olduğunu "
+        "gösterir' en güçlü çeldiricidir; modelin güçlü yönünü sınırlılık sanan öğrenciyi yakalar."})
 
 t(tip="karar",kalip="görselli",z="kolay",g="P20",
   k="Kamp gecesi pusulasını kaybeden Barış, gökyüzünden yararlanarak kuzey yönünü bulmak istiyor. Büyükayı'nın kepçesinin ucundaki iki yıldızdan çizilen kesikli çizgi bir yıldıza ulaşıyor.\n\n**Kuzey yönünü bulmak için Barış'ın hangi işaretli yıldıza bakması gerekir?**",
@@ -513,7 +583,7 @@ t(tip="model-benzetme",kalip="görselli",z="zor",g="P24",
   cel=[None,"Şemsiyedeki noktalar Büyükayı'nın kepçe, Kraliçe'nin W şeklini göstermektedir.",
        "Noktalar, gökyüzündeki konumlarına uygun olarak yerleştirilmiştir.",
        "Model, yıldızların Dünya'dan bakıldığında oluşturduğu görünüşü göstermek için yapılmıştır; bu yönü gerçeğe uygundur."],
-  coz="Şemsiyedeki bütün noktalar aynı yüzeyde, yani gözlemciden yaklaşık aynı uzaklıktadır. Gerçekte bir takımyıldızdaki yıldızlar Dünya'dan çok farklı uzaklıklardadır; yalnız Dünya'dan bakıldığında yan yana görünürler. Son seçenek en güçlü çeldiricidir; modelin amacını ve güçlü yönünü sınırlılığıyla karıştıran öğrenciyi yakalar.")
+  coz="Şemsiyedeki bütün noktalar aynı yüzeyde, yani gözlemciden yaklaşık aynı uzaklıktadır. Gerçekte bir takımyıldızdaki yıldızlar Dünya'dan çok farklı uzaklıklardadır; yalnız Dünya'dan bakıldığında yan yana görünürler. D seçeneği en güçlü çeldiricidir; modelin amacını ve güçlü yönünü sınırlılığıyla karıştıran öğrenciyi yakalar.")
 
 t(tip="neden-sonuç",kalip="görselli",z="orta",g="P25",
   k="Bozkırdaki bir çadırın üzerinde gece boyunca uzun pozlamayla çekilen fotoğrafta yıldızlar daire biçiminde izler bırakmış; yıldız işaretli tek bir yıldız ise neredeyse hiç iz bırakmamış. Eski Türkler bu yıldıza \"Demir Kazık\" adını vermiştir.\n\n**Fotoğraftaki yıldız işaretli gök cismi hangisidir ve ona neden \"Demir Kazık\" denmiş olabilir?**",
@@ -537,13 +607,22 @@ t(tip="veri yorumlama",kalip="görselli",z="orta",g="P29",
        "Çizelgede her gök cisminin ışığı farklı zamanlarda yola çıkmıştır; uzaklık arttıkça ışığın yolculuğu uzar."],
   coz="Çizelgeye göre Andromeda'dan bu gece gelen ışık yaklaşık 2,5 milyon yıl önce yola çıkmıştır; ilk modern insanlar ise yaklaşık 300 bin yıl önce ortaya çıkmıştır. Işık yola çıktığında Dünya'da henüz modern insanlar yoktu. 'Dinozorlar yaşıyordu' en güçlü çeldiricidir; iki büyük sayıyı (66 milyon ve 2,5 milyon) karşılaştırmadan 'çok eski' diye eşleştiren öğrenciyi yakalar.")
 
-t(tip="D-Y değerlendirme",kalip="görselli",z="orta",g="P30",
-  k="Yapılandırılmış grid etkinliğinde altı kutuya yıldız, galaksi ve evrenle ilgili ifadeler yazılmıştır.\n\n**Griddeki ifadelerden hangileri doğrudur?**",
-  s=["1, 2 ve 5","1, 2, 4 ve 5","2, 3 ve 6","1, 5 ve 6"],
-  cel=[None,"Işık yılı bir zaman değil, uzaklık birimidir; ışığın bir yılda aldığı yoldur.",
-       "Evrende yalnız iki değil, sayılamayacak kadar çok galaksi vardır; Güneş Sistemi de galaksinin merkezinde değildir.",
-       "Güneş Sistemi Samanyolu'nun merkezinden yaklaşık 26 000 ışık yılı uzaktadır."],
-  coz="Güneş Samanyolu'daki yıldızlardan biridir (1), Andromeda Samanyolu'na en yakın büyük galaksilerdendir (2) ve takımyıldızlardaki yıldızlar Dünya'dan farklı uzaklıklarda olabilir (5). Evrende çok sayıda galaksi vardır (3 yanlış), ışık yılı uzaklık birimidir (4 yanlış), Güneş Sistemi galaksinin merkezinde değildir (6 yanlış). '1, 2, 4 ve 5' en güçlü çeldiricidir; adındaki 'yıl' kelimesi nedeniyle ışık yılını zaman birimi sanan öğrenciyi yakalar.")
+T.append({'tip': 'D-Y değerlendirme',
+ 'kalip': 'görselli',
+ 'z': 'orta',
+ 'g': 'P30',
+ 'k': 'Destek odasındaki yapılandırılmış grid etkinliğinde altı kutuya yıldız, galaksi ve evrenle ilgili birer ifade yazılmıştır. Öğrenciler yalnız bilimsel olarak '
+      'doğru ifadelerin kutularını boyayacaktır.\n'
+      '\n'
+      '**Griddeki ifadelerden hangileri doğrudur?**',
+ 's': ['1, 2 ve 5', '1, 2, 4 ve 5', '2, 3 ve 6', '1, 5 ve 6'],
+ 'cel': [None,
+         'Işık yılı bir zaman değil, uzaklık birimidir; ışığın bir yılda aldığı yoldur.',
+         'Evrende yalnız iki değil, sayılamayacak kadar çok galaksi vardır; Güneş Sistemi de galaksinin merkezinde değildir.',
+         "Güneş Sistemi Samanyolu'nun merkezinden yaklaşık 26 000 ışık yılı uzaktadır."],
+ 'coz': "Güneş Samanyolu'daki yıldızlardan biridir (1), Andromeda Samanyolu'na en yakın büyük galaksilerdendir (2) ve takımyıldızlardaki yıldızlar Dünya'dan farklı "
+        'uzaklıklarda olabilir (5). Evrende çok sayıda galaksi vardır (3 yanlış), ışık yılı uzaklık birimidir (4 yanlış), Güneş Sistemi galaksinin merkezinde değildir '
+        "(6 yanlış). '1, 2, 4 ve 5' en güçlü çeldiricidir; adındaki 'yıl' kelimesi nedeniyle ışık yılını zaman birimi sanan öğrenciyi yakalar."})
 
 t(tip="gözlem yorumlama",kalip="görselli",z="zor",g="P31",
   k="Bir gözlemevinin yakınında çekilen fotoğrafta Samanyolu, gökyüzünde parlak bir şerit olarak görülüyor. Şeridin ortasında ise yer yer yıldızların görünmediği karanlık bölgeler var.\n\n**Fotoğraftaki üçgen işaretli karanlık bölgeler için en uygun açıklama hangisidir?**",
@@ -638,16 +717,24 @@ t(tip="neden-sonuç",kalip="uzun şıklı",z="orta",
        "Andromeda milyarlarca yıldız içerir; soru kökünde de Samanyolu'ndan fazla yıldız içerdiği belirtilmiştir."],
   coz="Bir ışık kaynağı ne kadar uzaktaysa o kadar sönük ve küçük görünür. Andromeda, yaklaşık 2,5 milyon ışık yılı uzaklıktaki ayrı bir galaksidir; bu çok büyük uzaklık nedeniyle milyarlarca yıldızının ışığı bize soluk bir leke olarak ulaşır. 'Samanyolu'nun içinde başka yıldızların arkasında kalması' en güçlü çeldiricidir; Andromeda'yı Samanyolu'nun bir parçası sanan öğrenciyi yakalar.")
 
-t(tip="varsayım",kalip="uzun şıklı",z="zor",
-  k="Fen dersinde öğretmen bir düşünce deneyi önerdi: \"Işık, bulunduğu yerden başka bir yere hiç zaman geçmeden anında ulaşsaydı...\"\n\n**Bu varsayım doğru olsaydı aşağıdakilerden hangisi gerçekleşirdi?**",
-  s=["Andromeda'yı 2,5 milyon yıl önceki hâliyle değil, şu anki hâliyle görürdük.",
-     "Andromeda gökyüzünde hiç görülemezdi.",
-     "Yıldızlar Dünya'ya daha yakın olurdu.",
-     "Gece gökyüzünde Samanyolu şeridi kaybolurdu."],
-  cel=[None,"Işık anında ulaşsaydı Andromeda'nın ışığı yine gözümüze gelirdi; görünmez olmazdı.",
-       "Işığın hızı yıldızların uzaklığını değiştirmez; yalnız ışığın yolculuk süresini etkiler.",
-       "Samanyolu şeridi galaksinin diskindeki yıldızların ışığından oluşur; ışık anında gelse de bu yıldızlar görülmeye devam ederdi."],
-  coz="Gerçekte ışığın da bir hızı vardır; Andromeda'dan gelen ışık bize yaklaşık 2,5 milyon yılda ulaşır, yani Andromeda'yı 2,5 milyon yıl önceki hâliyle görürüz. Işık anında ulaşsaydı gök cisimlerini şu anki hâlleriyle görürdük. 'Yıldızlar Dünya'ya daha yakın olurdu' en güçlü çeldiricidir; ışık yılı ile ifade edilen uzaklığı ışığın hızına bağlı olarak değişen bir şey sanan öğrenciyi yakalar.")
+T.append({'tip': 'varsayım',
+ 'kalip': 'uzun şıklı',
+ 'z': 'zor',
+ 'kurgu': 'KG5',
+ 'k': "Bir gök bilim öyküsünde yazar, Güneş Sistemi'nin yerini değiştiriyor: Güneş Sistemi artık Samanyolu'nun diskinin içinde değil, diskin çok yukarısında ve "
+      "galaksinin dışındadır. Dünya'daki öykü kahramanı gece başını kaldırıp Samanyolu'nu arıyor.\n"
+      '\n'
+      '**Öyküdeki gökyüzünde Samanyolu nasıl görünürdü?**',
+ 's': ['Merkezi parlak, kolları seçilen yuvarlak bir disk gibi',
+       'Gökyüzünü boydan boya geçen daha parlak bir şerit gibi',
+       'Birbirine çok yakın duran birkaç parlak yıldız gibi',
+       'Görünmezdi; galaksiyi görmek için içinde olmak gerekir'],
+ 'cel': [None,
+         'Şerit görüntüsünü galaksinin kendi biçimi sanır; şerit, diske içinden baktığımız için oluşur.',
+         'Galaksiyi takımyıldız gibi düşünür; Samanyolu yüz milyarlarca yıldızdan oluşur, birkaç yıldızla görünmez.',
+         "Dışarıdaki galaksilerin görülemeyeceğini sanır; Samanyolu'nun dışındaki Andromeda buradan görülebilmektedir."],
+ 'coz': 'Samanyolu ince ve geniş bir disktir; merkezi yoğun, çevresi sarmal kolludur. Bugün diskin içinde olduğumuz için yıldızları üst üste gelen bir şerit görürüz. '
+        'Diskin yukarısından bakan biri ise diski karşıdan görür; merkezdeki parlak bölge ve kollar seçilebilir.'})
 
 t(tip="varsayım",kalip="bağlam",z="zor",
   k="Bir bilim kurgu öyküsünde, Andromeda Galaksisi'nde yaşayan gök bilimciler çok güçlü bir teleskopla Dünya'yı gözlüyor. Andromeda, Dünya'dan yaklaşık 2,5 milyon ışık yılı uzaktadır.\n\n**Öyküdeki gök bilimciler bugün Dünya'ya baksaydı ne görürlerdi?**",
@@ -660,25 +747,39 @@ t(tip="varsayım",kalip="bağlam",z="zor",
        "Dünya, Samanyolu Galaksisi'nin içindedir."],
   coz="Işığın Dünya'dan Andromeda'ya ulaşması yaklaşık 2,5 milyon yıl sürer. Bu nedenle oradaki gözlemcilere bugün ulaşan ışık, Dünya'dan 2,5 milyon yıl önce çıkmıştır; o dönemde Dünya'da henüz modern insanlar ve şehirler yoktu. 'Dünya'nın bugünkü hâlini' en güçlü çeldiricidir; ışığın yolculuğunun zaman aldığını yalnız Dünya'dan bakarken düşünen öğrenciyi yakalar.")
 
-t(tip="hata bulma",kalip="bağlam",z="kolay",
-  k="Performans görevi raporunda Ahmet şu cümleyi yazdı: \"Güneş Sistemi'nde milyarlarca galaksi bulunur; Samanyolu Galaksisi de bunlardan biridir.\"\n\n**Ahmet'in cümlesindeki hata hangisidir?**",
-  s=["Galaksiler Güneş Sistemi'nde değil evrende bulunur; Güneş Sistemi ise Samanyolu'nun içindedir.",
-     "Samanyolu bir galaksi değil, bir takımyıldızdır.",
-     "Evrende milyarlarca değil, yalnız birkaç galaksi vardır.",
-     "Galaksiler yıldız değil, yalnız gezegen içerir."],
-  cel=[None,"Samanyolu, yüz milyarlarca yıldız içeren bir galaksidir; takımyıldız değildir.",
-       "Evrende sayılamayacak kadar çok galaksi vardır.",
-       "Galaksiler milyarlarca yıldız, gaz ve toz içerir."],
-  coz="Ahmet büyüklük sırasını ters kurmuştur: Güneş Sistemi, Samanyolu Galaksisi'nin içinde yer alan küçük bir sistemdir; milyarlarca galaksi ise evrende bulunur. Doğru cümle 'Evrende milyarlarca galaksi bulunur; Samanyolu da bunlardan biridir.' olmalıdır. 'Samanyolu bir takımyıldızdır' en güçlü çeldiricidir; gökyüzündeki görünüşleri nedeniyle iki kavramı karıştıran öğrenciyi yakalar.")
+T.append({'tip': 'hata bulma',
+ 'kalip': 'bağlam',
+ 'z': 'kolay',
+ 'k': 'Performans görevi raporunda Ahmet şu cümleyi yazdı: "Güneş Sistemi\'nde milyarlarca galaksi bulunur; Samanyolu Galaksisi de bunlardan biridir."\n'
+      '\n'
+      "**Ahmet'in cümlesindeki hata hangisidir?**",
+ 's': ["Galaksiler Güneş Sistemi'nde değil, evrende bulunur.",
+       'Samanyolu bir galaksi değil, bir takımyıldızdır.',
+       'Evrende milyarlarca değil, yalnız birkaç galaksi vardır.',
+       'Galaksiler yıldız değil, yalnız gezegen içerir.'],
+ 'cel': [None,
+         'Samanyolu, yüz milyarlarca yıldız içeren bir galaksidir; takımyıldız değildir.',
+         'Evrende sayılamayacak kadar çok galaksi vardır.',
+         'Galaksiler milyarlarca yıldız, gaz ve toz içerir.'],
+ 'coz': "Ahmet büyüklük sırasını ters kurmuştur: Güneş Sistemi, Samanyolu Galaksisi'nin içinde yer alan küçük bir sistemdir; milyarlarca galaksi ise evrende bulunur. "
+        "Doğru cümle 'Evrende milyarlarca galaksi bulunur; Samanyolu da bunlardan biridir.' olmalıdır. 'Samanyolu bir takımyıldızdır' en güçlü çeldiricidir; "
+        'gökyüzündeki görünüşleri nedeniyle iki kavramı karıştıran öğrenciyi yakalar.'})
 
-t(tip="olumsuz kök",kalip="bağlam",z="kolay",
-  k="Bir bilgi yarışmasında \"Samanyolu Galaksisi\" kategorisi için bazı ipuçları hazırlandı.\n\n**Yarışmadaki ipuçlarından hangisi Samanyolu için <u>söylenemez</u>?**",
-  s=["Evrendeki tek galaksidir.","Güneş Sistemi'ni içinde barındırır.",
-     "Yüz milyarlarca yıldız, gaz ve toz içerir.","Karanlık gecelerde gökyüzünde soluk bir ışık şeridi olarak görülür."],
-  cel=[None,"Güneş Sistemi, Samanyolu'nun kollarından birinde yer alır; bu ipucu doğrudur.",
-       "Samanyolu yüz milyarlarca yıldız, gaz ve tozdan oluşur; bu ipucu doğrudur.",
-       "Karanlık ve açık gecelerde Samanyolu gökyüzünde soluk bir şerit gibi görülür; bu ipucu doğrudur."],
-  coz="Samanyolu; Güneş Sistemi'ni de içine alan, yüz milyarlarca yıldız, gaz ve tozdan oluşan bir galaksidir ve karanlık gecelerde soluk bir şerit olarak görülür. Ancak evrendeki tek galaksi değildir; Andromeda gibi sayısız galaksi daha vardır. 'Gökyüzünde ışık şeridi olarak görülür' en güçlü çeldiricidir; şehirde hiç görmediği için bu bilgiyi yanlış sanan öğrenciyi yakalar.")
+T.append({'tip': 'olumsuz kök',
+ 'kalip': 'bağlam',
+ 'z': 'kolay',
+ 'kurgu': 'KG10',
+ 'k': 'Yayla kampında gökyüzünü izleyen Asil, "Geceleyin gördüğümüz her ışıklı nokta bir yıldızdır." dedi. Ablası bu genellemenin yanlış olduğunu göstermek için '
+      'gökyüzünden örnekler veriyor.\n'
+      '\n'
+      "**Hangi örnek Asil'in genellemesini <u>çürütmez</u>?**",
+ 's': ['Sirius', 'Venüs', 'Andromeda', 'Uluslararası Uzay İstasyonu'],
+ 'cel': [None,
+         "Çoban Yıldızı adına bakıp Venüs'ü yıldız sayar; Venüs ışığı yansıtan bir gezegendir, genellemeyi çürütür.",
+         'Soluk lekeyi tek bir yıldız sanır; Andromeda milyarlarca yıldızdan oluşan bir galaksidir, genellemeyi çürütür.',
+         'Gökyüzünde kayan parlak noktayı yıldız sanır; istasyon Güneş ışığını yansıtan bir araçtır, genellemeyi çürütür.'],
+ 'coz': 'Genellemeyi çürütmek için ışıklı görünen ama yıldız olmayan bir örnek gerekir. Venüs bir gezegen, Andromeda bir galaksi, Uluslararası Uzay İstasyonu ise insan '
+        'yapımı bir araçtır; üçü de genellemeyi çürütür. Sirius kendi ışığını üreten bir yıldız olduğu için genellemeye uyar, onu çürütmez.'})
 
 t(tip="olumsuz kök",kalip="uzun şıklı",z="orta",
   k="Okul gazetesi için Andromeda Galaksisi'ni tanıtan bir yazı hazırlayan Tuğçe, yazısına bazı bilgiler ekledi.\n\n**Tuğçe'nin eklediği bilgilerden hangisi <u>yanlıştır</u>?**",
@@ -691,38 +792,61 @@ t(tip="olumsuz kök",kalip="uzun şıklı",z="orta",
        "Bu bilgi doğrudur; Andromeda karanlık gecelerde soluk bir leke gibi görülebilen en uzak gök cisimlerindendir."],
   coz="Andromeda, milyarlarca yıldızdan oluşan ayrı bir galaksidir; tek bir yıldız değildir. Gökyüzünde Kraliçe takımyıldızının yakınında görünür, ancak Kraliçe'nin yıldızları Samanyolu'nda, Andromeda ise çok daha uzaktadır. 'Işığı 2,5 milyon yıl önce yola çıkmıştır' en güçlü çeldiricidir; ışık yılı ile ışığın yolculuk süresi arasındaki ilişkiyi kuramayan öğrenciyi yakalar.")
 
-t(tip="karar",kalip="uzun şıklı",z="kolay",
-  k="Gözlem kulübü, üyelerinin Samanyolu'nu çıplak gözle görebileceği bir gece gözlemi planlıyor.\n\n**Kulübün yapacağı planlardan hangisi Samanyolu'nu görmek için en uygundur?**",
-  s=["Ay'ın görünmediği açık bir gecede, şehir ışıklarından uzak, yüksek ve karanlık bir yerde gözlem yapmak",
-     "Dolunay gecesinde, şehir merkezindeki bir parkta gözlem yapmak",
-     "Bulutlu bir gecede, okulun ışıklı bahçesinde gözlem yapmak",
-     "Gün batımından hemen önce, açık bir alanda gözlem yapmak"],
-  cel=[None,"Dolunayın ışığı ve şehir ışıkları gökyüzünü aydınlatır; soluk Samanyolu şeridi görülmez.",
-       "Bulutlar yıldızların ışığını engeller; okul bahçesinin ışıkları da gökyüzünü aydınlatır.",
-       "Gün batımından önce gökyüzü aydınlıktır; yıldızlar ve Samanyolu görülmez."],
-  coz="Samanyolu soluk bir ışık şerididir; görülebilmesi için gökyüzünün çok karanlık ve açık olması gerekir. Ay'sız bir gecede, şehir ışıklarından uzak, yüksek bir yer bu koşulları en iyi sağlar. 'Dolunay gecesinde parkta' en güçlü çeldiricidir; dolunayın gökyüzünü aydınlattığını düşünmeyip 'parlak gece daha iyi görünür' diyen öğrenciyi yakalar.")
+T.append({'tip': 'karar',
+ 'kalip': 'uzun şıklı',
+ 'z': 'kolay',
+ 'kurgu': 'KG8',
+ 'k': 'Bilim müzesindeki yeni sergide üç salon var: Yıldızlar, Takımyıldızlar ve Galaksiler. Gönüllü rehber Umay, fotoğrafların altındaki açıklamaları okuyarak '
+      'Galaksiler salonuna asılacak fotoğrafı seçecek.\n'
+      '\n'
+      '**Umay hangi açıklamanın bulunduğu fotoğrafı bu salona asmalıdır?**',
+ 's': ['Kütle çekimiyle bir arada duran milyarlarca yıldız, gaz ve toz',
+       "Dünya'dan bakıldığında W harfine benzeyen beş parlak yıldız",
+       'Çevresinde gezegenler dolanan, kendi ışığını üreten gök cismi',
+       'Kuzey yönünde, gece boyunca hemen hemen aynı yerde görünen yıldız'],
+ 'cel': [None,
+         'Birden çok yıldızı galaksi için yeterli sayar; W biçimli beş yıldız Kraliçe takımyıldızıdır.',
+         'Gezegenlerin varlığını galaksi olma ölçütü sanır; bu açıklama Güneş gibi tek bir yıldızı anlatır.',
+         "Ünlü bir gök cismini galaksiyle karıştırır; anlatılan cisim Kutup Yıldızı'dır ve Samanyolu'nun içindedir."],
+ 'coz': 'Galaksi; milyarlarca yıldızın, gazın ve tozun kütle çekimiyle bir arada durduğu yapıdır. W biçiminde görünen beş yıldız bir takımyıldız, çevresinde gezegenler '
+        "dolanan ve ışık üreten cisim tek bir yıldızdır. Kuzeyde yeri değişmeyen yıldız da Kutup Yıldızı'dır; bunlar öteki salonlara aittir."})
 
-t(tip="kavram tanımlama",kalip="uzun şıklı",z="kolay",
-  k="Bir sözlük uygulaması hazırlayan öğrenciler, \"evren\" kavramı için dört farklı tanım önerdi.\n\n**Önerilen tanımlardan hangisi \"evren\" kavramını en doğru biçimde açıklar?**",
-  s=["Bütün galaksileri, yıldızları, gezegenleri, gaz ve tozu, boşluğu ve enerjiyi kapsayan bütün",
-     "Güneş ile çevresinde dolanan gezegenlerin oluşturduğu sistem",
-     "Gece gökyüzünde gördüğümüz bütün yıldızların oluşturduğu galaksi",
-     "Dünya'nın atmosferinin dışında kalan boşluk"],
-  cel=[None,"Bu tanım Güneş Sistemi'ne aittir; evren Güneş Sistemi'nden çok büyüktür.",
-       "Bu tanım Samanyolu Galaksisi'ne yakındır; evren sayısız galaksiyi kapsar.",
-       "Evren yalnız boşluk değildir; galaksiler, yıldızlar ve gezegenler de evrenin parçasıdır."],
-  coz="Evren; bütün galaksileri, yıldızları, gezegenleri, gaz ve tozu, aradaki boşluğu ve enerjiyi kapsayan en büyük bütündür. Güneş Sistemi ve Samanyolu Galaksisi evrenin içindeki yapılardır. 'Gece gördüğümüz bütün yıldızların oluşturduğu galaksi' en güçlü çeldiricidir; evreni yalnız içinde bulunduğumuz galaksi sanan öğrenciyi yakalar.")
+T.append({'tip': 'kavram tanımlama',
+ 'kalip': 'uzun şıklı',
+ 'z': 'kolay',
+ 'kurgu': 'KG9',
+ 'k': 'Sözlük hazırlayan bir grup, evren maddesine şu cümleyi yazdı: "Evren, bütün galaksilerin toplamıdır." Danışman öğretmen cümlenin yanlış olmadığını ama eksik '
+      'kaldığını, bir cümle daha eklenmesi gerektiğini söyledi.\n'
+      '\n'
+      '**Tanımı bilimsel olarak tamamlayan cümle hangisidir?**',
+ 's': ['Galaksilerin arasındaki boşluk ve enerji de evrene dâhildir.',
+       'Galaksilerin arasındaki boşluk evrenin dışında kalır.',
+       "Evrenin en büyük galaksisi Samanyolu, merkezi de Güneş'tir.",
+       'Evrene yalnız çıplak gözle görülebilen galaksiler dâhildir.'],
+ 'cel': [None,
+         'Evreni yalnız gök cisimlerinden oluşmuş sayar; galaksilerin arasındaki boşluk da evrenin parçasıdır.',
+         "Bulunduğumuz yeri merkez sanır; Güneş, Samanyolu'nun bile merkezinde değildir ve Andromeda Samanyolu'ndan büyüktür.",
+         'Görmediğini yok sayar; teleskoplar çıplak gözle görülmeyen sayısız galaksiyi göstermiştir.'],
+ 'coz': 'Evren; bütün galaksileri, yıldızları, gezegenleri, gaz ve tozu, bunların arasındaki boşluğu ve enerjiyi kapsayan bütündür. Grubun cümlesi yalnız galaksileri '
+        'saydığı için boşluk ve enerji dışarıda kalmıştır. Eklenmesi gereken cümle bu eksikliği giderir; öteki cümleler tanıma yanlış bilgi katar.'})
 
-t(tip="karşılaştırma",kalip="uzun şıklı",z="orta",
-  k="Fen öğretmeni, galaksi ile takımyıldız arasındaki temel farkı tek bir cümleyle yazmalarını istedi.\n\n**Galaksi ile takımyıldız arasındaki temel farkı doğru veren cümle hangisidir?**",
-  s=["Galaksi kütle çekimiyle bir arada tutulan gerçek bir yapıdır; takımyıldız ise yıldızların yalnız Dünya'dan görünüşüne göre oluşturulmuş bir şekildir.",
-     "Galaksi yalnız gaz ve tozdan, takımyıldız ise yalnız yıldızlardan oluşur.",
-     "Takımyıldızlar galaksilerden daha büyük yapılardır.",
-     "Galaksiler yalnız teleskopla, takımyıldızlar ise yalnız çıplak gözle görülebilir."],
-  cel=[None,"Galaksiler milyarlarca yıldızı da içerir; yalnız gaz ve tozdan oluşmaz.",
-       "Takımyıldızdaki yıldızların hepsi Samanyolu Galaksisi'nin içindedir; takımyıldız galaksiden çok küçüktür.",
-       "Samanyolu ve Andromeda çıplak gözle görülebilir; ayrıca bu bir görülme yolu farkıdır, yapıların temel farkı değildir."],
-  coz="Galaksi; milyarlarca yıldız, gaz ve tozun kütle çekimiyle bir arada durduğu gerçek bir yapıdır. Takımyıldız ise Dünya'dan bakıldığında yan yana görünen yıldızlara insanların verdiği addır; bu yıldızlar uzayda birbirinden çok uzak olabilir. 'Takımyıldızlar galaksilerden büyüktür' en güçlü çeldiricidir; gökyüzünde geniş bir alanı kaplayan takımyıldızı gerçekte de büyük sanan öğrenciyi yakalar.")
+T.append({'tip': 'karşılaştırma',
+ 'kalip': 'uzun şıklı',
+ 'z': 'orta',
+ 'k': 'Fen öğretmeni, galaksi ile takımyıldız arasındaki temel farkı tek bir cümleyle yazmalarını istedi.\n'
+      '\n'
+      '**Galaksi ile takımyıldız arasındaki temel farkı doğru veren cümle hangisidir?**',
+ 's': ["Galaksi kütle çekimiyle bir arada durur; takımyıldız ise Dünya'dan görünen bir şekildir.",
+       'Galaksi yalnız gaz ve tozdan, takımyıldız ise yalnız yıldızlardan oluşur.',
+       'Takımyıldızlar galaksilerden daha büyük yapılardır.',
+       'Galaksiler yalnız teleskopla, takımyıldızlar ise yalnız çıplak gözle görülebilir.'],
+ 'cel': [None,
+         'Galaksiler milyarlarca yıldızı da içerir; yalnız gaz ve tozdan oluşmaz.',
+         "Takımyıldızdaki yıldızların hepsi Samanyolu Galaksisi'nin içindedir; takımyıldız galaksiden çok küçüktür.",
+         'Samanyolu ve Andromeda çıplak gözle görülebilir; ayrıca bu bir görülme yolu farkıdır, yapıların temel farkı değildir.'],
+ 'coz': "Galaksi; milyarlarca yıldız, gaz ve tozun kütle çekimiyle bir arada durduğu gerçek bir yapıdır. Takımyıldız ise Dünya'dan bakıldığında yan yana görünen "
+        "yıldızlara insanların verdiği addır; bu yıldızlar uzayda birbirinden çok uzak olabilir. 'Takımyıldızlar galaksilerden büyüktür' en güçlü çeldiricidir; "
+        'gökyüzünde geniş bir alanı kaplayan takımyıldızı gerçekte de büyük sanan öğrenciyi yakalar.'})
 
 t(tip="model-benzetme",kalip="bağlam",z="orta",
   k="Kıyıda kum tanelerine bakan Furkan, öğretmeninin \"Güneş, Samanyolu'nda bu plajdaki kum tanelerinden biri gibidir.\" sözünü hatırladı.\n\n**Öğretmenin benzetmesi Güneş ile ilgili hangi bilgiyi anlatmaya uygundur?**",
@@ -735,75 +859,117 @@ t(tip="model-benzetme",kalip="bağlam",z="orta",
        "Kum tanesi benzetmesi Güneş'in sayıca çok olan yıldızlardan biri olduğunu anlatır; Güneş bir yıldızdır."],
   coz="Plajda sayılamayacak kadar çok kum tanesi vardır ve her biri bunlardan yalnız biridir. Güneş de Samanyolu'ndaki yüz milyarlarca yıldızdan biridir; galaksinin içinde sıradan bir yıldızdır. 'Güneş Samanyolu'nun merkezindedir' en güçlü çeldiricidir; Güneş'i Güneş Sistemi'nin merkezinde gördüğü için galaksinin de merkezinde sanan öğrenciyi yakalar.")
 
-t(tip="hiyerarşi kurma",kalip="bağlam",z="kolay",
-  k="Yıldız, galaksi ve evren kavramlarını küçükten büyüğe sıralayan Berk, Güneş Sistemi'ni bu sıralamada nereye koyacağına karar veremedi.\n\n**Güneş Sistemi bu sıralamada en doğru biçimde nereye yerleştirilir?**",
-  s=["Yıldız düzeyine; Güneş adlı yıldız ve çevresindeki gök cisimleri olarak galaksinin içine",
-     "Galaksi ile evren arasına; galaksileri içine alan bir yapı olarak",
-     "Evrenden sonraya; evreni de kapsayan en büyük yapı olarak",
-     "Hiçbir yere; çünkü Güneş Sistemi evrende yer almaz"],
-  cel=[None,"Güneş Sistemi galaksileri kapsamaz; Samanyolu'nun içindeki çok küçük bir sistemdir.",
-       "Evren her şeyi kapsayan en büyük bütündür; ondan büyük bir yapı yoktur.",
-       "Güneş Sistemi de evrenin bir parçasıdır."],
-  coz="Güneş Sistemi, bir yıldız olan Güneş ile onun çevresinde dolanan gezegenler ve diğer gök cisimlerinden oluşur; bu nedenle yıldız düzeyinde yer alır. Güneş Sistemi Samanyolu Galaksisi'nin, Samanyolu da evrenin içindedir. 'Galaksi ile evren arasına' en güçlü çeldiricidir; Güneş Sistemi'ni galaksiden büyük sanan öğrenciyi yakalar.")
+T.append({'tip': 'hiyerarşi kurma',
+ 'kalip': 'bağlam',
+ 'z': 'kolay',
+ 'kurgu': 'KG5',
+ 'k': 'Planetaryum tabletindeki uygulama bütün evreni göstererek açılıyor. Her dokunuş, dokunulan yapının içine girip onu oluşturan yapıları gösteriyor. İpek ilk '
+      "dokunuşta Andromeda'yı seçti; ikinci dokunuşta ekrandaki yapılardan birine girecek.\n"
+      '\n'
+      "**İpek'in ikinci dokunuşta seçebileceği yapı hangisidir?**",
+ 's': ["Andromeda'daki bir yıldız", 'Güneş Sistemi', 'Kutup Yıldızı', 'Samanyolu Galaksisi'],
+ 'cel': [None,
+         "Her galaksinin içinde Güneş Sistemi olduğunu sanır; Güneş Sistemi Andromeda'nın değil Samanyolu'nun içindedir.",
+         "Gökyüzünde gördüğü yıldızı Andromeda'ya ait sayar; Kutup Yıldızı Samanyolu'ndaki yıldızlardandır.",
+         'İki galaksiyi iç içe düşünür; Samanyolu ile Andromeda evrende ayrı ayrı duran komşu galaksilerdir.'],
+ 'coz': 'Uygulama her dokunuşta bir basamak içeri girer: evrenden galaksiye, galaksiden yıldızlara. İlk dokunuşta Andromeda seçildiğine göre ekranda yalnız '
+        "Andromeda'nın içindeki yıldızlar, gaz ve toz vardır. Güneş Sistemi ve Kutup Yıldızı Samanyolu'nun içindedir; Samanyolu ise Andromeda'nın dışındaki başka bir "
+        'galaksidir.'})
 
-t(tip="deney tasarımı",kalip="uzun şıklı",z="zor",
-  k="Samanyolu'nun neden gökyüzünde bir şerit gibi göründüğünü sınıfa göstermek isteyen bir grup, farklı model önerileri hazırladı.\n\n**Grubun önerilerinden hangisi bu amaca en uygundur?**",
-  s=["Yuvarlak, düz bir tepsiye boncukları eşit aralıklarla dizip gözü tepsinin ortasına, tepsi düzlemine koyarak çevreye bakmak",
-     "Bir topun yüzeyine boncukları eşit aralıklarla yapıştırıp topu uzaktan incelemek",
-     "Boncukları tek bir düz çizgi boyunca dizip çizginin ucundan bakmak",
-     "Boncukları bir kavanoza rastgele doldurup kavanoza yukarıdan bakmak"],
-  cel=[None,"Gözlemci topun dışında kalır; ayrıca Samanyolu top değil, ince bir disktir.",
-       "Samanyolu tek sıra yıldızdan oluşmaz; bu model her yönde yalnız tek bir boncuk sırası gösterir.",
-       "Kavanozdaki boncuklar her yöne aynı biçimde dağılır; disk biçimi ve gözlemcinin diskin içinde olması gösterilemez."],
-  coz="Samanyolu ince bir disktir ve Güneş Sistemi bu diskin içindedir. Tepsi modelinde göz diskin içine ve düzlemine konduğunda tepsi doğrultusunda çok sayıda boncuk üst üste görünür, tepsiye dik doğrultularda ise hiç boncuk görülmez; bu, gökyüzündeki şeridi modellemeye uygundur. Tek çizgi modeli en güçlü çeldiricidir; 'şerit' görüntüsünü yıldızların tek sıra hâlinde dizilmesi sanan öğrenciyi yakalar.")
+T.append({'tip': 'deney tasarımı',
+ 'kalip': 'uzun şıklı',
+ 'z': 'zor',
+ 'k': "Samanyolu'nun neden gökyüzünde bir şerit gibi göründüğünü sınıfa göstermek isteyen bir grup, farklı model önerileri hazırladı.\n"
+      '\n'
+      '**Grubun önerilerinden hangisi bu amaca en uygundur?**',
+ 's': ['Boncukları yuvarlak, düz bir tepsiye yayıp tepsinin ortasından, tepsi düzleminde bakmak',
+       'Bir topun yüzeyine boncukları eşit aralıklarla yapıştırıp topu uzaktan incelemek',
+       'Boncukları tek bir düz çizgi boyunca dizip çizginin ucundan bakmak',
+       'Boncukları bir kavanoza rastgele doldurup kavanoza yukarıdan bakmak'],
+ 'cel': [None,
+         'Gözlemci topun dışında kalır; ayrıca Samanyolu top değil, ince bir disktir.',
+         'Samanyolu tek sıra yıldızdan oluşmaz; bu model her yönde yalnız tek bir boncuk sırası gösterir.',
+         'Kavanozdaki boncuklar her yöne aynı biçimde dağılır; disk biçimi ve gözlemcinin diskin içinde olması gösterilemez.'],
+ 'coz': 'Samanyolu ince bir disktir ve Güneş Sistemi bu diskin içindedir. Tepsi modelinde göz diskin içine ve düzlemine konduğunda tepsi doğrultusunda çok sayıda boncuk '
+        'üst üste görünür, tepsiye dik doğrultularda ise hiç boncuk görülmez; bu, gökyüzündeki şeridi modellemeye uygundur. Tek çizgi modeli en güçlü çeldiricidir; '
+        "'şerit' görüntüsünü yıldızların tek sıra hâlinde dizilmesi sanan öğrenciyi yakalar."})
 
-t(tip="sınıflandırma",kalip="uzun şıklı",z="orta",
-  k="Fen öğretmeni, yalnız Samanyolu Galaksisi'nin içinde bulunan gök cisimlerinden oluşan bir liste hazırlamalarını istedi.\n\n**Öğrencilerin hazırladığı listelerden hangisi bu koşulu sağlar?**",
-  s=["Güneş, Kutup Yıldızı, Sirius, Mars","Güneş, Andromeda, Sirius, Mars",
-     "Kutup Yıldızı, Andromeda, Ay, Venüs","Güneş, Sirius, Andromeda, Kutup Yıldızı"],
-  cel=[None,"Andromeda Samanyolu'nun dışında, ayrı bir galaksidir.",
-       "Andromeda Samanyolu'nun dışındadır; diğerleri Samanyolu'nun içindedir.",
-       "Andromeda gökyüzünde yıldızların arasında görünse de Samanyolu'nun dışındaki bir galaksidir."],
-  coz="Güneş ve gezegenleri (Mars, Venüs, Ay ile birlikte), Kutup Yıldızı ve Sirius gibi gökyüzünde tek tek gördüğümüz yıldızların hepsi Samanyolu Galaksisi'nin içindedir. Andromeda ise yaklaşık 2,5 milyon ışık yılı uzaklıkta ayrı bir galaksidir. Son seçenek en güçlü çeldiricidir; Andromeda'yı adı nedeniyle bir yıldız sanan öğrenciyi yakalar.")
+T.append({'tip': 'sınıflandırma',
+ 'kalip': 'uzun şıklı',
+ 'z': 'orta',
+ 'kurgu': 'KG8',
+ 'k': 'Kelime oyununda sunucu üç ipucu veriyor: "Aradığım gök cisimleri Samanyolu\'nun içindedir. Güneş Sistemi\'nin dışındadır. Her biri kendi ışığını üreten tek bir '
+      'gök cismidir." Takımlar üç cisimlik bir liste yazacak.\n'
+      '\n'
+      '**Üç ipucuna birden uyan liste hangisidir?**',
+ 's': ['Sirius, Vega, Kutup Yıldızı', 'Güneş, Vega, Kutup Yıldızı', 'Sirius, Venüs, Kutup Yıldızı', 'Sirius, Vega, Andromeda'],
+ 'cel': [None,
+         "İkinci ipucunu atlar; Güneş bir yıldızdır ama Güneş Sistemi'nin içindedir.",
+         "Çoban Yıldızı adına bakar; Venüs Güneş Sistemi'nde bulunan ve kendi ışığını üretmeyen bir gezegendir.",
+         "Andromeda'yı yıldız sanır; Andromeda Samanyolu'nun dışında, milyarlarca yıldızdan oluşan bir galaksidir."],
+ 'coz': "Üç ipucu birlikte Samanyolu'nda, Güneş'ten başka bir yıldızı anlatır. Sirius, Vega ve Kutup Yıldızı bu koşulları sağlar. Güneş ikinci ipucuna, Venüs ikinci ve "
+        'üçüncü ipuçlarına, Andromeda ise birinci ve üçüncü ipuçlarına uymaz.'})
 
-t(tip="karşılaştırma",kalip="bağlam",z="kolay",
-  k="Gece gökyüzünde Kutup Yıldızı'nı bulan Yiğit, gündüz gördüğü Güneş ile bu yıldızın ortak bir özelliği olup olmadığını merak etti.\n\n**Güneş ile Kutup Yıldızı'nın ortak özelliği hangisidir?**",
-  s=["İkisi de kendi ışığını ve ısısını üreten, Samanyolu Galaksisi'ndeki yıldızlardır.",
-     "İkisi de Güneş Sistemi'nin içinde yer alır.",
-     "İkisi de Dünya'ya eşit uzaklıktadır.",
-     "İkisi de Güneş'ten aldığı ışığı yansıtır."],
-  cel=[None,"Kutup Yıldızı Güneş Sistemi'nin dışında, yaklaşık 430 ışık yılı uzaklıktaki başka bir yıldızdır.",
-       "Güneş yaklaşık 8 ışık dakikası, Kutup Yıldızı ise yaklaşık 430 ışık yılı uzaktadır.",
-       "Yıldızlar ışığı yansıtmaz, kendileri üretir; Güneş ışığını yansıtan gök cisimleri gezegenler ve uydulardır."],
-  coz="Güneş ve Kutup Yıldızı, kendi ışığını ve ısısını üreten yıldızlardır ve ikisi de Samanyolu Galaksisi'nde bulunur. Güneş, Dünya'ya çok yakın olduğu için gündüz gökyüzünü aydınlatır; Kutup Yıldızı ise çok uzak olduğu için küçük bir nokta gibi görünür. 'İkisi de Güneş Sistemi'nin içinde yer alır' en güçlü çeldiricidir; gökyüzünde gördüğü her yıldızı Güneş Sistemi'nin parçası sanan öğrenciyi yakalar.")
+T.append({'tip': 'karşılaştırma',
+ 'kalip': 'bağlam',
+ 'z': 'kolay',
+ 'k': "Gece gökyüzünde Kutup Yıldızı'nı bulan Yiğit, gündüz gördüğü Güneş ile bu yıldızın ortak bir özelliği olup olmadığını merak etti.\n"
+      '\n'
+      "**Güneş ile Kutup Yıldızı'nın ortak özelliği hangisidir?**",
+ 's': ['İkisi de kendi ışığını üreten yıldızlardır.',
+       "İkisi de Güneş Sistemi'nin içinde yer alır.",
+       "İkisi de Dünya'ya eşit uzaklıktadır.",
+       "İkisi de Güneş'ten aldığı ışığı yansıtır."],
+ 'cel': [None,
+         "Kutup Yıldızı Güneş Sistemi'nin dışında, yaklaşık 430 ışık yılı uzaklıktaki başka bir yıldızdır.",
+         'Güneş yaklaşık 8 ışık dakikası, Kutup Yıldızı ise yaklaşık 430 ışık yılı uzaktadır.',
+         'Yıldızlar ışığı yansıtmaz, kendileri üretir; Güneş ışığını yansıtan gök cisimleri gezegenler ve uydulardır.'],
+ 'coz': "Güneş ve Kutup Yıldızı, kendi ışığını ve ısısını üreten yıldızlardır ve ikisi de Samanyolu Galaksisi'nde bulunur. Güneş, Dünya'ya çok yakın olduğu için gündüz "
+        "gökyüzünü aydınlatır; Kutup Yıldızı ise çok uzak olduğu için küçük bir nokta gibi görünür. 'İkisi de Güneş Sistemi'nin içinde yer alır' en güçlü çeldiricidir; "
+        "gökyüzünde gördüğü her yıldızı Güneş Sistemi'nin parçası sanan öğrenciyi yakalar."})
 
 # ---------------------------------------------------------------- OYSS
 O=[]
 def o(**k): O.append(k)
 
-o(tip="kavram yapılandırma",z="orta",g="P36",
-  k="Ankara'da yaşayan Zeynep, evinin Türkiye'deki konumu ile Dünya'nın evrendeki konumunu iki iç içe şemayla karşılaştırdı.",
-  p=[("Şemalarda birbirine karşılık gelen yapıları eşleştiriniz.",
-      "Evim ↔ Dünya, Çankaya ilçesi ↔ Güneş Sistemi, Ankara ↔ Samanyolu Galaksisi, Türkiye ↔ Evren.",3,
-      "Dört eşleştirmeden üçünü doğru yapan öğrenciye 2 puan, ikisini doğru yapana 1 puan verilir."),
-     ("Zeynep'in benzetmesinin gerçeği yansıtmayan bir yönünü yazınız.",
-      "Örneğin: Türkiye'nin dışında başka ülkeler vardır, ama evrenin dışında başka bir şey yoktur; evren her şeyi kapsar. Ya da: Ankara'daki ilçe sayısı sınırlıdır, Samanyolu'nda ise yüz milyarlarca yıldız vardır; büyüklükler arasındaki fark benzetmedekinden çok daha fazladır.",3,
-      "Bir farkı yazıp bunun neden gerçeği yansıtmadığını açıklamayan öğrenciye 1 puan verilir."),
-     ("Dünya'nın evrendeki adresini, bir mektup adresi gibi en küçükten en büyüğe doğru yazınız.",
-      "Dünya, Güneş Sistemi, Samanyolu Galaksisi, Evren.",2,
-      "Yapıları doğru yazıp sırasında tek bir yer değişikliği yapan öğrenciye 1 puan verilir.")])
+O.append({'tip': 'kavram yapılandırma',
+ 'z': 'orta',
+ 'g': 'P71',
+ 'kurgu': 'KG4',
+ 'islev': 'Öğrenci hangi fotoğrafın hangi klasörde olduğunu yalnız görselden alır.',
+ 'k': 'Uzay fotoğraflarını bilgisayarında saklayan Deniz, klasörleri gerçek evrendeki gibi iç içe açtı: Bir yapı hangi yapının içindeyse klasörü de onun klasörünün '
+      'içinde olmalı. Fotoğrafları yerleştirirken ikisini yanlış klasöre koydu.',
+ 'p': [('Yanlış klasördeki iki fotoğrafı ve taşınmaları gereken klasörleri gerekçesiyle yazınız.',
+        "Kutup Yıldızı, Güneş Sistemi'nin dışında bir yıldızdır; Samanyolu Galaksisi klasörüne taşınmalıdır. Andromeda ayrı bir galaksidir; doğrudan Evren klasörüne "
+        'taşınmalıdır.',
+        4,
+        'Bir fotoğrafı doğru yere gerekçesiyle taşıyan öğrenciye 2 puan; iki fotoğrafı bulup yeni klasörleri yazmayan öğrenciye 2 puan verilir.'),
+       ('Deniz, Avcı takımyıldızının fotoğrafını hangi klasöre koymalıdır? Yıldızlarının yerini düşünerek açıklayınız.',
+        "Samanyolu Galaksisi klasörüne koymalıdır; takımyıldızı oluşturan yıldızların hepsi Samanyolu'nun içinde, Güneş Sistemi'nin dışındadır.",
+        3,
+        'Doğru klasörü yazıp yıldızların yerini belirtmeyen öğrenciye 1 puan verilir.'),
+       ("Deniz'in klasörlerinde Evren klasörünü içine alan başka bir klasör açılmamasının nedenini yazınız.",
+        'Evren bütün galaksileri, maddeyi, boşluğu ve enerjiyi kapsar; onu içine alan daha büyük bir yapı tanımlanmaz.',
+        2,
+        'Evrenin en büyük yapı olduğunu yazıp neleri kapsadığını belirtmeyen öğrenciye 1 puan verilir.')]})
 
-o(tip="veri yorumlama",z="orta",g="P37",
-  k="Gözlem kulübündeki Batuhan, bazı gök cisimlerinin Dünya'ya uzaklıklarını ışığın yolculuk süresiyle gösteren bir tablo hazırladı; son sütunu ise boş bıraktı.",
-  p=[("Tablonun son sütununu doldurunuz. Samanyolu'nun çapının yaklaşık 100 000 ışık yılı olduğunu kullanarak Andromeda için kararınızı gerekçelendiriniz.",
-      "Ay, Güneş ve Sirius Samanyolu'nun içindedir. Andromeda'nın uzaklığı (2 500 000 ışık yılı) Samanyolu'nun çapından çok büyük olduğu için Andromeda Samanyolu'nun dışında ayrı bir galaksidir.",4,
-      "Dört satırı doğru doldurup Andromeda için gerekçe yazmayan öğrenciye 2 puan; yalnız Andromeda'yı doğru gerekçeyle açıklayana 2 puan verilir."),
-     ("Bu gece Sirius'a baktığımızda gördüğümüz ışık yıldızdan ne zaman çıkmıştır? Açıklayınız.",
-      "Yaklaşık 8,6 yıl önce çıkmıştır; çünkü Sirius 8,6 ışık yılı uzaktadır ve ışık bir yılda 1 ışık yılı yol alır.",3,
-      "'8,6 yıl önce' yazıp ışık yılı kavramıyla açıklamayan öğrenciye 1 puan verilir."),
-     ("Güneş'te şu anda bir değişiklik olsa bunu Dünya'dan ne zaman fark edebiliriz?",
-      "Yaklaşık 8 dakika sonra; Güneş'ten çıkan ışık Dünya'ya yaklaşık 8 dakikada ulaşır.",3,
-      "'Hemen' yazan öğrenciye puan verilmez; süreyi doğru yazıp gerekçesiz bırakan öğrenciye 2 puan verilir.")])
+O.append({'tip': 'veri yorumlama',
+ 'z': 'orta',
+ 'g': 'P37',
+ 'k': "Gözlem kulübündeki Batuhan, bazı gök cisimlerinin Dünya'ya uzaklıklarını ışığın yolculuk süresiyle gösteren bir tablo hazırladı; son sütunu ise boş bıraktı.",
+ 'p': [("Tablonun son sütununu doldurunuz. Samanyolu'nun çapının yaklaşık 100 000 ışık yılı olduğunu kullanarak Andromeda için kararınızı gerekçelendiriniz.",
+        "Ay, Güneş ve Sirius Samanyolu'nun içindedir. Andromeda'nın uzaklığı (2 500 000 ışık yılı) Samanyolu'nun çapından çok büyük olduğu için Andromeda Samanyolu'nun "
+        'dışında ayrı bir galaksidir.',
+        4,
+        "Dört satırı doğru doldurup Andromeda için gerekçe yazmayan öğrenciye 2 puan; yalnız Andromeda'yı doğru gerekçeyle açıklayana 2 puan verilir."),
+       ("Bu gece Sirius'a baktığımızda gördüğümüz ışık yıldızdan ne zaman çıkmıştır? Açıklayınız.",
+        'Yaklaşık 8,6 yıl önce çıkmıştır; çünkü Sirius 8,6 ışık yılı uzaktadır ve ışık bir yılda 1 ışık yılı yol alır.',
+        3,
+        "'8,6 yıl önce' yazıp ışık yılı kavramıyla açıklamayan öğrenciye 1 puan verilir."),
+       ("Güneş'te şu anda olan bir değişikliği Dünya'dan ne zaman fark edeceğimizi gerekçesiyle yazınız.",
+        "Yaklaşık 8 dakika sonra; Güneş'ten çıkan ışık Dünya'ya yaklaşık 8 dakikada ulaşır.",
+        3,
+        "'Hemen' yazan öğrenciye puan verilmez; süreyi doğru yazıp gerekçesiz bırakan öğrenciye 2 puan verilir.")]})
 
 o(tip="gözlem yorumlama",z="orta",g="P38",
   k="Doğu Anadolu'daki bir gözlemevini ziyaret eden öğrenciler, Ay'sız bir gecede gökyüzünü boydan boya geçen parlak bir ışık şeridi gördü. Şehirde yaşayan öğrencilerin çoğu bu şeridi ilk kez görüyordu.",
@@ -817,53 +983,87 @@ o(tip="gözlem yorumlama",z="orta",g="P38",
       "Şehirden uzak yerlerde ışık kirliliği azdır; yüksek yerlerde ise havadaki toz, nem ve bulut daha az olduğundan soluk gök cisimleri daha net görülür.",3,
       "Yalnız ışık kirliliğini ya da yalnız yüksekliğin etkisini yazan öğrenciye 2 puan verilir.")])
 
-o(tip="kavram yapılandırma",z="zor",g="P39",
-  k="Fen öğretmeni, yıldız, galaksi ve evren kavramları arasındaki ilişkileri gösteren bir kavram haritası hazırladı; ancak beş kutuyu numaralarla boş bıraktı.",
-  p=[("1, 2, 3, 4 ve 5 numaralı kutulara yazılması gereken kavramları yazınız.",
-      "1: Galaksiler, 2: Samanyolu, 3: Andromeda, 4: Yıldızlar, 5: Güneş.",4,
-      "Beş kutudan dördünü doğru dolduran öğrenciye 3 puan, üçünü doğru dolduran öğrenciye 2 puan, birini ya da ikisini doğru dolduran öğrenciye 1 puan verilir."),
-     ("Haritada \"Evren\" ile \"Dünya\" arasındaki yolu izleyerek Dünya'nın evrendeki yerini anlatan bir cümle yazınız.",
-      "Dünya, Samanyolu Galaksisi'ndeki yüz milyarlarca yıldızdan biri olan Güneş'in çevresinde dolanan bir gezegendir; Samanyolu da evrendeki sayısız galaksiden biridir.",3,
-      "Cümlede yapılardan birini atlayan ya da sıralamayı karıştıran öğrenciye 1 puan verilir."),
-     ("Haritaya \"Takımyıldız\" kavramını eklemek isteseydiniz hangi kutuya bağlardınız? Bağlantı okunun üzerine ne yazardınız?",
-      "\"Yıldızlar\" (4) kutusuna bağlarım; okun üzerine örneğin 'Dünya'dan bakıldığında bazıları birlikte görünerek oluşturur' yazarım.",3,
-      "Doğru kutuya bağlayıp ok üzerindeki ifadeyi yazmayan öğrenciye 2 puan verilir; 'Galaksiler' kutusuna bağlayan öğrenciye puan verilmez.")])
+O.append({'tip': 'kavram yapılandırma',
+ 'z': 'zor',
+ 'g': 'P72',
+ 'kurgu': 'KG7',
+ 'islev': 'Öğrenci hangi yapının hangisini kapsadığını yalnız görselden alır.',
+ 'k': 'Şifre çözme etkinliğinde Dünya, Güneş Sistemi, Samanyolu Galaksisi ve Evren yerine K, L, M ve N harfleri yazıldı. Öğrencilere yalnız hangi yapının hangisini '
+      'kapsadığını gösteren bir çizelge verildi.',
+ 'p': [('K, L, M ve N harflerinin hangi yapıları gösterdiğini yazınız.',
+        'L: Evren, N: Samanyolu Galaksisi, K: Güneş Sistemi, M: Dünya.',
+        3,
+        'Yalnız iki harfin yerini karıştıran öğrenciye 2 puan, yalnız bir harfi doğru bulan öğrenciye 1 puan verilir.'),
+       ('L ile M\'yi nasıl bulduğunuzu çizelgedeki "Evet" sayılarını kullanarak açıklayınız.',
+        'L satırında üç "Evet" vardır; öteki üç yapıyı kapsadığı için evrendir. M satırında hiç "Evet" yoktur; hiçbirini kapsamadığı için Dünya\'dır.',
+        3,
+        'İki harften yalnız birini satırındaki verilerle açıklayan öğrenciye 2 puan verilir.'),
+       ('Çizelgeye Andromeda için P satırı ve P sütunu eklenirse hangi kutulara "Evet" yazılacağını gerekçesiyle belirtiniz.',
+        'Yalnız L satırının P sütununa "Evet" yazılır; Andromeda\'yı evren kapsar. P satırında "Evet" olmaz, çünkü Andromeda ne Samanyolu\'nu ne Güneş Sistemi\'ni ne de '
+        "Dünya'yı içine alır.",
+        4,
+        'L satırını doğru yazıp P satırını değerlendirmeyen öğrenciye 2 puan; Samanyolu satırına da "Evet" yazan öğrenciye 1 puan verilir.')]})
 
-o(tip="ürün tasarlama",z="orta",g="P40",
-  k="Hilal, boş bir konserve kutusunun tabanına çivi ve çekiçle delikler açıp kutunun içine bir el feneri koydu. Karanlık odada ışık deliklerden geçerek tavanda bir takımyıldızın şeklini oluşturdu.",
-  p=[("Hilal'in tavanda kepçe biçiminde yedi nokta gördüğüne göre kutunun tabanına hangi takımyıldızın şeklini delmiştir? Kuzey yönünü bulmak için bu modele hangi takımyıldızı da eklemesi gerekir?",
-      "Büyükayı takımyıldızını delmiştir. Kuzey yönünü bulmak için Kutup Yıldızı'nın bulunduğu Küçükayı'yı da eklemesi gerekir.",3,
-      "Takımyıldızı doğru adlandırıp eklenmesi gereken takımyıldızı yazmayan öğrenciye 1 puan; Küçükayı yerine yalnız 'Kutup Yıldızı' yazana 2 puan verilir."),
-     ("Hilal, gökyüzünde daha parlak görünen yıldızları modelinde nasıl gösterebilir? Bir öneri yazınız.",
-      "Parlak görünen yıldızlar için daha büyük delikler, sönük görünenler için daha küçük delikler açabilir.",3,
-      "Öneriyi yazıp hangi yıldızlara uygulanacağını belirtmeyen öğrenciye 2 puan verilir."),
-     ("Hilal'in modelinin takımyıldızlarla ilgili gerçeği yansıtmayan bir yönünü yazınız.",
-      "Tavandaki bütün noktalar aynı yüzeyde, yani gözlemciden aynı uzaklıkta görünür; gerçekte takımyıldızdaki yıldızlar Dünya'dan çok farklı uzaklıklardadır.",4,
-      "'Noktalar gerçek yıldız değildir' gibi genel bir sınırlılık yazan öğrenciye 1 puan; uzaklık farkını yazıp gerekçelendirmeyen öğrenciye 2 puan verilir.")])
+O.append({'tip': 'ürün tasarlama',
+ 'z': 'orta',
+ 'g': 'P40',
+ 'k': 'Hilal, boş bir konserve kutusunun tabanına çivi ve çekiçle delikler açıp kutunun içine bir el feneri koydu. Karanlık odada ışık deliklerden geçerek tavanda bir '
+      'takımyıldızın şeklini oluşturdu.',
+ 'p': [("Hilal'in kutunun tabanına şeklini deldiği takımyıldızı ve kuzey yönünü bulmak için modele eklemesi gereken takımyıldızı yazınız.",
+        "Büyükayı takımyıldızını delmiştir. Kuzey yönünü bulmak için Kutup Yıldızı'nın bulunduğu Küçükayı'yı da eklemesi gerekir.",
+        3,
+        "Takımyıldızı doğru adlandırıp eklenmesi gereken takımyıldızı yazmayan öğrenciye 1 puan; Küçükayı yerine yalnız 'Kutup Yıldızı' yazana 2 puan verilir."),
+       ('Hilal, gökyüzünde daha parlak görünen yıldızları modelinde nasıl gösterebilir? Bir öneri yazınız.',
+        'Parlak görünen yıldızlar için daha büyük delikler, sönük görünenler için daha küçük delikler açabilir.',
+        3,
+        'Öneriyi yazıp hangi yıldızlara uygulanacağını belirtmeyen öğrenciye 2 puan verilir.'),
+       ("Hilal'in modelinin takımyıldızlarla ilgili gerçeği yansıtmayan bir yönünü yazınız.",
+        "Tavandaki bütün noktalar aynı yüzeyde, yani gözlemciden aynı uzaklıkta görünür; gerçekte takımyıldızdaki yıldızlar Dünya'dan çok farklı uzaklıklardadır.",
+        4,
+        "'Noktalar gerçek yıldız değildir' gibi genel bir sınırlılık yazan öğrenciye 1 puan; uzaklık farkını yazıp gerekçelendirmeyen öğrenciye 2 puan verilir.")]})
 
-o(tip="veri yorumlama",z="zor",g="P41",
-  k="Büyükayı takımyıldızının kepçesini oluşturan yedi yıldızın Dünya'ya yaklaşık uzaklıkları sütun grafiğinde verilmiştir. Bu yıldızlar gökyüzünde birbirine yakın görünür.",
-  p=[("Grafiğe göre Dünya'ya en yakın ve en uzak yıldızlar hangileridir? Aralarındaki uzaklık farkı kaç ışık yılıdır?",
-      "En yakın Merak (79 ışık yılı), en uzak Dubhe'dir (123 ışık yılı). Fark yaklaşık 44 ışık yılıdır.",3,
-      "Yıldızları doğru bulup farkı hesaplamayan ya da yanlış hesaplayan öğrenciye 2 puan verilir."),
-     ("Grafikteki beş yıldızın uzaklıkları birbirine yakındır (79-84 ışık yılı). Merak ile Dubhe ise gökyüzünde yan yana görünmesine karşın uzaklıkları çok farklıdır. Bu veriler takımyıldızlar hakkında ne gösterir?",
-      "Takımyıldızlar, Dünya'dan bakıldığında yan yana görünen yıldızlardan oluşur; bu yıldızların bazıları uzayda birbirine görece yakın olabilir, bazıları ise birbirinden çok uzak olabilir. Takımyıldız bir görünüştür.",4,
-      "Yalnız 'uzaklıkları farklı' yazıp takımyıldızın bir görünüş olduğu sonucuna ulaşmayan öğrenciye 2 puan verilir."),
-     ("Dubhe'den bu gece gelen ışık yola çıktığında Dünya'da yaşayan insanlar için yaklaşık kaç yıl önce olduğunu yazınız ve nedenini açıklayınız.",
-      "Yaklaşık 123 yıl önce; çünkü Dubhe 123 ışık yılı uzaktadır ve ışığı Dünya'ya 123 yılda ulaşır.",3,
-      "Sayıyı doğru yazıp nedenini açıklamayan öğrenciye 1 puan verilir.")])
+O.append({'tip': 'veri yorumlama',
+ 'z': 'zor',
+ 'g': 'P41',
+ 'k': "Büyükayı takımyıldızının kepçesini oluşturan yedi yıldızın Dünya'ya yaklaşık uzaklıkları sütun grafiğinde verilmiştir. Bu yıldızlar gökyüzünde birbirine yakın "
+      'görünür.',
+ 'p': [("Grafiğe göre Dünya'ya en yakın ve en uzak yıldızları bulup aralarındaki uzaklık farkını hesaplayınız.",
+        "En yakın Merak (79 ışık yılı), en uzak Dubhe'dir (123 ışık yılı). Fark yaklaşık 44 ışık yılıdır.",
+        3,
+        'Yıldızları doğru bulup farkı hesaplamayan ya da yanlış hesaplayan öğrenciye 2 puan verilir.'),
+       ('Grafikteki beş yıldızın uzaklıkları birbirine yakındır (79-84 ışık yılı). Merak ile Dubhe ise gökyüzünde yan yana görünür. Bu verilerin takımyıldızlar hakkında '
+        'ne gösterdiğini açıklayınız.',
+        "Takımyıldızlar, Dünya'dan bakıldığında yan yana görünen yıldızlardan oluşur; bu yıldızların bazıları uzayda birbirine görece yakın olabilir, bazıları ise "
+        'birbirinden çok uzak olabilir. Takımyıldız bir görünüştür.',
+        4,
+        "Yalnız 'uzaklıkları farklı' yazıp takımyıldızın bir görünüş olduğu sonucuna ulaşmayan öğrenciye 2 puan verilir."),
+       ("Dubhe'den bu gece gelen ışık yola çıktığında Dünya'da yaşayan insanlar için yaklaşık kaç yıl önce olduğunu yazınız ve nedenini açıklayınız.",
+        "Yaklaşık 123 yıl önce; çünkü Dubhe 123 ışık yılı uzaktadır ve ışığı Dünya'ya 123 yılda ulaşır.",
+        3,
+        'Sayıyı doğru yazıp nedenini açıklamayan öğrenciye 1 puan verilir.')]})
 
-o(tip="deney tasarlama",z="zor",g="P42",
-  k="Burcu, takımyıldızdaki yıldızların Dünya'dan farklı uzaklıklarda olmasına karşın neden yan yana göründüğünü modellemek istiyor. Karanlık bir odaya dört masa lambasını farklı uzaklıklara yerleştirip tek bir noktadan bakacak.",
-  p=[("Burcu'nun modelinde gözlemci, lambalar ve lambaların gözlemciye uzaklıkları neyi temsil eder?",
-      "Gözlemci Dünya'yı (Dünya'daki gözlemciyi), lambalar yıldızları, lambaların gözlemciye uzaklıkları ise yıldızların Dünya'ya uzaklıklarını temsil eder.",3,
-      "Üç öğeden ikisini doğru eşleştiren öğrenciye 2 puan, birini doğru eşleştirene 1 puan verilir."),
-     ("Lambalar yan yana görünecek ama farklı uzaklıklarda olacak biçimde deneyin nasıl kurulacağını ve gözlemin nasıl yapılacağını adım adım yazınız.",
-      "Gözlemci odanın bir ucunda sabit bir noktaya oturur ve tek gözle bakar. Lambalar ona farklı uzaklıklara konur ama hepsi aynı bakış alanında, birbirine yakın doğrultularda yerleştirilir. Oda karartılır; gözlemci yalnız ışıkları görür ve bir şekil oluşturup oluşturmadıklarını not eder. Sonra yandan bakılarak lambaların gerçek uzaklıkları ölçülüp karşılaştırılır.",4,
-      "Gözlemcinin sabit noktadan bakmasını ve odanın karartılmasını içeren ama uzaklıkların sonradan ölçülüp karşılaştırılmasını belirtmeyen plana 3 puan; yalnız 'lambaları farklı yerlere koyar' yazana 1 puan verilir."),
-     ("Burcu, sönük ama yakın bir lamba ile parlak ama uzak bir lambanın gözlemciye aynı parlaklıkta görünebileceğini fark etti. Bu gözlem gerçek yıldızlarla ilgili neyi gösterir?",
-      "Bir yıldızın gökyüzünde ne kadar parlak göründüğüne bakarak Dünya'ya ne kadar uzak olduğuna karar verilemez; görünen parlaklık hem yıldızın gerçek parlaklığına hem de uzaklığına bağlıdır.",3,
-      "'Parlaklık uzaklığı göstermez' yazıp iki etkenden yalnız birini belirten öğrenciye 2 puan verilir.")])
+O.append({'tip': 'deney tasarlama',
+ 'z': 'zor',
+ 'g': 'P42',
+ 'k': "Burcu, takımyıldızdaki yıldızların Dünya'dan farklı uzaklıklarda olmasına karşın neden yan yana göründüğünü modellemek istiyor. Karanlık bir odaya dört masa "
+      'lambasını farklı uzaklıklara yerleştirip tek bir noktadan bakacak.',
+ 'p': [("Burcu'nun modelinde gözlemcinin, lambaların ve lambaların gözlemciye uzaklıklarının neyi temsil ettiğini yazınız.",
+        "Gözlemci Dünya'yı (Dünya'daki gözlemciyi), lambalar yıldızları, lambaların gözlemciye uzaklıkları ise yıldızların Dünya'ya uzaklıklarını temsil eder.",
+        3,
+        'Üç öğeden ikisini doğru eşleştiren öğrenciye 2 puan, birini doğru eşleştirene 1 puan verilir.'),
+       ('Lambalar yan yana görünecek ama farklı uzaklıklarda olacak biçimde deneyin nasıl kurulacağını ve gözlemin nasıl yapılacağını adım adım yazınız.',
+        'Gözlemci odanın bir ucunda sabit bir noktaya oturur ve tek gözle bakar. Lambalar ona farklı uzaklıklara konur ama hepsi aynı bakış alanında, birbirine yakın '
+        'doğrultularda yerleştirilir. Oda karartılır; gözlemci yalnız ışıkları görür ve bir şekil oluşturup oluşturmadıklarını not eder. Sonra yandan bakılarak '
+        'lambaların gerçek uzaklıkları ölçülüp karşılaştırılır.',
+        4,
+        'Gözlemcinin sabit noktadan bakmasını ve odanın karartılmasını içeren ama uzaklıkların sonradan ölçülüp karşılaştırılmasını belirtmeyen plana 3 puan; yalnız '
+        "'lambaları farklı yerlere koyar' yazana 1 puan verilir."),
+       ('Burcu, sönük ama yakın bir lamba ile parlak ama uzak bir lambanın gözlemciye aynı parlaklıkta görünebileceğini fark etti. Bu gözlemin gerçek yıldızlarla ilgili '
+        'neyi gösterdiğini açıklayınız.',
+        "Bir yıldızın gökyüzünde ne kadar parlak göründüğüne bakarak Dünya'ya ne kadar uzak olduğuna karar verilemez; görünen parlaklık hem yıldızın gerçek parlaklığına "
+        'hem de uzaklığına bağlıdır.',
+        3,
+        "'Parlaklık uzaklığı göstermez' yazıp iki etkenden yalnız birini belirten öğrenciye 2 puan verilir.")]})
 
 o(tip="gözlem yorumlama",z="orta",g="P43",
   k="Bir uzay teleskobunun Andromeda Galaksisi'ni gösteren temsilî görüntüsünde üç gök cismi işaretlenmiştir. Andromeda, Dünya'dan yaklaşık 2,5 milyon ışık yılı uzaktadır.",
@@ -889,17 +1089,25 @@ o(tip="ürün tasarlama",z="orta",g="P44",
       "Örneğin: 'Grubun ürünündeki bilgiler bilimsel olarak doğru mu?' ve 'Grup üyeleri çalışırken birbirlerini dinleyip olumlu bir dil kullandı mı?'",3,
       "Bir ölçütü uygun yazan öğrenciye 1 puan; iki ölçüt yazıp ikisi de yalnız görünüşle ilgili (ör. 'renkli mi?') olan öğrenciye 1 puan verilir.")])
 
-o(tip="hesaplama",z="kolay",g="P45",
-  k="Matematik ve fen derslerinin ortak etkinliğinde öğrenciler, ışığın farklı sürelerde aldığı yolu hesaplıyor. Işık 1 saniyede yaklaşık 300 000 km yol alır.",
-  p=[("Tablodaki boş bırakılan iki değeri hesaplayınız ve işlemlerinizi gösteriniz.",
-      "1 dakika: 300 000 × 60 = 18 000 000 km. 1 gün: 1 080 000 000 × 24 = 25 920 000 000 km.",4,
-      "İki değerden birini işlemiyle doğru hesaplayan öğrenciye 2 puan; işlemi doğru kurup çarpımda hata yapan öğrenciye her değer için 1 puan verilir."),
-     ("Tablonun son satırındaki değerin adı nedir? Bu değer neyi ölçmek için kullanılır?",
-      "Işık yılıdır. Yıldızlar ve galaksiler gibi çok uzaktaki gök cisimlerinin uzaklıklarını ölçmek için kullanılan bir uzaklık birimidir.",3,
-      "Adını doğru yazıp uzaklık birimi olduğunu belirtmeyen ya da zaman birimi diyen öğrenciye 1 puan verilir."),
-     ("Uzaklıkları kilometre yerine ışık yılıyla ifade etmenin bir yararını yazınız.",
-      "Yıldızlar arasındaki uzaklıklar kilometreyle yazıldığında çok büyük ve okunması zor sayılar ortaya çıkar; ışık yılı bu uzaklıkları daha kısa ve karşılaştırılabilir sayılarla yazmayı sağlar.",2,
-      "Yararı yazıp örnek ya da gerekçe vermeyen öğrenciye 1 puan verilir.")])
+O.append({'tip': 'hesaplama',
+ 'z': 'kolay',
+ 'g': 'P73',
+ 'kurgu': 'KG15',
+ 'islev': 'Öğrenci mesajın gideceği yerlerin uzaklığını yalnız görselden alır.',
+ 'k': 'Telsizle uzaya mesaj gönderen bir kulüp, mesajın üç farklı yere ne kadar sürede ulaşacağını merak ediyor. Telsiz sinyalleri uzayda ışıkla aynı hızda, yani '
+      'saniyede yaklaşık 300 000 km yol alır.',
+ 'p': [("Mesajın gönderildiği gün Mars'ın Dünya'ya uzaklığını kilometre olarak hesaplayınız.",
+        '12 dakika = 12 × 60 = 720 saniye; 720 × 300 000 = 216 000 000 km.',
+        4,
+        "Dakikayı saniyeye doğru çevirip çarpmada hata yapan öğrenciye 2 puan; 12 ile 300 000'i doğrudan çarpan öğrenciye 1 puan verilir."),
+       ("Proxima Centauri'den mesaja hemen cevap verildiğini düşünerek cevabın kaç yıl sonra Dünya'ya ulaşacağını açıklayınız.",
+        'Mesaj 4,2 yılda gider, cevap 4,2 yılda döner; toplam 8,4 yıl sonra ulaşır.',
+        3,
+        'Yalnız gidiş süresini (4,2 yıl) yazan öğrenciye 1 puan; 8,4 yılı işlemsiz yazan öğrenciye 2 puan verilir.'),
+       ('Kulüp üyelerinden biri ışık yılının bir süre birimi olduğunu söylüyor. Bu görüşü tablodan yararlanarak düzeltiniz.',
+        "Işık yılı bir uzaklık birimidir; ışığın bir yılda aldığı yoldur. Tabloda da 4,2 ışık yılı, Proxima Centauri'nin Dünya'ya uzaklığı olarak verilmiştir.",
+        2,
+        'Uzaklık birimi olduğunu yazıp tabloyla ya da tanımla desteklemeyen öğrenciye 1 puan verilir.')]})
 
 o(tip="hata bulma",z="kolay",g="P46",
   k="Sınıf panosuna asılan \"Galaksimiz ve evren\" afişinde Samanyolu Galaksisi üstten çizilmiş, Güneş Sistemi sarı bir noktayla gösterilmiştir. Afişte galaksinin çevresi boş bırakılmıştır.",
@@ -913,17 +1121,26 @@ o(tip="hata bulma",z="kolay",g="P46",
       "Örneğin: 'Samanyolu, yüz milyarlarca yıldız, gaz ve tozdan oluşan bir galaksidir; Güneş bu yıldızlardan biridir. Samanyolu da evrendeki sayısız galaksiden yalnız biridir.'",3,
       "Bilimsel olarak doğru ama yalnız bir kavrama (yalnız yıldız ya da yalnız galaksi) değinen karta 2 puan verilir.")])
 
-o(tip="neden-sonuç",z="orta",g="P47",
-  k="Gök atlasında X ve Y ile gösterilen iki takımyıldız, kuzey gökyüzünde yıl boyunca görülebilir. Eski Türkler, bu takımyıldızlardan birindeki bir yıldızı yolunu bulmak için kullanmış ve ona Demir Kazık demiştir.",
-  p=[("X ve Y takımyıldızlarının adlarını yazınız.",
-      "X: Büyükayı, Y: Küçükayı.",2,
-      "Yalnız birini doğru yazan öğrenciye 1 puan verilir."),
-     ("Demir Kazık adı verilen yıldız hangisidir ve hangi takımyıldızda bulunur? Bu yıldızı bulmak için X takımyıldızı nasıl kullanılır?",
-      "Kutup Yıldızı'dır; Küçükayı'nın (Y) kuyruğunun ucunda bulunur. Büyükayı'nın (X) kepçesinin ucundaki iki yıldızı birleştiren çizgi yaklaşık beş katı uzatıldığında Kutup Yıldızı'na ulaşılır.",4,
-      "Yıldızı ve takımyıldızı doğru yazıp bulma yöntemini açıklamayan öğrenciye 2 puan verilir."),
-     ("Kutup Yıldızı'nın yön bulmada kullanılmasının nedenini açıklayınız.",
-      "Kutup Yıldızı gökyüzünde neredeyse hiç yer değiştirmez ve her zaman kuzey yönünde görünür; bu nedenle ona bakan kişi kuzeyi bulabilir.",4,
-      "Yalnız 'kuzeyi gösterir' yazıp yerinin değişmediğini belirtmeyen öğrenciye 2 puan; 'en parlak yıldız olduğu için' yazan öğrenciye puan verilmez.")])
+O.append({'tip': 'neden-sonuç',
+ 'z': 'orta',
+ 'g': 'P74',
+ 'kurgu': 'KG18',
+ 'islev': 'Öğrenci aynı yıldızlara verilen adları yalnız görselden alır.',
+ 'k': 'Uluslararası mektuplaşma projesinde farklı ülkelerden öğrenciler, Büyükayı takımyıldızının en parlak yedi yıldızına kendi kültürlerinde verilen adları birbirine '
+      'yazdı. Duygu, gelen adları bir çizelgede topladı.',
+ 'p': [('Aynı yedi yıldıza farklı adlar verilmesinin nedenini açıklayınız.',
+        "Takımyıldızlar, yıldızların Dünya'dan görünen dizilişine insanların verdiği adlardır; her toplum aynı dizilişi kendi yaşamındaki bir nesneye benzetmiştir.",
+        3,
+        'Yalnız kültürlerin farklı olduğunu yazıp adların görünüşe göre verildiğini belirtmeyen öğrenciye 2 puan verilir.'),
+       ('Bu yedi yıldızın bir galaksi sayılıp sayılamayacağını gerekçesiyle yazınız.',
+        "Sayılamaz. Bu adlar yalnız Dünya'dan görünüşü anlatır; yedi yıldızın hepsi Samanyolu'nun içindedir. Galaksi ise milyarlarca yıldızın, gazın ve tozun kütle "
+        'çekimiyle bir arada durduğu yapıdır.',
+        4,
+        'Sayılamayacağını yazıp yalnız görünüşten söz eden öğrenciye 2 puan; galaksinin tanımını da yazıp karşılaştırmayan öğrenciye 3 puan verilir.'),
+       ('Eski Türklerin kuzeyi bulurken bu yedi yıldızdan nasıl yararlanabileceğini yazınız.',
+        "Kepçenin ucundaki iki yıldızı birleştiren doğru uzatılınca Kutup Yıldızı'na ulaşılır; Kutup Yıldızı kuzey yönünde görünür.",
+        3,
+        "Kutup Yıldızı'nın kuzeyi gösterdiğini yazıp iki yıldızdan nasıl bulunduğunu belirtmeyen öğrenciye 1 puan verilir.")]})
 
 o(tip="görüş değerlendirme",z="kolay",
   k="Sınıftaki tartışmada iki öğrenci şu görüşleri savundu:\nMert: \"Gece gördüğümüz yıldızlar, Güneş Sistemi'nin içindeki küçük ışık kaynaklarıdır.\"\nAyşe: \"Gece gördüğümüz yıldızların çoğu Güneş gibi, hatta ondan büyük yıldızlardır; çok uzakta oldukları için küçük görünürler.\"",

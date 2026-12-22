@@ -212,19 +212,19 @@ q("model_benzetme","görselli","orta",
 # 4
 q("neden_sonuc","bağlam","kolay",
 "Laboratuvar kurallarını anlatan bir afişte \"Laboratuvardaki hiçbir maddenin tadına bakılmaz, maddelere çıplak elle dokunulmaz.\" yazmaktadır. Öğrenciler, asitlerin tadının ekşi, bazların tadının acı olduğunu kitaplarından öğrenmiştir.\n\n**Afişteki kuralın asit ve bazlarla ilgili gerekçesi aşağıdakilerden hangisidir?**",
-["Birçok asit ve baz aşındırıcı ya da tahriş edici olduğundan ağza ve cilde zarar verebilir.","Asit ve bazların tadı birbirine çok benzediğinden tatla ayırt edilemez.","Asit ve bazlar havada hemen buharlaştığından tadına bakmaya zaman kalmaz.","Asit ve bazların tadına bakmak turnusol kâğıdının rengini bozar."],
+["Birçok asit ve bazın ağza ve cilde zarar verebilmesi","Asitlerin ve bazların tatlarının birbirine benzemesi","Tatları bilindiği için denemenin yeni bilgi vermemesi","Tadına bakılan maddenin asit ya da baz özelliğini yitirmesi"],
 [None,"Asitlerin tadı ekşi, bazlarınki acıdır; kuralın nedeni tatların benzemesi değil, maddelerin zarar verebilmesidir.",
- "Asit ve bazlar hemen buharlaşan maddeler değildir; bu gerekçe uydurmadır.",
- "Tat almanın turnusol kâğıdıyla bir ilgisi yoktur."],
-"Kitapta asitlerin ekşi, bazların acı tadı olduğu yazsa da bu bilgi deneyle sınanmaz. Derişik asit ve bazlar ağız, göz ve cilt için yakıcı, aşındırıcı ya da tahriş edicidir; bu yüzden tadına bakılmaz, çıplak elle dokunulmaz. B seçeneği, tatların farklı olduğunu bilen öğrenciyi yanıltmaz ama kuralın asıl gerekçesini vermez.")
+ "Kuralı gereksiz tekrarı önlemek için konmuş sanmıştır; tadı bilinmeyen maddeler de tadılmaz.",
+ "Tatmanın maddeyi değiştireceğini düşünmüştür; kural maddeyi değil insanı korumak içindir."],
+"Kitapta asitlerin ekşi, bazların acı tadı olduğu yazsa da bu bilgi deneyle sınanmaz. Derişik asit ve bazlar ağız, göz ve cilt için yakıcı, aşındırıcı ya da tahriş edicidir; bu yüzden tadına bakılmaz, çıplak elle dokunulmaz. Tatların farklı ya da bilinen tatlar olması bu tehlikeyi ortadan kaldırmaz.")
 # 5
 q("olumsuz_kok","bağlam","kolay",
-"Sınavdan önce konu tekrarı yapan Melis, bazların özelliklerini birer karta yazıyor. Kartlardan birine yanlışlıkla asitlere ait bir özellik yazdığını fark ediyor.\n\n**Melis'in kartlarına yazdığı aşağıdaki özelliklerden hangisi bazlara ait değildir?**",
-["Mavi turnusol kâğıdını kırmızıya çevirir.","Suda çözündüğünde OH⁻ iyonu oluşturur.","Ele kayganlık hissi verir.","Kırmızı turnusol kâğıdını maviye çevirir."],
-[None,"Bazlar suda çözündüğünde OH⁻ iyonu oluşturur; bu, bazların özelliğidir.",
- "Sabunlu su gibi baz çözeltileri ele kayganlık hissi verir; bu bazlara aittir.",
- "Kırmızı turnusolü maviye çevirmek bazların ortak özelliğidir."],
-"Bazlar suda OH⁻ iyonu oluşturur, ele kayganlık hissi verir ve kırmızı turnusol kâğıdını maviye çevirir. Mavi turnusolü kırmızıya çevirmek ise asitlerin özelliğidir. Melis'in yanlış yazdığı kart, iki turnusol özelliğinin karıştırılmasından kaynaklanmıştır.")
+"Köy pazarında ev yapımı sıvı sabun satan Melis, ürününü denetleyen görevliye sabunun ele kayganlık verdiğini söylüyor. Görevli, sıvıya batırdığı kırmızı turnusol kâğıdının maviye döndüğünü görüyor.\n\n**Bu iki bilgiye dayanarak sıvı sabun için hangi tahmin <u>yapılamaz</u>?**",
+["Mermere damlatılırsa gaz kabarcıkları çıkarması","Bir devreye bağlanırsa elektrik akımını iletmesi","Suda OH⁻ iyonu oluşturan bir madde içermesi","Mavi turnusol kâğıdının rengini değiştirmemesi"],
+[None,"Akımı yalnız asitlerin ilettiğini sanmıştır; bazların sulu çözeltileri de iyon içerir ve akımı iletir.",
+ "Bazların suda hangi iyonu oluşturduğunu karıştırmıştır; OH⁻ iyonu bazlara özgüdür.",
+ "Bazın iki turnusolü de değiştirdiğini sanmıştır; baz yalnız kırmızı turnusolü maviye çevirir."],
+"Kayganlık vermesi ve kırmızı turnusolü maviye çevirmesi sıvı sabunun baz özelliği gösterdiğini belirtir. Bazlar suda OH⁻ iyonu oluşturur, çözeltileri akımı iletir ve mavi turnusolü değiştirmez. Mermerle gaz oluşturmak ise asitlerin özelliğidir; bu tahmin eldeki bilgilerden çıkmaz.",kurgu="KG3")
 # 6
 GEM["P04"]=("""Two panels side by side, school laboratory, straight side view, same scale. Panel 1: a glass beaker filled halfway with clear vinegar, with several small white eggshell pieces at the bottom; many tiny gas bubbles are forming on the surface of the eggshell pieces and rising to the top. Panel 2: an identical glass beaker filled halfway with clear tap water, with the same amount of eggshell pieces at the bottom; there are no bubbles at all. Both beakers stand on a white bench. No people, no text, no numbers.""",["Sirke","Su"])
 q("deney_yorumlama","görselli","orta",
@@ -255,10 +255,10 @@ q("varsayim","görselli","orta",
 "Saf suda ampul yanmamış, sirke eklenince yanmıştır. Sirke asit özelliği gösterir; suda H⁺ iyonu oluşturduğu için çözelti akımı iletir. Şeker suda çözünse de iyon oluşturmadığından şekerli su akımı iletmez; ampul ilk denemedeki gibi sönük kalırdı.","P06")
 # 9
 CIZ["P07"]=tablo(["Özellik","Asitler","Bazlar"],
-   [["Tadı","ekşi","acı"],["Suda oluşturduğu iyon","H⁺","OH⁻"],["Turnusol kâğıdına etkisi","maviyi kırmızıya çevirir","kırmızıyı maviye çevirir"],["Sulu çözeltisinin elektrik iletkenliği","iletir","iletmez"],["Ele verdiği his","—","kayganlık"]],gen=(5.6,2.3))
+   [["Tadı","ekşi","acı"],["Suda oluşturduğu iyon","H⁺","OH⁻"],["Turnusol kâğıdına etkisi","maviyi kırmızıya çevirir","kırmızıyı maviye çevirir"],["Elektrik iletkenliği","iletir","iletmez"],["Ele verdiği his","—","kayganlık"]],gen=(5.6,2.3))
 q("hata_bulma","tablolu","orta",
 "Defter kontrolü yapan bir öğretmen, Arda'nın asit ve bazların özelliklerini karşılaştırdığı tabloda bir satırda yanlış bilgi olduğunu söylüyor.\n\n**Arda'nın tablosundaki hangi satırda yanlış bilgi vardır?**",
-["Sulu çözeltisinin elektrik iletkenliği","Suda oluşturduğu iyon","Turnusol kâğıdına etkisi","Tadı"],
+["Elektrik iletkenliği","Suda oluşturduğu iyon","Turnusol kâğıdına etkisi","Tadı"],
 [None,"Asitler suda H⁺, bazlar OH⁻ iyonu oluşturur; bu satır doğrudur.",
  "Asitler mavi turnusolü kırmızıya, bazlar kırmızı turnusolü maviye çevirir; bu satır doğrudur.",
  "Asitlerin tadı ekşi, bazlarınki acıdır; bu satır doğrudur."],
@@ -317,16 +317,16 @@ q("surec_siralama","görselli","kolay",
 # 15
 q("onculu","öncüllü","kolay",
 "Bir fen öğretmeni, asit ve bazları karşılaştıran bir etkinlik yaparken tahtaya üç özellik yazıyor.\n\nI. Sulu çözeltileri elektrik akımını iletir.\nII. Turnusol kâğıdının rengini değiştirir.\nIII. Ele kayganlık hissi verir.\n\n**Bu özelliklerden hangileri hem asitlerde hem bazlarda görülür?**",
-["I ve II","Yalnız I","Yalnız III","II ve III"],
-[None,"Asitler mavi turnusolü, bazlar kırmızı turnusolü değiştirir; II de iki grupta görülür.",
- "Kayganlık hissi yalnız bazlara özgüdür.",
- "Kayganlık hissi asitlerde görülmez."],
-"Asit ve bazların sulu çözeltileri iyon içerdiğinden ikisi de elektrik akımını iletir. İkisi de turnusol kâğıdının rengini değiştirir: asitler maviyi kırmızıya, bazlar kırmızıyı maviye çevirir. Ele kayganlık hissi ise yalnız bazların özelliğidir.")
+["Yalnız I","Yalnız III","I ve II","II ve III"],
+["Asitler mavi turnusolü, bazlar kırmızı turnusolü değiştirir; II de iki grupta görülür.",
+ "Kayganlık hissi yalnız bazlara özgüdür; I ve II'yi gözden kaçırmıştır.",None,
+ "Kayganlık hissi asitlerde görülmez; ayrıca iletkenlik iki grubun da ortak özelliğidir."],
+"Asit ve bazların sulu çözeltileri iyon içerdiğinden ikisi de elektrik akımını iletir. İkisi de turnusol kâğıdının rengini değiştirir: asitler maviyi kırmızıya, bazlar kırmızıyı maviye çevirir. Ele kayganlık hissi ise yalnız bazların özelliğidir.",sira=True,dogru="I ve II")
 # 16
 GEM["P12"]=("""One panel: materials laid out on a school laboratory table, seen from slightly above: a battery in a holder, a small bulb in a holder, three wires with crocodile clips, two metal rods, three identical empty glass beakers, a bottle of distilled water, a bottle of clear vinegar, a measuring cylinder, and safety goggles. No people, no text, no numbers.""",["Malzemeler"])
 q("deney_tasarimi","görselli","orta",
 "Doğa bilimleri kulübündeki Tuna, \"Asitlerin sulu çözeltileri elektrik akımını iletir.\" düşüncesini fotoğraftaki malzemelerle göstermek istiyor.\n\n**Tuna'nın yapacağı en uygun deney aşağıdakilerden hangisidir?**",
-["Aynı devreyle önce saf suyu, sonra aynı miktarda saf suya sirke ekleyerek elde ettiği çözeltiyi denemek ve ampulü karşılaştırmak","Devreyi yalnız sirkeli suyla kurup ampulün yanıp yanmadığına bakmak","Saf suyu bir devreyle, sirkeli suyu pil sayısı farklı başka bir devreyle denemek","Sirkeli suyu ve saf suyu karıştırıp tek bir beherde denemek"],
+["Aynı devreyi eşit miktarda saf su ve sirkeli suda sırayla denemek","Devreyi yalnız sirkeli suyla kurup ampulün yanıp yanmadığına bakmak","Saf suyu bir devreyle, sirkeli suyu pil sayısı farklı başka bir devreyle denemek","Sirkeli suyu ve saf suyu karıştırıp tek bir beherde denemek"],
 [None,"Karşılaştırma yapılmazsa ampulün yanmasının sudan mı sirkeden mi kaynaklandığı anlaşılamaz.",
  "İki denemede devre farklı olursa ampuldeki fark pil sayısından da kaynaklanabilir.",
  "Tek beherde deneme yapılırsa karşılaştırılacak bir durum kalmaz."],
@@ -402,16 +402,14 @@ q("dy","tablolu","orta",
  "Ayşe'nin iki işaretlemesi hatalıdır."],
 "1. ve 3. ifadeler doğrudur, Ayşe D demiştir. 4. ifade yanlıştır, Ayşe Y demiştir. 2. ifade yanlıştır (bazların sulu çözeltileri akımı iletir) ama Ayşe D demiştir; 5. ifade doğrudur (asitler bazı metallerle hidrojen gazı oluşturur) ama Ayşe Y demiştir. Ayşe'nin doğru sayısı 3'tür.","P19",sira=True,dogru="3")
 # 24
-q("karar","uzun şıklı","zor",
-"Okul laboratuvarında temizlik yapan görevli, masanın üzerinde etiketsiz bir şişede renksiz bir sıvı buluyor. Sıvının asit, baz ya da su olabileceğini düşünüyor ve fen öğretmeninden yardım istiyor.\n\n**Öğretmenin sıvının türünü belirlemek için izleyeceği en uygun yol aşağıdakilerden hangisidir?**",
-["Gözlük ve eldiven takıp sıvıdan bir damlayı ayrı ayrı kırmızı ve mavi turnusol kâğıtlarına damlatmak, renk değişimini gözlemek",
- "Şişenin ağzını burnuna yaklaştırıp derin bir nefesle koklamak, kokusu keskinse asit olduğuna karar vermek",
- "Parmağının ucunu sıvıya batırıp kayganlık hissi verip vermediğine bakmak, kayganlık yoksa asit olduğuna karar vermek",
- "Sıvıyı elektrik devresine bağlayıp ampul yanarsa asit, yanmazsa baz olduğuna karar vermek"],
-[None,"Bilinmeyen bir sıvıyı doğrudan koklamak tehlikelidir; ayrıca koku asit ile bazı güvenilir biçimde ayırt etmez.",
- "Çıplak elle dokunmak güvenli değildir; kayganlık olmaması sıvının asit olduğunu da göstermez, su olabilir.",
- "Asit ve bazların sulu çözeltilerinin ikisi de akımı iletir; ampulün yanması asit ile bazı ayırt etmez."],
-"Turnusol kâğıdı, sıvıya dokunmadan türünü belirlemeyi sağlar: mavi turnusol kırmızıya dönerse asit, kırmızı turnusol maviye dönerse baz, ikisi de değişmezse ne asit ne baz olduğu anlaşılır. Koruyucu donanım olası bir sıçramaya karşı alınır. D seçeneği, asit ile bazın ortak bir özelliğini ayırt edici sanma yanılgısına dayanır.")
+CIZ["P70"]=tablo(["Kap","Asitte 1 günde azalan kütle","1 m yükseklikten düşünce","Işık geçirme","Boş kabın kütlesi"],[["K","0 g","Kırıldı","Saydam","3 kg"],["L","0 g","Sağlam","Saydam","2 kg"],["M","35 g","Sağlam","Saydam değil","2 kg"],["N","0 g","Sağlam","Saydam","5 kg"]],gen=(6,2.5))
+q("karar","tablolu","zor",
+"Bir akü fabrikasında 11 kg'lık asit çözeltisi depoya elle taşınacaktır. Kabın asitten etkilenmemesi, düşünce kırılmaması ve içindeki sıvı düzeyinin dışarıdan görülmesi isteniyor. Dolu kabın kütlesi 15 kg'ı geçmemelidir. Dört kabın deneme sonuçları tabloya yazılmıştır.\n\n**Fabrika hangi kabı seçmelidir?**",
+["L kabı","K kabı","M kabı","N kabı"],
+[None,"Asitten etkilenmeme, saydamlık ve kütle koşullarını denetlemiş, düşme sonucunu atlamıştır.",
+ "Kırılmamasına ve hafifliğine bakmıştır; asit bu kabı aşındırmış, kütlesini 35 g azaltmıştır.",
+ "Boş kabın kütlesine bakıp 11 kg'lık çözeltiyi eklememiştir; dolu hâli 16 kg olur."],
+"Dört koşul birlikte sağlanmalıdır. K düşünce kırılmıştır; M'nin asitte kütlesi azaldığı için asit onu aşındırır, üstelik M saydam değildir. N'nin dolu kütlesi 5 + 11 = 16 kg'dır ve sınırı aşar. L asitten etkilenmez, kırılmaz, saydamdır ve dolu kütlesi 2 + 11 = 13 kg'dır.","P70",kurgu="KG8",islev="Öğrenci kapların aşınma, dayanıklılık ve kütle bilgisini yalnız görselden alır.")
 # 25
 GEM["P20"]=("""Three identical glass test tubes standing in a test-tube rack, school laboratory, straight side view, same scale. Each tube contains the same number of small grey zinc granules at the bottom and is half filled with a clear colorless liquid. Tube 1: many gas bubbles are forming on the zinc granules and rising quickly. Tube 2: no bubbles at all. Tube 3: no bubbles at all. No people, no text, no numbers.""",["1","2","3"])
 q("deney_yorumlama","görselli","zor",
@@ -461,11 +459,11 @@ q("gorus_degerlendirme","görselli","zor",
 CIZ["P25"]=turnusol([("K","k","k"),("L","k","m"),("M","m","m")])
 q("onculu","öncüllü","orta",
 "Bir araştırmacı, etiketsiz üç şişedeki sıvıları K, L ve M beherlerinde turnusol kâğıtlarıyla deniyor. Şeritlerin üst kısmı ilk rengi, alt ucu sonraki rengi göstermektedir.\n\nI. K'deki sıvı suda H⁺ iyonu oluşturan bir madde içerir.\nII. M'deki sıvı ele kayganlık hissi verir.\nIII. L'deki sıvı elektrik akımını iletmez.\n\n**Turnusol sonuçlarına göre bu yargılardan hangileri kesinlikle doğrudur?**",
-["I ve II","Yalnız I","I ve III","I, II ve III"],
-[None,"M kırmızı turnusolü maviye çevirmiştir; bazdır ve bazlar ele kayganlık hissi verir. II de doğrudur.",
+["Yalnız I","I ve II","I ve III","I, II ve III"],
+["M kırmızı turnusolü maviye çevirmiştir; bazdır ve bazlar ele kayganlık hissi verir. II de doğrudur.",None,
  "L'nin turnusole etkisi yoktur ama bu, akımı iletmediğini kesin göstermez; tuzlu su gibi bir sıvı olabilir.",
  "III kesin değildir; turnusolü etkilemeyen bazı sıvılar da akımı iletir."],
-"K mavi turnusolü kırmızıya çevirmiştir; asittir ve suda H⁺ iyonu oluşturur. M kırmızı turnusolü maviye çevirmiştir; bazdır ve bazlar ele kayganlık hissi verir. L'nin asit ya da baz olmadığı anlaşılır ama iletkenliği hakkında kesin bilgi yoktur; tuzlu su gibi turnusolü etkilemeyen bazı sıvılar da akımı iletir.","P25")
+"K mavi turnusolü kırmızıya çevirmiştir; asittir ve suda H⁺ iyonu oluşturur. M kırmızı turnusolü maviye çevirmiştir; bazdır ve bazlar ele kayganlık hissi verir. L'nin asit ya da baz olmadığı anlaşılır ama iletkenliği hakkında kesin bilgi yoktur; tuzlu su gibi turnusolü etkilemeyen bazı sıvılar da akımı iletir.","P25",sira=True,dogru="I ve II")
 # 31
 q("neden_sonuc","uzun şıklı","zor",
 "Bir öğrenci, sirkenin ve sabunlu suyun turnusole etkilerinin birbirine zıt olduğunu, ancak iki sıvının da elektrik devresindeki ampulü yaktığını görüyor ve bunun nedenini merak ediyor.\n\n**İki sıvının da elektrik akımını iletmesinin nedeni aşağıdakilerden hangisidir?**",
@@ -481,7 +479,7 @@ q("neden_sonuc","uzun şıklı","zor",
 CIZ["P26"]=cubuk(["Sirke","Limon suyu","Saf su","Sabunlu su"],[14,22,0,0],"10 dakikada toplanan gaz (mL)",renk="#7e57c2",ylim=(0,25))
 q("veri_yorumlama","grafikli","orta",
 "Bir araştırma ekibi, eşit kütlede dört çinko parçasını dört farklı sıvıya koyuyor ve 10 dakikada toplanan gazın hacmini ölçüyor. Sirke ve limon suyunun asit, sabunlu suyun baz özelliği gösterdiği turnusolle önceden belirlenmiştir.\n\n**Grafiğe göre aşağıdaki çıkarımlardan hangisi yapılabilir?**",
-["Denenen sıvılardan yalnız asit özelliği gösterenler çinkoyla gaz oluşturmuştur.","Bazlar da çinkoyla asitler kadar gaz oluşturur.","Limon suyu, sirkeden daha az gaz oluşturmuştur.","Saf su, çinkoyu en çok aşındıran sıvıdır."],
+["Yalnız asit özelliği gösteren sıvılar gaz oluşturmuştur.","Bazlar da çinkoyla asitler kadar gaz oluşturur.","Limon suyu, sirkeden daha az gaz oluşturmuştur.","Saf su, çinkoyu en çok aşındıran sıvıdır."],
 [None,"Sabunlu suda hiç gaz toplanmamıştır.",
  "Limon suyunda 22 mL, sirkede 14 mL gaz toplanmıştır; limon suyu daha fazla gaz oluşturmuştur.",
  "Saf suda hiç gaz oluşmamıştır; çinko saf suda aşınmamıştır."],
@@ -494,30 +492,30 @@ q("karar","görselli","kolay",
 [None,"L alev işaretidir; kolay tutuşan maddeler için kullanılır.","M kuru kafa işaretidir; zehirli maddeler için kullanılır.","N çevreye zararlı maddeler için kullanılır."],
 "Derişik asit ve bazların ortak özelliklerinden biri aşındırıcı ya da tahriş edici olmalarıdır; cilde ve bazı metallere zarar verebilirler. K işaretinde damlayan sıvının eli ve metali aşındırdığı gösterilmektedir; bu, aşındırıcı madde işaretidir. Diğer işaretler yanıcılık, zehirlilik ve çevreye zarar için kullanılır.","P27",sira=True,dogru="K")
 # 34
-CIZ["P28"]=iyon([("X çözeltisi",[("Na⁺",4),("OH⁻",4)])],lejant="Su molekülleri\ngösterilmemiştir.",seed=21,gen=(2.4,2.6))
-q("model_benzetme","görselli","kolay",
-"Bir ders anlatım videosunda, suda çözünmüş bir maddenin oluşturduğu tanecikler model olarak gösteriliyor.\n\n**Modeldeki X çözeltisi için aşağıdakilerden hangisi doğrudur?**",
-["Kırmızı turnusol kâğıdını maviye çevirir.","Mavi turnusol kâğıdını kırmızıya çevirir.","Elektrik akımını iletmez.","Mermerle tepkimeye girerek gaz oluşturur."],
-[None,"Mavi turnusolü kırmızıya çeviren maddeler H⁺ iyonu oluşturan asitlerdir; X'te H⁺ yoktur.",
- "X'te iyonlar bulunduğundan çözelti akımı iletir.",
- "Mermerle gaz oluşturmak asitlerin özelliğidir."],
-"Modeldeki çözeltide OH⁻ iyonları bulunmaktadır; suda OH⁻ iyonu oluşturan maddeler bazdır. Bazlar kırmızı turnusol kâğıdını maviye çevirir. Çözeltide iyonlar bulunduğu için X elektrik akımını da iletir.","P28")
+q("model_benzetme","bağlam","kolay",
+"Drama dersinde öğrenciler, bir asidin suda çözünmesini canlandırıyor. H⁺ ve Cl⁻ kartı taşıyan öğrenciler el ele tutuşarak suyu temsil eden çembere giriyor, çemberde ellerini bırakıp ayrı ayrı dolaşıyor.\n\n**Aynı oyunla bir bazın suda çözünmesi nasıl canlandırılır?**",
+["Na⁺ ve OH⁻ kartlı çiftler çemberde ellerini bırakıp ayrılır.",
+ "Na⁺ ve OH⁻ kartlı çiftler çemberde el ele dolaşmayı sürdürür.",
+ "H⁺ ve Na⁺ kartlı çiftler çemberde ellerini bırakıp ayrılır.",
+ "H⁺ ve Cl⁻ kartlı öğrenciler çemberin dışında ayrılıp öyle girer."],
+[None,"Bazların suda iyonlarına ayrılmadığını sanmıştır; OH⁻ iyonu çözünme sırasında serbest kalır.",
+ "Bazların da H⁺ iyonu oluşturduğunu düşünmüştür; bazların suda oluşturduğu iyon OH⁻'dir.",
+ "Yalnız ayrılma yerini değiştirmiştir; kartlar yine bir asidi anlatmaktadır."],
+"Oyunda el ele tutuşma, çözünmeden önceki bağlı hâli; ellerin bırakılması ise suda iyonların oluşmasını temsil eder. Asitler suda H⁺, bazlar OH⁻ iyonu oluşturur. Bu yüzden bazı canlandırmak için kartlardan biri OH⁻ olmalı ve çift, suyu temsil eden çemberde ayrılmalıdır.",kurgu="KG14")
 # 35
-q("deney_tasarimi","uzun şıklı","zor",
-"Esra, \"Bazların sulu çözeltileri elektrik akımını iletir.\" düşüncesini deneyle göstermek istiyor. Elinde bir pil, bir ampul, kablolar, iki metal çubuk, iki özdeş beher, saf su ve arap sabunu vardır.\n\n**Esra'nın yapacağı en uygun deney planı aşağıdakilerden hangisidir?**",
-["İki behere eşit miktarda saf su koyup birinde arap sabunu çözmek; aynı devreyi sırayla iki behere daldırıp ampulün durumunu karşılaştırmak",
- "Bir behere saf su, diğerine daha fazla miktarda arap sabunlu su koymak; her beheri farklı pil kullanılan bir devreyle denemek",
- "Yalnızca arap sabunlu suyu hazırlayıp devreye bağlamak; ampul yanarsa bazların akımı ilettiğine karar vermek",
- "Arap sabunlu suyu turnusol kâğıdıyla deneyip kırmızı turnusol maviye dönerse çözeltinin akımı ilettiğine karar vermek"],
-[None,"Sıvı miktarı ve pil aynı anda değiştirilirse ampuldeki farkın nedeni belirlenemez.",
- "Kontrol (saf su) denemesi olmadan ampulün yanmasının bazdan kaynaklandığı gösterilemez.",
- "Turnusol yalnız bazlık özelliğini gösterir; akım iletimi devreyle sınanmalıdır."],
-"Bağımsız değişken çözünen maddenin (arap sabunu) varlığıdır; sıvı miktarı, devre ve çubuklar aynı tutulmalıdır. Saf su behere kontrol görevi görür: saf suda ampul yanmayıp sabunlu suda yanarsa iletkenliğin çözünen bazdan kaynaklandığı anlaşılır. C seçeneğinde bu karşılaştırma yoktur.")
+CIZ["P71"]=tablo(["Deneme","Asit hacmi","10 g mermerin biçimi","Bekleme süresi"],[["1","20 mL","Tek parça","5 dakika"],["2","40 mL","Tek parça","5 dakika"],["3","40 mL","Toz","5 dakika"],["4","40 mL","Tek parça","10 dakika"],["5","20 mL","Toz","10 dakika"]],gen=(5.8,2.4))
+q("deney_tasarimi","tablolu","zor",
+"Esra, asidin mermeri aşındırmasını etkileyen iki etkeni araştırıyor. Önce mermerin tek parça ya da toz olmasının, sonra bekleme süresinin etkisine bakacaktır. Hazırladığı beş denemenin koşullarını tabloya yazmıştır; her araştırma için iki deneme karşılaştıracaktır.\n\n**Esra sırasıyla hangi denemeleri karşılaştırmalıdır?**",
+["2 ile 3; 2 ile 4","2 ile 4; 2 ile 3","1 ile 3; 1 ile 4","1 ile 5; 3 ile 5"],
+[None,"Doğru deneme çiftlerini bulmuş ama iki araştırmanın sırasını yer değiştirmiştir.",
+ "Asit hacmini sabit tutmamıştır; 1. denemede 20 mL, 3 ve 4. denemelerde 40 mL asit vardır.",
+ "İlk çiftte biçimle birlikte süreyi, ikinci çiftte süreyle birlikte asit hacmini değiştirmiştir."],
+"Bir etkenin etkisi, yalnız o etkenin farklı olduğu iki denemeyle anlaşılır. 2 ve 3. denemelerde asit hacmi ile süre aynıdır, yalnız mermerin biçimi farklıdır. 2 ve 4. denemelerde hacim ile biçim aynıdır, yalnız süre farklıdır. Öteki çiftlerde iki etken birden değişmektedir.","P71",kurgu="KG11",islev="Öğrenci denemelerin hacim, biçim ve süre bilgisini yalnız görselden alır.")
 # 36
 CIZ["P29"]=tablo(["Çözelti","Mavi turnusol","Kırmızı turnusol","Ampul"],
    [["K","kırmızı oldu","değişmedi","yandı"],["L","değişmedi","mavi oldu","yandı"],["M","değişmedi","değişmedi","yanmadı"],["N","değişmedi","değişmedi","yandı"]],gen=(5.4,2.0))
 q("olumsuz_kok","tablolu","zor",
-"Bir kimya öğretmeni, dört çözeltiyi turnusol kâğıtları ve pil-ampul devresiyle deneyerek sonuçları tabloya yazıyor ve öğrencilerinden sonuçları yorumlamalarını istiyor.\n\n**Tablodaki sonuçlara göre aşağıdakilerden hangisi söylenemez?**",
+"Bir kimya öğretmeni, dört çözeltiyi turnusol kâğıtları ve pil-ampul devresiyle deneyerek sonuçları tabloya yazıyor ve öğrencilerinden sonuçları yorumlamalarını istiyor.\n\n**Tablodaki sonuçlara göre aşağıdakilerden hangisi <u>söylenemez</u>?**",
 ["N çözeltisi saf sudur.","K çözeltisi suda H⁺ iyonu oluşturan bir madde içerir.","L çözeltisi ele kayganlık hissi verir.","M çözeltisi asit ya da baz değildir."],
 [None,"K mavi turnusolü kırmızıya çevirdiği için asittir; asitler suda H⁺ iyonu oluşturur.",
  "L kırmızı turnusolü maviye çevirdiği için bazdır; bazlar ele kayganlık hissi verir.",
@@ -525,12 +523,12 @@ q("olumsuz_kok","tablolu","zor",
 "N turnusolün rengini değiştirmemiştir ama ampulü yakmıştır; demek ki N'de iyonlar vardır. Saf su akımı iletmediğinden N saf su olamaz; tuzlu su gibi bir çözelti olabilir. Diğer üç yargı tablodaki turnusol sonuçlarıyla desteklenir.","P29")
 # 37
 q("dy","bağlam","kolay",
-"Kısa bir sınav yapan öğretmen, tahtaya dört ifade yazıyor ve öğrencilerden her ifadeyi doğru (D) ya da yanlış (Y) olarak değerlendirmelerini istiyor.\n\nI. Asitler suda çözündüğünde H⁺ iyonu oluşturur.\nII. Bazlar mavi turnusol kâğıdını kırmızıya çevirir.\nIII. Bazların tadı acıdır.\nIV. Saf su elektrik akımını iletir.\n\n**İfadelerin doğru değerlendirmesi hangi seçenekte sırasıyla verilmiştir?**",
-["D – Y – D – Y","D – D – D – Y","Y – Y – D – D","D – Y – Y – Y"],
-[None,"II yanlıştır; mavi turnusolü kırmızıya çeviren asitlerdir.",
- "I doğrudur, IV yanlıştır; saf su akımı iletmez.",
- "III doğrudur; bazların tadı acıdır."],
-"I doğrudur. II yanlıştır; bazlar kırmızı turnusolü maviye çevirir. III doğrudur; bazların tadı acı, asitlerinki ekşidir. IV yanlıştır; saf suda iyon bulunmadığından akımı iletmez.")
+"Bir müzede mermer heykelleri temizlemek için iki sıvı öneriliyor. Müze görevlisi sıvıları turnusol kâğıtlarıyla deniyor: K sıvısı mavi turnusolü kırmızıya, L sıvısı kırmızı turnusolü maviye çeviriyor. Görevli raporuna dört cümle yazıyor.\n• K sıvısı suda H⁺ iyonu oluşturan bir madde içerir.\n• L sıvısı heykele sürülürse gaz kabarcıkları çıkar.\n• K sıvısı heykelin yüzeyini aşındırabilir.\n• L sıvısı mavi turnusolün rengini değiştirmez.\n\n**Rapordaki cümlelerin doğru (D) ve yanlış (Y) dizilişi hangisidir?**",
+["D – D – Y – Y","D – Y – D – D","Y – D – Y – D","D – Y – D – Y"],
+["Mermerle tepkimeyi bazın özelliği sanmış, asidin aşındırıcı etkisini de L'ye yüklemiştir.",None,
+ "Asit ile bazın turnusole etkisini ters çevirmiştir; mavi turnusolü kırmızıya çeviren K asittir.",
+ "Bazın iki turnusolün de rengini değiştirdiğini sanmıştır; L yalnız kırmızı turnusolü değiştirir."],
+"K mavi turnusolü kırmızıya çevirdiği için asittir; suda H⁺ iyonu oluşturur ve mermeri aşındırır (D, D). L kırmızı turnusolü maviye çevirdiği için bazdır; bazlar mermerle gaz oluşturmaz (Y) ve mavi turnusolün rengini değiştirmez (D). Sıralama D – Y – D – D olur.",kurgu="KG15",sira=True,dogru="D – Y – D – D")
 # 38
 CIZ["P30"]=iletken_temas("Pelin'in düzeneği","şekerli su")
 q("hata_bulma","görselli","orta",
@@ -550,14 +548,20 @@ q("deney_yorumlama","görselli","orta",
  "Bazların sulu çözeltileri iyon içerdiği için akımı iletir."],
 "Kırmızı turnusolün damla değen yeri maviye dönmüş, mavi turnusol değişmemiştir; sıvı baz özelliği gösterir. Bazlar suda çözündüğünde OH⁻ iyonu oluşturur. B ve C seçenekleri asitlerin özelliklerini anlatır.","P31")
 # 40
-GEM["P32"]=("""Two panels side by side, school laboratory, straight side view, same scale. Panel 1: a glass beaker half filled with pale yellow lemon juice, with a few small white seashell pieces at the bottom; many small gas bubbles are forming on the shell pieces and rising. Panel 2: an identical glass beaker half filled with cloudy white soapy water, with the same seashell pieces at the bottom; no bubbles at all on the shells and no foam on the surface. No people, no text, no numbers.""",["Limon suyu","Sabunlu su"])
-q("karsilastirma","görselli","kolay",
-"Sahilden topladığı deniz kabuklarıyla deney yapan Kerem, kabuk parçalarını limon suyuna ve sabunlu suya koyuyor. Limon suyunun asit, sabunlu suyun baz özelliği gösterdiğini biliyor.\n\n**Fotoğraflara göre iki sıvının deniz kabuğuna etkisi için aşağıdakilerden hangisi doğrudur?**",
-["Limon suyu kabukla tepkimeye girerek gaz oluşturmuş, sabunlu su oluşturmamıştır.","İki sıvı da kabukla tepkimeye girerek gaz oluşturmuştur.","Sabunlu su kabukla tepkimeye girmiş, limon suyu girmemiştir.","İki sıvı da kabukla tepkimeye girmemiştir."],
-[None,"Sabunlu sudaki kabukların yüzeyinde hiç kabarcık yoktur.",
- "Kabarcıklar limon suyundaki kabuklarda oluşmaktadır.",
- "Limon suyundaki kabuklardan sürekli gaz kabarcığı çıkmaktadır; bu bir tepkimedir."],
-"Deniz kabuğu, mermer ve yumurta kabuğu gibi asitlerle tepkimeye giren bir maddeden oluşur. Limon suyundaki kabuklarda gaz kabarcıkları oluşmuş, sabunlu sudakilerde oluşmamıştır. Bu karşılaştırma, kabukla gaz oluşturma özelliğinin asitlerde görüldüğünü gösterir.","P32")
+def _p72(ax):
+    x=np.arange(3); a=[10,10,10]; b=[7,9,10]
+    ax.bar(x-.2,a,.4,color="#90caf9",ec="#333",label="Başlangıçta"); ax.bar(x+.2,b,.4,color="#ffcc80",ec="#333",label="İki gün sonra")
+    for i in range(3): ax.text(i-.2,a[i]+.15,a[i],ha="center",fontsize=9); ax.text(i+.2,b[i]+.15,b[i],ha="center",fontsize=9)
+    ax.set_xticks(x); ax.set_xticklabels(["Çinko","Demir","Bakır"]); ax.set_ylabel("Kütle (g)"); ax.set_ylim(0,12)
+    ax.legend(fontsize=9,loc="lower center",bbox_to_anchor=(.5,1.0),ncol=2,frameon=False); ax.spines[["top","right"]].set_visible(False)
+CIZ["P72"]=(_p72,(4.8,2.9))
+q("karsilastirma","grafikli","kolay",
+"Turşu üreten bir işletme, asit içeren turşu suyunun değeceği vidaların hangi metalden yapılacağına karar verecektir. Kerem, üç metal parçasını iki gün turşu suyunda bekletip kütlelerini grafiğe geçiriyor.\n\n**Kerem'in ölçümlerinden hangi sonuç çıkar?**",
+["Asit bazı metalleri aşındırmış, bakırı ise aşındırmamıştır.","Asit üç metalin her birini eşit ölçüde aşındırmıştır.","Vidalar için en uygun metal, kütlesi en çok değişen çinkodur.","Demir, asitten çinkoya göre daha çok etkilenmiştir."],
+[None,"Metallerin hepsinin asitten aynı biçimde etkilendiğini varsaymıştır; azalmalar 3 g, 1 g ve 0 g'dır.",
+ "Kütle değişimini dayanıklılık sanmıştır; kütlesi en çok azalan metal en çok aşınandır.",
+ "Kalan kütleyi aşınan kütle sanmıştır; demirden 1 g, çinkodan 3 g eksilmiştir."],
+"Metalin asitten etkilenmesi kütlesindeki azalmayla anlaşılır. Çinko 10 g'dan 7 g'a, demir 10 g'dan 9 g'a inmiştir; bakırın kütlesi 10 g'da kalmıştır. Demek ki asitler metallerin hepsini değil, bazılarını aşındırır; bu denemeye göre vida için uygun metal bakırdır.","P72",kurgu="KG2",islev="Öğrenci metallerin iki durumdaki kütlesi bilgisini yalnız görselden alır.")
 # 41
 CIZ["P33"]=tablo(["Sıvı","Mavi turnusol","Mermer parçası eklenince"],
    [["Limon suyu","kırmızı oldu","gaz çıktı"],["Saf su","değişmedi","değişiklik olmadı"],["Sirke","kırmızı oldu","gaz çıktı"],["Sabunlu su","değişmedi","değişiklik olmadı"]],gen=(5.2,2.0))
@@ -606,14 +610,13 @@ q("karar","görselli","kolay",
  "Alkol suda çözünür ama iyon oluşturmaz."],
 "Bir çözeltinin elektrik akımını iletmesi için içinde iyonlar bulunmalıdır. Kartlarda suda iyon oluşturduğu belirtilen tek madde sirkedir; sirkedeki asit suda H⁺ iyonu oluşturur. Şeker ve alkol suda çözünse de iyon oluşturmaz.","P37")
 # 46
-GEM["P38"]=("""Two identical glass beakers side by side on a school laboratory bench, straight side view, same scale. Each beaker contains exactly the same volume of clear liquid (filled to the same height) and one white marble chip of the same size and shape at the bottom. Left beaker: the liquid is clear vinegar, small bubbles on the marble chip. Right beaker: the liquid is clear tap water, no bubbles. A small sheet of paper lies in front of each beaker. No people, no text, no numbers.""",["Sirke","Su"])
-q("deney_tasarimi","görselli","kolay",
-"Bir öğrenci, asitlerin mermere etkisini incelemek için fotoğraftaki düzeneği kuruyor. İki beherde de mermer parçalarının büyüklüğünü ve sıvıların miktarını aynı tutuyor.\n\n**Öğrencinin düzeneğinde değiştirdiği (bağımsız) değişken aşağıdakilerden hangisidir?**",
-["Mermer parçasının konduğu sıvının türü","Mermer parçasının büyüklüğü","Beherdeki sıvının miktarı","Beherlerin büyüklüğü"],
-[None,"Mermer parçaları iki beherde de aynı büyüklüktedir; bu kontrol edilen değişkendir.",
- "Sıvı miktarı iki beherde aynıdır; kontrol edilen değişkendir.",
- "Beherler özdeştir; bu da sabit tutulmuştur."],
-"Düzenekte iki beher arasındaki tek fark, birinde sirke, diğerinde su bulunmasıdır; değiştirilen değişken sıvının türüdür. Mermer büyüklüğü, sıvı miktarı ve beherler aynı tutulmuştur. Sudaki beher kontrol görevi görür ve gözlenen değişimin sirkedeki asitten kaynaklandığını gösterir.","P38")
+q("deney_tasarimi","bağlam","kolay",
+"Rüya elindeki mavi turnusol kâğıdını limon suyuna batırıyor, kâğıt kırmızıya dönüyor. Aynı kâğıdı sıvı sabuna batırınca kâğıt maviye dönüyor. Kâğıdı bu kez saf suya batırıyor, renk mavi kalıyor ve Rüya \"Saf su da sabun gibi bazdır.\" sonucunu yazıyor.\n\n**Rüya doğru sonuca ulaşmak için deneyinde neyi değiştirmelidir?**",
+["Her sıvıyı kullanılmamış kırmızı ve mavi kâğıtlarla denemelidir.","Kâğıdı saf suda sabundakinden daha uzun süre bekletmelidir.","Sıvıları saf su, sıvı sabun, limon suyu sırasıyla denemelidir.","Saf suyun miktarını limon suyununkinden fazla almalıdır."],
+[None,"Rengin süreyle değişeceğini sanmıştır; saf su turnusolün rengini bekletilse de değiştirmez.",
+ "Sıra değişse de aynı kâğıdı kullanmıştır; her ölçüm bir önceki sıvının etkisini taşır.",
+ "Sıvı miktarını etken saymıştır; saf suyun turnusole etkisi miktarla değişmez."],
+"Kâğıttaki mavi renk saf suyun değil, daha önce batırılan sabunun etkisidir. Bir sıvının etkisini görmek için başlangıç rengi bilinen, kullanılmamış kâğıtlar gerekir. Yeni kırmızı ve mavi kâğıtlar saf suda renk değiştirmez; böylece saf suyun asit ya da baz özelliği göstermediği anlaşılır.",kurgu="KG11")
 # 47
 q("varsayim","uzun şıklı","zor",
 "Bir laboratuvarda K çözeltisinin asit, L çözeltisinin baz olduğu bilinmektedir ancak şişelerin etiketleri karışmıştır. Laboratuvarda turnusol kâğıdı kalmamıştır; yalnızca pil, ampul, kablolar ve metal çubuklardan oluşan bir devre vardır.\n\n**Laboratuvar görevlisi yalnız bu devreyi kullansaydı K ve L çözeltilerini ayırt edebilir miydi?**",
@@ -639,7 +642,7 @@ q("veri_yorumlama","tablolu","zor",
 # 49
 GEM["P40"]=("""Four identical shallow glass Petri dishes in a row on a white laboratory bench, top view, same scale. Each dish contains a thin layer of clear colorless liquid and two short litmus paper strips lying in the liquid side by side: one red strip on the left and one blue strip on the right. Dish 1: the red strip is still red; the blue strip has turned red. Dish 2: the red strip has turned blue; the blue strip is still blue. Dish 3: the red strip is still red and the blue strip is still blue. Dish 4: the red strip is still red; the blue strip has turned red. Colors must be clearly distinguishable. No people, no text, no numbers.""",["K","L","M","N"])
 q("olumsuz_kok","görselli","zor",
-"Bir su arıtma tesisinde çalışan mühendis, dört farklı sıvı örneğini Petri kaplarına koyup her kaba bir kırmızı ve bir mavi turnusol kâğıdı bırakıyor. Fotoğraf, kâğıtların birkaç saniye sonraki görünümünü göstermektedir.\n\n**Petri kaplarındaki gözlemlere göre aşağıdaki yargılardan hangisi kesin olarak söylenemez?**",
+"Bir su arıtma tesisinde çalışan mühendis, dört farklı sıvı örneğini Petri kaplarına koyup her kaba bir kırmızı ve bir mavi turnusol kâğıdı bırakıyor. Fotoğraf, kâğıtların birkaç saniye sonraki görünümünü göstermektedir.\n\n**Petri kaplarındaki gözlemlere göre aşağıdaki yargılardan hangisi kesin olarak <u>söylenemez</u>?**",
 ["M'deki sıvı elektrik akımını iletmez.","K ve N'deki sıvılar mermerle tepkimeye girer.","L'deki sıvı suda OH⁻ iyonu oluşturan bir madde içerir.","K'deki sıvı kırmızı turnusolün rengini değiştirmemiştir."],
 [None,"K ve N mavi turnusolü kırmızıya çevirmiştir; asittir ve asitler mermerle tepkimeye girer.",
  "L kırmızı turnusolü maviye çevirmiştir; bazdır ve bazlar suda OH⁻ iyonu oluşturur.",
@@ -658,24 +661,23 @@ q("agac","görselli","zor",
 
 # ===================== OYSS =====================
 # O1 — deney tasarlatan
-GEM["P42"]=("""One panel: materials laid out on a school laboratory table, seen from slightly above: a battery in a holder, a small bulb in a holder, three wires with crocodile clips, two graphite rods, four identical empty glass beakers, a bottle of distilled water, a bottle of clear vinegar, a small jar of soft liquid soap, a small bowl of white sugar with a spoon, a measuring cylinder, and safety goggles. No people, no text, no numbers.""",["Malzemeler"])
 o("deney_tasarimi","orta",
-"Fen kulübü, \"Asit ve bazların sulu çözeltileri elektrik akımını iletir; şekerli su iletmez.\" düşüncesini fotoğraftaki malzemelerle sınamak istiyor.",
-[("Kuracağınız düzeneği ve deneyin adımlarını yazınız.","Pil, ampul ve iki grafit çubuk kablolarla seri bağlanır. Dört behere eşit miktarda saf su konur; birine sirke, birine sıvı sabun, birine şeker eklenir, biri yalnız saf su kalır. Çubuklar birbirine değmeden sırayla her behere daldırılır ve ampul gözlenir.",3,
-  "Devreyi doğru kurup dört beheri tarif eden ama çubukların birbirine değmemesi gerektiğini belirtmeyen cevap 2 puan; yalnız devreyi tarif eden cevap 1 puan."),
- ("Saf su beherinin bu deneydeki görevi nedir? Deneyde aynı tutulması gereken iki değişken yazınız.","Saf su kontrol grubudur; ampulün yanmasının sudan değil eklenen maddeden kaynaklandığını gösterir. Aynı tutulanlar: sıvı miktarı, devre (pil, ampul), çubukların sıvıya batan uzunluğu ve aralarındaki uzaklık.",2,
-  "Kontrol grubunu doğru açıklayıp yalnız bir değişken yazan ya da yalnız iki değişkeni yazan cevap 1 puan."),
- ("Her beherde beklediğiniz sonucu ve bu sonucun nedenini yazınız.","Sirkeli ve sabunlu suda ampul yanar; bu çözeltilerde asit ve bazın oluşturduğu iyonlar (H⁺, OH⁻) akımı taşır. Şekerli suda ve saf suda ampul yanmaz; bu sıvılarda iyon yoktur.",2,
-  "Sonuçları doğru verip iyonlarla açıklamayan cevap 1 puan.")],"P42")
+"Bir okulun giriş basamakları mermerdir ve üzerlerine sık sık limonata dökülmektedir. Müdür yardımcısı, cila firmasının \"Cilamız mermeri asitlerin etkisinden korur.\" sözünü sınamak istiyor. Elinde özdeş mermer parçaları, cila, fırça, seyreltik asit çözeltisi, saf su, özdeş beherler, tartı ve saat vardır.",
+[("Firmanın sözünü sınayacak deneyin adımlarını yazınız.","1) Özdeş iki mermer parçasından biri cilalanıp kurutulur. 2) İki parça da tartılır. 3) Parçalar eşit miktarda asit çözeltisi bulunan özdeş beherlere konup eşit süre bekletilir. 4) Çıkarılıp yıkanır, kurutulur ve yeniden tartılır.",3,
+  "Cilalı ve cilasız parçayı asitte karşılaştırıp süreyi ya da asit miktarını eşitlemeyen cevap 2 puan; yalnız cilalı parçayı aside koyan cevap 1 puan."),
+ ("Cilalı bir parçanın ayrıca saf suda bekletilmesinin deneye katkısını açıklayınız.","Cilanın suda kendiliğinden soyulup soyulmadığını gösterir; böylece asitteki kütle azalmasının suyun değil asidin etkisi olduğu anlaşılır.",2,
+  "\"Karşılaştırma yapmak için\" deyip neyin karşılaştırıldığını yazmayan cevap 1 puan."),
+ ("Firmanın sözünü doğrulayan ölçüm sonucunu asitlerin mermere etkisiyle ilişkilendirerek yazınız.","Cilasız parçanın kütlesi azalır, çünkü asit mermerle tepkimeye girip onu aşındırır ve gaz çıkar; cilalı parçanın kütlesi değişmezse cila asidin mermere ulaşmasını engellemiştir.",2,
+  "İki parçadaki sonucu yazıp asidin mermeri aşındırdığını belirtmeyen cevap 1 puan.")])
 # O2
 CIZ["P43"]=iyon([("K",[("H⁺",4),("Cl⁻",4)]),("L",[("Na⁺",4),("OH⁻",4)])],lejant="Su molekülleri gösterilmemiştir.",seed=41,gen=(4.0,2.4))
 o("model_benzetme","orta",
 "Ders kitabındaki modelde, suda çözünmüş iki farklı maddenin oluşturduğu tanecikler K ve L beherlerinde gösterilmiştir.",
 [("K ve L çözeltilerinden hangisi asit, hangisi bazdır? Modelden gerekçe gösteriniz.","K asittir; çözeltide H⁺ iyonları vardır. L bazdır; çözeltide OH⁻ iyonları vardır.",2,
   "Sınıflandırmayı doğru yapıp iyonla gerekçelendirmeyen cevap 1 puan."),
- ("Her çözeltiye kırmızı ve mavi turnusol kâğıdı batırıldığında ne gözlenir?","K'de mavi turnusol kırmızıya döner, kırmızı turnusol değişmez. L'de kırmızı turnusol maviye döner, mavi turnusol değişmez.",2,
+ ("Her çözeltiye kırmızı ve mavi turnusol kâğıdı batırıldığında gözlenecek renkleri yazınız.","K'de mavi turnusol kırmızıya döner, kırmızı turnusol değişmez. L'de kırmızı turnusol maviye döner, mavi turnusol değişmez.",2,
   "Yalnız bir çözelti için iki turnusolün sonucunu doğru veren ya da iki çözeltide yalnız renk değiştiren kâğıdı yazan cevap 1 puan."),
- ("Turnusole etkileri zıt olan bu iki çözeltinin elektrik devresinde aynı sonucu vermesinin nedeni nedir?","İki çözeltide de iyonlar bulunur; iyonlar akımı taşıdığı için ikisi de elektrik akımını iletir ve ampulü yakar.",2,
+ ("Turnusole etkileri zıt olan bu iki çözeltinin elektrik devresinde aynı sonucu vermesinin nedenini açıklayınız.","İki çözeltide de iyonlar bulunur; iyonlar akımı taşıdığı için ikisi de elektrik akımını iletir ve ampulü yakar.",2,
   "\"İkisi de iletir\" deyip iyonlardan söz etmeyen cevap 1 puan.")],"P43")
 # O3
 CIZ["P44"]=tablo(["Sıvı","Kırmızı turnusol","Mavi turnusol"],
@@ -684,7 +686,7 @@ o("veri_yorumlama","kolay",
 "Bir mutfak malzemeleri firmasının kalite laboratuvarında beş sıvı turnusol kâğıtlarıyla denenmiş ve sonuçlar tabloya yazılmıştır.",
 [("Tablodaki sıvıları asit, baz ve ne asit ne baz olarak sınıflandırınız.","Asit: 1 ve 4. Baz: 2 ve 5. Ne asit ne baz: 3.",3,
   "Beş sıvıdan dördünü doğru sınıflandıran cevap 2 puan; asitleri ya da bazları doğru bulup diğerlerini yanlış sınıflandıran cevap 1 puan."),
- ("Bu sıvılardan hangilerine mermer parçası atıldığında gaz çıkışı beklenir? Neden?","1 ve 4; bunlar asittir ve asitler mermerle tepkimeye girerek gaz oluşturur.",2,
+ ("Mermer parçası atıldığında gaz çıkışı beklenen sıvıları nedeniyle yazınız.","1 ve 4; bunlar asittir ve asitler mermerle tepkimeye girerek gaz oluşturur.",2,
   "Sıvıları doğru seçip gerekçe yazmayan cevap 1 puan."),
  ("Bir öğrenci \"3. sıvı kesinlikle saf sudur.\" diyor. Bu yargıyı değerlendiriniz.","Kesin değildir; 3. sıvının yalnız asit ya da baz olmadığı anlaşılır. Şekerli su, tuzlu su gibi başka sıvılar da turnusolün rengini değiştirmez.",2,
   "Yargının kesin olmadığını söyleyip örnek ya da gerekçe vermeyen cevap 1 puan.")],"P44")
@@ -696,7 +698,7 @@ o("deney_tasarimi","zor",
   "Üç değişken türünü doğru verip kontrol edilenlerden yalnız birini yazan cevap 2 puan; yalnız bağımsız ve bağımlı değişkeni doğru veren cevap 1 puan."),
  ("Deneyin adımlarını yazınız.","Eşit kütleli iki mermer parçası tartılıp kütleleri not edilir. Birine eşit hacimde sirke, diğerine su eklenir. Aynı süre (ör. bir gün) bekletildikten sonra parçalar maşayla çıkarılır, kâğıt havluyla kurulanır ve yeniden tartılır.",2,
   "Tartma ve bekletme adımlarını yazıp parçaların kurulanması ya da eşit süre bekletilmesi gibi bir ayrıntıyı atlayan cevap 1 puan."),
- ("Düşünceyi destekleyen sonuç ne olmalıdır?","Sirkedeki mermerin kütlesi azalmalı, sudaki mermerin kütlesi değişmemelidir.",2,
+ ("Düşünceyi destekleyecek ölçüm sonuçlarını yazınız.","Sirkedeki mermerin kütlesi azalmalı, sudaki mermerin kütlesi değişmemelidir.",2,
   "Yalnız sirkedeki sonucu yazıp sudaki kontrol parçasının sonucunu belirtmeyen cevap 1 puan.")],"P45")
 # O5
 CIZ["P46"]=kartlar([("1","Bazlar suda çözündüğünde H⁺ iyonu oluşturur."),("2","Asitlerin tadı ekşidir."),
@@ -705,7 +707,7 @@ o("hata_bulma","orta",
 "Sınava hazırlanan bir öğrenci, asit ve bazlarla ilgili bilgileri dört karta yazmıştır. Öğretmeni kartların bazılarında hata olduğunu söylüyor.",
 [("Hatalı kartların numaralarını yazıp her birini düzeltiniz.","1. kart: Bazlar suda çözündüğünde OH⁻ iyonu oluşturur. 3. kart: Asitlerin de bazların da sulu çözeltisi elektriği iletir.",4,
   "İki hatalı kartı bulup yalnız birini doğru düzelten cevap 3 puan; iki kartı bulup düzeltmeyen cevap 2 puan; yalnız bir hatalı kartı bulup düzelten cevap 2 puan, düzeltmeyen 1 puan."),
- ("2. karttaki bilgi doğru olduğu hâlde laboratuvarda bir maddenin asit olup olmadığını anlamak için neden tat alma yöntemi kullanılmaz?","Asit ve bazların çoğu aşındırıcı, yakıcı ya da zehirli olabilir; tadına bakmak ağıza ve sağlığa zarar verir. Bunun yerine turnusol kâğıdı kullanılır.",2,
+ ("2. karttaki bilgi doğru olduğu hâlde laboratuvarda bir maddenin asit olup olmadığını anlamak için neden tat alma yönteminin kullanılmadığını açıklayınız.","Asit ve bazların çoğu aşındırıcı, yakıcı ya da zehirli olabilir; tadına bakmak ağıza ve sağlığa zarar verir. Bunun yerine turnusol kâğıdı kullanılır.",2,
   "Yalnız \"tehlikelidir\" deyip nedenini (aşındırıcı/zehirli) ya da güvenli yöntemi yazmayan cevap 1 puan.")],"P46")
 # O6
 GEM["P47"]=("""Two panels side by side, straight front view, same scale, storeroom shelf. Panel 1: a sturdy brown glass bottle with a glass stopper, completely intact and clean, standing on a shelf. Panel 2: an old thin metal can of the same size on the same kind of shelf, badly corroded: rusty patches, several small holes near the bottom, and a dark stain of leaked liquid spreading on the shelf under it. No people, no text, no labels, no numbers.""",["Cam şişe","Metal kutu"])
@@ -715,7 +717,7 @@ o("neden_sonuc","orta",
   "Asidin metali aşındırdığını söyleyip tepkimeden söz etmeyen cevap 2 puan; yalnız \"asit yakıcıdır\" diyen cevap 1 puan."),
  ("Asitlerin hangi tür kaplarda saklanması gerektiğini ve kapların üzerine hangi uyarının konması gerektiğini yazınız.","Asitlerle tepkimeye girmeyen cam (ya da uygun plastik) kaplarda, ağzı sıkıca kapalı saklanmalıdır. Kabın üzerine \"aşındırıcı\" uyarı işareti konmalıdır.",2,
   "Uygun kap türünü yazıp uyarı işaretini belirtmeyen ya da yalnız uyarıyı yazan cevap 1 puan."),
- ("Metal kutudan sızan sıvının raftaki mermer bir zemine damlaması durumunda ne gözlenebilir?","Asit mermerle tepkimeye girer; damlanın değdiği yerde köpürme (gaz çıkışı) olur ve mermer aşınarak matlaşır.",2,
+ ("Metal kutudan sızan sıvının raftaki mermer bir zemine damlaması durumunda gözlenebilecek değişimleri yazınız.","Asit mermerle tepkimeye girer; damlanın değdiği yerde köpürme (gaz çıkışı) olur ve mermer aşınarak matlaşır.",2,
   "Yalnız köpürmeyi ya da yalnız aşınmayı yazan cevap 1 puan.")],"P47")
 # O7
 o("gorus_degerlendirme","orta",
@@ -724,7 +726,7 @@ o("gorus_degerlendirme","orta",
   "Görüşün yanlış olduğunu söyleyip sıvı yağ örneğini ya da benzer bir gerekçeyi vermeyen cevap 1 puan."),
  ("Umut'un görüşünü değerlendiriniz.","Yanlıştır. Asit ve bazların sulu çözeltilerinin ikisi de iyon içerir ve akımı iletir; ampul iki durumda da yanar, bu yöntem ayırt edici değildir.",2,
   "Yanlış olduğunu söyleyip iki çözeltinin de akımı ilettiğini açıklamayan cevap 1 puan."),
- ("Aslı'nın önerdiği yöntemle bir sıvının ne asit ne baz olduğu nasıl anlaşılır?","Sıvı kırmızı ve mavi turnusol kâğıdının ikisinin de rengini değiştirmiyorsa ne asit ne bazdır.",2,
+ ("Aslı'nın önerdiği yöntemle bir sıvının ne asit ne baz olduğunun nasıl anlaşılacağını açıklayınız.","Sıvı kırmızı ve mavi turnusol kâğıdının ikisinin de rengini değiştirmiyorsa ne asit ne bazdır.",2,
   "Yalnız bir turnusol kâğıdının sonucunu yazan cevap 1 puan.")])
 # O8
 CIZ["P48"]=kartlar([("1","Tadı ekşidir."),("2","Ele kayganlık hissi verir."),("3","Sulu çözeltisi elektriği iletir."),("4","Suda OH⁻ iyonu oluşturur."),
@@ -743,7 +745,7 @@ o("deney_yorumlama","orta",
 "Bir öğrenci, içinde seyreltik asit çözeltisi bulunan erlene çinko parçaları atıyor ve erlenin ağzına hemen bir balon geçiriyor. Fotoğraflar başlangıcı ve 10 dakika sonrasını göstermektedir.",
 [("10 dakika sonra yapılan gözlemleri yazıp bu gözlemlerin neyi gösterdiğini açıklayınız.","Çinkodan kabarcıklar çıkmış, balon şişmiş ve çinko parçaları küçülmüştür. Asit çinkoyla tepkimeye girerek gaz (hidrojen) oluşturmuş ve metali aşındırmıştır.",3,
   "Gözlemlerden ikisini yazıp tepkimeyle açıklayan cevap 2 puan; yalnız gözlemleri yazan cevap 1 puan."),
- ("Erlendeki asit yerine aynı miktarda saf su kullanılsaydı balon için ne beklenirdi? Neden?","Balon şişmezdi; su çinkoyla tepkimeye girmez, gaz oluşmaz.",2,
+ ("Erlendeki asit yerine aynı miktarda saf su kullanılsaydı balonda beklenen durumu nedeniyle yazınız.","Balon şişmezdi; su çinkoyla tepkimeye girmez, gaz oluşmaz.",2,
   "Balonun şişmeyeceğini söyleyip gerekçe yazmayan cevap 1 puan."),
  ("Bu deneyden yola çıkarak asitlerin günlük hayatta nasıl saklanması gerektiğine dair bir öneri yazınız.","Asitler metal kaplarda saklanmamalı; cam ya da asitle tepkimeye girmeyen plastik kaplarda saklanmalıdır.",2,
   "Yalnız \"dikkatli saklanmalı\" gibi genel bir öneri yazan cevap 1 puan.")],"P49")
@@ -771,32 +773,32 @@ o("hipotez_sinama","orta",
   "Hipotezi yalnız \"bazıları asittir\" diye daraltıp bazları ya da nötr sıvıları belirtmeyen cevap 1 puan.")],"P51")
 # O12 — deney tasarlatan
 o("deney_tasarimi","zor",
-"Laboratuvardaki A, B ve C şişelerinin etiketleri düşmüştür. Şişelerden birinde seyreltik asit, birinde seyreltik baz, birinde saf su olduğu bilinmektedir. Masada kırmızı ve mavi turnusol kâğıtları, damlalıklar, koruyucu gözlük ve eldiven vardır.",
-[("Şişeleri açmadan önce almanız gereken güvenlik önlemlerini yazınız.","Koruyucu gözlük ve eldiven takılır; sıvılar koklanmaz, tadına bakılmaz, çıplak elle dokunulmaz; her şişe için ayrı ve temiz damlalık kullanılır.",2,
-  "Koruyucu donanımı yazıp tatma, koklama ya da dokunma yasağından birini belirtmeyen cevap 1 puan."),
- ("Şişelerdeki sıvıları belirlemek için izleyeceğiniz yolu ve her sonucu nasıl yorumlayacağınızı yazınız.","Her sıvıdan bir damla ayrı ayrı kırmızı ve mavi turnusol kâğıdına damlatılır. Mavi turnusolü kırmızıya çeviren asit, kırmızı turnusolü maviye çeviren baz, iki kâğıdın da rengini değiştirmeyen saf sudur.",3,
-  "Yöntemi doğru yazıp üç sonuçtan ikisini doğru yorumlayan cevap 2 puan; yalnız yöntemi yazan cevap 1 puan."),
- ("Arkadaşınız yalnız pil-ampul devresi kullanmayı öneriyor. Bu yöntemle üç şişeden hangisi ayırt edilebilir, hangileri edilemez?","Saf su ayırt edilebilir; ampulü yakmaz. Asit ve baz ayırt edilemez; ikisinin de sulu çözeltisi akımı iletir ve ampulü yakar.",2,
-  "Asit ile bazın ayırt edilemeyeceğini söyleyip nedenini yazmayan cevap 1 puan.")])
+"Laboratuvar dolabını düzenleyen Ece, nemli bir çekmecede yıllardır duran bir kutu kırmızı ve bir kutu mavi turnusol kâğıdı buluyor. Kâğıtların hâlâ çalışıp çalışmadığını bilmiyor. Dolapta asit olduğu bilinen sirke, baz olduğu bilinen sabunlu su ve saf su vardır.",
+[("Mavi turnusol kâğıtlarının çalıştığını gösterecek denemeyi beklenen sonucuyla yazınız.","Mavi kâğıtlardan biri sirkeye batırılır; kâğıt çalışıyorsa kırmızıya döner. Sabunlu su bu kâğıtları denemeye yaramaz, çünkü bazlar mavi turnusolü değiştirmez.",2,
+  "Sirkeyi seçip beklenen rengi yazmayan cevap 1 puan."),
+ ("Kırmızı kâğıtlar saf suya batırıldığında renk değişmiyor. Bu denemenin kâğıtların çalıştığını göstermeye yetip yetmeyeceğini gerekçesiyle açıklayınız.","Yetmez; saf su asit ya da baz özelliği göstermediğinden çalışan kâğıdın da bozuk kâğıdın da rengi değişmez. Kâğıt sabunlu suya batırılmalı, maviye dönüp dönmediğine bakılmalıdır.",3,
+  "Yetmeyeceğini saf suyun etkisiyle açıklayıp doğru denemeyi önermeyen cevap 2 puan; yalnız \"yetmez\" diyen cevap 1 puan."),
+ ("Ece, denemediği mavi kâğıdı bilinmeyen bir sıvıya batırıyor; renk değişmeyince \"Bu sıvı asit değildir.\" diyor. Bu sonucun neden güvenilir olmadığını yazınız.","Kâğıt nemden bozulmuşsa sıvı asit olsa bile rengi değişmez; önce kâğıdın bilinen bir asitle çalıştığı gösterilmelidir.",2,
+  "Kâğıdın bozuk olabileceğini yazıp sonucu nasıl etkilediğini açıklamayan cevap 1 puan.")])
 # O13
 o("varsayim","zor",
 "Bir öğrenci, kırmızı turnusol kâğıdını bir baz çözeltisine batırıyor ve kâğıdın maviye döndüğünü görüyor.",
-[("Maviye dönen bu kâğıt kurumadan bir asit çözeltisine batırılsaydı kâğıdın rengi için ne beklenirdi? Neden?","Kâğıt yeniden kırmızıya dönerdi; asitler mavi turnusolü kırmızıya çevirir.",2,
+[("Maviye dönen bu kâğıt kurumadan bir asit çözeltisine batırılsaydı kâğıdın alacağı rengi nedeniyle yazınız.","Kâğıt yeniden kırmızıya dönerdi; asitler mavi turnusolü kırmızıya çevirir.",2,
   "Rengin kırmızıya döneceğini söyleyip gerekçe yazmayan cevap 1 puan."),
  ("Laboratuvarda yalnız mavi turnusol kâğıdı olsaydı, bir baz çözeltisi ile saf su ayırt edilebilir miydi? Açıklayınız.","Edilemezdi; bazlar mavi turnusolün rengini değiştirmez, saf su da değiştirmez. İki durumda da kâğıt mavi kalır.",3,
   "\"Edilemez\" deyip yalnız bir sıvının mavi turnusole etkisini açıklayan cevap 2 puan; yalnız \"edilemez\" yazan cevap 1 puan."),
- ("Bu durumda asit çözeltisi diğer ikisinden ayırt edilebilir miydi? Neden?","Edilebilirdi; asit mavi turnusolü kırmızıya çevirir, diğer ikisi çevirmez.",2,
+ ("Bu durumda asit çözeltisinin diğer ikisinden ayırt edilip edilemeyeceğini nedeniyle yazınız.","Edilebilirdi; asit mavi turnusolü kırmızıya çevirir, diğer ikisi çevirmez.",2,
   "Ayırt edilebileceğini söyleyip gerekçe yazmayan cevap 1 puan.")])
 # O14
-CIZ["P52"]=iyon([("K",[("Na⁺",4),("OH⁻",4)]),("L",[]),("M",[("NaOH",4)])],lejant="Su molekülleri gösterilmemiştir.",seed=52)
+CIZ["P73"]=kartlar([("K","Levha asit çözeltisine daldırılır."),("L","Levhanın yüzeyi ince bir mum tabakasıyla kaplanır."),("M","Levha yıkanır ve mum temizlenir."),("N","Desen iğneyle kazınır, metal açığa çıkar.")],gen=(5,2.6),w=3.0)
 o("surec_siralama","kolay",
-"Bir çizimde, katı sodyum hidroksitin (bir baz) suda çözünmesi üç kareyle anlatılmış; ancak kareler K, L ve M diye karışık sırayla adlandırılmıştır.",
-[("Kareleri sürecin oluş sırasına göre diziniz.","L – M – K.",2,
-  "Yalnız ilk ya da yalnız son kareyi doğru yerleştiren cevap 1 puan."),
- ("K karesindeki çözelti kırmızı turnusol kâğıdına damlatılırsa ne gözlenir? Modelden gerekçe gösteriniz.","Kırmızı turnusol maviye döner; çözeltide OH⁻ iyonları vardır, çözelti bazdır.",2,
-  "Gözlemi doğru yazıp OH⁻ iyonundan söz etmeyen cevap 1 puan."),
- ("L ve K karelerindeki sıvılardan hangisi elektrik akımını iletir? Neden?","K iletir; içinde iyonlar vardır. L'deki saf su iyon içermediği için iletmez.",2,
-  "K'yi seçip gerekçe yazmayan cevap 1 puan.")],"P52")
+"Bir baskı atölyesinde sanatçı, çinko levhanın üzerine ince çizgili bir desen oymak için asitten yararlanıyor. Mum, asitten etkilenmeyen bir maddedir. Atölyede yapılan dört işlem kartlara karışık sırayla yazılmıştır.",
+[("Kartları işlem sırasına göre diziniz.","L – N – K – M.",2,
+  "Yalnız ilk ve son kartı doğru yerleştiren cevap 1 puan."),
+ ("Çinko levhanın yalnız kazınan yerlerde oyulmasının nedenini açıklayınız.","Asit, çinko gibi bazı metallerle tepkimeye girip onları aşındırır. Kazınan yerlerde çinko aside değer; diğer yerleri asitten etkilenmeyen mum örttüğü için orada aşınma olmaz.",3,
+  "Asidin çinkoyu aşındırdığını yazıp mumun görevini belirtmeyen cevap 2 puan; yalnız \"mum korur\" diyen cevap 1 puan."),
+ ("Levha asit yerine saf suya daldırılsaydı desenin nasıl etkileneceğini nedeniyle yazınız.","Desen oyulmazdı; saf su çinkoyu asit gibi aşındırmaz, levhada yalnız mumun üzerindeki çizgiler kalırdı.",2,
+  "\"Oyulmazdı\" deyip nedenini yazmayan cevap 1 puan.")],"P73")
 # O15
 GEM["P53"]=("""A school laboratory bench seen from slightly above. On the bench, a small glass bottle without any label lies tipped over, and a puddle of clear colorless liquid has spread from it across part of the bench. Neatly arranged at the side of the bench, away from the puddle: a pair of safety goggles, a pair of rubber gloves, a small box of red and blue litmus paper strips, a glass dropper, a roll of paper towels, and a bucket of clean water. No people, no text, no numbers.""",["Laboratuvar tezgâhı"])
 o("karar","orta",
@@ -805,5 +807,5 @@ o("karar","orta",
   "Yalnız bir önlem yazan cevap 1 puan."),
  ("Sıvının türünü fotoğraftaki malzemelerle nasıl belirleyeceğini ve sonuçları nasıl yorumlayacağını yazınız.","Damlalıkla sıvıdan alıp kırmızı ve mavi turnusol kâğıtlarına damlatır. Mavi turnusol kırmızıya dönerse asit, kırmızı turnusol maviye dönerse baz, hiçbiri değişmezse ne asit ne bazdır.",3,
   "Yöntemi yazıp yalnız asit ya da yalnız baz sonucunu yorumlayan cevap 2 puan; yalnız \"turnusol kullanır\" yazan cevap 1 puan."),
- ("Sıvının asit çıkması durumunda masadaki metal eşyaların sıvıdan uzak tutulması neden önemlidir?","Asitler bazı metallerle tepkimeye girerek onları aşındırır; metal eşyalar zarar görebilir.",2,
+ ("Sıvının asit çıkması durumunda masadaki metal eşyaların sıvıdan uzak tutulmasının neden önemli olduğunu açıklayınız.","Asitler bazı metallerle tepkimeye girerek onları aşındırır; metal eşyalar zarar görebilir.",2,
   "\"Zarar verir\" deyip aşındırmadan söz etmeyen cevap 1 puan.")],"P53")

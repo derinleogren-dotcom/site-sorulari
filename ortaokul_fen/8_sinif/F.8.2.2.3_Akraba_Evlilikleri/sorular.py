@@ -214,15 +214,15 @@ def o(**k): O.append(k)
 # 1
 CIZ["P01"]=soyagaci({1:(0,4,"E","S","Hasan"),2:(1.4,4,"K","S","Fatma"),3:(4.2,4,"E","S","Ali"),4:(5.6,4,"K","S","Ayşe"),
     5:(-1.6,2,"E","S","Cem"),6:(-.2,2,"K","S","Pınar"),7:(1.6,2,"E","S","Kemal"),8:(3.0,2,"K","S","Sevgi"),9:(4.8,2,"E","S","Murat"),10:(6.2,2,"K","S","Leyla"),
-    11:(-.9,0,"K","S","Eda"),12:(2.3,0,"K","S","Nazlı"),13:(5.5,0,"E","S","Kerem")},
+    11:(-.9,0,"E","S","Efe"),12:(2.3,0,"K","S","Nazlı"),13:(5.5,0,"E","S","Kerem")},
     [(1,2,False),(3,4,False),(5,6,False),(7,8,False),(9,10,False)],[(0,[6,7]),(1,[8,9]),(2,[11]),(3,[12]),(4,[13])],lejant=False,gen=(6,3.0))
-t(tip="karsilastirma",kalip="görselli",z="kolay",g="P01",
-k="Kerem, sosyal bilgiler ödevi için üç kuşaktan oluşan aile şemasını çiziyor. Şemada evli çiftler yatay çizgiyle bağlanmış, çocuklar anne ve babalarının altına yerleştirilmiştir.\n\n**Kerem'in aile şemasına göre Kerem ileride aşağıdakilerden hangisiyle evlenirse akraba evliliği yapmış olur?**",
-s=["Nazlı","Eda","Pınar'ın eşi Cem'in yeğeni","Leyla'nın iş arkadaşının kızı"],
-cel=[None,"Eda, Kerem'in eniştesi Kemal'in kız kardeşinin kızıdır; Kerem ile arasında kan bağı yoktur.",
-     "Cem, Kerem'in ailesine evlilikle katılan Pınar'ın eşidir; Cem'in yakınlarıyla Kerem arasında kan bağı yoktur.",
-     "Annenin iş arkadaşının ailesiyle kan bağı bulunmaz."],
-coz="Şemada Kerem'in babası Murat ile Nazlı'nın annesi Sevgi, Ali ve Ayşe'nin çocuklarıdır; yani Kerem ile Nazlı ortak dede ve nineye sahip kuzenlerdir. Kan bağı olan kişilerin evliliği akraba evliliğidir. Eda ise Kemal'in kız kardeşi Pınar'ın kızıdır; Kemal, Kerem'in ailesine Sevgi ile evlenerek katılmıştır ve Eda ile Kerem'in ortak atası yoktur. Eda seçeneği, şemada yakın görünen her bireyi akraba sanan öğrenciyi yanıltır.")
+t(tip="karsilastirma",kalip="görselli",z="kolay",g="P01",kurgu="KG7",islev="Öğrenci aile bireylerinin kimin çocuğu olduğunu yalnız görselden alır.",
+k="Kerem, sosyal bilgiler ödevi için üç kuşaktan oluşan aile şemasını çiziyor. Şemada evli çiftler yatay çizgiyle bağlanmış, çocuklar anne ve babalarının altına yerleştirilmiştir. Kerem, şemaya bakarak şu ikilileri not ediyor:\n\nI. Nazlı ile Kerem\nII. Nazlı ile Efe\nIII. Efe ile Kerem'in ileride doğacak kız kardeşi\n\n**Kerem'in aile şemasına göre hangi ikililerin ileride yapacağı evlilik akraba evliliği olur?**",
+s=ONC,sira=True,dogru="I ve II",
+cel=["Efe'nin annesi Pınar ile Nazlı'nın babası Kemal kardeştir; Nazlı ile Efe de kuzendir.",None,
+     "Kerem'in ailesi ile Efe'nin ailesinin ortak atası yoktur; ikisi yalnız Nazlı'nın kuzenidir.",
+     "Kerem'in babası Murat ile Nazlı'nın annesi Sevgi kardeştir; I. ikili de kuzendir."],
+coz="Akraba evliliği, aralarında kan bağı olan kişilerin evlenmesidir. Şemada Nazlı'nın annesi Sevgi ile Kerem'in babası Murat, Ali ve Ayşe'nin çocuklarıdır; Nazlı ile Kerem kuzendir (I). Nazlı'nın babası Kemal ile Efe'nin annesi Pınar da Hasan ve Fatma'nın çocuklarıdır; Nazlı ile Efe de kuzendir (II). Kerem'in kız kardeşi ile Efe'nin ise ortak dede ya da ninesi yoktur (III). Ortak bir kuzene sahip olmak iki kişiyi kan bağıyla akraba yapmaz.")
 # 2
 CIZ["P02"]=gen_kromozom([("Dede","A","a"),("1. kuzen","A","a"),("2. kuzen","A","a"),("Selma Hanım","A","A")])
 t(tip="neden_sonuc",kalip="görselli",z="orta",g="P02",
@@ -331,7 +331,7 @@ cel=[None,"Gizli kalabilen genler çekinik genlerdir; baskın hastalık geni ta�
      "Baskın genler de çocuklara aktarılır; hasta bir ebeveynin her çocuğu geni alabilir."],
 coz="Baskın bir hastalık geni tek kopyası bulunduğunda bile hastalığı ortaya çıkarır; bu yüzden geni taşıyan kişi hastadır ve gen ailede gizli kalmaz. Çocuğun hasta olması için bir ebeveynden H alması yeterlidir; eşin akraba olup olmaması bu olasılığı belirgin biçimde değiştirmez. Akraba evliliğinin riski artırdığı durumlar, iki eşte de gizli bulunabilen çekinik genlerle aktarılan hastalıklardır.")
 # 12
-CIZ["P09"]=kartlar([("1. kart",["Kuzenlerin ortak","ataları vardır."]),("2. kart",["Akraba evliliğinden","doğan her çocuk","hasta doğar."]),("3. kart",["Taşıyıcı bireyler","hastalığı göstermez."]),("4. kart",["Evlilik öncesi tarama,","taşıyıcıları belirler."])],w=2.6,h=1.75,gen=(5.4,3.0),ncol=2)
+CIZ["P09"]=kartlar([("1. kart",["Kuzenlerin ortak","ataları vardır."]),("2. kart",["Akraba evliliğinden","doğan her çocuk","hasta doğar."]),("3. kart",["Taşıyıcı bireyler","hastalığı göstermez."]),("4. kart",["Evlilik öncesi tarama,","taşıyıcıları belirler."])],w=2.7,h=2.15,gen=(5.4,3.6),ncol=2)
 t(tip="hata_bulma",kalip="görselli",z="orta",g="P09",
 k="Okulun sağlık kulübü, akraba evlilikleriyle ilgili dört bilgi kartı hazırlayıp koridordaki panoya asıyor. Danışman öğretmen kartlardan birinde bilimsel bir hata olduğunu fark ediyor.\n\n**Panodaki kartlardan hangisinde bilimsel hata vardır?**",
 s=["2. kart","1. kart","3. kart","4. kart"],
@@ -446,17 +446,17 @@ cel=[None,"Taşıyıcı (Aa) ebeveynin gametlerinin yarısı A, yarısı a taş�
      "Tabloda dört hücreden yalnız biri aa'dır; hasta çocuk olasılığı 1/4'tür. Ayrıca Gizem'in sonucu bu konuda değildir."],
 coz="Gizem'in tablosu doğrudur: hücrelerde AA, Aa, Aa ve aa vardır. Sağlıklı görünen çocuklar AA ve Aa genotiplileridir; bunların içindeki AA çocuk hastalık genini taşımaz. Bu nedenle \"sağlıklı görünen çocukların hepsi taşıyıcıdır\" sonucu yanlıştır; sağlıklı görünen çocukların yaklaşık 2/3'ü taşıyıcıdır. C seçeneği tablodaki AA hücresini gözden kaçıran öğrencinin seçimidir.")
 # 23
-CIZ["P16"]=sutun(["Evet","Hayır","Fikrim yok"],[35,45,20],"Kişi oranı (%)",renk=["#81c784","#e57373","#bdbdbd"],ylim=55,gen=(4.4,3))
-t(tip="karar",kalip="grafikli",z="orta",g="P16",
-k="Bir mahalle sağlık merkezi, akraba evliliği oranının yüksek olduğu bir mahallede anket yapıyor. Ankette \"Akraba evliliğinin çocuklarda kalıtsal hastalık riskini artırabileceğini biliyor musunuz?\" sorusu soruluyor ve temsilî sonuçlar grafiğe işleniyor.\n\n**Anket grafiğine göre sağlık merkezinin yapması en uygun çalışma aşağıdakilerden hangisidir?**",
-s=["Mahallede akraba evliliğinin genetik sonuçları ve tarama testleri hakkında bilgilendirme toplantıları düzenlemek",
-   "Mahalledeki bütün çiftlere kalıtsal hastalıkları önleyen bir aşı yapmak",
-   "\"Evet\" diyenlerin sayısı yeterli olduğu için herhangi bir çalışma yapmamak",
-   "Yalnız hasta çocuğu olan ailelerle görüşüp diğer aileleri bilgilendirmemek"],
-cel=[None,"Kalıtsal hastalıklar mikropla bulaşmadığı için bunları önleyen bir aşı yoktur.",
-     "Grafikte kişilerin yalnız %35'i riski bildiğini söylemiştir; çoğunluk bilgi sahibi değildir.",
-     "Taşıyıcılar hastalık göstermediği için hasta çocuğu olmayan ailelerin de bilgilendirilmesi gerekir."],
-coz="Grafikte katılımcıların %45'i riski bilmediğini, %20'si fikri olmadığını söylemiştir; yani mahallenin yaklaşık üçte ikisi konu hakkında bilgi sahibi değildir. Bu durumda en uygun çalışma, akraba evliliğinin genetik sonuçları ve evlilik öncesi tarama hakkında bilgilendirme yapmaktır. Kalıtsal hastalıklar bulaşıcı olmadığından aşıyla önlenemez; B seçeneği bu farkı bilmeyen öğrenciyi yanıltır.")
+
+t(tip="karar",kalip="uzun şıklı",z="orta",kurgu="KG8",
+k="Bir belediye, akraba evliliklerinin genetik sonuçları için otobüs duraklarına asılacak bir afiş hazırlıyor. Afişteki sözün üç ölçütü karşılaması isteniyor: bilimsel olarak doğru olması, kesin olmayan bir sonucu kesinmiş gibi göstermemesi ve yapılabilecek bir şey önermesi.\n\n**Belediyenin üç ölçütünü birden karşılayan afiş sözü aşağıdakilerden hangisidir?**",
+s=["Kuzen evliliğinde kalıtsal hastalık riski artar; evlenmeden önce tarama testi yaptırın.",
+   "Kuzeniyle evlenenlerin çocukları hasta doğar; akrabanızla evlenmekten vazgeçin.",
+   "Ailesinde hasta bulunmayan kuzenlerde risk yoktur; tarama testine zaman ayırmayın.",
+   "Kuzen evliliğinde çekinik genler baskın hâle gelir; çocuklarınıza test yaptırın."],
+cel=[None,"Akraba evliliği riski artırır ama her çocuğun hasta doğacağını göstermez; söz, olasılığı kesin sonuç gibi vermektedir.",
+     "Taşıyıcılar hastalık belirtisi göstermez; ailede hasta bulunmaması riskin olmadığı anlamına gelmez, ikinci öneri de yanlıştır.",
+     "Evlilik genlerin çekinik ya da baskın olmasını değiştirmez; sözün ilk bölümü bilimsel olarak yanlıştır."],
+coz="A seçeneğindeki söz riskin arttığını söyler, çocukların kesin hasta olacağını söylemez ve uygulanabilir bir adım önerir; üç ölçüt de karşılanır. B seçeneği olasılığı kesin sonuca çevirir. C seçeneği taşıyıcıların belirti göstermediğini göz ardı eder. D seçeneği ise akraba evliliğinin genin özelliğini değiştirdiğini ileri sürer; oysa değişen, aynı çekinik genin iki eşte de bulunma olasılığıdır.")
 # 24
 t(tip="deney_tasarimi",kalip="uzun şıklı",z="zor",
 k="Bir halk sağlığı uzmanı, \"Akraba evliliği çocuklarda çekinik kalıtsal hastalık görülme olasılığını artırır.\" hipotezini bir ilde sınamak istiyor.\n\n**Uzmanın hipotezini sınamak için toplaması gereken en uygun veri aşağıdakilerden hangisidir?**",
@@ -490,19 +490,22 @@ cel=[None,"1/4, iki torbada da koyu boncuk bulunsaydı (Aa × Aa) beklenirdi.",
      "Bu oran sağlıklı görünen çocukların oranına benzer; hasta çocuk oluşamaz."],
 coz="Anne torbasında açık ve koyu boncuklar eşit sayıdadır; anne taşıyıcıdır (Aa). Baba torbasında yalnız açık mavi boncuk vardır; baba hastalık genini taşımaz (AA). Babadan her zaman A geldiği için hiçbir çocuk aa olamaz; hasta çocuk olasılığı 0'dır. Çocukların yarısı taşıyıcı olabilir; 1/2 seçeneği taşıyıcılığı hastalıkla karıştıran öğrencinin seçimidir.")
 # 27
-CIZ["P19"]=soyagaci({1:(0,4,"E","T","1"),2:(1.5,4,"K","S","2"),3:(-.6,2,"K","S","3"),4:(.75,2,"E","T","4"),5:(2.1,2,"K","T","5"),6:(3.5,2,"E","S","6"),
-   7:(.75,0,"E","T","7"),8:(2.1,0,"K","T","8"),9:(.75,-2,"K","H","9"),10:(2.1,-2,"E","S","10")},
-   [(1,2,False),(3,4,False),(5,6,False),(7,8,True)],[(0,[4,5]),(1,[7]),(2,[8]),(3,[9,10])],gen=(5.8,4.0))
-t(tip="varsayim",kalip="görselli",z="zor",g="P19",
-k="Bir ailenin dört kuşağını gösteren soy ağacında, testlerle taşıyıcı olduğu belirlenen bireyler yarı dolu sembolle işaretlenmiştir. Ailede çekinik bir hastalık görülmektedir.\n\n**Soy ağacındaki 1 numaralı birey taşıyıcı olmasaydı ve ailede başka hiçbir bireyde hastalık geni bulunmasaydı, 9 numaralı bireyin durumu ne olurdu?**",
-s=["Sağlıklı olurdu; çünkü kuzenlere aktarılacak bir hastalık geni ailede bulunmazdı.",
-   "Yine hasta olurdu; çünkü anne ve babası akraba evliliği yapmıştır.",
-   "Taşıyıcı olurdu; çünkü akraba evliliği her çocuğa bir hastalık geni aktarır.",
-   "Hasta olma olasılığı 1/4 olurdu; çünkü anne ve babası kuzendir."],
-cel=[None,"Akraba evliliği hastalık geni oluşturmaz; ailede gen yoksa çocuk hasta olmaz.",
-     "Ailede hastalık geni yoksa çocuklara aktarılacak bir a geni de yoktur.",
-     "1/4 olasılık iki ebeveynin de taşıyıcı olmasına bağlıdır; varsayımda kimse geni taşımaz."],
-coz="Soy ağacında hastalık geni ailede 1 numaralı bireyden başlayarak 4 ve 5'e, oradan kuzenler 7 ve 8'e geçmiş; kuzenlerin evliliğinde 9 numaralı birey aa olmuştur. 1 numaralı birey taşıyıcı olmasaydı ve başka kaynak bulunmasaydı kuzenlere aktarılacak bir a geni olmazdı; 9 numaralı birey sağlıklı olurdu. Bu varsayım, akraba evliliğinin hastalığı kendisinin oluşturmadığını, var olan genlerin bir araya gelme olasılığını artırdığını gösterir.")
+
+def _iki_grup():
+    def fn(ax):
+        ax.set_xlim(-.2,10.2); ax.set_ylim(-.3,5.3); ax.axis("off")
+        _kt(ax,5,4.7,"Bölgede doğan 10 000 çocuk",fs=10,fc="#fffde7",ec="#8d6e63")
+        for x,b,n,h,c in ((2.4,"Ebeveynleri akraba","2000 çocuk","24 çocuk hasta","#ffebee"),(7.6,"Ebeveynleri akraba değil","8000 çocuk","16 çocuk hasta","#e3f2fd")):
+            _ok(ax,(5,4.3),(x,3.35)); _kt(ax,x,2.75,b+"\n"+n,fs=10,fc=c); _ok(ax,(x,2.15),(x,1.2)); _kt(ax,x,.75,h,fs=10,fc="white")
+    return (fn,(5.6,3))
+CIZ["P71"]=_iki_grup()
+t(tip="varsayim",kalip="görselli",z="zor",g="P71",kurgu="KG5",islev="Öğrenci iki gruptaki çocuk ve hasta sayılarını yalnız görselden alır.",
+k="Bir araştırma ekibi, bir bölgede belirli bir dönemde doğan çocuklarda çekinik kalıtsal bir hastalığın dağılımını şemayla özetliyor. Veriler temsilîdir. Ekip, bölgede hiç akraba evliliği yapılmasaydı sonucun ne olacağını tahmin etmek istiyor. Tahminde toplam çocuk sayısı ve akraba olmayan gruptaki hastalık oranı aynı kabul ediliyor.\n\n**Ekibin varsayımına göre bölgedeki hasta çocuk sayısının yaklaşık kaç olması beklenir?**",
+s=["16","20","24","40"],sira=True,dogru="20",
+cel=["16, yalnız 8000 çocukta görülen sayıdır; varsayımda aynı oran 10 000 çocuğun tamamına uygulanmalıdır.",None,
+     "24, akraba evliliği grubundaki hasta sayısıdır; varsayımda bu grup hiç bulunmamaktadır.",
+     "40, şemadaki bugünkü toplamdır; akraba evliliği grubundaki yüksek oran ortadan kalkınca toplam azalır."],
+coz="Şemada akraba olmayan ebeveynlerin 8000 çocuğundan 16'sı hastadır; oran 1000'de 2'dir. Bölgedeki 10 000 çocuğun hepsi bu gruptan olsaydı yaklaşık 20 çocuk hasta olurdu. Bugünkü toplam 24 + 16 = 40 olduğundan sayı yarıya inerdi ama sıfır olmazdı. Çünkü akraba olmayan iki kişi de aynı çekinik genin taşıyıcısı olabilir. 16 seçeneği, akraba grubundaki 2000 çocuğu hesaptan çıkaran öğrencinin sonucudur.")
 # 28
 CIZ["P20"]=soyagaci({1:(0,2,"E","T","1"),2:(1.5,2,"K","T","2"),3:(3.6,2,"E","S","3"),4:(5.1,2,"K","T","4"),
    5:(-.4,0,"K","S","5"),6:(.75,0,"E","H","6"),7:(1.9,0,"K","T","7"),8:(3.7,0,"E","T","8"),9:(5.0,0,"K","S","9")},
@@ -561,7 +564,8 @@ cel=[None,"İki taşıyıcının çocuğu 3/4 olasılıkla sağlıklı doğar; s
      "İki yorum da yanlıştır: sağlıklı çocuk taşıyıcılığı dışlamaz ve olasılık doğumdan doğuma değişmez."],
 coz="İki eş de taşıyıcı (Aa) olsa bile her çocuğun hasta olma olasılığı 1/4, sağlıklı olma olasılığı 3/4'tür. Bu yüzden ilk çocuğun sağlıklı doğması eşlerin taşıyıcı olmadığını kanıtlamaz; Tarık Bey haklıdır. Her döllenme birbirinden bağımsız olduğu için ikinci çocuğun hasta olma olasılığı yine 1/4'tür; Sevim Hanım'ın \"sıra hastaya geldi\" düşüncesi yanlıştır.")
 # 33
-CIZ["P23"]=gruplu(["1. hastane","2. hastane","3. hastane"],[[11,9,14],[5,4,6]],["Ebeveynleri akraba","Ebeveynleri akraba değil"],"Hasta bebek sayısı",renk=("#ef9a9a","#90caf9"),ylim=17,gen=(5.4,3))
+_p23=gruplu(["1. hastane","2. hastane","3. hastane"],[[11,9,14],[5,4,6]],["Ebeveynleri akraba","Ebeveynleri akraba değil"],"Hasta bebek sayısı",renk=("#ef9a9a","#90caf9"),ylim=17,gen=(5.4,3))
+CIZ["P23"]=(lambda ax:(_p23[0](ax),ax.set_yticks(range(0,17,4))),_p23[1])
 t(tip="hipotez_sinama",kalip="grafikli",z="zor",g="P23",
 k="Bir öğrenci \"Çekinik kalıtsal hastalıklar yalnız akraba evliliklerinden doğan bebeklerde görülür.\" hipotezini sınamak için üç hastanenin bir yıllık kayıtlarını grafikte topluyor.\n\n**Grafikteki kayıtlar öğrencinin hipotezi için ne gösterir?**",
 s=["Hipotezi çürütür; çünkü üç hastanede de ebeveynleri akraba olmayan hasta bebekler vardır.",
@@ -594,13 +598,13 @@ cel=[None,"Topuk kanı testi genleri değiştirmez; yalnız hastalığın varlı
      "Kalıtsal hastalıklar mikropla bulaşmaz ve test bir aşı uygulaması değildir."],
 coz="Resimde hemşire yenidoğanın topuğundan aldığı kan damlalarını test kartına aktarmaktadır. Bu tarama, fenilketonüri gibi çekinik kalıtsal hastalıkları bebek henüz belirti göstermeden ortaya çıkarır; böylece beslenme gibi önlemlerle zarar engellenir. Çekinik hastalıkların akraba evliliklerinde daha sık görülmesi, bu taramanın önemini artırır. B seçeneği, erken tanıyı genlerin değiştirilmesiyle karıştıran öğrencinin seçimidir.")
 # 36
-t(tip="onculu",kalip="öncüllü",z="kolay",sira=True,dogru="I ve III",
-k="Akraba evliliklerini konu alan bir sağlık programında uzman doktor üç bilgi veriyor:\n\nI. Akraba olan eşlerin aynı çekinik hastalık genini taşıma olasılığı, akraba olmayanlara göre yüksektir.\nII. Akraba evliliğinden doğan çocukların hepsi hastalık genini taşır.\nIII. Akraba olmayan iki taşıyıcının çocuğunda da çekinik bir hastalık görülebilir.\n\n**Uzmanın verdiği bilgilerden hangileri doğrudur?**",
-s=ONC,
-cel=["III de doğrudur; akraba olmayan iki taşıyıcının çocuğu da aa olabilir.",
-    "II yanlıştır; eşler hastalık genini taşımıyorsa çocuklara aktarılacak bir gen yoktur.",None,
-    "II yanlıştır; akraba evliliği çocukların hepsinin geni taşıdığı anlamına gelmez."],
-coz="Akraba olan eşler ortak atalardan aynı genleri almış olabileceği için aynı çekinik hastalık genini taşıma olasılıkları daha yüksektir (I doğru). Eşlerden hiçbiri hastalık genini taşımıyorsa çocuklara da bu gen geçmez; akraba evliliğinden doğan her çocuğun geni taşıdığı söylenemez (II yanlış). Akraba olmayan iki taşıyıcının çocuğu da aa olabilir (III doğru).")
+t(tip="onculu",kalip="öncüllü",z="orta",kurgu="KG5",
+k="Kuzen olan Bahar ile Cihan evlidir. Çekinik bir hastalık bakımından Bahar'ın taşıyıcı (Aa), Cihan'ın hasta (aa) olduğu biliniyor. Çocuk sahibi olmayı düşünen çift, danışmandan şu bilgileri alıyor:\n\nI. Çocuklarınızın hepsi en az bir hastalık geni taşır.\nII. Her çocuğunuzun hasta olma olasılığı 1/2'dir.\nIII. Aynı genotiplere sahip olup akraba olmasaydınız da bu olasılık değişmezdi.\n\n**Danışmanın çifte verdiği bilgilerden hangileri doğrudur?**",
+s=ONC2,sira=True,dogru="I, II ve III",
+cel=["I de doğrudur; Cihan her çocuğuna a verir. III de doğrudur; olasılığı eşlerin genotipleri belirler.",
+     "II de doğrudur; Bahar gametlerinin yarısıyla a aktardığı için çocukların yarısının aa olması beklenir.",
+     "I de doğrudur; aa genotipli Cihan'ın her gametinde a geni bulunur, bu nedenle her çocuk en az bir a alır.",None],
+coz="Cihan aa olduğundan her çocuğuna a geni aktarır (I doğru). Bahar'ın gametlerinin yarısı A, yarısı a taşır; Aa × aa çaprazlamasında çocukların Aa ya da aa olma olasılığı 1/2'dir (II doğru). Genotipler bilindikten sonra olasılığı eşlerin akraba olması değil, genotipleri belirler (III doğru). Akraba evliliği, iki eşin de aynı çekinik geni taşıma olasılığını artırdığı için risklidir.")
 # 37
 t(tip="hata_bulma",kalip="bağlam",z="zor",
 k="Ödevinde akraba evliliğinin riskini açıklayan Kerim, düşüncelerini dört adımda yazıyor.\n1. adım: Kuzenler ortak dede ve nineden genler alır.\n2. adım: Dede çekinik bir hastalık geninin taşıyıcısıysa iki kuzen de bu geni kesinlikle taşır.\n3. adım: İki kuzen de taşıyıcıysa çocuklarının hasta olma olasılığı 1/4'tür.\n4. adım: Bu nedenle kuzen evliliklerinde çekinik hastalık görülme olasılığı artar.\n\n**Kerim'in yazdığı adımlardan hangisi hatalıdır?**",
@@ -650,24 +654,36 @@ cel=[None,"Zehra da haklıdır; 5 ve 8 numaralı hasta bireyler, anne ve babalar
      "Merve de haklıdır; 6 ve 7'nin taşıyıcılık durumu bilinmemektedir ve test önerisi uygundur."],
 coz="Soy ağacında 5 numaralı birey 1 ve 2'nin, 8 numaralı birey 3 ve 4'ün hasta çocuğudur. Hasta (aa) bir çocuğun iki ebeveyni de a taşıdığından 1, 2, 3 ve 4 numaralı bireylerin hepsi taşıyıcıdır; Zehra haklıdır. Bu nedenle 6 ve 7 sağlıklı görünse de taşıyıcı olabilir; test yaptırmaları uygundur (Merve haklı). Levent, sağlıklı görünüşün genotipi kesin olarak gösterdiğini sanmıştır.")
 # 42
-CIZ["P29"]=kartlar([("1. çift",["Kuzen","Ailelerinde kalıtsal","hastalık yok"]),("2. çift",["Kuzen","İki ailede de talasemi","hastası var"]),("3. çift",["Akraba değil","Bir ailede talasemi","hastası var"]),("4. çift",["Akraba değil","Ailelerinde kalıtsal","hastalık yok"])],w=2.7,h=1.9,gen=(5.4,3.1),ncol=2)
-t(tip="karar",kalip="görselli",z="zor",g="P29",
-k="Bir genetik danışmanlık merkezine aynı hafta dört çift başvuruyor. Danışman, çiftlerin bilgilerini kartlara yazıyor ve randevuları çocuklarında çekinik bir hastalık görülme riski en yüksek olandan başlayarak vermek istiyor. Talasemi çekinik genle aktarılır.\n\n**Danışmanın kartlara göre ilk randevuyu vermesi gereken çift hangisidir?**",
-s=["2. çift","1. çift","3. çift","4. çift"],
-cel=[None,"Kuzen olmak riski artırır ama ailelerinde bilinen bir hastalık yoktur; 2. çiftte hem akrabalık hem iki ailede hastalık vardır.",
-     "Hastalık yalnız bir ailede görülmüştür ve eşler akraba değildir; iki eşin de aynı geni taşıma olasılığı 2. çifte göre düşüktür.",
-     "Bu çiftte ne akrabalık ne de bilinen bir hastalık vardır; risk en düşüktür."],
-coz="Çocukta çekinik hastalık görülmesi için iki eşin de aynı geni taşıması gerekir. 2. çiftte eşler kuzendir ve iki ailede de talasemi hastası bulunur; bu durum iki eşin de taşıyıcı olma olasılığını en yükseğe çıkarır. 3. çiftte hastalık yalnız bir ailede görülmüştür; 1. çift ise akraba olsa da ailelerinde bilinen bir hastalık yoktur. Bu nedenle ilk randevu 2. çifte verilmelidir.")
+
+t(tip="karar",kalip="uzun şıklı",z="zor",kurgu="KG9",
+k="Kuzen olan Derya ile Onat evlenmeyi planlıyor. Onat'ın çekinik bir genle aktarılan kistik fibrozis bakımından taşıyıcı olduğu belirlenmiştir. Derya henüz test yaptırmamıştır. Danışman, çiftin çocuklarında bu hastalığın görülmeyeceğini söyleyebilmek için kesin bir bilgi arıyor.\n\n**Danışmanın bu sonuca ulaşması için hangi bilgi tek başına yeterlidir?**",
+s=["Derya'nın anne ve babasının ikisinin de AA genotipli olması",
+   "Derya'nın anne ve babasının ikisinin de sağlıklı görünmesi",
+   "Derya'nın bugüne kadar hastalık belirtisi göstermemesi",
+   "Derya'nın kardeşlerinden birinin AA genotipli olması"],
+cel=[None,"Sağlıklı görünen kişiler taşıyıcı olabilir; anne ya da baba Aa ise Derya bu geni almış olabilir.",
+     "Belirti göstermemek AA olmayı kanıtlamaz; taşıyıcılar da hastalık belirtisi göstermez.",
+     "Taşıyıcı bir ebeveynin çocuklarından biri AA, diğeri Aa olabilir; kardeşin genotipi Derya'nınkini kesinleştirmez."],
+coz="Çocuğun hasta olması için Onat'tan da Derya'dan da a geni alması gerekir. Derya'nın anne ve babası AA ise Derya her ikisinden de A almıştır; genotipi AA'dır ve çocuklarına a aktaramaz. Bu durumda çocuklar taşıyıcı olabilir ama hasta olmaz. Diğer üç bilgide Derya'nın Aa olma olasılığı sürer; çünkü taşıyıcılar sağlıklı görünür ve kardeşlerin genotipleri farklı olabilir.")
 # 43
-CIZ["P30"]=gen_kromozom([("Dede","A","a"),("Nine","A","A"),("Oğul","A","a"),("Kız","A","A")],gen=(5.4,2.3))
-t(tip="olumsuz_kok",kalip="görselli",z="kolay",g="P30",
-k="Bir müzedeki genetik sergisinde, bir dedenin, ninenin ve iki çocuklarının bir hastalıkla ilgili genleri kromozom modeliyle gösterilmiştir. Kırmızı bant hastalık genini (a), yeşil bant sağlıklı geni (A) temsil eder; hastalık çekiniktir.\n\n**Sergideki modele göre aşağıdakilerden hangisi <u>söylenemez</u>?**",
-s=["Kız, hastalık genini kendi çocuklarına aktarabilir.","Oğul hastalık genini dededen almıştır.",
-   "Ailede hastalık belirtisi gösteren birey yoktur.","Dede taşıyıcıdır."],
-cel=[None,"Nine AA olduğu için oğlun a geni dededen gelmiştir; bu söylenebilir.",
-     "Modelde iki a geni taşıyan birey yoktur; kimse hasta değildir. Bu söylenebilir.",
-     "Dedenin bir sağlıklı, bir hastalık geni vardır (Aa); dede taşıyıcıdır. Bu söylenebilir."],
-coz="Modelde kızın iki kromozomunda da yeşil bant vardır (AA); kız hastalık genini taşımadığı için çocuklarına aktaramaz. Bu yüzden A seçeneğindeki yargı söylenemez. Oğul Aa'dır ve nine AA olduğu için a genini dededen almıştır. Ailede aa genotipli birey olmadığından hastalık belirtisi gösteren de yoktur.")
+
+def _form():
+    def fn(ax):
+        ax.set_xlim(0,10); ax.set_ylim(0,6.4); ax.axis("off")
+        ax.add_patch(mp.Rectangle((.3,.2),9.4,6,fc="#fafafa",ec="#455a64",lw=1.5)); ax.add_patch(mp.Rectangle((.3,5.3),9.4,.9,fc="#cfd8dc",ec="#455a64",lw=1.5))
+        ax.text(5,5.75,"Ön görüşme formu",ha="center",va="center",fontsize=10.5,weight="bold")
+        for i,m in enumerate(("Eşler arasında kan bağı olup olmadığı","Ailelerde çekinik hastalık görülüp görülmediği","Eşlerin daha önce geçirdiği bulaşıcı hastalıklar","Eşlerin taşıyıcılık testi sonuçları")):
+            y=4.6-i*1.15; ax.add_patch(mp.Circle((1.05,y),.33,fc="#fff9c4",ec="#555",lw=1)); ax.text(1.05,y,str(i+1),ha="center",va="center",fontsize=10,weight="bold"); ax.text(1.75,y,m,va="center",fontsize=9.5)
+            if i<3: ax.plot([.6,9.4],[y-.57]*2,c="#b0bec5",lw=.8)
+    return (fn,(5.2,2.9))
+CIZ["P72"]=_form()
+t(tip="olumsuz_kok",kalip="görselli",z="kolay",g="P72",kurgu="KG9",islev="Öğrenci formdaki dört bilgi başlığını yalnız görselden alır.",
+k="Bir genetik danışmanlık merkezi, evlenecek çiftlerin çocuklarında çekinik kalıtsal bir hastalık görülme riskini değerlendirmek için kısa bir ön görüşme formu hazırlıyor. Merkez, formda yalnız bu amaca hizmet eden bilgilerin kalmasını istiyor.\n\n**Merkezin amacına göre formda bulunması <u>gerekmeyen</u> bilgi hangisidir?**",
+s=["3. bilgi","1. bilgi","2. bilgi","4. bilgi"],
+cel=[None,"Kan bağı olan eşlerin ortak atadan aynı çekinik geni alma olasılığı yüksektir; bu bilgi gereklidir.",
+     "Ailede çekinik hastalık görülmesi, eşlerin bu geni taşıyabileceğini gösterir; bu bilgi gereklidir.",
+     "Test sonuçları eşlerin genotipini gösterir; çocuklardaki olasılık bu bilgiyle hesaplanır."],
+coz="Çekinik kalıtsal bir hastalığın çocukta görülmesi, iki eşten de aynı hastalık geninin gelmesine bağlıdır. Kan bağı, aile öyküsü ve taşıyıcılık testi eşlerin bu geni taşıma durumu hakkında bilgi verir. Bulaşıcı hastalıklar ise mikroplardan kaynaklanır; geçirilmiş olmaları eşlerin çekinik hastalık geni taşıdığını göstermez. Bu nedenle 3. bilgi bu değerlendirme için gerekli değildir.")
 # 44
 def _paralar():
     def f(ax):
@@ -692,23 +708,37 @@ coz="Modelde her para bir ebeveynin üreme hücresine geçen geni temsil eder; e
 # 45
 t(tip="karsilastirma",kalip="bağlam",z="zor",
 k="Tarama testlerinde iki çiftin de aynı çekinik hastalığın taşıyıcısı olduğu belirleniyor. 1. çiftteki eşler kuzendir, 2. çiftteki eşler arasında akrabalık yoktur. Bir öğrenci \"1. çiftin her çocuğunun hasta olma olasılığı 2. çiftinkinden yüksektir.\" diyor.\n\n**İki çiftin durumu karşılaştırıldığında aşağıdakilerden hangisi doğrudur?**",
-s=["İki çiftte de her çocuğun hasta olma olasılığı 1/4'tür; akrabalık, eşlerin ikisinin de taşıyıcı olma olasılığını artırır.",
+s=["İki çiftte de her çocuğun hasta olma olasılığı 1/4'tür.",
    "1. çiftte her çocuğun hasta olma olasılığı 1/2, 2. çiftte 1/4'tür.",
-   "2. çiftte eşler akraba olmadığı için çocuklarında hastalık görülmez.",
+   "1. çiftte her çocuğun hasta olma olasılığı 1/4, 2. çiftte sıfırdır.",
    "1. çiftin bütün çocukları hasta, 2. çiftin bütün çocukları taşıyıcı olur."],
 cel=[None,"İki çiftin genotipi aynıdır (Aa × Aa); olasılık eşlerin akraba olup olmamasına göre değişmez.",
      "Akraba olmayan iki taşıyıcının da aa çocuğu olabilir.",
      "Aa × Aa çaprazlamasında çocukların yalnız bir kısmı hasta, bir kısmı taşıyıcı, bir kısmı AA olur."],
 coz="İki çiftte de eşler taşıyıcıdır (Aa × Aa); her çocuğun hasta olma olasılığı iki çiftte de 1/4'tür. Akraba evliliğinin riski artırması, iki eşin de aynı geni taşıma olasılığının akrabalarda daha yüksek olmasından kaynaklanır; eşlerin taşıyıcı olduğu bilindikten sonra olasılık değişmez. Bu yüzden öğrencinin yargısı yanlıştır; B seçeneği bu yanılgının sayısal biçimidir.")
 # 46
-CIZ["P32"]=tablo(["Araştırma planındaki öğe","Açıklama"],[["Karşılaştırılan gruplar","Ebeveynleri kuzen olan / akraba olmayan çocuklar"],["Ölçülecek sonuç","Çekinik kalıtsal hastalık görülme sıklığı"],["Aynı tutulacaklar","Bölge, çocuk sayısı, inceleme yöntemi"]],gen=(5.8,1.6))
-t(tip="deney_tasarimi",kalip="tablolu",z="kolay",g="P32",
-k="Bir halk sağlığı öğrencisi, akraba evliliğinin genetik sonuçlarını araştırmak için hazırladığı planı bir tabloyla özetliyor.\n\n**Öğrencinin plan tablosuna göre araştırmanın bağımsız değişkeni aşağıdakilerden hangisidir?**",
-s=["Ebeveynlerin akraba olup olmaması","Çekinik kalıtsal hastalık görülme sıklığı","Araştırmanın yapıldığı bölge","İncelenen çocukların sayısı"],
-cel=[None,"Hastalık sıklığı araştırmada ölçülecek sonuçtur, yani bağımlı değişkendir.",
-     "Bölge iki grupta aynı tutulacak bir kontrol değişkenidir.",
-     "Çocuk sayısı iki grupta aynı tutulacaktır; kontrol değişkenidir."],
-coz="Tabloda karşılaştırılan gruplar, ebeveynleri kuzen olan ve akraba olmayan çocuklardır; araştırmacının gruplar arasında farklı tuttuğu bu özellik bağımsız değişkendir. Ölçülecek sonuç olan hastalık sıklığı bağımlı değişken, bölge, çocuk sayısı ve inceleme yöntemi ise kontrol değişkenleridir. B seçeneği bağımlı ve bağımsız değişkeni karıştıran öğrencinin seçimidir.")
+
+def _ciftler():
+    def fn(ax):
+        G=(("Akraba çiftler",{2,9,17,26,34},{0,5,12,15,20,23,31,36,39}),("Akraba olmayan çiftler",{21},{1,4,8,13,16,24,27,30,35,38}))
+        for k,(b,iki,bir) in enumerate(G):
+            x0=k*9.6; ax.text(x0+3.6,5.0,b,ha="center",fontsize=10,weight="bold")
+            for i in range(40):
+                r,c=divmod(i,8); x,y=x0+c*1.03,4-r*1.03
+                for d,dolu in ((-.21,i in iki or i in bir),(.21,i in iki)): ax.add_patch(mp.Circle((x+d,y),.2,fc="#37474f" if dolu else "white",ec="#37474f",lw=1))
+        for x,l,a in ((-.1,(0,0),"İki eş de taşıyıcı değil"),(6.0,(1,0),"Bir eş taşıyıcı"),(11.2,(1,1),"İki eş de taşıyıcı")):
+            for d,v in zip((-.21,.21),l): ax.add_patch(mp.Circle((x+d,-1.35),.2,fc="#37474f" if v else "white",ec="#37474f",lw=1))
+            ax.text(x+.6,-1.35,a,va="center",fontsize=9)
+        ax.set_xlim(-.7,17.4); ax.set_ylim(-1.9,5.6); ax.set_aspect("equal"); ax.axis("off")
+    return (fn,(6,2.7))
+CIZ["P73"]=_ciftler()
+t(tip="veri_yorumlama",kalip="görselli",z="kolay",g="P73",kurgu="KG7",islev="Öğrenci iki gruptaki çiftlerin taşıyıcılık durumunu yalnız görselden sayar.",
+k="Bir tarama merkezi, çekinik bir hastalık için kırk akraba çift ile kırk akraba olmayan çifti test ediyor. Sonuçları, her çifti yan yana iki daireyle göstererek bir çizime dönüştürüyor. Veriler temsilîdir ve çiftlerde hasta birey bulunmamaktadır.\n\n**Merkezin çizimine göre çocuklarında bu hastalığın görülme olasılığı bulunan çift sayıları hangisidir?**",
+s=["Akraba çiftlerde 5, akraba olmayan çiftlerde 1","Akraba çiftlerde 14, akraba olmayan çiftlerde 11","Akraba çiftlerde 9, akraba olmayan çiftlerde 10","Akraba çiftlerde 40, akraba olmayan çiftlerde 0"],
+cel=[None,"Bir eşi taşıyıcı olan çiftler de sayılmıştır; bu çiftlerde diğer eş her çocuğa A verdiği için hasta çocuk oluşmaz.",
+     "Bunlar yalnız bir eşi taşıyıcı olan çiftlerin sayısıdır; çocukları taşıyıcı olabilir ama hasta olamaz.",
+     "Akraba olmak tek başına hastalığa yol açmaz; akraba olmayan bir çiftin de iki eşi taşıyıcıdır."],
+coz="Çekinik hastalık, çocuk iki ebeveyninden de hastalık geni aldığında ortaya çıkar. Çiftlerde hasta birey olmadığına göre iki eşin de taşıyıcı olması gerekir. Çizimde iki dairesi de dolu olan çift sayısı akraba grubunda 5, diğer grupta 1'dir. Bir dairesi dolu çiftlerin çocukları en fazla taşıyıcı olur. Sonuç, akraba evliliğinin iki eşin aynı geni taşıma olasılığını artırdığını, riskin ise diğer çiftlerde de bulunabildiğini gösterir.")
 # 47
 t(tip="hipotez_sinama",kalip="bağlam",z="kolay",
 k="Esma, \"Akraba evliliği yapan çiftlerin bütün çocukları kalıtsal bir hastalıkla doğar.\" diye düşünüyor. Komşusu olan kuzen bir çiftin dört çocuğunun da sağlıklı olduğunu ve yapılan testlerde hiçbirinin hastalık göstermediğini öğreniyor.\n\n**Esma'nın öğrendiği bilgi, onun düşüncesi için ne gösterir?**",
@@ -721,14 +751,18 @@ cel=[None,"Testler çocukların hastalık göstermediğini ortaya koymuştur; bu
      "Çekinik kalıtsal hastalıklar kız ve erkek çocuklarda görülebilir."],
 coz="Esma'nın düşüncesi \"bütün çocukların\" hasta doğacağını ileri sürer; bunu çürütmek için akraba evliliği yapan bir çiftin sağlıklı tek bir çocuğu bile yeterlidir. Kuzen çiftin dört çocuğunun da sağlıklı olması bu düşünceyi çürütür. Akraba evliliği hastalık olasılığını artırır ama her çocuğun hasta doğacağı anlamına gelmez; eşler taşıyıcı değilse hiçbir çocuk hasta olmaz.")
 # 48
-GEM["P33"]=("""Three circular microscope views side by side, as seen through a light microscope eyepiece (black round border), showing human red blood cells on a pale background at the same magnification. View 1: about twenty normal red blood cells, round, disc-shaped with a lighter centre. View 2: about twenty normal round red blood cells, the same as view 1. View 3: about twenty red blood cells of which most are clearly SICKLE (crescent) shaped and elongated, with only two or three round cells. Same light red colour in all views. No text, no numbers, no scale bar.""",["1. kardeş","2. kardeş","3. kardeş"])
-t(tip="deney_yorumlama",kalip="görselli",z="kolay",g="P33",
-k="Orak hücre anemisi çekinik bir genle aktarılır. Anne ve babası hastalık belirtisi göstermeyen üç kardeşin kan örnekleri bir laboratuvarda mikroskopla inceleniyor.\n\n**Mikroskop görüntülerine göre bu anne ile babanın bir sonraki çocuğunun orak hücre anemisi olma olasılığı kaçtır?**",
-s=["1/4","1/2","1/3","0"],
-cel=[None,"1/2, ebeveynlerden birinin hasta olması durumunda geçerlidir; iki ebeveyn de belirti göstermemektedir.",
-     "Üç kardeşten birinin hasta olması bir sonraki çocuğun olasılığını 1/3 yapmaz; olasılık ebeveynlerin genotipine bağlıdır.",
-     "Hasta bir çocukları olduğuna göre iki ebeveyn de a taşır; olasılık sıfır olamaz."],
-coz="3. kardeşin kanında alyuvarların çoğu orak biçimindedir; bu kardeş hastadır (aa). Anne ve baba belirti göstermediği hâlde hasta bir çocukları olduğuna göre ikisi de taşıyıcıdır (Aa). Aa × Aa çaprazlamasında her çocuğun hasta olma olasılığı 1/4'tür ve önceki çocuklar bu olasılığı değiştirmez. 1/3 seçeneği, kardeşlerdeki oranı olasılık sanan öğrencinin tuzağıdır.")
+
+GEM["P70"]=("""Two panels side by side with a thin white gap, realistic textbook illustration style, same viewing distance and same soft daylight in both panels. Left panel: a herd of exactly ten deer of the same species standing on a wide mainland meadow, all ten clearly visible and not overlapping, every one of them with BROWN fur. Right panel: a herd of exactly ten deer of the same species standing on a small rocky green island surrounded by sea, all ten clearly visible and not overlapping; seven have BROWN fur and exactly three have completely WHITE fur. All deer look equally healthy and similar in size. Do not show mating, newborns, maps, arrows, genes, DNA or any sign that hints at the cause of the white fur. No people, no text, no numbers, no letters.""",["Ana kara","Ada"])
+t(tip="deney_yorumlama",kalip="görselli",z="orta",g="P70",kurgu="KG12",islev="Öğrenci iki sürüdeki beyaz tüylü geyik sayısını yalnız görselden alır.",
+k="Küçük bir adaya yıllar önce ana karadan birkaç geyik getirilmiştir. O zamandan beri adaya yeni geyik gelmemiş, sürü yalnız kendi içinde çoğalmıştır. Bu geyiklerde beyaz tüy rengi çekinik bir genle aktarılır. Bir öğrenci, iki yerdeki sürülerin fotoğraflarını insanlardaki akraba evliliklerini anlatmak için kullanıyor.\n\n**Öğrencinin fotoğraflarındaki iki sürü arasındaki farkın en olası nedeni aşağıdakilerden hangisidir?**",
+s=["Adada yakın akrabaların eşleşmesiyle aynı çekinik genin yavrularda bir araya gelme olasılığının artması",
+   "Adadaki yaşam koşullarının kahverengi tüy genini kuşaktan kuşağa beyaz tüy genine dönüştürmesi",
+   "Adadaki geyiklerde beyaz tüy geninin zamanla kahverengi tüy genine baskın duruma gelmesi",
+   "Ana karadaki geyiklerin hiçbirinin beyaz tüy genini taşımaması ve yavrularına aktaramaması"],
+cel=[None,"Çevre koşulları bir geni istenen başka bir gene dönüştürmez; beyaz tüy geni adaya gelen geyiklerde zaten bulunabilir.",
+     "Bir genin baskın ya da çekinik olması sürünün yaşadığı yere göre değişmez; beyaz tüy geni adada da çekiniktir.",
+     "Ana karadaki kahverengi geyikler geni belirti vermeden taşıyabilir; fotoğraf taşıyıcı olmadıklarını göstermez."],
+coz="Ana karadaki on geyiğin hepsi kahverengi, adadaki on geyiğin üçü beyazdır. Beyaz renk çekinik olduğundan yavrunun iki atadan da bu geni alması gerekir. Adada az sayıda geyik kendi içinde çoğaldığı için eşlerin ortak ataları vardır ve aynı çekinik geni taşıma olasılıkları yüksektir. İnsanlardaki akraba evliliklerinde de çekinik hastalık riski aynı nedenle artar. D seçeneği, kahverengi görünen geyiklerin taşıyıcı olamayacağını sanan yanılgıya dayanır.")
 # 49
 CIZ["P34"]=soyagaci({1:(0,2,"E","T","1"),2:(1.5,2,"K","T","2"),3:(3.3,2,"E","S","3"),4:(4.8,2,"K","H","4"),
    5:(.2,0,"E","H","5"),6:(1.4,0,"K","T","6"),7:(3.4,0,"E","T","7"),8:(4.6,0,"K","T","8"),9:(2.4,-2,"K","?","9")},
@@ -802,20 +836,28 @@ o(tip="veri_yorumlama",z="zor",g="P39",
 k="Bir ilin evlilik öncesi tarama merkezinin üç yıllık kayıtları temsilî verilerle tabloda özetlenmiştir.",
 p=[("2022 ve 2024 yıllarında iki eşi de taşıyıcı çıkan çiftlerin taranan çiftlere oranını hesaplayıp karşılaştırınız.","2022: 24/2000 = %1,2; 2024: 24/3000 = %0,8. Oran 2024'te daha düşüktür.",3,
     "Bir yılın oranını doğru hesaplayıp diğerini yanlış hesaplayan cevap 2 puan; ham sayıları (24 ve 24) karşılaştırıp \"değişmemiştir\" diyen cevap 0 puan, oran kavramını kullanıp hesaplamayı tamamlamayan cevap 1 puan."),
-   ("İki eşi de taşıyıcı çıkan çiftlerin içinde akraba olanların sayısındaki değişim, bu orandaki değişimi nasıl açıklayabilir?","İki eşi de taşıyıcı çıkan çiftlerin içinde akraba olanların sayısı 15'ten 10'a düşmüştür. Akraba evliliklerinin azalması, iki eşin aynı geni taşıma olasılığını düşürdüğü için oranın azalmasına katkı sağlamış olabilir.",2,
+   ("İki eşi de taşıyıcı çıkan çiftlerin içinde akraba olanların sayısındaki değişim, bu orandaki değişimle ilişkisini açıklayınız.","İki eşi de taşıyıcı çıkan çiftlerin içinde akraba olanların sayısı 15'ten 10'a düşmüştür. Akraba evliliklerinin azalması, iki eşin aynı geni taşıma olasılığını düşürdüğü için oranın azalmasına katkı sağlamış olabilir.",2,
     "Sayının azaldığını belirtip bunu iki eşin aynı geni taşıma olasılığıyla ilişkilendirmeyen cevap 1 puan."),
    ("Tarama merkezi iki eşi de taşıyıcı çıkan bir çifte ne önermelidir? Gerekçesiyle yazınız.","Genetik danışmanlık almalarını önermelidir; çünkü her çocuklarında hastalık görülme olasılığı 1/4'tür ve çiftin bu riski bilerek karar vermesi gerekir.",2,
     "Genetik danışmanlığı önerip olasılığı ya da gerekçeyi yazmayan cevap 1 puan.")])
 # O6 — model
-CIZ["P40"]=torbalar([("#90caf9",6),("#37474f",6)],[("#90caf9",6),("#37474f",6)],et=("1. torba","2. torba"))
-o(tip="model_benzetme",z="orta",g="P40",
-k="Sınıfta kuzen bir çiftin çocuklarını modellemek için iki torba hazırlanıyor. Açık mavi boncuk sağlıklı geni (A), koyu gri boncuk çekinik hastalık genini (a) temsil ediyor. Her denemede iki torbadan rastgele birer boncuk çekilip bir çocuk oluşturuluyor; boncuklar geri konuyor.",
-p=[("Torbaların temsil ettiği eşlerin genotiplerini yazınız ve 400 denemede yaklaşık kaç hasta çocuk oluşmasının beklendiğini hesaplayınız.","İki eş de Aa'dır (taşıyıcı). Hasta çocuk olasılığı 1/4 olduğundan 400 denemede yaklaşık 100 hasta çocuk beklenir.",3,
-    "Genotipleri doğru yazıp hasta çocuk sayısını yanlış hesaplayan ya da sayıyı doğru bulup genotipleri yazmayan cevap 2 puan; yalnız birini kısmen doğru yapan cevap 1 puan."),
-   ("Sınıftaki ilk dört denemede hiç hasta çocuk oluşmadı. Bu sonuç modelin yanlış kurulduğunu gösterir mi? Açıklayınız.","Göstermez. Her denemede hasta çocuk olasılığı 1/4'tür; az sayıda denemede şans eseri hiç hasta çocuk çıkmayabilir. Deneme sayısı arttıkça sonuç 1/4'e yaklaşır.",2,
-    "\"Göstermez\" deyip deneme sayısının azlığını gerekçe olarak göstermeyen cevap 1 puan."),
-   ("Eşlerden birinin akraba olmayan ve hastalık genini taşımayan biri olduğu durumu modellemek için torbalardan birinde nasıl bir değişiklik yapılmalıdır?","Torbalardan birindeki bütün koyu gri boncuklar açık mavi boncuklarla değiştirilmelidir; böylece o torba AA genotipli kişiyi temsil eder.",2,
-    "Değişikliği doğru yazıp hangi genotipi temsil ettiğini belirtmeyen cevap 1 puan.")])
+
+def _ada():
+    def fn(ax):
+        ax.set_xlim(-1.6,11.8); ax.set_ylim(-1.3,1.4); ax.axis("off")
+        for i,(m,c) in enumerate((("Fırtınadan sonra\nyaklaşık 20 kişi\nhayatta kalıyor.","#e3f2fd"),("Kuşaklar boyunca\nevliliklerin çoğu\nada içinde yapılıyor.","#fff8e1"),("Bugün her 10 kişiden\nyaklaşık 1'inde hastalık\ngörülüyor.","#ffebee"))):
+            _kt(ax,i*5.1,0,m,fc=c,ec="#546e7a",fs=9)
+            if i<2: _ok(ax,(i*5.1+1.75,0),(i*5.1+3.1,0))
+    return (fn,(6,1.5))
+CIZ["P74"]=_ada()
+o(tip="neden_sonuc",z="orta",g="P74",kurgu="KG17",islev="Öğrenci adadaki olayların akışını ve hastalığın görülme sıklığını yalnız görselden alır.",
+k="Büyük Okyanus'taki Pingelap Adası'nda, renkleri hiç ayırt edememeye yol açan çekinik kalıtsal bir hastalık görülür. 18. yüzyılda yaşanan bir fırtınanın ardından adada olanlar şemada özetlenmiştir. Hayatta kalanlardan birinin bu hastalığın genini taşıdığı düşünülmektedir. Dünya genelinde hastalık yaklaşık 30 000 kişide 1 görülür.",
+p=[("Hastalığın adada görülme sıklığının dünya genelindekinin yaklaşık kaç katı olduğunu hesaplayınız.","Adada 10 kişide 1, yani 30 000 kişide 3000 oranında görülür. Dünyada 30 000 kişide 1 görüldüğü için adadaki sıklık yaklaşık 3000 kattır.",2,
+    "İki oranı aynı kişi sayısına çevirip bölme işleminde hata yapan cevap 1 puan."),
+   ("Tek bir taşıyıcıdan gelen genin adada bu kadar çok kişide hastalığa yol açmasını şemadaki olaylardan yararlanarak açıklayınız.","Taşıyıcı, geni çocuklarının bir kısmına aktarmıştır. Ada nüfusu az olduğu ve evlilikler ada içinde yapıldığı için sonraki kuşaklarda eşlerin ortak ataları olmuş, iki eşin de aynı çekinik geni taşıma olasılığı artmıştır. Geni iki ebeveyninden de alan çocuklarda hastalık ortaya çıkmıştır.",3,
+    "Eşlerin akraba olduğunu yazıp iki eşten de aynı çekinik genin gelmesi gerektiğini belirtmeyen cevap 2 puan; yalnız genin kuşaktan kuşağa geçtiğini yazan cevap 1 puan."),
+   ("Adalıların bundan sonra çoğunlukla ada dışından kişilerle evlendiğini düşününüz. Hastalığın görülme sıklığında ve genin adadaki varlığında beklenen değişimi yazınız.","Ada dışından gelen eşlerin bu geni taşıma olasılığı düşük olduğundan hasta doğan çocukların oranı azalır. Gen ise yok olmaz; taşıyıcı bireylerle belirti göstermeden aktarılmayı sürdürebilir.",2,
+    "Hastalığın azalacağını yazıp genin taşıyıcılarda bulunmaya devam edeceğini belirtmeyen cevap 1 puan.")])
 # O7 — hata bulma
 CIZ["P41"]=kartlar([("Yusuf'un afişi",["1. Akraba evliliği, hastalık genlerini oluşturur.","2. Taşıyıcı kişiler hastalığın belirtilerini gösterir.","3. Ailede hasta yoksa akraba evliliğinin riski yoktur."])],w=6.2,h=2.3,gen=(4.8,1.9),fs=9.5)
 o(tip="hata_bulma",z="zor",g="P41",
@@ -851,7 +893,7 @@ o(tip="karar",z="zor",g="P43",
 k="Bir aile sağlığı merkezindeki genetik danışman, evlenmeye hazırlanan üç çiftin aile öykülerini kartlara yazıyor. Fenilketonüri çekinik bir genle aktarılır.",
 p=[("Danışmanın tarama testine öncelik vermesi gereken çift hangisidir? Gerekçesiyle yazınız.","3. çift. Eşler kuzendir ve ortak dedelerinin taşıyıcı olduğu bilinmektedir; ikisinin de bu geni dededen almış olma olasılığı vardır.",2,
     "3. çifti seçip gerekçede yalnız \"kuzenler\" diyen ya da yalnız dedenin taşıyıcılığını yazan cevap 1 puan."),
-   ("1. çiftte hangi eşin taşıyıcı olma olasılığı vardır? Bu çiftin çocuklarında hastalık görülmesi için ne gerekir?","Kardeşi hasta olduğu için kadının taşıyıcı olma olasılığı vardır (anne ve babası taşıyıcıdır). Çocukta hastalık görülmesi için erkeğin de aynı genin taşıyıcısı olması gerekir.",3,
+   ("1. çiftte aile öyküsüne göre taşıyıcı olabilecek eşi ve bu çiftin çocuğunda hastalık görülmesi için gereken koşulu gerekçesiyle yazınız.","Kardeşi hasta olduğu için kadının taşıyıcı olma olasılığı vardır (anne ve babası taşıyıcıdır). Çocukta hastalık görülmesi için erkeğin de aynı genin taşıyıcısı olması gerekir.",3,
     "Kadının taşıyıcı olabileceğini gerekçesiyle yazıp erkeğin durumunu belirtmeyen cevap 2 puan; yalnız \"kadın taşıyıcıdır\" diyen cevap 1 puan."),
    ("2. çiftin \"Ailemizde hasta yok, test yaptırmamıza gerek yok.\" demesine nasıl bir cevap verirsiniz?","Taşıyıcılar hastalık göstermediği için ailede gen fark edilmeden bulunabilir; kuzen oldukları için aynı geni taşıma olasılıkları daha yüksektir, test yaptırmaları yararlıdır.",2,
     "Testin yararlı olduğunu söyleyip gerekçeyi taşıyıcıların gizli kalmasına ya da akrabalığa bağlamayan cevap 1 puan.")])
@@ -875,7 +917,7 @@ p=[("Ailede hiç hasta birey bulunmamasına rağmen hastalık geninin üç kuşa
     "Taşıyıcıların hastalık göstermediğini yazıp soy ağacındaki taşıyıcıları göstermeyen cevap 1 puan."),
    ("7 ve 8 numaralı bireylerin evliliğinde çocuklarında hastalık görülebilir mi? Soy ağacındaki bilgilere göre açıklayınız.","Soy ağacına göre görülmez; 8 numaralı birey taşıyıcı değildir (AA), her çocuğa A verir. Çocukların bir kısmı taşıyıcı olabilir.",3,
     "\"Görülmez\" deyip 8'in taşıyıcı olmadığını gerekçe göstermeyen cevap 2 puan; 7'nin taşıyıcı olmasını tek başına risk sayıp \"görülür\" diyen cevap 0 puan, akrabalığı belirtip genotipleri kullanmayan cevap 1 puan."),
-   ("8 numaralı bireyin test yaptırmamış olduğunu düşünelim. Bu durumda genetik danışmanın bu çifte önerisi ne olurdu? Neden?","8 numaralı bireyin de test yaptırmasını önerirdi; çünkü 8, taşıyıcı dedenin (1) torunu olan kuzenle evlenecektir ve ailede gen bulunduğu için 8'in durumu bilinmeden risk değerlendirilemez.",2,
+   ("8 numaralı bireyin test yaptırmamış olduğunu varsayarak danışmanın çifte yapacağı öneriyi gerekçesiyle yazınız.","8 numaralı bireyin de test yaptırmasını önerirdi; çünkü 8, taşıyıcı dedenin (1) torunu olan kuzenle evlenecektir ve ailede gen bulunduğu için 8'in durumu bilinmeden risk değerlendirilemez.",2,
     "Test önerip gerekçe yazmayan cevap 1 puan.")])
 # O13 — karşılaştırma
 CIZ["P46"]=tablo(["Özellik","1. hastalık","2. hastalık"],[["Aktarıldığı gen","Çekinik (a)","Baskın (H)"],["Hastalık için gereken gen sayısı","İki","Bir"],["Taşıyıcılar belirti gösterir mi?","Hayır","Taşıyıcı yoktur; geni\ntaşıyan hastadır"]],gen=(5.6,1.9))
@@ -888,15 +930,16 @@ p=[("Akraba evliliği hangi hastalığın görülme olasılığını daha çok a
    ("1. hastalık için hasta (aa) bir kişi ile hastalık genini taşımayan (AA) bir kişinin çocuklarının durumunu yazınız.","Çocukların hepsi Aa olur; hiçbiri hasta olmaz ama hepsi taşıyıcıdır.",2,
     "Çocukların hasta olmayacağını yazıp taşıyıcı olacaklarını belirtmeyen cevap 1 puan.")])
 # O14 — grafik
-CIZ["P47"]=cizgi_g([1990,2000,2010,2020],[[28,24,20,16],[9,8,6,5]],["Kuzen evliliği oranı (%)","Albinizmle doğan bebek (100 000'de)"],"Yıl","",iki_eksen=True,gen=(5.6,3.1))
-o(tip="veri_yorumlama",z="orta",g="P47",
-k="Bir bölgede otuz yıl boyunca kuzen evliliklerinin oranı ve albinizmle doğan bebeklerin sayısı izlenmiş; temsilî sonuçlar grafiğe işlenmiştir. Albinizm çekinik bir genle aktarılır.",
-p=[("Grafikteki iki değişkenin 1990'dan 2020'ye nasıl değiştiğini sayısal değerlerle yazınız.","Kuzen evliliği oranı %28'den %16'ya düşmüş; albinizmle doğan bebek sayısı 100 000'de 9'dan 5'e inmiştir. İkisi de azalmıştır.",2,
-    "İki değişkenin azaldığını yazıp sayısal değer kullanmayan cevap 1 puan."),
-   ("Bu iki değişim arasındaki ilişkiyi bilimsel olarak açıklayınız.","Kuzen evlilikleri azaldıkça iki eşin de aynı çekinik albinizm genini taşıma olasılığı azalır; bu nedenle aa genotipli, albinizmli bebek doğma olasılığı da düşer.",3,
-    "İlişkiyi doğru yönde yazıp genetik nedenini (iki eşin aynı geni taşıması) açıklamayan cevap 2 puan; yalnız \"birlikte azalmış\" diyen cevap 1 puan."),
-   ("2020'de albinizmle doğan bebek sayısının sıfır olmamasının nedeni ne olabilir?","Akraba olmayan iki taşıyıcının da albinizmli çocuğu olabilir; ayrıca kuzen evlilikleri tamamen ortadan kalkmamıştır.",2,
-    "İki nedenden birini yazan cevap 1 puan.")])
+
+CIZ["P75"]=tablo(["Dönem","Taşıyıcıların\ntoplumdaki oranı (%)","Talasemi hastası\ndoğan bebek (yılda)"],[["Taramadan önce","16","50"],["Taramanın 10. yılı","16","11"],["Taramanın 25. yılı","15","2"]],gen=(5.2,1.9))
+o(tip="veri_yorumlama",z="orta",g="P75",kurgu="KG2",islev="Öğrenci üç dönemdeki taşıyıcı oranını ve hasta bebek sayısını yalnız görselden alır.",
+k="Bir adada yaşayan toplumda evlenecek bütün çiftlere talasemi taşıyıcılığı testi yapılmaya, iki eşi de taşıyıcı çıkan çiftlere genetik danışmanlık verilmeye başlanıyor. Sağlık bakanlığı programın sonuçlarını temsilî verilerle tabloya işliyor. Talasemi çekinik bir genle aktarılır.",
+p=[("Programın başlamasından sonraki 25 yılda tablodaki iki değerin nasıl değiştiğini karşılaştırınız.","Hasta doğan bebek sayısı yılda 50'den 2'ye düşmüştür. Taşıyıcı oranı ise %16'dan %15'e inmiş, neredeyse aynı kalmıştır.",2,
+    "İki değerden yalnız birindeki değişimi sayısal değer kullanarak yazan cevap 1 puan."),
+   ("Taşıyıcı oranı fazla değişmediği hâlde hasta doğan bebek sayısının azalabilmesini genetik bilgilerinizle açıklayınız.","Taşıyıcılar hasta değildir ve geni çocuklarına aktarmayı sürdürür; bu yüzden oran fazla değişmez. Hastalık ise çocuk iki ebeveynden de geni aldığında ortaya çıkar. Test sayesinde iki eşi de taşıyıcı olan çiftler riski öğrenip kararlarını buna göre verdiği için hasta bebek sayısı azalır.",3,
+    "Hastalığın iki taşıyıcı ebeveynden ortaya çıktığını yazıp testin etkisini açıklamayan cevap 2 puan; yalnız \"test yapıldığı için azalmıştır\" diyen cevap 1 puan."),
+   ("\"Hastalık neredeyse bitti, tarama programına son verilebilir.\" görüşünü tablodaki verileri kullanarak değerlendiriniz.","Görüş uygun değildir. Toplumda taşıyıcı oranı hâlâ %15'tir; tarama bırakılırsa iki eşi de taşıyıcı olan çiftler fark edilmez ve hasta doğan bebek sayısı yeniden artabilir.",2,
+    "Görüşün uygun olmadığını yazıp taşıyıcı oranını kanıt olarak kullanmayan cevap 1 puan.")])
 # O15 — model tasarlatan
 GEM["P48"]=("""One panel: materials neatly arranged on a classroom table, seen from slightly above. Two identical empty paper cups side by side, a small bowl full of light blue beads and a small bowl full of dark grey beads (beads of identical size), a lined notebook with a pencil, and a small cloth to cover the cups. No people, no text, no numbers.""",[])
 o(tip="deney_tasarimi",z="zor",g="P48",

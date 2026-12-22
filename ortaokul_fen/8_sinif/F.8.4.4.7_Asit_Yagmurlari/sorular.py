@@ -155,26 +155,14 @@ q("neden_sonuc","görselli","kolay",
  "Heykel büyümemiş, ayrıntılarını kaybederek küçülmüştür; koyu izler asitli suyun aktığı yollardır."],
 "İkinci resimde şehirde fabrika bacaları ve çok sayıda araç vardır; heykelin yüzü, parmakları ve giysi kıvrımları aşınmış, omuzlarından aşağı koyu izler oluşmuştur. Fosil yakıtların yanmasıyla oluşan gazlar yağmuru asitleştirir ve asitli yağmur mermerle tepkimeye girerek onu aşındırır. B seçeneği yerel bir etkiyi açıklar ama heykelin her yerindeki aşınmayı açıklamaz.","P03")
 # 4
-def _tebesir4():
-    def f(ax):
-        ax.set_xlim(0,10.4); ax.set_ylim(-1.0,3.3); ax.set_aspect("equal"); ax.axis("off")
-        for i,(ph,c) in enumerate((("7","#e3f2fd"),("5","#fff8e1"),("4","#ffe0b2"),("3","#ffccbc"))):
-            x=.4+i*2.55; beher(ax,x,0,1.8,2.2,.6,c)
-            ax.add_patch(Rectangle((x+.6,.05),.6,.4,fc="#fafafa",ec="#616161",lw=1.1,zorder=2))
-            ax.text(x+.9,2.45,f"pH {ph}",ha="center",fontsize=10,weight="bold")
-            ax.text(x+.9,-.12,"5 g tebeşir\n200 mL çözelti",ha="center",va="top",fontsize=8.5)
-    return (f,(6.2,2.6))
-CIZ["P04"]=_tebesir4()
-q("deney_tasarimi","görselli","orta",
-"Fen öğretmeni Ömer Bey, asit yağmurlarının mermer yapılara etkisini incelemek için tebeşir (mermerle aynı ana madde) parçalarını farklı pH değerlerindeki çözeltilere koyuyor. Bir hafta sonra parçaları kurutup tartacak.\n\n**Ömer Bey'in kurduğu düzenekte bağımsız değişken ve kontrol değişkeni hangi seçenekte doğru verilmiştir?**",
-["Bağımsız: çözeltinin pH değeri — Kontrol: tebeşirin başlangıç kütlesi",
- "Bağımsız: tebeşirin kütlesindeki azalma — Kontrol: çözeltinin pH değeri",
- "Bağımsız: tebeşirin başlangıç kütlesi — Kontrol: çözeltinin hacmi",
- "Bağımsız: çözeltinin pH değeri — Kontrol: tebeşirin kütlesindeki azalma"],
-[None,"Kütledeki azalma deneyin sonunda ölçülen sonuçtur (bağımlı değişken); pH ise kaptan kaba değiştirilmiştir.",
- "Her kapta 5 g tebeşir kullanılmıştır; başlangıç kütlesi değiştirilmemiş, sabit tutulmuştur.",
- "Kütle azalması sabit tutulan değil, ölçülen değişkendir."],
-"Düzenekte dört kabın pH değerleri 7, 5, 4 ve 3'tür; değiştirilen değişken çözeltinin pH değeridir. Her kaba 5 g tebeşir ve 200 mL çözelti konmuştur; bunlar kontrol değişkenleridir. Bir hafta sonra ölçülecek kütle azalması bağımlı değişkendir; D seçeneği ölçülen değişkeni sabit tutulan değişkenle karıştırır.","P04")
+CIZ["P70"]=tabw(["Deneme","Yakıt","Yakılan kütle (g)","Gazın geçirildiği su (mL)","Suyun son pH değeri"],[["1","kömür","10","100","3,9"],["2","kömür","20","100","3,4"],["3","düşük kükürtlü kömür","10","100","4,8"],["4","düşük kükürtlü kömür","20","100","4,3"]],gen=(6.2,2.3),gw=[.8,1.6,1,1.2,1.1])
+q("deney_tasarimi","tablolu","orta",
+"Bir belediye, evlere dağıtacağı yakıtı seçmeden önce laboratuvarda deneme yaptırıyor. Kimyager Aysun, yakıtları yakıp çıkan gazı başlangıçta pH değeri aynı olan sulardan geçiriyor ve suların pH değerini ölçüyor.\n\n**Aysun yakıt türünün etkisini göstermek için hangi iki denemeyi karşılaştırmalıdır?**",
+["1 ve 3","1 ve 2","1 ve 4","2 ve 3"],
+[None,"İki denemede de aynı kömür yakılmıştır; bu karşılaştırma yakıt miktarının etkisini gösterir.",
+ "Yakıt türüyle birlikte yakılan kütle de değişmiştir; fark kütleden de kaynaklanabilir.",
+ "Hem tür hem kütle farklıdır; pH farkı yalnız yakıt türüne bağlanamaz."],
+"Yakıt türünün etkisini görmek için yalnız türün farklı, yakılan kütlenin ve su miktarının aynı olduğu denemeler gerekir. 1. ve 3. denemede 10'ar gram yakıt yakılmıştır; pH kömürde 3,9, düşük kükürtlü kömürde 4,8 olmuştur. Düşük kükürtlü yakıt suyu daha az asitleştirdiği için asit yağmurunu azaltmada yararlıdır.","P70",kurgu="KG11",islev="Öğrenci denemelerin koşullarını yalnız görselden alır.")
 # 5
 CIZ["P05"]=tabw(["Çözeltinin pH'ı","Başta (g)","1 hafta sonra (g)","Kütle azalması (g)"],[["7","5,0","5,0","0"],["5","5,0","4,8","0,2"],["4","5,0","4,4","0,6"],["3","5,0","3,6","1,4"]],gen=(5.8,2.2),gw=[1.2,1,1.3,1.3])
 q("deney_yorumlama","tablolu","orta",
@@ -200,15 +188,15 @@ q("karar_tercih","uzun şıklı","kolay",
 "Asit yağmurlarının nedeni, fosil yakıtların yakılmasıyla havaya karışan kükürt ve azot oksit gazlarıdır. Yürümek ve bisiklet kullanmak egzoz gazlarını, elektriği tasarruflu kullanmak ise elektrik üretmek için yakılan kömür ve doğalgazı azaltır. B seçeneği sonuçtan korunmaya yöneliktir; sorunun nedenini azaltmaz.")
 # 7
 q("varsayim","bağlam","zor",
-"Bir kömür santralinin çevresindeki köylerde asit yağmurlarından şikâyet edilmektedir. Santral yönetimi, baca gazını arıtmak yerine bacayı iki kat yükseltmeyi düşünüyor.\n\n**Baca yükseltilseydi asit yağmuru sorunuyla ilgili ne olması beklenirdi?**",
-["Gazlar daha uzaklara taşınır; asit yağmuru yakın köylerde azalır ama uzak bölgelere kayar.",
- "Gazlar yükseklerde yok olur; asit yağmuru tamamen ortadan kalkar.",
- "Gazlar yükseldikçe soğuyup katılaşır; asit yağmuru yerine asitli kar yağar.",
- "Baca yüksekliği gazların miktarını artırır; asit yağmuru yakın köylerde iki katına çıkar."],
-[None,"Gazlar yükseklerde yok olmaz; rüzgârla taşınıp bulutlardaki su damlalarında çözünmeye devam eder.",
- "Baca yüksekliği gazların hâlini değiştirmez; asitli kar soğuk havaya bağlıdır, bacanın boyuna değil.",
- "Baca yüksekliği yakılan kömür miktarını değiştirmez; havaya verilen gaz miktarı aynı kalır."],
-"Bacayı yükseltmek havaya verilen kükürt dioksit miktarını değiştirmez; yalnız gazların daha yüksekten çıkıp rüzgârla daha uzaklara taşınmasını sağlar. Bu durumda yakın köylerde yağmurun asitliği azalabilir ama gazlar başka bölgelerde asit yağmuruna yol açar. Gerçek çözüm baca gazının arıtılması ya da kömür yerine temiz enerji kullanılmasıdır; B seçeneği gazların kendiliğinden yok olacağını sanan öğrenciyi yakalar.")
+"Bir kentte havaya karışan kükürt dioksidin neredeyse tamamı evlerde yakılan kömürden, azot oksitlerin neredeyse tamamı araç egzozlarından geliyor. Kükürt dioksit yağmurda sülfürik aside, azot oksitler nitrik aside dönüşüyor. Kent meclisi yalnız araç kullanımını yarıya indiren bir plan hazırlıyor.\n\n**Plan uygulanırsa kentin yağmurunda beklenen değişiklik hangisidir?**",
+["Nitrik asit azalır, sülfürik asit pek değişmez; yağmur yine asidik olabilir.",
+ "Sülfürik asit azalır, nitrik asit pek değişmez; yağmur yine asidik olabilir.",
+ "Nitrik asit de sülfürik asit de azalır; yağmur artık asidik olmaz.",
+ "Nitrik asit de sülfürik asit de değişmez; yağmurun asitliği aynı kalır."],
+[None,"Gazların kaynağını karıştırır; araçlardan gelen gaz azot oksitlerdir, kükürt dioksit kömürden gelir.",
+ "Tek kaynağa alınan önlemin bütün gazları azalttığını sanır; evlerde kömür yakılmaya devam eder.",
+ "Araç sayısının etkisini yok sayar; egzoz azalınca azot oksitler, dolayısıyla nitrik asit azalır."],
+"Plan yalnız araçları kapsar; araçlardan gelen azot oksitler azalınca yağmurdaki nitrik asit azalır. Evlerde kömür yakılmaya devam ettiği için kükürt dioksit ve sülfürik asit pek değişmez. Yağmurun asitliğini daha çok azaltmak için evlerin ısınmasına yönelik bir önlem de gerekir.",kurgu="KG5")
 # 8
 def _kibrit():
     def f(ax):
@@ -249,7 +237,7 @@ q("olumsuz_kok","bağlam","kolay",
 [None,"Baca filtreleri asit yağmuruna yol açan gazın havaya karışmasını engeller; önleyici bir uygulamadır.",
  "Araç sayısının azalması egzozdan çıkan azot oksitleri azaltır; asit yağmurunu önlemeye yöneliktir.",
  "Kükürdü az yakıtlar havaya daha az kükürt dioksit verir; sorunun kaynağına yöneliktir."],
-"Asit yağmurunu önlemek, ona yol açan kükürt ve azot oksit gazlarının havaya karışmasını azaltmakla olur; B, C ve D bunu sağlar. Göllere kireç eklemek, asit yağmuru düştükten sonra suyun asitliğini gidermeye yarar; gazların oluşmasını ve yağmurun asitli yağmasını engellemez. Bu uygulama sonucu hafifletir ama nedeni ortadan kaldırmaz.")
+"Asit yağmurunu önlemek, ona yol açan kükürt ve azot oksit gazlarının havaya karışmasını azaltmakla olur; filtre, toplu taşıma ve düşük kükürtlü yakıt bunu sağlar. Göllere kireç eklemek, asit yağmuru düştükten sonra suyun asitliğini gidermeye yarar; gazların oluşmasını ve yağmurun asitli yağmasını engellemez. Bu uygulama sonucu hafifletir ama nedeni ortadan kaldırmaz.")
 # 10
 GEM["P07"]=("""Two panels side by side. Panel 1: a wide landscape seen from far away: on the left edge, a large industrial area with several tall chimneys emitting grey smoke that drifts to the right with the wind (shown by the bending smoke plume and bending tree tops); on the far right, beyond rolling hills and a long distance, a dark green spruce forest on a mountain slope under grey rain clouds. Panel 2: a close-up of that same mountain spruce forest: many spruce trees have bare, leafless, brownish tops and thinning yellowed needles, some fallen dead trunks lie on the ground, while a few trees are still green. No people, no text, no numbers.""",["1","2"])
 q("gorus_degerlendirme","görselli","orta",
@@ -393,15 +381,15 @@ q("varsayim","görselli","zor",
 "Haritada rüzgâr batıdan doğuya eser; bu yüzden santralden çıkan gazlar doğudaki B ve C'ye taşınır, batıdaki A ile kuzeydeki D pek etkilenmez. Rüzgâr ters yönde, doğudan batıya eserse gazlar santralin batısındaki A'ya taşınır. D ise rüzgâr doğrultusunun dışında kaldığı için iki durumda da en az etkilenen yerleşimdir.","P14",sira=True,dogru="A")
 # 21
 q("model_benzetme","bağlam","orta",
-"Biyoloji öğretmeni Ebru Hanım, asit yağmurlarının bitkilere etkisini göstermek için okul bahçesindeki iki özdeş fesleğen fidesinden birini musluk suyuyla, ötekini suya biraz sirke eklenerek hazırlanan pH'ı 4 olan suyla sulatıyor.\n\n**Bu modelde sirkeli suyun neyi temsil ettiği ve modelin bir sınırlılığı hangi seçenekte doğru verilmiştir?**",
-["Asit yağmurunu temsil eder; gerçek asit yağmurundaki asitler kükürt ve azot oksitlerden oluşur, sirkedeki asit farklıdır.",
- "Asit yağmurunu temsil eder; model asidin bitkiye zarar vermediğini kesin olarak kanıtlar.",
- "Temiz yağmuru temsil eder; musluk suyu ise asit yağmurunu temsil eder.",
- "Göl suyunu temsil eder; modelde bitkilerin kullanılması deneyi geçersiz kılar."],
-[None,"Model bir sonucu kanıtlamaz, yalnız gözlem sağlar; ayrıca zarar olmadığını öne süren bir yargı modelin amacıyla çelişir.",
- "Roller ters verilmiştir; asitliği artırılan su asit yağmurunu, musluk suyu karşılaştırma için kullanılan normal suyu temsil eder.",
- "Fideler toprağa düşen yağmurla sulanmaktadır; sirkeli su göl suyunu değil yağmuru temsil eder."],
-"Modelde pH'ı düşürülmüş sirkeli su asit yağmurunu, musluk suyuyla sulanan fide ise karşılaştırma grubunu temsil eder. Her model gibi bu modelin de sınırlılıkları vardır: gerçek asit yağmurundaki sülfürik ve nitrik asitler sirkedeki asitten farklıdır ve yağmur uzun süre boyunca düşer. B seçeneği modelin verebileceğinden fazlasını, üstelik yanlış bir sonucu öne sürmektedir.")
+"Çevre mühendisi Sinan Bey, öğrencilere şunu söylüyor: \"Termik santralin çevresindeki asitlenmiş göle sürekli kireç eklemek, musluk açıkken yere taşan suyu paspaslamaya benzer. Asıl yapılması gereken musluğu kapatmaktır.\"\n\n**Sinan Bey'in benzetmesinde musluğu kapatmak hangi uygulamanın karşılığıdır?**",
+["Santralin bacalarına kükürt dioksidi tutan filtre taktırmak",
+ "Göle yılda bir yerine iki kez kireç eklemek",
+ "Göle asitli suya dayanıklı balıklar bırakmak",
+ "Göl kıyısındaki heykelleri koruyucu maddeyle kaplamak"],
+[None,"Bu uygulama paspaslamayı sıklaştırmaktır; göle asitli yağmur düşmeye devam eder.",
+ "Balıkları değiştirmek yağmurun asitliğini azaltmaz; suyu taşıran musluk açık kalır.",
+ "Kaplama yalnız heykelleri korur; havaya karışan gazı ve yağmurun asitliğini değiştirmez."],
+"Benzetmede açık musluk, sürekli havaya karışan gazların; yerdeki su, gölde biriken asitliğin yerini tutar. Musluğu kapatmak sorunu kaynağında durdurmaktır. Baca filtresi kükürt dioksidin havaya karışmasını azalttığı için kaynağa yöneliktir; öteki uygulamalar yalnız sonuçla uğraşır.",kurgu="KG12")
 # 22
 GEM["P15"]=("""Four panels side by side, each showing a different everyday action, simple bright scenes, same scale. Panel 1: a girl riding a bicycle with a school backpack along a bicycle lane. Panel 2: a man installing solar panels on the sloped roof of a house. Panel 3: a woman feeding lumps of black coal into an old cast-iron home stove; thick black smoke pours out of the house chimney visible through the window. Panel 4: a boy switching off the lights and unplugging a computer in an empty room before leaving. No text, no numbers.""",["1","2","3","4"])
 q("olumsuz_kok","görselli","kolay",
@@ -433,7 +421,7 @@ q("gorus_degerlendirme","bağlam","orta",
 CIZ["P17"]=cizgiG(list(range(1,13)),[[4.5,4.6,4.8,5.1,5.3,5.4,5.4,5.4,5.3,5.0,4.7,4.5]],["Yağmurun ortalama pH'ı"],"Ay (1: Ocak ... 12: Aralık)","pH",ylim=(4,5.8),gen=(5.4,3.0),stil=("-o",))
 q("neden_sonuc","grafikli","zor",
 "Evlerin çoğunun kömür sobasıyla ısıtıldığı bir kentte, bir yıl boyunca her ay yağmur suyunun ortalama pH'ı ölçülüyor. Kentte sanayi tesisi yoktur ve araç sayısı yıl boyunca değişmemektedir.\n\n**Grafikteki değişimin en olası nedeni aşağıdakilerden hangisidir?**",
-["Kış aylarında kömürle ısınma arttığı için havaya daha çok kükürt dioksit karışır ve yağmur daha asidik olur.",
+["Kışın kömürle ısınma arttığı için yağmura daha çok asit karışır.",
  "Yaz aylarında havalar ısındığı için yağmur suyu daha asidik olur.",
  "Kış aylarında yağış miktarı arttığı için yağmurun pH'ı yükselir.",
  "Yaz aylarında araç trafiği arttığı için yağmurun pH'ı düşer."],
@@ -562,26 +550,17 @@ q("veri_yorumlama","grafikli","zor",
  "Aydınlatma gaz salımını azaltmaz; gece trafiği zaten çok azdır."],
 "Grafiklerde araç sayısı 09.00 ve 18.00'de en yüksektir (4,5 ve 5 bin); azot dioksit de aynı saatlerde 80 ve 90 birimle en yüksek değerlerine ulaşır. Araç sayısı ile azot dioksit birlikte artıp azaldığı için gazın kaynağı büyük ölçüde egzozlardır. En etkili önlem, işe gidiş-dönüş saatlerinde özel araç sayısını azaltacak toplu taşıma düzenlemeleridir.","P24")
 # 36
-def _civi():
-    def f(ax):
-        ax.set_xlim(0,10.4); ax.set_ylim(-1.2,3.2); ax.set_aspect("equal"); ax.axis("off")
-        for i,(et,sv,c,metal,yag) in enumerate((("1","Saf su (pH 7)","#e3f2fd","demir çivi",False),("2","Sirkeli su (pH 4)","#ffe0b2","demir çivi",False),
-                                               ("3","Sirkeli su (pH 4)","#ffe0b2","bakır tel",False),("4","Sirkeli su (pH 4)","#ffe0b2","demir çivi",True))):
-            x=.3+i*2.55; beher(ax,x,0,1.9,2.2,.6,c)
-            if yag: ax.add_patch(Rectangle((x,1.32),1.9,.22,fc="#fff176",ec="none")); ax.text(x+.95,1.43,"yağ",ha="center",va="center",fontsize=8)
-            col="#616161" if "demir" in metal else "#d84315"
-            ax.plot([x+.95,x+.95],[.15,1.9],c=col,lw=3.2)
-            ax.text(x+.95,2.45,et,ha="center",fontsize=11,weight="bold")
-            ax.text(x+.95,-.12,sv+"\n"+metal,ha="center",va="top",fontsize=8.6)
-    return (f,(6.2,2.6))
-CIZ["P25"]=_civi()
-q("deney_tasarimi","görselli","zor",
-"Bilim fuarı için çalışan Görkem, \"Asitli yağmur suyu demirin aşınmasını hızlandırır.\" hipotezini sınamak istiyor. Dört bardaklık bir düzenek hazırlıyor ve bardakları bir hafta aynı ortamda bekletecek.\n\n**Görkem hipotezini sınamak için hangi iki bardağı karşılaştırmalıdır?**",
-["1 ve 2","2 ve 3","2 ve 4","1 ve 3"],
-[None,"2 ve 3'te sıvı aynıdır, değişen metalin cinsidir; bu çift asidin değil metal türünün etkisini gösterir.",
- "2 ve 4'te sıvı ve metal aynıdır; 4'teki yağ tabakası havayla teması değiştirir, asidin etkisi sınanmaz.",
- "1 ve 3'te hem sıvı hem metal farklıdır; iki değişken birlikte değiştiği için sonuç yorumlanamaz."],
-"Hipotezde bağımsız değişken suyun asitliği, bağımlı değişken demirin aşınmasıdır; metalin cinsi ve havayla teması gibi diğer değişkenler aynı tutulmalıdır. 1. bardakta demir çivi saf suda, 2. bardakta aynı demir çivi pH 4 sirkeli sudadır ve iki bardakta yağ tabakası yoktur; yalnız asitlik değişmiştir. Bu yüzden 1 ve 2 karşılaştırılmalıdır.","P25")
+CIZ["P71"]=cubukG(["Mart","Nisan","Mayıs"],[5.1,5.2,5.0],"Yağmurun pH değeri",gen=(4.8,2.8),ylim=(0,7))
+q("deney_tasarimi","grafikli","zor",
+"Bir çimento fabrikası şubat sonunda bacalarına kükürt dioksit tutan filtre taktırıyor. Fabrika müdürü, izleyen üç ayın ölçümlerini göstererek \"Filtre yağmurun asitliğini azalttı.\" diyor. Gazeteci Defne bu iddia için verilerin yetersiz olduğunu düşünüyor.\n\n**Defne iddiayı sınamak için öncelikle hangi bilgiyi istemelidir?**",
+["Filtre takılmadan önceki yılın aynı aylarında ölçülen pH değerlerini",
+ "Aynı üç ayda fabrikada üretilen çimentonun hangi kentlere satıldığını",
+ "Filtre takıldıktan sonraki aylarda bölgeye düşen toplam yağış miktarını",
+ "Filtrenin yapıldığı malzemenin kütlesini ve fabrikaya geliş tarihini"],
+[None,"Satış yerleri bacadan çıkan gazı da yağmurun pH değerini de göstermez.",
+ "Yağış miktarı filtre öncesiyle karşılaştırma yapmayı sağlamaz; asitlikteki değişimi göstermez.",
+ "Filtrenin kütlesi, yağmurun asitliğinin önceye göre değişip değişmediğini göstermez."],
+"Eldeki veriler yalnız filtre takıldıktan sonraki aylara aittir. pH 5,0 ile 5,2 arasındadır ama önceden kaç olduğu bilinmediği için azalma olup olmadığı söylenemez. Filtre öncesinde aynı aylarda ölçülen değerler karşılaştırma olanağı verir; mevsim farkını da ortadan kaldırır.","P71",kurgu="KG9",islev="Öğrenci ölçümlerin hangi aylara ait olduğunu yalnız görselden alır.")
 # 37
 CIZ["P26"]=cizgiG([0,2,4,6,8,10],[[0,2,4,6,8,10],[0,6,12,18,24,30],[0,12,24,36,48,60]],["Saf su (pH 7)","Sirkeli su (pH 4)","Sirkeli su (pH 3)"],"Geçen süre (gün)","Çivinin kütle kaybı (mg)",ylim=(0,66),gen=(5.4,3.1))
 q("deney_yorumlama","grafikli","zor",
@@ -643,14 +622,14 @@ q("model_benzetme","görselli","zor",
  "1,2 g ile 0,1 g arasında 12 kat fark vardır; değerler birbirine yakın değildir."],
 "Modelde sirke asit yağmurunu, mermer levhalar tarihî eserleri temsil eder. Kaplamasız levha iki haftada 1,2 g, mum kaplı levha yalnız 0,1 g kaybetmiştir; kaplama eseri korumuştur. Ancak kaplama asit yağmurunun sonucunu hafifletir, nedenini ortadan kaldırmaz; ormanlar, göller ve diğer yapılar etkilenmeye devam eder. Bu yüzden asıl çözüm kükürt ve azot oksit salımını azaltmaktır; B seçeneği bu ayrımı gözden kaçırır.","P28")
 # 41
-CIZ["P29"]=cubukG(["Termik santraller","Sanayi tesisleri","Evlerde ısınma","Karayolu ulaşımı","Diğer"],[55,25,12,5,3],"Kükürt dioksit salımındaki payı (%)",yatay=True,birim="%",gen=(5.6,2.6),renk="#a1887f")
-q("olumsuz_kok","grafikli","zor",
-"Bir ülkenin çevre bakanlığı, kükürt dioksit salımının kaynaklara göre dağılımını grafikte gösteriyor. Bakanlık her kaynak için bir önlem önerecek ve önlemlerin her biri kendi kaynağındaki salımı yarıya indirecektir.\n\n**Grafiğe göre aşağıdaki önlemlerden hangisi ülkenin toplam kükürt dioksit salımını <u>en az</u> azaltır?**",
-["Araçlarda kükürdü azaltılmış yakıt kullanmak","Termik santrallere baca filtresi takmak","Fabrikalarda kükürdü az yakıtlara geçmek","Evlerde kömür yerine doğalgaz kullanmak"],
-[None,"Termik santraller salımın %55'ini oluşturur; yarıya inmesi toplamı %27,5 azaltır, en büyük etkidir.",
- "Sanayi tesislerinin payı %25'tir; yarıya inmesi toplamı %12,5 azaltır.",
- "Evlerde ısınmanın payı %12'dir; yarıya inmesi toplamı %6 azaltır, ulaşımdan fazladır."],
-"Her önlem kendi kaynağındaki salımı yarıya indirdiğine göre toplamdaki azalma, kaynağın payının yarısı kadardır. Grafikte karayolu ulaşımının kükürt dioksit salımındaki payı yalnız %5'tir; önlem toplamı %2,5 azaltır ve en küçük etki budur. Bu, ulaşımın önemsiz olduğu anlamına gelmez; araçlar asıl olarak azot oksit salımına katkı yapar.","P29")
+CIZ["P72"]=tabw(["Araç","Bir aracın 1 km'de saldığı azot oksit (g)","Taşıdığı yolcu sayısı"],[["Otomobil","0,4","2"],["Motosiklet","0,2","1"],["Minibüs","1,2","12"],["Otobüs","3,0","50"]],gen=(5.6,2.1),gw=[1,1.6,1.2])
+q("olumsuz_kok","tablolu","zor",
+"Bir üniversite, asit yağmuruna yol açan azot oksitleri azaltmak için öğrencilerin kampüse gelişini inceliyor. Araçların saldığı gaz ve taşıdığı yolcu sayısı temsilî olarak verilmiştir. Kişi başına düşen gaz, salınan gazın yolcu sayısına bölünmesiyle bulunur.\n\n**Hangi değişiklik kişi başına düşen azot oksidi <u>azaltmaz</u>?**",
+["Otobüsle gelenlerin minibüse geçmesi","Otomobille gelenlerin minibüse geçmesi","Motosikletle gelenlerin otobüse geçmesi","Minibüsle gelenlerin otobüse geçmesi"],
+[None,"Kişi başına gaz 0,2 gramdan 0,1 grama iner; bu değişiklik salımı azaltır.",
+ "Kişi başına gaz 0,2 gramdan 0,06 grama iner; motosikletin toplam salımının küçük olması yanıltıcıdır.",
+ "Kişi başına gaz 0,1 gramdan 0,06 grama iner; otobüsün toplam salımının büyük olması yanıltıcıdır."],
+"Kişi başına düşen azot oksit otomobilde 0,4 / 2 = 0,2 g, motosiklette 0,2 g, minibüste 1,2 / 12 = 0,1 g, otobüste 3,0 / 50 = 0,06 gramdır. Otobüsten minibüse geçişte değer 0,06 gramdan 0,1 grama çıkar, yani artar. Öteki üç değişiklikte kişi başına salım azalır.","P72",kurgu="KG13",islev="Öğrenci araçların gaz salımını ve yolcu sayısını yalnız görselden alır.")
 # 42
 CIZ["P30"]=tabw(["Eser","Malzeme","Bulunduğu yer","50 yıldaki aşınma"],[["1","Mermer","Sanayi şehri","2,4 mm"],["2","Mermer","Kırsal kasaba","0,4 mm"],["3","Granit","Sanayi şehri","0,1 mm"],["4","Bronz","Sanayi şehri","yeşil pas tabakası"]],gen=(5.8,2.2),gw=[.6,1,1.4,1.7])
 q("onculu","öncüllü","zor",
@@ -660,17 +639,17 @@ q("onculu","öncüllü","zor",
  "III desteklenmez; ayrıca I'deki karşılaştırma (1 ve 2. eserler) verilerle açıkça desteklenir."],
 "I için aynı malzemeden (mermer) yapılmış 1 ve 2. eserlere bakılır: sanayi şehrindeki 2,4 mm, kırsaldaki 0,4 mm aşınmıştır. II için aynı şehirdeki 1 ve 3. eserlere bakılır: mermer 2,4 mm, granit 0,1 mm aşınmıştır. III ise 4. eserle çelişir; bronz heykelde asitli yağmurun etkisiyle yeşil pas tabakası oluşmuştur.","P30",sira=True,dogru="I ve II")
 # 43
-CIZ["P31"]=ciftG(["Kasım","Aralık","Ocak","Şubat","Mart"],[4.7,4.5,4.4,4.5,4.8],[5.2,5.1,5.1,5.2,5.3],"2012 (kömürle ısınma)","2020 (doğalgaza geçildi)","Yağmurun ortalama pH'ı",gen=(5.8,3.1),ust=1.35)
+CIZ["P73"]=cizgiG([0,2,4,6,8,10],[[95,93,88,78,64,50]],[""],"Filtrenin temizlenmeden çalıştığı süre (ay)","Tutulan kükürt dioksit (%)",ylim=(0,105),gen=(5.0,2.9),xt=[0,2,4,6,8,10])
 q("hipotez_sinama","grafikli","kolay",
-"Bir ilçede 2015 yılında evlerin çoğu kömürden doğalgaza geçmiştir. Belediye çevre birimi, \"Doğalgaza geçiş kış aylarındaki yağmurların asitliğini azaltır.\" hipotezini sınamak için iki yılın kış aylarındaki ölçümlerini karşılaştırıyor.\n\n**Grafikteki ölçümler hipotezi destekler mi?**",
-["Destekler; doğalgaza geçişten sonra her ay yağmurun pH'ı yükselmiş, asitliği azalmıştır.",
- "Desteklemez; doğalgaza geçişten sonra yağmurun pH'ı yükselmiş, yağmur daha asidik olmuştur.",
- "Desteklemez; iki yılın ölçümleri arasında hiçbir fark yoktur.",
- "Destekler; doğalgaza geçişten sonra yağmurun pH'ı düşmüştür."],
-[None,"pH yükseldikçe asitlik azalır; yağmur daha asidik olmamış, daha az asidik olmuştur.",
- "Her ayda 2020 değerleri 2012 değerlerinden 0,5-0,7 kadar yüksektir; fark açıktır.",
- "pH düşmemiş, yükselmiştir; sonuç doğru ama gerekçe grafikle çelişir."],
-"Grafikte her ay için 2020 yılındaki pH değeri 2012'dekinden yüksektir; örneğin Ocak'ta pH 4,4'ten 5,1'e çıkmıştır. pH'ın yükselmesi yağmurun daha az asidik olduğunu gösterir. Kömür yerine daha az kükürt salan doğalgaz kullanılması bu değişimi açıklar; veriler hipotezi destekler.","P31")
+"Teknisyen Gökhan, \"Baca filtresi temizlenmeden uzun süre çalıştırılırsa kükürt dioksidi daha az tutar.\" hipotezini kuruyor. Bunun için bir filtreyi on ay boyunca temizlemeden çalıştırıp iki ayda bir ölçüm yapıyor.\n\n**Gökhan'ın ölçümleri hipotezi destekler mi, buna göre ne önerilir?**",
+["Destekler; filtreler düzenli aralıklarla temizlenmelidir.",
+ "Destekler; filtre bacadan çıkarılıp kullanılmamalıdır.",
+ "Desteklemez; filtreler temizlenmeden de aynı oranda gaz tutar.",
+ "Desteklemez; filtre kirlendikçe daha çok gaz tutar."],
+[None,"Yanlış öneri çıkarır; filtre onuncu ayda bile gazın yarısını tutmaktadır, çıkarılırsa gazın tamamı havaya karışır.",
+ "Grafiği yatay çizgi gibi okur; tutulan gaz oranı %95'ten %50'ye düşmüştür.",
+ "Azalan çizgiyi artış sayar; süre uzadıkça tutulan gaz oranı azalmıştır."],
+"Tutulan kükürt dioksit oranı on ayda %95'ten %50'ye inmiştir; ölçümler hipotezi destekler. Oran azaldıkça bacadan havaya daha çok kükürt dioksit karışır ve asit yağmuru tehlikesi artar. Filtre takmak tek başına yetmez; düzenli bakım ve temizlik de gerekir.","P73",kurgu="KG18",islev="Öğrenci tutulan gaz oranının zamanla değişimini yalnız görselden alır.")
 # 44
 GEM["P32"]=("""One panel, a wide landscape view: a small industrial town lies at the bottom of a deep, narrow valley completely surrounded by high, steep mountains. Several factory chimneys and many house chimneys in the town release grey smoke, but the smoke cannot rise above the valley: it spreads as a flat, thick grey-brown haze layer trapped low over the town, well below the mountain tops; above the haze, the mountain tops are in clear blue sky. No wind is shown (smoke rises straight then spreads flat). No text, no numbers.""",[])
 q("varsayim","görselli","zor",
@@ -722,13 +701,13 @@ q("veri_yorumlama","grafikli","kolay",
  "pH'ı 5,8 ve 6,0 olan yağışlar 5,6'dan büyüktür; asit yağmuru değildir."],
 "Grafikte pH değerleri 5,8; 4,9; 5,5; 6,0; 4,6 ve 5,3'tür. Bunlardan 4,9; 5,5; 4,6 ve 5,3 değerleri 5,6'dan küçüktür; yani 2, 3, 5 ve 6. yağışlar asit yağmurudur. 1. ve 4. yağışların pH'ı sınırın üstündedir.","P34",sira=True,dogru="4")
 # 49
-q("deney_tasarimi","öncüllü","orta",
-"Yaren, asit yağmurlarının buğday tohumlarının çimlenmesine etkisini araştıran bir deney planlıyor ve planına şu maddeleri yazıyor:\n\nI. Her gruba aynı türden, eşit sayıda tohum koymak\nII. Grupları farklı pH değerlerindeki sularla sulamak\nIII. Grupların bazılarını güneşte, bazılarını karanlıkta bekletmek\n\n**Yaren'in deneyinin güvenilir olması için planında hangi maddeler bulunmalıdır?**",
-["I ve II","Yalnız II","I ve III","I, II ve III"],
-[None,"Yalnız II yetmez; tohum türü ve sayısı gruplar arasında farklı olursa sonuç güvenilir olmaz.",
- "III yeni bir değişken ekler; ışık farkı çimlenmeyi etkileyip pH'ın etkisini gizleyebilir.",
- "III deneye pH dışında ikinci bir bağımsız değişken ekler; madde plandan çıkarılmalıdır."],
-"Deneyde bağımsız değişken sulama suyunun pH'ıdır; II bunu sağlar. Tohum türü ve sayısı kontrol değişkenidir ve I ile sabit tutulur. III ise grupların ışık koşullarını değiştirerek ikinci bir değişken ekler; çimlenmedeki fark pH'tan mı ışıktan mı kaynaklandı anlaşılamaz.")
+q("onculu","öncüllü","orta",
+"On daireli bir apartman, dış duvarlarına ısı yalıtımı yaptırıyor. Yalıtımdan önce bir kışta 20 ton, yalıtımdan sonra aynı koşullardaki bir kışta 12 ton kömür yakılıyor. Kömürün türü değişmiyor. Yönetici Nazlı Hanım üç not yazıyor:\n\nI. Yakılan kömür %40 azalmıştır.\nII. Kömürün türü değişmediği için bacadan çıkan kükürt dioksit miktarı da değişmemiştir.\nIII. Yalıtım, asit yağmuruna yol açan gazı kaynağında azaltan bir önlemdir.\n\n**Nazlı Hanım'ın notlarından hangileri doğrudur?**",
+["Yalnız I","I ve II","I ve III","II ve III"],
+["III. notu atlar; yalıtım yakılan kömürü, dolayısıyla çıkan gazı azaltan bir önlemdir.",
+ "Gaz miktarını yalnız kömürün türüne bağlar; daha az kömür yakılınca daha az kükürt dioksit çıkar.",None,
+ "II. notu doğru sayar; ayrıca 20 tondan 12 tona inişin %40 azalma olduğunu gözden kaçırır."],
+"Kömür 20 tondan 12 tona inmiştir; 8 tonluk azalma 20 tonun %40'ıdır, I doğrudur. Aynı kömürden daha az yakılınca daha az kükürt dioksit çıkar, II yanlıştır. Yalıtım yakıt tüketimini düşürerek gazın oluşmasını azaltır; asit yağmuruna kaynağında önlemdir, III doğrudur.",sira=True,dogru="I ve III",kurgu="KG17")
 # 50
 GEM["P35"]=("""Two panels side by side, close-up front views of two old gravestones standing next to each other in the same old cemetery, both erected in the same year, same size and shape. Panel 1: a white marble gravestone whose carved decorative border and engraved lines are badly worn and blurred, the surface rough and sugary, with dark streaks running down. Panel 2: a grey speckled granite gravestone whose carved decorative border and engraved lines are still sharp and crisp, the surface smooth. The engraved lines must be abstract decorative lines only, no letters or numbers. No text, no people.""",["1. taş","2. taş"])
 q("karsilastirma","görselli","kolay",
@@ -754,7 +733,7 @@ o("deney_tasarimi","orta",
   "Asitlik (pH) ile aşınma arasında ilişki kurup ilişkinin yönünü belirtmeyen cevap 1 puan."),
  ("Malzemeleri kullanarak deneyin adımlarını yazınız.","1) Su ve sirkeyi farklı oranlarda karıştırıp dört beherde farklı pH'ta eşit hacimli çözeltiler hazırlamak ve pH kâğıdıyla pH'larını belirlemek (birinde yalnız su). 2) Eşit kütleli tebeşirleri tartıp her behere birer tane koymak. 3) Aynı süre bekletip tebeşirleri çıkarmak, kurutup yeniden tartmak. 4) Kütle kayıplarını tabloya yazıp karşılaştırmak.",4,
   "Farklı pH'ta çözelti hazırlama, eşit tebeşir kullanma, ilk ve son kütleyi tartma ve karşılaştırma adımlarından üçünü içeren cevap 3 puan, ikisini içeren 2 puan, yalnız birini içeren 1 puan."),
- ("Deneyde yalnız musluk suyu bulunan beherin görevi nedir?","Kontrol (karşılaştırma) grubudur; tebeşirdeki kütle kaybının yalnız suda bekletmekten değil, çözeltinin asitliğinden kaynaklandığını göstermeye yarar.",1,
+ ("Yalnız musluk suyu bulunan beherin deneydeki görevini açıklayınız.","Kontrol (karşılaştırma) grubudur; tebeşirdeki kütle kaybının yalnız suda bekletmekten değil, çözeltinin asitliğinden kaynaklandığını göstermeye yarar.",1,
   "Bu madde tam puan ya da sıfır puanla değerlendirilir; \"karşılaştırma\" ya da \"kontrol\" görevini açıklayan cevap tam puan alır.")],"P36")
 # O2
 CIZ["P37"]=cizgiG([1990,1995,2000,2005,2010,2015,2020],[[210,230,240,150,120,70,55]],["Kükürt dioksit salımı"],"Yıl","Salım (bin ton)",ylim=(0,260),gen=(5.4,3.0),stil=("-o",))
@@ -865,7 +844,7 @@ o("karar_tercih","kolay",
 "Volkan Bey ve kızı Eylül, ev ile okul ve iş yeri arasındaki 4 kilometrelik yolu her gün birlikte gidiyor. Ailenin ulaşım için düşündüğü üç seçenek resimlerde gösterilmiştir.",
 [("Asit yağmurlarına katkısı en az olan seçenek hangisidir? Nedenini açıklayınız.","3. seçenek (bisiklet); bisiklet yakıt kullanmadığı için egzozdan azot oksit gibi gazlar çıkmaz.",2,
   "Doğru seçeneği yazıp nedeni açıklamayan cevap 1 puan."),
- ("Otobüs de egzoz gazı çıkardığı hâlde 2. seçenek neden 1. seçenekten daha uygundur?","Otobüste çok sayıda yolcu aynı araçla taşınır; kişi başına düşen egzoz gazı, iki kişinin tek başına bir arabayla gitmesine göre çok daha azdır.",3,
+ ("Otobüs de egzoz gazı çıkarmaktadır. 1. ve 2. seçenekleri asit yağmuruna katkıları bakımından gerekçesiyle karşılaştırınız.","Otobüste çok sayıda yolcu aynı araçla taşınır; kişi başına düşen egzoz gazı, iki kişinin tek başına bir arabayla gitmesine göre çok daha azdır.",3,
   "Yalnız \"otobüs daha az kirletir\" deyip kişi başına düşen salımı açıklamayan cevap 1 puan; çok yolcu taşındığını belirtip egzozla ilişkilendirmeyen cevap 2 puan."),
  ("Yağmurlu günlerde bisiklet kullanamayan aile için asit yağmurlarına katkısı az olan bir seçenek öneriniz.","Toplu taşıma (otobüs, tramvay, metro) kullanmak ya da mümkünse elektrikli toplu taşıma araçlarını tercih etmek.",2,
   "Yalnız \"yürümek\" cevabı 4 km için uygun bir öneri olsa da gerekçesiz verildiğinde 1 puan alır.")],"P45")
@@ -884,9 +863,9 @@ o("hata_bulma","orta",
 CIZ["P47"]=tabw(["Bardak","İçindeki sıvı","Çivi","10 gün sonraki gözlem"],[["1","Saf su (pH 7)","Demir","Az pas"],["2","Sirkeli su (pH 4)","Demir","Çok pas, sıvı turuncu"],["3","Sirkeli su (pH 4)","Paslanmaz çelik","Değişim yok"],["4","Sirkeli su (pH 3)","Demir","Çok fazla pas, çivi incelmiş"]],gen=(6,2.4),gw=[.7,1.5,1.3,2.2])
 o("deney_yorumlama","orta",
 "Bir köprünün bakımından sorumlu mühendis Ferhat Bey, asit yağmurlarının köprü malzemelerine etkisini anlamak için dört bardakla bir deney yapıyor ve gözlemlerini tabloya yazıyor.",
-[("Hangi iki bardak karşılaştırılarak asitliğin demire etkisi anlaşılabilir? Bu karşılaştırmadan hangi sonuca ulaşılır?","1 ile 2 (ya da 2 ile 4) karşılaştırılır; sıvının asitliği arttıkça demir daha çok paslanır.",3,
+[("Asitliğin demire etkisini gösterecek iki bardağı seçiniz ve bu karşılaştırmadan ulaşılan sonucu yazınız.","1 ile 2 (ya da 2 ile 4) karşılaştırılır; sıvının asitliği arttıkça demir daha çok paslanır.",3,
   "Doğru bardak çiftini seçip sonucu yazmayan ya da sonucu yazıp yanlış çift seçen cevap 1 puan; 1-2-4 üçlüsünü kullanıp sonucu yazan cevap tam puan alır."),
- ("2 ve 3 numaralı bardakların karşılaştırılması köprü yapımı için ne önerir?","Aynı asitli sıvıda demir paslanırken paslanmaz çelik değişmemiştir; asit yağmuru görülen bölgelerde köprüde paslanmaz çelik gibi dayanıklı malzemeler ya da koruyucu kaplamalar kullanılabilir.",2,
+ ("2 ve 3 numaralı bardakları karşılaştırarak köprü yapımı için bir öneri yazınız.","Aynı asitli sıvıda demir paslanırken paslanmaz çelik değişmemiştir; asit yağmuru görülen bölgelerde köprüde paslanmaz çelik gibi dayanıklı malzemeler ya da koruyucu kaplamalar kullanılabilir.",2,
   "Karşılaştırmayı doğru yorumlayıp öneri yazmayan cevap 1 puan."),
  ("Malzeme değiştirmek asit yağmuru sorununu çözer mi? Açıklayınız.","Çözmez; yalnız köprüyü asit yağmurunun etkisinden korur. Asit yağmuru göller, ormanlar ve diğer yapılara zarar vermeye devam eder; sorunun çözümü kükürt ve azot oksit salımını azaltmaktır.",2,
   "\"Çözmez\" deyip yalnız \"başka yerler etkilenir\" ya da yalnız \"salım azaltılmalı\" diyen cevap 1 puan.")],"P47")
@@ -897,18 +876,32 @@ o("cozum_tasarimi","orta",
   "Her uygun öneri 1 puan, önerinin hangi gazı nasıl azalttığını doğru açıklamak 1 puandır."),
  ("Ailelere dağıtılacak bilgilendirme kartına yazılacak, evde uygulanabilir iki önlem yazınız.","Kömür sobası yerine doğalgaz ya da elektrikli ısıtma kullanmak, evi yalıtıp daha az yakıt harcamak, kısa yolculuklarda araba yerine toplu taşıma kullanmak, elektrik tasarrufu yapmak. (Herhangi ikisi)",2,
   "Tek önlem yazan cevap 1 puan."),
- ("Kampanyanın başarılı olup olmadığını anlamak için nasıl bir ölçüm yapılabilir?","Örnek: Kampanyadan önce ve sonra okula araçla gelen öğrenci sayısı ya da okulun elektrik tüketimi ölçülüp karşılaştırılabilir.",1,
+ ("Kampanyanın başarılı olup olmadığını anlamak için yapılabilecek bir ölçüm öneriniz.","Örnek: Kampanyadan önce ve sonra okula araçla gelen öğrenci sayısı ya da okulun elektrik tüketimi ölçülüp karşılaştırılabilir.",1,
   "Bu madde tam puan ya da sıfır puanla değerlendirilir; önce-sonra karşılaştırması içeren ölçülebilir bir öneri tam puan alır.")])
 # O15
 CIZ["P48"]=cubukG(["Termik santral","Evlerde\nkömürle ısınma","Sanayi","Araçlar"],[48,30,14,8],"Kükürt dioksit salımındaki pay (%)",birim="%",gen=(5.4,3.0),renk="#bcaaa4")
 o("veri_yorumlama","kolay",
 "Bir ilin valiliği, ildeki kükürt dioksit salımının kaynaklara göre dağılımını grafikle açıklıyor. Valilik, önce en büyük iki kaynağa yönelik önlem alacaktır.",
-[("Grafiğe göre valiliğin önlem alacağı iki kaynak hangileridir? Bu iki kaynağın toplam payı nedir?","Termik santral (%48) ve evlerde kömürle ısınma (%30); toplam pay %78'dir.",2,
+[("Grafiğe göre valiliğin önlem alacağı iki kaynağı belirleyiniz ve bunların toplam payını hesaplayınız.","Termik santral (%48) ve evlerde kömürle ısınma (%30); toplam pay %78'dir.",2,
   "İki kaynağı doğru belirleyip toplamı yanlış hesaplayan cevap 1 puan."),
  ("Bu iki kaynak için birer önlem yazınız.","Termik santral: baca gazı arıtma filtresi takmak ya da yenilenebilir enerjiye geçmek. Evlerde ısınma: kömür yerine doğalgaz kullanımını desteklemek, evleri yalıtmak.",2,
   "Tek kaynak için önlem yazan cevap 1 puan."),
  ("Araçların kükürt dioksit salımındaki payı küçüktür. Bu durum araçların asit yağmuruna katkısının önemsiz olduğu anlamına gelir mi? Açıklayınız.","Gelmez; araçların egzozundan asıl olarak azot oksitler çıkar ve azot oksitler de su buharıyla birleşerek asit yağmuruna yol açar. Grafik yalnız kükürt dioksidi göstermektedir.",3,
   "\"Gelmez\" deyip azot oksitlere değinmeyen cevap 1 puan; azot oksitleri belirtip grafiğin yalnız kükürt dioksidi gösterdiğini açıklamayan cevap 2 puan.")],"P48")
+
+# ---- öncüllü şıkları tekli-ikili-üçlü sıraya koy (çözümdeki harfler de çevrilir)
+def _sirala():
+    import re as _rx
+    R=["I","II","III","IV"]
+    for x in T:
+        a=[tuple(R.index(p) for p in _rx.findall(r"[IV]+",s)) if _rx.fullmatch(r"(Yalnız )?[IV]+((, | ve )[IV]+)*",s) else None for s in x["s"]]
+        if None in a or x["tip"]=="surec_siralama" or max(map(len,a))>3 or any(list(v)!=sorted(v) for v in a): continue
+        d=x["dogru"] if x.get("sira") else x["s"][0]
+        k=sorted(range(4),key=lambda i:(len(a[i]),a[i]))
+        m={"ABCD"[e]:"ABCD"[y] for y,e in enumerate(k)}
+        x["s"]=[x["s"][i] for i in k]; x["cel"]=[x["cel"][i] for i in k]; x["sira"]=True; x["dogru"]=d
+        x["coz"]=_rx.sub(r"\b([A-D])\b(?=(?: ve [A-D])? seçene)",lambda g:m[g.group(1)],x["coz"])
+_sirala()
 
 # ---- çözümlerdeki seçenek harflerini kurucunun dağıttığı son harflere çevir (kur2.py harfler() ile aynı tohum)
 def _harf_duzelt():

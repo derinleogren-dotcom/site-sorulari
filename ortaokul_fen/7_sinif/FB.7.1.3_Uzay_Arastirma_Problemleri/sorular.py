@@ -130,7 +130,6 @@ CIZ={
  "P07":tablo(["Yöntem","Yeni parça oluşturma riski","Hızla dönen cisimde kullanılabilir mi?","Yakalayabildiği cisimler"],
              [["Ağ","Düşük","Evet","Her tür cisim"],["Zıpkın","Yüksek","Evet","Her tür cisim"],
               ["Robot kol","Düşük","Hayır","Her tür cisim"],["Mıknatıs","Düşük","Evet","Yalnız mıknatısın çektiği"]],gen=(6.6,2.2)),
- "P09":cubuk(["2016","2018","2020","2022"],[220,370,1200,2300],"O yıl fırlatılan uydu sayısı",renk="#7986cb"),
  "P10":yorunge_kat(),
  "P11":grid9(["Görevi biten uyduların yörüngede kalması","Roket parçalarının yerleşim yerlerine düşmesi","Ay'ın evreleri",
               "Uydu izlerinin gözlem fotoğraflarını bozması","Parçaların çalışan uydulara çarpması","Güneş tutulması",
@@ -162,21 +161,12 @@ CIZ={
  "P30":tablo(["Yaklaşan cisim","En yakın geçiş uzaklığı","Çarpışma olasılığı"],
              [["X","5 km","1 / 1 000 000"],["Y","300 m","1 / 5 000"],["Z","2 km","1 / 100 000"]],gen=(5.2,1.8)),
  "P32":cizgi([2015,2016,2017,2018,2019,2020,2021],[[1,2,1,2,3,3,4]],["Kaçınma manevrası"],"Yıl","Yıllık kaçınma manevrası sayısı",stil=("-o",)),
- "P34":venn(["Çalışan uydulara\nçarpma","Uydu izleri","Yörünge\nkalabalığı"],["Roket\nparçaları",""],["Yerleşime düşen\nparçalar","Fırlatma atıkları"],
-            "Uzayda ortaya çıkan","Yeryüzünde ortaya çıkan") if False else None,
- # OYSS
  "P36":cizgi([1980,1990,2000,2010,2020],[[1,2,2,3,5],[4,6,7,13,20]],["Çalışan uydular (bin)","Çöpler (bin)"],"Yıl","Sayı (bin)"),
  "P38":tablo(["Öneri","Maliyet","Yeni çöp oluşturma riski","Çöpü azaltma düzeyi"],
              [["Ölü uyduyu füzeyle parçalamak","Orta","Çok yüksek","Azaltmaz, artırır"],["Ölü uyduyu ağla yakalayıp atmosfere çekmek","Yüksek","Düşük","Yüksek"],
               ["Yeni uydulara görev sonu yakıtı koymak","Düşük","Yok","Gelecekte yüksek"]],gen=(6.6,1.9)),
- "P40":tablo(["Folyo kat sayısı (1 cm arayla)","Arkadaki kartonda oluşan çukur derinliği (mm)"],
-             [["1","Delindi"],["2","3"],["3","1"],["4","0"]],gen=(5.2,2.0)),
  "P42":cubuk(["2020","2021","2022","2023","2024"],[2,5,9,14,20],"Yıllık uydu fırlatma sayısı (bir şirket)",renk="#4db6ac"),
- "P44":tablo(["Ayakkabı","Bakış açısı","Öğrencinin cümlesi"],
-             [["Gri spor ayakkabı","Bilgi ve veri toplama","Yörüngede 25 000'den fazla izlenen cisim var."],
-              ["Pembe terlik","İnsanlara duyarlılık","?"],["Turuncu lastik çizme","Tehlike ve acil durum","?"],
-              ["Kahverengi ayakkabı","Uygulanabilir pratik çözüm","?"]],gen=(6.6,2.3)),
-}
+ }
 CIZ={k:v for k,v in CIZ.items() if v is not None}
 
 def venn(sol,orta,sag,b1,b2,gen=(5.8,3.7)):
@@ -188,8 +178,7 @@ def venn(sol,orta,sag,b1,b2,gen=(5.8,3.7)):
         for xs,L in ((-1.95,sol),(0,orta),(1.95,sag)):
             for i,t in enumerate(L): ax.text(xs,.95-.7*i,t,ha="center",va="center",fontsize=8.3)
     return (f,gen)
-CIZ["P34"]=venn(["Çalışan uydulara\nçarpma","Gözlem\nfotoğraflarında\nuydu izleri"],["Görevi biten\nroket gövdeleri"],["Yerleşime düşen\nparçalar","Fırlatma\natıkları"],
-                "Uzayda görülen","Yeryüzünde görülen")
+
 
 # ---------------------------------------------------------------- Gemini istemleri
 _ISARET="Markers are small solid dark-grey geometric symbols (star, triangle, circle, square), each placed outside the object with a thin dark-grey leader line whose end touches the indicated object; use each symbol only once."
@@ -203,7 +192,6 @@ GEM={
  "P23":("Single scene, flat textbook style: a calm green farm field with a small farmhouse and a tractor in the far background. In the foreground lies a large, scorched, dented metal cylindrical tank (a fallen rocket part), partly buried in the soil with a shallow crater around it and a few broken pieces scattered nearby. Two farmers in work clothes stand at a safe distance looking at it, one holding a phone. No text, letters or numbers, no flags or logos.",[]),
  "P26":("Two equal panels side by side, flat textbook style. Panel 1: a launched rocket high in the sky; its used first stage has separated and is falling down, broken, into the sea far below with a splash and floating debris pieces. Panel 2: a launched rocket high in the sky; its used first stage is coming back down upright with small landing legs open and a short engine flame, about to land gently on a flat floating landing platform on the sea. No text, letters or numbers, no logos; leave an empty band under the panels.",["1. roket","2. roket"]),
  "P27":("Single scene, flat textbook style: a black space band with Earth's curved horizon below and a thin bright atmosphere line. An old satellite that has finished its mission has opened a very large, thin, square silvery sail behind it, four times larger than the satellite body, attached by thin booms. The satellite is heading slightly downward toward the atmosphere along a dashed curved path. No text, letters or numbers.",[]),
- "P31":("Single scene, flat textbook style: a modern school classroom where a group of five middle-school students (boys and girls, plain school clothes) sit around a table. On the table there is a large paper titled only with a drawing (no writing): a sketch of Earth surrounded by many small satellites and debris pieces. Each student has a pair of differently coloured toy shoes placed in front of them on the table (grey sneakers, pink slippers, orange rubber boots, brown shoes, navy formal shoes). A teacher stands at the board. No text, letters or numbers anywhere.",[]),
  "P33":("Four equal panels in one row, flat textbook style, each showing one space-debris removal method in black space above a bit of Earth's edge. Panel 1: a small spacecraft has shot out a large net that is wrapping around a tumbling dead satellite. Panel 2: a small spacecraft has fired a harpoon on a tether into the body of a dead satellite. Panel 3: a small spacecraft grips a slowly drifting rocket stage with a jointed robotic arm. Panel 4: a small spacecraft with a round magnet plate holds onto a plate on a dead satellite. Same style and scale. No text, letters or numbers; leave an empty band under the panels.",["1","2","3","4"]),
  # OYSS
  "P35":("Single scene, flat textbook style: black space with Earth's curved edge below. An explosion has just happened in orbit: at the centre an expanding cloud of hundreds of small metal fragments flies outward in all directions from where a satellite was. At the lower left, a small missile trail rises from Earth toward the explosion point. At the upper right, two other intact working satellites are shown in the path of some of the flying fragments. No text, letters or numbers, no flags.",[]),
@@ -216,6 +204,13 @@ GEM={
 # ---------------------------------------------------------------- TEST
 T=[]
 def t(**k): T.append(k)
+
+# ---- v3 denetim (22.12.2026): yeni görseller
+CIZ["P70"]=venn(["Çalışan uydulara\nçarpma","Gözlemevi\nfotoğraflarında\nuydu izleri"],["Görevi biten\nroket gövdeleri"],["Yerleşime düşen\nparçalar","Fırlatma\natıkları"],"Sorun uzayda yaşanır","Sorun yeryüzünde yaşanır")
+CIZ["P71"]=cizgi([0,5,10,15,20],[[25,10,5,4,3]],["Görev sonrası yörüngede kalma süresi"],"Uyduya eklenen yelkenin alanı (m²)","Süre (yıl)",stil=("-o",))
+CIZ["P72"]=tablo(["Konuşan","Söylediği"],
+    [["Köy öğretmeni","Köyümüze kablo gelmiyor. Öğrencilerim derslere uydu internetiyle bağlanıyor."],["Gök bilimci","Bu ay çektiğimiz 100 fotoğrafın 30'unda uydu izi vardı, yeniden çektik."],
+     ["Uzay istasyonu görevlisi","Eski uydu parçalarından kaçınmak için bu yıl üç kez yakıt harcadık."]],w=34,gen=(6.4,2.6))
 
 t(tip="veri yorumlama",kalip="grafikli",z="kolay",g="P01",
   k="Uzay çöpü konulu proje ödevi hazırlayan Zeynep, bir uzay kurumunun yayımladığı verileri çizgi grafiğine aktardı.\n\n**Zeynep'in grafiğine göre izlenen cisim sayısındaki en büyük artış hangi on yılda olmuştur?**",
@@ -233,16 +228,26 @@ t(tip="karar",kalip="görselli",z="orta",g="P02",
        "Tabloda gruplar izlenebilirlik ve kalkanla durdurulabilme bakımından farklıdır."],
   coz="Tabloya göre 10 cm'den büyük parçalar izlenip kaçınılabilir; 1 mm-1 cm parçaların çoğunu kalkan durdurabilir. 1-10 cm'lik parçalar ise hem izlenemez hem kalkanla durdurulamaz; üstelik sayıları yaklaşık 1 milyondur. 'Büyük parçalar' çeldiricisi, en tehlikeli parçanın en büyük parça olduğunu düşünen öğrenciyi yakalar.")
 
-t(tip="veriye dayalı tahmin",kalip="görselli",z="orta",g="P03",
-  k="Bir uydu şirketi, görevini tamamlayan iki uydusunu yörüngede bırakmayı planlıyor: biri 400 km, diğeri 900 km yükseklikte dolanıyor. Şirketin danışmanı, araçların kendiliğinden atmosfere girme sürelerini gösteren bir tablo sundu.\n\n**Tablodaki bilgilere göre bu iki uydu için hangi tahmin yapılabilir?**",
-  s=["900 km'deki uydu yüzlerce yıl yörüngede kalarak çarpışma tehlikesi oluşturmayı sürdürür.",
-     "İki uydu da birkaç ay içinde atmosfere girip yanar.",
-     "400 km'deki uydu binlerce yıl yörüngede kalır.",
-     "Yükseklik arttıkça uydular atmosfere daha çabuk girer."],
-  cel=[None,"Birkaç ay yalnız 300 km civarı için geçerlidir; 900 km'deki uydu yüzlerce yıl kalır.",
-       "Binlerce yıl 1200 km civarı için verilmiştir; 400 km'deki uydu 300 km ile 500 km arasındadır, birkaç ay ile birkaç on yıl arasında düşer.",
-       "Tablodaki eğilim terstir: yükseklik arttıkça yörüngede kalma süresi uzar."],
-  coz="Tabloda 800 km'de kalma süresi yüzlerce yıl, 1200 km'de binlerce yıldır; 900 km bu ikisinin arasında olduğundan uydu en az yüzlerce yıl yörüngede kalır. 400 km'deki uydu ise 300-500 km aralığındadır ve birkaç ay ile birkaç on yıl içinde atmosfere girer. 'Yükseklik arttıkça daha çabuk düşer' çeldiricisi, tablodaki eğilimi ters okuyan öğrenciyi yakalar.")
+T.append({'tip': 'veriye dayalı tahmin',
+ 'kalip': 'görselli',
+ 'z': 'orta',
+ 'g': 'P03',
+ 'k': 'Bir uydu şirketi, görevini tamamlayan iki uydusunu yörüngede bırakmayı planlıyor: biri 400 km, diğeri 900 km yükseklikte dolanıyor. Şirketin danışmanı, araçların '
+      'kendiliğinden atmosfere girme sürelerini gösteren bir tablo sundu.\n'
+      '\n'
+      '**Tablodaki bilgilere göre bu iki uydu için hangi tahmin yapılabilir?**',
+ 's': ["900 km'deki uydu yüzlerce yıl yörüngede kalır.",
+       'İki uydu da birkaç ay içinde atmosfere girip yanar.',
+       "400 km'deki uydu binlerce yıl yörüngede kalır.",
+       "900 km'deki uydu 400 km'dekinden önce atmosfere girer."],
+ 'cel': [None,
+         "Birkaç ay yalnız 300 km civarı için geçerlidir; 900 km'deki uydu yüzlerce yıl kalır.",
+         "Binlerce yıl 1200 km civarı için verilmiştir; 400 km'deki uydu 300 km ile 500 km arasındadır, birkaç ay ile birkaç on yıl arasında düşer.",
+         'Yükseklik arttıkça sürenin kısaldığını düşünür; tabloda yükseklik arttıkça yörüngede kalma süresi uzamaktadır.'],
+ 'coz': "Tabloda 800 km'de kalma süresi yüzlerce yıl, 1200 km'de binlerce yıldır; 900 km bu ikisinin arasında olduğundan uydu en az yüzlerce yıl yörüngede kalır. 400 "
+        "km'deki uydu ise 300-500 km aralığındadır ve birkaç ay ile birkaç on yıl içinde atmosfere girer. 'Yükseklik arttıkça daha çabuk düşer' çeldiricisi, tablodaki "
+        'eğilimi ters okuyan öğrenciyi yakalar.',
+ 'kurgu': 'KG3'})
 
 t(tip="sıralama-süreç",kalip="görselli",z="kolay",g="P04",
   k="Bilim insanlarının \"zincirleme çarpışma\" olarak adlandırdığı olayı anlatmak isteyen Defne, olayın aşamalarını kartlara yazdı; ancak kartların sırası karıştı.\n\n**Defne'nin kartları olayın gerçekleşme sırasına göre dizilirse hangisi elde edilir?**",
@@ -287,16 +292,25 @@ t(tip="gözlem yorumlama",kalip="görselli",z="kolay",g="P08",
        "Kare, küçük bir boya parçasını gösterir; boyutu küçük olsa da insan yapımı ve işlevsiz olduğu için uzay çöpüdür."],
   coz="Uzay çöpü, yörüngede kalan, işlevini yitirmiş insan yapımı cisimlerdir. Yıldızla gösterilen uydunun panelleri açıktır ve Dünya'ya sinyal göndermektedir; çalışan bir uydudur. Kare en güçlü çeldiricidir; boya parçası çok küçük olduğu için çöp sayılmayacağı düşünülebilir, ancak boyutu ne olursa olsun işlevsiz insan yapımı cisimdir.")
 
-t(tip="neden-sonuç",kalip="görselli",z="zor",g="P10",
-  k="Görevi biten bazı haberleşme uyduları, atmosfere indirilmek yerine çizimde M ile gösterilen \"mezarlık yörüngesi\"ne taşınır. Fen öğretmeni öğrencilerden bu uygulamanın nedenini açıklamalarını istedi.\n\n**Yörünge çizimine göre L'deki uyduların görev sonunda M'ye taşınmasının nedeni hangisidir?**",
-  s=["L'deki çalışan uyduların yolundan çekilmek ve L'den Dünya'ya inmenin gerektirdiği çok fazla yakıt yerine az yakıt harcamak",
-     "M'deki uyduların birkaç ay içinde atmosfere girip yanması",
-     "M yörüngesinin K yörüngesinden Dünya'ya daha yakın olması",
-     "Uyduların M'de yeniden çalışmaya başlaması"],
-  cel=[None,"M yaklaşık 36 000 km'nin üstündedir; bu yükseklikte araçlar atmosfere kendiliğinden girmez.",
-       "Çizimde M, K'den çok daha uzaktadır.",
-       "Mezarlık yörüngesine taşınan uydular görevini tamamlamıştır; orada çalışmazlar."],
-  coz="Çizimde L, çalışan haberleşme uydularının bulunduğu yaklaşık 36 000 km'lik yörüngedir; M ise bunun yaklaşık 300 km üstündedir. Bu kadar yüksekteki bir uyduyu Dünya'ya indirmek çok fazla yakıt gerektirir; biraz yükseltmek ise az yakıtla yapılır ve L'deki çalışan uydulara çarpma riskini ortadan kaldırır. 'M'deki uydular birkaç ayda yanar' çeldiricisi, yüksek yörüngelerin de alçak yörüngeler gibi kendiliğinden temizlendiğini sanan öğrenciyi yakalar.")
+T.append({'tip': 'neden-sonuç',
+ 'kalip': 'görselli',
+ 'z': 'zor',
+ 'g': 'P10',
+ 'k': 'Görevi biten bazı haberleşme uyduları, atmosfere indirilmek yerine çizimde M ile gösterilen "mezarlık yörüngesi"ne taşınır. Fen öğretmeni öğrencilerden bu '
+      'uygulamanın nedenini açıklamalarını istedi.\n'
+      '\n'
+      "**Yörünge çizimine göre L'deki uyduların görev sonunda M'ye taşınmasının nedeni hangisidir?**",
+ 's': ["Az yakıtla L'deki çalışan uyduların yolundan çekilmek",
+       "M'de birkaç ay içinde atmosfere girip yanmak",
+       "K'ye göre Dünya'ya daha yakın bir yörüngeye inmek",
+       "M'de Güneş'ten daha çok enerji alıp yeniden çalışmak"],
+ 'cel': [None,
+         "M yaklaşık 36 000 km'nin üstündedir; bu yükseklikte araçlar atmosfere kendiliğinden girmez.",
+         "Çizimde M, K'den çok daha uzaktadır.",
+         'Taşımayı uyduyu yenileme sanır; mezarlık yörüngesine gönderilen uydular görevini tamamlamıştır, orada çalışmazlar.'],
+ 'coz': "Çizimde L, çalışan haberleşme uydularının bulunduğu yaklaşık 36 000 km'lik yörüngedir; M ise bunun yaklaşık 300 km üstündedir. Bu kadar yüksekteki bir uyduyu "
+        "Dünya'ya indirmek çok fazla yakıt gerektirir; biraz yükseltmek ise az yakıtla yapılır ve L'deki çalışan uydulara çarpma riskini ortadan kaldırır. 'M'deki "
+        "uydular birkaç ayda yanar' çeldiricisi, yüksek yörüngelerin de alçak yörüngeler gibi kendiliğinden temizlendiğini sanan öğrenciyi yakalar."})
 
 t(tip="olumsuz kök",kalip="görselli",z="kolay",g="P11",
   k="Bir yapılandırılmış grid etkinliğinde öğrencilerden, uzay araştırmalarının yol açtığı problemleri belirlemeleri istendi.\n\n**Griddeki numaralardan hangileri uzay araştırmalarının yol açtığı bir problem <u>değildir</u>?**",
@@ -342,16 +356,24 @@ t(tip="model-benzetme",kalip="görselli",z="kolay",g="P15",
        "Uydu izleri bir gözlem sorunudur; dominoların birbirini devirmesiyle ilgisi yoktur."],
   coz="Modelde her domino iki dominoyu deviriyor; uzayda da bir çarpışmada oluşan parçalar başka cisimlere çarparak daha çok parça oluşturur. Böylece çarpışmalar zincirleme biçimde artar. 'Atmosfere girerek yanması' çeldiricisi, dominoların 'yere düşmesini' çöpün Dünya'ya düşmesiyle karıştıran öğrenciyi yakalar.")
 
-t(tip="deney yorumlama",kalip="görselli",z="orta",g="P16",
-  k="Uzay çöpü toplama yöntemlerini canlandıran Elif, masaya 40 metal ataş ve 22 plastik parça karıştırarak koydu. Her yöntemle bir dakika toplama yaptı ve sonuçları tabloya yazdı.\n\n**Elif'in tablosundaki sonuçlardan hangi yargıya ulaşılır?**",
-  s=["Mıknatıslı kol plastik parçaları toplayamaz; ağ hem metal hem plastik parça toplayabilir.",
-     "Mıknatıslı kol, her tür parçayı en iyi toplayan yöntemdir.",
-     "Yapışkan bant, masada en az parça bırakan yöntemdir.",
-     "Üç yöntem de plastik parçaları metal parçalardan daha fazla toplamıştır."],
-  cel=[None,"Mıknatıslı kol 18 metal ataş toplamış, ancak hiç plastik parça toplayamamıştır.",
-       "Masada en az parça ağdan sonra kalmıştır (33); yapışkan banttan sonra 45 parça kalmıştır.",
-       "Tabloda her yöntem metal ataşları plastik parçalardan daha fazla ya da eşite yakın toplamıştır; mıknatıs hiç plastik toplamamıştır."],
-  coz="Tabloda mıknatıslı kol 18 metal ataş ama 0 plastik parça toplamıştır; mıknatıs yalnız çektiği metalleri tutabilir. Ağ 15 metal ve 14 plastik parça toplayarak masada en az parçayı (33) bırakmıştır. 'Mıknatıslı kol her tür parçayı en iyi toplar' çeldiricisi, yalnız metal sütununa bakan öğrenciyi yakalar.")
+T.append({'tip': 'deney yorumlama',
+ 'kalip': 'görselli',
+ 'z': 'orta',
+ 'g': 'P16',
+ 'k': 'Uzay çöpü toplama yöntemlerini canlandıran Elif, masaya 40 metal ataş ve 22 plastik parça karıştırarak koydu. Her yöntemle bir dakika toplama yaptı ve sonuçları '
+      'tabloya yazdı.\n'
+      '\n'
+      "**Elif'in tablosundaki sonuçlardan hangi yargıya ulaşılır?**",
+ 's': ['Mıknatıslı kol plastik parçaları toplayamaz; ağ hem metal hem plastik parça toplayabilir.',
+       'Mıknatıslı kol, her tür parçayı en iyi toplayan yöntemdir.',
+       'Yapışkan bant, masada en az parça bırakan yöntemdir.',
+       'Üç yöntem de plastik parçaları metal parçalardan daha fazla toplamıştır.'],
+ 'cel': [None,
+         'Mıknatıslı kol 18 metal ataş toplamış, ancak hiç plastik parça toplayamamıştır.',
+         'Masada en az parça ağdan sonra kalmıştır (33); yapışkan banttan sonra 45 parça kalmıştır.',
+         'Metal ve plastik sütunlarını ters okur; ağ 15 metale karşı 14, bant 9 metale karşı 8, mıknatıs ise 0 plastik toplamıştır.'],
+ 'coz': 'Tabloda mıknatıslı kol 18 metal ataş ama 0 plastik parça toplamıştır; mıknatıs yalnız çektiği metalleri tutabilir. Ağ 15 metal ve 14 plastik parça toplayarak '
+        "masada en az parçayı (33) bırakmıştır. 'Mıknatıslı kol her tür parçayı en iyi toplar' çeldiricisi, yalnız metal sütununa bakan öğrenciyi yakalar."})
 
 t(tip="veriye dayalı tahmin",kalip="grafikli",z="zor",g="P17",
   k="Uzay çöpü üzerine çalışan bilim insanları, iki farklı durum için yörüngedeki cisim sayısının 2075'e kadar nasıl değişebileceğini hesapladı ve sonuçları çizgi grafiğinde gösterdi.\n\n**Grafiğe dayanarak yapılabilecek en uygun yorum hangisidir?**",
@@ -383,13 +405,22 @@ t(tip="gözlem yorumlama",kalip="görselli",z="orta",g="P20",
        "Gezegenlerin yörüngeleri görünmez çizgilerdir; fotoğrafta iz bırakmaz."],
   coz="Objektif iki dakika açık kalırken yörüngede hızla ilerleyen uydular, Güneş ışığını yansıttıkları için fotoğrafta düz ve parlak birer çizgi bırakır. Bu çizgiler yıldızların ve gök cisimlerinin ölçümünü bozar; uydu sayısı arttıkça sorun büyür. 'Aynadaki çizikler' çeldiricisi, çizgilerin gökyüzündeki hareketli cisimlerden kaynaklandığını fark etmeyen öğrenciyi yakalar.")
 
-t(tip="veriye dayalı tahmin",kalip="görselli",z="zor",g="P21",
-  k="Bir gözlemevi, yörüngedeki uydu sayısı ile uydu izi bulunan fotoğrafların oranını yıllara göre kaydetti.\n\n**Gözlemevinin tablosundaki eğilim sürerse, yörüngedeki uydu sayısı yaklaşık 13 000'e ulaştığında uydu izi bulunan fotoğrafların oranı için en uygun tahmin hangisidir?**",
-  s=["%27'den daha yüksek olur.","%27'de sabit kalır.","%18'e geriler.","%3'e düşer."],
-  cel=[None,"Tabloda uydu sayısı her arttığında oran da artmıştır; sabit kalması için bir gerekçe yoktur.",
-       "Uydu sayısı arttıkça oran düşmemiş, yükselmiştir.",
-       "%3, uydu sayısının 2000 olduğu yıla aittir; sayı arttıkça oran yükselmektedir."],
-  coz="Tabloda uydu sayısı 2000'den 10 000'e çıkarken uydu izi bulunan fotoğrafların oranı %3'ten %27'ye yükselmiştir; iki değişken birlikte artmaktadır. Uydu sayısı 13 000'e ulaşırsa oranın %27'nin üstüne çıkması beklenir. 'Sabit kalır' çeldiricisi, son değeri bir üst sınır sanan öğrenciyi yakalar.")
+T.append({'tip': 'veriye dayalı tahmin',
+ 'kalip': 'görselli',
+ 'z': 'zor',
+ 'g': 'P21',
+ 'k': 'Bir gözlemevi, yörüngedeki uydu sayısı ile uydu izi bulunan fotoğrafların oranını yıllara göre kaydetti.\n'
+      '\n'
+      "**Gözlemevinin tablosundaki eğilim sürerse, yörüngedeki uydu sayısı yaklaşık 13 000'e ulaştığında uydu izi bulunan fotoğrafların oranı için en uygun tahmin "
+      'hangisidir?**',
+ 's': ['Yaklaşık %35', 'Yaklaşık %27', 'Yaklaşık %54', 'Yaklaşık %18'],
+ 'cel': [None,
+         'Son ölçülen oranı üst sınır sanır; uydu sayısı arttıkça oran her ölçümde yükselmiştir.',
+         "3400'den 6800'e geçerken oranın iki katına çıkmasına bakıp yine iki katını alır; oysa sayı bu kez iki katına değil 10 000'den 13 000'e çıkmaktadır.",
+         'Oranın en yüksek değerden sonra eskiye döneceğini düşünür; uydu sayısı azalmadığı için bunu gösteren bir veri yoktur.'],
+ 'coz': "2020'den 2024'e uydu sayısı 3400'den 10 000'e çıkarken oran %9'dan %27'ye çıkmıştır; her 3200-3400 uydu için oran yaklaşık 9 puan artmaktadır. 10 000'den 13 "
+        "000'e çıkışta 3000 uydu eklenir, bu da yaklaşık 8 puanlık artış demektir: 27 + 8 = 35.",
+ 'kurgu': 'KG3'})
 
 t(tip="karar",kalip="görselli",z="kolay",g="P22",
   k="Görevini bitiren bir uzay aracı, kontrollü biçimde Dünya'ya düşürülecek. Uzay ajansı, haritada işaretlenen dört bölgeden birini seçecek.\n\n**Haritaya göre uzay aracının düşürülmesi için en uygun bölge hangisidir?**",
@@ -418,7 +449,7 @@ t(tip="önermeli akıl yürütme",kalip="görselli",z="zor",g="P24",
   cel=[None,"Çarpışma olasılığı başka nedenlerle (ör. yeni fırlatmalar, parçalanmalar) de artabilir; önermeler bu ters yönlü sonucu vermez.",
        "Önermeler 'çarpışma olursa yeni parça oluşur' der; parça oluşmaması çöp olmadığını göstermez.",
        "Önermeler yörüngeden çıkarma durumunda ne olacağını söylemez; ayrıca başka çöpler de vardır."],
-  coz="İlk önermeye göre çıkarılmayan uydu çöpe dönüşür, ikinci önermeye göre çöp artınca çarpışma olasılığı artar; ikisi birleştirilince 'çıkarılmazsa çarpışma olasılığı artar' sonucu kesin olarak çıkar. Önermeleri ters çevirmek geçerli değildir. İkinci seçenek en güçlü çeldiricidir; 'A ise B' önermesinden 'B ise A' sonucunu çıkaran öğrenciyi yakalar.")
+  coz="İlk önermeye göre çıkarılmayan uydu çöpe dönüşür, ikinci önermeye göre çöp artınca çarpışma olasılığı artar; ikisi birleştirilince 'çıkarılmazsa çarpışma olasılığı artar' sonucu kesin olarak çıkar. Önermeleri ters çevirmek geçerli değildir. B seçeneği en güçlü çeldiricidir; 'A ise B' önermesinden 'B ise A' sonucunu çıkaran öğrenciyi yakalar.")
 
 t(tip="sıralama-süreç",kalip="görselli",z="orta",g="P25",
   k="Altıncı ve yedinci sınıf öğrencileri, uzay çöpü problemine yönelik rapor hazırlarken izleyecekleri adımları kartlara yazdılar.\n\n**Problem çözme sürecine göre kartlar hangi sırayla izlenmelidir?**",
@@ -428,16 +459,24 @@ t(tip="sıralama-süreç",kalip="görselli",z="orta",g="P25",
        "Değerlendirme (K) yapılabilmesi için önce çözüm önerileri (N) geliştirilmiş olmalıdır."],
   coz="Önce problem tanımlanıp nedenleri ve sonuçlarıyla yapılandırılır (L). Ardından kaynaklardan veri toplanıp tahmin yapılır (M), bu verilere dayanarak çözüm önerileri geliştirilir (N) ve son olarak öneriler değerlendirilir (K). 'L - N - M - K' en güçlü çeldiricidir; veri toplamadan çözüm önermek, önerinin dayanaksız kalmasına yol açar.")
 
-t(tip="karşılaştırma",kalip="görselli",z="kolay",g="P26",
-  k="Ayşe, iki farklı roketin fırlatıldıktan sonra birinci kademesine ne olduğunu gösteren çizimleri karşılaştırıyor.\n\n**İki roket karşılaştırıldığında 2. roketin tasarımı hangi problemi azaltır?**",
-  s=["Denize düşen roket parçalarının oluşturduğu atık ve her fırlatmada yeni roket yapma maliyeti",
-     "Yörüngedeki çalışan uyduların sayısının artması",
-     "Gözlem fotoğraflarında uydu izlerinin oluşması",
-     "Ay yüzeyindeki toz katmanının artması"],
-  cel=[None,"Roketin geri dönmesi yörüngedeki uydu sayısını etkilemez; bu sayı fırlatılan uydulara bağlıdır.",
-       "Uydu izleri yörüngedeki uydulardan yansıyan ışıktan oluşur; roket kademesinin geri dönmesiyle ilgisi yoktur.",
-       "Çizimlerdeki roketler Dünya'dan fırlatılmaktadır; Ay yüzeyiyle ilgili değildir."],
-  coz="1. roketin birinci kademesi denize düşüp parçalanarak atık oluşturur ve bir daha kullanılamaz. 2. roketin kademesi ise platforma dikey iniş yapar; yeniden kullanılabildiği için hem denize düşen atık hem de her fırlatmada yeni kademe üretme maliyeti azalır. 'Çalışan uyduların sayısı' çeldiricisi, roket ile uydu sorunlarını karıştıran öğrenciyi yakalar.")
+T.append({'tip': 'karşılaştırma',
+ 'kalip': 'görselli',
+ 'z': 'kolay',
+ 'g': 'P26',
+ 'k': 'Ayşe, iki farklı roketin fırlatıldıktan sonra birinci kademesine ne olduğunu gösteren çizimleri karşılaştırıyor.\n'
+      '\n'
+      '**İki roket karşılaştırıldığında 2. roketin tasarımı hangi problemi azaltır?**',
+ 's': ['Kullanılmış roket kademesinin denizde atık olması',
+       'Yörüngedeki çalışan uydu sayısının hızla artması',
+       'Gözlem fotoğraflarında uydu izlerinin oluşması',
+       'Yörüngedeki ölü uyduların birbirine çarpması'],
+ 'cel': [None,
+         'Roketin geri dönmesi yörüngedeki uydu sayısını etkilemez; bu sayı fırlatılan uydulara bağlıdır.',
+         'Uydu izleri yörüngedeki uydulardan yansıyan ışıktan oluşur; roket kademesinin geri dönmesiyle ilgisi yoktur.',
+         'Roket kademesini ölü uyduyla karıştırır; çizimlerdeki kademe yörüngeye ulaşmadan ayrılıp aşağı dönmektedir.'],
+ 'coz': '1. roketin birinci kademesi denize düşüp parçalanarak atık oluşturur ve bir daha kullanılamaz. 2. roketin kademesi ise platforma dikey iniş yapar; yeniden '
+        "kullanılabildiği için hem denize düşen atık hem de her fırlatmada yeni kademe üretme maliyeti azalır. 'Çalışan uyduların sayısı' çeldiricisi, roket ile uydu "
+        'sorunlarını karıştıran öğrenciyi yakalar.'})
 
 t(tip="neden-sonuç",kalip="görselli",z="zor",g="P27",
   k="Mühendisler, alçak yörüngedeki bazı uydulara görev sonunda açılan büyük ve çok ince bir yelken ekliyor. Bu yükseklikte çok seyrek de olsa hava bulunuyor.\n\n**Uydunun görev sonunda bu yelkeni açmasının amacı hangisidir?**",
@@ -450,16 +489,20 @@ t(tip="neden-sonuç",kalip="görselli",z="zor",g="P27",
        "Yelken çöp toplamak için değil, uydunun kendisini yavaşlatmak için tasarlanmıştır."],
   coz="Alçak yörüngede çok seyrek de olsa hava vardır. Büyük yüzeyli yelken bu havayla sürtünmeyi artırarak uyduyu yavaşlatır; yavaşlayan uydu alçalır, atmosfere girip yanar. Böylece uydunun yıllarca çöp olarak kalması önlenir. 'Daha çok enerji üretir' çeldiricisi, yelkeni Güneş paneliyle karıştıran öğrenciyi yakalar.")
 
-t(tip="veri yorumlama",kalip="grafikli",z="orta",g="P28",
-  k="Bir uzay kurumunun raporunda, yörüngedeki izlenen cisimlerin türlerine göre yaklaşık payları sütun grafiğiyle verilmiştir.\n\n**Grafiğe göre yörüngedeki cisim sayısını en çok azaltacak önlem hangi gruba yöneliktir?**",
-  s=["Çarpışma ve patlamaları önleyerek parçalanma parçalarının oluşmasını engellemek",
-     "Çalışan uyduların sayısını azaltmak",
-     "Roket gövdelerini görev sonunda toplamak",
-     "Görevden kalan küçük parçaları tek tek toplamak"],
-  cel=[None,"Çalışan uydular yalnız %8'lik paya sahiptir ve uzay araştırmaları için gereklidir.",
-       "Roket gövdeleri %9'luk paya sahiptir; önemli bir önlemdir ama en büyük grup değildir.",
-       "Görevden kalan parçalar %10'luk paya sahiptir."],
-  coz="Grafikte parçalanma parçaları %56 ile açık ara en büyük gruptur; bu parçalar çarpışma ve patlamalar sonucunda oluşur. Çarpışma ve patlamaları önlemek, en büyük grubun büyümesini durdurur. Ancak toplama yerine önleme vurgulanır, çünkü milyonlarca küçük parçayı toplamak mümkün değildir. 'Roket gövdelerini toplamak' çeldiricisi, tek tek büyük cisimleri hedeflemeyi her zaman en etkili yol sanan öğrenciyi yakalar.")
+T.append({'tip': 'veri yorumlama',
+ 'kalip': 'grafikli',
+ 'z': 'orta',
+ 'g': 'P28',
+ 'k': 'Bir uzay kurumunun raporunda, yörüngedeki izlenen cisimlerin türlerine göre yaklaşık payları sütun grafiğiyle verilmiştir.\n'
+      '\n'
+      '**Grafiğe göre yörüngedeki en büyük grubun büyümesini hangi önlem durdurur?**',
+ 's': ['Çarpışma ve patlamaların önlenmesi', 'Çalışan uydu sayısının azaltılması', 'Roket gövdelerinin toplanması', 'Ölü uyduların toplanması'],
+ 'cel': [None,
+         "Yörüngede en çok çalışan uydu bulunduğunu sanır; çalışan uyduların payı yalnız %8'dir.",
+         "Roket gövdelerini büyük oldukları için en kalabalık grup sanır; bu grubun payı %9'dur.",
+         "Çöpü yalnız ölü uydulardan oluşuyor sayar; ölü uyduların payı %17'dir, parçalanma parçalarınınki ise %56'dır."],
+ 'coz': 'Grafikte parçalanma parçaları %56 ile en büyük gruptur. Bu parçalar uyduların çarpışması ve patlaması sonucunda oluşur; öyleyse bu grubun büyümesini durduracak '
+        "önlem çarpışma ve patlamaların önlenmesidir. Ölü uyduları toplamak da yararlıdır ama doğrudan %17'lik grubu azaltır."})
 
 t(tip="hipotez sınama",kalip="görselli",z="zor",g="P29",
   k="Can, \"Görevi biten uydunun yüksekliği azaldıkça yörüngede kalma süresi kısalır.\" hipotezini sınamak için dört uydunun verilerini tabloya aldı.\n\n**Tablodaki uydulardan hangisinin verisi bu hipotezi sınamak için kullanılmamalıdır?**",
@@ -506,14 +549,24 @@ t(tip="görüş değerlendirme",kalip="bağlam",z="orta",
        "Umut'un görüşü yanlıştır; birkaç milimetrelik parçalar bile pencerelerde çukur açabilir."],
   coz="Telefon, internet, konum bulma ve hava tahmini gibi hizmetler uydulara dayanır; çöplerin bu uydulara zarar vermesi yeryüzündeki yaşamı doğrudan etkiler. Nisa'nın görüşü bu nedenle doğrudur. Umut'un görüşü en güçlü çeldiricidir; parçalar küçük olsa da çok yüksek hızla hareket ettikleri için araçlara zarar verebilir.")
 
-t(tip="görüş değerlendirme",kalip="bağlam",z="zor",
-  k="Bir ülke, kontrolünü kaybettiği eski uydusunu yerden fırlatacağı bir füzeyle vurup parçalayarak \"uzay çöpü sorununu çözmeyi\" planlıyor. Bu plana iki öğrenci şöyle yorum yaptı:\nIşıl: Bu plan büyük bir çöpü yok ettiği için yörüngeyi temizler.\nKuzey: Bu plan tek bir büyük çöpü binlerce küçük parçaya böler; parçalar izlenemeyeceği için tehlike artar.\n\n**Öğrencilerin yorumlarıyla ilgili hangisi doğrudur?**",
-  s=["Kuzey'in yorumu doğrudur; plan sorunu büyütür.","Işıl'ın yorumu doğrudur; büyük çöp yok olur.",
-     "İki yorum da doğrudur; plan hem temizler hem tehlike yaratır.","İki yorum da yanlıştır; parçalar hemen atmosfere girer."],
-  cel=[None,"Uydu yok olmaz, parçalara bölünür; parçalar yörüngede kalmayı sürdürür.",
-       "Plan yörüngeyi temizlemez; çöp miktarı aynı kalırken parça sayısı artar.",
-       "Parçaların çoğu uydunun yörüngesine yakın yüksekliklerde kalır; özellikle yüksek yörüngelerde yıllarca dolanır."],
-  coz="Füzeyle vurulan uydu yok olmaz, binlerce küçük parçaya bölünür. Bu parçaların çoğu izlenemeyecek kadar küçüktür ve yüksek hızla dolanarak diğer uydular için tehlike oluşturur. Bu nedenle Kuzey'in yorumu doğrudur. 'İki yorum da doğrudur' çeldiricisi, büyük çöpün görünmez hâle gelmesini temizlik sanan öğrenciyi yakalar.")
+T.append({'tip': 'görüş değerlendirme',
+ 'kalip': 'bağlam',
+ 'z': 'zor',
+ 'kurgu': 'KG18',
+ 'k': 'Uzay kurumları, "Görevi biten uydu en geç beş yıl içinde yörüngeden çıkarılacak." kuralını getirdi. Üç yıl sonra Işıl, "Bu kural amacına ulaşıyor; şirketler '
+      'kurala uyuyor." iddiasında bulundu.\n'
+      '\n'
+      "**Işıl'ın iddiasını hangi veri en iyi destekler?**",
+ 's': ["Süresinde yörüngeden çıkarılan uyduların oranı %30'dan %85'e yükselmiştir.",
+       'Kuraldan sonra yörüngeye gönderilen uydu sayısı iki katına çıkmıştır.',
+       "Kuralı yararlı bulduğunu söyleyen şirketlerin oranı %90'a yükselmiştir.",
+       'Yörüngede izlenen cisimlerin toplam sayısı üç yılda 4000 artmıştır.'],
+ 'cel': [None,
+         'Uydu sayısının artmasını kuralın başarısı sanır; bu veri görevi biten uyduların çıkarılıp çıkarılmadığını söylemez.',
+         'Görüşü davranışın yerine koyar; kuralı beğenmek, uydunun gerçekten yörüngeden çıkarıldığını göstermez.',
+         'Cisim sayısındaki değişimi kuralın sonucu sayar; bu artış kurala uyulduğunu desteklemez, çarpışma ve yeni fırlatmalardan da doğabilir.'],
+ 'coz': "İddia, şirketlerin görevi biten uyduları süresinde yörüngeden çıkardığıdır. Bunu ancak çıkarılan uyduların oranı doğrudan ölçer: oran %30'dan %85'e çıkmışsa "
+        'kurala uyma artmıştır. Fırlatma sayısı, şirketlerin görüşü ve toplam cisim sayısı iddiadaki davranışı ölçmez.'})
 
 t(tip="öncüllü çıkarım",kalip="öncüllü",z="kolay",sira=True,dogru="I ve III",
   k="Uzay çöplerinin oluşumuyla ilgili bir ödev hazırlayan Ece, defterine şu bilgileri yazdı:\nI. Görevini tamamlayıp yörüngede bırakılan uydular uzay çöpüne dönüşür.\nII. Uzay çöpleri yalnız 10 cm'den büyük cisimlerden oluşur.\nIII. Astronotların uzay yürüyüşünde düşürdüğü eşyalar uzay çöpü olabilir.\n\n**Ece'nin yazdığı bilgilerden hangileri doğrudur?**",
@@ -537,27 +590,40 @@ t(tip="öncüllü çıkarım",kalip="öncüllü",z="zor",sira=True,dogru="Yalnı
        "II ve III geçersizdir; ayrıca I geçerli olduğu hâlde bu seçenekte yer almaz."],
   coz="Uydu sayısı arttıkça ve görev sonunda uydular yörüngeden çıkarılmadıkça yörüngedeki cisim sayısı ve çarpışma riski artar (I geçerli). Alçak yörüngedeki seyrek hava çöpleri yavaşlatır, ancak yüksek yörüngelerde bu etki yok denecek kadar azdır (II geçersiz). Uydu hizmetleri ve düşen parçalar bütün dünyayı etkiler (III geçersiz). 'I ve II' çeldiricisi, alçak yörünge bilgisini bütün yörüngelere genelleyen öğrenciyi yakalar.")
 
-t(tip="varsayım",kalip="bağlam",z="kolay",
-  k="Bir haberleşme uydusunun görev süresi doldu; ancak uydunun yakıtı tamamen bitmiş ve kontrol edilemiyor. Uydu yaklaşık 36 000 km yükseklikte dolanıyor.\n\n**Bu uyduya hiçbir şey yapılmazsa ne olması beklenir?**",
-  s=["Yörüngede çok uzun süre kalarak çevresindeki uydular için çarpışma tehlikesi oluşturur.",
-     "Birkaç gün içinde atmosfere girip tamamen yanar.",
-     "Kendi kendine mezarlık yörüngesine geçer.",
-     "Görevini kaldığı yerden sürdürmeye başlar."],
-  cel=[None,"Bu yükseklikte atmosfer yok denecek kadar seyrektir; uydu kendiliğinden düşmez.",
-       "Mezarlık yörüngesine geçiş, yakıtla yapılan kontrollü bir manevradır; yakıtı biten uydu bunu yapamaz.",
-       "Görev süresi dolmuş ve kontrolü kaybedilmiş uydu yeniden çalışmaz."],
-  coz="36 000 km yükseklikte araçları yavaşlatacak hava neredeyse yoktur; yakıtı biten uydu yörüngede yüzyıllarca kalır. Kontrol edilemediği için çalışan uydulardan uzaklaştırılamaz ve onlar için çarpışma tehlikesi oluşturur. 'Kendi kendine mezarlık yörüngesine geçer' çeldiricisi, bu geçişin yakıt gerektirdiğini unutan öğrenciyi yakalar.")
+T.append({'tip': 'varsayım',
+ 'kalip': 'bağlam',
+ 'z': 'kolay',
+ 'k': 'Bir haberleşme uydusunun görev süresi doldu; ancak uydunun yakıtı tamamen bitmiş ve kontrol edilemiyor. Uydu yaklaşık 36 000 km yükseklikte dolanıyor.\n'
+      '\n'
+      '**Bu uyduya hiçbir şey yapılmazsa ne olması beklenir?**',
+ 's': ['Yörüngede çok uzun süre kalıp çarpışma tehlikesi oluşturur.',
+       'Birkaç gün içinde atmosfere girip tamamen yanar.',
+       'Kendi kendine mezarlık yörüngesine geçer.',
+       'Görevini kaldığı yerden sürdürmeye başlar.'],
+ 'cel': [None,
+         'Bu yükseklikte atmosfer yok denecek kadar seyrektir; uydu kendiliğinden düşmez.',
+         'Mezarlık yörüngesine geçiş, yakıtla yapılan kontrollü bir manevradır; yakıtı biten uydu bunu yapamaz.',
+         'Görev süresi dolmuş ve kontrolü kaybedilmiş uydu yeniden çalışmaz.'],
+ 'coz': '36 000 km yükseklikte araçları yavaşlatacak hava neredeyse yoktur; yakıtı biten uydu yörüngede yüzyıllarca kalır. Kontrol edilemediği için çalışan uydulardan '
+        "uzaklaştırılamaz ve onlar için çarpışma tehlikesi oluşturur. 'Kendi kendine mezarlık yörüngesine geçer' çeldiricisi, bu geçişin yakıt gerektirdiğini unutan "
+        'öğrenciyi yakalar.'})
 
-t(tip="varsayım",kalip="uzun şıklı",z="zor",
-  k="Bir araştırmacı, \"Bütün ülkeler bugünden itibaren hiç yeni uydu fırlatmasa bile yörüngedeki parça sayısı bazı yüksekliklerde artmaya devam edebilir.\" diyor.\n\n**Araştırmacının bu öngörüsünün en uygun açıklaması hangisidir?**",
-  s=["Yörüngede zaten bulunan cisimler birbirine çarpıp yeni parçalar oluşturmaya devam edebilir.",
-     "Uzayda kendiliğinden yeni metal parçalar oluşur.",
-     "Atmosfere giren parçalar yeniden yörüngeye geri döner.",
-     "Eski uydular kendi kendilerini onararak yeniden çalışmaya başlar."],
-  cel=[None,"Uzay çöpü insan yapımı cisimlerden oluşur; uzayda kendiliğinden metal parça oluşmaz.",
-       "Atmosfere giren parçalar yanar ya da Dünya'ya düşer; yörüngeye geri dönmez.",
-       "Eski uydular kendiliğinden onarılmaz; ayrıca çalışan uydu sayısının artması çöp sayısını açıklamaz."],
-  coz="Yörüngede zaten çok sayıda ölü uydu, roket gövdesi ve parça bulunmaktadır. Bu cisimlerin birbirine çarpması yeni parçalar oluşturur ve her çarpışma yeni çarpışmalara zemin hazırlar; bu nedenle yeni fırlatma olmasa da parça sayısı artabilir. 'Atmosfere giren parçalar geri döner' çeldiricisi, atmosfere girişin tek yönlü olduğunu bilmeyen öğrenciyi yakalar.")
+T.append({'tip': 'varsayım',
+ 'kalip': 'uzun şıklı',
+ 'z': 'zor',
+ 'k': 'Bir araştırmacı, "Bütün ülkeler bugünden itibaren hiç yeni uydu fırlatmasa bile yörüngedeki parça sayısı bazı yüksekliklerde artmaya devam edebilir." diyor.\n'
+      '\n'
+      '**Araştırmacının bu öngörüsünün en uygun açıklaması hangisidir?**',
+ 's': ['Yörüngedeki cisimler birbirine çarpıp yeni parçalar oluşturabilir.',
+       'Atmosfere giren parçalar soğuyup yeniden yörüngeye çıkabilir.',
+       'Yeryüzünden savrulan uçak parçaları yörüngeye ulaşabilir.',
+       'Yeni uydu olmayınca eski uydular daha hızlı dolanıp çoğalabilir.'],
+ 'cel': [None,
+         'Atmosfere girişi geri dönüşlü sanır; giren parçalar yanar ya da yere düşer, yörüngeye çıkamaz.',
+         'Yörüngeye ulaşmanın kolay olduğunu düşünür; yörüngeye çıkmak için bir roketin kazandırdığı çok yüksek hız gerekir.',
+         'Uyduların hızının yeni fırlatmalara bağlı olduğunu sanır; fırlatma yapılmaması yörüngedeki uyduların hareketini değiştirmez.'],
+ 'coz': 'Yörüngede zaten çok sayıda ölü uydu, roket gövdesi ve parça bulunmaktadır. Bu cisimlerin birbirine çarpması yeni parçalar oluşturur ve her çarpışma yeni '
+        'çarpışmalara zemin hazırlar; bu nedenle yeni fırlatma olmasa da parça sayısı artabilir.'})
 
 t(tip="karar",kalip="uzun şıklı",z="kolay",
   k="Yeni bir gözlem uydusu tasarlayan mühendislik ekibi, uydunun görevi bittiğinde uzay çöpüne dönüşmemesi için bir önlem seçecek.\n\n**Ekibin seçeceği en uygun önlem hangisidir?**",
@@ -581,67 +647,118 @@ t(tip="olumsuz kök",kalip="bağlam",z="orta",
        "Gözlemevleri yeryüzündedir; uydu izleri buradaki gözlemleri etkiler."],
   coz="Panonun konusu, problemin yeryüzünde ortaya çıkmasıdır. İki uydunun çarpışması uzayda, yörüngede gerçekleşir; bu nedenle bu panoya uygun değildir. Uydu izleri seçeneği en güçlü çeldiricidir; izlere uzaydaki uydular yol açar, ancak sorunu yaşayan yerdeki gözlemevleridir.")
 
-t(tip="neden-sonuç",kalip="bağlam",z="orta",
-  k="Uzay yürüyüşü yapan bir astronot, aletlerini taşıdığı çantayı elinden kaçırdı. Çanta yavaşça uzaklaştı ve bir süre istasyonun yakınında, Dünya'nın çevresinde dolanmaya başladı.\n\n**Çantanın aşağı düşmeyip Dünya'nın çevresinde dolanmasının nedeni hangisidir?**",
-  s=["Çantanın, istasyonla birlikte yörünge hızına sahip olması","Uzayda Dünya'nın çekim kuvvetinin hiç olmaması",
-     "Çantanın havadan hafif olması","Astronotun çantayı yukarı doğru fırlatmış olması"],
-  cel=[None,"Yörüngede Dünya'nın çekim kuvveti vardır; çanta bu kuvvet sayesinde Dünya'nın çevresinde dolanır.",
-       "Yörüngede hava neredeyse yoktur; çanta havadan hafif olduğu için yükselmez.",
-       "Çanta yavaşça uzaklaşmıştır; dolanmasının nedeni fırlatılması değil, zaten sahip olduğu yörünge hızıdır."],
-  coz="Astronot, istasyon ve çanta Dünya'nın çevresinde aynı yüksek hızla dolanmaktadır. Çanta elden kaçınca bu hızı korur ve Dünya'nın çekimiyle istasyon gibi yörüngede dolanmayı sürdürür; böylece bir uzay çöpüne dönüşür. 'Uzayda çekim kuvveti yoktur' çeldiricisi, yaygın bir kavram yanılgısını yoklamaktadır.")
+T.append({'tip': 'neden-sonuç',
+ 'kalip': 'bağlam',
+ 'z': 'orta',
+ 'kurgu': 'KG17',
+ 'k': 'Bir gazeteci, uzay çöpünün günlük yaşama etkisini üç basamaklı bir olay zinciriyle anlatmak istiyor:\n'
+      '1. Bir çöp parçası, hava gözlem uydusunun kamerasını bozdu.\n'
+      '2. ...\n'
+      '3. Denizdeki balıkçılar yaklaşan fırtınaya hazırlıksız yakalandı.\n'
+      '\n'
+      '**Zincirin ikinci basamağına hangi cümle yazılmalıdır?**',
+ 's': ['Bulut görüntüleri alınamadı ve fırtına uyarısı gecikti.',
+       'Uydunun parçaları bulutlara çarparak fırtınayı başlattı.',
+       'Uydudan enerji alamayan teknelerin motorları durdu.',
+       'Uydu yavaşlayınca dalgaların yönü birden değişti.'],
+ 'cel': [None,
+         'Uydunun havayı oluşturduğunu düşünür; uydu fırtınaya yol açmaz, yalnız bulutları gözler.',
+         'Uyduların araçlara enerji gönderdiğini sanır; tekneler motorlarında kendi yakıtlarını kullanır.',
+         'Dalgaları uydunun hareketine bağlar; dalgalar rüzgârla oluşur, uydu yalnız veri toplar.'],
+ 'coz': 'Hava gözlem uydusunun görevi bulutları görüntüleyip veri göndermektir. Kamera bozulunca görüntü gelmez, tahmin ve uyarı gecikir; uyarı almayan balıkçılar '
+        'hazırlıksız yakalanır. Aradaki halka, uydunun yaptığı işin aksamasıdır.'})
 
-t(tip="hata bulma",kalip="bağlam",z="kolay",
-  k="Proje raporunun özet bölümünü yazan Nisan, şu cümleyi kullandı: \"Uzay çöpleri yalnız gelecekte sorun olacaktır; bugün hiçbir uydu ya da istasyon çöplerden etkilenmemektedir.\"\n\n**Nisan'ın cümlesindeki hata hangisidir?**",
-  s=["Uzay çöpleri bugün de uydulara zarar vermekte ve istasyonların kaçınma manevrası yapmasına yol açmaktadır.",
-     "Uzay çöpleri hiçbir zaman sorun oluşturmayacaktır.",
-     "Uzay çöpleri yalnız Ay'ın çevresinde bulunur.",
-     "Uzay çöpleri yalnız yeryüzündeki fabrikalardan kaynaklanır."],
-  cel=[None,"Cümledeki hata çöpün sorun olduğunu söylemesi değil, sorunun bugün var olmadığını iddia etmesidir.",
-       "Uzay çöplerinin çoğu Dünya'nın çevresindeki yörüngelerdedir.",
-       "Uzay çöpleri yörüngedeki insan yapımı cisimlerdir; fabrikalardan kaynaklanmaz."],
-  coz="Uzay çöpleri bugün de sorundur: 2009'da çalışan bir uydu ile ölü bir uydu çarpışmış, uzay istasyonu çöplerden kaçınmak için her yıl manevra yapmaktadır. Nisan'ın cümlesi sorunun yalnız gelecekte olacağını söylediği için hatalıdır. 'Hiçbir zaman sorun olmayacaktır' çeldiricisi, hatanın yönünü ters anlayan öğrenciyi yakalar.")
+T.append({'tip': 'karar',
+ 'kalip': 'bağlam',
+ 'z': 'kolay',
+ 'kurgu': 'KG9',
+ 'k': 'Nisan, görevi biten bir uydunun kendiliğinden atmosfere girip girmeyeceğini ve bunun yaklaşık ne kadar süreceğini tahmin etmek istiyor. Uzay kurumuna yalnız bir '
+      'soru sorabilecektir.\n'
+      '\n'
+      '**Nisan hangi bilgiyi istemelidir?**',
+ 's': ['Uydunun yörüngesinin yüksekliği', 'Uydunun görevde kaldığı süre', 'Uydunun gönderdiği veri miktarı', 'Uydunun fırlatıldığı ülke'],
+ 'cel': [None,
+         'Eski uydunun daha çabuk düşeceğini sanır; süreyi uydunun yaşı değil, dolandığı yerdeki havanın yoğunluğu belirler.',
+         'Çok çalışan uydunun daha çabuk düşeceğini düşünür; veri göndermek uydunun yörüngesini alçaltmaz.',
+         'Fırlatma yerinin düşüş süresini etkilediğini sanır; yörüngeye yerleşen uydu için belirleyici olan yüksekliktir.'],
+ 'coz': 'Alçak yörüngelerde çok seyrek de olsa hava vardır; bu hava uyduyu yavaşlatır ve birkaç yılda atmosfere girmesine yol açar. Yükseldikçe hava daha da '
+        'seyrekleşir, uydu yüzlerce yıl yörüngede kalabilir. Bu nedenle tahmin için gereken bilgi yörüngenin yüksekliğidir.'})
 
-t(tip="karşılaştırma",kalip="uzun şıklı",z="zor",
-  k="İki çözüm önerisi tartışılıyor. 1. öneri: Yörüngedeki büyük ölü uyduları her yıl birkaç tane toplamak. 2. öneri: Bundan sonra fırlatılan bütün uydulara görev sonunda kendini yörüngeden çıkarma zorunluluğu getirmek.\n\n**İki öneri karşılaştırıldığında hangisi doğrudur?**",
-  s=["1. öneri var olan çöpü azaltır, 2. öneri gelecekte yeni çöp eklenmesini önler; ikisi birlikte uygulanırsa daha etkili olur.",
-     "1. öneri gelecekteki çöpü önler, 2. öneri var olan çöpü temizler.",
-     "İki öneri de yalnız var olan çöpü azaltır; gelecekte oluşacak çöpü etkilemez.",
-     "2. öneri uygulandığında yörüngedeki bütün çöpler hemen temizlenir."],
-  cel=[None,"Öneriler ters eşleştirilmiştir; toplama var olan çöpe, zorunluluk ise gelecekteki uydulara yöneliktir.",
-       "2. öneri, gelecekte fırlatılacak uyduların çöpe dönüşmesini engeller.",
-       "2. öneri yalnız yeni uyduları kapsar; yörüngede zaten bulunan çöplere etki etmez."],
-  coz="1. öneri yörüngede zaten bulunan büyük cisimleri toplayarak var olan çöpü azaltır; 2. öneri ise yeni uyduların görev sonunda yörüngeden çıkmasını zorunlu tutarak gelecekte çöp eklenmesini önler. İki öneri farklı yönlerden etki ettiği için birlikte daha etkilidir. 'Bütün çöpler hemen temizlenir' çeldiricisi, kuralın yalnız yeni uyduları kapsadığını gözden kaçıran öğrenciyi yakalar.")
+T.append({'tip': 'karşılaştırma',
+ 'kalip': 'uzun şıklı',
+ 'z': 'zor',
+ 'k': 'İki çözüm önerisi tartışılıyor. 1. öneri: Yörüngedeki büyük ölü uyduları her yıl birkaç tane toplamak. 2. öneri: Bundan sonra fırlatılan bütün uydulara görev '
+      'sonunda kendini yörüngeden çıkarma zorunluluğu getirmek.\n'
+      '\n'
+      '**İki öneri karşılaştırıldığında hangisi doğrudur?**',
+ 's': ['1. öneri var olan çöpü azaltır, 2. öneri gelecekte yeni çöp eklenmesini önler.',
+       '1. öneri gelecekteki çöpü önler, 2. öneri var olan çöpü temizler.',
+       'İki öneri de yalnız var olan çöpü azaltır; gelecekte oluşacak çöpü etkilemez.',
+       '2. öneri uygulandığında yörüngedeki bütün çöpler hemen temizlenir.'],
+ 'cel': [None,
+         'Öneriler ters eşleştirilmiştir; toplama var olan çöpe, zorunluluk ise gelecekteki uydulara yöneliktir.',
+         '2. öneri, gelecekte fırlatılacak uyduların çöpe dönüşmesini engeller.',
+         '2. öneri yalnız yeni uyduları kapsar; yörüngede zaten bulunan çöplere etki etmez.'],
+ 'coz': '1. öneri yörüngede zaten bulunan büyük cisimleri toplayarak var olan çöpü azaltır; 2. öneri ise yeni uyduların görev sonunda yörüngeden çıkmasını zorunlu '
+        "tutarak gelecekte çöp eklenmesini önler. İki öneri farklı yönlerden etki ettiği için birlikte daha etkilidir. 'Bütün çöpler hemen temizlenir' çeldiricisi, "
+        'kuralın yalnız yeni uyduları kapsadığını gözden kaçıran öğrenciyi yakalar.'})
 
-t(tip="hata bulma",kalip="uzun şıklı",z="zor",
-  k="Çağan, uzay çöpü sorununa yönelik raporunda şu akıl yürütmeyi yaptı: \"Uzay çöplerinin çoğu küçük parçalardır. Küçük parçalar teker teker toplanamaz. Bu nedenle uzay çöpü sorunu için hiçbir şey yapılamaz.\"\n\n**Çağan'ın akıl yürütmesindeki hata hangisidir?**",
-  s=["Küçük parçalar toplanamasa da büyük cisimleri toplamak ve yeni çöp oluşmasını önlemek gibi çözümleri göz ardı etmiştir.",
-     "Uzay çöplerinin çoğunun büyük parçalardan oluştuğunu bilmemektedir.",
-     "Küçük parçaların kolayca tek tek toplanabileceğini gözden kaçırmıştır.",
-     "Uzay çöplerinin yeryüzündeki fabrikalardan geldiğini unutmuştur."],
-  cel=[None,"Uzay çöplerinin çoğu gerçekten küçük parçalardır; Çağan'ın ilk önermesi doğrudur.",
-       "Milyonlarca küçük parçanın tek tek toplanması gerçekten mümkün değildir; Çağan'ın ikinci önermesi doğrudur.",
-       "Uzay çöpleri yörüngedeki insan yapımı cisimlerdir; fabrikalardan gelmez."],
-  coz="Çağan'ın ilk iki önermesi doğrudur, ancak sonucu bu önermelerden çıkmaz. Küçük parçalar toplanamasa da büyük ölü uydular toplanabilir, yeni uydulara görev sonu önlemleri getirilebilir ve kalkanlarla araçlar korunabilir. Bu nedenle 'hiçbir şey yapılamaz' sonucu hatalıdır. 'Küçük parçalar kolayca toplanabilir' çeldiricisi, hatayı doğru bir önermede arayan öğrenciyi yakalar.")
+T.append({'tip': 'hata bulma',
+ 'kalip': 'uzun şıklı',
+ 'z': 'zor',
+ 'k': 'Çağan, uzay çöpü sorununa yönelik raporunda şu akıl yürütmeyi yaptı: "Uzay çöplerinin çoğu küçük parçalardır. Küçük parçalar teker teker toplanamaz. Bu nedenle '
+      'uzay çöpü sorunu için hiçbir şey yapılamaz."\n'
+      '\n'
+      "**Çağan'ın akıl yürütmesindeki hata hangisidir?**",
+ 's': ['Büyük cisimleri toplama ve yeni çöpü önleme yollarını yok saymıştır.',
+       'Uzay çöplerinin çoğunun büyük parçalar olduğunu bilmemektedir.',
+       'Küçük parçaların tek tek kolayca toplanabileceğini unutmuştur.',
+       'Küçük parçaların hiçbir araca zarar veremeyeceğini unutmuştur.'],
+ 'cel': [None,
+         "Uzay çöplerinin çoğu gerçekten küçük parçalardır; Çağan'ın ilk önermesi doğrudur.",
+         "Milyonlarca küçük parçanın tek tek toplanması gerçekten mümkün değildir; Çağan'ın ikinci önermesi doğrudur.",
+         'Küçük parçayı zararsız sanır; milimetrelik parçalar bile çok yüksek hızları nedeniyle araçlara zarar verebilir.'],
+ 'coz': "Çağan'ın ilk iki önermesi doğrudur, ancak sonucu bu önermelerden çıkmaz. Küçük parçalar toplanamasa da büyük ölü uydular toplanabilir, yeni uydulara görev sonu "
+        "önlemleri getirilebilir ve kalkanlarla araçlar korunabilir. Bu nedenle 'hiçbir şey yapılamaz' sonucu hatalıdır. 'Küçük parçalar kolayca toplanabilir' "
+        'çeldiricisi, hatayı doğru bir önermede arayan öğrenciyi yakalar.'})
 
-t(tip="veri yorumlama",kalip="bağlam",z="kolay",
-  k="Bir haberde şu bilgiler yer alıyor: \"2009 yılında yaklaşık 790 km yükseklikte, çalışan bir haberleşme uydusu ile görevini çoktan bitirmiş bir uydu çarpıştı. Çarpışmada 2000'den fazla izlenebilir parça oluştu.\"\n\n**Habere göre hangisi söylenebilir?**",
-  s=["Görevi biten bir uydu, çalışan bir uyduyu yok edip çok sayıda yeni parça oluşmasına yol açmıştır.",
-     "Çarpışmada yalnız iki parça oluşmuştur.",
-     "Çarpışan uyduların ikisi de görevini sürdürmektedir.",
-     "Çarpışma uzay çöpü sayısını azaltmıştır."],
-  cel=[None,"Habere göre 2000'den fazla izlenebilir parça oluşmuştur.",
-       "Uydulardan biri görevini çoktan bitirmiştir; çarpışmadan sonra ikisi de çalışamaz.",
-       "Çarpışma iki cismi binlerce parçaya ayırarak çöp sayısını artırmıştır."],
-  coz="Habere göre çarpışan uydulardan biri çalışan bir haberleşme uydusu, diğeri görevini bitirmiş bir uydudur. Çarpışmada 2000'den fazla izlenebilir parça oluşmuş; yani görevi biten bir uydu hem çalışan bir uydunun kaybına hem de çöp sayısının artmasına yol açmıştır. 'Çöp sayısını azaltmıştır' çeldiricisi, iki cismin yok olmasını çöpün azalması sanan öğrenciyi yakalar.")
+T.append({'tip': 'veri yorumlama',
+ 'kalip': 'bağlam',
+ 'z': 'orta',
+ 'kurgu': 'KG1',
+ 'k': "Bir dergi, iki uydu şirketini karşılaştırdı. X şirketinin görevi biten 60 uydusundan 48'i, Y şirketinin görevi biten 20 uydusundan 18'i yörüngeden "
+      'çıkarılmıştır.\n'
+      '\n'
+      '**Bu verilerden hangi sonuç çıkar?**',
+ 's': ['Y, hem daha az ölü uydu bırakmış hem de uydularının daha büyük bölümünü çıkarmıştır.',
+       'X, daha çok uydu çıkardığı için yörüngede daha az ölü uydu bırakmıştır.',
+       'Y, daha az uydu çıkardığı için yörüngede daha çok ölü uydu bırakmıştır.',
+       'X ve Y, görevi biten uydularının eşit bölümünü yörüngeden çıkarmıştır.'],
+ 'cel': [None,
+         'Yalnız çıkarılan uydu sayısına bakar (48 > 18); X yörüngede 60 - 48 = 12, Y ise 2 ölü uydu bırakmıştır.',
+         "Çıkarılan sayının azlığını geride kalanın çokluğu sanır; Y'nin geride bıraktığı uydu 20 - 18 = 2'dir.",
+         "İki şirketin de çoğunu çıkardığına bakıp oranları eşit sayar; X %80'ini, Y %90'ını çıkarmıştır."],
+ 'coz': 'Geride kalan ölü uydular: X için 60 - 48 = 12, Y için 20 - 18 = 2. Çıkarılan bölüm: X için 48/60 = %80, Y için 18/20 = %90. İki ölçüte göre de Y daha iyi '
+        'durumdadır; yalnız çıkarılan uydu sayısına bakmak yanıltır.'})
 
-t(tip="deney tasarımı",kalip="bağlam",z="kolay",
-  k="İrem, kalkan modelinde folyo kat sayısının arkadaki kartonu korumaya etkisini araştıracak.\n\n**İrem'in deneyinde sabit tutması gereken değişkenler hangileridir?**",
-  s=["Dartın bırakılma yüksekliği ve katmanlar arasındaki boşluk","Folyo kat sayısı ve dartın bırakılma yüksekliği",
-     "Folyo kat sayısı ve katmanlar arasındaki boşluk","Yalnız folyo kat sayısı"],
-  cel=[None,"Kat sayısı bu deneyde değiştirilen (bağımsız) değişkendir; sabit tutulamaz.",
-       "Kat sayısı değiştirilmelidir; sabit tutulursa etkisi gözlenemez.",
-       "Kat sayısı değiştirilecek değişkendir; sabit tutulacaklar bunun dışındakilerdir."],
-  coz="Araştırılan etki kat sayısınındır; bu nedenle kat sayısı değiştirilir. Sonucu etkileyebilecek diğer değişkenler, yani dartın bırakılma yüksekliği ve katmanlar arasındaki boşluk sabit tutulmalıdır. 'Folyo kat sayısı ve yükseklik' çeldiricisi, bağımsız değişkeni sabit tutulacaklarla karıştıran öğrenciyi yakalar.")
+T.append({'tip': 'deney tasarımı',
+ 'kalip': 'bağlam',
+ 'z': 'kolay',
+ 'kurgu': 'KG11',
+ 'k': 'İrem, çöp toplama ağının göz büyüklüğünün toplanan parça sayısına etkisini araştırıyor. Kum havuzuna her denemede aynı 50 küçük parçayı saçıyor. İlk denemede '
+      'gözleri 1 cm olan ağı 1 dakika, ikinci denemede gözleri 3 cm olan ağı 2 dakika kullanıyor.\n'
+      '\n'
+      '**İrem, güvenilir bir karşılaştırma için neyi düzeltmelidir?**',
+ 's': ['Ağları eşit sürelerle kullanmalıdır.',
+       'İki denemede de aynı ağı kullanmalıdır.',
+       'İkinci denemede parça sayısını artırmalıdır.',
+       'Yalnız ikinci denemenin sonucunu almalıdır.'],
+ 'cel': [None,
+         'Göz büyüklüğünü de sabitler; araştırılan değişken bu olduğu için iki farklı ağ gereklidir.',
+         'Süre farkını parça sayısıyla dengelemeye çalışır; böylece bir değişken daha farklılaşır.',
+         'Daha uzun süren denemeyi daha doğru sayar; tek denemeyle ağlar karşılaştırılamaz.'],
+ 'coz': 'Göz büyüklüğünün etkisi araştırıldığına göre yalnız bu değişken farklı olmalıdır. Parçaların sayısı aynı tutulmuş, ancak süre 1 ve 2 dakika olmuştur. İkinci ağ '
+        'daha çok parça toplasa bile bunun nedeni süre olabilir; süreler eşitlenmelidir.'})
 
 t(tip="veri yorumlama",kalip="grafikli",z="kolay",g="P32",
   k="Uluslararası Uzay İstasyonu'nun bir yıl içinde uzay çöplerinden kaçınmak için kaç kez yörüngesini değiştirdiği kaydediliyor. Hazal, yıllara göre bu sayıları çizgi grafiğine aktardı.\n\n**Hazal'ın grafiğindeki genel artışın en olası nedeni hangisidir?**",
@@ -651,15 +768,23 @@ t(tip="veri yorumlama",kalip="grafikli",z="kolay",g="P32",
        "Kaçınma manevrası çöpün yaklaşmasıyla ilgilidir; istasyonun uzaklaşması grafikte verilmemiştir ve artışı açıklamaz."],
   coz="Grafikte yıllık kaçınma manevrası sayısı 2015'te 1 iken 2021'de 4'e çıkmıştır. İstasyon, ancak bir çöp parçası tehlikeli biçimde yaklaştığında manevra yapar; bu sayının artması, istasyonun yörüngesindeki çöp sayısının arttığını gösterir. 'Yakıtın azalması' çeldiricisi, neden ile sonucu ters kuran öğrenciyi yakalar.")
 
-t(tip="karşılaştırma",kalip="görselli",z="kolay",g="P34",
-  k="Arda, uzay araştırmalarının yol açtığı problemleri, ortaya çıktıkları yere göre bir Venn şemasında sınıflandırdı.\n\n**Arda'nın şemasında görevi biten roket gövdelerinin kesişim bölümüne yazılmasının nedeni hangisidir?**",
-  s=["Hem yörüngede çöp olarak kalabilmesi hem de düşerek yeryüzüne zarar verebilmesi",
-     "Yalnız uzayda görülen bir problem olması","Yalnız yeryüzünde görülen bir problem olması",
-     "Uzay araştırmalarıyla hiçbir ilgisinin olmaması"],
-  cel=[None,"Roket gövdeleri kontrolsüz düşüşte yeryüzüne de zarar verebilir; yalnız uzayla sınırlı değildir.",
-       "Roket gövdeleri yıllarca yörüngede çöp olarak da kalabilir.",
-       "Roket gövdeleri doğrudan uzay araştırmalarının sonucudur."],
-  coz="Venn şemasının kesişimine iki bölgede de görülen problemler yazılır. Görevi biten roket gövdeleri bir süre yörüngede çöp olarak dolanır ve çarpışma tehlikesi oluşturur; kontrolsüz biçimde geri döndüklerinde ise yeryüzüne düşerek zarar verebilir. 'Yalnız uzayda görülen' çeldiricisi, parçaların Dünya'ya geri dönebileceğini unutan öğrenciyi yakalar.")
+T.append({'tip': 'hata bulma',
+ 'kalip': 'görselli',
+ 'z': 'orta',
+ 'g': 'P70',
+ 'kurgu': 'KG4',
+ 'islev': 'Öğrenci her problemin şemada hangi bölgeye yazıldığı bilgisini yalnız görselden alır.',
+ 'k': 'Arda, uzay araştırmalarının yol açtığı problemleri, sorunun yaşandığı yere göre bir Venn şemasına yerleştirdi. Öğretmeni, problemlerden birinin yanlış bölgede '
+      'olduğunu söyledi.\n'
+      '\n'
+      '**Arda hangi problemin yerini değiştirmelidir?**',
+ 's': ['Gözlemevi fotoğraflarında uydu izleri', 'Çalışan uydulara çarpma', 'Görevi biten roket gövdeleri', 'Fırlatma atıkları'],
+ 'cel': [None,
+         'Uyduların yeryüzündeki yaşamı etkilemesine bakıp çarpışmayı yanlış yerde sanır; çarpışmanın kendisi yörüngede gerçekleşir.',
+         'Roket gövdelerinin yalnız uzayda kaldığını düşünür; bu gövdeler yörüngede çöp olabildiği gibi yeryüzüne de düşebilir, kesişim doğrudur.',
+         'Fırlatmayı bir uzay olayı sayar; yakıt atıkları fırlatma alanında, yani yeryüzünde çevreyi kirletir.'],
+ 'coz': 'Uydu izine uzaydaki uydular yol açar, ancak sorun yeryüzündeki gözlemevinin fotoğraflarında yaşanır; bu problem "yeryüzünde yaşanır" bölümüne yazılmalıdır. '
+        'Çarpma yörüngede gerçekleşir. Roket gövdeleri hem yörüngede kalıp hem yere düşebilir. Düşen parçalar ve fırlatma atıkları yeryüzündedir.'})
 
 t(tip="model-benzetme",kalip="görselli",z="kolay",g="P45",
   k="Fen öğretmeni, küre çevresine yerleştirdiği tel çembere her gün birkaç ataş asıyor, ancak hiçbir ataşı çıkarmıyor. Bir süre sonra çemberde yeni bir ataş için yer kalmıyor.\n\n**Öğretmenin modelinde ataşların çemberden hiç çıkarılmaması gerçekte hangi durumu temsil eder?**",
@@ -693,17 +818,23 @@ t(tip="görüş değerlendirme",kalip="bağlam",z="zor",
 O=[]
 def o(**k): O.append(k)
 
-o(tip="problemi yapılandırma",z="orta",g="P36",
-  k="Uzay çöpü konulu raporuna veri toplayan Yusuf, bir kurumun yayımladığı çalışan uydu ve çöp sayılarını aynı grafiğe aktardı.",
-  p=[("Grafiğe göre 2020 yılında çöp sayısı, çalışan uydu sayısının kaç katıdır?",
-      "2020'de 20 bin çöp ve 5 bin çalışan uydu vardır; çöp sayısı uydu sayısının 4 katıdır.",2,
-      "Değerleri doğru okuyup oranı hesaplamayan öğrenciye 1 puan verilir."),
-     ("1980-2020 arasında çöp sayısının artışı ile çalışan uydu sayısının artışını karşılaştırınız.",
-      "Çalışan uydu sayısı 1 binden 5 bine (4 bin artış), çöp sayısı 4 binden 20 bine (16 bin artış) çıkmıştır; çöp sayısı çok daha hızlı artmıştır.",3,
-      "Artışları sayıyla vermeden 'çöp daha çok artmış' yazan öğrenciye 1 puan; yalnız bir grubun artışını doğru hesaplayana 2 puan verilir."),
-     ("Grafikteki eğilim sürerse 2030'da çalışan uydular için nasıl bir sorun beklenir? Veriye dayanarak tahmin ediniz.",
-      "2010-2020 arasında çöp 7 bin arttığına göre 2030'da 27 binin üzerinde çöp beklenir; çöp sayısı arttıkça çalışan uydulara çarpma olasılığı ve kaçınma manevrası gereksinimi artar.",4,
-      "Çarpışma riskinin artacağını yazıp tahmini sayıya dayandırmayan öğrenciye 2 puan; yalnız sayısal tahmin yapıp sorunu belirtmeyene 2 puan verilir.")])
+O.append({'tip': 'problemi yapılandırma',
+ 'z': 'orta',
+ 'g': 'P36',
+ 'k': 'Uzay çöpü konulu raporuna veri toplayan Yusuf, bir kurumun yayımladığı çalışan uydu ve çöp sayılarını aynı grafiğe aktardı.',
+ 'p': [('Grafiğe göre 2020 yılında çöp sayısının çalışan uydu sayısının kaç katı olduğunu hesaplayınız.',
+        "2020'de 20 bin çöp ve 5 bin çalışan uydu vardır; çöp sayısı uydu sayısının 4 katıdır.",
+        2,
+        'Değerleri doğru okuyup oranı hesaplamayan öğrenciye 1 puan verilir.'),
+       ('1980-2020 arasında çöp sayısının artışı ile çalışan uydu sayısının artışını karşılaştırınız.',
+        'Çalışan uydu sayısı 1 binden 5 bine (4 bin artış), çöp sayısı 4 binden 20 bine (16 bin artış) çıkmıştır; çöp sayısı çok daha hızlı artmıştır.',
+        3,
+        "Artışları sayıyla vermeden 'çöp daha çok artmış' yazan öğrenciye 1 puan; yalnız bir grubun artışını doğru hesaplayana 2 puan verilir."),
+       ("Grafikteki eğilim sürerse 2030'da çalışan uydular için nasıl bir sorun beklenir? Veriye dayanarak tahmin ediniz.",
+        "2010-2020 arasında çöp 7 bin arttığına göre 2030'da 27 binin üzerinde çöp beklenir; çöp sayısı arttıkça çalışan uydulara çarpma olasılığı ve kaçınma manevrası "
+        'gereksinimi artar.',
+        4,
+        'Çarpışma riskinin artacağını yazıp tahmini sayıya dayandırmayan öğrenciye 2 puan; yalnız sayısal tahmin yapıp sorunu belirtmeyene 2 puan verilir.')]})
 
 o(tip="problemi yapılandırma",z="zor",g="P35",
   k="Bir haber programında, bir ülkenin kendi eski uydusunu yerden fırlattığı bir füzeyle vurduğu anın çizimi gösterildi.",
@@ -717,17 +848,25 @@ o(tip="problemi yapılandırma",z="zor",g="P35",
       "Uydu bir temizlik aracıyla ağ ya da robot kol kullanılarak yakalanıp atmosfere çekilebilir ya da uydunun yakıtı varsa kontrollü biçimde atmosfere indirilip okyanusun ıssız bir bölgesine düşürülebilir.",3,
       "Uygun bir yöntemi adlandırıp nasıl uygulanacağını açıklamayan öğrenciye 2 puan verilir.")])
 
-o(tip="çözüm tasarlama",z="zor",g="P37",
-  k="Okulun bilim kulübü, uzay araçlarını küçük çöplere karşı koruyan kalkanları modellemek için düzenekte görülen malzemeleri kullanacak.",
-  p=[("\"Katmanlar arasındaki boşluk büyüdükçe arkadaki karton daha iyi korunur.\" hipotezini sınamak için bir deney planı yazınız.",
-      "Aynı sayıda folyo katı (ör. 3 kat) farklı aralıklarla (0, 0,5, 1 ve 2 cm) dizilir. Dart her denemede aynı yükseklikten bırakılır. Her düzenekte arkadaki kartonda delik ya da çukur olup olmadığı ve derinliği ölçülür.",5,
-      "Boşluğu değiştirip sonucu ölçen ama kat sayısı ve yüksekliğin sabit tutulduğunu belirtmeyen plana 3 puan; yalnız 'farklı aralıklarla dener' yazan öğrenciye 2 puan verilir."),
-     ("Deneyde bağımlı değişken nedir? Nasıl ölçülür?",
-      "Arkadaki kartonun gördüğü hasardır; kartonda oluşan çukurun derinliği cetvelle ölçülür ya da delinip delinmediği kaydedilir.",2,
-      "Bağımlı değişkeni doğru yazıp ölçme yolunu belirtmeyen öğrenciye 1 puan verilir."),
-     ("Model ile gerçek uzay ortamı arasındaki bir farkı yazınız ve bu farkın sonuçları nasıl etkileyebileceğini açıklayınız.",
-      "Gerçek çöpler saniyede kilometrelerle ölçülen hızlarda çarpar, düşen dart ise çok daha yavaştır. Bu nedenle modelde katmanlar daha az zarar görür; gerçek kalkanlar daha dayanıklı ve kalın malzemelerden yapılmalıdır.",3,
-      "Farkı yazıp sonuçlara etkisini açıklamayan öğrenciye 2 puan verilir.")])
+O.append({'tip': 'çözüm tasarlama',
+ 'z': 'zor',
+ 'g': 'P37',
+ 'k': 'Okulun bilim kulübü, uzay araçlarını küçük çöplere karşı koruyan kalkanları modellemek için düzenekte görülen malzemeleri kullanacak.',
+ 'p': [('"Katmanlar arasındaki boşluk büyüdükçe arkadaki karton daha iyi korunur." hipotezini sınamak için bir deney planı yazınız.',
+        'Aynı sayıda folyo katı (ör. 3 kat) farklı aralıklarla (0, 0,5, 1 ve 2 cm) dizilir. Dart her denemede aynı yükseklikten bırakılır. Her düzenekte arkadaki '
+        'kartonda delik ya da çukur olup olmadığı ve derinliği ölçülür.',
+        5,
+        "Boşluğu değiştirip sonucu ölçen ama kat sayısı ve yüksekliğin sabit tutulduğunu belirtmeyen plana 3 puan; yalnız 'farklı aralıklarla dener' yazan öğrenciye 2 "
+        'puan verilir.'),
+       ('Deneydeki bağımlı değişkeni ve bu değişkenin nasıl ölçüleceğini yazınız.',
+        'Arkadaki kartonun gördüğü hasardır; kartonda oluşan çukurun derinliği cetvelle ölçülür ya da delinip delinmediği kaydedilir.',
+        2,
+        'Bağımlı değişkeni doğru yazıp ölçme yolunu belirtmeyen öğrenciye 1 puan verilir.'),
+       ('Model ile gerçek uzay ortamı arasındaki bir farkı yazınız ve bu farkın sonuçları nasıl etkileyebileceğini açıklayınız.',
+        'Gerçek çöpler saniyede kilometrelerle ölçülen hızlarda çarpar, düşen dart ise çok daha yavaştır. Bu nedenle modelde katmanlar daha az zarar görür; gerçek '
+        'kalkanlar daha dayanıklı ve kalın malzemelerden yapılmalıdır.',
+        3,
+        'Farkı yazıp sonuçlara etkisini açıklamayan öğrenciye 2 puan verilir.')]})
 
 o(tip="çözüm değerlendirme",z="orta",g="P38",
   k="Bir sınıf, uzay çöpü sorununa yönelik üç öneriyi maliyet, yeni çöp oluşturma riski ve çöpü azaltma düzeyine göre karşılaştırdı.",
@@ -753,17 +892,27 @@ o(tip="veriye dayalı tahmin",z="zor",g="P39",
       "Uyduların Güneş'e bakan yüzeyleri koyu, az yansıtan malzemeyle kaplanabilir ya da ışık yansıtmayı azaltan güneşlikler eklenebilir.",3,
       "Öneriyi yazıp nasıl etki edeceğini açıklamayan öğrenciye 2 puan verilir.")])
 
-o(tip="çözüm tasarlama",z="orta",g="P40",
-  k="Ahsen, aralarında 1 cm boşluk bulunan folyo katmanlarıyla bir kalkan modeli kurdu. Dartı her seferinde 60 cm yükseklikten bıraktı ve arkadaki kartonu inceledi.",
-  p=[("Tablodaki sonuçlara göre kat sayısı ile kartonun korunması arasında nasıl bir ilişki vardır?",
-      "Kat sayısı arttıkça arkadaki kartondaki çukur küçülmüştür: 1 katta karton delinmiş, 2 katta 3 mm, 3 katta 1 mm çukur oluşmuş, 4 katta hasar olmamıştır.",3,
-      "İlişkiyi doğru yazıp tablodan değer vermeyen öğrenciye 2 puan verilir."),
-     ("Gerçek bir uzay aracına çok sayıda kat eklemek neden her zaman uygun olmayabilir? Bir gerekçe yazınız.",
-      "Her kat aracın kütlesini artırır; ağır araç daha fazla yakıtla fırlatılır ve maliyet artar.",3,
-      "'Pahalı olur' yazıp kütle ile ilişkisini kurmayan öğrenciye 1 puan verilir."),
-     ("Ahsen, \"Kat sayısını artırmadan korumayı artırabilir miyim?\" diye soruyor. Bu soruyu sınamak için bir deney öneriniz.",
-      "Kat sayısı 2'de sabit tutulup katmanlar arasındaki boşluk (ör. 0,5, 1, 2 ve 3 cm) değiştirilir; dart aynı yükseklikten bırakılıp kartondaki çukur derinlikleri karşılaştırılır.",4,
-      "Boşluğu değiştirmeyi öneren ama kat sayısı ve yüksekliğin sabit tutulacağını belirtmeyen öğrenciye 2 puan; farklı malzeme denemeyi öneren ama sabitleri belirten öğrenciye 3 puan verilir.")])
+O.append({'tip': 'çözüm tasarlama',
+ 'z': 'orta',
+ 'g': 'P71',
+ 'k': '600 km yükseklikte dolanacak bir uydunun mühendisi olan Ahsen, görev sonunda açılacak yelkenin alanını seçecek. Yelken, bu yükseklikteki çok seyrek havanın '
+      'uyduyu yavaşlatmasını kolaylaştırıyor. Ahsen, yelken alanına göre uydunun yörüngede kalma süresini gösteren grafikten yararlanıyor.',
+ 'p': [('Yelkenin alanı ile yörüngede kalma süresi arasındaki ilişkiyi grafikteki iki değeri kullanarak açıklayınız.',
+        "Yelkenin alanı büyüdükçe uydu yörüngede daha kısa süre kalır: yelkensiz 25 yıl, 5 m²'de 10 yıl, 10 m²'de 5 yıl, 20 m²'de 3 yıl.",
+        3,
+        'İlişkiyi doğru yazıp yalnız bir değer veren cevap 2 puan; değer vermeden "süre azalır" yazan cevap 1 puan alır.'),
+       ("Kurallar uydunun en geç 5 yılda yörüngeden çıkmasını istemektedir. Ahsen'in seçmesi gereken en küçük yelkeni, 20 m²'lik yelkeni seçmemesi için bir nedenle "
+        'birlikte yazınız.',
+        "En küçük uygun yelken 10 m²'dir. Daha büyük yelken uydunun kütlesini ve kapladığı yeri artırır, fırlatmada daha çok yakıt gerektirir; kazancı ise yalnız 2 "
+        'yıldır.',
+        3,
+        '10 m² değerini bulmak 1 puan, büyük yelkenin kütle, yer ya da yakıt sakıncasını yazmak 2 puandır.'),
+       ('Ahsen\'in arkadaşı, "Aynı yelken 1200 km yükseklikteki uyduyu da 5 yılda indirir." diyor. Bu görüşün doğru olup olmadığını gerekçesiyle değerlendiriniz.',
+        "Görüş doğru değildir. Yelken havanın yavaşlatma etkisiyle çalışır; 1200 km'de hava 600 km'dekinden çok daha seyrektir. Uydu çok daha uzun süre yörüngede kalır, "
+        'orada yakıtla indirme gibi başka bir yol gerekir.',
+        4,
+        'Görüşün yanlış olduğunu yazıp havanın seyrekleştiğini belirtmeyen cevap 1 puan; havanın seyrekleştiğini yazıp yelkenin çalışmasıyla ilişkilendirmeyen cevap 2 '
+        'puan; ilişkiyi eksiksiz kurup sürenin uzayacağını söylemeyen cevap 3 puan alır.')]})
 
 o(tip="çözüm değerlendirme",z="orta",g="P41",
   k="Görevini tamamlayan bir uzay istasyonu, yakıtı kullanılarak kontrollü biçimde Dünya'ya düşürüldü. Parçalar, haritada işaretlenen okyanus bölgesinde, gemilerin bulunmadığı bir saatte suya düştü.",
@@ -777,77 +926,121 @@ o(tip="çözüm değerlendirme",z="orta",g="P41",
       "Örneğin: Parçalar okyanusta kirliliğe yol açabilir; düşürme için yakıt ayrılması gerekir ve yakıtı biten araçlara uygulanamaz.",3,
       "Sakıncayı yazıp gerekçelendirmeyen öğrenciye 2 puan verilir.")])
 
-o(tip="veriye dayalı tahmin",z="kolay",g="P42",
-  k="Bir uydu şirketinin beş yılda yaptığı yıllık fırlatma sayıları sütun grafiğinde verilmiştir. Şirketin uyduları görev sonunda yörüngeden çıkarılmamaktadır.",
-  p=[("Grafiğe göre şirket 2020-2024 arasında toplam kaç fırlatma yapmıştır?",
-      "2 + 5 + 9 + 14 + 20 = 50 fırlatma.",2,
-      "Toplamayı doğru kurup tek bir işlem hatası yapan öğrenciye 1 puan verilir."),
-     ("Fırlatma sayısındaki artış sürerse 2025 yılı için bir tahmin yapınız ve tahmininizi grafikteki değerlerle gerekçelendiriniz.",
-      "Yıllık artışlar 3, 4, 5, 6 biçimindedir; bir sonraki artışın 7 olması beklenir. 2025'te yaklaşık 27 fırlatma tahmin edilir.",4,
-      "Artış eğilimini fark edip yaklaşık bir değer (25-30 arası) veren, ancak artış farklarını göstermeyen öğrenciye 2 puan verilir."),
-     ("Uydular görev sonunda yörüngeden çıkarılmazsa bu artışın uzun vadede yol açacağı problemi yazınız.",
-      "Görevi biten uydular yörüngede çöpe dönüşür; yörüngeler kalabalıklaşır ve çarpışma riski artar.",3,
-      "Yalnız 'çöp artar' yazıp çarpışma riskine ya da yörünge kalabalığına değinmeyen öğrenciye 2 puan verilir.")])
+O.append({'tip': 'veriye dayalı tahmin',
+ 'z': 'kolay',
+ 'g': 'P42',
+ 'k': 'Bir uydu şirketinin beş yılda yaptığı yıllık fırlatma sayıları sütun grafiğinde verilmiştir. Şirketin uyduları görev sonunda yörüngeden çıkarılmamaktadır.',
+ 'p': [('Grafikteki değerleri kullanarak şirketin 2020-2024 arasında yaptığı toplam fırlatma sayısını hesaplayınız.',
+        '2 + 5 + 9 + 14 + 20 = 50 fırlatma.',
+        2,
+        'Toplamayı doğru kurup tek bir işlem hatası yapan öğrenciye 1 puan verilir.'),
+       ('Fırlatma sayısındaki artış sürerse 2025 yılı için bir tahmin yapınız ve tahmininizi grafikteki değerlerle gerekçelendiriniz.',
+        "Yıllık artışlar 3, 4, 5, 6 biçimindedir; bir sonraki artışın 7 olması beklenir. 2025'te yaklaşık 27 fırlatma tahmin edilir.",
+        4,
+        'Artış eğilimini fark edip yaklaşık bir değer (25-30 arası) veren, ancak artış farklarını göstermeyen öğrenciye 2 puan verilir.'),
+       ('Uydular görev sonunda yörüngeden çıkarılmazsa bu artışın uzun vadede yol açacağı problemi yazınız.',
+        'Görevi biten uydular yörüngede çöpe dönüşür; yörüngeler kalabalıklaşır ve çarpışma riski artar.',
+        3,
+        "Yalnız 'çöp artar' yazıp çarpışma riskine ya da yörünge kalabalığına değinmeyen öğrenciye 2 puan verilir.")]})
 
-o(tip="çözüm tasarlama",z="zor",g="P43",
-  k="Uzay istasyonunun görev merkezinde mühendisler, istasyonun yörüngesini kesecek bir çöp parçasını ekranda izliyor. Parçanın istasyona yaklaşmasına birkaç saat var.",
-  p=[("Mühendislerin bu durumda istasyonu korumak için yapabilecekleri iki şeyi yazınız.",
-      "İstasyonun motorlarını çalıştırıp yörüngesini biraz değiştirerek (kaçınma manevrası) parçanın yolundan çekilebilirler; zaman yetmezse astronotları güvenli bölmeye ya da dönüş aracına alabilirler.",4,
-      "İki önlemden birini doğru yazan öğrenciye 2 puan verilir."),
-     ("Kaçınma manevrasının bir maliyetini yazınız. Bu maliyet neden her uyarıda manevra yapılmamasına yol açar?",
-      "Her manevra yakıt harcar; istasyonun yakıtı sınırlıdır ve ikmal gerektirir. Bu yüzden yalnız çarpışma olasılığı belirli bir sınırın üstündeyse manevra yapılır.",3,
-      "Yakıtı yazıp sınırlı olmasıyla ilişkilendirmeyen öğrenciye 2 puan verilir."),
-     ("Bu tür tehlikelerin gelecekte azalması için uzun vadeli bir çözüm öneriniz.",
-      "Büyük ölü uyduların toplanması, yeni uydulara görev sonu kuralı getirilmesi ve izleme sistemlerinin geliştirilmesi gibi.",3,
-      "Bir çözüm yazıp tehlikeyi nasıl azaltacağını açıklamayan öğrenciye 2 puan verilir.")])
+O.append({'tip': 'çözüm tasarlama',
+ 'z': 'zor',
+ 'g': 'P43',
+ 'k': 'Uzay istasyonunun görev merkezinde mühendisler, istasyonun yörüngesini kesecek bir çöp parçasını ekranda izliyor. Parçanın istasyona yaklaşmasına birkaç saat '
+      'var.',
+ 'p': [('Mühendislerin bu durumda istasyonu korumak için yapabilecekleri iki şeyi yazınız.',
+        'İstasyonun motorlarını çalıştırıp yörüngesini biraz değiştirerek (kaçınma manevrası) parçanın yolundan çekilebilirler; zaman yetmezse astronotları güvenli '
+        'bölmeye ya da dönüş aracına alabilirler.',
+        4,
+        'İki önlemden birini doğru yazan öğrenciye 2 puan verilir.'),
+       ('Kaçınma manevrasının bir maliyetini yazarak neden her uyarıda manevra yapılmadığını açıklayınız.',
+        'Her manevra yakıt harcar; istasyonun yakıtı sınırlıdır ve ikmal gerektirir. Bu yüzden yalnız çarpışma olasılığı belirli bir sınırın üstündeyse manevra yapılır.',
+        3,
+        'Yakıtı yazıp sınırlı olmasıyla ilişkilendirmeyen öğrenciye 2 puan verilir.'),
+       ('Bu tür tehlikelerin gelecekte azalması için uzun vadeli bir çözüm öneriniz.',
+        'Büyük ölü uyduların toplanması, yeni uydulara görev sonu kuralı getirilmesi ve izleme sistemlerinin geliştirilmesi gibi.',
+        3,
+        'Bir çözüm yazıp tehlikeyi nasıl azaltacağını açıklamayan öğrenciye 2 puan verilir.')]})
 
-o(tip="bakış açısı geliştirme",z="orta",g="P44",
-  k="Altı ayakkabı tekniğiyle uzay çöpü problemini tartışan grup, her ayakkabının bakış açısıyla birer cümle yazacak. Gri spor ayakkabı için yazılan cümle tabloda verilmiştir.",
-  p=[("Pembe terlik için tabloya yazılabilecek bir cümle yazınız.",
-      "Örneğin: \"Tarlasına roket parçası düşen bir çiftçinin yaşadığı korkuyu ve maddi kaybı düşünmeliyiz.\"",3,
-      "İnsanlarla ilgili ama duygu ya da duyarlılık içermeyen bir cümle yazan öğrenciye 1 puan verilir."),
-     ("Turuncu lastik çizme için bir cümle yazınız.",
-      "Örneğin: \"Bir çöp parçası istasyona yaklaşırsa astronotlar hemen dönüş aracına geçmelidir.\"",3,
-      "Tehlikeyi belirtip acil durumda yapılacak bir davranış yazmayan öğrenciye 1 puan verilir."),
-     ("Kahverengi ayakkabı için bir cümle yazınız ve bu cümlenin neden bu bakış açısına uygun olduğunu açıklayınız.",
-      "Örneğin: \"Yeni uydulara görev sonunda yörüngeden çıkmaları için yakıt konulmalı.\" Bu cümle ucuz ve hemen uygulanabilecek pratik bir çözüm önerdiği için kahverengi ayakkabıya uygundur.",4,
-      "Uygun bir cümle yazıp açıklama yapmayan öğrenciye 2 puan verilir.")])
+O.append({'tip': 'bakış açısı geliştirme',
+ 'z': 'orta',
+ 'g': 'P72',
+ 'k': 'Bir radyo programında, binlerce uydudan oluşan yeni bir internet uydusu ağının yörüngeye yerleştirilmesi tartışıldı. Programa katılan üç kişinin sözleri tabloda '
+      'verilmiştir.',
+ 'p': [('Uydu sayısının artmasından olumsuz etkilenen iki kişiyi, yaşadıkları problemle birlikte yazınız.',
+        'Gök bilimci: Fotoğraflardaki uydu izleri verileri bozuyor, gözlem yineleniyor. İstasyon görevlisi: Parçalardan kaçınmak için manevra yapılıyor, yakıt '
+        'harcanıyor.',
+        3,
+        'Yalnız bir kişiyi problemiyle yazan cevap 2 puan; iki kişiyi problemlerini yazmadan belirten cevap 1 puan alır.'),
+       ('Bir dinleyici, "Öyleyse bütün internet uyduları kaldırılsın." diyor. Bu öneriyi köy öğretmeninin sözlerini kullanarak değerlendiriniz.',
+        'Öneri uygun değildir. Kablo ulaşmayan köylerde öğrenciler derslere bu uydularla bağlanmaktadır; uydular kaldırılırsa eğitim aksar. Yarar korunurken problemler '
+        'azaltılmalıdır.',
+        3,
+        'Öneriye karşı çıkıp öğretmenin sözünden kanıt göstermeyen cevap 1 puan; kanıtı yazıp öneri hakkında yargıya varmayan cevap 2 puan alır.'),
+       ('Üç kişinin de gereksinimini gözeten iki önlem önererek her önlemin kime yarar sağladığını açıklayınız.',
+        'Örneğin: Uyduların az yansıtan malzemeyle kaplanması gök bilimcinin fotoğraflarındaki izleri azaltır. Görevi biten uyduların yörüngeden çıkarılması istasyonun '
+        'manevra gereksinimini azaltır. İki önlemde de internet hizmeti sürdüğü için öğretmenin öğrencileri derslerine devam eder.',
+        4,
+        'Her önlem 1 puan, önlemin kime nasıl yarar sağladığını açıklamak 1 puandır. İnternet hizmetini kesen bir önlem puan almaz.')]})
 
-o(tip="çözüm tasarlama",z="orta",
-  k="Bilim şenliğindeki bir sunumda dört uzay çöpü temizleme yöntemi anlatıldı: ağ ile sararak yakalama, ipe bağlı zıpkını cisme saplama, robot kol ile kavrama ve mıknatıslı plaka ile tutma.",
-  p=[("Bu yöntemlerden hangisinin yeni çöp oluşturma riski en yüksektir? Nedenini yazınız.",
-      "Zıpkın; cismin yüzeyini delerek tutunduğu için cisimden yeni parçalar kopabilir.",2,
-      "Zıpkını seçip gerekçe yazmayan öğrenciye 1 puan verilir."),
-     ("Plastik ve camdan yapılmış, yavaşça sürüklenen bir parçayı toplamak için hangi yöntemler kullanılabilir, hangisi kullanılamaz? Açıklayınız.",
-      "Ağ ve robot kol kullanılabilir; ikisi de her tür malzemeyi tutabilir ve parça hızla dönmediği için robot kol uygundur. Mıknatıs kullanılamaz, çünkü plastik ve cam mıknatısa çekilmez. Zıpkın ise kırılgan camı parçalayıp yeni çöp oluşturabilir.",5,
-      "Mıknatısın kullanılamayacağını gerekçesiyle yazıp uygun yöntemlerden yalnız birini belirten öğrenciye 3 puan; gerekçesiz doğru seçim yapan öğrenciye 2 puan verilir."),
-     ("Bu yöntemlerden biriyle yakalanan çöp daha sonra ne yapılmalıdır?",
-      "Temizlik aracı çöple birlikte alçalarak atmosfere girmeli ve yanmalı ya da parçalar ıssız bir okyanus bölgesine kontrollü biçimde düşürülmelidir.",3,
-      "Yalnız 'yok edilir' yazıp nasıl yapılacağını belirtmeyen öğrenciye 1 puan verilir.")])
+O.append({'tip': 'çözüm tasarlama',
+ 'z': 'orta',
+ 'k': 'Bir temizlik aracı 12 birim yakıtla fırlatılacak ve ölü cisimleri toplayacaktır. K: 800 km yükseklikte, 8 ton kütleli, toplanması 3 birim yakıt ister. L: 800 km '
+      'yükseklikte, 3 ton kütleli, toplanması 5 birim yakıt ister. M: 350 km yükseklikte, 9 ton kütleli, toplanması 10 birim yakıt ister ve parçaları yaklaşık bir yıl '
+      'içinde kendiliğinden atmosfere girecektir.',
+ 'p': [('Aracın yakıtıyla toplayabileceği iki cismi hesaplayarak belirleyiniz.',
+        'K ve L toplanabilir: 3 + 5 = 8 birim. K ve M 13 birim, L ve M 15 birim gerektirir; ikisi de 12 birimi aşar.',
+        2,
+        "K ve L'yi yazıp yakıt toplamını göstermeyen cevap 1 puan alır."),
+       ('Bir mühendis, "En büyük cisim M olduğu için önce M toplanmalı." diyor. Bu görüşü yörünge yüksekliği ve yakıt bakımından değerlendiriniz.',
+        "Görüş uygun değildir. M alçak yörüngededir, yaklaşık bir yılda kendiliğinden atmosfere girer; K ve L ise 800 km'de yüzlerce yıl kalır ve çarpışma tehlikesi "
+        'oluşturur. M için 10 birim harcanırsa kalan 2 birimle başka cisim toplanamaz.',
+        5,
+        'Yalnız yükseklik gerekçesini kuran cevap 3 puan; yalnız yakıt gerekçesini kuran cevap 2 puan; gerekçesiz "yanlıştır" yazan cevap 1 puan alır.'),
+       ("M'nin denetimsiz düşmesine izin verilirse yeryüzünde doğabilecek problemi ve bu problemi azaltacak bir önlemi yazınız.",
+        '9 tonluk cismin dayanıklı parçaları tam yanmadan yerleşim yerlerine düşebilir. Düşüş izlenip halk uyarılmalı ya da cisim ıssız bir okyanus bölgesine '
+        'yönlendirilmelidir.',
+        3,
+        'Problemi yazıp önlem önermeyen cevap 2 puan; yalnız önlem yazan cevap 1 puan alır.')]})
 
-o(tip="problemi özetleme",z="kolay",
-  k="Selim, uzay araştırmalarının yol açtığı problemler hakkında bir rapor hazırlıyor. Raporun giriş bölümünde problemleri özetlemesi gerekiyor.",
-  p=[("Uzay araştırmalarının uzayda yol açtığı iki problemi yazınız.",
-      "Görevi biten uyduların ve roket parçalarının uzay çöpüne dönüşmesi; çöplerin çalışan uydulara ve istasyonlara çarpması; yörüngelerin kalabalıklaşması.",2,
-      "Bir problemi doğru yazan öğrenciye 1 puan verilir."),
-     ("Uzay araştırmalarının yeryüzünde yol açtığı iki problemi yazınız.",
-      "Kontrolsüz düşen roket parçalarının yerleşim yerlerine zarar vermesi; uydu izlerinin gözlemevlerinin fotoğraflarını bozması; fırlatma alanlarında yakıt atıklarının çevreyi kirletmesi.",2,
-      "Bir problemi doğru yazan öğrenciye 1 puan verilir."),
-     ("Bu problemleri iki cümleyle özetleyen bir giriş paragrafı yazınız.",
-      "Örneğin: \"Uzay araştırmaları yaşamımızı kolaylaştırsa da görevi biten araçlar yörüngede çöp birikmesine ve çarpışmalara yol açmaktadır. Ayrıca düşen roket parçaları ve artan uydular yeryüzündeki insanları ve gök bilim çalışmalarını da etkilemektedir.\"",4,
-      "Yalnız uzaydaki ya da yalnız yeryüzündeki problemleri özetleyen paragrafa 2 puan; problemleri sıralayıp özetlemeyen (madde madde yazan) öğrenciye 1 puan verilir.")])
+O.append({'tip': 'problemi özetleme',
+ 'z': 'kolay',
+ 'k': 'Bir gazete haberi: "Dağıtım şirketinin 40 uydusundan 12\'si artık çalışmıyor, ama hepsi yörüngede. Geçen ay bu uydulardan biri başka bir uydunun 200 metre '
+      "yakınından geçti. Aynı hafta, fırlatılan bir roketin yakıt deposu bir köyün yakınındaki tarlaya düştü. Kasabadaki gözlemevi ise son 100 fotoğrafından 30'unu uydu "
+      'izleri yüzünden kullanamadı."',
+ 'p': [('Haberde sözü edilen, uzayda yaşanan problemi sayısal bir kanıtla yazınız.',
+        "Görevi biten uyduların yörüngede kalması çarpışma tehlikesi yaratmaktadır; 40 uydunun 12'si çalışmıyor ve biri başka bir uyduya 200 m kadar yaklaşmıştır.",
+        2,
+        'Problemi haberdeki bir sayıyla desteklemeyen cevap 1 puan alır.'),
+       ('Haberde sözü edilen, yeryüzünde yaşanan iki problemi yazınız.',
+        "Roketin yakıt deposunun köyün yakınına düşmesi (can ve mal güvenliği) ve gözlemevinin 100 fotoğrafından 30'unun uydu izleri yüzünden kullanılamaması.",
+        2,
+        'Problemlerden yalnız birini yazan cevap 1 puan alır.'),
+       ('Haberi, problemlerin ortak nedenini ve sonuçlarını içeren iki cümleyle özetleyiniz.',
+        'Örneğin: "Görevi biten uydu ve roket parçalarının denetlenmemesi, yörüngede çarpışma tehlikesi oluşturuyor. Aynı araçlar yeryüzünde de düşen parçalarla '
+        'köylüleri, uydu izleriyle gözlemevini olumsuz etkiliyor."',
+        4,
+        'Nedeni ve yalnız bir sonucu içeren özet 3 puan; nedeni belirtmeden sonuçları sıralayan özet 2 puan; haberdeki cümleleri aynen kopyalayan cevap 1 puan alır.')]})
 
-o(tip="önermeli akıl yürütme",z="zor",
-  k="Bir tartışmada şu iki önerme kabul edildi:\n1. Bir yükseklikteki çöp sayısı belirli bir sınırı aşarsa çarpışmalar zincirleme olarak birbirini izler.\n2. Zincirleme çarpışmalar başlarsa o yükseklikteki yörünge uzun süre kullanılamaz hâle gelir.",
-  p=[("Bu iki önermeden hangi sonuç çıkarılabilir?",
-      "Bir yükseklikteki çöp sayısı belirli bir sınırı aşarsa o yükseklikteki yörünge uzun süre kullanılamaz hâle gelir.",3,
-      "Sonucu yalnız önermelerden birini tekrar ederek yazan öğrenciye 1 puan verilir."),
-     ("Bir öğrenci, \"Bir yörünge kullanılamaz hâle geldiyse orada kesinlikle zincirleme çarpışma olmuştur.\" diyor. Bu çıkarım geçerli midir? Açıklayınız.",
-      "Geçerli değildir. Önermeler zincirleme çarpışmanın yörüngeyi kullanılamaz hâle getireceğini söyler, ancak yörüngenin başka nedenlerle de (ör. aşırı kalabalık, çok sayıda ölü uydu) kullanılamaz hâle gelebileceğini dışlamaz.",4,
-      "'Geçerli değil' deyip gerekçe yazmayan öğrenciye 1 puan; gerekçeyi kısmen (yalnız 'başka nedenler olabilir') yazana 2 puan verilir."),
-     ("Önermelere dayanarak zincirleme çarpışmayı önlemeye yönelik bir çözüm öneriniz.",
-      "Çöp sayısını sınırın altında tutmak gerekir: büyük ölü uydular toplanmalı ve yeni uydular görev sonunda yörüngeden çıkarılmalıdır.",3,
-      "Bir çözüm yazıp sınırın altında tutma amacıyla ilişkilendirmeyen öğrenciye 2 puan verilir.")])
+O.append({'tip': 'önermeli akıl yürütme',
+ 'z': 'zor',
+ 'k': 'Bir tartışmada şu iki önerme kabul edildi:\n'
+      '1. Bir yükseklikteki çöp sayısı belirli bir sınırı aşarsa çarpışmalar zincirleme olarak birbirini izler.\n'
+      '2. Zincirleme çarpışmalar başlarsa o yükseklikteki yörünge uzun süre kullanılamaz hâle gelir.',
+ 'p': [('Bu iki önermeden çıkarılabilecek sonucu tek cümleyle yazınız.',
+        'Bir yükseklikteki çöp sayısı belirli bir sınırı aşarsa o yükseklikteki yörünge uzun süre kullanılamaz hâle gelir.',
+        3,
+        'Sonucu yalnız önermelerden birini tekrar ederek yazan öğrenciye 1 puan verilir.'),
+       ('Bir öğrenci, "Bir yörünge kullanılamaz hâle geldiyse orada kesinlikle zincirleme çarpışma olmuştur." diyor. Bu çıkarımın geçerli olup olmadığını gerekçesiyle '
+        'değerlendiriniz.',
+        'Geçerli değildir. Önermeler zincirleme çarpışmanın yörüngeyi kullanılamaz hâle getireceğini söyler, ancak yörüngenin başka nedenlerle de (ör. aşırı kalabalık, '
+        'çok sayıda ölü uydu) kullanılamaz hâle gelebileceğini dışlamaz.',
+        4,
+        "'Geçerli değil' deyip gerekçe yazmayan öğrenciye 1 puan; gerekçeyi kısmen (yalnız 'başka nedenler olabilir') yazana 2 puan verilir."),
+       ('Önermelere dayanarak zincirleme çarpışmayı önlemeye yönelik bir çözüm öneriniz.',
+        'Çöp sayısını sınırın altında tutmak gerekir: büyük ölü uydular toplanmalı ve yeni uydular görev sonunda yörüngeden çıkarılmalıdır.',
+        3,
+        'Bir çözüm yazıp sınırın altında tutma amacıyla ilişkilendirmeyen öğrenciye 2 puan verilir.')]})
 
 o(tip="çözüm değerlendirme",z="orta",
   k="Belediye meclisinde \"Okulumuzun yakınına bir roket fırlatma alanı kurulsun mu?\" konusu tartışılıyor. Bir öğrenci grubu bu öneriyi değerlendiren bir rapor hazırlayacak.",
@@ -861,14 +1054,22 @@ o(tip="çözüm değerlendirme",z="orta",
       "Örneğin: Öneri kabul edilmemelidir; çünkü okul ve yerleşim yerine yakın bir fırlatma alanı, düşebilecek parçalar ve gürültü nedeniyle öğrencilerin güvenliğini tehlikeye atar.",3,
       "Karar verip gerekçeyi problemlerle ilişkilendirmeyen öğrenciye 1 puan verilir; karşı karar verip güvenlik önlemleri öneren tutarlı gerekçeye tam puan verilir.")])
 
-o(tip="çözüm tasarlama",z="zor",g="P47",
-  k="Gözlemevlerindeki fotoğraflarda uydu izlerinin azaltılması için uyduların yüzeyini koyu renkle kaplamak öneriliyor. Oya, bu öneriyi sınamak için düzenekteki malzemelerle bir model deney hazırlıyor.",
-  p=[("Oya'nın deneyindeki bağımsız ve bağımlı değişkenleri yazınız.",
-      "Bağımsız değişken: topun yüzey kaplaması (parlak folyo ya da mat siyah kâğıt). Bağımlı değişken: topun fotoğrafta görünen parlaklığı (yansıttığı ışık).",3,
-      "Değişkenlerden yalnız birini doğru yazan öğrenciye 1 puan; adlandırmayı ters yapan öğrenciye 2 puan verilir."),
-     ("Deneyde sabit tutulması gereken iki değişkeni yazınız ve deneyin nasıl yapılacağını kısaca açıklayınız.",
-      "Fenerin toplara uzaklığı ve parlaklığı, topların büyüklüğü ve kameranın konumu sabit tutulur. Oda karartılır, fener yakılır ve iki top aynı fotoğrafta çekilir; fotoğraftaki parlaklıkları karşılaştırılır.",4,
-      "İki sabit değişkeni doğru yazıp deney adımlarını yazmayan öğrenciye 2 puan; adımları yazıp yalnız bir sabit değişken belirten öğrenciye 3 puan verilir."),
-     ("Siyah top fotoğrafta çok daha sönük görünürse bu sonuç uydu izleri problemi için nasıl yorumlanır? Modelin bir sınırlılığını da yazınız.",
-      "Koyu kaplamalı uydular daha az ışık yansıtacağı için fotoğraflarda daha sönük iz bırakır; öneri desteklenir. Sınırlılık: Gerçek uydular çok uzaktadır ve hareket eder; ayrıca koyu kaplama uydunun ısınmasını değiştirebilir, model bunu göstermez.",3,
-      "Yorumu doğru yapıp sınırlılık yazmayan öğrenciye 2 puan verilir.")])
+O.append({'tip': 'çözüm tasarlama',
+ 'z': 'zor',
+ 'g': 'P47',
+ 'k': 'Gözlemevlerindeki fotoğraflarda uydu izlerinin azaltılması için uyduların yüzeyini koyu renkle kaplamak öneriliyor. Oya, bu öneriyi sınamak için düzenekteki '
+      'malzemelerle bir model deney hazırlıyor.',
+ 'p': [("Oya'nın deneyindeki bağımsız ve bağımlı değişkenleri yazınız.",
+        'Bağımsız değişken: topun yüzey kaplaması (parlak folyo ya da mat siyah kâğıt). Bağımlı değişken: topun fotoğrafta görünen parlaklığı (yansıttığı ışık).',
+        3,
+        'Değişkenlerden yalnız birini doğru yazan öğrenciye 1 puan; adlandırmayı ters yapan öğrenciye 2 puan verilir.'),
+       ('Deneyde sabit tutulması gereken iki değişkeni yazınız ve deneyin nasıl yapılacağını kısaca açıklayınız.',
+        'Fenerin toplara uzaklığı ve parlaklığı, topların büyüklüğü ve kameranın konumu sabit tutulur. Oda karartılır, fener yakılır ve iki top aynı fotoğrafta çekilir; '
+        'fotoğraftaki parlaklıkları karşılaştırılır.',
+        4,
+        'İki sabit değişkeni doğru yazıp deney adımlarını yazmayan öğrenciye 2 puan; adımları yazıp yalnız bir sabit değişken belirten öğrenciye 3 puan verilir.'),
+       ('Siyah top fotoğrafta çok daha sönük görünürse bu sonucun uydu izleri problemi için ne anlama geldiğini, modelin bir sınırlılığıyla birlikte yazınız.',
+        'Koyu kaplamalı uydular daha az ışık yansıtacağı için fotoğraflarda daha sönük iz bırakır; öneri desteklenir. Sınırlılık: Gerçek uydular çok uzaktadır ve '
+        'hareket eder; ayrıca koyu kaplama uydunun ısınmasını değiştirebilir, model bunu göstermez.',
+        3,
+        'Yorumu doğru yapıp sınırlılık yazmayan öğrenciye 2 puan verilir.')]})

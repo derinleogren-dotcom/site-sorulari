@@ -245,13 +245,13 @@ q("kural_uygulama","görselli","orta",
  "Dd, tohum şekli bakımından bir düzgün, bir buruşuk geni gösteren uygun bir gen çiftidir."],
 "Bir gen çiftindeki iki gen aynı karaktere aittir ve aynı harfin büyük ya da küçük hâliyle gösterilir. 2. kartta S tohum rengine, D ise tohum şekline ait olduğu için bu iki harf bir gen çifti oluşturamaz. Diğer kartların her biri tek bir karaktere ait iki geni gösterir.","P02")
 # 3
-q("olumsuz_kok","bağlam","kolay",
-"Bir ders kitabının kalıtım bölümünde \"genotip\" kavramıyla ilgili bir bilgi kutusu hazırlanıyor. Editör, kutuya girecek cümleleri tek tek kontrol ediyor.\n\n**Aşağıdakilerden hangisi genotip için <u>söylenemez</u>?**",
-["Bireyin dışarıdan gözlenebilen özelliklerinin tamamıdır.","Bireyin bir karakterle ilgili gen yapısını ifade eder.","Harflerle gösterilebilir; örneğin bir bezelye için Ss yazılabilir.","Fenotipi aynı olan iki bireyin genotipleri farklı olabilir."],
-[None,"Genotip, bireyin gen yapısıdır; ifade doğrudur.",
- "Genotip harflerle gösterilir; Ss gösterimi doğrudur.",
- "Sarı tohumlu iki bezelyeden biri SS, diğeri Ss olabilir; ifade doğrudur."],
-"Genotip, bireyin bir karakterle ilgili sahip olduğu genlerin bütünüdür ve SS, Ss, ss gibi harflerle gösterilir. Dışarıdan gözlenebilen özellikler ise fenotiptir; A ifadesi fenotipi tanımladığı için genotip için söylenemez. D ifadesi, baskın fenotipin hem saf hem melez döllerde görülebilmesinden kaynaklanır.")
+q("siniflandirma","bağlam","kolay",
+"Botanikçi Ferhat, serada yetişen bir bezelye bitkisi için bilgi kartı dolduruyor. Kartın bazı satırlarını bitkiye bakarak yazıyor; bir satırı doldurmak için ise laboratuvardan sonuç beklemesi gerekiyor.\n\n**Ferhat hangi bilgiyi bitkiye bakarak <u>öğrenemez</u>?**",
+["Çiçek rengi için Mm genlerini taşıdığını","Çiçeklerinin mor renkte açtığını","Gövdesinin uzun olduğunu","Baklalarının yeşil renkte olduğunu"],
+[None,"Çiçeğin görünen rengini genotip sanır; mor renk gözle görülen bir fenotip bilgisidir.",
+ "Boyu yalnız genlerle ilgili bir bilgi sayar; gövdenin uzunluğu bakılarak ya da ölçülerek görülür.",
+ "Bakla rengini gizli bir özellik sanır; baklanın yeşil olması dışarıdan gözlenir."],
+"Dışarıdan gözlenen özellikler fenotiptir; çiçeğin rengi, gövdenin boyu ve baklanın rengi bakılarak öğrenilir. Bitkinin taşıdığı genler ise genotiptir. Mor çiçekli bir bezelye MM de Mm de olabilir; bitkiye bakmak bu ikisini ayırmaya yetmez. Bu yüzden Ferhat Mm bilgisini laboratuvardan beklemelidir.",kurgu="KG1")
 # 4
 GEM["P04"]=("""One panel: a kitchen table, clean illustration. On the left, an open handwritten recipe book showing two pages, each page covered only with wavy grey scribble lines (no readable text) and a small hand-drawn sketch of a cake. On the right, a freshly baked round strawberry cake on a plate, with pink icing and three strawberries on top. No readable text, no numbers.""",[])
 q("model_benzetme","görselli","kolay",
@@ -352,13 +352,13 @@ q("gorus_degerlendirme","görselli","zor",
  "Sema'nın görüşü yanlıştır; aynı fenotip farklı genotiplerden oluşabilir."],
 "Sarı tohumlu bir bezelye SS ya da Ss olabilir; bu nedenle aynı renkte tohum veren bezelyelerin genotipi farklı olabilir ve Sema yanılmaktadır. Yeşil tohum çekinik özellik olduğu için yalnız ss genotipinde görülür; yeşil tohumlu bezelye saf döldür (Tarık doğru). Genotip bilinirse baskın genin varlığına bakılarak tohum rengi belirlenebilir (Zehra doğru).","P12")
 # 13
-q("hata_bulma","bağlam","kolay",
-"Sınava hazırlanan Oya, kalıtım kavramlarını defterine tanımlarıyla birlikte yazıyor. Arkadaşı tanımlardan birinin yanlış olduğunu fark ediyor.\n\n**Oya'nın defterindeki yanlış tanım hangisidir?**",
-["Saf döl: Bir karakterle ilgili gen çiftinde birbirinden farklı iki gen taşıyan bireydir.","Gen: Karakterlerin oluşumunu sağlayan, DNA üzerindeki kalıtım birimidir.","Fenotip: Bireyin gözlenebilen özelliklerinin tamamıdır.","Çekinik gen: Baskın genle bir arada olduğunda etkisini gösteremeyen gendir."],
-[None,"Gen, DNA'nın karakter oluşumunu sağlayan bölümüdür; tanım doğrudur.",
- "Fenotip bireyin dış görünüşü ve gözlenebilen özellikleridir; tanım doğrudur.",
- "Çekinik gen baskın genin yanında etkisini gösteremez; tanım doğrudur."],
-"Saf döl, bir karakterle ilgili gen çiftinde birbirinin aynısı iki gen taşıyan bireydir (SS ya da ss). Farklı iki gen taşıyan birey (Ss) ise melez döldür; Oya iki kavramı karıştırmıştır. Diğer tanımlar gen, fenotip ve çekinik gen kavramlarını doğru açıklar.")
+q("hipotez_sinama","uzun şıklı","zor",
+"Fen kulübünde Alperen, yeşil tohumlu bezelyelerin çekinik özellik taşıdığını öğrenince \"Bezelyede yeşil renk her zaman çekiniktir.\" diye bir kural yazıyor. Arkadaşı Sude, kuralın yanlış olduğunu tek bir tozlaştırma sonucuyla göstermek istiyor.\n\n**Sude'nin bulduğu sonuçlardan hangisi Alperen'in kuralını çürütür?**",
+["Yeşil ve sarı baklalı iki bitkinin çok sayıdaki yavrusunun hepsi yeşil baklalıdır.","Yeşil tohumlu iki bitkinin çok sayıdaki yavrusunun hepsi yeşil tohumludur.","Sarı tohumlu iki bitkinin yavrularından bazıları yeşil tohumludur.","Sarı baklalı iki bitkinin çok sayıdaki yavrusunun hepsi sarı baklalıdır."],
+[None,"Yavruların hepsinin yeşil olmasını baskınlık kanıtı sanır; çekinik özellikli iki bitkinin yavruları da yalnız çekinik özelliği gösterir.",
+ "Yeşilin ortaya çıkmasını baskınlık sanır; ebeveynlerde görülmeyip yavruda çıkan özellik çekiniktir ve kuralı destekler.",
+ "Sarının sürmesini kurala aykırı bulur; karşısında yeşil özellik bulunmadığı için hangisinin baskın olduğu anlaşılmaz."],
+"Kuralı çürütmek için yeşilin baskın olduğu bir örnek gerekir. Yeşil baklalı ve sarı baklalı bitkilerin yavruları iki rengin genlerini birlikte taşır; hepsinin yeşil baklalı olması yeşil baklanın sarıya baskın olduğunu gösterir. Demek ki yeşil renk tohumda çekinik, baklada baskındır; baskınlık renge değil karaktere göre belirlenir.",kurgu="KG10")
 # 14
 CIZ["P14"]=kartlar(["Farklı özellikteki\nsaf döl bitkileri\ntozlaştırdı.","Bitkileri birkaç döl\nkendi çiçek tozuyla\ntozlaştırıp saf döller\nelde etti.","Sonuçlardan özelliklerin\naktarılmasıyla ilgili\nçıkarımlar yaptı.","Oluşan yavruların\nözelliklerini gözleyip\nkaydetti."],
  ust=["1","2","3","4"],sut=2,w=2.8,h=1.5,fs=9.5,gen=(4.5,3.6))
@@ -388,14 +388,14 @@ q("model_benzetme","bağlam","orta",
  "Etkinlikte kromozom sayısı değil, tek bir karakterin genleri temsil edilmektedir."],
 "Her öğrenci biri anne, biri baba torbasından olmak üzere iki kart alır; bu, yavrunun her karakter için bir geni anneden, bir geni babadan almasına benzer. Yan yana duran iki kart (ör. Ss) öğrencinin o karakterle ilgili gen yapısını yani genotipini gösterir. Fenotip ise bu kartlara göre ortaya çıkacak görünüştür.")
 # 17
-CIZ["P17"]=cubukg(["Mor çiçekli","Beyaz çiçekli"],[150,50],"Bitki sayısı",renk="#8e24aa",ylim=(0,180),gen=(4.0,2.8),et=True)
+CIZ["P70"]=cubukg(["SS","Ss","ss"],[20,35,15],"Bitki sayısı",renk="#78909c",ylim=(0,42),xl="Tohum rengi genotipi",gen=(5.2,2.8))
 q("veri_yorumlama","grafikli","orta",
-"Bir botanik bahçesindeki 200 bezelye bitkisi çiçek rengine göre sayılıp grafiğe aktarılıyor. Bezelyede mor çiçek rengi baskın, beyaz çiçek rengi çekinik özelliktir.\n\n**Bahçeyle ilgili grafiğe göre aşağıdakilerden hangisi kesinlikle söylenebilir?**",
-["Beyaz çiçekli 50 bitkinin hepsi çiçek rengi bakımından saf döldür.","Mor çiçekli 150 bitkinin hepsi çiçek rengi bakımından saf döldür.","Mor çiçekli 150 bitkinin hepsi çiçek rengi bakımından melez döldür.","Bahçedeki bitkilerin hiçbiri beyaz çiçek rengi geni taşımaz."],
-[None,"Mor çiçekli bir bitki MM ya da Mm olabilir; hepsinin saf döl olduğu söylenemez.",
- "Mor çiçekli bitkilerden bazıları MM genotipinde saf döl olabilir; hepsinin melez olduğu söylenemez.",
- "Beyaz çiçekli 50 bitki iki beyaz çiçek geni taşır; ayrıca mor çiçekli melez bitkiler de bu geni taşır."],
-"Beyaz çiçek çekinik özellik olduğu için ancak iki çekinik gen bir arada olduğunda görülür; bu nedenle grafikteki beyaz çiçekli 50 bitkinin hepsi saf döldür. Mor çiçekli bitkiler ise saf döl (MM) ya da melez döl (Mm) olabilir; grafik bunu ayırt etmeye yetmez. Bu yüzden mor çiçekliler için B ve C seçeneklerindeki kesin yargılar verilemez.","P17")
+"Bir tarım enstitüsü, serasındaki 70 bezelye bitkisinin tohum rengi genotipini belirleyip grafiğe geçiriyor. Bezelyede sarı tohum rengi baskın, yeşil tohum rengi çekiniktir. Enstitü görevlisi, bitkileri görünüşlerine göre iki ayrı bölüme yerleştirecek.\n\n**Görevlinin sarı tohumlular bölümüne kaç bitki yerleştirmesi gerekir?**",
+["20","35","55","70"],
+["Yalnız iki baskın gen taşıyanları sarı tohumlu sayar; bir baskın gen de sarı rengin görülmesi için yeterlidir.",
+ "Yalnız melez dölleri sayar; SS genotipli bitkilerin tohumları da sarıdır.",None,
+ "Bütün bitkileri sayar; iki çekinik gen taşıyan 15 bitkinin tohumları yeşildir."],
+"Sarı tohum rengi baskın olduğu için en az bir S geni taşıyan bitkilerin tohumları sarı görünür. Grafikte 20 bitki SS, 35 bitki Ss genotiplidir; 20 + 35 = 55 bitki sarı tohumludur. ss genotipli 15 bitki ise yeşil tohumludur ve öteki bölüme yerleştirilir.","P70",sira=True,dogru="55",kurgu="KG7",islev="Öğrenci her genotipteki bitki sayısı bilgisini yalnız görselden alır.")
 # 18
 q("neden_sonuc","bağlam","orta",
 "Bir araştırmacı, genotipi aynı olan iki bezelye tohumunu ekiyor; birini bol ışıklı bir serada, diğerini az ışıklı bir depoda yetiştiriyor. Depodaki bitkinin yaprakları soluk renkli ve gövdesi zayıf kalıyor.\n\n**Genotipi aynı olan iki bitkinin görünüşünün farklı olmasının nedeni hangisidir?**",
@@ -405,26 +405,22 @@ q("neden_sonuc","bağlam","orta",
  "Genlerin baskınlığı çevreyle değişmez; ışık yalnız genlerin etkisinin ortaya çıkışını etkiler."],
 "Fenotip, bireyin genotipi ile içinde bulunduğu çevre koşullarının birlikte etkisiyle ortaya çıkar. İki bitkinin genotipi aynıdır; aralarındaki tek fark ışık miktarıdır. Bu nedenle depodaki bitkinin soluk ve zayıf görünmesi genlerinden değil, az ışıklı çevreden kaynaklanır.")
 # 19
-CIZ["P19"]=tab(["Bitki","Tohum rengi","Kendi tozuyla elde\nedilen tohum sayısı","Yeşil tohum\nsayısı"],
- [["1","Yeşil","120","120"],["2","Yeşil","96","96"],["3","Yeşil","134","134"],["4","Yeşil","108","108"]],gen=(5.6,2.1),sut=[.12,.2,.4,.28],fs=9)
-q("hipotez_sinama","tablolu","orta",
-"Lise öğrencisi Arif, \"Yeşil tohumlu bezelyeler tohum rengi bakımından saf döldür.\" hipotezini sınamak için dört yeşil tohumlu bezelyeyi kendi çiçek tozlarıyla tozlaştırıyor ve elde ettiği tohumları sayıyor.\n\n**Arif'in tablosundaki sonuçlar hipotez için ne gösterir?**",
-["Hipotezi destekler; dört bitkinin de bütün tohumları yeşil çıkmıştır.","Hipotezi çürütür; bitkilerin verdiği tohum sayıları birbirinden farklıdır.","Hipotezi destekler; bitkilerin hepsi yüzden fazla tohum vermiştir.","Hipotezi çürütür; tohumlardan hiçbiri sarı çıkmamıştır."],
-[None,"Tohum sayısının farklı olması tohum rengiyle ilgili hipotezi etkilemez.",
- "Tohum sayısının fazla olması saf döl olmayı göstermez; önemli olan tohumların rengidir.",
- "Hiç sarı tohum çıkmaması, bitkilerin sarı gen taşımadığını gösterir; bu hipotezi destekler."],
-"Saf döl bir bitki kendi tozuyla tozlaştığında yalnız kendi özelliğini taşıyan tohumlar verir. Tabloda her bitkinin elde edilen tohum sayısı ile yeşil tohum sayısı eşittir; yani tohumların tamamı yeşildir. Bu sonuç, yeşil tohumlu bitkilerin sarı gen taşımadığını ve saf döl olduğunu söyleyen hipotezi destekler.","P19")
+CIZ["P71"]=tab(["Çift","Ebeveynlerin tüyleri","Yavruların tüyleri"],[["1","Kısa tüylü ile kısa tüylü","14 kısa, 5 uzun"],["2","Uzun tüylü ile uzun tüylü","17 uzun"],["3","Kısa tüylü ile uzun tüylü","18 kısa"],["4","Kısa tüylü ile uzun tüylü","9 kısa, 8 uzun"]],gen=(6,2.2))
+q("kanit_secme","tablolu","zor",
+"Tavşan yetiştiren Hüseyin Bey, tüy uzunluğu için kısa tüyün mü yoksa uzun tüyün mü baskın olduğunu bilmiyor. Dört tavşan çiftinin birkaç yılda doğan bütün yavrularını kaydedip bir veterinere gösteriyor.\n\n**Hüseyin Bey'in kayıtlarında hangi çiftler, baskın özelliği tek başına gösteren kanıttır?**",
+["1 ve 3","2 ve 4","3 ve 4","Yalnız 3"],
+[None,"Yavruların ebeveynlere benzemesini kanıt sanır; 2'de karşılaştırılacak ikinci özellik yoktur, 4'te iki özellik de görülür.",
+ "Farklı tüylü ebeveynleri yeterli sayar; 4. çiftin yavrularında iki özellik de görüldüğü için hangisinin baskın olduğu ayrılamaz.",
+ "Yalnız farklı ebeveynlere bakar; 1. çiftte uzun tüyün gizli kalıp yavruda çıkması da uzun tüyün çekinik olduğunu gösterir."],
+"1. çiftte iki ebeveyn de kısa tüylüdür ama uzun tüylü yavrular doğmuştur. Ebeveynlerde gizli kalıp yavruda ortaya çıkan özellik çekiniktir; demek ki kısa tüy baskındır. 3. çiftte iki özellikten gelen genler karşılaşmış, 18 yavrunun hepsi kısa tüylü olmuştur. 2. ve 4. çiftin sonuçları ise iki olasılıkla da açıklanabilir.","P71",kurgu="KG18",islev="Öğrenci ebeveynlerin ve yavruların tüy uzunluğu bilgisini yalnız görselden alır.")
 # 20
-q("deney_tasarimi","uzun şıklı","zor",
-"Bir öğrenci, mor çiçekli bir bezelye bitkisinin çiçek rengi bakımından saf döl mü yoksa melez döl mü olduğunu belirlemek istiyor. Bezelyede mor çiçek rengi baskın, beyaz çekinik özelliktir.\n\n**Öğrencinin amacına en uygun plan hangisidir?**",
-["Bitkiyi kendi çiçek tozuyla tozlaştırıp elde edilen tohumları ekmek ve yeni bitkiler arasında beyaz çiçekli olan olup olmadığını gözlemek",
- "Bitkinin çiçeklerini başka mor çiçekli bitkilerin çiçekleriyle renk bakımından karşılaştırıp hangisinin daha koyu olduğuna bakmak",
- "Bitkiyi farklı ışık koşullarında yetiştirip çiçek renginin değişip değişmediğini birkaç hafta boyunca gözlemek",
- "Bitkinin tohumlarının rengine ve şekline bakarak çiçek rengi genlerinin saf olup olmadığına karar vermek"],
-[None,"Mor çiçekli saf döl ile melez döl aynı renkte çiçek açar; renk tonu karşılaştırması genotipi göstermez.",
- "Işık koşulları genotipi değiştirmez; bu plan saf ya da melez olmayı ayırt etmez.",
- "Tohum rengi ve şekli başka karakterlerdir; çiçek rengi genleri hakkında bilgi vermez."],
-"Mor çiçekli saf döl (MM) ve melez döl (Mm) aynı görünüşe sahip olduğundan fark ancak sonraki döllerde ortaya çıkar. Bitki kendi tozuyla tozlaştırıldığında melez dölse taşıdığı çekinik gen bazı yavrularda bir araya gelir ve beyaz çiçekli bitkiler görülür; saf dölse yalnız mor çiçekli bitkiler oluşur. B ve D planları bitkinin görünüşüne bakar; görünüş genotipi ayırt etmeye yetmez.")
+q("kural_uygulama","bağlam","zor",
+"Bir tohum bankası, hem sarı hem düzgün olan bezelye tohumlarını genotiplerine göre ayrı kavanozlarda saklayacak. Sarı tohum (S) yeşile (s), düzgün tohum (D) buruşuğa (d) baskındır. Görevli Yağmur, olası her genotip için bir kavanoz etiketi yazacak.\n\n**Yağmur'un en az kaç farklı etiket yazması gerekir?**",
+["1","2","4","9"],
+["Aynı görünen tohumların genotipini de aynı sanır; baskın özellik saf dölde de melez dölde de görülür.",
+ "Yalnız SS DD ile Ss Dd'yi düşünür; bir karakterde saf, ötekinde melez olan tohumları atlar.",None,
+ "İki karakter için yazılabilecek bütün genotipleri sayar; bunların içinde yeşil ya da buruşuk tohumlar da vardır."],
+"Sarı tohumun genotipi SS ya da Ss, düzgün tohumun genotipi DD ya da Dd olabilir. Her renk genotipi iki şekil genotipiyle birlikte bulunabilir: SS DD, SS Dd, Ss DD ve Ss Dd. Dördü de sarı ve düzgün görünür. Bu yüzden görünüşü aynı olan bu tohumlar için 4 farklı etiket gerekir.",sira=True,dogru="4",kurgu="KG13")
 # 21
 def _p21(ax):
     _cicek(ax,0,1.4,.42,"mor"); _cicek(ax,2.4,1.4,.42,"beyaz")
@@ -452,14 +448,25 @@ q("kural_uygulama","görselli","kolay",
  "Bir karakter için tek gen değil, iki genden oluşan gen çifti bulunur."],
 "Fotoğraftaki bitkinin baklaları sarıdır ve sarı bakla rengi çekinik bir özelliktir. Çekinik özellik ancak iki çekinik gen bir arada bulunduğunda görüldüğü için bitkinin genotipi yy olmalıdır. YY ve Yy genotiplerinde baskın yeşil gen bulunduğundan baklalar yeşil olurdu.","P22")
 # 23
-CIZ["P23"]=kcift([(.82,"M"),(.5,"b"),(.18,"K")],[(.82,"m"),(.5,"b"),(.18,"K")],gen=(2.8,3.1))
-q("olumsuz_kok","görselli","orta",
-"Bir genetik sergisinde bir bezelye bitkisinin karşılıklı iki kromozomu ve üç karakterin genleri gösterilmiş. M: mor çiçek, m: beyaz çiçek; B: düz bakla, b: boğumlu bakla; K: yanda (gövde boyunca) çiçek, k: uçta çiçek genini gösteriyor.\n\n**Sergilenen şemaya göre bu bitki için aşağıdakilerden hangisi <u>söylenemez</u>?**",
-["Çiçekleri beyazdır.","Baklaları boğumludur.","Bakla şekli bakımından saf döldür.","Çiçek konumu bakımından saf döldür."],
-[None,"İki kromozomda da b geni vardır; çekinik özellik ortaya çıkar ve baklalar boğumludur.",
- "Bakla şekli için iki gen de b'dir; bitki bu karakter bakımından saf döldür.",
- "Çiçek konumu için iki gen de K'dir; bitki bu karakter bakımından saf döldür."],
-"Çiçek rengi için bitkide bir M, bir m geni vardır; baskın M geni etkisini gösterir ve çiçekler mor olur. Bu nedenle \"Çiçekleri beyazdır.\" ifadesi söylenemez. Bakla şekli için iki çekinik b, çiçek konumu için iki baskın K geni bulunduğundan bitki bu iki karakter bakımından saf döldür.","P23")
+def _p72(ax):
+    K="#4a148c"; B="#ffffff"
+    satir=[("Çiçek rengi",K,K),("Tohum rengi",K,B),("Tohum şekli",B,B),("Bakla rengi",B,K),("Bakla şekli",K,K),("Gövde boyu",K,B)]
+    for x,t in ((0,"Anneden\ngelen"),(1.3,"Babadan\ngelen")):
+        ax.plot([x,x],[.5,-5.5],c="#8d6e63",lw=2.2,zorder=1); ax.text(x,.75,t,ha="center",va="bottom",fontsize=9.5)
+    for i,(ad,a,b) in enumerate(satir):
+        for x,r in ((0,a),(1.3,b)): ax.add_patch(mp.Circle((x,-i),.33,fc=r,ec="#222",lw=1.4,zorder=3))
+        ax.text(-.75,-i,ad,ha="right",va="center",fontsize=10)
+    for y,r,t in ((-1.8,K,"Baskın gen"),(-2.8,B,"Çekinik gen")):
+        ax.add_patch(mp.Circle((2.9,y),.28,fc=r,ec="#222",lw=1.4)); ax.text(3.4,y,t,va="center",fontsize=10)
+    ax.set_xlim(-3.1,5.9); ax.set_ylim(-5.8,2.1); ax.set_aspect("equal"); ax.axis("off")
+CIZ["P72"]=(_p72,(4.8,4.2))
+q("model_yorumlama","görselli","orta",
+"Takı tasarımcısı Işıl, bir bezelye bitkisinin altı karakterine ait genleri iki boncuk dizisiyle gösteriyor. Dizilerdeki aynı sırada duran iki boncuk, bir karakterin gen çiftini oluşturuyor.\n\n**Işıl'ın modelindeki bitki kaç karakterde baskın özelliği gösterir ama yavrularına çekinik gen de aktarabilir?**",
+["2","3","4","5"],
+["İki baskın gen taşıyan karakterleri sayar; bu karakterlerde yavruya aktarılacak çekinik gen yoktur.",None,
+ "Çekinik gen bulunan bütün karakterleri sayar; tohum şeklinde iki gen de çekinik olduğu için çekinik özellik görülür.",
+ "Baskın özellik görülen bütün karakterleri sayar; iki baskın gen taşıyanları ayırmaz."],
+"Baskın özelliğin görülüp çekinik genin de aktarılabilmesi için gen çiftinde bir baskın, bir çekinik gen bulunmalıdır; yani bitki o karakterde melez döl olmalıdır. Modelde tohum rengi, bakla rengi ve gövde boyu böyledir. Çiçek rengi ile bakla şeklinde iki gen de baskın, tohum şeklinde iki gen de çekiniktir. Sonuç 3'tür.","P72",sira=True,dogru="3",kurgu="KG8",islev="Öğrenci her karakterin gen çifti bilgisini yalnız görselden alır.")
 # 24
 CIZ["P24"]=tab(["Bitki","Tohum şekli genotipi","Tohum şekli"],
  [["1","DD","Düzgün"],["2","Dd","Düzgün"],["3","dd","Buruşuk"],["4","Dd","Buruşuk"]],gen=(4.6,2.1),sut=[.18,.46,.36],fs=9.5)
@@ -531,11 +538,11 @@ q("neden_sonuc","görselli","orta",
 # 30
 q("varsayim","bağlam","zor",
 "Bezelyede sarı tohum rengi baskın, yeşil tohum rengi çekinik olduğu için yeşil tohumlu bezelyelerin hepsi tohum rengi bakımından saf döldür. Bir öğretmen öğrencilerine \"Baskınlık ilişkisi tam tersi olsaydı ne değişirdi?\" diye soruyor.\n\n**Bezelyede yeşil tohum rengi sarıya baskın olsaydı aşağıdakilerden hangisi doğru olurdu?**",
-["Yeşil tohumlu bezelyelerin bir kısmı melez döl olabilir, sarı tohumlu bezelyelerin hepsi saf döl olurdu.","Yeşil tohumlu bezelyelerin hepsi yine saf döl olurdu.","Sarı tohumlu bezelyeler melez döl olurdu.","Hiçbir bezelye tohum rengi bakımından saf döl olmazdı."],
+["Sarı tohumlu bezelyelerin hepsi saf döl olurdu.","Yeşil tohumlu bezelyelerin hepsi yine saf döl olurdu.","Sarı tohumlu bezelyeler melez döl olurdu.","Hiçbir bezelye tohum rengi bakımından saf döl olmazdı."],
 [None,"Yeşil baskın olsaydı yeşil tohumlu bir bezelye iki yeşil gen de, bir yeşil bir sarı gen de taşıyabilirdi.",
  "Sarı çekinik olacağı için sarı tohumlu bezelyeler iki sarı gen taşıyan saf döller olurdu.",
  "İki aynı gen taşıyan bezelyeler, baskınlık ne olursa olsun saf döldür."],
-"Çekinik bir özelliği gösteren birey iki çekinik gen taşıdığı için her zaman saf döldür; baskın özelliği gösteren birey ise saf da melez de olabilir. Yeşil baskın olsaydı yeşil tohumlu bezelyeler saf ya da melez olabilir, çekinik olan sarı tohumlu bezelyelerin hepsi ise saf döl olurdu. Böylece bugün yeşil tohumlular için söylenen kesinlik sarı tohumlulara geçerdi.")
+"Çekinik bir özelliği gösteren birey iki çekinik gen taşıdığı için her zaman saf döldür; baskın özelliği gösteren birey ise saf da melez de olabilir. Yeşil baskın olsaydı yeşil tohumlu bezelyeler saf ya da melez olabilir, çekinik olan sarı tohumlu bezelyelerin hepsi ise saf döl olurdu. Böylece bugün yeşil tohumlular için söylenen kesinlik sarı tohumlulara geçerdi.",kurgu="KG5")
 # 31
 q("oncullu","öncüllü","zor",
 "Ziraat mühendisi Okan Bey, gövde boyu bakımından melez döl olan uzun gövdeli bir bezelye bitkisi hakkında öğrencilere üç bilgi veriyor. Bezelyede uzun gövde (U) baskın, kısa gövde (u) çekinik özelliktir.\n\nI. Bitkinin gövde boyuyla ilgili gen çiftindeki genler birbirinden farklıdır.\nII. Bitki, taşıdığı çekinik genin özelliği olan kısa gövdeyi gösterir.\nIII. Bitki kendi çiçek tozuyla tozlaşırsa yavruları arasında kısa gövdeli bitkiler görülebilir.\n\n**Okan Bey'in verdiği bilgilerden hangileri doğrudur?**",
@@ -558,14 +565,14 @@ def _p33(ax):
     ax.text(2.1,.4,"Bezelyede tohum renginin\noluşumunu sağlayan bölüm",va="center",fontsize=9.5)
     ax.text(0,-2.25,"Bezelyenin bir kromozomu",ha="center",fontsize=9.5,weight="bold")
     ax.set_xlim(-1.4,5.6); ax.set_ylim(-2.5,2.0); ax.set_aspect("equal"); ax.axis("off")
-CIZ["P33"]=(_p33,(4.4,2.9))
+GEM["P73"]=("""Four panels in a row, realistic natural photographs of the same friendly adult domestic cat in the same bright room, each panel a close-up of one feature. Panel 1: the cat's front paw wrapped in a clean white bandage. Panel 2: the cat's neck wearing a plain red collar with no tag. Panel 3: the cat's side showing its dark striped tabby fur pattern. Panel 4: one ear of the cat with a small healed notch missing from its edge. No people, no blood, no text, no letters, no numbers.""",["K","L","M","N"])
 q("kavram_iliskisi","görselli","kolay",
-"Bir genetik dergisinde, bezelyenin bir kromozomu üzerinde bir bölüm turuncu renkle işaretlenmiş ve K harfiyle gösterilmiş.\n\n**Dergideki şemada K ile gösterilen yapı hangisidir?**",
-["Gen","Fenotip","Genotip","Kromozom çifti"],
-[None,"Fenotip gözle görülebilen özelliktir; kromozom üzerinde bir bölüm değildir.",
- "Genotip bireyin gen yapısının tamamını ifade eder; kromozomdaki tek bir bölüm değildir.",
- "Şemada tek bir kromozom ve onun üzerindeki küçük bir bölüm gösterilmiştir."],
-"Gen, kromozomdaki DNA üzerinde bulunan ve bir karakterin oluşumunu sağlayan bölümdür. Şemada K, kromozomun küçük bir bölümünü gösterir ve tohum renginin oluşumunu sağlar; bu nedenle K bir gendir. Tohumun sarı ya da yeşil görünmesi ise bu genin etkisiyle oluşan fenotiptir.","P33")
+"Barınaktan sahiplenilen bir kedi yakında yavrulayacak. Veteriner, kediyi muayene ederken dört fotoğraf çekiyor ve kedinin sahibi Zeynep'e bunlardan yalnız birinde genlerin oluşturduğu bir karakter görüldüğünü söylüyor.\n\n**Veterinerin fotoğraflarından hangisinde yavrulara genlerle aktarılabilecek bir özellik vardır?**",
+["K","L","M","N"],
+["Vücuttaki her durumu kalıtsal sanır; patideki sargı sonradan takılmıştır, genlerle ilgisi yoktur.",
+ "Kedide hep görülen her şeyi karakter sanır; tasma insanın taktığı bir eşyadır.",None,
+ "Kalıcı olan her izi kalıtsal sanır; kulaktaki çentik sonradan yaralanmayla oluşmuş, genleri değiştirmemiştir."],
+"Karakter, genlerin oluşumunu sağladığı ve anne babadan yavruya aktarılabilen özelliktir. Tüylerin çizgili desenli olması genlerle belirlenir ve yavrularda da görülebilir. Sargı ve tasma sonradan takılmıştır. Kulaktaki çentik kalıcı olsa da yaralanmayla oluşmuştur; yavrular çentikli kulakla doğmaz.","P73",sira=True,dogru="M",kurgu="KG1",islev="Öğrenci kedinin her fotoğraftaki özelliği bilgisini yalnız görselden alır.")
 # 34
 def _p34(ax):
     T=[("sarı",False),("sarı",True),("yeşil",False),("yeşil",True)]
@@ -616,18 +623,18 @@ q("karsilastirma","görselli","orta",
  "Genotipler farklıdır (SS ve Ss); fenotip ise aynıdır."],
 "1. bitkinin iki kromozomunda da S geni vardır (SS); 2. bitkide ise bir S ve bir s geni bulunur (Ss). İki bitkide de baskın S geni olduğu için tohumların ikisi de sarıdır, yani fenotipleri aynıdır. Fark, yeşil tohum geninin yalnız 2. bitkide bulunması ve bu bitkinin melez döl olmasıdır.","P37")
 # 38
-q("olumsuz_kok","bağlam","kolay",
-"Bir fen öğretmeni, baskın gen kavramını pekiştirmek için sınıfa dört ifade okuyor ve öğrencilerden yanlış olanı bulmalarını istiyor.\n\n**Öğretmenin okuduğu ifadelerden hangisi baskın gen için <u>söylenemez</u>?**",
-["Yalnız saf döl bireylerde etkisini gösterebilir.","Çekinik genle bir arada olduğunda etkisini gösterir.","Genotip yazılırken büyük harfle gösterilir.","Anne ya da babadan yavruya aktarılabilir."],
-[None,"Baskın genin tanımı budur; ifade doğrudur.",
- "Baskın gen büyük, çekinik gen küçük harfle gösterilir; ifade doğrudur.",
- "Bütün genler gibi baskın gen de ebeveynlerden yavruya aktarılır; ifade doğrudur."],
-"Baskın gen, gen çiftinde ister kendisi gibi bir baskın genle ister bir çekinik genle bulunsun etkisini gösterir. Bu nedenle baskın gen melez döl bireylerde de etkisini gösterir; A ifadesi yanlıştır. Diğer ifadeler baskın genin etkisini, gösterimini ve aktarılmasını doğru anlatır.")
+q("bilgi_yeterliligi","bağlam","orta",
+"Fide satan Elif, henüz bakla vermemiş bir bezelye fidesinin ileride hangi renkte bakla vereceğini müşterisine kesin olarak söylemek istiyor. Bezelyede yeşil bakla rengi sarıya baskındır. Elif'in, fidenin üreticisine yalnız bir soru sorma hakkı var.\n\n**Aşağıdaki yanıtlardan hangisi Elif'in bakla rengini kesin söylemesine yeter?**",
+["\"Bakla rengi genlerinden biri baskındır.\"","\"Bakla rengi genlerinden biri çekiniktir.\"","\"Bu fidenin annesi yeşil baklalıydı.\"","\"Bu fidenin tohumu yeşil renkliydi.\""],
+[None,"Tek bir çekinik genin sarı baklaya yettiğini sanır; öteki gen baskınsa baklalar yeşil olur.",
+ "Yavrunun annesine benzeyeceğini kesin sanır; anne çekinik gen taşıyor ve bunu fideye aktarmış olabilir.",
+ "Tohum rengi ile bakla rengini aynı karakter sanır; bunlar farklı genlerle belirlenir."],
+"Baskın gen, yanındaki gen baskın da olsa çekinik de olsa etkisini gösterir. Bu yüzden genlerden birinin baskın olduğunu bilmek yeşil bakla için yeterlidir; ikinci geni bilmeye gerek yoktur. Çekinik gen bilgisi tek başına yetmez, çünkü öteki gen sonucu değiştirir. Annenin görünüşü ve tohum rengi de kesin sonuç vermez.",kurgu="KG9")
 # 39
 GEM["P39"]=("""One panel: a garden bed of pea plants on a sunny day, clean textbook illustration. Several pea flowers on the plants are each covered with a small white paper bag tied loosely at the base with string. A bee is flying near an uncovered flower on another plant in the background. A pair of small tweezers and a fine paintbrush lie on a wooden plank beside the bed. No people, no text, no numbers.""",[])
 q("neden_sonuc","görselli","kolay",
 "Bir botanik bahçesinde, bezelyelerle kalıtım deneyi yapan araştırmacılar bazı çiçeklerin üzerini küçük kâğıt torbalarla örtüyor.\n\n**Araştırmacıların çiçeklerin üzerini torbayla örtmesinin nedeni hangisidir?**",
-["Böceklerin ya da rüzgârın başka bitkilerden istenmeyen çiçek tozu getirmesini engellemek","Çiçeklerin güneş ışığından hiç yararlanmamasını sağlamak","Çiçeklerin rengini değiştirerek yeni fenotipler elde etmek","Bitkilerin genotipini torba içinde değiştirmek"],
+["Başka bitkilerden istenmeyen çiçek tozu gelmesini engellemek","Çiçeklerin güneş ışığından hiç yararlanmamasını sağlamak","Çiçeklerin rengini değiştirerek yeni fenotipler elde etmek","Bitkilerin genotipini torba içinde değiştirmek"],
 [None,"Torba yalnız çiçeği örter; bitkinin yaprakları güneş ışığından yararlanmaya devam eder.",
  "Torba çiçek tozunun giriş çıkışını denetler; çiçeklerin rengini değiştirmez.",
  "Torba bitkinin genlerini değiştiremez; yalnız hangi çiçek tozuyla tozlaşacağını denetler."],
@@ -660,12 +667,12 @@ q("oncullu","öncüllü","zor",
 ONC,["II de kesinlikle doğrudur; M'nin beyaz çiçekleri çekinik bir özelliktir.",None,"III kesin değildir; K'nin çiçekleri yanda dizilmiştir ve bu baskın bir özelliktir.","I de kesinlikle doğrudur; ayrıca III kesin değildir."],
 "L kısa gövdelidir; kısa gövde çekinik olduğu için L bu karakter bakımından kesinlikle saf döldür (I). M beyaz çiçeklidir; beyaz çiçek çekinik olduğundan M çiçek rengi bakımından saf döldür (II). K'nin çiçekleri gövde boyunca yanda dizilmiştir; bu baskın özellik saf döllerde de melez döllerde de görülebileceği için III kesin değildir.","P42",sira=True,dogru="I ve II")
 # 43
-CIZ["P43"]=tab(["No","İfade","Hande'nin işareti"],
+CIZ["P43"]=tab(["No","İfade","İşaret"],
  [["1","Genotipi aynı olan bireylerin fenotipi aynı ortamda aynı olur.","D"],
   ["2","Saf döl bireyler yalnız baskın genler taşır.","D"],
   ["3","Gen çiftindeki genlerden biri anneden, diğeri babadan gelir.","D"],
   ["4","Melez döl bireyler çekinik geni yavrularına aktarabilir.","Y"],
-  ["5","Bezelyede kısa gövdeli bitkiler gövde boyu bakımından saf döldür.","D"]],gen=(6,2.5),sut=[.07,.73,.2],fs=9)
+  ["5","Kısa gövdeli bezelyeler gövde boyu bakımından saf döldür.","D"]],gen=(6,2.5),sut=[.07,.73,.2],fs=9)
 q("dy_dizisi","görselli","zor",
 "Bir kalıtım sınavında her ifade doğru (D) ya da yanlış (Y) olarak işaretleniyor; her doğru işaret 4 puan, yanlış işaret 0 puan değerinde. Bezelyede uzun gövde kısa gövdeye baskındır. Hande'nin işaretleri tabloda verilmiş.\n\n**Tabloya göre Hande bu bölümden kaç puan alır?**",
 ["12","8","16","20"],
@@ -682,13 +689,13 @@ q("gorus_degerlendirme","bağlam","orta",
  "Emre melez dölü kalıtımdaki anlamıyla doğru tanımlamıştır."],
 "Kalıtımda melez döl, bir karakter için gen çiftinde birbirinden farklı iki gen taşıyan bireydir; örneğin Ss genotipli bezelye. Bu birey de bir bezelyedir ve iki farklı türün çiftleşmesiyle ilgili değildir. Bu nedenle Emre haklı, Deniz ise kelimenin günlük kullanımını kalıtım kavramıyla karıştırmıştır.")
 # 45
-q("karsilastirma","bağlam","kolay",
-"Kalıtım konusunu işleyen Ayten Hanım, baskın ve çekinik genleri karşılaştırmak için tahtaya iki sütunlu bir tablo çiziyor ve öğrencilerinden iki gen türü için ortak olan bir özelliği bulmalarını istiyor.\n\n**Aşağıdakilerden hangisi baskın ve çekinik genlerin ortak özelliğidir?**",
-["İkisi de karakterlerin oluşumunda görev alır ve anne-babadan yavruya aktarılır.","İkisi de melez döl bireylerde etkisini gösterir.","İkisi de büyük harfle gösterilir.","İkisi de yalnız saf döl bireylerde bulunur."],
-[None,"Melez dölde yalnız baskın gen etkisini gösterir; çekinik genin etkisi görülmez.",
- "Baskın gen büyük, çekinik gen küçük harfle gösterilir.",
- "İki gen türü de melez döllerde bir arada bulunabilir."],
-"Baskın ve çekinik genler, DNA'nın karakter oluşumunu sağlayan bölümleridir ve üreme hücreleriyle anne-babadan yavruya aktarılır. Aralarındaki fark etkilerini gösterme biçimindedir: baskın gen çekinik genle bir aradayken de etkisini gösterir, çekinik gen ise gösteremez. Bu nedenle B seçeneği yalnız baskın gen için doğrudur.")
+q("cikarim","bağlam","kolay",
+"Bir araştırmacı, sarı tohumdan yetişen bir bezelyenin tohum rengi genotipini Ss olarak belirliyor. Ardından aynı bitkinin yaprağından bir hücre alıp çekirdeğindeki tohum rengi genlerini inceliyor. Yapraklar yeşil, tohumlar sarı.\n\n**Araştırmacının yaprak hücresinde hangi genleri bulması beklenir?**",
+["S ve s genlerinin ikisini","Yalnız S genini","Yalnız s genini","Tohum rengi geni bulamaması"],
+[None,"Yalnız etkisi görülen genin hücrede bulunduğunu sanır; çekinik gen etkisini göstermese de hücrede vardır.",
+ "Yaprağın yeşil olmasını yeşil tohum genine bağlar; yaprak rengi ile tohum rengi farklı karakterlerdir.",
+ "Tohum rengi geninin yalnız tohumda bulunduğunu sanır; bitkinin vücut hücreleri aynı genotipi taşır."],
+"Bir bitkinin vücut hücreleri aynı kalıtsal bilgiyi taşır; genotip organdan organa değişmez. Bitkinin tohum rengi genotipi Ss olduğuna göre yaprak hücresinde de bir S, bir s geni bulunur. Çekinik s geninin etkisinin görülmemesi yok olduğu anlamına gelmez. Yaprağın yeşil olması ise başka bir karakterdir.",kurgu="KG2")
 # 46
 CIZ["P46"]=tab(["Kavram","Bezelyeden örnek"],
  [["Fenotip","Buruşuk tohum"],["Genotip","Dd"],["Saf döl","DD genotipli bezelye"],["Melez döl","dd genotipli bezelye"]],gen=(4.6,2.1),sut=[.36,.64],fs=9.5)
@@ -726,15 +733,14 @@ q("bilimin_dogasi","bağlam","orta",
  "Mendel'in bulguları başka bilim insanlarının çalışmalarıyla birlikte güç kazanmıştır."],
 "Mendel'in sonuçları ilk yayımlandığında geniş kabul görmemiş, ancak başka bilim insanlarının bağımsız araştırmalarında benzer sonuçlar elde edilince önem kazanmıştır. Bu durum, bilimsel bilginin tekrarlanabilir ve sınanabilir olduğunu, farklı araştırmalarla desteklendikçe güçlendiğini gösterir.")
 # 50
-CIZ["P50"]=tab(["Paket","Tohum görünüşü","Paket üzerindeki bilgi"],
- [["1","Düzgün","Soyu bilinmiyor"],["2","Buruşuk","Soyu bilinmiyor"],["3","Düzgün","Melez döl bitkiden toplandı"],["4","Düzgün","Ebeveynlerinden biri buruşuk tohumlu"]],gen=(5.6,2.1),sut=[.12,.28,.6],fs=9)
-q("karar_tercih","tablolu","kolay",
-"Bahçesine bezelye ekecek olan Neşe Hanım, kendi çiçek tozuyla tozlaştığında yalnız buruşuk tohum verecek bitkiler yetiştirmek istiyor. Bezelyede düzgün tohum buruşuğa baskındır.\n\n**Neşe Hanım'ın tablodaki paketlerden hangisini seçmesi gerekir?**",
-["2","1","3","4"],
-[None,"Düzgün tohumdan çıkan bitki buruşuk tohum geni taşımıyor olabilir ya da melez olabilir; yalnız buruşuk tohum vereceği söylenemez.",
- "Melez döl bitkiden toplanan düzgün tohumlar baskın geni taşır; bunlardan yetişen bitkiler yalnız buruşuk tohum veremez.",
- "Düzgün tohum baskın geni taşıdığı için bu tohumdan yetişen bitki yalnız buruşuk tohum veremez."],
-"Buruşuk tohum çekinik bir özelliktir ve yalnız iki çekinik gen taşıyan saf döllerde görülür. 2. paketteki buruşuk tohumların hepsi bu nedenle saf döldür ve bunlardan yetişen bitkiler kendi tozuyla tozlaştığında yalnız buruşuk tohum verir. Düzgün tohumlar baskın gen taşıdığından soyları ne olursa olsun yalnız buruşuk tohum veremez.","P50")
+CIZ["P74"]=tab(["Bitki","Etikette okunan","Bitkiyle ilgili not"],[["K","S ■","Tohumları sarı"],["L","■ s","Tohumları yeşil"],["M","■ s","Tohumları sarı"],["N","S ■","Kendi tozuyla yeşil tohum da verdi"]],gen=(6,2.2))
+q("bilgi_yeterliligi","tablolu","orta",
+"Botanik bahçesindeki etiketler yağmurda ıslanmış ve dört bezelyenin tohum rengi genotipindeki harflerden biri silinmiş. Bahçıvan Kemal, silinen harfleri bitkilerle ilgili notlardan bulmaya çalışıyor. Sarı tohum (S) yeşile (s) baskındır.\n\n**Kemal hangi bitkinin silinen harfini kesin olarak <u>yazamaz</u>?**",
+["K","L","M","N"],
+[None,"Yeşil tohumun iki genotipte görülebileceğini sanır; çekinik özellik için iki gen de s olmalıdır.",
+ "Yanında s geni olan bitkinin yeşil tohum vereceğini sanır; tohumlar sarı olduğuna göre silinen harf S'dir.",
+ "Yavru bilgisini genotiple ilişkilendirmez; yeşil tohum verebilmesi bitkide s geni bulunduğunu gösterir."],
+"L'nin tohumları yeşildir; genotipi ss, silinen harf s'dir. M'de s vardır ama tohumlar sarıdır; silinen harf S'dir. N yeşil tohum da verdiği için s geni taşır; silinen harf s'dir. K'de ise S geninin yanında S de s de bulunsa tohumlar sarı olur; bu yüzden silinen harf kesin yazılamaz.","P74",kurgu="KG9",islev="Öğrenci etiketlerde kalan harf ve bitki notu bilgisini yalnız görselden alır.")
 
 # ===================== OYSS =====================
 # O1 — deney tasarlatan
@@ -780,7 +786,7 @@ o("deney_yorumlama","orta",
   "Saf döl bitkilerden ikisini doğru gerekçeyle yazan cevap 1 puan."),
  ("2. bitkinin genotipini harflerle (M, m) yazıp bu sonuca nasıl ulaştığınızı açıklayınız.","Mm. Bitki mor çiçeklidir ama yavruları arasında beyaz çiçekliler çıkmıştır; bu, bitkinin beyaz çiçek genini çekinik hâlde taşıdığını gösterir.",3,
   "Mm yazıp gerekçede yalnız \"beyaz yavru çıktı\" diyerek çekinik genin taşındığını açıklamayan cevap 2 puan; genotipi yanlış yazıp beyaz yavrulara dikkat çeken cevap 1 puan."),
- ("3. bitkinin genotipini yavrulara bakmadan da söyleyebilir miydiniz? Açıklayınız.","Evet; beyaz çiçek çekinik bir özellik olduğu için yalnız iki çekinik gen bir aradayken görülür. Beyaz çiçekli bitki mm genotiplidir.",2,
+ ("3. bitkinin genotipinin yavrulara bakmadan da söylenip söylenemeyeceğini açıklayınız.","Evet; beyaz çiçek çekinik bir özellik olduğu için yalnız iki çekinik gen bir aradayken görülür. Beyaz çiçekli bitki mm genotiplidir.",2,
   "\"Evet\" deyip çekinik özelliğin yalnız mm genotipinde görüldüğünü açıklamayan cevap 1 puan.")],"P54")
 # O5 — model tasarlatan
 GEM["P55"]=("""One panel: classroom craft materials on a table, top view, clean illustration. Two small cloth drawstring bags, one blue and one red; a bowl of large purple beads; a bowl of large white beads; a few short pieces of string; a small stack of blank white index cards; two pencils. No people, no text, no numbers.""",[])
@@ -790,7 +796,7 @@ o("model_tasarimi","orta",
   "Boncukları genlerle doğru eşleştirip torbaların anne-baba kaynağını göstermesini belirtmeyen cevap 1 puan."),
  ("Oyunda bir öğrencinin \"yavru bezelye\"nin genotipini ve fenotipini nasıl belirleyeceğini adım adım yazınız.","Öğrenci gözü kapalı her torbadan bir boncuk çeker ve iki boncuğu ipe dizer; bu iki boncuk yavrunun genotipidir (MM, Mm ya da mm). Dizide en az bir mor boncuk varsa yavru mor çiçekli, iki boncuk da beyazsa beyaz çiçekli kabul edilir ve sonuç karta yazılır.",3,
   "Her torbadan bir boncuk çekmeyi ve genotip yazmayı doğru anlatıp fenotipin baskınlığa göre belirlenmesini açıklamayan cevap 2 puan; yalnız \"boncuk çekeriz\" diyen cevap 1 puan."),
- ("Oyunda saf döl ve melez döl yavruları nasıl tanınır? Açıklayınız.","İpe dizilen iki boncuk aynı renkteyse (iki mor ya da iki beyaz) yavru saf döl, farklı renkteyse (bir mor bir beyaz) melez döldür.",2,
+ ("Oyunda saf döl ve melez döl yavruların nasıl tanınacağını açıklayınız.","İpe dizilen iki boncuk aynı renkteyse (iki mor ya da iki beyaz) yavru saf döl, farklı renkteyse (bir mor bir beyaz) melez döldür.",2,
   "Yalnız saf ya da yalnız melez dölün nasıl tanınacağını yazan cevap 1 puan.")],"P55")
 # O6
 def _p56(ax):
@@ -836,11 +842,11 @@ o("gorus_degerlendirme","orta",
 GEM["P58"]=("""Two panels side by side, each showing one garden pea plant growing in an identical pot, side view, clean textbook illustration, same scale. Panel 1: a tall pea plant (about twice as tall as the other) with purple flowers spaced along the stem at the leaf joints and green, smooth, plump pods. Panel 2: a short pea plant with white flowers clustered only at the top of the stem and yellow pods that are constricted between the seeds. No text, no numbers.""",["K","L"])
 o("karsilastirma","zor",
 "Bir okulun bahçesinde yetiştirilen iki bezelye bitkisi fotoğraflanmıştır. Bezelyede uzun gövde kısaya, mor çiçek beyaza, yanda dizilen çiçek uçtaki çiçeğe, yeşil bakla sarıya, düz bakla boğumluya baskındır.",
-[("L bitkisinin fotoğrafta görülen beş karakteri bakımından genotipi hakkında ne söylenebilir? Açıklayınız.","L kısa gövdeli, beyaz ve uçta çiçekli, sarı ve boğumlu baklalıdır. Bunların hepsi çekinik özellik olduğu için L beş karakter bakımından da iki çekinik gen taşır ve hepsi için saf döldür.",3,
+[("L bitkisinin fotoğrafta görülen beş karakter bakımından genotipini gerekçesiyle açıklayınız.","L kısa gövdeli, beyaz ve uçta çiçekli, sarı ve boğumlu baklalıdır. Bunların hepsi çekinik özellik olduğu için L beş karakter bakımından da iki çekinik gen taşır ve hepsi için saf döldür.",3,
   "L'nin çekinik özellikler gösterdiğini söyleyip saf döl olduğu sonucunu beş karakterin yalnız bir bölümü için kuran cevap 2 puan; yalnız fenotipleri yazan cevap 1 puan."),
- ("K bitkisinin genotipi hakkında aynı kesinlikte bilgi verilebilir mi? Neden?","Hayır; K'nin bütün özellikleri baskındır ve baskın özellik saf döllerde de melez döllerde de görülür. K her karakter için iki baskın ya da bir baskın bir çekinik gen taşıyor olabilir.",2,
+ ("K bitkisinin genotipi hakkında aynı kesinlikte bilgi verilip verilemeyeceğini nedeniyle açıklayınız.","Hayır; K'nin bütün özellikleri baskındır ve baskın özellik saf döllerde de melez döllerde de görülür. K her karakter için iki baskın ya da bir baskın bir çekinik gen taşıyor olabilir.",2,
   "\"Hayır\" deyip baskın özelliğin iki genotipte de görüldüğünü açıklamayan cevap 1 puan."),
- ("K'nin gövde boyu bakımından saf döl olup olmadığını öğrenmek için ne yapılabilir?","K kendi çiçek tozuyla tozlaştırılıp elde edilen tohumlar ekilir; yavrular arasında kısa gövdeli bitki çıkarsa K melez, hepsi uzun gövdeliyse saf döldür.",2,
+ ("K'nin gövde boyu bakımından saf döl olup olmadığını öğrenmek için yapılabilecek bir çalışmayı yazınız.","K kendi çiçek tozuyla tozlaştırılıp elde edilen tohumlar ekilir; yavrular arasında kısa gövdeli bitki çıkarsa K melez, hepsi uzun gövdeliyse saf döldür.",2,
   "Kendi tozuyla tozlaştırmayı önerip sonuçların nasıl yorumlanacağını yazmayan cevap 1 puan.")],"P58")
 # O9
 def _p59(ax):
@@ -866,18 +872,18 @@ o("neden_sonuc","zor",
 GEM["P60"]=("""One panel: materials on a laboratory bench, clean textbook illustration, seen from slightly above. Six identical small pots each with one young pea seedling of the same size; a desk grow lamp; a large cardboard box big enough to cover three pots; a watering can; a plastic ruler; a notebook and pencil. No people, no text, no numbers.""",[])
 o("deney_tasarimi","zor",
 "Tülin, \"Bezelyede fenotip yalnız genotipe değil, ışık gibi çevre koşullarına da bağlıdır.\" düşüncesini sınamak istiyor. Masadaki fideler, uzun gövde bakımından saf döl tek bir bitkiden alınmış tohumlardan yetiştirilmiştir.",
-[("Fidelerin tek bir saf döl bitkinin tohumlarından yetiştirilmiş olması deney için neden önemlidir?","Bu fideler gövde boyu bakımından aynı genotipe (UU) sahiptir; böylece bitkiler arasında çıkacak bir fark genotipe değil çevre koşuluna bağlanabilir.",2,
+[("Fidelerin tek bir saf döl bitkinin tohumlarından yetiştirilmiş olmasının deney için önemini açıklayınız.","Bu fideler gövde boyu bakımından aynı genotipe (UU) sahiptir; böylece bitkiler arasında çıkacak bir fark genotipe değil çevre koşuluna bağlanabilir.",2,
   "Genotiplerin aynı olduğunu söyleyip bunun sonucun yorumlanmasındaki önemini açıklamayan cevap 1 puan."),
  ("Deneyin bağımsız, bağımlı ve iki kontrol değişkenini yazınız.","Bağımsız: ışık miktarı (lamba altında ya da kutu altında). Bağımlı: belirli sürede bitkilerin boyu ve yaprak rengi. Kontrol: fidelerin genotipi ve başlangıç boyu, verilen su, saksı ve toprak, sıcaklık, süre.",3,
   "Bağımsız ve bağımlı değişkeni doğru yazıp tek kontrol değişkeni veren cevap 2 puan; değişkenlerden yalnız birini doğru yazan cevap 1 puan."),
- ("Düşünceyi destekleyen sonuç ne olmalıdır?","Aynı genotipteki fidelerden ışık alanlar sağlıklı ve uzun, kutu altında kalanlar soluk ve zayıf olmalıdır; yani aynı genotipe rağmen fenotipler farklı çıkmalıdır.",2,
+ ("Düşünceyi destekleyecek sonucu yazınız.","Aynı genotipteki fidelerden ışık alanlar sağlıklı ve uzun, kutu altında kalanlar soluk ve zayıf olmalıdır; yani aynı genotipe rağmen fenotipler farklı çıkmalıdır.",2,
   "Fenotiplerin farklı çıkacağını yazıp bunu aynı genotiple ilişkilendirmeyen cevap 1 puan.")],"P60")
 # O11
 o("varsayim","zor",
-"Sınıfta düşünce deneyleri yaptıran bir öğretmen, \"Bezelyede çekinik gen diye bir şey olmasaydı, yani her gen etkisini her durumda gösterseydi...\" diyerek öğrencilerine bir düşünce deneyi yaptırmaktadır.",
-[("Bu durumda melez döl bir bezelyenin (ör. sarı ve yeşil tohum geni taşıyan) görünüşü hakkında ne beklenirdi?","Melez döl bezelyede iki gen de etkisini göstereceği için tohumda iki rengin de etkisi görülürdü (ör. ara bir renk ya da iki rengin birlikte görülmesi); tohum yalnız sarı olmazdı.",3,
+"Bir fen öğretmeni, \"Bezelyede çekinik gen diye bir şey olmasaydı, yani her gen etkisini her durumda gösterseydi...\" diyerek öğrencilerine bir düşünce deneyi yaptırmaktadır.",
+[("Bu durumda sarı ve yeşil tohum geni taşıyan melez döl bir bezelyenin beklenen görünüşünü yazınız.","Melez döl bezelyede iki gen de etkisini göstereceği için tohumda iki rengin de etkisi görülürdü (ör. ara bir renk ya da iki rengin birlikte görülmesi); tohum yalnız sarı olmazdı.",3,
   "İki genin etkisinin birlikte görüleceğini söyleyip melez dölün görünüşünün saf döllerden farklı olacağını açıklamayan cevap 2 puan; yalnız \"farklı olurdu\" diyen cevap 1 puan."),
- ("Bu durumda bir bezelyenin genotipini fenotipine bakarak belirlemek kolaylaşır mıydı? Açıklayınız.","Evet; her genotip farklı bir görünüş oluşturacağı için (iki sarı gen, iki yeşil gen, bir sarı bir yeşil gen) görünüşe bakarak genotip söylenebilirdi.",2,
+ ("Bu durumda bir bezelyenin genotipini fenotipine bakarak belirlemenin kolaylaşıp kolaylaşmayacağını açıklayınız.","Evet; her genotip farklı bir görünüş oluşturacağı için (iki sarı gen, iki yeşil gen, bir sarı bir yeşil gen) görünüşe bakarak genotip söylenebilirdi.",2,
   "\"Evet\" deyip her genotipin ayrı görünüş vereceğini açıklamayan cevap 1 puan."),
  ("Gerçekte bir özelliğin ebeveynlerde görülmeyip yavruda ortaya çıkabilmesini baskın-çekinik ilişkisiyle açıklayınız.","Çekinik gen baskın genle bir aradayken etkisini gösteremez; ebeveynler bu geni melez hâlde gizli taşıyabilir. Yavruya iki ebeveynden de çekinik gen geçerse özellik ortaya çıkar.",2,
   "Çekinik genin gizli taşınmasını açıklayıp yavruda bir araya gelmesine değinmeyen cevap 1 puan.")])
@@ -893,7 +899,7 @@ o("veri_yorumlama","orta",
 "Bir araştırmacı, bir tarladaki 180 bezelye bitkisini üç karakter bakımından incelemiş; her karakter için baskın ve çekinik özelliği gösteren bitki sayılarını grafiğe dökmüştür.",
 [("Grafiğe göre üç karakterin her biri için kaç bitkinin kesinlikle saf döl olduğunu yazıp gerekçelendiriniz.","Tohum rengi: 48, çiçek rengi: 30, gövde boyu: 62 bitki. Çekinik özellik ancak iki çekinik gen bir aradayken görüldüğü için çekinik özellik gösteren bitkilerin hepsi saf döldür.",3,
   "Sayıları doğru okuyup gerekçe yazmayan ya da gerekçeyi doğru yazıp bir sayıyı yanlış okuyan cevap 2 puan; yalnız \"çekinik olanlar saf döldür\" diyen cevap 1 puan."),
- ("Baskın özellik gösteren 150 mor çiçekli bitkinin genotipi hakkında ne söylenebilir?","Bu bitkiler MM genotipli saf döl ya da Mm genotipli melez döl olabilir; grafik hangisi olduklarını ayırt etmeye yetmez.",2,
+ ("Baskın özellik gösteren 150 mor çiçekli bitkinin olası genotiplerini yazınız.","Bu bitkiler MM genotipli saf döl ya da Mm genotipli melez döl olabilir; grafik hangisi olduklarını ayırt etmeye yetmez.",2,
   "İki genotip olasılığından yalnız birini yazan cevap 1 puan."),
  ("Bir öğrenci grafiğe bakarak \"Bu tarlada baskın özellikler daha yaygın; demek ki baskın özellikler her yerde daha sık görülür.\" demiştir. Bu genellemeyi değerlendiriniz.","Genelleme yanlıştır; bir özelliğin sıklığı o topluluktaki bireylerin hangi genleri taşıdığına bağlıdır. Başka bir tarlada çekinik genler daha yaygınsa çekinik özellikler daha sık görülebilir; tek bir tarladan bütün topluluklar için sonuç çıkarılamaz.",2,
   "Genellemeyi yanlış bulup gerekçesini sıklığın gen dağılımına bağlı olmasıyla açıklamayan cevap 1 puan.")],"P62")
@@ -910,7 +916,7 @@ o("bilimin_dogasi","orta",
 GEM["P64"]=("""Two rows, clean textbook illustration. Top row: a single garden pea plant in a pot with green, smooth pods. A thin arrow points down to the bottom row. Bottom row: six young pea plants in identical pots side by side, each with pods; four of them have green pods and two of them (the second and the fifth from the left) have yellow pods. No text, no numbers.""",["Ebeveyn bitki","Yavru bitkiler"])
 o("hipotez_sinama","orta",
 "Volkan, yeşil baklalı bir bezelye bitkisinin bakla rengi bakımından saf döl olduğunu düşünüyor. Bu düşüncesini sınamak için bitkiyi kendi çiçek tozuyla tozlaştırıp elde ettiği tohumları ekiyor. Bezelyede yeşil bakla sarıya baskındır.",
-[("Fotoğraftaki sonuç Volkan'ın düşüncesini destekler mi? Açıklayınız.","Desteklemez; yavru bitkilerden bazılarının baklaları sarıdır. Ebeveyn bitki saf döl olsaydı yavruların hepsi yeşil baklalı olurdu.",2,
+[("Fotoğraftaki sonucun Volkan'ın düşüncesini destekleyip desteklemediğini açıklayınız.","Desteklemez; yavru bitkilerden bazılarının baklaları sarıdır. Ebeveyn bitki saf döl olsaydı yavruların hepsi yeşil baklalı olurdu.",2,
   "\"Desteklemez\" deyip sarı baklalı yavrulara değinmeyen cevap 1 puan."),
  ("Ebeveyn bitkinin bakla rengi genotipini (Y: yeşil, y: sarı) yazıp gerekçelendiriniz.","Yy. Bitki yeşil baklalıdır, yani baskın Y genini taşır; yavrularda sarı bakla görüldüğü için çekinik y genini de taşımaktadır.",3,
   "Yy yazıp gerekçede yalnız Y ya da yalnız y geninin varlığını açıklayan cevap 2 puan; genotipi yanlış yazıp sarı baklalı yavruları fark eden cevap 1 puan."),

@@ -170,7 +170,7 @@ q("olumsuz_kok","bağlam","kolay",
 [None,"Eldiven ve gözlük, aşındırıcı ürünün cilde ve göze sıçramasına karşı alınan doğru bir önlemdir.",
  "Etiketteki miktara uymak gereksiz buhar oluşumunu ve ürünün boşa harcanmasını önler; doğru bir maddedir.",
  "Havalandırma, ürünün buharının ortamda birikmesini önler; yönergede bulunması gerekir."],
-"Kireç çözücü asidik bir üründür ve kullanılırken keskin, tahriş edici bir buhar çıkarır. Kapalı bir alanda uzun süre kalmak bu buharın solunmasına, göz ve solunum yollarının zarar görmesine yol açar. Diğer üç madde eldiven-gözlük, doğru miktar ve havalandırma gibi alınması gereken tedbirlerdir; A ise tehlikeyi artırır.")
+"Kireç çözücü asidik bir üründür ve kullanılırken keskin, tahriş edici bir buhar çıkarır. Kapalı bir alanda uzun süre kalmak bu buharın solunmasına, göz ve solunum yollarının zarar görmesine yol açar. Diğer üç madde eldiven-gözlük, doğru miktar ve havalandırma gibi alınması gereken tedbirlerdir; kapıyı kapatmak ise tehlikeyi artırır.")
 # 6
 CIZ["P04"]=tabw(["Ürün","pH","Kullanıldığı yer"],[["Kireç çözücü","1","Musluk, lavabo"],["Bulaşık deterjanı","7","Tabak, bardak"],["Cam temizleyici","10","Cam, ayna"],["Çamaşır suyu","12","Fayans, beyaz çamaşır"],["Lavabo açıcı","14","Tıkalı gider"]],gen=(5.2,2.5),gw=[1.4,.6,1.6])
 q("karsilastirma","tablolu","orta",
@@ -181,32 +181,17 @@ q("karsilastirma","tablolu","orta",
  "Bu ürünlerin pH'ı 7'ye en yakın olanlardır; cilde en az zarar verenlerdir."],
 "Asit ve bazların aşındırıcılığı pH değeri 7'den uzaklaştıkça artar. Tabloda 7'den en uzak değerler kireç çözücünün pH 1 değeri (kuvvetli asit) ile lavabo açıcının pH 14 değeridir (kuvvetli baz). B seçeneğini işaretleyen öğrenci yalnız bazları tehlikeli sanmış, kuvvetli asidin de cildi yakabileceğini gözden kaçırmıştır.","P04")
 # 7
-def _eldiven_duzenek():
-    def f(ax):
-        ax.set_xlim(0,10.2); ax.set_ylim(-1.0,4.4); ax.set_aspect("equal"); ax.axis("off")
-        for i,(ad,c,h) in enumerate([("Lateks","#fff1b8",None),("Nitril","#90caf9",None),("Pamuklu kumaş","#ffffff","///")]):
-            x=.4+i*3.5
-            ax.add_patch(Rectangle((x,0),2.4,.35,fc="#eceff1",ec="#37474f",lw=1.2))          # petri
-            ax.add_patch(Rectangle((x+.2,.35),2.0,.08,fc="#64b5f6",ec="#1565c0",lw=.8))      # mavi turnusol
-            ax.add_patch(Rectangle((x+.05,.43),2.3,.14,fc=c,ec="#555",lw=1,hatch=h))         # malzeme
-            ax.add_patch(Polygon([(x+1.05,2.9),(x+1.35,2.9),(x+1.27,1.6),(x+1.13,1.6)],fc="#e0e0e0",ec="#37474f"))
-            ax.add_patch(Rectangle((x+.98,2.9),.44,.55,fc="#ef9a9a",ec="#37474f"))
-            for d in (1.25,.95): ax.add_patch(Circle((x+1.2,d),.07,fc="#bbdefb",ec="#1565c0"))
-            ax.text(x+1.2,-.25,ad,ha="center",va="top",fontsize=10,weight="bold")
-            ax.text(x+1.6,2.3,"3 damla\nkireç çözücü",fontsize=8.5,va="center")
-        ax.text(.4,4.3,"Her kapta malzeme parçasının altında mavi turnusol kâğıdı vardır.\nKâğıt kızarana kadar geçen süre ölçülür.",fontsize=9,va="top")
-    return (f,(6.2,2.9))
-CIZ["P05"]=_eldiven_duzenek()
-q("deney_tasarimi","görselli","orta",
-"Eldiven üreten bir fabrikada staj yapan Selin, farklı malzemelerin asidik temizlik ürünlerine karşı ne kadar koruyucu olduğunu araştırmak için bir düzenek hazırlıyor ve her kapta kronometreyi aynı anda başlatıyor.\n\n**Selin'in düzeneğindeki değişkenler hangi seçenekte doğru eşleştirilmiştir?**",
-["Bağımsız: malzemenin cinsi — Kontrol: damlatılan ürünün miktarı",
- "Bağımsız: damlatılan ürünün miktarı — Kontrol: malzemenin cinsi",
- "Bağımsız: kâğıdın kızarma süresi — Kontrol: malzemenin cinsi",
- "Bağımsız: malzemenin cinsi — Kontrol: kâğıdın kızarma süresi"],
-[None,"Düzenekte her kaba 3 damla ürün damlatılmıştır; ürün miktarı değiştirilmemiş, sabit tutulmuştur.",
- "Kâğıdın kızarma süresi deneyin sonucudur, yani bağımlı değişkendir; Selin'in değiştirdiği bir şey değildir.",
- "Bağımsız değişken doğru seçilmiştir ama kızarma süresi sabit tutulan değil, ölçülen değişkendir."],
-"Düzenekte üç kapta lateks, nitril ve pamuklu kumaş olmak üzere farklı malzemeler vardır; Selin'in değiştirdiği değişken malzemenin cinsidir. Her kaba aynı miktarda (3 damla) kireç çözücü damlatılmıştır, bu kontrol değişkenidir; turnusol kâğıdının kızarma süresi ise ölçülen bağımlı değişkendir. D seçeneği en güçlü çeldiricidir: kontrol değişkeni ile ölçülen değişkeni karıştıran öğrenci bu seçeneği işaretler.","P05")
+CIZ["P71"]=ciftG(["1. durulama","2. durulama","3. durulama","4. durulama"],[8.6,7.4,7.1,7.0],[9.8,8.7,7.9,7.3],"1 ölçek deterjan","3 ölçek deterjan","Durulama suyunun pH değeri")
+q("deney_yorumlama","grafikli","orta",
+"Bir kreşin mutfağında bardaklar bulaşık deterjanıyla yıkanıp duru suyla çalkalanıyor. Gıda teknikeri Meral Hanım, deterjanın iki farklı miktarı için her durulamadan sonra suyun pH değerini ölçüyor. Kreşin kuralına göre son durulama suyunun pH değeri 7,5'i geçmemelidir.\n\n**Meral Hanım bu ölçümlerden hangi sonucu çıkarabilir?**",
+["Gereğinden çok deterjan kullanılırsa kurala uymak için daha çok durulama gerekir.",
+ "Deterjan miktarı ne olursa olsun iki durulama kurala uymak için yeterlidir.",
+ "Durulama sayısı arttıkça bardaklarda kalan bazik madde de artar.",
+ "3 ölçek deterjan kullanıldığında kurala hiçbir durulamada uyulamaz."],
+[None,"Yalnız 1 ölçeklik ölçüme bakar; 3 ölçekte ikinci durulamada pH 8,7'dir.",
+ "pH değişimini ters yorumlar; pH değeri 7'ye yaklaştıkça suda kalan bazik madde azalır.",
+ "Son ölçümü atlar; 3 ölçekte dördüncü durulamada pH 7,3'e inmiştir."],
+"1 ölçek deterjanda pH ikinci durulamada 7,4'e, 3 ölçek deterjanda ancak dördüncü durulamada 7,3'e inmiştir. Fazla deterjan bardakta daha çok bazik kalıntı bırakır ve daha çok durulama ister. Bu yüzden ürün etikette yazan miktarda kullanılmalı ve iyice durulanmalıdır.","P71",kurgu="KG3",islev="Öğrenci iki miktar için durulama sularının pH değerlerini yalnız görselden alır.")
 # 8
 q("gorus_degerlendirme","bağlam","orta",
 "Sağlık bilgisi dersinde öğretmen şu durumu tartışmaya açıyor: \"Üç yaşındaki bir çocuk, lavabo açıcı şişesinin kapağını açıp içindekinden bir yudum içmiştir.\" Öğrenciler ilk yapılması gerekenler hakkında görüş bildiriyor.\nNehir: \"Ürün mideden çıksın diye çocuk hemen kusturulmalı.\"\nOnur: \"Ürünün kutusu yanımıza alınıp hemen 114 Ulusal Zehir Danışma Merkezi aranmalı.\"\nPelin: \"Lavabo açıcı bazik olduğu için çocuğa bol limon suyu içirip ürünü nötrleştirmeliyiz.\"\n\n**Hangi öğrencinin görüşü doğrudur?**",
@@ -397,35 +382,29 @@ q("deney_tasarimi","uzun şıklı","zor",
  "Karşılaştırma yapılacak pencereli kapalı bir oda yoktur; tek ölçüm açık pencerenin etkisini göstermez."],
 "Hipotezde bağımsız değişken pencerenin açık ya da kapalı olması, bağımlı değişken kokunun kaybolma süresidir. Doğru deneyde yalnız pencere durumu değişmeli; odanın büyüklüğü, ürünün cinsi ve miktarı aynı tutulmalıdır. A seçeneği bu koşulları sağlar. C seçeneğinde iki değişken birlikte değiştiği için sonuç yorumlanamaz.")
 # 23
-def _duman():
+def _yumurta_model():
     def f(ax):
-        ax.set_xlim(0,10); ax.set_ylim(-.9,4.1); ax.set_aspect("equal"); ax.axis("off")
-        rng=np.random.RandomState(4)
-        for x0,ad,acik,yog in ((.4,"1. kutu",False,.75),(5.4,"2. kutu",True,.12)):
-            ax.add_patch(Rectangle((x0,0),4.2,3,fc="#f5f5f5",ec="#37474f",lw=1.6))
-            for _ in range(int(140*yog)):
-                ax.add_patch(Circle((x0+rng.uniform(.2,4.0),rng.uniform(.6,2.8)),rng.uniform(.12,.25),fc="#9e9e9e",ec="none",alpha=.35))
-            ax.add_patch(Rectangle((x0+1.9,0),.4,.15,fc="#795548",ec="#3e2723")); ax.plot([x0+2.1,x0+2.1],[.15,.6],c="#5d4037",lw=2)
-            if acik:
-                for yy in (2.2,1.0):
-                    ax.add_patch(Rectangle((x0-.05,yy),.12,.5,fc="white",ec="none")); ax.add_patch(Rectangle((x0+4.13,yy),.12,.5,fc="white",ec="none"))
-                ax.annotate("",(x0+3.9,1.25),(x0+.3,1.25),arrowprops=dict(arrowstyle="-|>",lw=1.6,color="#1e88e5"))
-                ax.text(x0+2.1,1.0,"hava akımı",ha="center",va="top",fontsize=8.5,color="#1e88e5")
-                ax.text(x0+2.1,3.25,"iki yanında delikler var",ha="center",fontsize=9)
-            else: ax.text(x0+2.1,3.25,"her yeri kapalı",ha="center",fontsize=9)
-            ax.text(x0+2.1,-.2,ad+" (5 dakika sonra)",ha="center",va="top",fontsize=9.5,weight="bold")
-    return (f,(5.6,2.9))
-CIZ["P18"]=_duman()
+        ax.set_xlim(0,12); ax.set_ylim(-1.2,3.6); ax.set_aspect("equal"); ax.axis("off")
+        for i,(et,c,al) in enumerate([("Başlangıç","#fff8e1",.45),("10 damla saf su\neklendikten sonra","#fff8e1",.45),("10 damla kireç çözücü\neklendikten sonra","#ffffff",1)]):
+            x=2+i*4
+            ax.add_patch(Ellipse((x,1.7),3.2,2.5,fc="#90a4ae",ec="#37474f",lw=1.5))
+            ax.add_patch(Ellipse((x,1.7),2.4,1.8,fc=c,ec="#8d8d8d",lw=1,alpha=al))
+            if i==2:
+                for dx,dy,r in [(-.6,.2,.3),(0,.35,.34),(.55,.1,.3),(-.2,-.35,.32),(.4,-.4,.24)]:
+                    ax.add_patch(Circle((x+dx,1.7+dy),r,fc="#fafafa",ec="#bdbdbd",lw=.9))
+            ax.text(x,.2,et,ha="center",va="top",fontsize=9.5)
+    return (f,(6.2,2.5))
+CIZ["P72"]=_yumurta_model()
 q("model_benzetme","görselli","orta",
-"Okul fen kulübü, temizlikten sonra odayı havalandırmanın önemini göstermek için iki özdeş cam kutunun içinde aynı anda birer tütsü yakıyor. Beş dakika sonra kutuların görünümü çiziliyor.\n\n**Bu modelde kutuların, tütsü dumanının ve deliklerin gerçek durumda neyi temsil ettiği hangi seçenekte doğru verilmiştir?**",
-["Kutular: temizlik yapılan oda — Duman: ürünün buharı — Delikler: açık pencere ve kapı",
- "Kutular: temizlik ürününün şişesi — Duman: ürünün buharı — Delikler: şişenin kapağı",
- "Kutular: temizlik yapılan oda — Duman: odadaki temiz hava — Delikler: açık pencere ve kapı",
- "Kutular: temizlik yapan kişinin akciğeri — Duman: ürünün buharı — Delikler: burun ve ağız"],
-[None,"Model, buharın odadan nasıl uzaklaştığını göstermektedir; kutular şişeyi değil, içinde buharın biriktiği kapalı ortamı temsil eder.",
- "Kutularda biriken duman zararlı maddeyi temsil eder; temiz hava deliklerden giren havadır.",
- "Kutuların içinde duman birikip birikmemesi odanın havalandırılmasıyla ilgilidir; akciğer modeli bu düzeneğe uymaz."],
-"Modelde tütsü dumanı, temizlik ürününden çıkan buharı; kutular buharın içinde biriktiği odayı temsil eder. Her yeri kapalı 1. kutuda duman birikmiş, iki yanında delikler olan 2. kutuda hava akımı dumanı dışarı taşıyarak kutuyu temizlemiştir. Delikler, odadaki hava akımını sağlayan açık pencere ve kapıyı temsil eder; C seçeneği duman ile temiz havanın rolünü ters çevirmiştir.","P18")
+"Laboratuvar güvenliği dersinde Hakan, gözün ön yüzeyini temsil etmek için üç kaba saydam yumurta akı koyuyor. Kaplardan birine dokunmuyor, ikisine farklı sıvılar damlatıp bir dakika sonra kapları yan yana inceliyor.\n\n**Hakan'ın modeli temizlik güvenliğiyle ilgili hangi sonucu destekler?**",
+["Göze sıçrayan kireç çözücü dokuya zarar verebilir; bu ürün gözlükle kullanılmalıdır.",
+ "Kireç çözücünün buharı akciğere zarar verebilir; pencere açık tutulmalıdır.",
+ "Kireç çözücü kumaşın rengini soldurabilir; çalışırken önlük giyilmelidir.",
+ "Saf su da göz dokusunu bozabilir; ürün sıçrayan göz suyla yıkanmamalıdır."],
+[None,"Doğru bir önlemdir ama modelde buhar ve akciğer değil, göze değen sıvı temsil edilmiştir.",
+ "Modelde kumaş yoktur; yumurta akı göz dokusunun yerine konmuştur.",
+ "Saf su eklenen kaba bakılmamıştır; bu kapta yumurta akı saydam kalmıştır."],
+"Modelde yumurta akı gözün ön yüzeyinin yerini tutar. Saf su eklenen kapta değişme olmamış, asidik kireç çözücü eklenen kapta yumurta akı beyazlaşıp saydamlığını yitirmiştir. Göze sıçrayan ürün de dokuya zarar verebilir; bu yüzden koruyucu gözlük takılır, sıçrama olursa göz bol suyla yıkanır.","P72",kurgu="KG12",islev="Öğrenci iki sıvının yumurta akında yaptığı değişimi yalnız görselden alır.")
 # 24
 q("hipotez_sinama","tablolu","zor",
 "Hande, \"Bir lekeyi çıkarmak için ne kadar çok çamaşır suyu kullanılırsa o kadar iyi temizlenir.\" görüşünü sınamak istiyor. Aynı lekeli özdeş fayansları 5 litre suya farklı miktarda çamaşır suyu eklenmiş karışımlarla siliyor; lekenin çıkma oranını ve banyo havasındaki buhar miktarını ölçüyor.\n\n**Tablodaki sonuçlar Hande'nin sınadığı görüş hakkında ne gösterir?**",
@@ -461,15 +440,15 @@ q("veri_yorumlama","grafikli","kolay",
 "Grafikte tehlikeli davranışlar \"ürünleri karıştırma\" ve \"ürünü başka kaba aktarma\"dır. Karıştıran aile sayısı 9'dan 2'ye (7 azalma), başka kaba aktaran aile sayısı 11'den 3'e (8 azalma) inmiştir. En çok azalma ürünü başka kaba aktarma davranışındadır; B seçeneği yakın değerleri dikkatsiz karşılaştıran öğrenciyi yakalar.","P21")
 # 27
 q("olumsuz_kok","uzun şıklı","kolay",
-"Altıncı sınıftaki kardeşi Mine'ye çamaşır suyunun güvenli kullanımını anlatan Kerem, dört bilgi veriyor. Ablaları, bilgilerden birinin yanlış olduğunu söylüyor.\n\n**Kerem'in verdiği bilgilerden hangisi <u>yanlıştır</u>?**",
-["Çamaşır suyu kireç çözücüyle karıştırılırsa hem kireci hem lekeyi daha güvenli biçimde temizler.",
- "Çamaşır suyu kullanılırken ortam havalandırılmalı, ürünün buharı doğrudan solunmamalıdır.",
- "Çamaşır suyu cilde değerse o bölge hemen bol suyla yıkanmalıdır.",
- "Çamaşır suyu, kapağı sıkıca kapalı olarak çocukların ulaşamayacağı bir yerde saklanmalıdır."],
-[None,"Havalandırma, çamaşır suyunun keskin buharının ortamda birikmesini önler; doğru bir bilgidir.",
- "Cilde değen çamaşır suyunu bol suyla uzaklaştırmak tahrişi azaltır; doğru bir ilk yardım bilgisidir.",
- "Kapağı kapalı ve çocukların ulaşamayacağı yerde saklamak, yutma kazalarını önleyen doğru bir bilgidir."],
-"Çamaşır suyu, kireç çözücü gibi asidik ürünlerle karıştırıldığında zehirli klor gazı açığa çıkar; bu karışım daha güvenli değil, çok daha tehlikelidir. Diğer üç bilgi havalandırma, ilk yardım ve saklama ile ilgili doğru tedbirlerdir. Bu soruyu yanlış cevaplayan öğrenci genellikle \"iki güçlü ürün birlikte daha iyi temizler\" yanılgısına sahiptir.")
+"Fırın ve ocak için satılan bir yağ çözücünün etiketinde şunlar yazıyor: \"Kuvvetli baz içerir. Alüminyum ve boyalı yüzeylerde kullanmayınız. Yüzeyde en çok 5 dakika bekletip bol suyla durulayınız. Eldivensiz dokunmayınız.\" Lokantada çalışan dört kişi ürünü farklı yerlerde kullanıyor.\n\n**Etiketteki uyarılara göre hangi uygulama <u>yanlıştır</u>?**",
+["Alüminyum davlumbaz filtresine eldivenle sıkıp 3 dakika sonra durulamak",
+ "Çelik ocak ızgarasına eldivenle sıkıp 4 dakika sonra durulamak",
+ "Cam fırın kapağına eldivenle sıkıp 2 dakika sonra durulamak",
+ "Seramik tezgâha eldivenle sıkıp 5 dakika sonra durulamak"],
+[None,"Çelik, etikette yasaklanan yüzeylerden değildir; süre de 5 dakikayı geçmemiştir.",
+ "Cam yüzey etikette yasaklanmamıştır; eldiven, süre ve durulama uygundur.",
+ "Süre tam sınırdadır; etiket en çok 5 dakikaya izin verir, seramik de yasak yüzey değildir."],
+"Etiket yüzey, süre, durulama ve eldiven için ayrı koşul koyar. Dört uygulamada da eldiven takılmış, süre 5 dakikayı geçmemiş ve yüzey durulanmıştır. Alüminyum filtrede yüzey koşulu bozulur; kuvvetli bazlar alüminyumla tepkimeye girip onu aşındırır.",kurgu="KG8")
 # 28
 def _dort_grafik():
     def f(ax):
@@ -518,31 +497,14 @@ q("surec_siralama","görselli","kolay",
  "Ürün etiket okunmadan ve donanım takılmadan kullanılmaya başlanmıştır; sıra tersine çevrilmiştir."],
 "Güvenli temizlik etiketi okumakla başlar (2); etiketteki uyarılara göre eldiven, gözlük takılır ve ortam havalandırılır (3). Ürün başka bir ürünle karıştırılmadan, etiketteki miktarda kullanılır (4); iş bitince kapağı kapatılıp kilitli dolaba kaldırılır (1). C seçeneğini işaretleyen öğrenci koruyucu donanımı ürünü kullandıktan sonra takmanın da yeterli olacağını sanmıştır.","P24")
 # 32
-def _mermer():
-    def f(ax):
-        ax.set_xlim(0,10.4); ax.set_ylim(-.9,3.4); ax.set_aspect("equal"); ax.axis("off")
-        for i,(ad,kab,c) in enumerate((("Kireç çözücü",True,"#bbdefb"),("Sirke",True,"#fff3e0"),("Bulaşık\ndeterjanı",False,"#c8e6c9"),("Saf su",False,"#e3f2fd"))):
-            x=.3+i*2.55
-            ax.add_patch(Rectangle((x,0),2.1,.5,fc="#f5f5f5",ec="#616161",lw=1.2,hatch=".."))
-            ax.add_patch(Ellipse((x+1.05,.62),.9,.25,fc=c,ec="#1565c0",lw=1))
-            if kab:
-                for (dx,dy) in ((.8,.85),(1.05,.95),(1.3,.82),(.95,1.12),(1.2,1.15)): ax.add_patch(Circle((x+dx,dy),.07,fc="white",ec="#455a64",lw=.8))
-            ax.add_patch(Polygon([(x+.92,2.75),(x+1.18,2.75),(x+1.1,1.55),(x+1.0,1.55)],fc="#e0e0e0",ec="#37474f"))
-            ax.add_patch(Rectangle((x+.86,2.75),.38,.45,fc="#ef9a9a",ec="#37474f"))
-            ax.text(x+1.05,-.12,ad,ha="center",va="top",fontsize=9)
-            ax.text(x+1.05,1.35,"5 damla",ha="center",fontsize=8.5)
-    return (f,(6.2,2.6))
-CIZ["P25"]=_mermer()
-q("deney_tasarimi","görselli","orta",
-"Mermer atölyesinde çalışan Sinan Usta, hangi temizlik ürünlerinin mermere zarar verdiğini müşterilerine göstermek istiyor. Özdeş mermer parçalarına farklı sıvılar damlatıyor ve kabarcık oluşup oluşmadığını gözlüyor.\n\n**Sinan Usta'nın deneyinde saf su damlatılan parçanın bulunmasının amacı aşağıdakilerden hangisidir?**",
-["Mermerdeki değişimin sıvının kendisinden değil, içindeki maddeden kaynaklandığını gösterecek bir karşılaştırma sağlamak",
- "Mermer parçalarını deneyden önce temizleyerek kabarcıkların daha iyi görülmesini sağlamak",
- "Saf suyun da mermeri aşındırdığını göstererek bütün sıvıların zararlı olduğunu kanıtlamak",
- "Diğer ürünlerin etkisini azaltmak için mermer yüzeyine koruyucu bir tabaka oluşturmak"],
-[None,"Saf su yalnız bir parçaya damlatılmıştır; diğer parçaları temizleme gibi bir görevi yoktur.",
- "Saf su damlatılan parçada kabarcık oluşmamıştır; düzenek suyun mermeri aşındırmadığını gösterir.",
- "Su diğer parçalara değmez; her parça yalnız kendi sıvısıyla karşılaşır."],
-"Düzenekte kireç çözücü ve sirke damlatılan parçalarda kabarcık oluşmuş, bulaşık deterjanı ve saf su damlatılan parçalarda oluşmamıştır. Saf su parçası, kontrol (karşılaştırma) grubudur: yalnız ıslanmanın mermerde değişim yapmadığını gösterir, böylece kabarcıkların sıvıdaki asitten kaynaklandığı anlaşılır. C seçeneği, kontrol grubunun sonucunu düzenekte görülenin tersine yorumlar.","P25")
+CIZ["P73"]=tabw(["Deneme","Kapak türü","Çocukların yaşı","Çocuk sayısı","Verilen süre (dk)","Kapağı açan çocuk sayısı"],[["1","düz","3","20","5","17"],["2","kilitli","3","20","5","2"],["3","kilitli","6","20","5","9"],["4","düz","6","20","10","20"]],gen=(6.2,2.2))
+q("deney_tasarimi","tablolu","orta",
+"Bir ambalaj firması, temizlik ürünü şişelerinde kullanılacak çocuk kilitli kapakların işe yarayıp yaramadığını içi boş şişelerle sınıyor. Mühendis Tolga, dört denemenin koşullarını ve sonuçlarını kaydediyor.\n\n**Tolga kapak türünün etkisini görmek için hangi iki denemeyi karşılaştırmalıdır?**",
+["1 ve 2","1 ve 3","2 ve 3","3 ve 4"],
+[None,"Kapak türüyle birlikte çocukların yaşı da değişmiştir; fark yaştan da kaynaklanabilir.",
+ "İki denemede de kapak kilitlidir; bu karşılaştırma yaşın etkisini gösterir.",
+ "Kapak türüyle birlikte verilen süre de değişmiştir; fark süreden de kaynaklanabilir."],
+"Kapak türünün etkisini görmek için yalnız kapağın farklı, öteki koşulların aynı olduğu denemeler gerekir. 1. ve 2. denemede yaş, çocuk sayısı ve süre aynıdır; düz kapağı 17, kilitli kapağı 2 çocuk açmıştır. Çocuk kilitli kapak, ürünlere ulaşma tehlikesini azaltan bir önlemdir.","P73",kurgu="KG11",islev="Öğrenci denemelerin koşullarını yalnız görselden alır.")
 # 33
 CIZ["P26"]=tabw(["Ürün","Yutma","Buharını soluma","Cilde/göze temas"],[["Çamaşır suyu","40","35","10"],["Kireç çözücü","15","20","25"],["Lavabo açıcı","10","2","30"]],gen=(5.8,1.9),gw=[1.4,1,1.4,1.5],baslik="Zehir danışma hattına gelen çağrı sayısı (temsilî)")
 q("veri_yorumlama","tablolu","zor",
@@ -655,12 +617,12 @@ CIZ["P32"]=tabw(["İfade","Rana","Sevgi","Tuba"],[["Temizlik ürünleri yiyecekl
   ["Kireç çözücü mermer yüzeylerde kullanılabilir.","Y","D","Y"],["Çamaşır suyunun buharı solunmamalıdır.","D","D","Y"],
   ["Ürün göze kaçarsa göz ovuşturulmalıdır.","Y","Y","Y"]],gen=(6,2.3),gw=[4,.75,.75,.75],wr=[46,6,6,6])
 q("dy_dizisi","görselli","kolay",
-"Fen öğretmeni Vedat Bey, temizlik güvenliğiyle ilgili dört ifadeyi tahtaya yazıyor. Rana, Sevgi ve Tuba her ifadeyi doğru (D) ya da yanlış (Y) olarak işaretliyor; cevapları tabloda gösterilmiştir.\n\n**Tablodaki cevaplara göre bütün ifadeleri doğru değerlendiren öğrenci kimdir?**",
-["Rana","Sevgi","Tuba","Hiçbiri"],
+"Fen öğretmeni Vedat Bey, temizlik güvenliğiyle ilgili dört ifadeyi tahtaya yazıyor. Rana, Sevgi ve Tuba her ifadeyi doğru (D) ya da yanlış (Y) olarak işaretliyor; cevapları tabloda gösterilmiştir.\n\n**Tablodaki cevaplara göre bütün ifadeleri kim ya da kimler doğru değerlendirmiştir?**",
+["Rana","Sevgi","Tuba","Rana ve Tuba"],
 [None,"Sevgi, asidik kireç çözücünün mermerde kullanılabileceğini söyleyerek 2. ifadede hata yapmıştır.",
  "Tuba, çamaşır suyunun buharının solunmaması gerektiğini söyleyen doğru ifadeye Y demiştir.",
- "Rana'nın dört cevabı da doğrudur; tablo dikkatle okunmamıştır."],
-"İfadelerin doğru değerlendirmesi sırasıyla D, Y, D, Y'dir: kireç çözücü mermeri aşındırır, göze kaçan ürün ise ovuşturulmadan bol suyla yıkanır. Tabloda bu sırayı yalnız Rana işaretlemiştir. Sevgi 2. ifadede, Tuba 3. ifadede hata yapmıştır.","P32",sira=True,dogru="Rana")
+ "Rana'nın cevapları doğrudur ama Tuba 3. ifadede hata yapmıştır; iki öğrencinin cevapları aynı değildir."],
+"İfadelerin doğru değerlendirmesi sırasıyla D, Y, D, Y'dir: kireç çözücü mermeri aşındırır, göze kaçan ürün ise ovuşturulmadan bol suyla yıkanır. Tabloda bu sırayı yalnız Rana işaretlemiştir. Sevgi 2. ifadede, Tuba 3. ifadede hata yapmıştır.","P32",sira=True,dogru="Rana",kurgu="KG15",islev="Öğrenci ifadeleri ve üç öğrencinin cevaplarını yalnız görselden alır.")
 # 44
 GEM["P33"]=("""One panel, a home bathroom, side view, bright and simple. On the tiled floor stands an open plastic mop bucket half full of cloudy water, a white bleach bottle lying beside it with its cap off. A mop leans against the wall. A toddler of about one and a half years in a diaper and T-shirt sits on the floor right next to the bucket, leaning over it with one hand dipped into the water and the other hand near the mouth. No adult is in the room; the bathroom door is open. No text, no numbers, no labels.""",[])
 q("varsayim","görselli","kolay",
@@ -697,14 +659,17 @@ q("model_benzetme","bağlam","kolay",
  "Simgeler tehlikeyi haber verir, ortadan kaldırmaz; eldiven, havalandırma gibi önlemler yine gerekir."],
 "Trafik levhaları ve ürün üzerindeki uyarı simgeleri, uzun yazılar okumaya gerek kalmadan tehlikeyi bir bakışta anlatan evrensel resimlerdir. Aşındırıcı, zehirli ya da yanıcı ürün simgeleri, ürünü kullanacak kişiye hangi önlemi alması gerektiğini hatırlatır. D seçeneği güçlü bir yanılgıyı yansıtır: simge yalnız uyarır, tedbiri kişinin kendisi almalıdır.")
 # 47
-CIZ["P35"]=cubukG(["Mutfak","Banyo","Çamaşır odası\nve balkon","Diğer"],[38,34,16,12],"Kazaların yüzdesi (%)",yatay=True,birim="%",gen=(5.4,2.6),renk="#80cbc4")
+CIZ["P74"]=ciftG(["K oteli","L oteli","M oteli","N oteli"],[40,90,20,70],[11,2,16,5],"Eldiven kullanan (%)","Tahriş şikâyeti (kişi)","Değer",ust=1.3)
 q("veri_yorumlama","grafikli","kolay",
-"Ortaokul öğrencisi Yeşim, sağlık bilgisi dersi için evde yaşanan temizlik ürünü kazalarının evin hangi bölümünde olduğunu gösteren bir grafik buluyor. Öğretmeni, \"Uyarı çıkartmalarını kazaların yarısından fazlasının yaşandığı iki yere asın.\" diyor.\n\n**Grafiğe göre Yeşim uyarı çıkartmalarını hangi iki yere asmalıdır?**",
-["Mutfak ve banyo","Banyo ve çamaşır odası","Mutfak ve çamaşır odası","Çamaşır odası ve diğer yerler"],
-[None,"Banyo (%34) ile çamaşır odası (%16) toplamı %50'dir; yarıdan fazla değildir ve en büyük iki pay değildir.",
- "Mutfak (%38) ile çamaşır odası (%16) toplamı %54'tür ama en çok kazanın yaşandığı ikinci yer olan banyo atlanmıştır.",
- "Bu iki yerin toplamı yalnız %28'dir; en az kazanın yaşandığı yerlerdir."],
-"Grafikte kazaların %38'i mutfakta, %34'ü banyoda yaşanmıştır; bu iki yerin toplamı %72'dir. Kazaların yarısından fazlası bu iki yerde olduğu için çıkartmalar mutfak ve banyoya asılmalıdır. C seçeneği de %50'yi aşar ama öğretmenin amacına en uygun olan, en çok kazanın yaşandığı iki yeri seçmektir.","P35")
+"Bir sendika, aynı temizlik ürünlerini kullanan dört otelde 20'şer temizlik çalışanıyla görüşüyor. Çalışanlara eldiven kullanıp kullanmadıkları ve ellerinde kızarıklık, yanma gibi şikâyetler olup olmadığı soruluyor.\n\n**Sendikanın topladığı verilerden hangi sonuca ulaşılır?**",
+["Eldiven kullanımının yüksek olduğu otellerde tahriş şikâyeti daha azdır.",
+ "Eldiven kullanımının yüksek olduğu otellerde tahriş şikâyeti daha çoktur.",
+ "En çok şikâyet, eldiven kullanımının en yüksek olduğu oteldedir.",
+ "Eldiven kullanımı değişse de şikâyet sayısı dört otelde aynıdır."],
+[None,"İlişkiyi ters okur; %90 eldiven kullanılan L otelinde yalnız 2 şikâyet vardır.",
+ "M ve L otellerini karıştırır; en çok şikâyet (16) eldiven kullanımının en düşük olduğu M otelindedir.",
+ "Turuncu sütunları okumaz; şikâyet sayıları 11, 2, 16 ve 5 olarak farklıdır."],
+"Oteller eldiven kullanımına göre M (%20), K (%40), N (%70), L (%90) diye sıralanır. Aynı sırada şikâyet sayısı 16, 11, 5 ve 2 olur; eldiven kullanımı arttıkça tahriş azalmaktadır. Eldiven, asidik ve bazik ürünlerin cilde değmesini önleyen bir tedbirdir.","P74",kurgu="KG3",islev="Öğrenci otellerin eldiven kullanımını ve şikâyet sayılarını yalnız görselden alır.")
 # 48
 q("deney_tasarimi","öncüllü","zor",
 "Emre, \"Çamaşır suyu renkli kumaşların rengini açar mı?\" sorusunu araştırmak için bir deney planlıyor. Planına şu maddeleri yazıyor:\n\nI. Aynı renkteki aynı kumaştan eşit büyüklükte parçalar kesmek\nII. Parçaların yarısını seyreltik çamaşır suyuna, yarısını yalnız suya aynı süre koymak\nIII. Deney sırasında eldiven takmak ve ortamı havalandırmak\n\n**Emre'nin deneyinin hem güvenilir hem güvenli olması için hangi maddeler planda yer almalıdır?**",
@@ -801,7 +766,7 @@ o("ilk_yardim","kolay",
   "Nedeni doğru açıklayıp önlem yazmayan ya da yalnız önlemi yazan cevap 1 puan."),
  ("2. resimdeki uygulama doğru mudur? Dilan'ın elini ne kadar süre bu şekilde tutması gerektiğini ve nedenini yazınız.","Doğrudur. Eli en az 15 dakika boyunca bol akan suyun altında tutmalıdır; böylece ciltteki ürün tamamen uzaklaşır ve seyrelir, yanığın derinleşmesi önlenir.",3,
   "Uygulamanın doğru olduğunu ve süreyi yazıp nedeni açıklamayan cevap 2 puan; yalnız \"doğrudur\" diyen cevap 1 puan."),
- ("Kızarıklık geçmez ya da ürün gözüne de sıçramış olsaydı Dilan ne yapmalıydı?","Gözü ovuşturmadan, göz kapakları açık tutularak bol suyla yıkamalı; ürünün kutusunu alıp 114 Ulusal Zehir Danışma Merkezi'ni aramalı ya da bir sağlık kuruluşuna başvurmalıdır.",2,
+ ("Ürün Dilan'ın gözüne de sıçramış olsaydı yapması gerekenleri sırasıyla yazınız.","Gözü ovuşturmadan, göz kapakları açık tutularak bol suyla yıkamalı; ürünün kutusunu alıp 114 Ulusal Zehir Danışma Merkezi'ni aramalı ya da bir sağlık kuruluşuna başvurmalıdır.",2,
   "Göz yıkamayı ya da sağlık desteği almayı yalnız birini yazan cevap 1 puan.")],"P41")
 # O6
 GEM["P42"]=("""Two panels side by side showing two identical small bathrooms of the same size and layout, straight front view. Panel 1: the bathroom window is wide open and a ceiling exhaust fan is visibly running (small motion lines only); a man wearing yellow rubber gloves and clear safety goggles scrubs the bathtub with a long-handled brush, keeping his face away from the tub. Panel 2: the bathroom window is closed and the exhaust fan is off; a man without gloves or goggles leans over the bathtub and sprays a cleaning spray close to his face; a faint haze fills the room. No text, no numbers, no labels.""",["1","2"])
@@ -811,7 +776,7 @@ o("karsilastirma","orta",
   "İki farkı doğru yazan cevap 2 puan, bir farkı yazan cevap 1 puan."),
  ("2. fotoğraftaki görevlinin temizlikten sonra yaşayabileceği iki sağlık sorununu, nedenleriyle birlikte yazınız.","Buharın kapalı ortamda birikmesi nedeniyle öksürük, nefes darlığı, baş ağrısı; eldivensiz çalıştığı için ellerde kızarıklık veya yanık; gözlük takmadığı ve spreyi yüzüne yakın tuttuğu için gözde yanma.",2,
   "Sağlık sorunlarından yalnız birini nedeniyle yazan ya da ikisini nedensiz yazan cevap 1 puan."),
- ("Aspiratör ile açık pencerenin birlikte kullanılması neden yalnız birinin kullanılmasından daha etkilidir?","Açık pencere dışarıdan temiz hava girmesini, aspiratör ise içerideki buharlı havanın dışarı atılmasını sağlar; birlikte kullanıldığında hava akımı hızlanır ve buhar daha kısa sürede uzaklaşır.",2,
+ ("Aspiratör ile açık pencerenin birlikte kullanılmasının, buharın uzaklaşmasına etkisini yalnız birinin kullanılmasıyla karşılaştırarak açıklayınız.","Açık pencere dışarıdan temiz hava girmesini, aspiratör ise içerideki buharlı havanın dışarı atılmasını sağlar; birlikte kullanıldığında hava akımı hızlanır ve buhar daha kısa sürede uzaklaşır.",2,
   "Yalnız \"hava daha hızlı değişir\" diyen, temiz havanın girişi ile buharlı havanın çıkışını ilişkilendirmeyen cevap 1 puan.")],"P42")
 # O7
 o("gorus_degerlendirme","zor",
@@ -853,7 +818,7 @@ o("karar_tercih","orta",
   "Üç eşleştirmeyi doğru yapıp mermer gerekçesini yazmayan cevap 2 puan; iki eşleştirmeyi doğru yapan cevap 1 puan."),
  ("Ferhat Bey kireç çözücü ile lavabo açıcıyı kullanırken hangi koruyucu donanımları kullanmalıdır? Tablodaki pH değerleriyle ilişkilendiriniz.","Lastik eldiven ve koruyucu gözlük (ayrıca havalandırma). Kireç çözücünün pH'ı 2, lavabo açıcınınki 14'tür; pH 7'den bu kadar uzak olan kuvvetli asit ve bazlar cildi ve gözü aşındırır.",2,
   "Donanımları doğru yazıp pH ile ilişkilendirmeyen cevap 1 puan."),
- ("Ferhat Bey, musluklardaki kireci çıkardıktan hemen sonra aynı lavaboyu çamaşır suyuyla dezenfekte etmek istiyor. Ne yapmalıdır?","Lavaboyu ve musluğu bol suyla iyice durulamalı, ortamı havalandırmalı, ardından çamaşır suyunu tek başına kullanmalıdır; yüzeyde kalan kireç çözücü çamaşır suyuyla karışırsa zehirli gaz oluşur.",2,
+ ("Ferhat Bey, musluklardaki kireci çıkardıktan hemen sonra aynı lavaboyu çamaşır suyuyla dezenfekte etmek istiyor. İzlemesi gereken adımları nedeniyle yazınız.","Lavaboyu ve musluğu bol suyla iyice durulamalı, ortamı havalandırmalı, ardından çamaşır suyunu tek başına kullanmalıdır; yüzeyde kalan kireç çözücü çamaşır suyuyla karışırsa zehirli gaz oluşur.",2,
   "Durulamayı yazıp nedenini (zehirli gaz oluşabilmesi) açıklamayan cevap 1 puan.")],"P44")
 # O10
 CIZ["P45"]=ciftG(["Ürünleri\nkarıştırmama","Etiket\nokuma","Göze sıçrayınca\nne yapılır?","Yutunca\nne yapılır?"],[35,48,30,22],[88,90,84,41],"Eğitimden önce","Eğitimden sonra","Doğru cevap oranı (%)",gen=(5.8,3.2),birim="")
@@ -873,18 +838,18 @@ o("deney_tasarimi","zor",
   "İki düzeneği doğru kurup temsil ilişkilerinden yalnız birini yazmayan cevap 2 puan; yalnız bir kutuya delik açılacağını yazıp modeli açıklamayan cevap 1 puan."),
  ("Deneyin bağımsız, bağımlı ve kontrol değişkenlerini yazınız.","Bağımsız: kutunun havalandırılıp havalandırılmaması (delik/fan). Bağımlı: kutu açıldığında kokunun artık hissedilmediği süre. Kontrol: kutuların büyüklüğü, damlatılan esans miktarı, pamuğun yeri, bekleme süresi ve ortam sıcaklığı.",3,
   "Bağımsız ve bağımlı değişkeni doğru yazıp tek kontrol değişkeni yazan cevap 2 puan; yalnız bağımsız değişkeni doğru yazan cevap 1 puan."),
- ("Danışman öğretmen gerçek temizlik ürünü kullanılmasına neden izin vermemiştir?","Gerçek temizlik ürünlerinin buharı göz ve solunum yollarını tahriş eder; deneyde kokuyu sık sık koklamak gerekeceği için öğrenciler zararlı buharı solumuş olur. Limon esansı aynı amaçla kullanılabilen zararsız bir kokudur.",1,
+ ("Danışman öğretmenin gerçek temizlik ürünü kullanılmasına izin vermemesinin nedenini açıklayınız.","Gerçek temizlik ürünlerinin buharı göz ve solunum yollarını tahriş eder; deneyde kokuyu sık sık koklamak gerekeceği için öğrenciler zararlı buharı solumuş olur. Limon esansı aynı amaçla kullanılabilen zararsız bir kokudur.",1,
   "Bu madde tam puan ya da sıfır puanla değerlendirilir; buharın zararlı olduğu ve koklamanın gerektiği birlikte belirtilmelidir.")],"P46")
 # O12
-GEM["P47"]=("""Four standard hazard warning pictograms side by side, each a white diamond (square rotated 45 degrees) with a thick red border, equal size, flat vector. Pictogram 1 (environmental hazard): a dead fish lying on its back and a dead leafless tree. Pictogram 2 (corrosive): two test tubes pouring drops onto a metal bar and onto a human hand, both visibly eaten away. Pictogram 3 (health hazard, irritant): a single large black exclamation mark. Pictogram 4 (acute toxicity): a black skull with crossed bones. Black symbols only. No text, no numbers.""",["1","2","3","4"])
-o("simge_yorumlama","kolay",
-"Bir market zincirinin çalışanlara verdiği eğitim kitapçığında, temizlik ürünlerinin ambalajlarında sık görülen dört uyarı simgesi numaralandırılarak verilmiştir.",
-[("Lavabo açıcı ambalajında hangi numaralı simgenin bulunması beklenir? Simgenin anlamını açıklayınız.","2 numaralı simge. Aşındırıcı ürün anlamına gelir; ürün cilde, göze ve metal gibi yüzeylere değdiğinde onları aşındırır ve yanık oluşturur.",2,
-  "Simgeyi doğru seçip anlamını açıklamayan ya da anlamı doğru açıklayıp yanlış simge seçen cevap 1 puan."),
- ("1 numaralı simgeyi taşıyan bir ürün kullanıldıktan sonra artan kısmı lavaboya dökülebilir mi? Simgenin anlamıyla açıklayınız.","Dökülmemelidir. 1 numaralı simge ürünün çevreye, özellikle sudaki canlılara zararlı olduğunu gösterir; büyük miktarda ürün kanalizasyonla akarsu ve denizlere ulaşıp canlılara zarar verir. Ürün yalnız etiketteki miktarda kullanılmalıdır.",3,
-  "\"Dökülmemeli\" deyip simgeyi doğru yorumlayan ama sudaki canlılarla ilişki kurmayan cevap 2 puan; yalnız \"dökülmemeli\" diyen cevap 1 puan."),
- ("3 numaralı simgeyi taşıyan bir ürünü kullanırken alınması gereken iki önlemi yazınız.","Simge ürünün tahriş edici, zararlı olduğunu gösterir. Önlemler: eldiven takmak, ortamı havalandırmak, buharını solumamak, göz ve ciltle temasından kaçınmak. (Herhangi ikisi)",2,
-  "Tek önlem yazan cevap 1 puan.")],"P47")
+GEM["P70"]=("""One single scene inside a small village soap-making workshop, side view, flat clean educational illustration. In the middle a female soap maker wears clear safety goggles, long thick rubber gloves up to the elbows and a full-length waterproof apron; she slowly pours white flakes from a scoop into a large steel pot of water standing on a sturdy low table, and a few small drops splash up from the pot. Behind her a wide window is open with the curtain moving outward. Right beside the table, very close to the pot, two visiting children in ordinary short-sleeved school clothes lean forward to look into the pot; they wear no goggles, no gloves and no apron. On a shelf far behind there are finished soap bars. Calm faces, nobody is hurt. No text, no letters, no numbers, no labels, no warning signs.""",[""])
+o("deney_yorumlama","orta",
+"Geleneksel yöntemle sabun yapan Hatice Usta, kuvvetli bir baz olan sodyum hidroksiti suya azar azar ekliyor. Bu sırada okul gezisiyle gelen iki öğrenci atölyeyi ziyaret ediyor.",
+[("Hatice Usta'nın kendisi için aldığı önlemlerden ikisini, her birinin bazın hangi zararını önlediğini belirterek açıklayınız.","Koruyucu gözlük, sıçrayan bazın göz dokusuna zarar vermesini önler. Uzun eldiven ve önlük, bazın cildi tahriş edip yakmasını önler. Açık pencere, çıkan tahriş edici buharın atölyede birikip solunmasını önler. (Herhangi ikisi)",3,
+  "İki önlemi yazıp yalnız birinin önlediği zararı açıklayan cevap 2 puan; iki önlemi açıklamasız yazan ya da tek önlemi açıklayan cevap 1 puan."),
+ ("Atölyeyi ziyaret eden öğrencilerin güvenliği için yapılması gereken bir düzenlemeyi nedeniyle yazınız.","Öğrenciler tencereden uzakta, bir bariyerin ya da camın arkasında durmalı veya onlara da gözlük, eldiven ve önlük verilmelidir; tencereden sıçrayan baz korunmasız göz ve cilde değebilir.",2,
+  "Uygun bir düzenleme önerip nedenini sıçrama tehlikesiyle açıklamayan cevap 1 puan."),
+ ("Bir öğrenci, \"Elime baz sıçrarsa üzerine sirke dökerim, birbirini nötrleştirirler.\" diyor. Bu öneriyi değerlendiriniz.","Öneri uygun değildir. Asit ile baz tepkimeye girerken ısı açığa çıkar ve cilt daha çok zarar görebilir; sirke de cildi tahriş edebilir. Baz değen yer hemen bol suyla uzun süre yıkanmalı, sağlık desteği alınmalıdır.",2,
+  "Önerinin uygun olmadığını söyleyip bol suyla yıkamayı ya da ısı açığa çıkmasını belirtmeyen cevap 1 puan.")],"P70")
 # O13
 o("varsayim","orta",
 "Bir temizlik ürünü üreticisi, maliyeti düşürmek için çamaşır suyu şişelerinin çocuk kilitli kapağını normal vidalı kapakla değiştirmeyi ve şişelerin üzerindeki uyarı simgelerini kaldırmayı düşünüyor. Firmanın güvenlik uzmanı Okan Bey bu karara karşı çıkıyor.",
@@ -914,8 +879,22 @@ o("hata_bulma","orta",
   "Doğru ipucunu seçip nedenini açıklamayan cevap 1 puan."),
  ("3 ve 4 numaralı ipuçlarındaki tehlikeleri yazınız ve her birini güvenli hâle getirecek biçimde düzeltiniz.","3: Yüz gidere yaklaşırsa sıçrayan aşındırıcı ürün göze ve yüze gelir; düzeltme: \"Lavabo açıcıyı dökerken yüzünü uzak tut, eldiven ve gözlük tak.\" 4: Ürün başka kaba aktarılınca etiketsiz kalır ve başka bir şey sanılabilir; düzeltme: \"Ürünü yalnız kendi kabında kullan ve sakla.\"",4,
   "Her ipucu için tehlike ve düzeltmenin ikisini de doğru yazan cevap o ipucu için 2 puan alır; yalnız tehlikeyi ya da yalnız düzeltmeyi yazan cevap o ipucu için 1 puan alır."),
- ("1 numaralı ipucu kireç çözücünün zehirli gaz oluşturmasına yol açmasa da neden önerilmez?","İki asidik ürünü karıştırmak gereksizdir ve ürünlerin etkisi etiketteki gibi denetlenemez; karışım beklenmedik tepkimeler, sıçrama ve daha güçlü buhar oluşturabilir. Kural, temizlik ürünlerinin hiçbir ürünle karıştırılmamasıdır.",1,
+ ("1 numaralı ipucunun, zehirli gaz oluşmasa bile uygun olup olmadığını gerekçesiyle değerlendiriniz.","İki asidik ürünü karıştırmak gereksizdir ve ürünlerin etkisi etiketteki gibi denetlenemez; karışım beklenmedik tepkimeler, sıçrama ve daha güçlü buhar oluşturabilir. Kural, temizlik ürünlerinin hiçbir ürünle karıştırılmamasıdır.",1,
   "Bu madde tam puan ya da sıfır puanla değerlendirilir; \"ürünler hiçbir ürünle karıştırılmaz\" kuralını gerekçesiyle veren cevap tam puan alır.")],"P49")
+
+# ---- öncüllü şıkları tekli-ikili-üçlü sıraya koy (çözümdeki harfler de çevrilir)
+def _sirala():
+    import re as _rx
+    R=["I","II","III","IV"]
+    for x in T:
+        a=[tuple(R.index(p) for p in _rx.findall(r"[IV]+",s)) if _rx.fullmatch(r"(Yalnız )?[IV]+((, | ve )[IV]+)*",s) else None for s in x["s"]]
+        if None in a or x["tip"]=="surec_siralama" or max(map(len,a))>3 or any(list(v)!=sorted(v) for v in a): continue
+        d=x["dogru"] if x.get("sira") else x["s"][0]
+        k=sorted(range(4),key=lambda i:(len(a[i]),a[i]))
+        m={"ABCD"[e]:"ABCD"[y] for y,e in enumerate(k)}
+        x["s"]=[x["s"][i] for i in k]; x["cel"]=[x["cel"][i] for i in k]; x["sira"]=True; x["dogru"]=d
+        x["coz"]=_rx.sub(r"\b([A-D])\b(?=(?: ve [A-D])? seçene)",lambda g:m[g.group(1)],x["coz"])
+_sirala()
 
 # ---- çözümlerdeki seçenek harflerini kurucunun dağıttığı son harflere çevir (kur2.py harfler() ile aynı tohum)
 def _harf_duzelt():

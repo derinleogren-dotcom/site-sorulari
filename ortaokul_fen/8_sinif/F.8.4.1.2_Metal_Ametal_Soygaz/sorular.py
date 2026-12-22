@@ -243,16 +243,17 @@ q("hata_bulma","görselli","orta",
  "Helyum 18. grubun ilk elementidir ve soygazdır; mor boyanması doğrudur."],
 "Tabloda hidrojen 1. grupta durduğu için metallerle aynı maviye boyanmıştır. Oysa hidrojen 1. grupta yer almasına rağmen bir ametaldir; bu grubun metal olmayan tek elementidir. Alüminyum, bor ve helyumun renkleri tablodaki konumlarıyla uyumludur. Bir elementin sınıfını yalnız grup numarasıyla belirlemek bu tür hatalara yol açar.","P03")
 # 4
-q("neden_sonuc","bağlam","kolay",
-"Bir havacılık müzesindeki bilgi panosunda, yüz yıl kadar önce hidrojenle doldurulan dev hava gemilerinin bazılarının alev alarak yandığı anlatılıyor. Panoya göre günümüzde reklam ve gözlem amacıyla uçurulan hava gemileri helyumla doldurulmaktadır.\n\n**Hava gemilerinde hidrojen yerine helyum kullanılmasının bilimsel nedeni aşağıdakilerden hangisidir?**",
-["Helyum bir soygaz olduğundan başka maddelerle tepkimeye girme eğilimi çok azdır ve yanmaz.",
- "Helyum bir metal olduğundan hava gemisinin gövdesini daha dayanıklı yapar.",
- "Helyum bir ametal olduğundan elektriği iletmez ve yıldırımdan etkilenmez.",
- "Helyum havadan ağır olduğundan hava gemisinin dengede kalmasını sağlar."],
-[None,"Helyum metal değildir; periyodik tablonun 18. grubunda yer alan bir soygazdır ve gövde malzemesi olarak kullanılmaz.",
- "Helyum ametal değil soygazdır; seçimin nedeni elektriği iletmemesi değil, yanmamasıdır.",
- "Helyum havadan hafiftir; hava gemisini havada tutan da budur. Havadan ağır bir gaz gemiyi yükseltemez."],
-"Hidrojen de helyum da havadan hafiftir; ikisi de hava gemisini yükseltebilir. Fark tepkimeye girme eğilimindedir: hidrojen oksijenle kolayca yanar, helyum ise bir soygazdır ve başka maddelerle tepkimeye girme eğilimi yok denecek kadar azdır. D seçeneği helyumun asıl işlevini ters çevirir; ağır bir gaz gemiyi yere indirir.")
+q("neden_sonuc","bağlam","orta",
+"Hat sanatçısı Nihal, küçük bir altın parçasını çekiçle döverek ışığı geçirecek kadar ince bir yaprağa dönüştürüyor. Aynı işlemi bir kükürt parçasında denediğinde parça ilk vuruşta dağılıyor.\n\n**İki elementin çekiç altında farklı davranmasının nedeni hangisidir?**",
+["Altın işlenebilen bir metal, kükürt kırılgan bir ametaldir.",
+ "Altın elektriği ileten bir metal, kükürt iletmeyen bir ametaldir.",
+ "Altın parlak görünüşlü bir ametal, kükürt mat bir metaldir.",
+ "Altın sert bir yarı metal, kükürt yumuşak bir soygazdır."],
+[None,"Bilgi doğrudur ama çekiç altındaki davranışı açıklamaz; iletkenlik ince yaprak olmanın nedeni değildir.",
+ "Sınıflar ters yazılmıştır; altın metal, kükürt ametaldir.",
+ "Altın yarı metal değildir; soygazlar oda koşulunda gazdır, kükürt ise katıdır."],
+"Metaller dövüldüğünde kırılmadan ince levha hâline gelebilir; altın bunun en belirgin örneklerindendir. Katı ametaller ise kırılgandır; kükürt darbe alınca ufalanır. Gözlemdeki fark işlenebilirlikten kaynaklanır. B seçeneğindeki bilgi doğru olsa da elektrik iletkenliği, bir elementin çekiç altında yassılaşmasının nedeni değildir.",kurgu="KG17")
+
 # 5
 CIZ["P04"]=tablo(["Örnek","Görünüş","Çekiçle vurulunca","Elektrik iletkenliği","Hâli (oda koşulu)"],
    [["K","parlak, gri","yassılaşır","çok iyi","katı"],["L","mat, sarı","ufalanır","iletmez","katı"],
@@ -267,15 +268,15 @@ q("veri_yorumlama","tablolu","orta",
 # 6
 CIZ["P05"]=kasaba()
 q("model_benzetme","görselli","orta",
-"Ayşe Öğretmen, periyodik tablonun ilk dört periyodunu bir kasabanın haritasına benzetiyor. Haritada bölgeler numaralanmış, 4 numaralı bölgenin çevresi kalın bir surla kapatılmıştır.\n\n**Haritadaki surun, 4 numaralı bölgedeki elementlerin hangi özelliğini anlattığı söylenebilir?**",
-["Başka elementlerle tepkimeye girme eğilimlerinin çok az olmasını",
+"Ayşe Öğretmen, periyodik tablonun ilk dört periyodunu bir kasabanın haritasına benzetiyor. Haritada bölgeler numaralanmış, 4 numaralı bölgenin çevresi kalın bir surla kapatılmıştır.\n\n**Haritadaki sur, 4 numaralı bölgedeki elementlerin hangi özelliğini anlatır?**",
+["Tepkimeye girme eğilimlerinin çok az olmasını",
  "Elektriği ve ısıyı çok iyi iletmelerini",
  "Oda koşulunda katı ve kırılgan olmalarını",
  "Tel ve levha hâline getirilebilmelerini"],
 [None,"Elektriği ve ısıyı iyi iletmek metallerin özelliğidir; metaller haritanın en büyük bölgesi olan 1 numarada yer alır.",
  "4 numaralı bölge 18. gruptur; buradaki elementlerin hepsi oda koşulunda gazdır.",
  "Tel ve levha hâline gelebilmek metallere özgüdür; sur, bölgenin dışarıyla bağının kopukluğunu anlatır."],
-"Haritada 4 numaralı bölge en sağdaki tek sütundur; bu sütun periyodik tablonun 18. grubu, yani soygazlardır. Sur, bölgedekilerin dışarıyla \"ilişki kurmamasını\" anlatır; bu da soygazların başka elementlerle tepkimeye girme eğiliminin yok denecek kadar az olmasına karşılık gelir. B ve D seçenekleri 1 numaralı bölgedeki metallerin özellikleridir.","P05")
+"Haritada 4 numaralı bölge en sağdaki tek sütundur; bu sütun periyodik tablonun 18. grubu, yani soygazlardır. Sur, bölgedekilerin dışarıyla \"ilişki kurmamasını\" anlatır; bu da soygazların başka elementlerle tepkimeye girme eğiliminin yok denecek kadar az olmasına karşılık gelir. B ve D seçenekleri 1 numaralı bölgedeki metallerin özellikleridir.","P05",kurgu="KG12",islev="Öğrenci surla çevrili bölgenin tablodaki yeri bilgisini yalnız görselden alır.")
 # 7
 GEM["P06"]=("""Four square panels side by side, each showing one element sample on a plain white table, same size scale, straight front view. Panel 1: a coil of thin shiny reddish-orange copper wire, the end of the wire bent into a loop without breaking. Panel 2: a sheet of shiny silver aluminium foil, partly crumpled and folded, very thin. Panel 3: a few shiny grey iron nails, one of them bent into a U shape without cracking. Panel 4: a small heap of dull, pale yellow powder with a few crumbled yellow lumps next to it, clearly broken into small pieces, with no shine at all. No people, no text, no numbers.""",["1","2","3","4"])
 q("olumsuz_kok","görselli","kolay",
@@ -338,27 +339,27 @@ q("surec_siralama","görselli","orta",
  "Soygaza yalnız ilk soruya \"Hayır\" cevabı verilince ulaşılır; örnek başka maddelerle tepkimeye girmektedir."],
 "Anahtarda ilk soru tepkimeye girip girmediğidir; \"Evet\" cevabı soygaz kutusunu eler ve parlaklık sorusuna götürür. İkinci soruya \"Hayır\" denince metal kutusu elenir, elektrik iletkenliği sorusuna geçilir. Bu soruya da \"Hayır\" denince ametal kutusuna ulaşılır. Örnek tepkimeye giren, mat ya da kırılgan ve elektriği iletmeyen bir elementtir; bu da ametallerin özellikleridir.","P10")
 # 13
-CIZ["P11"]=tablo(["Gaz","Element sınıfı","Akkor tel ile etkileşimi"],
-   [["Oksijen","ametal","teli yakar, tel kısa sürede kopar"],["Hidrojen","ametal","ısınınca alev alabilir"],
-    ["Klor","ametal","tele etki ederek aşındırır"],["Argon","soygaz","tepkimeye girmez, tel korunur"]],gen=(5.8,1.9))
-q("karar","tablolu","kolay",
-"Bir lamba fabrikası, akkor ampullerin içindeki ince telin çabuk kopmaması için ampulün içini bir gazla dolduracaktır. Mühendis, aday gazların tel ile etkileşimini tabloda özetliyor.\n\n**Tabloya göre mühendisin seçmesi gereken en uygun gaz hangisidir?**",
-["Argon","Oksijen","Hidrojen","Klor"],
-[None,"Tabloya göre oksijen ısınan teli yakar; tel kısa sürede kopar.",
- "Hidrojen ısınınca alev alabilir; hem tel hem güvenlik açısından uygun değildir.",
- "Klor tele etki ederek onu aşındırır; telin ömrünü kısaltır."],
-"Ampuldeki tel çok ısındığı için içindeki gazla tepkimeye girmemelidir. Tabloda ametal olan oksijen, hidrojen ve klor tel ile etkileşir ya da tehlike oluşturur. Argon bir soygazdır; tepkimeye girme eğilimi çok az olduğundan teli korur. Akkor ampullerde argon kullanılmasının nedeni budur.","P11")
+CIZ["P72"]=tablo(["Element","Periyot","Grup"],[["K","2","16"],["L","3","18"],["M","3","17"],["N","4","1"]],gen=(4.4,2.2))
+q("karar","tablolu","orta",
+"Bir müze, yüzlerce yıllık el yazmasını hava almayan cam bir vitrinde sergileyecek. Vitrindeki hava boşaltılıp yerine saf bir element doldurulacak. Bu element oda koşulunda gaz olmalı ve kâğıtla ya da mürekkeple tepkimeye girmemelidir. Uzman, dört adayın periyodik tablodaki yerini çizelgeye yazıyor.\n\n**Uzmanın vitrin için seçmesi gereken element hangisidir?**",
+["K","L","M","N"],
+["K 2. periyodun 16. grubundaki oksijendir; gazdır ama kâğıt ve mürekkeple tepkimeye girebilir.",None,
+ "M 17. grupta bir ametaldir; tepkimeye girme eğilimi yüksek olduğu için yazmaya zarar verir.",
+ "N 4. periyodun 1. grubunda bir metaldir; oda koşulunda katıdır, vitrine gaz olarak doldurulamaz."],
+"İstenen iki özelliği, yani oda koşulunda gaz olmayı ve tepkimeye girmemeyi soygazlar taşır. Soygazlar 18. gruptadır; çizelgede bu grupta yalnız L vardır. K ve M gaz olabilen ametallerdir ama tepkimeye girme eğilimleri yüksektir. N ise bir metaldir ve katıdır. K'yi seçen öğrenci yalnız gaz olma ölçütüne bakmıştır.","P72",sira=True,dogru="L",kurgu="KG15",islev="Öğrenci adayların periyot ve grup bilgisini yalnız görselden alır.")
+
 # 14
 q("varsayim","bağlam","orta",
-"Kerem, babasıyla birlikte eski bir akkor ampulü inceliyor. Babası, ampulün cam balonunun içinde argon gazı bulunduğunu ve telin çalışırken çok ısındığını anlatıyor.\n\n**Ampulün camı fabrikada çatlak üretilmiş ve içine argon yerine hava dolmuş olsaydı, ampul yakıldığında büyük olasılıkla ne olurdu?**",
-["Isınan tel, havadaki oksijenle tepkimeye girerek kısa sürede kopardı.",
- "Hava da argon gibi tepkimeye girmediğinden ampul aynı süre çalışırdı.",
- "Havadaki azot teli metalden ametale dönüştürürdü.",
- "Ampul ışık yerine yalnızca ısı verirdi, tel ise sağlam kalırdı."],
-[None,"Havanın yaklaşık beşte biri oksijendir; oksijen ısınan metal telle kolayca tepkimeye girer.",
- "Bir element tepkimeyle başka bir elemente dönüşmez; ayrıca telin kopma nedeni oksijendir.",
- "Telin ışık vermesi ısınmasından kaynaklanır; asıl sorun telin oksijenle tepkimeye girip kopmasıdır."],
-"Argon bir soygazdır; çok ısınmış telle bile tepkimeye girmez, bu yüzden ampule doldurulur. Havada ise tepkimeye yatkın bir ametal olan oksijen bulunur. Isınan metal tel oksijenle tepkimeye girer, incelir ve kısa sürede kopar. B seçeneği havayı soygazla aynı tutar; hava farklı gazlardan oluşan bir karışımdır.")
+"Elektrikçi Kerem, bir masa lambasının kablosunu söküp içindeki bakır teli kızına gösteriyor. Tel hem lambaya elektriği taşıyor hem de kablo bükülünce kopmadan eğiliyor. Kızı, telin yerinde aynı kalınlıkta bir kükürt çubuğu olsaydı ne olacağını merak ediyor.\n\n**Bakır tel yerine kükürt çubuğu kullanılsaydı lamba ve kablo için ne beklenirdi?**",
+["Lamba yanmaz, kablo bükülünce içindeki çubuk kırılırdı.",
+ "Lamba yanmaz, kablo bükülünce içindeki çubuk eğilirdi.",
+ "Lamba yanar, kablo bükülünce içindeki çubuk kırılırdı.",
+ "Lamba yanar, kablo bükülünce içindeki çubuk eğilirdi."],
+[None,"Elektriği iletmeme doğru öngörülmüştür; ancak katı ametaller eğilmez, kırılır.",
+ "Kırılganlık doğru öngörülmüştür; ancak kükürt elektriği iletmediği için lamba yanmaz.",
+ "İki öngörü de metallere uygundur; kükürt bir ametaldir ve bu özellikleri taşımaz."],
+"Kükürt bir ametaldir. Elektriği iletmediği için devreden akım geçmez ve lamba yanmaz. Katı ametaller kırılgan olduğundan kablo büküldüğünde kükürt çubuğu eğilmez, kırılır. Bakırın bu iş için seçilmesinin nedeni, metallerin hem elektriği iyi iletmesi hem de tel hâline getirilip bükülebilmesidir.",kurgu="KG5")
+
 # 15
 GEM["P12"]=("""Three panels side by side, each showing a small sample lying on a steel anvil block, with a small hammer resting just after striking it, straight side view, same scale. Panel 1: a shiny silver-grey metal piece that has become a flat, wide, thin disc after the hammer blow, with no cracks. Panel 2: a shiny, mirror-like dark blue-grey crystalline piece that has shattered into several sharp-edged shiny fragments scattered around the hammer. Panel 3: a dull pale yellow lump that has crumbled into fine yellow powder and small dull pieces. No people, no hands, no text, no numbers.""",["1","2","3"])
 q("deney_yorumlama","görselli","zor",
@@ -446,45 +447,52 @@ q("hata_bulma","görselli","kolay",
  "Kükürt gibi katı ametaller dövülünce ufalanır; bilgi doğrudur."],
 "Şemanın sol halkasındaki üç bilgi metallere, ortadaki bilgi iki gruba ortaktır ve hepsi doğrudur. Sağ halkadaki \"Isıyı iyi iletir.\" ifadesi ise yanlıştır: ametaller genellikle ısıyı ve elektriği iyi iletmez. Isıyı iyi iletmek metallere özgü bir özelliktir; bu bilgi ametaller halkasına değil metaller halkasına yazılmalıdır.","P17")
 # 22
-CIZ["P18"]=tanecik_kutu([("1","metal"),("2","iki"),("3","tek")])
+GEM["P70"]=("""Three panels side by side, aerial-style side view, same scale, each showing one road between two identical small towns. Panel 1: a wide straight six-lane motorway with many cars flowing freely from one town to the other. Panel 2: a narrow single-lane country road with only three cars moving slowly one behind another. Panel 3: a road completely blocked by a large pile of fallen rocks, no car passing, the road beyond the rocks empty. No people, no road signs with writing, no arrows, no lightning bolts, no electric symbols, no wires, no text, no numbers, no letters.""",["1","2","3"])
 q("model_benzetme","görselli","kolay",
-"Defne, oda koşulundaki üç elementin taneciklerini kutular içinde modelliyor. Her kutuda yalnız bir elementin tanecikleri vardır ve birbirine değen küreler aynı molekülde bağlı atomları göstermektedir.\n\n**Defne'nin modellerinden hangisi bir soygazı temsil eder?**",
-["3","1","2","1 ve 3"],
-[None,"1. kutuda atomlar sıkı ve düzenli dizilmiştir; bu bir katının, örneğin bir metalin modelidir.",
- "2. kutuda tanecikler ikişer atomlu moleküllerdir; oksijen ya da azot gibi bir ametal gazı anlatır.",
- "1. kutudaki element katıdır; soygazlar oda koşulunda gaz hâlindedir."],
-"Soygazlar oda koşulunda gazdır ve tanecikleri birbirine bağlanmamış tek atomlardır. 3. kutuda tek tek ve aralarında boşluk bulunan atomlar vardır; bu, soygaz modelidir. 2. kutu da bir gazı gösterir ama tanecikleri ikişer atomlu moleküllerdir; bu yapı oksijen gibi ametal gazlara uyar. 1. kutu sıkı dizilmiş atomlarıyla katı bir metali modeller.","P18",sira=True,dogru="3")
+"Fen öğretmeni Defne Hanım, katı elementlerin elektriği iletmesini yollardaki araç akışına benzetiyor. Arabalar elektriği, iki kasaba arasındaki yol ise devreye bağlanan elementi temsil ediyor. Üç yolun durumu çizimdeki gibidir.\n\n**Defne Hanım'ın benzetmesinde yolların temsil ettiği sınıflar hangi seçenekte doğru eşleştirilmiştir?**",
+["1: metal · 2: yarı metal · 3: ametal",
+ "1: metal · 2: ametal · 3: yarı metal",
+ "1: yarı metal · 2: metal · 3: ametal",
+ "1: ametal · 2: yarı metal · 3: metal"],
+[None,"Kapalı yoldan hiç araç geçmez; yarı metaller ise elektriği az da olsa iletir.",
+ "En çok araç geniş yoldan geçmektedir; elektriği en iyi ileten sınıf metallerdir.",
+ "Sıralama ters kurulmuştur; ametallerin çoğu elektriği iletmez, metaller çok iyi iletir."],
+"1. yol geniştir ve çok sayıda araç rahatça geçer; bu, elektriği çok iyi ileten metalleri temsil eder. 2. yolda az sayıda araç yavaşça ilerler; elektriği metallerden az, ametallerden iyi ileten yarı metallere karşılık gelir. 3. yol kapalıdır ve araç geçmez; elektriği iletmeyen ametalleri anlatır.","P70",kurgu="KG12",islev="Öğrenci yollardaki araç akışı bilgisini yalnız görselden alır.")
+
 # 23
-q("model_benzetme","bağlam","kolay",
-"Bir öğrenci, soygazları anlatmak için onları \"her şeyi tamam olan, kimseyle ortaklık kurmaya ihtiyaç duymayan, kendi hâlinden memnun komşular\" olarak tanımlıyor.\n\n**Bu benzetme soygazların hangi özelliğini anlatmaktadır?**",
-["Başka elementlerle tepkimeye girme eğilimlerinin çok az olmasını",
- "Elektriği ve ısıyı çok iyi iletmelerini",
- "Tel ve levha hâline getirilebilmelerini",
- "Periyodik tablonun en solunda yer almalarını"],
-[None,"Elektriği ve ısıyı iyi iletmek metallerin özelliğidir; benzetme \"ortaklık kurmamak\" üzerinedir.",
- "Tel ve levha hâline gelmek metallere özgüdür; soygazlar oda koşulunda gazdır.",
- "Soygazlar periyodik tablonun en sağındaki 18. gruptadır."],
-"Benzetmedeki \"kimseyle ortaklık kurmamak\", soygazların başka elementlerle bileşik oluşturma, yani tepkimeye girme eğiliminin yok denecek kadar az olmasını anlatır. Soygaz taneciklerinin tek atom hâlinde bulunması da bununla ilgilidir. D seçeneği konum bilgisini ters verir: soygazlar tablonun en sağındadır.")
+q("model_benzetme","bağlam","orta",
+"Görme engelli öğrenciler için dokunulabilir bir periyodik tablo hazırlayan Zeynep, kutulara yapıştıracağı malzemeleri elementlerin görünüşüne ve dövülünce gösterdikleri davranışa göre seçiyor. Metal kutularına alüminyum folyo, katı ametal kutularına tebeşir parçası yapıştırmıştır.\n\n**Zeynep'in yarı metal kutuları için seçebileceği en uygun malzeme hangisidir?**",
+["Küçük bir ayna parçası","Kalın bir bakır tel","Kuru bir kil topağı","Şeffaf bir hava kabarcığı"],
+[None,"Bakır tel parlaktır ama dövülünce kırılmaz, yassılaşır; metal gibi davranır.",
+ "Kil topağı mattır ve ufalanır; görünüşü ve davranışı ametallere benzer.",
+ "Hava kabarcığı oda koşulunda gaz olan elementleri çağrıştırır; yarı metallerin hepsi katıdır."],
+"Yarı metaller parlak görünebilir ama metaller gibi dövülerek yassılaşmaz, kırılır. Seçilecek malzeme bu iki özelliği birlikte taşımalıdır. Ayna parçası parlaktır ve vurulunca kırılır. Bakır tel yalnız parlaklık, kil topağı yalnız kırılganlık ölçütünü karşılar. Benzetme yalnız bu iki özellik içindir; aynanın kendisi bir yarı metal değildir.",kurgu="KG12")
+
 # 24
-q("olumsuz_kok","bağlam","kolay",
-"Bir mühendislik dergisi, soygazların günlük yaşamdaki kullanım alanlarını anlatan bir sayfa hazırlıyor.\n\n**Aşağıdakilerden hangisi soygazların kullanım alanlarından biri <u>değildir</u>?**",
-["Elektrik kablolarının iletken telini yapmak",
- "Reklam tabelalarında renkli ışık elde etmek",
- "Akkor ampullerin içini doldurmak",
- "Uçan balonları ve hava gemilerini doldurmak"],
-[None,"Neon gibi soygazlar elektrik verildiğinde renkli ışık saçar; tabelalarda kullanılır.",
- "Argon, ampuldeki telin tepkimeye girmesini önlemek için kullanılır.",
- "Helyum havadan hafif ve yanmaz olduğu için balonlarda kullanılır."],
-"Soygazlar oda koşulunda gazdır ve tepkimeye girme eğilimleri çok azdır; bu yüzden ışıklı tabelalarda (neon), ampullerde (argon) ve balonlarda (helyum) kullanılırlar. Elektrik kablosunun teli ise elektriği iyi ileten ve tel hâline getirilebilen bir metalden, örneğin bakırdan yapılır. Gaz hâlindeki bir soygazdan kablo teli yapılamaz.")
+q("olumsuz_kok","bağlam","orta",
+"Geri dönüşüm tesisinde çalışan Sinem, etiketi silinmiş saf bir element parçası buluyor. Parçanın metal olup olmadığını anlamak için gözlem yapıp sonuçlarını not ediyor.\n\n**Sinem'in aşağıdaki gözlemlerinden hangisi tek başına parçanın metal olduğuna kanıt <u>sayılamaz</u>?**",
+["Parçanın oda koşulunda katı hâlde bulunması",
+ "Parçanın çekilerek ince tel hâline getirilebilmesi",
+ "Parçanın dövülünce kırılmadan levha hâline gelmesi",
+ "Parçanın bükülünce kırılmadan biçim değiştirmesi"],
+[None,"Tel hâline getirilebilme metallere özgü bir özelliktir; bu gözlem kanıt sayılır.",
+ "Kırılmadan yassılaşma metallerin işlenebilirliğini gösterir; ametal ve yarı metaller kırılır.",
+ "Kırılmadan bükülme metallere özgüdür; katı ametaller ve yarı metaller bükülmeye zorlanınca kırılır."],
+"Bir gözlemin kanıt sayılması için metalleri öteki sınıflardan ayırması gerekir. Kükürt ve karbon gibi ametallerle silisyum gibi yarı metaller de oda koşulunda katıdır; katı olmak metali ayırt etmez. Bükülebilme, tel ve levha hâline gelebilme ise metallere özgüdür, çünkü katı ametaller ve yarı metaller kırılır.",kurgu="KG9")
+
 # 25
-CIZ["P19"]=pt(harf={(2,1):"K",(3,13):"L",(4,8):"M",(2,13):"N"},per=4)
-q("olumsuz_kok","görselli","kolay",
-"Bir sınav hazırlık kitabındaki etkinlikte, periyodik tablodaki yerleri K, L, M ve N harfleriyle gösterilen dört element için \"metaldir\" yazılıp yazılamayacağı soruluyor.\n\n**Tablodaki harflerden hangisi için \"metaldir\" <u>denemez</u>?**",
-["N","K","L","M"],
-[None,"K 2. periyodun 1. grubundadır; hidrojen dışındaki 1. grup elementleri metaldir.",
- "L 3. periyodun 13. grubundadır ve basamak çizgisinin solunda kalır; metaldir.",
- "M 4. periyodun orta bölümündedir; bu bölgedeki elementlerin hepsi metaldir."],
-"Tabloda basamak çizgisinin solundaki ve tablonun orta bölümündeki elementler metaldir; K, L ve M bu bölgededir. N ise 2. periyotta 13. grupta, çizginin hemen sağındaki kutudadır; çizgi boyunca dizilen bu elementler yarı metaldir. L ile N aynı grupta olsa da L çizginin solunda kaldığı için metaldir; grup numarası tek başına sınıfı belirlemez.","P19")
+CIZ["P73"]=tablo(["Sınıf","Katı","Sıvı","Gaz"],[["Metal","18","0","0"],["Yarı metal","4","0","0"],["Ametal","4","1","5"],["Soygaz","0","0","4"]],gen=(5,2.4))
+q("olumsuz_kok","tablolu","orta",
+"Kütüphanede araştırma yapan Oğuz, periyodik tablonun ilk dört periyodundaki 36 elementi oda koşulundaki hâllerine göre sayıyor ve sayıları sınıflara ayırarak çizelgeye yazıyor.\n\n**Oğuz'un çizelgesine göre ilk dört periyot için hangisi <u>söylenemez</u>?**",
+["Katı hâldeki her element metaldir.",
+ "Sıvı hâldeki tek element ametaldir.",
+ "Ametaller üç hâlde de bulunabilir.",
+ "Soygazların hepsi gaz hâlindedir."],
+[None,"Sıvı sütunundaki tek sayı ametal satırındadır; bu ifade çizelgeyle uyumludur.",
+ "Ametal satırında katı, sıvı ve gaz sütunlarının üçünde de element vardır.",
+ "Soygaz satırındaki dört element de gaz sütunundadır; ifade doğrudur."],
+"Çizelgede katı sütununda 18 metalin yanında 4 yarı metal ve 4 ametal bulunur; demek ki katı olan her element metal değildir. Metallerin hepsinin katı olması, bu ifadenin tersinin de doğru olduğu anlamına gelmez. Sıvı olan tek element bir ametaldir, ametaller üç hâlde de bulunur ve soygazların dördü de gazdır.","P73",kurgu="KG10",islev="Öğrenci sınıflardaki element sayıları bilgisini yalnız görselden alır.")
+
 # 26
 q("onculu","öncüllü","kolay",
 "Yarı metaller hakkında bir sunum hazırlayan Batu, slaytına üç bilgi yazıyor.\n\nI. Periyodik tabloda metallerle ametalleri ayıran basamaklı çizgi boyunca dizilirler.\nII. Hepsi oda koşulunda gaz hâlindedir.\nIII. Elektriği metallerden az, ametallerden iyi iletirler.\n\n**Batu'nun slaytındaki bilgilerden hangileri doğrudur?**",
@@ -515,22 +523,33 @@ q("hipotez_sinama","görselli","orta",
  "Hidrojen, azot, oksijen, flor ve klor da gazdır; bunlar soygaz değil ametaldir."],
 "Tabloda 18. gruptaki He, Ne, Ar ve Kr kutularının yanında H, N, O, F ve Cl kutuları da gridir. Bu elementler oda koşulunda gaz olan ametallerdir ve 18. grupta değildir; hipotezi çürütürler. Soygazların hepsi gazdır, ancak gaz olan her element soygaz değildir. C seçeneği tabloda 18. grubun tamamen gri olduğunu gözden kaçırır.","P21")
 # 29
-CIZ["P22"]=cubuk(["P","R","S","T","U"],[100,92,35,0,0],"Ampul parlaklığı (%)",renk="#ffb74d",ylim=(0,112))
-q("veri_yorumlama","grafikli","kolay",
-"Mühendislik öğrencisi Tuna, aynı boyuttaki beş katı element örneğini aynı devreye sırayla bağlıyor ve her seferinde ampulün parlaklığını ölçüyor. Örneklerden biri yarı metal, ikisi metal, ikisi ametaldir.\n\n**Grafiğe göre hangi örnek yarı metal olabilir?**",
-["S","P","R","T"],
-[None,"P ampulü en parlak yakmıştır; elektriği çok iyi iletmesi onu metal yapar.",
- "R'nin parlaklığı P'ninkine çok yakındır (%92); bu da bir metali gösterir.",
- "T ampulü hiç yakmamıştır; elektriği iletmeyen ametallerdendir."],
-"Grafikte P ve R ampulü %100 ve %92 parlaklıkla yakmıştır; elektriği çok iyi ileten metallerdir. T ve U ampulü hiç yakmamıştır; elektriği iletmeyen ametallerdir. S ise ampulü %35 parlaklıkla yakmıştır; elektriği metallerden az, ametallerden iyi iletmek yarı metallerin özelliğidir.","P22")
+def _dov(ax):
+    ax.plot([0,1,2,3,4,5],[10,8,6.5,5,4,3],"-o",lw=2,ms=5,color="#1565c0",label="K örneği")
+    ax.plot([0,1,2],[10,10,10],"-s",lw=2,ms=5,color="#ef6c00",label="L örneği"); ax.plot([3],[10],"x",ms=12,mew=3,color="#c62828")
+    ax.annotate("L parçalandı",(3,10),(3.3,10.9),fontsize=9,color="#c62828")
+    ax.set_xlabel("Çekiç vuruşu sayısı",fontsize=9.5); ax.set_ylabel("Örneğin kalınlığı (mm)",fontsize=9.5); ax.set_ylim(0,12.4); ax.set_xticks(range(6)); ax.grid(alpha=.35)
+    ax.legend(fontsize=8.5,loc="lower left"); ax.spines[["top","right"]].set_visible(False)
+CIZ["P74"]=(_dov,(5.2,3.1))
+q("veri_yorumlama","grafikli","zor",
+"Malzeme laboratuvarında Tuna, K ve L adlı iki katı element örneğine eşit kuvvetle çekiç vuruyor. Her vuruştan sonra örneklerin kalınlığını ölçüp grafiğe geçiriyor. Başka bir inceleme yapmıyor.\n\n**Tuna'nın grafiğinden örneklerin sınıfları için hangi sonuca ulaşılabilir?**",
+["K metaldir; L'nin yarı metal mi ametal mi olduğu için başka inceleme gerekir.",
+ "K metaldir; L vuruşlarda inceldiği için onun da metal olduğu kesindir.",
+ "K yarı metaldir; L'nin metal mi ametal mi olduğu için başka inceleme gerekir.",
+ "K ametaldir; L parçalandığı için onun yarı metal olduğu kesindir."],
+[None,"L'nin kalınlığı iki vuruşta değişmemiş, üçüncü vuruşta örnek parçalanmıştır; metal gibi incelmemiştir.",
+ "K kırılmadan 10 mm'den 3 mm'ye incelmiştir; yarı metaller dövülünce incelmez, kırılır.",
+ "K'nin kırılmadan incelmesi ametallere uymaz; parçalanma da tek başına yarı metali göstermez."],
+"K'nin kalınlığı vuruşlarla 10 mm'den 3 mm'ye inmiş, örnek kırılmamıştır; dövülünce yassılaşmak metal özelliğidir. L ise incelmeden üçüncü vuruşta parçalanmıştır. Hem yarı metaller hem katı ametaller kırılgan olduğundan yalnız bu grafikle L'nin sınıfı belirlenemez; örneğin elektrik iletkenliğine de bakmak gerekir.","P74",kurgu="KG9",islev="Öğrenci örneklerin kalınlığındaki değişim bilgisini yalnız görselden alır.")
+
 # 30
 q("dy","bağlam","orta",
-"Bir fen öğretmeni, soygazlarla ilgili dört ifadeyi tahtaya yazıp öğrencilerden her birini doğru (D) ya da yanlış (Y) olarak değerlendirmelerini istiyor.\n\n• Soygazlar periyodik tablonun 18. grubunda yer alır.\n• Soygazlar oda koşulunda katı hâldedir.\n• Soygazların tanecikleri tek atomludur.\n• Helyum, yanmadığı için balonlarda kullanılır.\n\n**İfadelerin yukarıdan aşağıya doğru değerlendirmesi hangi seçenekte doğru verilmiştir?**",
+"Yonga üreten bir fabrikada kalite uzmanı Ferit, tedarikçiden gelen X elementini inceliyor. X oda koşulunda katıdır ve parlaktır. Elektriği bakırdan az, kükürtten iyi iletmekte, çekiçle vurulunca kırılmaktadır. Ferit, X için dört ifade yazıyor. İfadeler doğru (D) ya da yanlış (Y) olarak değerlendirilecektir:\n\n• X bir yarı metaldir.\n• X çekilerek ince tel hâline getirilebilir.\n• X periyodik tabloda basamaklı çizginin yanında yer alır.\n• X elektronik yonga yapımında kullanılmaya uygundur.\n\n**Ferit'in yazdığı ifadeler yukarıdan aşağıya nasıl değerlendirilmelidir?**",
 ["D, Y, D, D","D, D, D, Y","Y, Y, D, D","D, Y, Y, D"],
-[None,"Soygazlar oda koşulunda gazdır; ikinci ifade yanlıştır. Ayrıca helyumun yanmaması gerçek bir kullanım nedenidir.",
- "Soygazlar 18. gruptadır; ilk ifade doğrudur.",
- "Soygaz tanecikleri birbirine bağlanmamış tek atomlardır; üçüncü ifade doğrudur."],
-"Soygazlar 18. gruptadır (D) ve oda koşulunda gaz hâlindedir (Y). Tepkimeye girme eğilimleri çok az olduğundan tanecikleri tek atom hâlinde bulunur (D). Helyum havadan hafif ve yanmaz olduğu için balonlarda kullanılır (D). Doğru sıralama D, Y, D, D'dir; D seçeneği tek atomlu yapıyı yanlış sayar.",sira=True,dogru="D, Y, D, D")
+[None,"Dövülünce kırılan X tel hâline getirilemez; ara düzeydeki iletkenliği ise yonga yapımına uygundur.",
+ "Parlak ama kırılgan olan ve elektriği ara düzeyde ileten X yarı metaldir; ilk ifade doğrudur.",
+ "Yarı metaller, metallerle ametalleri ayıran basamaklı çizginin yanında bulunur; üçüncü ifade doğrudur."],
+"X'in parlak ama kırılgan olması ve elektriği metallerden az, ametallerden iyi iletmesi yarı metal olduğunu gösterir (D). Kırılgan olduğu için tel hâline getirilemez (Y). Yarı metaller tabloda basamaklı çizginin yanında dizilir (D) ve ara düzeydeki iletkenlikleri nedeniyle yongalarda kullanılır (D). Doğru sıralama D, Y, D, D'dir.",kurgu="KG14")
+
 # 31
 CIZ["P23"]=pt(harf={(2,14):"1",(3,13):"2",(4,17):"3",(4,18):"4"},per=4,cizgi=True)
 q("dy","görselli","zor",
@@ -549,15 +568,15 @@ q("gorus_degerlendirme","bağlam","zor",
  "Zehra'nın görüşü yanlış olduğu için üç görüş birlikte kabul edilemez."],
 "Yarı metaller, metallerle ametaller arasında özellik gösteren elementlerdir: bazıları parlaktır ama kırılgandır, elektriği de ara düzeyde iletirler; Omar ve Yağız bunu doğru anlatır. Zehra ise \"yarı\" sözcüğünü atomların karışımı olarak yorumlamıştır. Her element tek tür atomdan oluşur; yarı metaller de karışım değil, kendine özgü atomları olan elementlerdir.")
 # 33
-CIZ["P24"]=serit(3)
-q("surec_siralama","görselli","kolay",
-"Bir öğretmen, periyodik tablonun 3. periyodunu uzun bir şerit hâlinde tahtaya asıyor ve kutuları element sınıflarına göre renklendiriyor.\n\n**Şeritte soldan sağa doğru ilerlerken element sınıfları hangi sırayla karşınıza çıkar?**",
-["Metal → yarı metal → ametal → soygaz","Ametal → yarı metal → metal → soygaz",
- "Metal → ametal → yarı metal → soygaz","Soygaz → ametal → yarı metal → metal"],
-[None,"Şeridin solundaki Na, Mg ve Al mavi renktedir, yani metaldir; ametaller sağ tarafta yer alır.",
- "Yarı metal olan Si, metallerle ametallerin arasındadır; ametallerden sonra gelmez.",
- "Sıralama sağdan sola okunmuştur; soygaz argon şeridin en sağındadır."],
-"Şeritte Na, Mg ve Al mavi (metal), Si turuncu (yarı metal), P, S ve Cl yeşil (ametal), Ar mor (soygaz) renktedir. Soldan sağa sıra metal → yarı metal → ametal → soygazdır. Bu sıra her periyotta benzerdir: metaller tablonun solunda, ametaller sağında yer alır ve her periyot bir soygazla biter.","P24")
+CIZ["P75"]=pt(per=5,isaret={(2,14),(3,14),(4,14),(5,14)},gen=(6,3.1))
+q("surec_siralama","görselli","zor",
+"Bir öğrenci periyodik tablonun ilk beş periyodunda, aynı gruptaki dört kutuyu griye boyuyor. Ardından parmağını en üstteki gri kutudan başlayıp en alttakine doğru kaydırıyor ve kutulardaki elementlerin sınıfını söylüyor. Kalın kırmızı çizgi, metallerle ametalleri ayıran basamaklı çizgidir.\n\n**Öğrenci gri kutularda ilerlerken sınıflar hangi sırayla değişir?**",
+["Ametal → yarı metal → metal","Metal → yarı metal → ametal","Ametal → metal → yarı metal","Yarı metal → ametal → metal"],
+[None,"Sıra aşağıdan yukarıya okunmuştur; metal olan element en alttaki kutudadır.",
+ "Yarı metaller çizgiye bitişik ve çizginin sağında kalan kutulardadır; metalden sonra gelmez.",
+ "En üstteki kutu çizgiye bitişik değildir; karbonun yeridir ve ametaldir."],
+"Gri kutular 14. gruptadır. 2. periyottaki kutu çizgiye bitişik değildir ve ametaldir (karbon). 3 ve 4. periyottaki kutular çizginin hemen sağında, çizgiye bitişiktir; yarı metaldir (silisyum ve germanyum). 5. periyottaki kutu çizginin solunda kalır ve metaldir (kalay). Buna göre sıra ametal, yarı metal, metal olur; aynı gruptaki elementler farklı sınıflarda olabilir.","P75",kurgu="KG16",islev="Öğrenci gri kutuların basamaklı çizgiye göre yeri bilgisini yalnız görselden alır.")
+
 # 34
 GEM["P25"]=("""Two panels side by side showing close-ups of two identical steel plates welded together along a straight seam, straight top view, same scale. Panel 1: a welder's torch with a thin blue flame over the seam, a grey gas cylinder with a hose beside the plates; the finished part of the weld seam is smooth, shiny and silvery, evenly rippled. Panel 2: the same kind of plates welded without any gas cylinder; the weld seam is rough, dark brown-black, full of small holes and bubbles, and flaky. No people's faces, no text, no numbers.""",["1","2"])
 q("neden_sonuc","görselli","orta",
@@ -623,17 +642,18 @@ q("hata_bulma","tablolu","kolay",
  "Cıva oda koşulunda sıvı olsa da bir metaldir; satır doğrudur."],
 "Neon periyodik tablonun 18. grubunda yer alan bir soygazdır; Damla onu ametal olarak yazmıştır. Soygazlar ayrı bir sınıf olarak ele alınır, çünkü başka elementlerle tepkimeye girme eğilimleri yok denecek kadar azdır. Cıva satırı ilk bakışta yanlış gibi görünebilir; ancak cıva oda koşulunda sıvı hâlde bulunan bir metaldir.","P28")
 # 40
-GEM["P29"]=("""Two panels side by side, each showing an identical tall clear glass jar standing upside down over an identical short lit white candle on a white table, straight side view. Panel 1: the jar contains ordinary air; the candle flame is still burning normally inside the jar. Panel 2: the jar was filled with a colourless gas from a grey gas cylinder with a hose standing next to the table; the candle wick inside this jar is extinguished, with a thin wisp of smoke rising from the wick. Both jars, candles and tables identical. No people, no text, no numbers.""",["1 · Hava","2 · Argon"])
-q("deney_yorumlama","görselli","orta",
-"Poyraz, öğretmeninin gözetiminde özdeş iki mumu özdeş cam kavanozlarla kapatıyor. Kavanozlardan biri hava, diğeri tüpten verilen argonla doludur.\n\n**Fotoğraflardaki sonuç argonun hangi özelliğini destekler?**",
-["Yanmayı desteklememesini, yani mumun yanma tepkimesine katılmamasını",
- "Elektriği iyi iletmesini",
- "Havadan hafif olmasını",
- "Oda koşulunda katı hâlde bulunmasını"],
-[None,"Deneyde elektrik kullanılmamıştır; iletkenlik bu düzenekle sınanmaz.",
- "Hafiflik bu deneyde ölçülmemiştir; ayrıca argon havadan ağırdır.",
- "Argon kavanozu dolduran bir gazdır; katı değildir."],
-"1. kavanozda mum yanmaya devam ederken argonla doldurulan 2. kavanozda mum sönmüştür. Yanma için oksijen gerekir; argon oksijenin yerini almış ve kendisi yanma tepkimesine katılmamıştır. Bu gözlem, argonun bir soygaz olarak tepkimeye girme eğiliminin çok az olmasıyla uyumludur. C seçeneği deneyde sınanmayan bir özelliği öne sürer.","P29")
+GEM["P71"]=("""Two panels side by side on a white laboratory table, straight side view, same scale. Panel 1: a simple electric circuit with one battery in a holder, wires, one small light bulb and two crocodile clips; a thin dark grey pencil lead rod (graphite) is held between the two clips and the bulb is clearly glowing. Panel 2: an identical dark grey pencil lead rod lies on a small steel block, broken into several short pieces with some fine grey powder, a small hammer resting beside it. No wooden pencil body, no hands, no people, no chemical symbols, no text, no numbers, no letters.""",["1","2"])
+q("deney_yorumlama","görselli","zor",
+"Poyraz, arkadaşının \"Elektriği ileten her element metaldir.\" sözünü sınamak istiyor. Bu iş için kurşun kalemin içindeki gri ucu kullanıyor. Kalem ucunun büyük bölümü, periyodik tabloda basamaklı çizginin sağında bulunan karbon elementidir. Poyraz uçla iki deneme yapıyor.\n\n**Fotoğraflardaki sonuçlar arkadaşının sözü hakkında ne gösterir?**",
+["Söz yanlıştır; karbon elektriği iletir ama metal gibi yassılaşmayan bir ametaldir.",
+ "Söz doğrudur; karbon elektriği iletir ve metal gibi dövülünce yassılaşır.",
+ "Söz doğrudur; karbon elektriği iletmez ve ametal gibi dövülünce kırılır.",
+ "Söz yanlıştır; karbon elektriği iletir ama tepkimeye girmeyen bir soygazdır."],
+[None,"2. fotoğrafta kalem ucu yassılaşmamış, parçalara ayrılmıştır; metal davranışı göstermemiştir.",
+ "1. fotoğrafta devredeki ampul yanmaktadır; kalem ucu elektriği iletmiştir.",
+ "Karbon oda koşulunda katıdır ve 14. gruptadır; soygazlar ise 18. gruptaki gazlardır."],
+"1. fotoğrafta ampulün yanması kalem ucundaki karbonun elektriği ilettiğini, 2. fotoğrafta ucun parçalanması ise kırılgan olduğunu gösterir. Karbon basamaklı çizginin sağında yer alan bir ametaldir. Elektriği ileten bir ametal bulunduğuna göre arkadaşının genellemesi yanlıştır. Bir elementin sınıfı tek özelliğe değil, özelliklerin bütününe bakılarak belirlenir.","P71",kurgu="KG10",islev="Öğrenci ampulün yanması ve ucun kırılması bilgisini yalnız görselden alır.")
+
 # 41
 CIZ["P30"]=tablo(["Örnek","Bükülünce","Kesit yüzeyi","Ampul testi"],
    [["1","kırılmadan bükülür","parlak","ışık verir"],["2","kırılır","parlak","sönük ışık verir"],["3","ufalanır","mat","ışık vermez"]],gen=(5.4,1.6))
@@ -699,15 +719,17 @@ ONC,["II de doğrudur; bor bu periyotta basamak çizgisi boyunca yer alan tek el
  "III yanlıştır; azot, oksijen ve flor da gazdır ve ametaldir.","I doğrudur; lityum ve berilyum metaldir. III ise yanlıştır."],
 "2. periyotta lityum ve berilyum metaldir (I doğru). Bor, basamak çizgisi boyunca dizilen yarı metallerdendir ve bu periyodun tek yarı metalidir (II doğru). Karbon, azot, oksijen ve flor ametaldir; azot, oksijen ve flor oda koşulunda gazdır. Bu periyottaki tek soygaz neondur; III yanlıştır.",sira=True,dogru="I ve II")
 # 48
-GEM["P33"]=("""Two panels side by side. Panel 1: a scuba diver underwater in clear blue sea at a deep coral wall, wearing a mask, fins and a large striped gas tank on the back (the tank has distinct yellow and green stripes to show it is a special mixed-gas tank). Panel 2: a close-up of an open laboratory gas cylinder storage cabinet with four identical grey gas cylinders standing in a row, each with a different coloured band on the shoulder (purple, blue, green, orange), and one shiny silver party balloon floating above the purple-banded cylinder. No text, no numbers, no letters.""",["1","2"])
-q("neden_sonuc","görselli","zor",
-"Derin dalış yapan dalgıçların tüplerinde, oksijenin yanında azotun bir kısmının yerine helyum bulunan özel bir gaz karışımı kullanılır. Bir dalış eğitmeni, kursiyerlerine bu karışımı ve laboratuvardaki gaz tüplerini gösteriyor.\n\n**Dalgıç tüpüne helyum katılmasının, helyumun hangi özelliğiyle ilgili olduğu söylenebilir?**",
-["Başka maddelerle tepkimeye girme eğiliminin çok az olması","Elektriği çok iyi iletmesi",
- "Oda koşulunda sıvı olması","Kırılgan bir katı olması"],
-[None,"Helyum bir gazdır ve elektriği iletmez; dalgıç tüpü için iletkenlik istenen bir özellik değildir.",
- "Helyum oda koşulunda gazdır; tüplere sıkıştırılmış gaz olarak doldurulur.",
- "Kırılganlık katı yarı metallerin ve ametallerin özelliğidir; helyum gazdır."],
-"Helyum bir soygazdır; vücuttaki maddelerle ve tüpteki oksijenle tepkimeye girmez. Bu yüzden derin dalışlarda solunan karışımda azotun bir kısmının yerine kullanılabilir. Fotoğraflardaki balon da helyumun havadan hafif olduğunu hatırlatır; ancak dalış tüpünde önemli olan tepkimeye girmemesidir. Diğer seçenekler gaz olan bir soygaza uymayan özelliklerdir.","P33")
+q("neden_sonuc","bağlam","zor",
+"Bilgisayar teknisyeni Ozan, silisyumdan yapılmış işlemci yongasının üzerine bakır bir soğutma bloğu yerleştiriyor. Blok, yongada oluşan ısıyı hızla dışarı taşıyor. Ozan vidaları fazla sıkınca bakır blok zarar görmüyor, ancak yonga çatlıyor.\n\n**Ozan'ın karşılaştığı iki sonucu birlikte açıklayan özellikler hangileridir?**",
+["Bakırın ısıyı iyi iletmesi ve silisyumun kırılgan olması",
+ "Bakırın elektriği iyi iletmesi ve silisyumun parlak olması",
+ "Bakırın ısıyı iyi iletmesi ve silisyumun kolay işlenmesi",
+ "Bakırın tepkimeye girmemesi ve silisyumun kırılgan olması"],
+[None,"Bu bilgiler doğrudur ama ısının taşınmasını da yonganın çatlamasını da açıklamaz.",
+ "Silisyum kolay işlenseydi basınç altında çatlamaz, biçim değiştirirdi.",
+ "Tepkimeye girmeme soygazlara özgüdür; ısının dışarı taşınmasını da açıklamaz."],
+"Isının yongadan hızla uzaklaşması, bir metal olan bakırın ısıyı iyi iletmesiyle açıklanır. Vidalar sıkıldığında bakırın zarar görmeyip yonganın çatlaması ise silisyumun bir yarı metal olarak kırılgan olmasındandır. B seçeneğindeki özellikler doğru olsa da gözlenen iki sonuçla ilgili değildir; neden seçilirken sonuçla bağ kurulmalıdır.",kurgu="KG17")
+
 # 49
 CIZ["P34"]=pt(boya="hepsi",per=5,lejant="MYAS",gen=(6,3.1))
 q("veri_yorumlama","görselli","orta",
@@ -763,13 +785,13 @@ o("deney_yorumlama","kolay",
   "Sıralamayı doğru verip ampullerin durumunu gerekçe olarak göstermeyen cevap 1 puan."),
  ("Her örneğin hangi sınıfta olabileceğini gözleme dayanarak yazınız.","1: metal (parlak ve elektriği iyi iletir). 2: yarı metal (parlak ama elektriği az iletir). 3: ametal (mat ve elektriği iletmez).",3,
   "Üç örnekten ikisini doğru sınıflandıran cevap 2 puan; birini doğru sınıflandıran cevap 1 puan."),
- ("Öğrenci yalnız bu deneyle 2. örneğin sınıfından kesin emin olabilir mi? Hangi ek test yapılabilir?","Kesin emin olamaz; ara iletkenliğe ek olarak örneği çekiçle dövüp kırılgan olup olmadığına da bakmalıdır. Parlak ve kırılgan olması yarı metal olduğunu destekler.",2,
+ ("2. örneğin sınıfından emin olmak için yapılabilecek ek bir testi gerekçesiyle yazınız.","Bu deney tek başına yetmez; ara iletkenliğe ek olarak örneği çekiçle dövüp kırılgan olup olmadığına da bakmalıdır. Parlak ve kırılgan olması yarı metal olduğunu destekler.",2,
   "Ek test önerip neden gerektiğini açıklamayan cevap 1 puan.")],"P37")
 # O4
 GEM["P38"]=("""Two panels side by side. Panel 1: a night street scene with a shop front showing a glowing red-orange gas-discharge glass tube sign bent into a simple flower shape (no letters). Panel 2: inside a lighting factory, a worker's gloved hand holding a clear incandescent light bulb with a coiled filament, next to a grey gas cylinder connected by a thin hose to a bulb-filling machine. No faces, no text, no numbers, no logos.""",["1 · Neon","2 · Argon"])
 o("neden_sonuc","orta",
 "Fotoğraflarda, iki soygazın kullanıldığı ürünler gösterilmiştir: 1'de neonlu ışıklı tabela, 2'de argon doldurulan akkor ampul.",
-[("Neon ve argonun periyodik tablodaki ortak yeri neresidir? Bu gruptaki elementlerin tepkimeye girme eğilimi için ne söylenebilir?","İkisi de 18. gruptadır; bu gruptaki soygazların başka elementlerle tepkimeye girme eğilimi yok denecek kadar azdır.",2,
+[("Neon ve argonun periyodik tablodaki ortak yerini ve bu gruptaki elementlerin tepkimeye girme eğilimini yazınız.","İkisi de 18. gruptadır; bu gruptaki soygazların başka elementlerle tepkimeye girme eğilimi yok denecek kadar azdır.",2,
   "Yalnız grubu ya da yalnız tepkime eğilimini doğru yazan cevap 1 puan."),
  ("Ampulün içine argon doldurulmasının nedenini açıklayınız.","Ampuldeki tel çalışırken çok ısınır; argon tel ile tepkimeye girmediği için telin yanıp kopmasını önler, ampulün ömrünü uzatır.",2,
   "Argonun tepkimeye girmediğini yazıp telin korunmasıyla ilişkilendirmeyen cevap 1 puan."),
@@ -781,19 +803,20 @@ o("hata_bulma","zor",
 "Bir öğrenci periyodik tablonun ilk dört periyodunu elementlerin sınıflarına göre boyamıştır. Öğretmeni, boyamada üç hata olduğunu söylüyor.",
 [("Boyamadaki üç hatalı elementi bulunuz ve her birinin doğru sınıfını yazınız.","H (hidrojen): metal boyanmış, ametal olmalı. Al (alüminyum): yarı metal boyanmış, metal olmalı. C (karbon): yarı metal boyanmış, ametal olmalı.",3,
   "Üç hatadan ikisini doğru sınıfıyla bulan cevap 2 puan; birini doğru sınıfıyla bulan cevap 1 puan."),
- ("Öğrencinin alüminyum ve karbonu yanlış boyamasının nedeni ne olabilir? Bu hatayı önlemek için hangi kuralı kullanmalıdır?","Basamaklı çizgiye yakın her elementi yarı metal sanmıştır. Yarı metaller yalnız çizgiye bitişik ve çizginin sağındaki kutulardadır; alüminyum çizginin solunda kaldığı için metal, karbon ise bordan sonra geldiği için ametaldir.",2,
+ ("Öğrencinin alüminyum ve karbonu yanlış boyamasının olası nedenini açıklayınız ve bu hatayı önleyecek kuralı yazınız.","Basamaklı çizgiye yakın her elementi yarı metal sanmıştır. Yarı metaller yalnız çizgiye bitişik ve çizginin sağındaki kutulardadır; alüminyum çizginin solunda kaldığı için metal, karbon ise bordan sonra geldiği için ametaldir.",2,
   "Hatanın nedenini doğru açıklayıp doğru kuralı yazmayan cevap 1 puan."),
  ("Tablodaki 4. periyotta kaç yarı metal vardır? Adlarını yazınız.","İki: germanyum (Ge) ve arsenik (As).",2,
   "Sayıyı doğru verip adlardan yalnız birini yazan cevap 1 puan.")],"P39")
 # O6 — deney tasarlatan
 o("deney_tasarimi","zor",
-"Ada, \"Metaller ısıyı ametallerden daha iyi iletir.\" hipotezini sınamak istiyor. Elinde aynı boyutta bir alüminyum çubuk ve bir kükürt çubuğu, mum, sıcak su dolu bir kap ve bir kronometre vardır.",
-[("Bu deneyin bağımsız, bağımlı ve kontrol değişkenlerini yazınız.","Bağımsız: çubuğun cinsi (metal/ametal). Bağımlı: çubuğun ucundaki mum damlasının erime süresi. Kontrol: çubukların boyu ve kalınlığı, suyun sıcaklığı, daldırma derinliği, mum damlalarının büyüklüğü.",3,
-  "Bağımsız değişkeni çubuğun cinsi olarak yazan 1 puan, bağımlı değişkeni erime süresi olarak yazan 1 puan, en az iki kontrol değişkeni yazan 1 puan alır."),
- ("Deneyin adımlarını sırasıyla yazınız.","1) İki çubuğun bir ucuna eşit büyüklükte mum damlası koymak. 2) Çubukların diğer uçlarını aynı anda aynı derinlikte sıcak suya daldırmak. 3) Kronometreyle mum damlalarının erime süresini ölçmek. 4) Süreleri karşılaştırmak.",2,
-  "Adımları doğru yazıp çubukların aynı anda ve aynı derinlikte daldırılacağını belirtmeyen cevap 1 puan."),
- ("Hipotez doğruysa hangi sonuç beklenir?","Alüminyum çubuktaki mum damlası, kükürt çubuğundakinden çok daha kısa sürede erir; kükürt çubuğundaki damla uzun süre erimeyebilir.",2,
-  "Alüminyumdaki damlanın önce eriyeceğini söyleyip bunu ısı iletkenliğiyle ilişkilendirmeyen cevap 1 puan.")])
+"Takı atölyesinde çalışan Ada, \"Bakır, alüminyuma göre daha kolay ince levha hâline gelir.\" sözünün doğru olup olmadığını araştıracak. Atölyede aynı boyutta kesilmiş bakır ve alüminyum küpler, bir örs, belirli yükseklikten bırakılabilen bir ağırlık ve kumpas (kalınlık ölçer) var.",
+[("Ada'nın deneyindeki bağımsız, bağımlı ve kontrol değişkenlerini yazınız.","Bağımsız: metalin cinsi (bakır ya da alüminyum). Bağımlı: vuruşlardan sonra örneğin kalınlığı. Kontrol: küplerin başlangıç boyutu, bırakılan ağırlık, ağırlığın bırakıldığı yükseklik, vuruş sayısı.",3,
+  "Bağımsız değişkeni metalin cinsi olarak yazan 1 puan, bağımlı değişkeni kalınlık olarak yazan 1 puan, en az iki kontrol değişkeni yazan 1 puan alır."),
+ ("Deneyin adımlarını sırasıyla yazınız.","1) İki küpün kalınlığını kumpasla ölçmek. 2) Bakır küpü örse koyup ağırlığı aynı yükseklikten belirli sayıda bırakmak. 3) Aynı işlemi alüminyum küpe uygulamak. 4) İki örneğin son kalınlıklarını ölçüp karşılaştırmak.",2,
+  "İki metale aynı işlemi uygulamayı yazıp yüksekliğin ya da vuruş sayısının aynı tutulacağını belirtmeyen cevap 1 puan."),
+ ("Ada küplerden biriyle aynı boyutta bir kükürt parçası denediğinde ölçüm yapamamıştır. Bunun nedenini elementlerin sınıfıyla açıklayınız.","Kükürt bir ametaldir; katı ametaller kırılgandır. Parça ilk vuruşta ufalandığı için yassılaşmaz ve kalınlığı ölçülemez; bakır ve alüminyum ise metal oldukları için yassılaşır.",2,
+  "Kükürdün kırıldığını yazıp bunu ametal olmasıyla ilişkilendirmeyen cevap 1 puan.")])
+
 # O7
 GEM["P40"]=("""Two panels side by side. Panel 1: a historic large silver airship (rigid zeppelin) flying above a field, with a large orange fire burning at its tail end and dark smoke. Panel 2: a modern smaller white airship (blimp) flying safely over a stadium on a sunny day. Both airships drawn in side view at similar scale. No text, no numbers, no logos.""",["1 · Hidrojenli","2 · Helyumlu"])
 o("karar","orta",
@@ -810,21 +833,21 @@ CIZ["P41"]=tablo(["Özellik","Metaller","Yarı metaller","Ametaller"],
     ["Dövülünce","yassılaşır","kırılır","katıları kırılır"],["Oda koşulunda hâl","cıva dışında katı","katı","katı, sıvı ya da gaz"]],gen=(6,2.1))
 o("karsilastirma","orta",
 "Tabloda metallerin, yarı metallerin ve ametallerin bazı genel özellikleri karşılaştırılmıştır.",
-[("Tabloya göre yarı metallerin hangi özellikleri metallere, hangi özellikleri ametallere benzer? Birer örnek yazınız.","Metallere benzer: parlak olabilmeleri (ve katı olmaları). Ametallere benzer: dövülünce kırılmaları.",2,
+[("Tabloya göre yarı metallerin metallere ve ametallere benzeyen birer özelliğini yazınız.","Metallere benzer: parlak olabilmeleri (ve katı olmaları). Ametallere benzer: dövülünce kırılmaları.",2,
   "Yalnız metallere ya da yalnız ametallere benzeyen bir özelliği doğru yazan cevap 1 puan."),
  ("Elektrik iletkenliği satırına göre yarı metallerin teknolojide neden önemli olduğunu açıklayınız.","Elektriği ara düzeyde iletmeleri, iletkenliklerinin koşullara göre (ör. ışıkla) değiştirilebilmesini sağlar; bu yüzden silisyum gibi yarı metaller bilgisayar yongalarında ve güneş panellerinde kullanılır.",3,
   "Ara iletkenliği belirtip bir kullanım alanı yazmayan cevap 2 puan; yalnız kullanım alanı yazan cevap 1 puan."),
- ("Oda koşulunda sıvı olan bir element parlak ve elektriği iyi iletiyorsa hangi sınıftadır? Tablodaki hangi bilgi bu sonucu destekler?","Metaldir (cıva). Tabloda metallerin \"cıva dışında katı\" olduğu yazmaktadır; parlaklık ve iyi iletkenlik de metal özellikleridir.",2,
+ ("Oda koşulunda sıvı olan bir element parlak ve elektriği iyi iletiyorsa bu elementin sınıfını tablodaki bir bilgiye dayanarak yazınız.","Metaldir (cıva). Tabloda metallerin \"cıva dışında katı\" olduğu yazmaktadır; parlaklık ve iyi iletkenlik de metal özellikleridir.",2,
   "\"Metal\" cevabını verip tablodaki istisnadan söz etmeyen cevap 1 puan.")],"P41")
 # O9
 CIZ["P42"]=cubuk(["K","L","M","N","R"],[0,100,0,30,95],"Ampul parlaklığı (%)",renk="#4db6ac",ylim=(0,112))
 o("veri_yorumlama","orta",
 "Bir öğrenci, beş katı elementi özdeş devrelere bağlayıp ampulün parlaklığını ölçüyor. Örneklerden ikisi çekiçle dövülünce kırılmış, biri ufalanmış, ikisi yassılaşmıştır; K ve M mat, diğerleri parlaktır.",
-[("Grafiğe göre elektriği iyi ileten örnekler hangileridir? Bu örnekler hangi sınıfta olabilir?","L ve R; ampulü %100 ve %95 parlaklıkla yakmışlardır. Elektriği iyi iletmeleri metal olduklarını düşündürür.",2,
+[("Grafiğe göre elektriği iyi ileten örnekleri bulunuz ve sınıflarını yazınız.","L ve R; ampulü %100 ve %95 parlaklıkla yakmışlardır. Elektriği iyi iletmeleri metal olduklarını düşündürür.",2,
   "Örnekleri doğru bulup sınıfı yazmayan cevap 1 puan."),
  ("N örneğinin sınıfını grafikteki veriye dayanarak tahmin ediniz ve gerekçesini yazınız.","Yarı metal; ampulü %30 parlaklıkla yakmıştır, yani elektriği metallerden az ama ametallerden iyi iletir. Parlak olması da bu sonucu destekler.",2,
   "\"Yarı metal\" cevabını gerekçesiz veren cevap 1 puan."),
- ("K ve M örnekleri aynı sınıfta mıdır? Verilenlerle açıklayınız. Hangisinin ufalandığı bilinmiyorsa ne söylenebilir?","İkisi de mat ve elektriği iletmez; ametal olabilirler. Biri ufalanmış, diğeri kırılmıştır; katı ametaller kırılgan olduğu için iki gözlem de ametal sınıfıyla uyumludur.",3,
+ ("K ve M örneklerinin aynı sınıfta olup olamayacağını grafikteki ve metindeki bilgileri kullanarak açıklayınız.","İkisi de mat ve elektriği iletmez; ametal olabilirler. Biri ufalanmış, diğeri kırılmıştır; katı ametaller kırılgan olduğu için iki gözlem de ametal sınıfıyla uyumludur.",3,
   "K ve M'nin ametal olabileceğini yazıp iletkenlik verisini kullanan ama kırılganlık bilgisini kullanmayan cevap 2 puan; yalnız \"aynı sınıftadır\" diyen cevap 1 puan.")],"P42")
 # O10
 GEM["P43"]=("""Two panels side by side, each showing a close-up of a clear incandescent light bulb lying on a white table after many hours of use, same scale, straight side view. Panel 1: the bulb glass is perfectly clear and the thin coiled filament inside is intact and continuous. Panel 2: the bulb glass has a dark grey-black deposit on the inside, and the coiled filament is broken in the middle, the two broken ends hanging apart. No text, no numbers, no logos.""",["1","2"])
@@ -852,7 +875,7 @@ o("deney_tasarimi","orta",
 "Bir öğretmen, fotoğraftaki malzemelerle argonun yanmayı desteklemediğini öğrencilerine göstermek istiyor. Gaz tüpünde argon vardır.",
 [("Bu gösteri deneyinin adımlarını yazınız.","1) İki mumu aynı anda yakmak. 2) Kavanozlardan birini hortumla tüpten gelen argonla doldurmak, diğerini hava ile bırakmak. 3) İki kavanozu aynı anda mumların üzerine kapatmak. 4) Mumların ne kadar sürede söndüğünü gözlemek.",3,
   "Bir kavanozun argonla doldurulduğunu ve karşılaştırma için hava dolu bir kavanoz kullanıldığını belirten ama sırayı eksik veren cevap 2 puan; yalnız argonlu kavanozu anlatan cevap 1 puan."),
- ("Hava dolu kavanozun deneydeki görevi nedir?","Karşılaştırma (kontrol) düzeneğidir; mumun sönmesinin kavanozun kapatılmasından değil argondan kaynaklandığını gösterir.",2,
+ ("Hava dolu kavanozun deneydeki görevini açıklayınız.","Karşılaştırma (kontrol) düzeneğidir; mumun sönmesinin kavanozun kapatılmasından değil argondan kaynaklandığını gösterir.",2,
   "\"Karşılaştırma için\" deyip neyi ayırt ettiğini açıklamayan cevap 1 puan."),
  ("Beklenen sonucu argonun özelliğiyle açıklayınız.","Argonlu kavanozdaki mum hemen söner, hava dolu kavanozdaki mum bir süre yanar. Argon soygaz olduğu için yanma tepkimesine katılmaz ve oksijenin yerini aldığı için mum yanamaz.",2,
   "Sonucu doğru yazıp argonun tepkimeye girmemesiyle ilişkilendirmeyen cevap 1 puan.")],"P45")

@@ -147,7 +147,7 @@ LJ=[("H","Hidrojen"),("O","Oksijen"),("C","Karbon")]
 # 1
 GEM["P01"]=("""Four square panels side by side, each showing one everyday event, straight side view, same scale, white background. Panel 1: an ice cube on a small white plate, half melted, with a clear puddle of water around it. Panel 2: a sheet of white paper burning on a metal tray, with orange flames, black curled charred edges and grey ash flakes. Panel 3: a drinking glass that has fallen on a tiled floor and broken into several clear sharp pieces. Panel 4: a glass of tea with a spoon, white sugar cubes dissolving at the bottom, the sugar half gone. No people, no text, no numbers.""",["1","2","3","4"])
 q("karsilastirma","görselli","kolay",
-"Okulun fen panosuna, öğrencilerin evde fotoğrafladığı dört olay asılmıştır.\n\n**Fotoğraflanan olaylardan hangisi, türü bakımından diğer üçünden farklıdır?**",
+"Okulun fen panosuna, öğrencilerin evde fotoğrafladığı dört olay asılmıştır. Pano sorumlusu Ece, olayları maddelerin kimliğinin korunup korunmadığına göre iki gruba ayırınca bir olay tek başına kalıyor.\n\n**Fotoğraflanan olaylardan hangisi, türü bakımından diğer üçünden farklıdır?**",
 ["2. olay","1. olay","3. olay","4. olay"],
 [None,"Buz eriyince yine su elde edilir; maddenin yalnızca hâli değişmiştir.",
  "Kırılan bardağın parçaları yine camdır; geri döndürülemese de bu bir fiziksel değişimdir.",
@@ -211,12 +211,12 @@ q("deney_tasarimi","görselli","orta",
 "Suyun etkisini görmek için iki tüpte de hava bulunmalı, yalnızca su farklı olmalıdır. 1. tüpte çivi kuru havadadır, 3. tüpte ise hem havaya hem suya değer; bu çiftte değişen tek etken sudur. 2. tüpte kaynatılmış su ve yağ katmanı çiviyi havadan yalıtır; 2 ile 3'ü karşılaştırmak havanın etkisini gösterir. Bir hafta sonra yalnız 3. tüpteki çivinin paslanması beklenir.","P05")
 # 7
 q("olumsuz_kok","bağlam","kolay",
-"Bir öğretmen, günlük yaşamdan dört olay seçip öğrencilerinden bunları sınıflandırmalarını istiyor.\n\n**Aşağıdaki olaylardan hangisi kimyasal değişim <u>değildir</u>?**",
-["Pencere camının kırılması","Sütün mayalanarak yoğurda dönüşmesi","Sobada odunun yanması","Bahçe kapısındaki demirin paslanması"],
-[None,"Süt mayalanınca tadı, kokusu ve kıvamı farklı yeni bir madde olan yoğurt oluşur.",
- "Odun yanarken kül, duman ve gazlar gibi yeni maddeler oluşur.",
- "Demir paslanınca özellikleri demirden farklı olan pas oluşur."],
-"Mayalanma, yanma ve paslanma olaylarında başlangıçtaki maddeden farklı yeni maddeler oluşur; bunlar kimyasal değişimdir. Kırılan camın parçaları yine camdır; maddenin yalnızca biçimi değişmiştir. Kırılma geri döndürülemese de yeni madde oluşmadığı için fiziksel bir değişimdir.")
+"Antakya'daki bir sabunhanede çalışan Halil Usta, üretim defterine dört aşamayı şöyle yazmıştır:\n• Zeytinyağı, içindeki posa kalmayana dek bezden geçirildi.\n• Yağ ile küllü su kaynatıldı; yağa da küllü suya da benzemeyen, köpüren koyu bir kıvam elde edildi.\n• Koyu kıvamlı sabun tepsiye yayılıp katılaşması beklendi.\n• Katılaşan sabun telle küçük kalıplara bölündü.\n\n**Hangi aşamanın sonunda elde edilen madde, o aşamaya giren maddelerle aynı kimlikte <u>değildir</u>?**",
+["Yağ ile küllü suyun kaynatılması","Yağın bezden geçirilmesi","Sabunun tepside katılaşması","Sabunun telle bölünmesi"],
+[None,"Süzme yağı yalnızca posadan ayırır; bezin altına geçen madde yine zeytinyağıdır.",
+ "Katılaşmayı yeni madde oluşumu sanmıştır; tepsiye dökülen de katılaşan da sabundur.",
+ "Biçim ve büyüklük değişimini kimlik değişimi saymıştır; her kalıp yine sabundur."],
+"Maddenin kimliği, özellikleri başlangıçtakinden farklı yeni bir madde oluştuğunda değişir. Defterde yağ ile küllü su kaynatılınca ikisine de benzemeyen ve köpüren bir madde elde edildiği yazılıdır; sabun bu aşamada oluşmuştur. Süzme, katılaşma ve bölme aşamalarında ise giren madde ile çıkan madde aynıdır.",kurgu="KG18")
 # 8
 GEM["P06"]=("""One close-up panel of a lit white candle standing in a small metal holder on a table, straight side view. Clearly visible: the bright yellow flame on top of a black wick, a shallow pool of clear melted wax around the base of the wick, a few drops of melted wax running down the side of the candle and solidified white wax drips collected on the holder, a thin wisp of grey smoke above the flame. No people, no text, no numbers.""",[])
 q("onculu","öncüllü","orta",
@@ -252,16 +252,14 @@ q("surec_siralama","görselli","orta",
  "Dilimleme ekmeği küçük parçalara ayırır ama yeni madde oluşturmaz."],
 "Şemada 1. basamakta malzemeler karıştırılır, 3. basamakta hamura şekil verilir, 5. basamakta ekmek dilimlenir; bunlarda yeni madde oluşmaz. 2. basamakta maya şekeri parçalayıp karbondioksit oluşturur; 4. basamakta pişme sırasında kabuk kızarır ve yeni maddeler oluşur. Bu iki basamak kimyasal değişimdir.","P08")
 # 12
-q("karar","bağlam","kolay",
-"Bir öğretmen, \"Kimyasal değişimde yeni madde oluşur.\" bilgisini derste güvenli bir etkinlikle göstermek istiyor.\n\n**Öğretmenin bu amaçla seçmesi gereken en uygun etkinlik aşağıdakilerden hangisidir?**",
-["Bir kaba konan sirkeye karbonat ekleyip gaz kabarcıklarının çıkışını gözletmek",
- "Bir tabaktaki buzun eriyişini gözletmek",
- "Bir bardak suda tuz çözüp çözeltiyi gözletmek",
- "Bir kâğıdı katlayıp kâğıttan uçak yapmak"],
-[None,"Erime bir hâl değişimidir; buz eriyince yine su elde edilir.",
- "Tuz suda çözünür ama tuz olarak kalır; çözünme fiziksel değişimdir.",
- "Katlama kâğıdın yalnızca biçimini değiştirir."],
-"Sirke ile karbonat karşılaşınca karbondioksit gazı oluşur ve köpürme gözlenir; ortaya başlangıçta olmayan yeni bir madde çıkar. Bu etkinlik kimyasal değişimi güvenli biçimde gösterir. Erime, çözünme ve katlama ise maddenin kimliğini değiştirmeyen fiziksel değişimlerdir; bu etkinliklerle kimyasal değişim gösterilemez.")
+CIZ["P70"]=tablo(["Etkinlik","Gözlenen sonuç","Alev","Süre"],[["Magnezyum şeridin tutuşturulması","Şeride benzemeyen beyaz toz kalıyor","Var","1 dakika"],["Suya mürekkep damlatılması","Su mavi renk alıyor","Yok","2 dakika"],["Oksijenli suya patates dilimi atılması","Sıvıda bulunmayan oksijen gazı çıkıyor","Yok","2 dakika"],["Demir çivinin ıslak pamukta bekletilmesi","Kızıl kahverengi pas oluşuyor","Yok","3 gün"]],gen=(6,2.6))
+q("karar","tablolu","kolay",
+"Bilim şenliğinde görev alan Zehra, ziyaretçilere bir kimyasal değişim gösterecektir. Şenlik kuralına göre stantta alev kullanılamaz ve her gösteri en çok 10 dakika sürebilir. Zehra dört etkinliğin deneme sonuçlarını tabloya yazmıştır.\n\n**Tablodaki sonuçlara göre Zehra hangi etkinliği seçmelidir?**",
+["Oksijenli suya patates dilimi atılması","Magnezyum şeridin tutuşturulması","Suya mürekkep damlatılması","Demir çivinin ıslak pamukta bekletilmesi"],
+[None,"Yeni madde oluşmasına ve süreye bakıp alev yasağını gözden kaçırmıştır.",
+ "Renk değişimini yeni madde sanmıştır; mürekkep suda yalnızca dağılmıştır.",
+ "Yeni madde ve alev koşullarını denetlemiş, 10 dakikalık süre sınırını atlamıştır."],
+"Etkinlik üç koşulu birlikte sağlamalıdır: yeni madde oluşmalı, alev kullanılmamalı ve süre 10 dakikayı aşmamalıdır. Oksijenli suya patates atıldığında 2 dakikada, alev olmadan yeni bir madde olan oksijen gazı çıkar. Magnezyum alev, çivi süre koşuluna uymaz; mürekkepli suda ise yeni madde oluşmaz.","P70",kurgu="KG8",islev="Öğrenci etkinliklerin sonuç, alev ve süre bilgisini yalnız görselden alır.")
 # 13
 q("varsayim","bağlam","zor",
 "Kerem bir kâğıdı tamamen yakıyor; geriye bir avuç kül kalıyor. Kardeşi, külü suyla karıştırıp kurutursa yeniden kâğıt elde edebileceğini söylüyor.\n\n**Kerem'in kardeşi bu işlemi yapsaydı ne olurdu ve bunun nedeni ne olurdu?**",
@@ -277,14 +275,14 @@ q("varsayim","bağlam","zor",
 GEM["P09"]=("""Two panels side by side, side view, school laboratory table. Panel 1: a glass conical flask (Erlenmeyer) containing clear colourless vinegar up to one third, its mouth covered by a deflated red balloon whose bottom hangs to the side and visibly contains white powder. Panel 2: the same flask after the balloon has been lifted upright so the white powder has fallen into the vinegar: the liquid is foaming strongly with many bubbles, and the red balloon on the mouth is inflated round and upright. No people, no text, no numbers.""",["1 · Önce","2 · Sonra"])
 q("deney_yorumlama","görselli","kolay",
 "Nehir, balonun içine karbonat koyup balonu sirke bulunan bir erlenin ağzına geçiriyor. Ardından balonu kaldırarak karbonatı sirkeye döküyor.\n\n**Fotoğraflardaki gözlemlerden hangisi erlende kimyasal bir değişim olduğunu gösterir?**",
-["Sirkede köpürmeyle birlikte, önceden olmayan bir gazın oluşup balonu şişirmesi",
+["Sirke köpürürken çıkan gazın balonu şişirmesi",
  "Karbonatın balonun içinden sirkeye dökülmesi",
  "Erlenin cam olması ve içinin görülebilmesi",
  "Sirkenin başlangıçta renksiz bir sıvı olması"],
 [None,"Karbonatın dökülmesi yalnızca yer değiştirmedir; yeni madde oluşturmaz.",
  "Kabın özellikleri, içindeki maddelerde değişim olup olmadığını göstermez.",
  "Başlangıçtaki renk bir değişimi değil, sirkenin özelliğini anlatır."],
-"1. fotoğrafta balon söndür ve sirke durgundur; 2. fotoğrafta sirke köpürmüş, balon şişmiştir. Balonu şişiren gaz (karbondioksit), sirke ile karbonat karşılaşınca oluşan yeni bir maddedir. Önceden olmayan bir gazın oluşması kimyasal değişimin kanıtıdır; diğer seçenekler değişimi değil, düzeneği ya da başlangıç durumunu anlatır.","P09")
+"1. fotoğrafta balon sönük ve sirke durgundur; 2. fotoğrafta sirke köpürmüş, balon şişmiştir. Balonu şişiren gaz (karbondioksit), sirke ile karbonat karşılaşınca oluşan yeni bir maddedir. Önceden olmayan bir gazın oluşması kimyasal değişimin kanıtıdır; diğer seçenekler değişimi değil, düzeneği ya da başlangıç durumunu anlatır.","P09")
 # 15
 CIZ["P10"]=tablo(["Olay","Gözlenen renk değişimi","Yeni madde oluştu mu?"],
    [["Sarı ve mavi boyanın karıştırılması","yeşil renk","hayır"],["Muzun bekletilmesi","sarıdan kahverengiye","evet"],
@@ -341,8 +339,8 @@ q("karsilastirma","görselli","zor",
 GEM["P13"]=("""Two panels side by side showing the same small domed roof of an old library building, same angle, same scale. Panel 1: the newly built roof covered with shiny reddish-orange copper sheets. Panel 2: the same roof many decades later, the copper sheets now completely covered with a dull pale blue-green layer, some streaks of green running down the stone wall below. Blue sky only as plain white background. No people, no text, no numbers.""",["1 · Yapıldığı yıl","2 · 80 yıl sonra"])
 q("neden_sonuc","görselli","orta",
 "Eski bir kütüphane binasının bakır kaplı kubbesi, yapıldığı yıl ve yıllar sonra fotoğraflanmıştır. Restorasyon uzmanı, yeşil katmanın kazındığında altından yine kızıl renkli bakırın çıktığını söylüyor.\n\n**Kubbenin renginin değişmesi için aşağıdakilerden hangisi doğrudur?**",
-["Bakırın yüzeyi hava ve nemle tepkimeye girmiş, yüzeyde özellikleri bakırdan farklı yeni bir madde oluşmuştur.",
- "Bakır yıllar içinde boyanmış, bu bir fiziksel değişimdir.",
+["Bakırın yüzeyi hava ve nemle tepkimeye girip yeni bir maddeye dönüşmüştür.",
+ "Bakırın üzerine yıllar içinde yeşil toz ve boya birikmiştir.",
  "Bakırın tamamı yeşil bir maddeye dönüşmüştür.",
  "Bakır güneşte eriyip yeniden donduğu için rengi değişmiştir."],
 [None,"Kubbeye boya sürülmemiştir; yeşil katman bakırın havayla etkileşmesinden oluşmuştur.",
@@ -361,15 +359,14 @@ q("karar","tablolu","orta",
  "Tuzlu su paslanmayı hızlandırır; geçici parlaklık heykeli korumaz."],
 "Paslanma demirin hava ve suyla birlikte tepkimeye girmesiyle oluşan bir kimyasal değişimdir. Tabloda demirin hava ve nemle temasını kesen tek yöntem boyamaktır. Diğer yöntemler teması sürdürür ya da artırır; tuzlu suyla yıkamak ise paslanmayı hızlandırır. Boya katmanı yenilenerek koruma sürdürülebilir.","P14")
 # 21
-CIZ["P15"]=iki_sutun(["Buzun erimesi","Tuzun suda çözünmesi","Mumun erimesi","Kâğıdın yırtılması"],["Yumurtanın pişmesi","Sütün ekşimesi","Demirin paslanması","Hamurun mayalanması"],"Fiziksel değişim","Kimyasal değişim")
+CIZ["P71"]=akis2(["Toz şeker makinede ısınıp erir","Eriyen şeker ince teller hâlinde soğuyup katılaşır","Teller toz şekerden çok farklı görünür","Görünüş değiştiği için yeni madde oluşmuştur","Öyleyse olay kimyasal değişimdir"],gen=(6,1.9))
 q("hata_bulma","görselli","kolay",
-"Eylül, günlük yaşamdaki sekiz olayı fiziksel ve kimyasal değişim olarak iki sütuna ayırıyor. Öğretmeni, sınıflandırmanın doğru olup olmadığını kontrol ediyor.\n\n**Eylül'ün sınıflandırma tablosu için aşağıdakilerden hangisi söylenebilir?**",
-["Tüm olaylar doğru sütundadır.","\"Mumun erimesi\" kimyasal değişim sütununda olmalıdır.",
- "\"Hamurun mayalanması\" fiziksel değişim sütununda olmalıdır.","\"Tuzun suda çözünmesi\" kimyasal değişim sütununda olmalıdır."],
-[None,"Erime bir hâl değişimidir; mum eriyince yine mumdur.",
- "Mayalanmada maya şekeri parçalayarak karbondioksit gibi yeni maddeler oluşturur; kimyasaldır.",
- "Tuz çözündüğünde kimliğini korur; su buharlaşınca tuz geri elde edilir."],
-"Fiziksel sütundaki erime, çözünme ve yırtılma olaylarında maddenin yalnızca hâli ya da biçimi değişir. Kimyasal sütundaki pişme, ekşime, paslanma ve mayalanmada ise başlangıçtakinden farklı yeni maddeler oluşur. Sekiz olayın hepsi doğru sütundadır; yanlış bir yer değişikliği önermek, örneğin mayalanmayı fiziksel saymak, kavram yanılgısına dayanır.","P15")
+"Lunaparkta pamuk şeker yapılışını izleyen Eylül, bunun nasıl bir değişim olduğuna beş adımda karar veriyor. Adımlarını sırasıyla kutulara yazıyor. Satıcı ona ağza alınan pamuk şekerin yine şeker tadında olduğunu hatırlatıyor.\n\n**Eylül'ün akıl yürütmesindeki ilk hatalı adım hangisidir?**",
+["4. adım","2. adım","3. adım","5. adım"],
+[None,"Şekerin tel hâlinde katılaşması gerçekten olur; bu adım gözleme uygundur.",
+ "Teller ile toz şekerin görünüşü gerçekten farklıdır; hata bu gözlemden çıkarılan sonuçtadır.",
+ "Son adım da yanlıştır ama yanlışlık, bir önceki adımdaki çıkarımdan gelmektedir."],
+"İlk üç adım gözlenen olayları doğru anlatır: şeker erir, ince teller hâlinde katılaşır ve görünüşü değişir. 4. adımda görünüş değişikliği yeni madde kanıtı sayılmıştır; oysa pamuk şeker yine şekerdir ve kimliği korunmuştur. 5. adımdaki yanlış sonuç bu hatanın devamıdır; olay fiziksel değişimdir.","P71",kurgu="KG4",islev="Öğrenci akıl yürütme adımlarının sırası ve içeriği bilgisini yalnız görselden alır.")
 # 22
 q("model_benzetme","bağlam","kolay",
 "Bir öğretmen, değişim türlerini yapı oyuncağı bloklarıyla anlatıyor. Masada kırmızı ve beyaz bloklardan yapılmış küçük bir ev modeli vardır.\n\n**Aşağıdaki işlemlerden hangisi kimyasal değişime benzetilebilir?**",
@@ -384,7 +381,7 @@ GEM["P16"]=("""Four square panels side by side, each a kitchen scene close-up, s
 q("olumsuz_kok","görselli","orta",
 "Bir aşçılık okulunda eğitmen, mutfakta gerçekleşen dört olayı fotoğraflayıp öğrencilerine gösteriyor.\n\n**Fotoğraflardaki olaylardan hangisinde yeni bir madde <u>oluşmaz</u>?**",
 ["2. olay","1. olay","3. olay","4. olay"],
-[None,"Yumurta akının pişerek beyaz ve katı hâle gelmesi kimyasal bir değişimdir; geri döndürülemez.",
+[None,"Yumurta akının pişerek beyaz ve katı hâle gelmesinde özellikleri farklı yeni maddeler oluşur.",
  "Ekmeğin kızarması pişme sırasında yeni maddeler oluşmasından kaynaklanır.",
  "Sütün mayalanıp yoğurda dönüşmesi kimyasal değişimdir."],
 "1. fotoğrafta yumurtanın pişmesi, 3. fotoğrafta ekmeğin kızarması, 4. fotoğrafta sütün yoğurda dönüşmesi görülür; üçünde de başlangıçtakinden farklı yeni maddeler oluşur. 2. fotoğrafta tereyağı ısınarak erimektedir; soğuyunca yeniden katılaşır ve tereyağı olarak kalır. Yeni madde oluşmayan tek olay, bir hâl değişimi olan erimedir.","P16")
@@ -428,12 +425,12 @@ q("varsayim","görselli","zor",
 "Defterdeki modelde buz da su da aynı su moleküllerinden oluşur; yalnızca diziliş düzenden düzensizliğe geçmiştir, bu yüzden erime fizikseldir. Erime sırasında moleküllerin içindeki atomlar ayrılsaydı su molekülü kalmaz, hidrojen ve oksijenden oluşan yeni tanecikler ortaya çıkardı. Taneciklerin yapısı değiştiği için olay kimyasal değişim olurdu.","P19")
 # 28
 q("gorus_degerlendirme","bağlam","zor",
-"Doğum günü pastasının üzerindeki mumlar yakılıyor ve bir süre sonra mumların boyunun kısaldığı, pastanın üzerine de mum damlaları aktığı görülüyor.\nSude: \"Mumlarda yalnız fiziksel değişim olmuştur, çünkü mumlar yalnızca erimiştir.\"\nUmut: \"Mumlarda hem fiziksel hem kimyasal değişim olmuştur.\"\nYaren: \"Pastanın üzerinde donan mum damlaları kimyasal değişimin ürünüdür.\"\n\n**Hangi öğrencinin görüşü bilimsel olarak doğrudur?**",
+"Bir tiyatronun ışık odasında iki ışık kaynağı inceleniyor. Telli lambanın ince metal teli akım geçince kızarıp ışık saçıyor; akım kesilince tel ilk günkü rengine ve kütlesine dönüyor. Bükülen ışık çubuğunda ise iki sıvı karışıp ısınmadan ışık saçıyor; çubuk söndüğünde içindeki sıvının, başlangıçtaki iki sıvıdan farklı maddeler içerdiği belirleniyor.\nSude: \"İkisi de ışık saçtığı için iki kaynakta da kimyasal değişim olur.\"\nUmut: \"Lambanın telinde fiziksel, ışık çubuğunda kimyasal değişim olur.\"\nYaren: \"Işık çubuğu ısınmadığı için ondaki değişim fizikseldir.\"\n\n**Verilen gözlemler hangi öğrencinin görüşünü destekler?**",
 ["Yalnız Umut","Yalnız Sude","Umut ve Yaren","Sude ve Yaren"],
-[None,"Mumun boyu yalnızca erime yüzünden kısalmaz; alevde yanan mum gazlara dönüşür.",
- "Donan mum damlaları yine mumdur; erime ve donma fiziksel değişimdir.",
- "İki görüş de yanlıştır: mumda yanma da vardır ve donan damla mum olarak kalır."],
-"Fitilin çevresindeki mum erir ve bir kısmı akıp donar; bu hâl değişimleri fizikseldir. Erimiş mumun bir kısmı ise fitil boyunca yükselip alevde yanar; havadaki oksijenle tepkimeye girerek karbondioksit ve su buharı gibi yeni maddeler oluşturur. Bu yüzden mumda iki değişim birlikte gerçekleşir (Umut). Pastadaki damlalar yanmamış, yalnızca donmuş mumdur.")
+[None,"Işık çıkışını kesin kanıt saymıştır; telin rengi ve kütlesi değişmeden geri gelmiştir.",
+ "Yaren'in ısınma ölçütünü geçerli saymıştır; çubukta yeni maddeler oluştuğu belirlenmiştir.",
+ "Işık ve ısı belirtilerine bakmış, maddelerin kimliğiyle ilgili gözlemleri kullanmamıştır."],
+"Değişimin türünü ışık ya da ısı değil, yeni madde oluşup oluşmadığı belirler. Lambanın teli akım kesilince aynı renk ve kütleye döner; kimliği korunmuştur, değişim fizikseldir. Işık çubuğunda başlangıçtaki sıvılardan farklı maddeler oluşmuştur; ısınma olmasa da değişim kimyasaldır. Bu iki sonucu birlikte veren öğrenci Umut'tur.",kurgu="KG15")
 # 29
 CIZ["P20"]=model([("K",dag([("H2O",9)],seed=29),"Önce"),("K'",dizi("H2O",3,3),"Sonra"),("L",dag([("CH4",2),("O2",4)],seed=31,g=3),"Önce"),("L'",dag([("CO2",2),("H2O",4)],seed=33,g=3),"Sonra")],
    ok_=[0,2],lejant=LJ,gen=(6,2.6))
@@ -459,7 +456,7 @@ q("veri_yorumlama","grafikli","kolay",
 # 31
 q("neden_sonuc","bağlam","kolay",
 "Yılbaşı gecesi gökyüzünde patlayan havai fişekler renkli ışıklar saçıyor, ardından havada gri bir duman bulutu kalıyor ve keskin bir koku yayılıyor. Fişeklerin içindeki barut ve diğer maddeler patlamadan sonra kutularında bulunmuyor.\n\n**Havai fişeklerin patlamasının kimyasal değişim olduğunu gösteren en güçlü kanıt aşağıdakilerden hangisidir?**",
-["Patlama sonrasında ışık, ısı, duman ve koku gibi başlangıçta olmayan maddelerin ve enerjinin açığa çıkması",
+["Barutun yerine duman ve kokulu gazların oluşması",
  "Fişeklerin gökyüzüne doğru yükselmesi",
  "Patlamanın çok kısa bir sürede gerçekleşmesi",
  "Fişeklerin kutularının kâğıttan yapılmış olması"],
@@ -490,34 +487,29 @@ q("karsilastirma","tablolu","kolay",
 # 34
 q("deney_tasarimi","öncüllü","zor",
 "Gizem, \"Şekerin suda çözünmesi fiziksel değişimdir.\" düşüncesini deneyle göstermek istiyor. Bir miktar şekeri suda çözdükten sonra yapabileceği işlemleri planlıyor.\n\nI. Çözeltiyi ısıtıp suyu buharlaştırmak ve kapta kalan beyaz kristalleri başlangıçtaki şekerle görünüş bakımından karşılaştırmak\nII. Çözeltinin toplam kütlesini ölçmek\nIII. Kapta kalan kristallerin erime sıcaklığını ölçüp şekerin erime sıcaklığıyla karşılaştırmak\n\n**Gizem'in planındaki işlemlerden hangileri şekerin kimliğinin değişmediğini göstermek için uygundur?**",
-["I ve III","Yalnız II","I ve II","I, II ve III"],
-[None,"Toplam kütle hem fiziksel hem kimyasal değişimde korunur; maddenin kimliği hakkında bilgi vermez.",
- "I uygundur ama II kimliği göstermez; III'ün sağladığı ayırt edici özellik karşılaştırması eksik kalır.",
+["Yalnız II","I ve II","I ve III","I, II ve III"],
+["Toplam kütle hem fiziksel hem kimyasal değişimde korunur; maddenin kimliği hakkında bilgi vermez.",
+ "I uygundur ama II kimliği göstermez; III'ün sağladığı ayırt edici özellik karşılaştırması eksik kalır.",None,
  "II maddenin kimliğini sınamaz; plana eklenmesi sonucu güçlendirmez."],
 "Maddenin kimliğinin değişip değişmediği, ayırt edici özellikleri karşılaştırılarak anlaşılır. Suyu buharlaştırıp kalan kristalleri incelemek (I) ve erime sıcaklığını şekerinkiyle karşılaştırmak (III), elde edilen maddenin yine şeker olduğunu gösterir. Toplam kütle (II) kimyasal değişimlerde de korunduğu için bu amaca hizmet etmez.",sira=True,dogru="I ve III")
 # 35
-CIZ["P23"]=model([("Önce",[("CH4",1.5,1.5,0),("O2",.7,.7,.4),("O2",2.3,2.3,1.2)],""),("Sonra",[("CO2",1.5,2.2,0),("H2O",.8,.8,0),("H2O",2.2,.8,0)],"")],ok_=True,lejant=LJ,gen=(4.6,2.7))
-q("model_benzetme","görselli","orta",
-"Bir doğal gaz şirketinin tanıtım broşüründe, ocakta yanan doğal gazın tanecik düzeyindeki değişimi modelle gösterilmiştir.\n\n**Broşürdeki modele göre bu değişimle ilgili aşağıdakilerden hangisi doğrudur?**",
-["Atomların türü ve sayısı korunmuş, atomlar yeniden düzenlenerek yeni moleküller oluşmuştur.",
- "Önceki moleküller yalnızca birbirinden uzaklaşmış, yapıları değişmemiştir.",
- "Sonraki kutuda öncekinde olmayan yeni tür atomlar ortaya çıkmıştır.",
- "Olaydan sonra atom sayısı azaldığı için kütle de azalmıştır."],
-[None,"Önceki kutudaki moleküllerle sonraki kutudaki moleküllerin yapıları farklıdır; değişim fiziksel değildir.",
- "Sonraki kutuda da yalnız karbon, hidrojen ve oksijen atomları vardır; yeni tür atom yoktur.",
- "İki kutuda da 1 karbon, 4 hidrojen ve 4 oksijen atomu vardır; atom sayısı değişmemiştir."],
-"Önceki kutuda 1 karbon, 4 hidrojen ve 4 oksijen atomu vardır; sonraki kutuda da aynı sayıda ve türde atom bulunur. Ancak atomlar ayrılıp yeniden bağlanmış, karbondioksit ve su molekülleri oluşmuştur. Yeni tür moleküllerin oluşması değişimin kimyasal olduğunu gösterir; atomların sayısının korunması nedeniyle kütle de değişmez.","P23")
+CIZ["P72"]=tablo(["Öğrenci","Önce","Sonra"],[["Ada","KİTAP  KİTAP","KİTAP            KİTAP"],["Batu","KİTAP  KİTAP","PATİK  PATİK"],["Cem","KİTAP  KİTAP","KİTAP"],["Defne","KİTAP  KİTAP","KALEM  KALEM"]],gen=(5.4,2.2),fs=10)
+q("model_benzetme","tablolu","orta",
+"Bir atölyede öğrenciler, değişimleri harf kartlarıyla canlandırıyor. Her harf kartı bir atomu, yan yana dizilen harflerin oluşturduğu sözcük ise bir molekülü temsil ediyor. Dört öğrencinin değişimden önce ve sonra masaya koyduğu kartlar tabloya yazılmıştır.\n\n**Kimyasal değişimi doğru canlandıran öğrenci hangisidir?**",
+["Batu","Ada","Cem","Defne"],
+[None,"Sözcükler aynı kalmış, yalnızca araları açılmıştır; bu, fiziksel değişimi canlandırır.",
+ "Bir sözcüğün harfleri yok olmuştur; kimyasal değişimde atomlar yok olmaz.",
+ "Başlangıçta bulunmayan harfler gelmiştir; kimyasal değişimde yeni tür atom ortaya çıkmaz."],
+"Kimyasal değişimde atomların türü ve sayısı korunur, atomlar yeniden düzenlenerek yeni moleküller oluşur. Batu'nun kartlarında aynı on harf vardır ama harflerin dizilişi değişmiş, KİTAP yerine PATİK sözcükleri oluşmuştur. Ada'da sözcükler aynıdır; Cem'de harf kaybı, Defne'de başka harfler vardır.","P72",kurgu="KG7",islev="Öğrenci kartların önceki ve sonraki dizilişi bilgisini yalnız görselden alır.")
 # 36
-CIZ["P24"]=anahtar({"m":(5,3.0,"FİZİKSEL DEĞİŞİM","#bbdefb"),"a":(1.4,1.2,"Buzun erimesi","#fff"),"b":(4.0,1.2,"Tuzun suda çözünmesi","#fff"),
-   "c":(6.6,1.2,"Telin bükülmesi","#fff"),"d":(9.0,1.2,"Mayalı hamurun kabarması","#fff")},
-   [("m","a",""),("m","b",""),("m","c",""),("m","d","")],xl=(-.3,10.6),yl=(.4,3.6),gen=(6,1.9))
-q("hata_bulma","görselli","kolay",
-"Doruk, \"Fiziksel değişim\" başlığı altında dört örnek içeren bir kavram haritası hazırlıyor.\n\n**Doruk'un kavram haritasındaki hatalı örnek hangisidir?**",
-["Mayalı hamurun kabarması","Buzun erimesi","Tuzun suda çözünmesi","Telin bükülmesi"],
-[None,"Erime bir hâl değişimidir; buz eriyince yine su elde edilir.",
- "Tuz suda çözünse de kimliğini korur; su buharlaşınca geri elde edilir.",
- "Bükülen telin yalnızca biçimi değişir; tel aynı metal olarak kalır."],
-"Kavram haritasındaki erime, çözünme ve bükülme olaylarında maddenin yalnızca hâli ya da biçimi değişir. Mayalı hamurun kabarmasında ise maya, hamurdaki şekeri parçalayarak karbondioksit gazı ve başka yeni maddeler oluşturur. Hamurun kabarması bu gazdan kaynaklandığı için olay kimyasal değişimdir; fiziksel değişim örnekleri arasında yer almamalıdır.","P24")
+CIZ["P73"]=tablo(["Satır","Olay","Yazılan kanıt"],[["1","Etin mangalda pişmesi","Çiğ ette olmayan koku ve tat oluşuyor"],["2","Yaprakların çürümesi","Yaprağa benzemeyen koyu, topraksı madde kalıyor"],["3","Gazoz şişesinin açılması","Sıvıdan gaz kabarcıkları çıkıyor"],["4","Kibritin yanması","Odundan farklı kül ve duman oluşuyor"]],gen=(5.8,2.4))
+q("hata_bulma","tablolu","kolay",
+"Doruk, piknikte gördüğü dört olayı kimyasal değişim sayıp her birinin kanıtını tabloya yazıyor. Ablası, gazozun içindeki karbondioksitin şişeleme sırasında sıvıda çözündüğünü söyleyince Doruk bir satırı silmeye karar veriyor.\n\n**Doruk'un tablodan silmesi gereken satır hangisidir?**",
+["3. satır","1. satır","2. satır","4. satır"],
+[None,"Pişmeyi yalnızca ısınma saymıştır; ette yeni koku ve tat veren maddeler oluşur.",
+ "Çürümeyi ufalanma sanmıştır; kalan koyu madde yaprağın özelliklerini taşımaz.",
+ "Yanmayı bir hâl değişimi gibi düşünmüştür; kül ve duman odundan farklı maddelerdir."],
+"Bir kanıt, başlangıçta bulunmayan yeni bir maddeyi göstermelidir. Gazozdaki karbondioksit şişe açılmadan önce de sıvıda çözünmüş hâldedir; kapak açılınca yalnızca sıvıdan ayrılır. Bu kabarcıklar yeni madde kanıtı değildir ve olay fizikseldir. Pişme, çürüme ve yanmada ise yeni maddeler oluşmuştur.","P73",kurgu="KG18",islev="Öğrenci olayların yanına yazılan kanıt bilgisini yalnız görselden alır.")
 # 37
 GEM["P25"]=("""Two panels side by side, side view. Panel 1: a clear glass test tube held in a rack containing perfectly clear colourless liquid, with a drinking straw dipped into the liquid. Panel 2: the same test tube, a student's lips gently blowing into the straw (only the lower face and hand visible, no full person), bubbles rising, and the liquid has turned clearly milky white and cloudy. No text, no numbers.""",["1 · Üflemeden önce","2 · Üfledikten sonra"])
 q("deney_yorumlama","görselli","kolay",
@@ -530,15 +522,15 @@ q("deney_yorumlama","görselli","kolay",
 "1. fotoğrafta berrak olan kireç suyu 2. fotoğrafta süt gibi bulanmıştır. Soluktaki karbondioksit kireç suyuyla tepkimeye girerek suda çözünmeyen beyaz bir katı oluşturur; sıvıyı bulandıran bu yeni maddedir. Sıvının içinde katı oluşması (çökelti) kimyasal değişimin gözlenebilir işaretlerinden biridir.","P25")
 # 38
 q("varsayim","bağlam","kolay",
-"Ahmet bir kâğıdı yakmak yerine elleriyle küçük parçalara yırtmaya karar veriyor.\n\n**Kâğıt yakılmak yerine küçük parçalara yırtılsaydı, ortaya çıkan parçalar için hangisi söylenebilirdi?**",
-["Parçaların hepsi yine kâğıt olurdu; olay fiziksel değişim olurdu.",
- "Parçalar küle dönüşürdü; olay kimyasal değişim olurdu.",
- "Parçalar kâğıttan farklı bir maddeye dönüşürdü; çünkü geri birleştirilemezler.",
- "Parçalardan gaz çıkardı; çünkü kâğıt yırtılınca tepkimeye girer."],
-[None,"Kül, kâğıdın yanmasıyla oluşur; yırtma kâğıdı küle dönüştürmez.",
- "Geri birleştirilememek maddenin kimliğinin değiştiğini göstermez.",
- "Yırtma sırasında bir tepkime olmaz; gaz çıkışı gözlenmez."],
-"Yırtma işleminde kâğıdın yalnızca büyüklüğü ve biçimi değişir; her parça kâğıdın bütün özelliklerini taşır. Yeni bir madde oluşmadığı için bu bir fiziksel değişimdir. Yanmada ise kâğıt kül, duman ve gazlara dönüşür. C seçeneği, geri döndürülemeyen her değişimi kimyasal sanan yanılgıya dayanır.")
+"Bir enerji fabrikasında arı su ısıtılıp buhara çevriliyor; buhar çarkı döndürdükten sonra soğutulup yeniden su olarak kazana dönüyor. Mühendis Ahmet, aynı suyu ısıtmak yerine elektrik akımıyla hidrojen ve oksijen gazlarına ayırmayı öneriyor.\n\n**Ahmet'in önerisi uygulansaydı sudaki değişim için ne söylenirdi?**",
+["Su iki yeni maddeye dönüşeceği için değişim kimyasal olurdu.",
+ "Su yine gaz hâline geçeceği için değişim fiziksel kalırdı.",
+ "Suyun miktarı azalacağı için değişim yalnızca bir buharlaşma olurdu.",
+ "Dışarıdan enerji verileceği için iki yöntemde de değişim kimyasal olurdu."],
+[None,"Gaz oluşmasını hâl değişimi sanmıştır; hidrojen ve oksijen su buharı değildir.",
+ "Miktarın azalmasına bakmıştır; ayrışan su, su buharına değil başka gazlara dönüşür.",
+ "Enerji verilmesini ölçüt almıştır; buhar soğuyunca yeniden su olduğu için ilk yöntem fizikseldir."],
+"İlk yöntemde su yalnızca hâl değiştirir; buhar soğuyunca yeniden su elde edilir, bu fiziksel değişimdir. Önerilen yöntemde su molekülleri ayrılarak özellikleri sudan farklı hidrojen ve oksijen gazlarını oluşturur. Başlangıçta olmayan maddeler ortaya çıktığı için değişim bu kez kimyasal olurdu.",kurgu="KG5")
 # 39
 CIZ["P26"]=agac(["Yumurtanın pişmesi kimyasaldır.","Suyun buharlaşması kimyasaldır.","Kimyasal değişimde atomlar yok olur.",
   "Kâğıdın katlanması fizikseldir.","Sütün ekşimesi fizikseldir.","Camın kırılması kimyasaldır.","Erime fiziksel bir değişimdir."])
@@ -581,16 +573,17 @@ q("hipotez_sinama","grafikli","zor",
 "Grafikte su 8. dakikada 100 °C'ye ulaşmış ve kaynama boyunca sıcaklık sabit kalmıştır. Bu sırada verilen ısı suyun sıvıdan gaza geçmesi için kullanılır. Hipotezi sınamanın yolu oluşan maddenin kimliğini incelemektir: buhar yoğunlaştırıldığında yine su elde edilirse yeni madde oluşmadığı, değişimin fiziksel olduğu anlaşılır ve hipotez çürütülür.","P29")
 # 43
 q("gorus_degerlendirme","bağlam","kolay",
-"Mutfakta kek yapan iki kardeş tartışıyor.\nAsya: \"Yumurta, un ve şekeri karıştırmak fiziksel değişimdir.\"\nKuzey: \"Kek fırında pişince yeni maddeler oluşur; bu kimyasal değişimdir.\"\n\n**Kardeşlerin görüşleri için aşağıdakilerden hangisi doğrudur?**",
-["İkisinin görüşü de doğrudur.","Yalnız Asya'nın görüşü doğrudur.","Yalnız Kuzey'in görüşü doğrudur.","İkisinin görüşü de yanlıştır."],
-[None,"Kuzey de doğru söyler; pişmede kekin tadı, kokusu ve yapısı değişir, yeni maddeler oluşur.",
- "Asya da doğru söyler; karıştırmada malzemeler kimliklerini korur.",
- "Karıştırma fiziksel, pişirme kimyasal değişimdir; iki görüş de doğrudur."],
-"Malzemeleri karıştırmak onları bir araya getirir ama her biri kimliğini korur; bu fiziksel bir değişimdir (Asya). Fırında pişme sırasında ise hamurun maddeleri ısıyla tepkimeye girer; kekin kendine özgü tadı, kokusu ve kabarık yapısı yeni maddelerin oluştuğunu gösterir (Kuzey). Kek yapımında iki değişim türü birlikte yer alır.")
+"Apartman girişinde keskin bir koku duyan Kuzey, kardeşi Asya'ya \"Bir olayda çevreye koku yayılıyorsa o olay kesinlikle kimyasal değişimdir.\" diyor. Asya, bu düşüncenin her zaman doğru olmadığını bir örnekle göstermek istiyor.\n\n**Asya'nın kullanması gereken örnek hangisidir?**",
+["Kapağı açık kalan kolonyanın buharlaşıp odayı kokutması","Dolapta unutulan etin bozulup kötü kokması",
+ "Sobada yanan kömürden keskin bir koku yayılması","Yere düşen camın kırılıp parçalara ayrılması"],
+[None,"Bozulan ette yeni maddeler oluşur; bu örnek Kuzey'in düşüncesini çürütmez, destekler.",
+ "Yanma kimyasal değişimdir; koku yayılan bu olay Kuzey'in söylediğine uyar.",
+ "Kırılma fizikseldir ama koku yayılmaz; koku üzerine kurulan düşünceyi sınamaz."],
+"Bir genellemeyi çürüten örnek, koşulu sağlamalı ama sonuca uymamalıdır: koku yayılmalı, olay ise kimyasal olmamalıdır. Kolonya buharlaşırken odaya koku yayılır; kolonya yalnızca gaz hâline geçer, kimliği değişmez. Etin bozulması ve kömürün yanması kimyasaldır, camın kırılmasında ise koku yoktur.",kurgu="KG10")
 # 44
 q("karar","uzun şıklı","zor",
 "Bir süt fabrikasında kalite kontrol uzmanı, raftaki sütlerin bozulup bozulmadığını anlamak için bir ölçüt belirleyecektir. Bozulma sırasında sütte bakteriler yeni maddeler oluşturur.\n\n**Uzmanın sütün bozulduğuna karar vermek için kullanması gereken en uygun ölçüt hangisidir?**",
-["Sütte ekşi koku, tat değişimi ve topaklanma gibi yeni madde oluştuğunu gösteren belirtilerin bulunması",
+["Sütte ekşi koku ve topaklanma görülmesi",
  "Sütün buzdolabından çıkarıldıktan sonra ısınmış olması",
  "Sütün şişeden bardağa döküldüğünde biçim değiştirmesi",
  "Sütün dondurucuda katı hâle gelmiş olması"],
@@ -601,7 +594,7 @@ q("karar","uzun şıklı","zor",
 # 45
 GEM["P30"]=("""Two panels side by side, kitchen counter, straight side view, same scale. Panel 1: a glass jar of warm white liquid milk, a tablespoon of white yogurt being added to it from a spoon, a kitchen thermometer standing in the milk. Panel 2: the same glass jar the next morning, wrapped in a folded wool blanket partly opened, the content now thick, set, creamy white yogurt with a spoon standing upright in it and a thin layer of clear yellowish liquid on top. No people's faces, no text, no numbers.""",["1 · Akşam","2 · Sabah"])
 q("neden_sonuc","görselli","zor",
-"Babaanne, akşam ılık sütün içine bir kaşık yoğurt katıp kavanozu battaniyeye sarıyor; sabah kavanozu açıyor. Kaşık yoğurdun içindeki canlı mayalar, gece boyunca sütteki şekeri başka maddelere dönüştürmüştür.\n\n**Fotoğraflardaki değişimin kimyasal değişim olduğunu gösteren gözlem ve açıklama hangisidir?**",
+"Babaanne, akşam ılık sütün içine bir kaşık yoğurt katıp kavanozu battaniyeye sarıyor; sabah kavanozu açıyor. Kattığı yoğurdun içindeki canlı mayalar, gece boyunca sütteki şekeri başka maddelere dönüştürmüştür.\n\n**Fotoğraflardaki değişimin kimyasal değişim olduğunu gösteren gözlem ve açıklama hangisidir?**",
 ["Akışkan süt kıvamlı yoğurda dönüşmüş, tadı ekşimiştir; sütte olmayan yeni maddeler oluşmuştur.",
  "Süt battaniyede ısınmıştır; sıcaklık değişimi her zaman kimyasal değişimi gösterir.",
  "Kavanozdaki sütün miktarı azalmıştır; madde yok olduğu için değişim kimyasaldır.",
@@ -611,17 +604,14 @@ q("neden_sonuc","görselli","zor",
  "Karıştırma kendi başına fiziksel değişimdir; asıl kanıt sabah gözlenen yeni maddelerdir."],
 "1. fotoğrafta kavanozda akışkan süt, 2. fotoğrafta ise kaşığın dik durabildiği kıvamlı yoğurt vardır. Mayalar sütteki şekeri dönüştürerek sütü ekşiten ve pıhtılaştıran yeni maddeler oluşturmuştur; kıvam, tat ve kokunun değişmesi bunun göstergesidir. Karıştırma (D) başlangıç adımıdır ve tek başına fizikseldir; kimyasal değişimin kanıtı sabahki yeni ürünüdür.","P30")
 # 46
-CIZ["P31"]=buharlastirma()
-q("deney_tasarimi","görselli","kolay",
-"Kaan, tuzun suda çözünmesinin fiziksel bir değişim olduğunu göstermek için tuzlu suyu bir porselen kapta ısıtıyor.\n\n**Kaan'ın bu düzenekle yapması gereken ve amacına uygun gözlem hangisidir?**",
-["Su buharlaştıktan sonra kapta tuzun beyaz kristaller hâlinde geri kaldığını görmek",
- "Isıtma sırasında tuzlu suyun renginin değişip değişmediğine bakmak",
- "Alev büyütüldükçe suyun daha hızlı ısındığını görmek",
- "Kabın ısıtma sonunda çok sıcak olduğunu fark etmek"],
-[None,"Tuzlu su renksizdir; rengin değişmemesi tuzun kimliği hakkında yeterli bilgi vermez.",
- "Isınma hızı alev büyüklüğüne bağlıdır; çözünmenin türünü göstermez.",
- "Kabın ısınması, tuzun kimliğini koruduğunu göstermez."],
-"Düzenekte tuzlu su ispirto ocağıyla ısıtılmakta ve su buharlaşmaktadır. Su tamamen buharlaşınca kapta beyaz tuz kristalleri kalır; çözünmüş olan tuz kimliğini korumuş ve geri elde edilmiştir. Bu gözlem, çözünmenin yeni madde oluşturmayan fiziksel bir değişim olduğunu gösterir.","P31")
+CIZ["P74"]=tablo(["Plan","Yapılacak işlem","Karşılaştırılacak özellik"],[["1","Taneli balı ılık suda tutup soğutmak","Taze balla tat, koku ve akıcılık"],["2","Taneli bal kavanozunu tartmak","Bir ay önceki kütle"],["3","Taneleri büyüteçle saymak","Dipteki ve yüzeydeki tane sayısı"],["4","Taze balı buzdolabında bekletmek","Bekleme süresi ile balın sıcaklığı"]],gen=(6,2.5))
+q("deney_tasarimi","tablolu","kolay",
+"Arıcı dedesinin verdiği balın kavanoz dibinde tanelendiğini gören Kaan, balın bozulup bozulmadığını merak ediyor. Dedesi tanelerin balda çözünmüş şekerin katılaşmasıyla oluştuğunu, balın yeni bir maddeye dönüşmediğini söylüyor. Kaan bunu denetlemek için dört plan yazıyor.\n\n**Dedenin açıklamasını sınayan plan hangisidir?**",
+["1. plan","2. plan","3. plan","4. plan"],
+[None,"Kapalı kavanozda kütle iki tür değişimde de korunur; balın kimliğini göstermez.",
+ "Tane sayısı ne kadar katılaşma olduğunu gösterir, tanelerin hangi madde olduğunu göstermez.",
+ "Taze balın sıcaklığını izlemek, tanelenmiş balın yeni maddeye dönüşüp dönüşmediğini sınamaz."],
+"Açıklama doğruysa taneler ısıtılınca yeniden çözünmeli ve bal eski özelliklerine dönmelidir. 1. planda taneli bal ılık suda tutulup soğutulur, sonra tadı, kokusu ve akıcılığı taze balla karşılaştırılır; bu özellikler aynıysa yeni madde oluşmamıştır. Kütle, tane sayısı ve taze balın sıcaklığı kimlik değişimi hakkında bilgi vermez.","P74",kurgu="KG9",islev="Öğrenci planlardaki işlem ve karşılaştırma bilgisini yalnız görselden alır.")
 # 47
 CIZ["P32"]=tablo(["Olay","Önceki madde","Sonraki madde"],
    [["K","beyaz şeker kristali, tatlı","daha ince beyaz toz, tatlı"],["L","parlak gri demir tozu, mıknatısa yapışır","kızıl-kahverengi toz, mıknatısa yapışmaz"],
@@ -646,27 +636,44 @@ q("surec_siralama","görselli","zor",
  "Kuruma, kâğıttaki suyun buharlaşmasıdır; bu bir hâl değişimi, yani fizikseldir."],
 "1. basamakta kâğıt parçalanır, 2. basamakta suyla karıştırılıp hamur yapılır, 3. basamakta elek üzerinde süzülür, 4. basamakta kurutulur. Bütün basamaklarda kâğıt liflerinin biçimi, büyüklüğü ya da içindeki su miktarı değişir; lifler kâğıt olmayı sürdürür. Bu süreçte yeni bir madde oluşmadığı için değişimlerin hepsi fizikseldir.","P33")
 # 49
-CIZ["P34"]=model([("1",dag([("CO2",6)],seed=41,g=3),"Önce"),("1'",dizi("CO2",3,2),"Sonra"),("2",dag([("H2O",6)],seed=43),"Önce"),("2'",dag([("H2",6),("O2",3)],seed=45),"Sonra")],
-   ok_=[0,2],lejant=LJ,gen=(6,2.6))
-q("dy","görselli","orta",
-"Bir araştırma görevlisi iki olayı tanecik modeliyle çiziyor: 1 → 1' modelinde karbondioksit gazı çok soğutularak katı hâle getirilmiş, 2 → 2' modelinde su elektrik akımıyla ayrıştırılmıştır.\n• 1 → 1' bir fiziksel değişimdir.\n• 2 → 2' sonrasında su molekülü kalmamıştır.\n• 1 → 1' sonrasında yeni tür molekül oluşmuştur.\n\n**İfadelerin sırasıyla doğru (D) ya da yanlış (Y) olarak değerlendirilmesi hangisidir?**",
+def _erimecift(ax):
+    x=np.arange(3); a=[232,1085,801]; b=[232,1326,801]
+    ax.bar(x-.2,a,.4,color="#90caf9",ec="#333",label="İşlemden önce"); ax.bar(x+.2,b,.4,color="#ffcc80",ec="#333",label="İşlemden sonra")
+    for i in range(3):
+        ax.text(i-.2,a[i]+20,str(a[i]),ha="center",fontsize=9); ax.text(i+.2,b[i]+20,str(b[i]),ha="center",fontsize=9)
+    ax.set_xticks(x); ax.set_xticklabels(["K","L","M"]); ax.set_xlabel("Örnek"); ax.set_ylabel("Erime sıcaklığı (°C)"); ax.set_ylim(0,1500)
+    ax.legend(fontsize=8.5,loc="lower center",bbox_to_anchor=(.5,1.0),ncol=2,frameon=False); ax.spines[["top","right"]].set_visible(False)
+CIZ["P75"]=(_erimecift,(5.2,3))
+q("dy","grafikli","orta",
+"Bir malzeme laboratuvarında üç saf örneğe birer işlem uygulanıyor: K eritilip çubuk biçiminde dökülüyor, L açık havada uzun süre ısıtılıyor, M öğütülüyor. Örneklerin işlemden önceki ve sonraki erime sıcaklıkları grafikte verilmiştir.\n• K'nin biçimi değişse de kimliği korunmuştur.\n• L'de başlangıçtakinden farklı bir madde oluşmuştur.\n• M'nin taneleri küçüldüğü için erime sıcaklığı da değişmiştir.\n\n**İfadelerin doğru (D) ve yanlış (Y) sıralaması hangisidir?**",
 ["D, D, Y","D, Y, Y","Y, D, D","D, D, D"],
-[None,"2' kutusunda yalnız hidrojen ve oksijen molekülleri vardır; su molekülü kalmamıştır.",
- "1' kutusunda yine karbondioksit molekülleri vardır; 1 → 1' kimyasal değil fiziksel değişimdir.",
- "1' kutusundaki moleküller 1 kutusundakilerle aynıdır; yeni tür molekül oluşmamıştır."],
-"1 ve 1' kutularında aynı karbondioksit molekülleri vardır; yalnızca düzenli dizilmişlerdir, yani olay hâl değişimidir (D). 2' kutusunda yalnız hidrojen ve oksijen molekülleri vardır; su molekülleri ayrışmıştır (D). 1 → 1' sonrasında yeni tür molekül oluşmamıştır; üçüncü ifade yanlıştır (Y).","P34",sira=True,dogru="D, D, Y")
+[None,"L'nin erime sıcaklığındaki artışı ısınmanın sonucu sanmıştır; bu özellik maddeye özgüdür.",
+ "K'nin biçim değişikliğini kimlik değişimi saymış, eşit çubukları kullanmamıştır.",
+ "M'nin iki çubuğunun da 801 °C'yi gösterdiğini gözden kaçırmıştır."],
+"Erime sıcaklığı saf maddeler için ayırt edici bir özelliktir; değişmemişse maddenin kimliği korunmuştur. K'de değer 232 °C'de kalmıştır (D). L'de 1085 °C'den 1326 °C'ye çıkması yeni bir madde oluştuğunu gösterir (D). M'de değer 801 °C'dir ve öğütme bunu değiştirmemiştir (Y).","P75",kurgu="KG3",islev="Öğrenci örneklerin iki durumdaki erime sıcaklığı bilgisini yalnız görselden alır.",sira=True,dogru="D, D, Y")
 # 50
-GEM["P35"]=("""Two panels side by side, same scale, straight side view. Panel 1: a shiny clean silver spoon lying on a white saucer next to a boiled egg cut in half showing the yellow yolk. Panel 2: the same silver spoon after it was left in the egg yolk for a day: the part of the spoon bowl that touched the yolk is clearly tarnished dark brown-black, while the handle is still shiny silver. No people, no text, no numbers.""",["1 · Önce","2 · Bir gün sonra"])
+def _kagitserit(ax):
+    for i,(et,bant) in enumerate([("1. Başlangıç",[(1.0,"#212121")]),("2. Su yükselince",[(1.9,"#e53935"),(2.7,"#fdd835"),(3.5,"#1e88e5")])]):
+        x=i*2.6; ax.add_patch(Rectangle((x,.2),1.2,4.2,fc="#fffdf5",ec="#555",lw=1.3)); ax.plot([x+.1,x+1.1],[.75,.75],c="#999",ls="--",lw=1)
+        for y,c in bant: ax.add_patch(mp.Ellipse((x+.6,y),.55 if i==0 else .9,.35,fc=c,ec="none"))
+        ax.text(x+.6,-.1,et,ha="center",va="top",fontsize=9.5,weight="bold")
+    ax.annotate("",(2.45,2.3),(1.4,2.3),arrowprops=dict(arrowstyle="-|>",lw=1.8,color="#555"))
+    ax.add_patch(Rectangle((5.6,.2),1.5,1.7,fc="white",ec="#455a64",lw=1.4)); ax.add_patch(Rectangle((5.6,.2),1.5,1.1,fc="#212121",ec="none"))
+    ax.annotate("",(5.45,2.0),(3.95,2.6),arrowprops=dict(arrowstyle="-|>",lw=1.8,color="#555"))
+    ax.text(6.35,2.65,"Üç renk kesilip\naynı suda bekletiliyor",ha="center",va="center",fontsize=8.5)
+    ax.text(6.35,-.1,"3. Son durum",ha="center",va="top",fontsize=9.5,weight="bold")
+    ax.set_xlim(-.2,7.9); ax.set_ylim(-.6,4.6); ax.set_aspect("equal"); ax.axis("off")
+CIZ["P76"]=(_kagitserit,(5.4,3.4))
 q("deney_yorumlama","görselli","zor",
-"Selim, haşlanmış yumurtanın sarısında bir gün kalan gümüş kaşığın ucunun karardığını görüyor. Kararan bölgeyi ovunca siyah bir tabakanın silindiğini, altından parlak gümüşün çıktığını fark ediyor.\n\n**Selim'in gözlemleri hakkında aşağıdakilerden hangisi söylenebilir?**",
-["Gümüşün yüzeyi yumurta sarısındaki maddelerle tepkimeye girmiş, yüzeyde gümüşten farklı siyah bir madde oluşmuştur.",
- "Kaşığa yumurta sarısının rengi geçmiştir; bu bir boyanma, yani fiziksel değişimdir.",
- "Kaşığın tamamı gümüşten farklı bir maddeye dönüşmüştür.",
- "Kaşık yumurtanın sıcaklığıyla erimiş, bu yüzden rengi değişmiştir."],
-[None,"Yumurta sarısı sarıdır; kaşıkta oluşan tabaka siyahtır ve ovunca ayrılan ayrı bir maddedir.",
- "Fotoğrafta kaşığın sapı parlak kalmıştır; ovulan yerin altından da gümüş çıkmaktadır.",
- "Yumurta kaşığı eritecek sıcaklıkta değildir; kaşığın biçimi değişmemiştir."],
-"2. fotoğrafta yalnızca yumurta sarısına değen bölüm kararmış, sap parlak kalmıştır. Ovulunca ayrılan siyah tabaka, gümüşün yumurta sarısındaki bazı maddelerle tepkimesinden oluşan yeni bir maddedir; bu kimyasal değişimdir. Değişim yalnız yüzeyde gerçekleştiği için altından parlak gümüş çıkar; C seçeneği bu gözlemle çelişir.","P35")
+"Selim, kâğıt şeridin alt ucuna siyah keçeli kalemle bir nokta koyup şeridin ucunu suya değdiriyor. Su kâğıtta yükseldikten sonra gördüklerini ve ardından yaptığı işlemin sonucunu çiziyor. Arkadaşı, \"Başta olmayan renkler ortaya çıktığına göre yeni maddeler oluşmuştur.\" diyor.\n\n**Selim'in son adımdaki gözlemi neyi gösterir?**",
+["Renkli maddeler mürekkepte baştan beri vardı; su onları birbirinden ayırdı.",
+ "Siyah mürekkep suyla tepkimeye girip üç yeni maddeye dönüştü.",
+ "Renkli maddeler tepkimeye girip ilk mürekkebi yeniden oluşturdu.",
+ "Kâğıt mürekkebi emdi; renkler kâğıdın kendi yapısından geldi."],
+[None,"Yeni renk görülmesini yeni madde kanıtı saymıştır; renkler bir araya gelince siyah geri gelmiştir.",
+ "Karışmayı tepkime sanmıştır; renkli maddeler suda yalnızca bir araya gelmiştir.",
+ "Renklerin kaynağını kâğıt sanmıştır; kâğıdın mürekkep değmeyen bölümleri beyazdır."],
+"Siyah mürekkep, farklı renkli maddelerin karışımıdır. Su kâğıtta yükselirken bu maddeleri farklı uzaklıklara taşımış ve kırmızı, sarı, mavi bölgeler görünmüştür. Son adımda üç renk aynı suda yeniden siyah verdiğine göre maddelerin kimliği değişmemiştir; olay bir ayrılmadır, yani fiziksel değişimdir.","P76",kurgu="KG3",islev="Öğrenci şeritteki renk bölgeleri ve son kaptaki renk bilgisini yalnız görselden alır.")
 
 # ===================== OYSS =====================
 def o(tip,z,k,p,g=None):
@@ -692,7 +699,7 @@ o("model_benzetme","orta",
   "İki olayın türünü doğru yazıp yalnız birini taneciklerle açıklayan cevap 2 puan; türleri gerekçesiz doğru veren cevap 1 puan."),
  ("B ve B' kutularındaki karbon ve oksijen atomlarını sayarak karşılaştırınız. Bu karşılaştırma kimyasal değişim hakkında neyi gösterir?","B'de 3 karbon ve 6 oksijen, B''de de 3 karbon ve 6 oksijen atomu vardır. Kimyasal değişimde atomlar yok olmaz ve yeni atom oluşmaz; yalnızca yeniden düzenlenir.",2,
   "Sayıları doğru verip sonucu yazmayan cevap 1 puan."),
- ("A' kutusundaki madde yeniden ısıtılırsa ne elde edilir? Neden?","Yeniden oksijen gazı elde edilir; çünkü soğutma sırasında moleküllerin yapısı değişmemiştir, olay fiziksel değişimdir ve tersine döndürülebilir.",2,
+ ("A' kutusundaki madde yeniden ısıtıldığında elde edilecek maddeyi nedeniyle yazınız.","Yeniden oksijen gazı elde edilir; çünkü soğutma sırasında moleküllerin yapısı değişmemiştir, olay fiziksel değişimdir ve tersine döndürülebilir.",2,
   "\"Oksijen gazı\" deyip gerekçe yazmayan cevap 1 puan.")],"P37")
 # O3
 GEM["P38"]=("""Three panels side by side, straight side view, same scale, white background. Panel 1: an unused wooden matchstick with a red head lying on a small white ceramic dish. Panel 2: the same matchstick held by tweezers (no hand visible) burning with a bright yellow flame and a thin wisp of grey smoke. Panel 3: the burnt matchstick lying on the dish: the head is gone, the wooden stick is black, curled and thin, with a little grey ash next to it. No text, no numbers.""",["1","2","3"])
@@ -716,7 +723,7 @@ o("veri_yorumlama","orta",
   "Dört olaydan üçünü doğru sınıflandıran cevap 1 puan."),
  ("Bakır tel olayının kimyasal değişim olduğunu gösteren tablodaki kanıtı yazınız.","Telin yüzeyinde oluşan siyah tabakadan kazınan tozun bakır olmaması; yani bakırdan farklı yeni bir madde oluşmuştur.",2,
   "Siyah renk değişimini kanıt olarak yazıp tozun bakır olmadığını kullanmayan cevap 1 puan (renk değişimi tek başına kanıt değildir)."),
- ("Çikolata ve sabun olaylarının fiziksel değişim olduğunu tablodaki hangi gözlemler gösterir?","Çikolata buzdolabında yeniden katılaşıp çikolata olarak kalmıştır; sabun suyu buharlaşınca kapta yine sabun kalmıştır. İki olayda da maddeler kimliğini korumuştur.",3,
+ ("Çikolata ve sabun olaylarının fiziksel değişim olduğunu gösteren gözlemleri tablodan bularak yazınız.","Çikolata buzdolabında yeniden katılaşıp çikolata olarak kalmıştır; sabun suyu buharlaşınca kapta yine sabun kalmıştır. İki olayda da maddeler kimliğini korumuştur.",3,
   "İki olay için de doğru gözlemi yazıp kimliğin korunduğu sonucunu belirtmeyen cevap 2 puan; yalnız bir olay için doğru gözlem yazan cevap 1 puan.")],"P39")
 # O5
 GEM["P40"]=("""Four panels side by side showing stages of making a cake in a home kitchen, same scale, straight side view. Panel 1: separate bowls of white flour, white sugar crystals, two raw eggs in their shells and a glass of milk on the counter. Panel 2: all ingredients being stirred together with a whisk into a smooth pale yellow liquid batter in a big bowl. Panel 3: the batter poured into a round cake tin, sitting in a hot oven with a glowing heating element. Panel 4: the finished cake on a plate, risen high and spongy, with a golden-brown crust, one slice cut out showing small air holes inside. No faces, no text, no numbers.""",["1","2","3","4"])
@@ -726,13 +733,13 @@ o("surec_siralama","orta",
   "Doğru aşamayı bulup bir ipucu yazan cevap 2 puan; yalnız doğru aşamayı yazan cevap 1 puan."),
  ("1. aşamadan 2. aşamaya geçişteki değişimin türünü yazıp gerekçelendiriniz.","Fiziksel değişimdir; malzemeler karıştırılmış, şeker hamurda çözünmüştür ama hiçbir malzeme yeni bir maddeye dönüşmemiştir.",2,
   "Türü doğru verip gerekçeyi yeni madde oluşmamasına dayandırmayan cevap 1 puan."),
- ("Pişmiş kek yeniden un, şeker, yumurta ve süte ayrılabilir mi? Bu durum değişimin türüyle nasıl ilişkilidir?","Ayrılamaz; pişme sırasında malzemeler tepkimeye girerek kekin yapısını oluşturan yeni maddeler meydana gelmiştir. Kimyasal değişimde başlangıçtaki maddeler basit yöntemlerle geri elde edilemez.",2,
+ ("Pişmiş kekin yeniden un, şeker, yumurta ve süte ayrılıp ayrılamayacağını değişimin türüyle ilişkilendirerek açıklayınız.","Ayrılamaz; pişme sırasında malzemeler tepkimeye girerek kekin yapısını oluşturan yeni maddeler meydana gelmiştir. Kimyasal değişimde başlangıçtaki maddeler basit yöntemlerle geri elde edilemez.",2,
   "\"Ayrılamaz\" deyip yeni madde oluşumunu gerekçe göstermeyen cevap 1 puan.")],"P40")
 # O6
 CIZ["P41"]=_cizgi_tek([0,10,20,30,40,50],[60,55,50,45,40,35],"Zaman (dk)","Mumun kütlesi (g)",renk="#ef6c00",ylim=(0,65))
 o("hata_bulma","zor",
 "Bir öğrenci, terazinin üzerindeki tabakta yanan bir mumun kütlesini 10 dakikada bir ölçüp grafiği çizmiştir. Ardından \"Mumun kütlesi azaldığına göre mumun bir kısmı yok olmuştur.\" sonucuna varmıştır.",
-[("Grafiğe göre 50 dakikada mumun kütlesi kaç gram azalmıştır?","25 g (60 g'dan 35 g'a).",1,
+[("Mumun kütlesinin 50 dakikada kaç gram azaldığını grafikten yararlanarak bulunuz.","25 g (60 g'dan 35 g'a).",1,
   "Bu madde tam ya da sıfır puanlanır."),
  ("Öğrencinin sonucundaki hatayı açıklayınız. Kaybolan kütle nereye gitmiştir?","Madde yok olmaz. Mum yanarken havadaki oksijenle tepkimeye girerek karbondioksit ve su buharı gibi gazlara dönüşmüştür; bu gazlar havaya karıştığı için terazide ölçülmemiştir.",3,
   "Maddenin yok olmadığını ve gazlara dönüştüğünü yazıp oksijenle tepkimeden söz etmeyen cevap 2 puan; yalnız \"mum yok olmaz\" diyen cevap 1 puan."),
@@ -743,9 +750,9 @@ o("deney_tasarimi","orta",
 "Bir pastanede çalışan çırak, \"Çikolatanın erimesi kimyasal bir değişimdir, çünkü katı çikolata sıvıya dönüşüyor.\" diyor. Usta, bu düşüncenin yanlış olduğunu bir deneyle göstermesini istiyor.",
 [("Çırağın düşüncesini sınamak için kurulabilecek bir deneyin adımlarını yazınız.","1) Bir parça çikolatayı tartmak ve görünüşünü, kokusunu not etmek. 2) Çikolatayı benmari usulü ılık suyun üzerinde eritmek. 3) Eriyen çikolatayı bir kalıba döküp buzdolabında soğutmak. 4) Katılaşan çikolatanın görünüşünü, kokusunu ve kütlesini başlangıçtakiyle karşılaştırmak.",3,
   "Eritme ve yeniden soğutma adımlarını yazıp karşılaştırma adımını yazmayan cevap 2 puan; yalnız eritme adımını yazan cevap 1 puan."),
- ("Deneyde hangi sonuç elde edilirse çırağın düşüncesinin yanlış olduğu anlaşılır?","Soğuyan çikolatanın yine çikolata olması: tadı, kokusu ve görünüşü başlangıçtakiyle aynıdır; yeni madde oluşmamıştır. Bu, erimenin fiziksel değişim olduğunu gösterir.",2,
+ ("Çırağın düşüncesinin yanlış olduğunu gösterecek deney sonucunu yazınız.","Soğuyan çikolatanın yine çikolata olması: tadı, kokusu ve görünüşü başlangıçtakiyle aynıdır; yeni madde oluşmamıştır. Bu, erimenin fiziksel değişim olduğunu gösterir.",2,
   "Sonucu yazıp bunun fiziksel değişim anlamına geldiğini belirtmeyen cevap 1 puan."),
- ("Çırağın akıl yürütmesindeki hata nedir?","Hâl değişimini (katıdan sıvıya geçiş) kimlik değişimi sanmıştır; hâl değişimi fiziksel değişimdir, maddenin kimliği değişmez.",2,
+ ("Çırağın akıl yürütmesindeki hatayı açıklayınız.","Hâl değişimini (katıdan sıvıya geçiş) kimlik değişimi sanmıştır; hâl değişimi fiziksel değişimdir, maddenin kimliği değişmez.",2,
   "Hatayı belirtip hâl değişiminin fiziksel olduğunu söylemeyen cevap 1 puan.")])
 # O8
 GEM["P42"]=("""Two panels side by side, close-up side view of two identical bicycle chains on old bicycles that were left outside in the rain for one winter, same scale. Panel 1: a chain that was regularly oiled: the metal links are dark grey and shiny with a thin oily film, no rust. Panel 2: a chain that was never oiled: the links are covered with orange-brown flaky rust, some rust powder fallen on the ground below. No people, no text, no numbers.""",["1 · Yağlanan zincir","2 · Yağlanmayan zincir"])
@@ -765,7 +772,7 @@ o("hata_bulma","orta",
   "İki olaydan yalnız birini doğru bulan cevap 1 puan."),
  ("Bulduğunuz her olayın neden diğer sütunda olması gerektiğini açıklayınız.","Yumurta haşlanınca akı ve sarısı katılaşır, özellikleri kalıcı olarak değişir; yeni maddeler oluşur, bu kimyasal değişimdir. Tuz öğütülünce yalnızca tanecik büyüklüğü küçülür, tuz yine tuzdur; bu fiziksel değişimdir.",3,
   "İki olayı da doğru açıklayan ama yeni madde ölçütünü kullanmayan cevap 2 puan; yalnız bir olayı doğru açıklayan cevap 1 puan."),
- ("Öğrencinin yumurtayı fiziksel değişim sütununa yazmasına hangi kavram yanılgısı yol açmış olabilir?","Yumurtanın yalnızca ısıyla katılaştığını, yani hâl değiştirdiğini sanmıştır. Oysa haşlanmış yumurta soğuyunca sıvı hâle dönmez; değişim hâl değişimi değil kimyasaldır.",2,
+ ("Öğrencinin yumurtayı fiziksel değişim sütununa yazmasına yol açmış olabilecek kavram yanılgısını açıklayınız.","Yumurtanın yalnızca ısıyla katılaştığını, yani hâl değiştirdiğini sanmıştır. Oysa haşlanmış yumurta soğuyunca sıvı hâle dönmez; değişim hâl değişimi değil kimyasaldır.",2,
   "Hâl değişimiyle karıştırıldığını belirtip haşlanmış yumurtanın geri dönmediğini yazmayan cevap 1 puan.")],"P43")
 # O10
 GEM["P44"]=("""Two panels side by side showing two slices from the same green apple on white saucers, photographed one hour after cutting, same scale, straight top view. Panel 1: the slice was brushed with lemon juice (a cut lemon half lies beside the saucer); its flesh is still pale cream-white. Panel 2: the slice was left untreated; its flesh has turned clearly brown. No people, no text, no numbers, no clocks.""",["1 · Limon suyu sürülmüş","2 · Hiçbir şey sürülmemiş"])
@@ -775,7 +782,7 @@ o("deney_yorumlama","orta",
   "Değişkenlerden yalnız birini doğru yazan cevap 1 puan."),
  ("2. dilimde gözlenen değişimin türünü yazınız ve gerekçelendiriniz.","Kimyasal değişimdir; elmanın kesik yüzeyi havadaki oksijenle tepkimeye girerek elmada olmayan kahverengi maddeler oluşturmuştur.",2,
   "Türü doğru yazıp oksijenle tepkimeden ya da yeni maddeden söz etmeyen cevap 1 puan."),
- ("Fotoğraflara göre limon suyunun etkisi için ne söylenebilir? Bu sonucun güvenilirliğini artırmak için ne yapılmalıdır?","Limon suyu sürülen dilim kararmamıştır; limon suyu kararmayı yavaşlatmıştır. Güvenilirlik için deney farklı elmalarla ve birden çok dilimle tekrarlanmalı, dilimler aynı büyüklükte kesilip aynı ortamda bekletilmelidir.",3,
+ ("Limon suyunun etkisini fotoğraflara dayanarak yazınız ve bu sonucun güvenilirliğini artıracak önerilerinizi belirtiniz.","Limon suyu sürülen dilim kararmamıştır; limon suyu kararmayı yavaşlatmıştır. Güvenilirlik için deney farklı elmalarla ve birden çok dilimle tekrarlanmalı, dilimler aynı büyüklükte kesilip aynı ortamda bekletilmelidir.",3,
   "Sonucu doğru yazıp güvenilirlik için tek bir öneri veren cevap 2 puan; yalnız sonucu yazan cevap 1 puan.")],"P44")
 # O11
 CIZ["P45"]=akis2(["Süt kaynatılır.","Süt ılıyana kadar soğutulur.","Süte bir kaşık yoğurt karıştırılır.","Süt bir gece sıcak tutulur, yoğurt oluşur.","Yoğurt kâselere bölünür."])
@@ -785,12 +792,12 @@ o("surec_siralama","kolay",
   "Doğru basamağı bulup yeni madde oluşumunu gerekçe göstermeyen cevap 2 puan; yanlış basamakla birlikte doğru basamağı da yazan cevap 1 puan."),
  ("1 ve 2. basamaklarda sütte hangi tür değişim olur? Açıklayınız.","Fiziksel değişim; sütün yalnızca sıcaklığı artar ve azalır (kaynarken bir miktar su buharlaşır), süt yine süttür.",2,
   "Türü doğru yazıp gerekçe vermeyen cevap 1 puan."),
- ("5. basamakta yoğurdun kâselere bölünmesi neden kimyasal değişim değildir?","Yoğurt yalnızca küçük parçalara ayrılır; her kâsedeki yoğurt aynı maddedir, yeni madde oluşmaz.",2,
+ ("5. basamakta yoğurdun kâselere bölünmesinin neden kimyasal değişim sayılmadığını açıklayınız.","Yoğurt yalnızca küçük parçalara ayrılır; her kâsedeki yoğurt aynı maddedir, yeni madde oluşmaz.",2,
   "\"Yeni madde oluşmaz\" ifadesini kullanmadan yalnız \"bölünür\" diyen cevap 1 puan.")],"P45")
 # O12
 o("gorus_degerlendirme","zor",
 "Üç öğrenci fiziksel ve kimyasal değişimi nasıl ayırt edeceklerini tartışıyor.\nAli: \"Geri döndürülebilen değişim fiziksel, geri döndürülemeyen kimyasaldır.\"\nNisa: \"Isı alınan ya da verilen her değişim kimyasaldır.\"\nMelek: \"Yeni madde oluşan değişim kimyasal, oluşmayan fizikseldir.\"",
-[("Hangi öğrencinin ölçütü her durumda doğru sonuç verir? Neden?","Melek'in ölçütü; fiziksel ve kimyasal değişimi kesin olarak ayıran özellik yeni madde oluşup oluşmamasıdır.",2,
+[("Ölçütü her durumda doğru sonuç veren öğrenciyi gerekçesiyle yazınız.","Melek'in ölçütü; fiziksel ve kimyasal değişimi kesin olarak ayıran özellik yeni madde oluşup oluşmamasıdır.",2,
   "Melek'i seçip gerekçe yazmayan cevap 1 puan."),
  ("Ali'nin ölçütünün hatalı sonuç verdiği bir örnek yazıp açıklayınız.","Camın kırılması: geri döndürülemez ama parçalar yine camdır, yeni madde oluşmaz; bu fiziksel bir değişimdir.",2,
   "Geçerli bir örnek verip neden fiziksel olduğunu açıklamayan cevap 1 puan."),
@@ -815,7 +822,7 @@ o("karsilastirma","zor",
 "Bir öğrenci üç deneyde başlangıçtaki maddeleri ve deney sonunda kapta kalanları tabloya yazmıştır. Not: laboratuvarda maddelerin tadına bakılmaz; tat bilgisi kaynak kitaptan alınmıştır.",
 [("Hangi deneyde kimyasal değişim olmuştur? Tablodan iki kanıt yazınız.","2. deneyde; kalan katı siyah renklidir ve acıdır, yani şekerin özelliklerini taşımaz. Başlangıçtaki maddeden farklı yeni bir madde oluşmuştur.",2,
   "Doğru deneyi bulup tek kanıt yazan cevap 1 puan."),
- ("1. deneyde şekerin kimliğinin değişmediğini tablodaki hangi bilgiler gösterir?","Su buharlaştırılınca yine 20 g beyaz ve tatlı kristal elde edilmiştir; şeker özelliklerini ve miktarını korumuştur.",2,
+ ("1. deneyde şekerin kimliğinin değişmediğini gösteren bilgileri tablodan bularak yazınız.","Su buharlaştırılınca yine 20 g beyaz ve tatlı kristal elde edilmiştir; şeker özelliklerini ve miktarını korumuştur.",2,
   "Kristallerin özelliklerini ya da kütlenin aynı kaldığını yazıp ikisini birlikte kullanmayan cevap 1 puan."),
  ("2. deneyde kütlenin 20 g'dan 14 g'a inmesini açıklayınız. Madde yok olmuş mudur?","Madde yok olmamıştır; ısıtma sırasında şeker yeni maddelere dönüşmüş, bunların bir kısmı gaz ve buhar olarak tavadan havaya karışmıştır. Kapta yalnız siyah katı kalmıştır.",3,
   "Gaz çıkışını belirtip maddenin yok olmadığını açıkça yazmayan cevap 2 puan; yalnız \"madde yok olmaz\" diyen cevap 1 puan.")],"P47")

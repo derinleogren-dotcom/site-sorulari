@@ -250,14 +250,14 @@ q("deney_yorumlama","tablolu","orta",
 CIZ["P05"]=siringalar([dict(icerik="su",x0=.05,et="1",ok=True,alt="su dolu, ucu kapalı"),dict(icerik="hava",x0=.45,et="2",ok=True,alt="hava dolu, ucu kapalı")],gen=(5.8,2.4))
 q("hipotez_sinama","görselli","zor",
 "Kaan, \"Hidrolik sistemlerde sıvı kullanılmasının nedeni sıvıların sıkıştırılamamasıdır.\" hipotezini sınamak için iki şırınganın ucunu kapatıyor; birini suyla, diğerini havayla dolduruyor ve pistonlara aynı kuvvetle bastırıyor. Sonuç çizimdeki gibidir.\n\n**Bu gözlem Kaan'ın hipotezini nasıl etkiler?**",
-["Destekler; su dolu şırınganın pistonu neredeyse hiç ilerlemezken hava dolu şırınganın pistonu belirgin biçimde ilerlemiştir.",
+["Destekler; hava dolu şırınganın pistonu ilerlemiş, su dolu olanınki ilerlememiştir.",
  "Çürütür; iki şırınganın pistonu da aynı miktarda ilerlemiştir.",
- "Destekler; hava dolu şırınganın pistonu hiç ilerlememiştir.",
+ "Destekler; su dolu şırınganın pistonu ilerlemiş, hava dolu olanınki ilerlememiştir.",
  "Hipotez hakkında bilgi vermez; çünkü şırıngaların uçları kapalıdır."],
 [None,"Çizimde 1. şırınganın pistonu başlangıca yakın kalmış, 2. şırınganınki ortaya kadar ilerlemiştir; ilerlemeler eşit değildir.",
  "Çizim ters okunmuştur; ilerlemeyen su dolu şırınganın pistonudur, hava dolu olanınki ilerlemiştir.",
  "Uçların kapalı olması, sıkıştırılabilirliği sınamak için gereklidir; içerik dışarı kaçmadan yalnız sıkışma gözlenir."],
-"Çizimde su dolu şırınganın pistonu itildiği hâlde hemen hemen yerinde kalmış, hava dolu şırınganın pistonu ise yarı yola kadar ilerlemiştir. Bu, havanın sıkıştırılabildiğini, suyun ise neredeyse sıkıştırılamadığını gösterir. Sıvı sıkışmadığı için bir uca uygulanan basıncı diğer uca kayıpsız iletir; bu yüzden hidrolik sistemlerde sıvı kullanılır ve gözlem hipotezi destekler. D seçeneği, uçların kapatılmasının deneyin gereği olduğunu gözden kaçırır.","P05")
+"Çizimde su dolu şırınganın pistonu itildiği hâlde hemen hemen yerinde kalmış, hava dolu şırınganın pistonu ise yarı yola kadar ilerlemiştir. Bu, havanın sıkıştırılabildiğini, suyun ise neredeyse sıkıştırılamadığını gösterir. Sıvı sıkışmadığı için bir uca uygulanan basıncı diğer uca kayıpsız iletir; bu yüzden hidrolik sistemlerde sıvı kullanılır ve gözlem hipotezi destekler. D seçeneği, uçların kapatılmasının deneyin gereği olduğunu gözden kaçırır.","P05",kurgu="KG18",islev="Öğrenci pistonların ilerleme miktarı bilgisini yalnız görselden alır.")
 # 6
 q("varsayim","bağlam","zor",
 "Otomobillerin hidrolik fren sisteminde fren pedalına basınca oluşan basınç, borulardaki fren sıvısı aracılığıyla tekerleklerdeki pistonlara iletilir. Servis ustası Necati Bey, bir aracın fren borusundan içeri hava kaçtığını fark ediyor.\n\n**Fren borusundaki sıvının bir kısmının yerini hava alsaydı sürücü frene bastığında ne olurdu?**",
@@ -344,13 +344,14 @@ q("oncullu_cikarim","öncüllü","zor",
 ONC,["II de doğrudur; aynı basınç en geniş yüzeye sahip M'de en büyük kuvveti oluşturur.",None,"III yanlıştır; basınçlar eşit olsa da yüzeyler farklı olduğu için kuvvetler farklıdır.","I de doğrudur; aynı seviyedeki noktalarda sıvı basıncı eşittir."],
 "Pascal prensibine göre K'ye uygulanan basınç sıvının her noktasına aynen iletilir; pistonlar aynı seviyede olduğundan altlarındaki basınçlar eşittir, I doğrudur. Kuvvet, basınç ile yüzeyin büyüklüğüne bağlıdır; şemada en geniş piston M'dir, en büyük kuvvet M'ye etki eder, II doğrudur. Yüzeyler farklı olduğu için kuvvetler eşit olamaz; III yanlıştır.","P14",sira=True,dogru="I ve II")
 # 15
-q("dy_dizisi","bağlam","orta",
-"Fizik öğretmeni Halil Bey, Pascal prensibiyle ilgili üç ifade yazıp öğrencilerden doğru (D) ya da yanlış (Y) olarak değerlendirmelerini istiyor:\nI. Kapalı bir kaptaki sıvıya uygulanan basınç, sıvının her noktasına aynen iletilir.\nII. Hidrolik sistemlerde küçük pistona uygulanan kuvvet, büyük pistona aynen iletilir.\nIII. Hidrolik sistemlerde sıvının neredeyse sıkıştırılamaması, basıncın kayıpsız iletilmesini sağlar.\n\n**İfadelerin doğru değerlendirilmesi hangi seçenekte verilmiştir?**",
+q("dy_dizisi","bağlam","zor",
+"Diş hekimi koltuğunun altındaki hidrolik sistemde, pedala bağlı dar piston ile koltuğu taşıyan geniş piston aynı seviyededir. Teknisyen Halil, koltuğun çalışmasını yeni gelen yardımcısına üç ifadeyle anlatıyor. İfadeler doğru (D) ya da yanlış (Y) olarak değerlendirilecektir:\nI. Pedala basılınca iki pistonun altındaki basınç artışları birbirine eşittir.\nII. Dar piston 10 cm itildiğinde koltuk da 10 cm yükselir.\nIII. Daha ağır bir hasta oturduğunda koltuğu yükseltmek için pedala daha büyük kuvvet uygulanmalıdır.\n\n**Halil'in ifadeleri sırasıyla nasıl değerlendirilmelidir?**",
 ["D, Y, D","D, D, D","D, Y, Y","Y, D, D"],
-[None,"II yanlıştır; aynen iletilen kuvvet değil basınçtır, büyük pistonda daha büyük kuvvet oluşur.",
- "III doğrudur; sıvı sıkışmadığı için pistona uygulanan basınç kayıpsız iletilir.",
- "I, Pascal prensibinin kendisidir; doğrudur. II ise yanlıştır."],
-"I, Pascal prensibinin tanımıdır; doğrudur. Hidrolik sistemlerde aynen iletilen basınçtır; büyük pistonun yüzeyi büyük olduğu için orada daha büyük kuvvet oluşur, II yanlıştır. Sıvılar neredeyse sıkıştırılamadığı için pistona uygulanan basınç kayıp olmadan iletilir; III doğrudur. D, D, D seçeneği basınç ile kuvveti karıştıran öğrencinin seçimidir.",None,sira=True,dogru="D, Y, D")
+[None,"II yanlıştır; itilen sıvı geniş pistonun altına yayıldığından koltuk 10 cm'den az yükselir.",
+ "III doğrudur; ağır yük için geniş pistonda daha büyük basınç, pedalda da daha büyük kuvvet gerekir.",
+ "I doğrudur; kapalı kaptaki sıvı, uygulanan basıncı her noktaya aynen iletir. II ise yanlıştır."],
+"Kapalı kaptaki sıvı basıncı her noktaya aynen iletir; basınç artışları eşittir, I doğrudur. Dar pistondan itilen sıvı geniş pistonun altına daha ince bir tabaka hâlinde yayılır; koltuk 10 cm'den az yükselir, II yanlıştır. Yük artınca onu kaldıracak basınç da artar, III doğrudur. D, D, D seçeneğini işaretleyen öğrenci, basınç gibi yolun da aynen iletildiğini sanmıştır.",kurgu="KG2")
+
 # 16
 CIZ["P16"]=agac("Kar ayakkabısı, ağırlığı geniş yüzeye yayarak kara uygulanan basıncı azaltır.",
  "Raptiyenin sivri ucu, panoya değen yüzeyi küçülterek basıncı azaltır.",
@@ -364,15 +365,16 @@ q("dallanmis_agac","görselli","zor",
 "İlk ifade doğrudur; kar ayakkabısı ağırlığı geniş yüzeye yayar ve basıncı azaltır, D okuyla üstteki ifadeye geçilir. Bu ifade yanlıştır: raptiyenin sivri ucu panoya değen yüzeyi küçülttüğü için basıncı azaltmaz, artırır. Y okunu izleyen öğrenci 2. çıkışa ulaşır. 1. çıkışa ulaşan öğrenci, küçük yüzeyin basıncı azalttığını sanmıştır.","P16",sira=True,dogru="2. çıkış")
 # 17
 q("deney_tasarimi","uzun şıklı","zor",
-"Bir öğrenci kulübü, hidrolik kaldıraç modelinde neden hava yerine su kullanılması gerektiğini ziyaretçilere göstermek istiyor. Ellerinde özdeş iki şırınga, şırınga uçlarını kapatan tıpalar ve su var.\n\n**Kulübün yapması gereken en uygun gösteri hangisidir?**",
-["Şırıngalardan birini suyla, diğerini havayla doldurup uçlarını tıpayla kapatmak ve pistonlara aynı kuvvetle bastırarak hangisinin ilerlediğini karşılaştırmak",
- "Şırıngalardan birini suyla, diğerini havayla doldurup uçlarını açık bırakmak ve pistonları itince hangisinden daha çok madde çıktığını karşılaştırmak",
- "İki şırıngayı da suyla doldurup uçlarını kapatmak ve birinin pistonuna daha büyük kuvvetle bastırmak",
- "Şırıngalardan birini suyla, diğerini havayla doldurup uçlarını kapatmak ve birinin pistonuna daha büyük kuvvetle bastırarak karşılaştırmak"],
-[None,"Uçlar açık olursa madde dışarı çıkar; sıkışma değil akış gözlenir ve sıkıştırılabilirlik karşılaştırılamaz.",
- "İki şırıngada da su vardır; hava ile su karşılaştırılamaz.",
- "Kuvvetler farklı olduğu için pistonların farklı ilerlemesi içeriğe mi yoksa kuvvete mi bağlı ayırt edilemez."],
-"Gösterinin amacı havanın sıkıştırılabildiğini, suyun ise neredeyse sıkıştırılamadığını göstermektir. Bunun için içerik dışındaki her şey aynı tutulmalıdır: şırıngalar özdeş, uçları kapalı ve pistonlara uygulanan kuvvet eşit olmalıdır. Hava dolu şırınganın pistonu ilerler, su dolu olanınki ilerlemez. D seçeneği doğru içerikleri kullanır ama kuvveti eşit tutmadığı için sonucu belirsizleştirir.")
+"Teknoloji kulübü, hidrolik kaldıraçta geniş pistonun yüzey alanı büyüdükçe kaldırılabilen yükün nasıl değiştiğini araştıracak. Kulübün elinde genişlikleri farklı şırıngalar, bağlantı hortumları, su ve özdeş kitaplar var. Kitaplar geniş şırınganın pistonuna konacak.\n\n**Kulübün araştırması için en uygun plan hangisidir?**",
+["Dar şırıngayı değiştirmeden sırayla farklı genişlikte şırıngalara bağlayıp dar pistona her seferinde eşit kuvvet uygulamak",
+ "Dar şırıngayı değiştirmeden sırayla farklı genişlikte şırıngalara bağlayıp dar pistona her seferinde daha büyük kuvvet uygulamak",
+ "Geniş şırıngayı değiştirmeden sırayla farklı genişlikte dar şırıngalara bağlayıp dar pistona her seferinde eşit kuvvet uygulamak",
+ "Her denemede hem dar hem geniş şırıngayı değiştirip dar pistona her seferinde eşit kuvvet uygulamak"],
+[None,"Kuvvet de değiştiği için kaldırılan yükteki farkın geniş pistonun yüzeyinden kaynaklandığı söylenemez.",
+ "Geniş pistonun yüzeyi hep aynı kalır; araştırılan değişken değiştirilmemiş olur.",
+ "İki pistonun yüzeyi birlikte değişir; hangi yüzeyin yükü etkilediği ayırt edilemez."],
+"Araştırılan değişken geniş pistonun yüzey alanıdır; denemeler arasında yalnız o değiştirilmelidir. Dar şırınga ve dar pistona uygulanan kuvvet aynı tutulursa sıvıya uygulanan basınç her denemede eşit olur ve kaldırılan kitap sayısındaki fark geniş pistona bağlanabilir. C seçeneği eşit kuvveti korur ama yanlış pistonu değiştirir.",kurgu="KG11")
+
 # 18
 GEM["P18"]=("""One scene in a school laboratory, side view: a 'Pascal sphere' demonstration. A hollow round glass ball is attached to the end of a wide glass cylinder with a piston and handle; the ball has about ten small holes spread evenly all around its surface (top, bottom, sides, front). The apparatus is held horizontally over a large basin. A teacher's hand pushes the piston handle. Thin streams of water spray out from EVERY hole of the ball, all streams equally long and strong, in all directions (up, down, sideways). No text, no numbers.""",[])
 q("deney_yorumlama","görselli","kolay",
@@ -456,15 +458,16 @@ q("surec_siralama","görselli","orta",
 "Önce kriko arabanın altına doğru sürülür (L). Kaldırma ucu arabanın kaldırma noktasına değecek biçimde yerleştirilir (N). Ardından krikonun kolu pompalanarak araba kaldırılır (K); her pompalamada dar pistonun yağa uyguladığı basınç geniş pistona iletilir. Araba yeterince kalkınca tekerlek sökülür (M). M'yi K'den önce koyan sıralama, araba kalkmadan tekerleğin sökülebileceğini varsayar.","P25",sira=True,dogru="L, N, K, M")
 # 26
 q("olumsuz_kok","uzun şıklı","zor",
-"Bir teknoloji dergisi, \"Kapalı kaptaki sıvıya uygulanan basınç her yöne aynen iletilir\" ilkesinin kullanıldığı araçları tanıtan bir köşe hazırlıyor. Editör, örneklerden birinin bu ilkeyle ilgisi olmadığını fark ediyor.\n\n**Aşağıdakilerden hangisi bu ilkenin bir uygulaması <u>değildir</u>?**",
-["Baraj duvarının alt kısmının üst kısmından daha kalın yapılması",
- "Hidrolik fren sistemiyle aracın durdurulması",
- "Berber koltuğunun pedala basılarak yükseltilmesi",
- "Damperli kamyonun kasasının hidrolik silindirle kaldırılması"],
-[None,"Fren pedalına basınca oluşan basınç fren sıvısıyla tekerleklere aynen iletilir; ilkenin uygulamasıdır.",
- "Pedala bağlı dar pistonun yağa uyguladığı basınç geniş pistona iletilir; ilkenin uygulamasıdır.",
- "Damper sisteminde pompanın yağa uyguladığı basınç hidrolik silindire iletilir; ilkenin uygulamasıdır."],
-"Hidrolik fren, berber koltuğu ve damperli kamyon, kapalı bir sistemdeki sıvıya uygulanan basıncın aynen iletilmesiyle (Pascal prensibi) çalışır. Baraj duvarının altta kalın yapılması ise açık bir göldeki suyun basıncının derinlikle artmasının sonucudur; burada dışarıdan uygulanan bir basıncın iletilmesi söz konusu değildir.")
+"Atık kâğıtları balya hâline getiren bir tesiste hidrolik pres kullanılıyor. Dar pistona uygulanan kuvvet, sıvı aracılığıyla geniş pistona iletiliyor ve geniş piston kâğıtları sıkıştırıyor. Mühendis, geniş pistonun kâğıtlara uyguladığı kuvveti artırmak için öneriler topluyor.\n\n**Mühendise gelen önerilerden hangisi bu kuvveti <u>artırmaz</u>?**",
+["Pistonlar arasındaki hortumu daha uzun bir hortumla değiştirmek",
+ "Dar pistonu değiştirmeden geniş pistonu daha geniş bir pistonla değiştirmek",
+ "Geniş pistonu değiştirmeden dar pistonu daha dar bir pistonla değiştirmek",
+ "Pistonları değiştirmeden dar pistona daha büyük kuvvet uygulamak"],
+[None,"Aynı basınç daha geniş bir yüzeye etki edeceği için kâğıtlara uygulanan kuvvet artar.",
+ "Aynı kuvvet daha dar yüzeyde daha büyük basınç oluşturur; bu basınç geniş pistondaki kuvveti artırır.",
+ "Dar pistondaki kuvvet artınca sıvıya uygulanan basınç, dolayısıyla geniş pistondaki kuvvet artar."],
+"Geniş pistonda oluşan kuvveti sıvıya uygulanan basınç ve geniş pistonun yüzeyi belirler. Basınç kapalı sistemde her noktaya aynen iletildiği için hortumun uzunluğu bu kuvveti değiştirmez. Geniş pistonu büyütmek yüzeyi, dar pistonu küçültmek ya da kuvveti artırmak ise sıvıdaki basıncı büyütür. Dar pistonu küçültmenin kuvveti azaltacağını sanan öğrenci C seçeneğine yönelir.",kurgu="KG2")
+
 # 27
 CIZ["P27"]=tabloG(["Akışkan","Sıkıştırılabilirlik","Donma sıcaklığı","Metal parçaları paslandırır mı?"],
  [["Hava","çok","—","hayır"],["Su","çok az","0 °C","evet"],["Hidrolik yağ","çok az","−40 °C","hayır"],["Zeytinyağı","çok az","yaklaşık −5 °C","hayır"]],gen=(5.8,2.3))
@@ -476,13 +479,17 @@ q("karar_tercih","tablolu","orta",
  "Zeytinyağı yaklaşık −5 °C'ta donar; −25 °C'ta sistem çalışmaz."],
 "Hidrolik sistemdeki akışkan basıncı kayıpsız iletebilmek için sıkıştırılamaz olmalı, ortam sıcaklığında donmamalı ve metal parçalara zarar vermemelidir. Çizelgede hava çok sıkıştırılabilir; su ve zeytinyağı −25 °C'tan yüksek sıcaklıklarda donar, su ayrıca paslandırır. Üç koşulu birlikte sağlayan tek akışkan hidrolik yağdır. Zeytinyağı en güçlü çeldiricidir; yalnız donma sütunu gözden kaçırılırsa seçilir.","P27")
 # 28
-q("model_benzetme","bağlam","kolay",
-"Teknoloji tasarım öğretmeni Emre Bey, iki şırıngayı içi suyla dolu bir hortumla birleştirerek bir otomobilin hidrolik fren sistemini modelliyor. Dar şırınganın pistonuna parmağıyla bastırdığında geniş şırınganın pistonu dışarı çıkıp önündeki bir lastik parçaya bastırıyor.\n\n**Bu modelde hortumun içindeki su, gerçek fren sisteminde neyi temsil eder?**",
-["Fren sıvısını","Fren pedalını","Fren balatasını","Tekerleğin diskini"],
-[None,"Fren pedalı modelde dar şırınganın pistonuna bastıran parmağa karşılık gelir.",
- "Geniş pistonun bastırdığı lastik parça, diske bastırılan balatayı temsil eder.",
- "Modeldeki lastik parçanın bastırıldığı yer diske karşılık gelir; hortumdaki su değildir."],
-"Gerçek fren sisteminde pedala basılınca oluşan basınç, borulardaki fren sıvısıyla tekerleklerdeki pistonlara iletilir. Emre Bey'in modelinde basıncı dar şırıngadan geniş şırıngaya ileten, hortumdaki sudur; bu yüzden su fren sıvısını temsil eder. Parmak pedala, geniş pistonun bastırdığı lastik parça ise balataya karşılık gelir.")
+q("model_benzetme","bağlam","orta",
+"Hava yastıklı araçlar, altlarına sürekli hava basan fanlar sayesinde su ve kara üzerinde yüzeye sürtünmeden ilerler. Defne bu aracı modellemek için bir CD'nin deliğine şişirilmiş bir balon yapıştırıyor. Balondan çıkan hava CD'yi masadan biraz kaldırıyor; balon sönünce CD masaya oturup duruyor.\n\n**Defne'nin modelinde balonun sönmesi, gerçek araçtaki hangi duruma karşılık gelir?**",
+["Fanların durup aracın altına hava basılamamasına",
+ "Araçtaki yükün azalıp aracın hafiflemesine",
+ "Aracın altındaki yüzeyin genişlemesine",
+ "Aracın karadan suya geçip ilerlemesine"],
+[None,"Yükün azalması aracı yüzeye oturtmaz; havanın aracı kaldırması kolaylaşır.",
+ "Balon sönerken CD'nin yüzeyi değişmez; modelde genişleyen bir yüzey yoktur.",
+ "CD masada oturup kalmıştır; bu, aracın başka bir yüzeyde ilerlemesini temsil etmez."],
+"Modelde CD'yi masadan kaldıran, balondan CD'nin altına dolan havanın basıncıdır. Balon sönünce hava akışı kesilir, alttaki basınç azalır ve CD masaya oturur. Gerçek araçta bu havayı fanlar sağlar; balonun sönmesi fanların durmasına karşılık gelir. B seçeneği aracın yükselmesini kolaylaştıran bir değişikliktir, oturmasını açıklamaz.",kurgu="KG12")
+
 # 29
 CIZ["P29"]=cizgiG([0,20,40,60],[[50,40,33,28],[50,50,50,50]],["Hava dolu şırınga","Su dolu şırınga"],"Pistona uygulanan kuvvet (N)","Şırıngadaki hacim (mL)",ylim=(0,56),deger=(0,))
 q("deney_yorumlama","grafikli","zor",
@@ -496,7 +503,7 @@ q("deney_yorumlama","grafikli","zor",
  "İki çizgi çok farklıdır: hava sıkışmış, su sıkışmamıştır."],
 "Grafikte kuvvet 0'dan 60 N'a çıkınca hava dolu şırınganın hacmi 50 mL'den 28 mL'ye inmiş, su dolu şırınganınki 50 mL'de kalmıştır. Hava sıkıştırılabilir, su neredeyse sıkıştırılamaz. Hidrolik sistemde akışkan sıkışırsa pistonun hareketinin bir kısmı akışkanı sıkıştırmaya gider ve basınç kayıpsız iletilemez; bu yüzden sıvı kullanılır. C seçeneği suyun çizgisini yanlış okuyan öğrencinin seçimidir.","P29")
 # 30
-CIZ["P30"]=cubukG(["Yeni bilenmiş","1 ay kullanılmış","6 ay kullanılmış"],[8,18,32],"Domatesi kesmek için gereken kuvvet (N)",renk=["#90caf9","#64b5f6","#1e88e5"],ylim=(0,37),xl="Bıçağın durumu")
+CIZ["P30"]=cubukG(["Yeni bilenmiş","1 ay kullanılmış","6 ay kullanılmış"],[8,18,32],"Domatesi kesmek için\ngereken kuvvet (N)",renk=["#90caf9","#64b5f6","#1e88e5"],ylim=(0,37),xl="Bıçağın durumu")
 q("grafik_yorumlama","grafikli","kolay",
 "Bir mutfak gereçleri firması, aynı model bıçağın ağzı köreldikçe aynı büyüklükteki domatesleri kesmek için gereken kuvveti ölçüp grafiğe aktarıyor.\n\n**Grafikteki sonuçların en doğru açıklaması hangisidir?**",
 ["Bıçağın ağzı köreldikçe domatese değen yüzey büyür; aynı basıncı oluşturmak için daha büyük kuvvet gerekir.",
@@ -563,7 +570,7 @@ q("karsilastirma","görselli","zor",
 [None,"Dar pistonlar aynı olsa da geniş pistonlar ve yükler farklıdır; kuvvetler eşit olamaz.",
  "3. düzenekte yük iki katına çıkmış ama geniş piston da iki katına çıkmıştır; gereken kuvvet 1. düzenektekine eşittir.",
  "Sıralama ters kurulmuştur; 2. düzenekte geniş piston büyük, yük küçük olduğu için en küçük kuvvet F₂'dir."],
-"Dar pistonlar özdeştir; gereken kuvvet, geniş pistondaki yükü dengeleyecek basınca bağlıdır. 1. düzenekte 1000 N'luk yük 100 cm²'ye, 2. düzenekte aynı yük 200 cm²'ye dağılır; 2'de basınç yarıya indiği için F₂ < F₁ olur. 3. düzenekte yük de alan da 2. düzeneğin iki katıdır; basınç 1. düzenektekiyle aynıdır, bu yüzden F₃ = F₁ olur. F₃'ü en büyük bulan öğrenci, yalnız yüke bakıp alanın da büyüdüğünü gözden kaçırmıştır.","P36")
+"Dar pistonlar özdeştir; gereken kuvvet, geniş pistondaki yükü dengeleyecek basınca bağlıdır. 1. düzenekte 1000 N'luk yük 100 cm²'ye, 2. düzenekte aynı yük 200 cm²'ye dağılır; 2'de basınç yarıya indiği için F₂ < F₁ olur. 3. düzenekte yük de alan da 1. düzenektekinin iki katıdır; basınç 1. düzenektekiyle aynıdır, bu yüzden F₃ = F₁ olur. F₃'ü en büyük bulan öğrenci, yalnız yüke bakıp alanın da büyüdüğünü gözden kaçırmıştır.","P36")
 # 37
 GEM["P37"]=("""One scene on a garden path, side view: a teenage girl pumps air into the rear tyre of an upside-down bicycle using a standing floor pump. The floor pump is drawn in simple cut-away: inside its tall cylinder the piston is being pushed down by the handle, and the air below the piston is shown squeezed (denser small dots) as it passes through the hose into the tyre. The tyre is drawn in simple cut-away too, showing evenly spread air dots pushing on the whole inner surface of the tyre. No text, no numbers, no arrows with labels.""",[])
 q("gorus_degerlendirme","görselli","kolay",
@@ -605,14 +612,17 @@ q("grafik_yorumlama","grafikli","orta",
  "80 cm, 4 basışa karşılık gelir; grafikte 4 basışta araba yalnızca 2 cm yükselmiştir."],
 "Grafikte araba her iki basışta 1 cm, yani her basışta 0,5 cm yükselmektedir; 4 cm yükselmesi için 8 basış gerekir. Kol her basışta 20 cm yol aldığından toplam yol 8 × 20 = 160 cm olur. Kriko küçük kuvvetle büyük yükü kaldırır ama bunun karşılığında kol, arabanın yükseldiği yoldan çok daha uzun bir yol alır. 80 cm cevabı, 4 cm yükseklik için 4 basış yeteceğini sanan öğrencinin seçimidir.","P39")
 # 40
-CIZ["P40"]=kartlar([("1","Hava yastığı"),("2","Bisiklet pompası"),("3","Elektrikli süpürge"),("4","Hidrolik kriko")],sutun=4,n=13,renk=("#e8eaf6","#3949ab"))
-q("olumsuz_kok","görselli","kolay",
-"Okul fuarındaki \"Gazların basınç özellikleri\" standında dört araç sergilenecek. Stant görevlisi Eylül, araçların adlarını kartlara yazıyor ama araçlardan birinin bu standa uygun olmadığını fark ediyor.\n\n**Kartlardaki araçlardan hangisi gazların basınç özelliklerinden yararlanılarak çalışan bir araç <u>değildir</u>?**",
-["4","1","2","3"],
-[None,"Hava yastığı, içine hızla dolan gazın basıncıyla şişer ve çarpmanın etkisini azaltır.",
- "Bisiklet pompası havayı sıkıştırarak lastiğe iter; gazların sıkıştırılabilmesinden yararlanır.",
- "Elektrikli süpürge içindeki hava basıncını düşürür; tozları dışarıdaki hava iter."],
-"Hava yastığı, bisiklet pompası ve elektrikli süpürge, gazların basınç uygulaması ve sıkıştırılabilmesi gibi özelliklerinden yararlanır. Hidrolik kriko ise kapalı bir kaptaki yağa uygulanan basıncın iletilmesiyle, yani sıvıların basınç özelliğinden yararlanarak çalışır; bu yüzden gazlarla ilgili standa uygun değildir.","P40")
+q("olumsuz_kok","bağlam","kolay",
+"Kumsalda ilerlerken tekerlekleri kuma gömülen bir arazi aracının sürücüsü, yolcularla birlikte çözüm arıyor. Amaçları, aracın kuma uyguladığı basıncı azaltıp yeniden yola çıkmaktır.\n\n**Yolcuların önerilerinden hangisi bu amaca <u>uygun değildir</u>?**",
+["Bagajdaki eşyaları aracın tavanına taşımak",
+ "Lastiklerin havasını bir miktar indirmek",
+ "Tekerleklerin altına geniş tahtalar koymak",
+ "Araçtaki yolcuları ve eşyaları indirmek"],
+[None,"Havası azalan lastik yassılaşır ve kuma daha geniş bir yüzeyle değer; basınç azalır.",
+ "Tahtalar ağırlığı daha geniş yüzeye dağıtır; kuma uygulanan basınç azalır.",
+ "Ağırlık azalırken tekerleklerin kuma değen yüzeyi yaklaşık aynı kalır; basınç azalır."],
+"Aracın kuma uyguladığı basınç, toplam ağırlığa ve kuma değen yüzeye bağlıdır. Eşyaların bagajdan tavana taşınması ne aracın toplam ağırlığını ne de kuma değen yüzeyi değiştirir; bu yüzden işe yaramaz. Lastik havasını indirmek ve tahta koymak yüzeyi büyütür, yükü indirmek ağırlığı azaltır; üçü de basıncı küçültür.",kurgu="KG8")
+
 # 41
 CIZ["P41"]=kartlar([("K","Şoför düğmeye basınca tüpteki sıkışmış hava kapının pistonuna gönderilir."),("L","Motorun çalıştırdığı kompresör dışarıdaki havayı sıkıştırır."),
  ("M","Pistona iletilen hava basıncı pistonu iter ve kapı açılır."),("N","Sıkıştırılmış hava, otobüsün altındaki hava tüpünde depolanır.")],n=30,renk=("#e0f2f1","#00796b"))
@@ -738,9 +748,9 @@ o("deney_yorumlama","orta",
 "Bir fizik laboratuvarında su dolu, kapalı bir kabın farklı derinliklerine dört basınç göstergesi takılıyor. Kabın üstündeki pistona bastırmadan önce ve sabit bir kuvvetle bastırırken göstergelerdeki değerler okunup grafiğe aktarılıyor.",
 [("Pistona bastırmadan önce göstergelerin farklı değerler göstermesinin nedenini yazınız.","Göstergeler farklı derinliklerdedir; derinlik arttıkça suyun kendi ağırlığından doğan basınç artar. Bu yüzden en derindeki 4. gösterge en büyük değeri gösterir.",2,
   "Farkı derinliğe bağlayıp hangi göstergenin en büyük değeri gösterdiğini belirtmeyen cevap 1 puan."),
- ("Grafiğe göre pistona bastırınca her göstergedeki basınç ne kadar artmıştır? Bu sonuç hangi prensibi destekler?","Her göstergede artış 30 kPa'dır (ör. 1. göstergede 2'den 32'ye). Pistona uygulanan basınç kapalı kaptaki sıvının her noktasına aynen iletilmiştir; bu sonuç Pascal prensibini destekler.",3,
+ ("Pistona bastırınca göstergelerdeki basınç artışlarını bulunuz ve bu sonucu bir prensiple açıklayınız.","Her göstergede artış 30 kPa'dır (ör. 1. göstergede 2'den 32'ye). Pistona uygulanan basınç kapalı kaptaki sıvının her noktasına aynen iletilmiştir; bu sonuç Pascal prensibini destekler.",3,
   "Artışları doğru okuyup eşit olduğunu belirten 2 puan; ayrıca Pascal prensibini (basıncın aynen iletilmesi) adlandıran ya da açıklayan 1 puan alır. Yalnız \"basınçlar arttı\" diyen cevap 1 puan."),
- ("Kap aynı yüksekliğe kadar sudan daha az yoğun olan zeytinyağıyla doldurulup pistona aynı kuvvetle bastırılsaydı bastırmadan önceki değerler ve bastırınca oluşan artışlar nasıl değişirdi? Gerekçesiyle yazınız.","Bastırmadan önceki değerler küçülürdü; çünkü zeytinyağının yoğunluğu sudan küçüktür ve aynı derinlikte daha küçük basınç oluşturur. Pistona aynı kuvvetle bastırıldığı için artışlar yine her göstergede eşit, yaklaşık 30 kPa olurdu.",2,
+ ("Kap aynı yüksekliğe kadar sudan daha az yoğun olan zeytinyağıyla doldurulup pistona aynı kuvvetle bastırılsaydı bastırmadan önceki değerler ve bastırınca oluşan artışlar nasıl değişirdi, gerekçesiyle yazınız.","Bastırmadan önceki değerler küçülürdü; çünkü zeytinyağının yoğunluğu sudan küçüktür ve aynı derinlikte daha küçük basınç oluşturur. Pistona aynı kuvvetle bastırıldığı için artışlar yine her göstergede eşit, yaklaşık 30 kPa olurdu.",2,
   "İki değişimden yalnız birini gerekçesiyle doğru yazan cevap 1 puan.")],"P52")
 # O3
 GEM["P53"]=("""A dump truck at a construction site, side view, simple textbook style. The truck bed is tilted up about 40 degrees and gravel is sliding out of the back. Under the front of the raised bed, a long telescopic hydraulic cylinder (shiny silver piston rod inside a darker cylinder) pushes the bed up. A small cut-away window on the truck chassis shows a small pump connected by a thin hose to the bottom of the big cylinder, with yellow oil inside the hose and the cylinder. A worker in a helmet stands at a safe distance. No text, no numbers, no logos.""",[])
@@ -756,7 +766,7 @@ o("neden_sonuc","orta",
 CIZ["P54"]=cubukG(["Spor\nayakkabı","Kışlık\nbot","Kar\nayakkabısı","Kayak"],[18,15,4,2],"Kardaki batma derinliği (cm)",renk="#5c9bd5",ylim=(0,21),xl="Kullanılan araç",gen=(5.2,3))
 o("karsilastirma","kolay",
 "Dağ rehberi Onur, aynı sırt çantasını taşıyarak yumuşak karda dört farklı araçla yürüyor ve her seferinde karda ne kadar battığını ölçüyor. Sonuçlar grafikte verilmiştir.",
-[("Grafiğe göre Onur hangi araçla en az, hangisiyle en çok batmıştır?","En az kayakla (2 cm), en çok spor ayakkabıyla (18 cm) batmıştır.",2,
+[("Onur'un en az ve en çok battığı araçları grafikteki değerleriyle yazınız.","En az kayakla (2 cm), en çok spor ayakkabıyla (18 cm) batmıştır.",2,
   "İkisinden yalnız birini doğru yazan cevap 1 puan."),
  ("Onur'un ağırlığı hep aynı kaldığı hâlde batma derinliklerinin farklı olmasının nedenini açıklayınız.","Araçların kara değen yüzeyleri farklıdır. Aynı ağırlık daha büyük bir yüzeye dağıldığında kara uygulanan basınç azalır ve kişi daha az batar; kayağın yüzeyi en büyük, spor ayakkabının yüzeyi en küçüktür.",3,
   "Batmayı yüzeyle ilişkilendiren 1 puan; basıncın yüzey büyüdükçe azaldığını açıklayan 1 puan; araçları yüzeylerine göre doğru karşılaştıran 1 puan alır."),
@@ -783,7 +793,7 @@ o("deney_tasarimi","zor",
   "Bağımsız ve bağımlı değişkenin her biri 1 puan; en az iki sabit değişkeni yazan 1 puan alır."),
  ("Deneyin adımlarını yazınız.","1) Hamuru eşit kalınlıkta düz bir tabaka hâline getirmek. 2) Torbaya aynı miktarda kum koymak. 3) Torbayı sırayla farklı genişlikteki askılarla hamurun üzerine asılı biçimde bırakmak ve eşit süre beklemek. 4) Her izin derinliğini cetvelle ölçüp tabloya yazmak.",3,
   "Ağırlığın aynı tutulduğunu ve derinliğin ölçüleceğini belirten, ancak adımları eksik olan cevap 2 puan; yalnız \"askıları hamura koyarım\" diyen cevap 1 puan."),
- ("Hipotez doğruysa hangi sonuç elde edilir? Bu sonucu çanta üreticilerine öneri olarak nasıl kullanırsınız?","Askı genişledikçe hamurdaki izin derinliği azalır. Ağır yük taşınacak çantalarda geniş, dolgulu askılar kullanılmasını öneririm; ağırlık daha büyük yüzeye dağılır ve omza uygulanan basınç azalır.",2,
+ ("Hipotez doğruysa beklenen sonucu yazınız ve bu sonuca dayanarak çanta üreticilerine bir öneride bulununuz.","Askı genişledikçe hamurdaki izin derinliği azalır. Ağır yük taşınacak çantalarda geniş, dolgulu askılar kullanılmasını öneririm; ağırlık daha büyük yüzeye dağılır ve omza uygulanan basınç azalır.",2,
   "Sonucu doğru yazıp öneriyi basınçla gerekçelendirmeyen cevap 1 puan.")])
 # O7
 GEM["P56"]=("""Four square panels in a 2x2 grid, realistic nature illustration, each panel with one animal. Panel 1: a camel walking on soft desert sand, close view of its very wide, flat, padded feet barely sinking into the sand. Panel 2: an eagle gripping a branch with very sharp, pointed, curved talons. Panel 3: a mosquito on human skin, close-up showing its very thin needle-like mouthpart piercing the skin. Panel 4: a polar bear walking on snow, close view of its very large wide paws spreading on the snow surface. No text, no numbers, no labels.""",["1","2","3","4"])
@@ -801,20 +811,21 @@ o("neden_sonuc","zor",
 "Fen kulübünde Sinan, ağzına kadar su dolu bir bardağı kartonla kapatıp ters çeviriyor. Daha sonra aynı deneyi tabanı delinmiş bir bardakla tekrarlıyor. Gözlemleri çizimde verilmiştir.",
 [("2. resimde kartonun düşmemesini ve suyun dökülmemesini açıklayınız.","Bardağın içinde hava yoktur; kartona aşağıdan, dışarıdaki açık hava basıncı etki eder. Açık hava basıncının kartonu yukarı doğru itmesi, suyun kartonu aşağı itmesinden büyük olduğu için karton düşmez ve su dökülmez.",3,
   "Kartonu tutanın açık hava basıncı olduğunu yazan 2 puan; açık hava basıncının her yönden, bu durumda aşağıdan yukarıya da etki ettiğini belirten 1 puan daha alır. \"Su kartona yapışır\" diyen cevap 0 puan."),
- ("3. resimde bardağın tabanındaki delik neden suyun dökülmesine yol açmıştır?","Delikten bardağa hava girer; suyun üstüne de açık hava basıncı etki etmeye başlar. Karton üstten ve alttan aynı hava basıncıyla itilir; suyun ağırlığı kartonu aşağı iter ve su dökülür.",2,
+ ("3. resimde bardağın tabanındaki deliğin suyun dökülmesine nasıl yol açtığını açıklayınız.","Delikten bardağa hava girer; suyun üstüne de açık hava basıncı etki etmeye başlar. Karton üstten ve alttan aynı hava basıncıyla itilir; suyun ağırlığı kartonu aşağı iter ve su dökülür.",2,
   "Deliğin hava girmesine yol açtığını yazıp suyun üstüne de basınç etki ettiğini açıklamayan cevap 1 puan."),
  ("Günlük yaşamdan, bu deneydekiyle aynı açıklamaya dayanan iki örnek yazınız.","Örnekler: pipetle içecek içmek, vantuzun cama yapışması, enjektöre ilaç çekmek, damlalıkla su almak.",2,
   "Her doğru örnek 1 puan; sıvı basıncı ya da Pascal prensibiyle açıklanan örnekler (ör. kriko) puan almaz.")],"P57")
 # O9
-CIZ["P58"]=siringalar([dict(et="1",icerik="su",x0=.15,ok=True,alt="su"),dict(et="2",icerik="hava",x0=.15,ok=True,alt="hava")],gen=(5.4,2.4))
+GEM["P70"]=("""Two panels side by side, same scale, straight side view of a rescue training ground. A heavy grey concrete slab lies on the ground with one flat, square black rubber lifting bag placed under it, connected by a thin hose to a small yellow compressed-air cylinder standing at the side. Panel 1: the bag is completely flat, the slab rests level on the ground. Panel 2: the same bag is inflated thick like a pillow and the slab is raised clearly above the ground on top of the bag. The slab, bag footprint, hose and cylinder are identical in both panels. No people, no arrows, no pressure gauge, no text, no numbers, no letters.""",["1","2"])
 o("varsayim","orta",
-"Derya, uçları kapatılmış iki özdeş şırıngadan birini suyla, diğerini havayla dolduruyor. Pistonlarına aynı büyüklükte kuvvet uygulayacağını söylüyor.",
-[("Derya pistonlara bastırdığında hangi şırınganın pistonu daha çok içeri girer? Nedeniyle yazınız.","2. şırınganın (hava dolu) pistonu daha çok içeri girer. Gazların tanecikleri arasında boşluk çoktur ve gazlar sıkıştırılabilir; su ise neredeyse sıkıştırılamaz.",2,
-  "Doğru şırıngayı seçip sıkıştırılabilirlikle gerekçelendirmeyen cevap 1 puan."),
- ("Otomobilin fren sisteminde borulara yanlışlıkla hava kaçsaydı fren pedalına basıldığında ne olurdu? Bu deneyle ilişkilendirerek açıklayınız.","Pedal boşa çökerdi, fren geç ve zayıf tutardı. Pedalın uyguladığı basıncın bir bölümü, deneydeki hava dolu şırıngada olduğu gibi havayı sıkıştırmaya harcanır ve tekerleklerdeki pistonlara tam iletilmez.",3,
-  "Frenin zayıflayacağını yazan 1 puan; havanın sıkışmasını gerekçe gösteren 1 puan; deneydeki 2. şırıngayla ilişki kuran 1 puan alır."),
- ("Gazların sıkıştırılabilmesinin işe yaradığı bir teknoloji örneği yazınız ve nasıl yararlanıldığını açıklayınız.","Örnek: Dalgıç tüpü; çok miktarda hava sıkıştırılarak küçük bir tüpe doldurulur. Ya da otobüs kapıları, hava yastığı, bisiklet pompası, havalı fren.",2,
-  "Örneği yazıp sıkıştırılabilirlikle ilişkisini açıklamayan cevap 1 puan.")],"P58")
+"Kurtarma ekibi, beton blok altında kalan eşyaları çıkarmak için tatbikat yapıyor. Ekip, bloğun altına yerleştirdiği kauçuk yastığın vanasını açıp yastığa tüpteki sıkıştırılmış havayı dolduruyor.",
+[("Beton bloğun konumunda oluşan değişimi yastıktaki havanın basıncıyla açıklayınız.","Blok yerden yükselmiştir. Tüpten gelen hava yastığın içindeki basıncı artırır; bu basınç yastığın yüzeyi boyunca bloğa yukarı doğru büyük bir kuvvet uygular ve bloğu kaldırır.",2,
+  "Bloğun yükseldiğini yazıp bunu havanın basıncıyla ilişkilendirmeyen cevap 1 puan."),
+ ("Ekip, havanın basıncı aynı kalmak üzere bloğa değen yüzeyi iki kat büyük bir yastık kullansaydı, bloğa uygulanan kuvvetin nasıl değişeceğini gerekçesiyle yazınız.","Kuvvet artar, iki katına çıkar; aynı basınç iki kat büyük bir yüzeye etki eder. Bu yüzden geniş yastıkla daha ağır bloklar kaldırılabilir.",3,
+  "Kuvvetin arttığını yazan 1 puan, basıncın aynı kaldığını yazan 1 puan, artışı yüzeyin büyümesine bağlayan 1 puan alır."),
+ ("Küçük bir tüpte yastığı şişirecek kadar çok hava taşınabilmesini gazların bir özelliğiyle açıklayınız.","Gazlar sıkıştırılabilir; taneciklerinin arasındaki boşluk çok olduğundan çok miktarda hava küçük bir tüpe sığdırılabilir. Vana açılınca hava genişleyerek yastığı doldurur.",2,
+  "\"Hava sıkıştırılmıştır\" deyip bunu tanecikler arasındaki boşlukla ilişkilendirmeyen cevap 1 puan.")],"P70")
+
 # O10
 GEM["P59"]=("""A large tracked excavator working on a muddy construction site, side view, clear textbook style. The excavator stands on two very wide crawler tracks. Its long arm is raised; on the arm, three shiny hydraulic cylinders (silver piston rods sliding out of darker cylinders) are clearly visible, connected by black hoses to the body. At the end of the arm, a digging bucket with a row of sharp pointed steel teeth is biting into hard, compacted soil. No people, no text, no numbers, no logos.""",[])
 o("neden_sonuc","zor",
@@ -844,7 +855,7 @@ o("karsilastirma","kolay",
 # O12
 o("model_benzetme","zor",
 "Fen öğretmeni Umut Bey, Pascal prensibini şöyle bir benzetmeyle anlatıyor: \"Sıkış tıkış dolu bir koridorda en arkadaki kişi öne doğru iterse itme, en öndeki kişiye kadar iletilir. Kapalı kaptaki sıvıya uygulanan basınç da böyle iletilir.\"",
-[("Benzetmede kişiler ve en arkadaki kişinin itmesi, kapalı kaptaki sıvı modelinde neye karşılık gelir?","Kişiler sıvının taneciklerine, en arkadaki kişinin itmesi pistona uygulanan kuvvete (sıvıya uygulanan basınca) karşılık gelir.",2,
+[("Benzetmede kişiler ve en arkadaki kişinin itmesinin kapalı kaptaki sıvıda nelere karşılık geldiğini yazınız.","Kişiler sıvının taneciklerine, en arkadaki kişinin itmesi pistona uygulanan kuvvete (sıvıya uygulanan basınca) karşılık gelir.",2,
   "İki eşleştirmeden yalnız birini doğru yapan cevap 1 puan."),
  ("Bu benzetmenin Pascal prensibini açıklamakta yetersiz kaldığı iki noktayı yazınız.","1) Koridordaki itme yalnızca ileri doğru iletilir; sıvıda basınç her yöne iletilir. 2) İnsanlar arasında boşluk olduğu ve insanlar sıkışabildiği için itme öne doğru zayıflar; sıvıda basınç her noktaya aynen (azalmadan) iletilir.",3,
   "Her doğru yetersizlik 1,5 puan; yetersizliği yazıp sıvıdaki doğru durumu belirtmeyen cevap yetersizlik başına 0,5 puandır."),
@@ -854,9 +865,9 @@ o("model_benzetme","zor",
 CIZ["P61"]=cizgiG([0,20,40,60,80,100],[[0,1,2,3,4,5],[0,2,4,6,8,10]],["A krikosu","B krikosu"],"Dar pistonun toplam itilme yolu (cm)","Geniş pistonun yükselmesi (cm)",ylim=(0,11),gen=(5.4,3.1))
 o("grafik_yorumlama","zor",
 "Yasemin, oto yedek parça dükkânında satılan A ve B hidrolik krikolarını karşılaştırıyor. İki krikonun dar pistonları özdeştir. Dar pistonun toplam itilme yolu ile geniş pistonun yükselmesi arasındaki ilişki grafikte verilmiştir.",
-[("Dar piston toplam 60 cm itildiğinde A ve B krikolarının geniş pistonları kaçar cm yükselir?","A krikosunda 3 cm, B krikosunda 6 cm yükselir.",2,
+[("Dar piston toplam 60 cm itildiğinde A ve B krikolarının geniş pistonlarının yükselme miktarlarını yazınız.","A krikosunda 3 cm, B krikosunda 6 cm yükselir.",2,
   "İki değerden yalnız birini doğru okuyan cevap 1 puan."),
- ("Aynı otomobili kaldırmak için hangi krikonun dar pistonuna daha küçük kuvvet uygulamak gerekir? Grafikteki bilgiye dayanarak açıklayınız.","A krikosu. A'da dar pistondan itilen sıvı geniş pistonu daha az yükseltmektedir; yani aynı miktar sıvı daha geniş bir yüzeye yayılmaktadır. Dar pistonlar özdeş olduğu için aynı basınç A'nın daha geniş pistonunda daha büyük kuvvet oluşturur; aynı yükü kaldırmak için A'da daha küçük kuvvet yeterlidir.",3,
+ ("Aynı otomobili kaldırırken dar pistonuna daha küçük kuvvet uygulanan krikoyu bulunuz ve seçiminizi grafikteki bilgiyle açıklayınız.","A krikosu. A'da dar pistondan itilen sıvı geniş pistonu daha az yükseltmektedir; yani aynı miktar sıvı daha geniş bir yüzeye yayılmaktadır. Dar pistonlar özdeş olduğu için aynı basınç A'nın daha geniş pistonunda daha büyük kuvvet oluşturur; aynı yükü kaldırmak için A'da daha küçük kuvvet yeterlidir.",3,
   "A'yı seçen 1 puan; A'nın geniş pistonunun daha büyük olduğunu grafikten çıkaran 1 puan; geniş pistonda aynı basıncın daha büyük kuvvet oluşturduğunu açıklayan 1 puan alır."),
  ("Yasemin, A krikosuyla otomobili 12 cm yükseltmek istiyor. Dar piston her basışta 20 cm itiliyorsa kaç kez basması gerekir? İşlemini gösteriniz.","A'da dar piston 20 cm itilince geniş piston 1 cm yükselir. 12 cm için 12 × 20 = 240 cm itme gerekir; 240 ÷ 20 = 12 kez basmalıdır.",2,
   "Toplam itme yolunu (240 cm) doğru bulup basma sayısını bulamayan cevap 1 puan.")],"P61")

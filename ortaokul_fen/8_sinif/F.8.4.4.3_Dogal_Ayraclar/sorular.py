@@ -253,7 +253,7 @@ q("deney_yorumlama","görselli","kolay",
 [None,"Limon suyu ve sirkede lahana suyu pembe-kırmızı olmuştur; bu renk asidik ortamı gösterir.",
  "Şekerli suda renk mor kalmıştır; mor, nötr ortamın rengidir.",
  "Limon suyu pembe-kırmızı, karbonatlı su yeşildir; iki sıvı farklı gruptadır."],
-"Kırmızı lahana suyu asidik ortamda pembe-kırmızı, nötr ortamda mor, bazik ortamda yeşil renk alır. Tüplerde yeşile dönen sıvılar sabunlu su ve karbonatlı sudur; bunlar baziktir. Şekerli sudaki mor renk, lahana suyunun kendi rengidir ve nötr ortamı gösterir; mor rengi bazik sanan öğrenci üçüncü seçeneğe yönelir.","P01")
+"Kırmızı lahana suyu asidik ortamda pembe-kırmızı, nötr ortamda mor, bazik ortamda yeşil renk alır. Tüplerde yeşile dönen sıvılar sabunlu su ve karbonatlı sudur; bunlar baziktir. Şekerli sudaki mor renk, lahana suyunun kendi rengidir ve nötr ortamı gösterir; mor rengi bazik sanan öğrenci C seçeneğine yönelir.","P01")
 # 2
 GEM["P02"]=("""Four panels in a row, left to right, showing the steps of preparing red cabbage indicator in a home kitchen, hands only (no faces). Panel 1: a hand chopping a purple-red cabbage into small pieces on a wooden cutting board with a knife. Panel 2: the chopped purple cabbage pieces in a small steel pot of water on a stove, the water starting to turn deep purple, gentle steam. Panel 3: the purple liquid being poured from the pot through a kitchen strainer into a glass jug; the cabbage pieces stay in the strainer. Panel 4: the clear deep-purple liquid in a closed glass bottle standing on a shelf inside an open refrigerator. Panels equal size. No text, no numbers, no arrows.""",["1","2","3","4"])
 q("surec_siralama","görselli","kolay",
@@ -262,16 +262,16 @@ q("surec_siralama","görselli","kolay",
 [None,"Renkli maddenin suya geçmesi 2. adımda, kaynatma sırasında gerçekleşir.",
  "Ayracın bozulmasını geciktirmek 4. adımın, yani buzdolabında saklamanın amacıdır.",
  "Lahananın küçük parçalara ayrılması 1. adımda, doğrama sırasında yapılır."],
-"Posterde 1. adımda lahana doğranır, 2. adımda suda kaynatılarak renkli maddesi suya geçirilir, 3. adımda sıvı süzgeçten geçirilir, 4. adımda şişede buzdolabına konur. Süzgeçten geçirme, ayraç olarak kullanılacak mor sıvıyı lahana parçalarından ayırır. İkinci seçenek kaynatma adımının amacını verir; adımları karıştıran öğrenci bu çeldiriciye yönelir.","P02")
+"Posterde 1. adımda lahana doğranır, 2. adımda suda kaynatılarak renkli maddesi suya geçirilir, 3. adımda sıvı süzgeçten geçirilir, 4. adımda şişede buzdolabına konur. Süzgeçten geçirme, ayraç olarak kullanılacak mor sıvıyı lahana parçalarından ayırır. B seçeneği kaynatma adımının amacını verir; adımları karıştıran öğrenci bu çeldiriciye yönelir.","P02")
 # 3
-CIZ["P03"]=renk_tablo(["Ayraç","Asidik ortam","Nötr ortam","Bazik ortam"],[["Kırmızı lahana suyu","renk:pembe-kırmızı","renk:mor","renk:yeşil"],["Zerdeçallı kâğıt","renk:sarı","renk:sarı","renk:kırmızı-kahve"],["Mavi turnusol","renk:kırmızı","renk:mavi","renk:mavi"]],ilk_gen=2.4,gen_h=1.55,fs=8.5)
+CIZ["P03"]=renk_tablo(["Ayraç","Asidik ortam","Nötr ortam","Bazik ortam"],[["Kırmızı lahana suyu","renk:pembe-kırmızı","renk:mor","renk:yeşil"],["Zerdeçallı kâğıt","renk:sarı","renk:sarı","renk:kırmızı-kahve"],["Mavi turnusol","renk:kırmızı","renk:mavi","renk:mavi"],["Kırmızı turnusol","renk:kırmızı","renk:kırmızı","renk:mavi"]],ilk_gen=2.4,gen_h=1.55,fs=8.5)
 q("karsilastirma","tablolu","orta",
-"Bir fen öğretmeni, üç ayracın farklı ortamlarda aldığı renkleri tabloda veriyor ve öğrencilerden ayraçları karşılaştırmalarını istiyor.\n\n**Tablodaki bilgilere göre bir sıvının asidik, nötr ya da bazik olduğunu tek başına belirleyebilen ayraç hangisidir?**",
-["Kırmızı lahana suyu","Zerdeçallı kâğıt","Mavi turnusol","Hiçbiri"],
+"Bir fen öğretmeni, dört ayracın farklı ortamlarda aldığı renkleri tabloda veriyor ve öğrencilerden ayraçları karşılaştırmalarını istiyor.\n\n**Tablodaki bilgilere göre bir sıvının asidik, nötr ya da bazik olduğunu tek başına belirleyebilen ayraç hangisidir?**",
+["Kırmızı lahana suyu","Zerdeçallı kâğıt","Mavi turnusol","Kırmızı turnusol"],
 [None,"Zerdeçallı kâğıt asidik ve nötr ortamda aynı renkte (sarı) kalır; bu ikisini ayıramaz.",
  "Mavi turnusol nötr ve bazik ortamda aynı renkte (mavi) kalır; bu ikisini ayıramaz.",
- "Lahana suyu üç ortamda üç farklı renk aldığı için tek başına yeterlidir."],
-"Bir ayracın üç ortamı ayırt edebilmesi için her ortamda farklı renk alması gerekir. Tabloda yalnız kırmızı lahana suyu asidik ortamda pembe-kırmızı, nötr ortamda mor, bazik ortamda yeşil olur. Zerdeçallı kâğıt asidik ile nötrü, mavi turnusol nötr ile baziği ayıramaz; bu iki ayraç ancak birlikte kullanılırsa üç ortamı ayırt edebilir.","P03")
+ "Kırmızı turnusol asidik ve nötr ortamda aynı renkte (kırmızı) kalır; bu ikisini ayıramaz."],
+"Bir ayracın üç ortamı ayırt edebilmesi için her ortamda farklı renk alması gerekir. Tabloda yalnız kırmızı lahana suyu asidik ortamda pembe-kırmızı, nötr ortamda mor, bazik ortamda yeşil olur. Zerdeçallı kâğıt ile kırmızı turnusol asidik ve nötr ortamı, mavi turnusol ise nötr ve bazik ortamı birbirinden ayıramaz.","P03")
 # 4
 GEM["P04"]=("""Two panels side by side. Panel 1 (left): a white cotton T-shirt lying flat with a bright yellow curry/turmeric sauce stain on its front, a plate of yellow turmeric rice next to it. Panel 2 (right): the same T-shirt being scrubbed with a bar of soap over a sink; where the soap foam touches the stain, the stain has turned clearly red-brown, while the rest of the stain still looks yellow. No text, no numbers, no arrows.""",["1","2"])
 q("neden_sonuc","görselli","orta",
@@ -280,7 +280,7 @@ q("neden_sonuc","görselli","orta",
 [None,"Zerdeçal ayraç görevi yapar; renk değişimi nötrleşmeden değil, ayracın bazik ortamdaki renginden kaynaklanır.",
  "Kumaş beyazdır; ortaya çıkan kırmızı-kahverengi kumaşın rengi olamaz.",
  "Zerdeçalın renk değiştirdiği doğrudur, ama sabun asidik değil baziktir."],
-"İlk çizimde leke sarı, ikinci çizimde sabun köpüğünün değdiği yerde kırmızı-kahverengidir. Zerdeçal doğal bir ayraçtır; asidik ve nötr ortamda sarı kalır, bazik ortamda kırmızı-kahverengiye döner. Sabun bazik olduğu için lekenin rengi değişmiştir; dördüncü seçenek ayracı doğru bilir ama sabunun asit-baz grubunu karıştırır.","P04")
+"İlk çizimde leke sarı, ikinci çizimde sabun köpüğünün değdiği yerde kırmızı-kahverengidir. Zerdeçal doğal bir ayraçtır; asidik ve nötr ortamda sarı kalır, bazik ortamda kırmızı-kahverengiye döner. Sabun bazik olduğu için lekenin rengi değişmiştir; D seçeneği ayracı doğru bilir ama sabunun asit-baz grubunu karıştırır.","P04")
 # 5
 q("deney_tasarimi","uzun şıklı","orta",
 "Burak, \"Kırmızı lahana suyu bazik sıvılarda yeşil renk alır.\" hipotezini sınamak istiyor. Elinde lahana suyu, damlalık, özdeş bardaklar ve çeşitli sıvılar var.\n\n**Burak'ın hipotezini sınamak için yapacağı en uygun deney hangisidir?**",
@@ -291,7 +291,7 @@ q("deney_tasarimi","uzun şıklı","orta",
 [None,"Bu sıvıların hepsi asidiktir; hipotez bazik sıvılar hakkında olduğu için onu sınamaz.",
  "Tek bir bazik sıvı ve değişen ayraç miktarı, \"bazik sıvılarda yeşil\" genellemesini sınamaz.",
  "Bu deney ayracın hazırlanışını inceler; bazik sıvılardaki rengi sınamaz."],
-"Hipotez bazik sıvılarda oluşan rengi konu aldığı için birkaç farklı bazik sıvı denenmeli ve ayraç miktarı her bardakta eşit tutulmalıdır. Saf su bardağı nötr ortamdaki rengi (mor) göstererek karşılaştırma imkânı verir. Yalnız asidik sıvıları deneyen ikinci seçenek ayraç kullanımını doğru yapar ama hipotezle ilgisiz bir grubu inceler.")
+"Hipotez bazik sıvılarda oluşan rengi konu aldığı için birkaç farklı bazik sıvı denenmeli ve ayraç miktarı her bardakta eşit tutulmalıdır. Saf su bardağı nötr ortamdaki rengi (mor) göstererek karşılaştırma imkânı verir. Yalnız asidik sıvıları deneyen B seçeneği ayraç kullanımını doğru yapar ama hipotezle ilgisiz bir grubu inceler.")
 # 6
 CIZ["P06"]=kagitlar([dict(once="sarı",sonra="sarı",et="K"),dict(once="sarı",sonra="kırmızı-kahve",et="L"),dict(once="sarı",sonra="sarı",et="M"),dict(once="sarı",sonra="kırmızı-kahve",et="N")],gen=(5,2.9))
 q("deney_yorumlama","görselli","kolay",
@@ -300,7 +300,7 @@ q("deney_yorumlama","görselli","kolay",
 [None,"Zerdeçal asidik ortamda da nötr ortamda da sarı kalır; K ve M'nin asidik olduğu kesin değildir.",
  "Sarı kalan şerit, sıvının nötr olduğunu kesin göstermez; sıvı asidik de olabilir.",
  "Zerdeçal asidik ortamda kırmızılaşmaz, sarı kalır; kırmızı-kahverengi bazik ortamı gösterir."],
-"Şeritlerde L ve N'nin batırılan kısmı kırmızı-kahverengiye dönmüş, K ve M sarı kalmıştır. Zerdeçal yalnız bazik ortamda kırmızı-kahverengi olur; bu nedenle L ve N'nin bazik olduğu kesindir. K ve M ise asidik ya da nötr olabilir; zerdeçal bu iki ortamı ayırt edemediği için ikinci ve üçüncü seçeneklerdeki yargılar kesin değildir.","P06")
+"Şeritlerde L ve N'nin batırılan kısmı kırmızı-kahverengiye dönmüş, K ve M sarı kalmıştır. Zerdeçal yalnız bazik ortamda kırmızı-kahverengi olur; bu nedenle L ve N'nin bazik olduğu kesindir. K ve M ise asidik ya da nötr olabilir; zerdeçal bu iki ortamı ayırt edemediği için B ve C seçeneklerindeki yargılar kesin değildir.","P06")
 # 7
 q("gorus_degerlendirme","bağlam","orta",
 "Ayraçlarla ilgili bir sınıf tartışmasında üç öğrenci şunları söylüyor:\nDeniz: \"Ayraçlar, ortamın asidik ya da bazik olduğunu renk değiştirerek gösteren maddelerdir.\"\nEgemen: \"Ayraçlar yalnızca laboratuvarda üretilebilir; evde ayraç hazırlanamaz.\"\nFulya: \"Turnusol kâğıdında kullanılan boya, likenlerden elde edilen doğal bir maddedir.\"\n\n**Hangi öğrencilerin söyledikleri doğrudur?**",
@@ -317,7 +317,7 @@ q("deney_yorumlama","görselli","zor",
 [None,"Sabunlu su eklenince renk yeşile dönerdi; ilk eklemedeki pembe-kırmızı renk asidik bir sıvıyı gösterir.",
  "Saf su eklemek ortamı asidik hâlden nötr hâle getirmez; renk pembe-kırmızı kalırdı.",
  "İkinci eklemede de sirke eklenseydi renk pembe-kırmızı kalır, mora dönmezdi."],
-"Başlangıçta mor olan tüp ilk eklemeden sonra pembe-kırmızı olmuştur; eklenen sıvı asidiktir (sirke). İkinci eklemede renk mora dönmüştür; eklenen bazik sıvı asidin etkisini gidermiştir. Üçüncü eklemede renk yeşil olmuştur; bazik sıvı eklenmeye devam edilmiştir. Saf su eklemenin asidik ortamı nötre çevireceğini sanan öğrenci üçüncü seçeneğe yönelir.","P08")
+"Başlangıçta mor olan tüp ilk eklemeden sonra pembe-kırmızı olmuştur; eklenen sıvı asidiktir (sirke). İkinci eklemede renk mora dönmüştür; eklenen bazik sıvı asidin etkisini gidermiştir. Üçüncü eklemede renk yeşil olmuştur; bazik sıvı eklenmeye devam edilmiştir. Saf su eklemenin asidik ortamı nötre çevireceğini sanan öğrenci C seçeneğine yönelir.","P08")
 # 9
 GEM["P09"]=("""Two panels side by side, each showing a flowering hydrangea bush in a garden, same plant variety, same size. Panel 1 (left): the hydrangea flowers are clearly sky-blue. Panel 2 (right): the hydrangea flowers are clearly pink. Below each bush, a cut-away cross-section of the soil is visible. No text, no numbers, no arrows.""",["1. bahçe","2. bahçe"])
 q("model_benzetme","görselli","zor",
@@ -340,7 +340,7 @@ q("veri_yorumlama","grafikli","kolay",
 [None,"Yeşil renk alan (bazik) 3 madde, pembe-kırmızı renk alan (asidik) 7 maddeden azdır.",
  "Mor renk alan (nötr) madde sayısı 2, yeşil renk alan madde sayısı 3'tür.",
  "On iki maddenin yarısı 6'dır; bazik madde sayısı 3'tür."],
-"Lahana suyu asidik maddelerde pembe-kırmızı, nötr maddelerde mor, bazik maddelerde yeşil olur. Grafikte 7 madde asidik, 2 madde nötr, 3 madde baziktir; 7 sayısı 2 + 3 = 5'ten büyüktür. Renk-grup eşleşmesini karıştıran öğrenci, yeşil sütunu asidik sanıp ikinci seçeneğe yönelebilir.","P11")
+"Lahana suyu asidik maddelerde pembe-kırmızı, nötr maddelerde mor, bazik maddelerde yeşil olur. Grafikte 7 madde asidik, 2 madde nötr, 3 madde baziktir; 7 sayısı 2 + 3 = 5'ten büyüktür. Renk-grup eşleşmesini karıştıran öğrenci, yeşil sütunu asidik sanıp B seçeneğine yönelebilir.","P11")
 # 12
 GEM["P12"]=("""Single panel: a dining table seen from slightly above. Two identical white bowls of shredded purple (red) cabbage salad side by side. In the left bowl the cabbage is its normal deep purple colour. In the right bowl a hand is squeezing a lemon half over the salad, and the cabbage pieces where the lemon juice has fallen have turned clearly bright pink-red, while some pieces at the edge are still purple. No text, no numbers, no arrows.""",["1","2"])
 q("deney_yorumlama","görselli","kolay",
@@ -349,7 +349,7 @@ q("deney_yorumlama","görselli","kolay",
 [None,"Limon bazik değil asidiktir; ayrıca bazik ortamda lahana yeşile döner.",
  "Limon suyu lahanayı pişirmez; renk değişimi asit-baz etkileşiminden kaynaklanır.",
  "Limon suyu açık sarımsıdır; lahanaya pembe-kırmızı renk veremez."],
-"Çizimde limon suyunun değdiği lahana parçaları pembe-kırmızıya dönmüş, değmeyenler mor kalmıştır. Kırmızı lahanadaki renkli madde doğal bir ayraçtır; limondaki sitrik asit ortamı asidik yaptığı için renk pembe-kırmızı olur. Limon suyunun rengi sarımsı olduğundan dördüncü seçenekteki açıklama gözlemle uyuşmaz.","P12")
+"Çizimde limon suyunun değdiği lahana parçaları pembe-kırmızıya dönmüş, değmeyenler mor kalmıştır. Kırmızı lahanadaki renkli madde doğal bir ayraçtır; limondaki sitrik asit ortamı asidik yaptığı için renk pembe-kırmızı olur. Limon suyunun rengi sarımsı olduğundan D seçeneğindeki açıklama gözlemle uyuşmaz.","P12")
 # 13
 CIZ["P13"]=tablo(["Tüp","İçindeki sıvı","Eklenen lahana suyu (mL)","Gözlenen renk"],[["1","limon suyu","2","pembe-kırmızı"],["2","sabunlu su","5","yeşil"],["3","saf su","2","mor"],["4","sirke","10","pembe-kırmızı"]],gen=(5.8,2.0))
 q("hata_bulma","tablolu","orta",
@@ -361,12 +361,15 @@ q("hata_bulma","tablolu","orta",
 "Tabloda lahana suyu miktarları 2, 5, 2 ve 10 mL'dir; renk koyuluğunu etkileyebilecek bu değişken sabit tutulmamıştır. Deneyde değiştirilmesi gereken tek şey sıvının türüdür; ayraç miktarı her tüpte eşit olmalıdır. Saf suyun kullanılması bir hata değil, tersine nötr ortamı gösteren bir karşılaştırma tüpüdür.","P13")
 # 14
 q("varsayim","bağlam","zor",
-"Jale, mor renkli lahana suyunu bir hafta boyunca ağzı açık bir bardakta, sıcak bir odada bekletiyor. Bir hafta sonra sıvının kötü koktuğunu ve renginin bulanık kahverengimsi olduğunu görüyor.\n\n**Jale bu sıvıyı ayraç olarak kullansaydı aşağıdakilerden hangisi olurdu?**",
-["Sıvılarda oluşan renkler beklenenden farklı ve güvenilmez olurdu.","Asidik sıvılarda renk daha belirgin biçimde pembe olurdu.","Ayraç, asidik ve bazik sıvıları daha kesin ayırt ederdi.","Bozulma ayracın renk değişimini etkilemezdi."],
-[None,"Bozulan ayracın renk değiştirme özelliği zayıflar; renkler daha belirgin olmaz.",
- "Bozulma ayracın güvenilirliğini artırmaz, azaltır.",
- "Sıvının renginin kahverengimsi olması renk değişimlerinin de etkileneceğini gösterir."],
-"Doğal ayraçlar bitkisel maddeler içerdiği için açıkta ve sıcakta bekletilince bozulur; bu nedenle ağzı kapalı kapta ve buzdolabında saklanır. Jale'nin ayracının rengi mordan kahverengimsiye dönmüştür; bu sıvıyla gözlenecek renkler beklenen pembe-mor-yeşil renklerden farklı ve güvenilmez olur. Son seçenek ayracın kendisinin değiştiğini gözden kaçırır.")
+"Jale'nin elinde yalnız mavi turnusol kâğıtları ile asit çözeltisi, baz çözeltisi ve saf su bulunan üç etiketsiz şişe var. Her sıvıya bir kâğıt batırıyor: biri kırmızıya dönüyor, ikisi mavi kalıyor. Başka ayracı olmadığı için son iki sıvıyı ayırt edemeyeceğini düşünüyor.\n\n**Jale son iki sıvıyı elindekilerle nasıl ayırt edebilirdi?**",
+["Kırmızıya dönen kâğıdı bu iki sıvıya batırırdı; kâğıdı maviye çeviren sıvı bazdır.",
+ "Mavi kâğıtları iki sıvıda daha uzun bekletirdi; kâğıdı kırmızıya çeviren sıvı sudur.",
+ "İki sıvıyı karıştırıp yeni bir mavi kâğıtla denerdi; kâğıt mavi kalırsa ikisi de bazdır.",
+ "Yeni mavi kâğıtlarla denemeyi yinelerdi; kâğıdı mavi bırakan ilk sıvı bazdır."],
+[None,"Rengin süreyle değişeceğini sanmıştır; saf su da baz da mavi kâğıdı kırmızıya çevirmez.",
+ "Karışımın tek tek sıvıları göstereceğini düşünmüştür; baz ile suyun karışımı da kâğıdı mavi bırakır.",
+ "Aynı denemenin yeni bilgi vereceğini sanmıştır; iki sıvı da mavi kâğıdı yine değiştirmez."],
+"Asit çözeltisi mavi turnusolü kırmızıya çevirmiştir; Jale'nin elinde artık kırmızı bir turnusol vardır. Kırmızı turnusol bazda maviye döner, saf suda rengini korur. Bu kâğıdı kalan iki sıvıya batırırsa maviye çeviren sıvının baz, ötekinin saf su olduğunu bulur.",kurgu="KG5")
 # 15
 CIZ["P15"]=renk_tablo(["Sıvı","Lahana suyu","Zerdeçal","Mavi turnusol"],[["X","renk:yeşil","renk:kırmızı-kahve","renk:mavi"],["Y","renk:pembe-kırmızı","renk:sarı","renk:kırmızı"],["Z","renk:mor","renk:sarı","renk:mavi"]],ilk_gen=1.0,gen_h=1.7)
 q("siniflandirma","tablolu","kolay",
@@ -384,7 +387,7 @@ q("hipotez_sinama","görselli","orta",
 [None,"Asidik ve bazik ortamda aynı yönde değişim olursa renk farkı asit-baz ayrımı yapmaz; ayraç olma iddiasını desteklemez.",
  "Renk değişmezse çayın bazik ortamda gösterge olmadığı anlaşılır; görüş zayıflar.",
  "Tat bir ayraç ölçütü değildir; laboratuvar mantığında maddeler tadılmaz."],
-"Bir maddenin ayraç sayılması için asidik ve bazik ortamlarda farklı renk alması gerekir. Çizimde limon sıkılan çay açık turuncuya dönmüştür; bazik kabartma tozu katılan çay ise rengini koyulaştırırsa ya da farklı bir tona dönerse çayın iki ortamı ayırt ettiği anlaşılır. İkinci seçenekteki gözlem iki ortamda aynı değişimi gösterdiği için ayraç olma iddiasını desteklemez.","P16")
+"Bir maddenin ayraç sayılması için asidik ve bazik ortamlarda farklı renk alması gerekir. Çizimde limon sıkılan çay açık turuncuya dönmüştür; bazik kabartma tozu katılan çay ise rengini koyulaştırırsa ya da farklı bir tona dönerse çayın iki ortamı ayırt ettiği anlaşılır. B seçeneğindeki gözlem iki ortamda aynı değişimi gösterdiği için ayraç olma iddiasını desteklemez.","P16")
 # 17
 q("olumsuz_kok","bağlam","kolay",
 "Bir öğretmen, öğrencilerinden evde ayraç olarak kullanılabilecek malzemeleri listelemelerini istiyor.\n\n**Aşağıdakilerden hangisinin listede yer alması <u>uygun değildir</u>?**",
@@ -401,7 +404,7 @@ q("surec_siralama","görselli","orta",
 [None,"Zerdeçal tozu sarıdır; kâğıt da sarı olur ve asidik ortamda rengi değişmez.",
  "Mor renk ve yeşile dönüş kırmızı lahana suyunun özelliğidir.",
  "Zerdeçallı kâğıt asidik ortamda sarı kalır; renk değişimi bazik ortamda olur."],
-"Şemada zerdeçal tozu alkolde çözülüp filtre kâğıdına emdirilmiş ve kâğıt kurutulmuştur; zerdeçal sarı olduğundan kâğıtlar da sarıdır. Zerdeçal asidik ve nötr ortamda sarı kalır, bazik ortamda kırmızı-kahverengiye döner. Dördüncü seçenek kâğıdın rengini doğru verir ama değişimin olduğu ortamı ters kurar.","P18")
+"Şemada zerdeçal tozu alkolde çözülüp filtre kâğıdına emdirilmiş ve kâğıt kurutulmuştur; zerdeçal sarı olduğundan kâğıtlar da sarıdır. Zerdeçal asidik ve nötr ortamda sarı kalır, bazik ortamda kırmızı-kahverengiye döner. D seçeneği kâğıdın rengini doğru verir ama değişimin olduğu ortamı ters kurar.","P18")
 # 19
 CIZ["P19"]=kagitlar([dict(once="mavi",sonra="kırmızı",et="Sirke"),dict(once="kırmızı",sonra="mavi",et="Kireç\nsuyu"),dict(once="mavi",sonra="mavi",et="Şekerli\nsu"),dict(once="kırmızı",sonra="kırmızı",et="Şekerli\nsu")],gen=(5.2,3.1))
 q("deney_yorumlama","görselli","kolay",
@@ -410,17 +413,16 @@ q("deney_yorumlama","görselli","kolay",
 [None,"Renk değişimleri ters kurulmuştur; sirke asidik, kireç suyu baziktir.",
  "Şekerli suya batırılan iki kâğıt da rengini korumuştur.",
  "Kireç suyunda kırmızı turnusol maviye dönmüştür; bazik ortamda da renk değişir."],
-"Sirkeye batırılan mavi kâğıt kırmızıya, kireç suyuna batırılan kırmızı kâğıt maviye dönmüştür; sirke asidik, kireç suyu baziktir. Nötr şekerli suya batırılan mavi ve kırmızı kâğıtlar ise renklerini korumuştur. Bu gözlemler birlikte ilk seçenekteki genellemeyi verir; son seçenek bazik ortamdaki değişimi gözden kaçırır.","P19")
+"Sirkeye batırılan mavi kâğıt kırmızıya, kireç suyuna batırılan kırmızı kâğıt maviye dönmüştür; sirke asidik, kireç suyu baziktir. Nötr şekerli suya batırılan mavi ve kırmızı kâğıtlar ise renklerini korumuştur. Bu gözlemler birlikte A seçeneğindeki genellemeyi verir; D seçeneği bazik ortamdaki değişimi gözden kaçırır.","P19")
 # 20
 q("karar_tasarim","uzun şıklı","orta",
 "Kamp yapan bir grup, yanlarında getirdikleri etiketsiz bir şişedeki sıvının asidik mi bazik mi olduğunu öğrenmek istiyor. Kamp mutfağında kırmızı lahana, tencere, ocak, süzgeç, sirke ve sabun var.\n\n**Grubun izleyeceği en uygun yol aşağıdakilerden hangisidir?**",
-["Lahanadan ayraç hazırlayıp şişedeki sıvıya eklemek, rengi sirkeli ve sabunlu suya eklenen ayracın rengiyle karşılaştırmak","Şişedeki sıvının tadına bakarak ekşi mi acı mı olduğunu anlamak","Şişedeki sıvıya sabun ekleyip köpürüp köpürmediğini gözlemek","Şişedeki sıvıyı kaynatıp kokusunun değişip değişmediğini gözlemek"],
+["Lahana suyunun bu sıvıdaki rengini sirke ve sabunlu sudakiyle karşılaştırmak","Şişedeki sıvının tadına bakarak ekşi mi acı mı olduğunu anlamak","Şişedeki sıvıya sabun ekleyip köpürüp köpürmediğini gözlemek","Şişedeki sıvıyı kaynatıp kokusunun değişip değişmediğini gözlemek"],
 [None,"Bilinmeyen bir sıvının tadına bakmak tehlikelidir; laboratuvar ve kamp kuralları buna izin vermez.",
  "Köpürme asit-baz durumunu güvenilir biçimde göstermez.",
  "Kaynatma ve koku değişimi asitlik-bazlık hakkında güvenilir bilgi vermez; üstelik tehlikeli buhar oluşabilir."],
 "Mutfaktaki kırmızı lahana, tencere, ocak ve süzgeçle lahana suyu ayracı hazırlanabilir. Ayracın sirkede (asidik) ve sabunlu suda (bazik) aldığı renkler karşılaştırma ölçeği olarak kullanılır; bilinmeyen sıvının rengi bunlardan hangisine benziyorsa sıvı o gruptandır. Tadına bakmak hem güvenli değildir hem de bilimsel bir yöntem değildir.")
 # 21
-CIZ["P21"]=tupler([dict(renk="pembe-kırmızı",ust="pembe-\nkırmızı",et="K"),dict(renk="mor",ust="mor",et="L"),dict(renk="yeşil",ust="yeşil",et="M"),dict(renk="pembe-kırmızı",ust="pembe-\nkırmızı",et="N")],gen=(4.6,3.0))
 q("oncullu","öncüllü","zor",
 "Mehmet, K, L, M ve N tüplerindeki dört sıvıya eşit miktarda lahana suyu ekliyor ve tüplerin renklerini kaydediyor. Ardından şu çıkarımları yapıyor:\n\nI. M'deki sıvıya kırmızı turnusol kâğıdı batırılırsa kâğıt maviye döner.\nII. K ve N'deki sıvılar aynı gruptandır.\nIII. L'deki sıvıya zerdeçallı kâğıt batırılırsa kâğıt kırmızı-kahverengiye döner.\n\n**Mehmet'in çıkarımlarından hangileri doğrudur?**",
 ONC,["II de doğrudur; K ve N'de aynı renk oluşmuştur.",None,"III yanlıştır; L nötrdür ve zerdeçal nötr ortamda sarı kalır.","I de doğrudur; III ise yanlıştır."],
@@ -433,7 +435,7 @@ q("deney_tasarimi","görselli","zor",
 [None,"Yalnız asidik ortam denenirse ayracın bazik ve nötr ortamdaki davranışı anlaşılamaz.",
  "Saf su miktarını değiştirmek yalnız rengi açar; asit-baz ayrımı hakkında bilgi vermez.",
  "Sıcaklık deneyin araştırma sorusuyla ilgili değildir; ayraç olma özelliğini sınamaz."],
-"Bir maddenin ayraç olup olmadığını anlamak için asidik, nötr ve bazik ortamlardaki renkleri karşılaştırılmalıdır. Çizimdeki üç bardağa eşit miktarda sirke (asidik), saf su (nötr) ve sabunlu su (bazik) eklenirse renkler farklılaştığında menekşe suyunun ayraç olduğu anlaşılır. İkinci seçenek tek bir ortam kullandığı için karşılaştırma yapılamaz.","P22")
+"Bir maddenin ayraç olup olmadığını anlamak için asidik, nötr ve bazik ortamlardaki renkleri karşılaştırılmalıdır. Çizimdeki üç bardağa eşit miktarda sirke (asidik), saf su (nötr) ve sabunlu su (bazik) eklenirse renkler farklılaştığında menekşe suyunun ayraç olduğu anlaşılır. B seçeneği tek bir ortam kullandığı için karşılaştırma yapılamaz.","P22")
 # 23
 q("dy_dizisi","öncüllü","orta",
 "Doğal ayraçlarla ilgili aşağıdaki ifadeleri Onur doğru (D) ya da yanlış (Y) olarak değerlendiriyor:\n\n• Zerdeçal, sabunlu suda kırmızı-kahverengi renk alır.\n• Kırmızı lahana suyu nötr ortamda yeşil renktedir.\n• Doğal ayraçlar ağzı kapalı kapta ve serin yerde saklanmalıdır.\n• Turnusol kâğıdı bazik sıvılarda mavi rengini kırmızıya çevirir.\n\n**Onur'un ifadeleri doğru değerlendirdiği sıralama hangisidir?**",
@@ -450,33 +452,33 @@ q("gunluk_yasam","görselli","kolay",
 [None,"Renk-grup eşleşmesi ters kurulmuştur; pembe-kırmızı asidik ortamı gösterir.",
  "Süzüntüler berrak olduğu ve saf sudaki mor renkten farklılaştığı için fark asitlik-bazlıktan kaynaklanır.",
  "Saf su tüpü nötr ortamın rengini (mor) göstererek karşılaştırma ölçütü sağlar."],
-"Bahçe toprağı süzüntüsünde lahana suyu pembe-kırmızı, tarla toprağı süzüntüsünde yeşil olmuştur. Saf su tüpündeki mor renk nötr ortamı gösterir; bahçe toprağı asidik, tarla toprağı baziktir. Saf su tüpü bir kontrol tüpüdür; renklerin hangi yöne değiştiğini anlamamızı sağladığı için son seçenekteki yargı yanlıştır.","P24")
+"Bahçe toprağı süzüntüsünde lahana suyu pembe-kırmızı, tarla toprağı süzüntüsünde yeşil olmuştur. Saf su tüpündeki mor renk nötr ortamı gösterir; bahçe toprağı asidik, tarla toprağı baziktir. Saf su tüpü bir kontrol tüpüdür; renklerin hangi yöne değiştiğini anlamamızı sağladığı için D seçeneğindeki yargı yanlıştır.","P24")
 # 25
 q("neden_sonuc","bağlam","zor",
 "Pelin, aynı lahana suyunu iki bardağa paylaştırıyor. Birinci bardağı mutfakta güneş alan pencerenin önünde, ikincisini buzdolabında ağzı kapalı bir şişede bir hafta bekletiyor. Bir hafta sonra birinci bardaktaki sıvı soluk ve bulanık, ikinci şişedeki sıvı ise ilk günkü gibi mor görünüyor.\n\n**Pelin'in gözlemi aşağıdaki sonuçlardan hangisini destekler?**",
-["Doğal ayraçlar sıcak ve ışıklı ortamda bozulabildiği için serin ve kapalı kapta saklanmalıdır.","Lahana suyu güneş ışığında daha iyi bir ayraç hâline gelir.","Lahana suyunun rengi yalnızca asidik maddelerle değişir.","Buzdolabında bekletilen lahana suyu baziktir."],
+["Lahana suyu serin yerde ve kapalı kapta daha geç bozulur.","Lahana suyu güneş ışığında daha iyi bir ayraç hâline gelir.","Lahana suyunun rengi yalnızca asidik maddelerle değişir.","Buzdolabında bekletilen lahana suyu baziktir."],
 [None,"Güneşteki sıvının rengi solmuştur; ayracın özelliği iyileşmemiş, bozulmuştur.",
  "Deneyde asit ya da baz eklenmemiştir; renk değişimi bozulmayla ilgilidir.",
  "İkinci şişedeki sıvı morluğunu korumuştur; mor renk nötr ortamın rengidir, bazik değildir."],
 "Pelin'in deneyinde ayraç ve miktar aynıdır; değişen, bekletme koşullarıdır. Sıcak ve ışıklı ortamdaki lahana suyu soluk ve bulanık hâle gelmiş, buzdolabındaki ise rengini korumuştur. Bu gözlem doğal ayraçların bozulabildiğini ve serin, kapalı kapta saklanması gerektiğini destekler.")
 # 26
-CIZ["P26"]=renk_tablo(["Sıvı","Lahana suyu rengi","Öğrencinin yorumu"],[["Portakal suyu","renk:pembe-kırmızı","asidik"],["Arap sabunlu su","renk:yeşil","bazik"],["Musluk suyu","renk:mor","bazik"],["Çamaşır sodası","renk:yeşil","bazik"]],ilk_gen=2.0,gen_h=1.9)
+CIZ["P70"]=renk_tablo(["Adım","Rabia'nın yaptığı işlem"],[["1","Lahanayı doğrayıp suda kaynattım, soğutup süzdüm."],["2","Dört özdeş bardağa 20 mL'lik farklı sıvılar koydum."],["3","Bardaklara sırayla 1, 5, 10 ve 15 mL lahana suyu ekledim."],["4","Bardakları beyaz kâğıdın önüne koyup renkleri not ettim."]],ilk_gen=.8,gen_h=5.6)
 q("hata_bulma","tablolu","kolay",
-"Rabia, dört sıvıyı lahana suyuyla deneyip gözlediği renkleri ve kendi yorumlarını tabloya yazıyor.\n\n**Rabia'nın tablosundaki yanlış yorum hangi sıvıya aittir?**",
-["Musluk suyu","Portakal suyu","Arap sabunlu su","Çamaşır sodası"],
-[None,"Portakal suyunda renk pembe-kırmızıdır; asidik yorumu doğrudur.",
- "Arap sabunlu suda renk yeşildir; bazik yorumu doğrudur.",
- "Çamaşır sodasında renk yeşildir; bazik yorumu doğrudur."],
-"Lahana suyu asidik ortamda pembe-kırmızı, nötr ortamda mor, bazik ortamda yeşil olur. Tabloda musluk suyunda renk mor kalmıştır; bu, sıvının nötr olduğunu gösterir, oysa Rabia \"bazik\" yazmıştır. Diğer üç satırda renk ile yorum birbiriyle uyumludur.","P26")
+"Rabia, dört içeceğin lahana suyunda aldığı renkleri karşılaştırdığı deneyin raporunu yazıyor. Öğretmeni raporu okuyunca \"Renk koyulukları arasındaki fark içeceklerden mi, yaptığın bir işlemden mi geliyor, anlayamıyoruz.\" diyor.\n\n**Öğretmenin uyarısı hangi adımla ilgilidir?**",
+["3. adım","1. adım","2. adım","4. adım"],
+[None,"Ayracın hazırlanışını hatalı sanmıştır; aynı lahana suyu bütün bardaklarda kullanılmıştır.",
+ "Farklı sıvı kullanılmasını hata saymıştır; araştırılan değişken zaten sıvının türüdür.",
+ "Gözlem biçimini sorun sanmıştır; beyaz zemin renklerin aynı koşulda görülmesini sağlar."],
+"Adil bir deneyde yalnız araştırılan değişken, yani içeceğin türü değiştirilmelidir. Rabia 3. adımda her bardağa farklı miktarda lahana suyu eklemiştir; ayraç miktarı arttıkça renk koyulaşır. Bu yüzden koyuluk farkının içecekten mi ayraç miktarından mı kaynaklandığı bilinemez.","P70",kurgu="KG4",islev="Öğrenci deney adımlarında yapılan işlemler bilgisini yalnız görselden alır.")
 # 27
-GEM["P27"]=("""Single panel: a school science classroom. On a teacher's desk lie: a strip of blue test paper and a strip of red test paper on a small tray; next to them a piece of grey-green crusty lichen growing on a small piece of tree bark and rock (clearly visible, natural lichen texture). A girl student holds a magnifying glass over the lichen, looking closely. No text, no numbers, no arrows.""",[])
-q("gunluk_yasam","görselli","kolay",
-"Biyoloji öğretmeni Sinan Bey, laboratuvarda kullanılan turnusol kâğıtlarının yanına ağaç kabuğu üzerindeki likeni koyuyor ve öğrencilere bu ikisi arasındaki bağlantıyı soruyor.\n\n**Sinan Bey'in kurduğu bağlantı aşağıdakilerden hangisidir?**",
-["Turnusol kâğıdındaki ayraç boyası likenlerden elde edilir.","Likenler asidik ortamda maviye dönen bir ayraçtır.","Turnusol kâğıdı likenleri öldürmek için kullanılır.","Likenler yalnızca bazik topraklarda yaşadığı için turnusol kâğıdı gibi davranır."],
-[None,"Likenlerden elde edilen boya asidik ortamda kırmızı olur; maviye dönmez.",
- "Turnusol kâğıdı canlıları öldürmek için değil, ortamın asitlik-bazlık durumunu göstermek için kullanılır.",
- "Likenlerin yaşadığı toprak türü ile turnusolün ayraç olması arasında böyle bir ilişki yoktur."],
-"Turnusol kâğıdında kullanılan boya, bazı liken türlerinden elde edilen doğal bir ayraçtır. Bu nedenle turnusol, laboratuvarda kullanılmasına rağmen kaynağı doğada bulunan bir ayraç örneğidir. İkinci seçenek ayracın renk değişimini ters verir; mavi turnusol asidik ortamda kırmızıya döner.","P27")
+CIZ["P71"]=renk_tablo(["Bardağın içindekiler","İçeceğin rengi"],[["Çiçek çayı + su","renk:mavi"],["Çiçek çayı + şekerli su","renk:mavi"],["Çiçek çayı + limon suyu","renk:pembe"],["Çiçek çayı + karbonatlı su","renk:yeşil"]],ilk_gen=3.2,gen_h=2.0)
+q("gunluk_yasam","tablolu","kolay",
+"Bir kafede kelebek sarmaşığı çiçeğinden demlenen mavi çay, konukların önünde renk değiştiren içecekler hazırlamakta kullanılıyor. Kafe çalışanı Sinan, denediği karışımların renklerini tabloya yazmıştır. Şimdi aynı çaya portakal suyu ekleyecektir.\n\n**Sinan'ın yeni içeceğinde hangi renge yakın bir renk beklenir?**",
+["Pembe","Mavi","Yeşil","Renksiz"],
+[None,"Portakal suyunu su ve şekerli su gibi nötr saymıştır; portakal suyu asidiktir.",
+ "Portakal suyunu karbonatlı su gibi bazik sanmıştır; içinde sitrik asit bulunur.",
+ "Ayracın renginin yok olacağını düşünmüştür; tabloda hiçbir karışım renksiz kalmamıştır."],
+"Tabloya göre çay nötr sıvılarda mavi kalır, asidik limon suyunda pembe, bazik karbonatlı suda yeşil olur; yani bir ayraç gibi davranır. Portakal suyu da limon gibi sitrik asit içerir ve asidiktir. Bu nedenle çayın rengi limon suyundakine benzer biçimde pembeye dönmelidir.","P71",kurgu="KG14",islev="Öğrenci çayın farklı sıvılardaki rengi bilgisini yalnız görselden alır.")
 # 28
 CIZ["P28"]=ciftcubuk(["Limon","Sirke","Saf su","Sabun","Kireç\nsuyu"],[1,1,0,0,0],[0,0,0,1,1],"Mavi turnusol\nkırmızıya döndü","Kırmızı turnusol\nmaviye döndü","Renk değişimi\n(1: var, 0: yok)",ylim=(0,1.6),gen=(5.4,3.0),yt=[0,1])
 q("veri_yorumlama","grafikli","zor",
@@ -485,7 +487,7 @@ q("veri_yorumlama","grafikli","zor",
 [None,"Limon ve sirkede kırmızıya dönen mavi turnusoldür; bu sıvılar asidiktir.",
  "Sabun ve kireç suyunda maviye dönen kırmızı turnusoldür; bu sıvılar baziktir.",
  "Saf suda iki sütun da 0'dır; saf su hiçbir kâğıdın rengini değiştirmemiştir."],
-"Grafikte limon ve sirkede mavi turnusol kırmızıya dönmüştür; bu sıvılar asidiktir. Sabun ve kireç suyunda kırmızı turnusol maviye dönmüştür; bunlar baziktir. Saf suda iki kâğıdın da renk değişimi 0'dır; iki kâğıdın da rengini koruması sıvının nötr olduğunu gösterir. İkinci ve üçüncü seçenekler grafiğin hangi sütununun hangi kâğıda ait olduğunu karıştırır.","P28")
+"Grafikte limon ve sirkede mavi turnusol kırmızıya dönmüştür; bu sıvılar asidiktir. Sabun ve kireç suyunda kırmızı turnusol maviye dönmüştür; bunlar baziktir. Saf suda iki kâğıdın da renk değişimi 0'dır; iki kâğıdın da rengini koruması sıvının nötr olduğunu gösterir. B ve C seçenekleri grafiğin hangi sütununun hangi kâğıda ait olduğunu karıştırır.","P28")
 # 29
 q("karsilastirma","uzun şıklı","zor",
 "Bir öğretmen, \"Kırmızı lahana suyu ile zerdeçallı kâğıdı karşılaştırınız.\" diyor. Öğrencilerden gelen cevaplardan biri tam doğrudur.\n\n**Tam doğru olan karşılaştırma hangisidir?**",
@@ -531,7 +533,7 @@ q("varsayim","görselli","zor",
 "Zerdeçal 3 numaralı tüpte kırmızı-kahverengi olmuştur; bu tüpte bazik sabunlu su vardır. 1 ve 2'de zerdeçal sarı kalmıştır; zerdeçal asidik sirke ile nötr tuzlu suyu ayırt edemez. Kırmızı lahana suyu kullanılsaydı sirkede pembe-kırmızı, tuzlu suda mor renk oluşur ve 1 ile 2 de birbirinden ayırt edilirdi.","P33")
 # 34
 q("olumsuz_kok","uzun şıklı","orta",
-"Bir fen kitabında doğal ayraçlarla ilgili bilgiler veriliyor.\n\n**Aşağıdaki ifadelerden hangisi doğal ayraçlar için <u>yanlıştır</u>?**",
+"Okul dergisine doğal ayraçlar hakkında yazı hazırlayan Defne, taslağındaki dört cümleyi öğretmenine kontrol ettiriyor ve cümlelerden birini düzeltmesi gerektiğini öğreniyor.\n\n**Aşağıdaki ifadelerden hangisi doğal ayraçlar için <u>yanlıştır</u>?**",
 ["Doğal ayraçlar maddeleri asit ya da baza dönüştürerek renk değişimine neden olur.","Doğal ayraçlar bitkilerdeki renkli maddelerden elde edilebilir.","Doğal ayraçlar ortamın asitlik ya da bazlık durumuna göre renk değiştirir.","Bazı doğal ayraçlar asidik ve nötr ortamı birbirinden ayırt edemez."],
 [None,"Kırmızı lahana, zerdeçal, kara üzüm gibi bitkilerin renkli maddeleri ayraç olarak kullanılır.",
  "Ayraçların temel özelliği budur.",
@@ -564,31 +566,31 @@ q("hipotez_sinama","bağlam","zor",
  "Renk değişimi hipotezin öngördüğü sonuçtur; hipotezi destekler."],
 "Zafer'in denediği üç bitki suyunda da renk asidik ortamda değişmiştir; bu sonuçlar hipotezle uyumludur. Ancak hipotez \"mor renkli bütün bitki suları\" hakkındadır; üç örnek bu genellemeyi destekler, ama kesin olarak kanıtlamaz. Bilimde genellemeler çok sayıda gözlemle güçlenir; tek bir aykırı örnek ise onu çürütmeye yeter.")
 # 38
-CIZ["P38"]=tupler([dict(renk="sarı",ust="sarı",et="K"),dict(renk="kırmızı-kahve",ust="kırmızı-\nkahve",et="L"),dict(renk="sarı",ust="sarı",et="M")],baslik="Zerdeçal çözeltisi",gen=(5.6,3.0),ara=1.2)
+CIZ["P72"]=tupler([dict(renk="pembe-kırmızı",ust="20 °C",et="Sirke"),dict(renk="pembe-kırmızı",ust="60 °C",et="Sirke"),dict(renk="yeşil",ust="20 °C",et="Sabunlu\nsu"),dict(renk="yeşil",ust="60 °C",et="Sabunlu\nsu")],gen=(5,3.1))
 q("deney_yorumlama","görselli","orta",
-"Aynı sıvılar iki ayrı tüp takımına konuyor: Birinci takıma zerdeçal çözeltisi, ikinci takıma kırmızı lahana suyu ekleniyor. Zerdeçal takımının sonuçları çizimdedir; lahana suyu takımında ise K tüpü pembe-kırmızı, M tüpü mor oluyor.\n\n**K, L ve M tüplerindeki sıvılar sırasıyla hangi seçenekte doğru verilmiştir?**",
-["Asidik — bazik — nötr","Nötr — bazik — asidik","Asidik — asidik — nötr","Bazik — asidik — nötr"],
-[None,"Lahana suyu K'de pembe-kırmızı, M'de mor olmuştur; K asidik, M nötrdür.",
- "L'de zerdeçal kırmızı-kahverengiye dönmüştür; L baziktir.",
- "K'de zerdeçal sarı kalmıştır; K bazik olamaz."],
-"Zerdeçal L tüpünde kırmızı-kahverengiye dönmüştür; L baziktir. K ve M'de zerdeçal sarı kalmıştır, yani bu sıvılar asidik ya da nötrdür. Lahana suyunun K'de pembe-kırmızı, M'de mor olması K'nin asidik, M'nin nötr olduğunu gösterir; iki ayracın bilgileri birleştirilerek sonuca ulaşılır.","P38")
+"Lokantada çalışan Merve, lahana salatasının sıcak yemeğin yanında renk değiştirdiğini anlatıp \"Lahana suyunun rengini sıcaklık değiştirir.\" diyor. Kardeşi dört tüpe eşit miktarda lahana suyu ekleyerek bir deney yapıyor. Tüplerin sıcaklıkları üstlerinde, içlerindeki sıvılar altlarında yazılıdır.\n\n**Deneyin sonucu Merve'nin düşüncesi hakkında ne gösterir?**",
+["Çürütür; aynı sıvıda sıcaklık değişince renk değişmemiştir.","Destekler; sıcaklığı farklı olan tüplerin renkleri de farklıdır.","Sınamaz; tüplerde birden fazla sıcaklık değeri kullanılmıştır.","Destekler; sabunlu suyun rengi sirkenin renginden farklıdır."],
+[None,"Farklı sıvılı tüpleri karşılaştırmıştır; 20 °C ve 60 °C'deki sirkenin rengi aynıdır.",
+ "Değiştirilmesi gereken değişkeni hata saymıştır; sıcaklığın etkisi ancak farklı sıcaklıklarla görülür.",
+ "Sıvı türünden gelen farkı sıcaklığa bağlamıştır; bu iki tüp aynı sıcaklıkta da farklı renktedir."],
+"Sıcaklığın etkisini görmek için sıvısı aynı, sıcaklığı farklı tüpler karşılaştırılır. Sirke 20 °C'de de 60 °C'de de pembe-kırmızı, sabunlu su iki sıcaklıkta da yeşildir. Renk yalnız sıvının asidik ya da bazik olmasına göre değişmiştir; bu sonuç Merve'nin düşüncesini çürütür.","P72",kurgu="KG11",islev="Öğrenci tüplerdeki renk ve sıcaklık bilgisini yalnız görselden alır.")
 # 39
 GEM["P39"]=("""Single panel: a market stall in Türkiye selling dried spices in open sacks and bowls; in the front centre, a large bowl of bright yellow turmeric powder; next to it a bowl of red paprika flakes, a bowl of black pepper and a bowl of dried mint. A customer (adult) holds a small paper bag. The seller stands behind the stall. No text, no numbers, no letters on signs.""",[])
 q("gunluk_yasam","görselli","kolay",
 "Baharatçıdan sarı renkli zerdeçal tozu alan Ümit, bu tozla okulda ayraç kâğıdı hazırlayacak. Ümit'in amacı evdeki temizlik ürünlerinden hangilerinin bazik olduğunu bulmak.\n\n**Ümit, kâğıtta hangi gözlemi yaptığı ürünleri bazik olarak sınıflandırmalıdır?**",
-["Sarıdan kırmızı-kahverengiye dönenleri","Sarı rengini koruyanları","Sarıdan yeşile dönenleri","Sarıdan pembeye dönenleri"],
+["Kırmızı-kahverengi olanları","Sarı rengini koruyanları","Yeşil renge dönenleri","Pembe renge dönenleri"],
 [None,"Sarı rengini koruyan ürünler asidik ya da nötr olabilir; bazik değildir.",
  "Yeşil renk kırmızı lahana suyunun bazik ortamdaki rengidir; zerdeçalınki değildir.",
  "Pembe renk kırmızı lahana suyunun asidik ortamdaki rengidir."],
 "Çizimdeki sarı zerdeçal tozuyla hazırlanan kâğıt da sarıdır. Zerdeçal bazik ortamda kırmızı-kahverengiye döner; asidik ve nötr ortamda sarı kalır. Ümit'in kâğıdını kırmızı-kahverengiye çeviren ürünler baziktir; yeşil ve pembe renkler başka bir ayraca, kırmızı lahanaya aittir.","P39")
 # 40
 q("deney_tasarimi","bağlam","kolay",
-"Vildan, farklı sıvılara kırmızı lahana suyu ekleyerek renk değişimlerini karşılaştıracak.\n\n**Vildan'ın deneyinin güvenilir olması için her tüpte aynı tutması gereken değişken hangisidir?**",
-["Eklenen lahana suyu miktarı","Tüpteki sıvının türü","Gözlenen renk","Sıvının asidik ya da bazik olması"],
-[None,"Sıvının türü deneyde değiştirilen (bağımsız) değişkendir.",
- "Gözlenen renk deneyin sonucudur (bağımlı değişken).",
- "Sıvının asitlik-bazlık durumu, deneyle öğrenilmek istenen özelliktir."],
-"Bu deneyde değiştirilen değişken sıvının türü, gözlenen değişken ise lahana suyunun aldığı renktir. Renk koyuluğu eklenen ayraç miktarından da etkilenebileceği için her tüpe eşit miktarda lahana suyu eklenmelidir. Böylece renk farkları yalnızca sıvıların özelliğine bağlanabilir.")
+"Vildan, kolanın asidik olup olmadığını kırmızı lahana suyuyla göstermek istiyor. Bir bardak kolaya lahana suyu eklediğinde koyu kahverengi içecekte hiçbir renk değişimi seçemiyor.\n\n**Vildan lahana suyunun rengini görebilmek için ne yapmalıdır?**",
+["Kolayı saf suyla, rengi iyice açılana kadar seyreltmelidir.","Kolaya karbonat ekleyip renginin açılmasını sağlamalıdır.","Lahana suyunu, kola kadar koyulaşana dek kaynatmalıdır.","Kolayı buzdolabında bir gün bekletip yeniden denemelidir."],
+[None,"Karbonatın bazik olduğunu düşünmemiştir; içeceğin asitlik durumunu değiştirir ve sonucu bozar.",
+ "Ayracı koyulaştırmanın yeteceğini sanmıştır; kolanın koyu rengi değişimi yine örter.",
+ "Bekletmenin rengi açacağını sanmıştır; kola buzdolabında kahverengi kalır."],
+"Ayraçla yapılan denemede renk değişiminin görülebilmesi gerekir; kolanın koyu rengi lahana suyunun rengini örtmektedir. Saf su nötr olduğu için kolayı baza ya da başka bir aside dönüştürmez, yalnızca rengini açar. Açık renkli kolada lahana suyunun pembe-kırmızıya dönmesi fark edilebilir.",kurgu="KG11")
 # 41
 CIZ["P41"]=cizgiler([0,5,10,15,20],[[0,1,3,5,5]],[""],"Zerdeçallı kâğıda damlatılan\nsabunlu su (damla)","Kâğıttaki kırmızı-kahve\nlekenin çapı (mm)",ylim=(0,6),gen=(5,3))
 q("veri_yorumlama","grafikli","orta",
@@ -600,21 +602,21 @@ q("veri_yorumlama","grafikli","orta",
 "Grafikte damla sayısı 0'dan 15'e çıkarken leke çapı 0'dan 5 mm'ye çıkmış, 20 damlada da 5 mm kalmıştır. Kırmızı-kahverengi leke zerdeçalın bazik ortamdaki rengidir; sabunlu suyun bazik olduğunu gösterir. Lekenin bir noktadan sonra büyümemesi, kâğıdın belli bir alanının ıslandıktan sonra fazladan damlaların leke çapını değiştirmediğini düşündürür.","P41")
 # 42
 q("model_benzetme","bağlam","kolay",
-"Öğretmen, ayraçları anlatmak için bir benzetme yapıyor: \"Ayraçlar, trafik ışığı gibidir; ortamda ne olduğunu renkle haber verir.\"\n\n**Bu benzetmenin ayraçlar için anlatmaya çalıştığı özellik hangisidir?**",
-["Ayraçların, ortamın asitlik-bazlık durumunu renk değişimiyle göstermesi","Ayraçların, ortamı asidik ya da bazik hâle getirmesi","Ayraçların, her ortamda aynı rengi göstermesi","Ayraçların, ışık yayarak çalışması"],
-[None,"Trafik ışığı trafiği oluşturmaz, durumu bildirir; ayraç da ortamı değiştirmez.",
- "Trafik ışığı farklı durumlarda farklı renk gösterir; benzetme tam da bu farka dayanır.",
- "Benzetme ayraçların ışık yaydığını değil, renkle bilgi verdiğini anlatır."],
-"Trafik ışığı yoldaki durumu renkle sürücüye bildirir; ayraç da ortamın asidik, nötr ya da bazik olduğunu renk değişimiyle gösterir. Benzetmenin sınırı vardır: ayraçlar ışık yaymaz ve ortamı yönetmez. İkinci seçenek ayraçların ortamı değiştirdiği yanılgısına dayanır.")
+"Öğretmen, zerdeçallı kâğıdı yalnız duman algıladığında çalan bir yangın alarmına benzetiyor: \"Alarm tek bir durumu haber verir; zerdeçal da tek bir ortamda sarıdan kırmızı-kahverengiye döner.\"\n\n**Bu benzetmede alarmın çalmaması, denenen sıvı için neyi anlatır?**",
+["Sıvının bazik olmadığını","Sıvının kesinlikle asidik olduğunu","Sıvının kesinlikle nötr olduğunu","Sıvının bazik olduğunu"],
+[None,"Rengin değişmemesini asit kanıtı saymıştır; zerdeçal nötr sıvılarda da sarı kalır.",
+ "Değişim yoksa sıvı nötrdür diye düşünmüştür; zerdeçal asidik sıvılarda da sarı kalır.",
+ "Alarmın hangi durumda çaldığını karıştırmıştır; zerdeçal bazik ortamda renk değiştirir."],
+"Zerdeçal yalnız bazik ortamda kırmızı-kahverengiye döner; bu, alarmın çalmasına karşılık gelir. Renk değişmediğinde sıvının bazik olmadığı anlaşılır. Zerdeçal hem asidik hem nötr ortamda sarı kaldığı için sıvının bu ikisinden hangisi olduğu yalnız bu kâğıtla bilinemez.",kurgu="KG12")
 # 43
-CIZ["P43"]=kagitlar([dict(once="mavi",sonra="kırmızı",et="X"),dict(once="kırmızı",sonra="kırmızı",et="X"),dict(once="mavi",sonra="mavi",et="Y"),dict(once="kırmızı",sonra="mavi",et="Y")],gen=(5.2,2.9))
+CIZ["P73"]=kagitlar([dict(once="sarı",sonra="kırmızı-kahve",et="1",ust="zerdeçallı"),dict(once="sarı",sonra="sarı",et="2",ust="zerdeçallı"),dict(once="mor",sonra="yeşil",et="3",ust="lahanalı"),dict(once="mor",sonra="mor",et="4",ust="lahanalı"),dict(once="mor",sonra="pembe-kırmızı",et="5",ust="lahanalı")],gen=(6,2.9))
 q("siniflandirma","görselli","kolay",
-"Bir eczacı, iki şişedeki X ve Y sıvılarını mavi ve kırmızı turnusol kâğıtlarıyla deniyor. Şişelerden birinde mide ilacı süspansiyonu, diğerinde C vitamini tabletinin çözeltisi var.\n\n**Eczacının kâğıtlarına göre X ve Y sıvıları hangi seçenekte doğru eşleştirilmiştir?**",
-["X: C vitamini çözeltisi — Y: mide ilacı","X: mide ilacı — Y: C vitamini çözeltisi","X: C vitamini çözeltisi — Y: C vitamini çözeltisi","X: mide ilacı — Y: mide ilacı"],
-[None,"X mavi turnusolü kırmızıya çevirmiştir; asidiktir. Mide ilacı baziktir.",
- "İki sıvı farklı kâğıtlarda farklı değişime yol açmıştır; aynı sıvı olamaz.",
- "X ile Y'nin kâğıtlardaki etkileri birbirinin tersidir; ikisi de mide ilacı olamaz."],
-"X'e batırılan mavi kâğıt kırmızıya dönmüş, kırmızı kâğıt değişmemiştir; X asidiktir. Y'ye batırılan kırmızı kâğıt maviye dönmüş, mavi kâğıt değişmemiştir; Y baziktir. C vitamini (askorbik asit) asidik, mide ilacı ise baziktir; bu nedenle X C vitamini çözeltisi, Y mide ilacıdır.","P43")
+"Fen defterine deney şeritlerini yapıştıran Yusuf, zerdeçallı ve lahanalı ayraç kâğıtlarını sayfaya karışık sırayla koymuştur. Şimdi bazik sıvılara batırılmış olan şeritleri ayrı bir zarfa alacaktır.\n\n**Yusuf zarfa hangi şeritleri koymalıdır?**",
+["1 ve 3","2 ve 4","1 ve 5","2 ve 3"],
+[None,"Rengi değişmeyen şeritleri seçmiştir; 4. şerit nötr bir sıvıya batırılmıştır.",
+ "Kırmızıya yakın iki rengi aynı ortamın işareti sanmıştır; lahanalı kâğıt asidik ortamda pembe-kırmızı olur.",
+ "Zerdeçalın bazik ortamda sarı kaldığını sanmıştır; sarı kalan şerit bazik sıvıya batırılmamıştır."],
+"Her ayraç kendi renk değişimine göre yorumlanmalıdır. Zerdeçallı kâğıt bazik ortamda sarıdan kırmızı-kahverengiye (1), lahanalı kâğıt mordan yeşile (3) döner. 2. şerit asidik ya da nötr, 4. şerit nötr, 5. şerit ise asidik bir sıvıya batırılmıştır.","P73",kurgu="KG15",islev="Öğrenci şeritlerin türü ve son rengi bilgisini yalnız görselden alır.")
 # 44
 GEM["P44"]=("""Two panels side by side. Panel 1 (left): a girl washing a dish in a kitchen sink, the dish has yellow turmeric-curry sauce residue; she uses green dish soap, and where the foamy soap touches the yellow residue it has become red-brown. Panel 2 (right): the same girl rinsing the dish under running tap water and squeezing a lemon half over the red-brown spot; the spot has turned back to yellow. No text, no numbers, no arrows.""",["1","2"])
 q("neden_sonuc","görselli","zor",
@@ -675,9 +677,8 @@ q("varsayim","uzun şıklı","orta",
 
 # ===================== OYSS =====================
 # O1 — deney tasarlatan
-GEM["P51"]=("""Single panel: materials neatly laid out on a white kitchen table seen from slightly above: half a purple-red cabbage, a knife and wooden cutting board, a small steel pot, a kitchen strainer, an empty glass jar with lid, six small transparent cups, a dropper, a lemon, a bottle of white vinegar, a bar of soap, a box of baking soda, a jug of water. No people, no text, no numbers.""",[])
 o("deney_tasarimi","orta",
-"Akın, mutfaktaki malzemelerle kırmızı lahanadan ayraç hazırlayıp evdeki bazı sıvıların asidik mi bazik mi olduğunu bulmak istiyor. Kullanabileceği malzemeler çizimde gösterilmiştir.",
+"Akın, mutfaktaki malzemelerle kırmızı lahanadan ayraç hazırlayıp evdeki bazı sıvıların asidik mi bazik mi olduğunu bulmak istiyor. Mutfakta kırmızı lahana, bıçak, tencere, ocak, süzgeç, kapaklı kavanoz, damlalık, özdeş bardaklar, limon suyu, sirke, sabunlu su, karbonatlı su ve su vardır.",
 [("Akın'ın lahana suyu ayracını hazırlama adımlarını sırasıyla yazınız.","1) Lahanayı doğramak. 2) Doğranan lahanayı tencerede suyla kaynatmak. 3) Soğutup süzgeçten geçirerek mor sıvıyı ayırmak. 4) Sıvıyı kapaklı kavanozda saklamak.",3,
   "Kaynatma ve süzme adımlarını doğru sırayla yazıp doğrama ya da saklama adımlarından birini atlayan cevap 2 puan; yalnız \"lahanayı kaynatırım\" düzeyinde kalan cevap 1 puan."),
  ("Deneyde bağımsız, bağımlı ve kontrol değişkenlerini yazınız.","Bağımsız: denenen sıvının türü (limon suyu, sirke, sabunlu su, karbonatlı su, su). Bağımlı: lahana suyunun aldığı renk. Kontrol: eklenen lahana suyu miktarı, sıvı miktarı, bardakların aynı olması.",3,
@@ -692,7 +693,7 @@ o("deney_yorumlama","orta",
   "Üç gruptan ikisini doğru veren cevap 1 puan."),
  ("Hangi tüpteki sıvının kesin olarak bilindiğini gerekçesiyle yazınız.","3. tüp şekerli sudur; listede nötr olan tek sıvı şekerli sudur ve mor renk nötr ortamı gösterir.",2,
   "3. tüpü şekerli su olarak bulup gerekçe yazmayan cevap 1 puan."),
- ("2 ve 4 numaralı tüpleri birbirinden ayırt etmek için lahana suyu neden yeterli değildir? Ne önerirsiniz?","İkisi de bazik olduğundan lahana suyu ikisinde de yeşil olmuştur; ayraç aynı grubu ayırt etmez. Kireç suyuna nefes üflenince bulanıklaşması (ya da sabunlu suyun köpürmesi) gibi başka bir özellik gözlenebilir.",3,
+ ("2 ve 4 numaralı tüpleri birbirinden ayırt etmek için lahana suyunun neden yeterli olmadığını açıklayınız ve bir ayırt etme yolu öneriniz.","İkisi de bazik olduğundan lahana suyu ikisinde de yeşil olmuştur; ayraç aynı grubu ayırt etmez. Kireç suyuna nefes üflenince bulanıklaşması (ya da sabunlu suyun köpürmesi) gibi başka bir özellik gözlenebilir.",3,
   "Lahana suyunun yetersizliğini doğru açıklayıp öneri yazmayan cevap 2 puan; yalnız geçerli bir öneri yazan cevap 1 puan.")],"P52")
 # O3
 CIZ["P53"]=renk_tablo(["Sıvı","Mavi turnusol","Kırmızı turnusol","Zerdeçal"],[["P","renk:mavi","renk:mavi","renk:kırmızı-kahve"],["R","renk:kırmızı","renk:kırmızı","renk:sarı"],["S","renk:mavi","renk:kırmızı","renk:sarı"]],ilk_gen=1.0,gen_h=1.75)
@@ -700,35 +701,34 @@ o("veri_yorumlama","zor",
 "Bir laboratuvarda P, R ve S şişelerindeki sıvılar turnusol kâğıtları ve zerdeçallı kâğıtla deneniyor; kâğıtların son renkleri tabloda verilmiştir.",
 [("Her sıvının asidik, bazik ya da nötr olduğunu tablodan gerekçe göstererek yazınız.","P bazik: kırmızı turnusol maviye, zerdeçal kırmızı-kahverengiye döndü. R asidik: mavi turnusol kırmızıya döndü. S nötr: iki turnusol de rengini korudu, zerdeçal sarı kaldı.",3,
   "Üç sıvıyı doğru gruplayıp gerekçeyi yalnız biri ya da ikisi için yazan cevap 2 puan; iki sıvıyı doğru gruplayan cevap 1 puan."),
- ("Yalnız zerdeçallı kâğıt kullanılsaydı hangi sıvılar birbirinden ayırt edilemezdi? Neden?","R ve S; zerdeçal asidik ve nötr ortamda aynı renkte (sarı) kalır.",2,
+ ("Yalnız zerdeçallı kâğıt kullanılsaydı birbirinden ayırt edilemeyecek sıvıları nedeniyle yazınız.","R ve S; zerdeçal asidik ve nötr ortamda aynı renkte (sarı) kalır.",2,
   "R ve S'yi bulup nedeni yazmayan cevap 1 puan."),
  ("Üç sıvıyı tek bir ayraçla ayırt etmek isteyen bir öğrenciye hangi ayracı önerirsiniz? Beklenen renkleri yazınız.","Kırmızı lahana suyu: P'de yeşil, R'de pembe-kırmızı, S'de mor.",2,
   "Lahana suyunu önerip renklerden en az ikisini doğru yazmayan cevap 1 puan.")],"P53")
 # O4
-GEM["P54"]=("""Two panels side by side showing the same white tablecloth. Panel 1 (left): a large bright yellow stain of turmeric curry sauce on the tablecloth, a spoon beside it. Panel 2 (right): a hand pressing a soapy sponge onto the stain; the area under the foam has turned clearly red-brown, the rest of the stain still yellow. No text, no numbers, no arrows.""",["1","2"])
 o("neden_sonuc","orta",
-"Annesine yardım eden Bilge, sofra örtüsündeki zerdeçallı yemek lekesini sabunlu süngerle silerken lekenin renginin değiştiğini fark ediyor.",
-[("Lekenin renginin değişmesinin nedenini ayraç kavramıyla açıklayınız.","Zerdeçal doğal bir ayraçtır; bazik sabunla karşılaşınca sarıdan kırmızı-kahverengiye döner.",2,
-  "Sabunun bazik olduğunu ya da zerdeçalın ayraç olduğunu tek başına yazan cevap 1 puan."),
- ("Bilge, kırmızı-kahverengi bölgeye sirke damlatırsa ne gözler? Nedenini yazınız.","Leke yeniden sarıya döner; sirke asidiktir, bazik ortamı ortadan kaldırır ve zerdeçal asidik ortamda sarı olur.",3,
-  "Sarıya döneceğini söyleyip nedeni yazmayan cevap 2 puan; yalnız \"rengi değişir\" diyen cevap 1 puan."),
- ("Bu gözlemi evde zerdeçal ayracıyla yapılabilecek bir deneye dönüştürünüz: hangi sıvıları dener, neye bakarsınız?","Zerdeçal tozuyla boyanmış bez ya da kâğıt parçalarına sirke, limon suyu, su, sabunlu su ve karbonatlı su damlatılır; kırmızı-kahverengiye dönen yerlerdeki sıvılar bazik sayılır.",2,
-  "Sıvıları seçip gözlem ölçütünü (kırmızı-kahverengi renk) yazmayan cevap 1 puan.")],"P54")
+"Resim dersinde Bilge'nin kullandığı mor yapıştırıcı çubuk, kâğıda sürülünce mor görünüyor, kuruyunca renksiz oluyor. Ambalajda, yapıştırıcının bazik olduğu ve içindeki boyanın bazik ortamda mor, nötr ve asidik ortamda renksiz göründüğü yazıyor. Yapıştırıcı kururken havadaki karbondioksit nemle birlikte asidik etki gösteriyor.",
+[("Yapıştırıcı kururken rengin kaybolmasını ayraç kavramıyla açıklayınız.","İçindeki boya bir ayraçtır. Karbondioksidin asidik etkisi yapıştırıcının bazikliğini giderir; ortam artık bazik olmadığı için boya mordan renksize döner.",3,
+  "Ortamın değiştiğini yazıp boyanın ayraç olduğunu belirtmeyen cevap 2 puan; yalnız \"kuruduğu için\" diyen cevap 1 puan."),
+ ("Kuruyup renksizleşen yere sabunlu suyla ıslatılmış bir fırça değdirildiğinde gözlenecek değişimi nedeniyle yazınız.","Yer yeniden mor olur; sabunlu su baziktir ve boya bazik ortamda mor görünür.",2,
+  "Morun geri geleceğini yazıp sabunlu suyun bazik olduğunu belirtmeyen cevap 1 puan."),
+ ("Bu boyayla bir sıvının asidik mi nötr mü olduğunun neden bulunamayacağını yazınız.","Boya asidik ve nötr ortamların ikisinde de renksizdir; aynı renk verdiği için bu iki ortamı ayırt etmez.",2,
+  "\"Ayırt etmez\" deyip iki ortamda da renksiz kaldığını yazmayan cevap 1 puan.")])
 # O5
-CIZ["P55"]=renk_tablo(["Bitki suyu","Sirkede","Saf suda","Sabunlu suda"],[["Mor lahana","renk:pembe-kırmızı","renk:mor","renk:yeşil"],["Pancar","renk:kırmızı","renk:kırmızı","renk:kırmızı"],["Böğürtlen","renk:kırmızı","renk:mor","renk:mavi-yeşil"],["Havuç","renk:turuncu","renk:turuncu","renk:turuncu"]],ilk_gen=1.9,gen_h=1.75)
+CIZ["P74"]=renk_tablo(["Ayraç","Hazırlanma","Dayanma süresi","Asit / nötr / baz"],[["Mavi turnusol","Hazır alınır","2 yıl","kırmızı / mavi / mavi"],["Lahana suyu","30 dakika","1 hafta","pembe / mor / yeşil"],["Lahanalı kâğıt","1 gün","2 ay","pembe / mor / yeşil"]],ilk_gen=2.0,gen_h=2.35,fs=8.5)
 o("karsilastirma","orta",
-"Bir botanik kulübü, dört bitkiden elde ettiği suları sirke, saf su ve sabunlu suyla deniyor ve sonuçları tabloya kaydediyor.",
-[("Hangi bitki suları ayraç olarak kullanılabilir? Gerekçesiyle yazınız.","Mor lahana ve böğürtlen; ikisinin rengi de sirkede, saf suda ve sabunlu suda farklıdır.",2,
-  "İki bitkiyi bulup gerekçe yazmayan ya da yalnız birini gerekçesiyle veren cevap 1 puan."),
- ("Pancar suyunun rengi çok koyu olduğu hâlde ayraç olarak kullanılamamasının nedenini açıklayınız.","Pancar suyu üç ortamda da kırmızı kalmıştır; rengi ortamın asitlik-bazlık durumuna göre değişmediği için ayraç değildir. Renkli olmak ayraç olmak için yeterli değildir.",3,
-  "Rengin değişmediğini belirtip \"renkli olmak yetmez\" sonucunu yazmayan cevap 2 puan; yalnız \"ayraç değildir\" diyen cevap 1 puan."),
- ("Böğürtlen suyu ile mor lahana suyunu karşılaştırınız: ikisi bir sıvıyı aynı gruba mı yerleştirir?","Evet; ikisi de asidik sıvıda kırmızımsı, nötrde mor, bazikte yeşilimsi renk alır. Renk tonları biraz farklı olsa da aynı sıvıyı aynı gruba yerleştirir.",2,
-  "\"Evet\" deyip tablodan renk karşılaştırması yapmayan cevap 1 puan.")],"P55")
+"Bir doğa topluluğu, buzdolabı bulunmayan üç haftalık bir gezide göl ve dere sularının asidik, nötr ya da bazik olduğunu belirleyecektir. Topluluk, yanına alacağı ayracı seçmek için üç ayracın özelliklerini tabloya yazmıştır.",
+[("Topluluğa tek bir ayraç öneriniz ve önerinizi tablodan iki bilgiyle destekleyiniz.","Lahanalı kâğıt; 2 ay bozulmadan kaldığı için üç haftalık geziye yeter ve üç ortamda üç farklı renk aldığı için tek başına sonuç verir.",3,
+  "Lahanalı kâğıdı seçip bilgilerden yalnız birini kullanan cevap 2 puan; seçimi gerekçesiz yazan cevap 1 puan."),
+ ("Mavi turnusol kâğıdının bu iş için tek başına neden yeterli olmadığını açıklayınız.","Mavi turnusol nötr ve bazik sularda aynı renkte (mavi) kalır; bu iki ortamı birbirinden ayırt etmez.",2,
+  "\"Hepsini göstermez\" deyip hangi iki ortamı ayıramadığını yazmayan cevap 1 puan."),
+ ("Lahana suyunun lahanalı kâğıttan daha çabuk bozulmasının nedenini yazınız.","Lahana suyu bitkisel maddeler içeren sulu bir karışımdır; sulu ortamda mikroorganizmalar kolay çoğalır ve sıvı bozulur. Kâğıt kurutulduğu için bozulma yavaşlar.",2,
+  "\"Bitkisel olduğu için\" deyip suyun ya da kurutmanın etkisini yazmayan cevap 1 puan.")],"P74")
 # O6
 GEM["P56"]=("""Single panel: a science classroom poster-like scene. A teacher stands next to a table on which there are three glass bottles with dropper caps: one deep purple liquid (red cabbage extract), one bright yellow liquid (turmeric extract), one dark red-brown liquid (black tea). In front of each bottle lie a few white paper strips. Two students look at them. No text, no numbers, no letters.""",["Lahana suyu","Zerdeçal çözeltisi","Siyah çay"])
 o("karar_tasarim","zor",
 "Bir okulun fen laboratuvarında turnusol kâğıdı kalmamış. Öğretmen, öğrencilere çizimdeki üç doğal ayraçtan birini seçerek okul kantinindeki içeceklerin asidik mi nötr mü olduğunu belirleme görevi veriyor.",
-[("Bu görev için hangi ayracı seçersiniz? Seçmediğiniz iki ayracın neden uygun olmadığını da yazınız.","Lahana suyu seçilmelidir; asidik (pembe-kırmızı) ve nötr (mor) ortamda farklı renk alır. Zerdeçal asidik ve nötr ortamda aynı renkte (sarı) kalır. Siyah çay asidik ortamda açılır ama koyu rengi nötr ortamda karşılaştırmayı zorlaştırır ve bazik ortamda belirgin bir renk vermez.",3,
+[("Bu görev için en uygun ayracı gerekçesiyle seçiniz ve diğer iki ayracın neden uygun olmadığını açıklayınız.","Lahana suyu seçilmelidir; asidik (pembe-kırmızı) ve nötr (mor) ortamda farklı renk alır. Zerdeçal asidik ve nötr ortamda aynı renkte (sarı) kalır. Siyah çay asidik ortamda açılır ama koyu rengi nötr ortamda karşılaştırmayı zorlaştırır ve bazik ortamda belirgin bir renk vermez.",3,
   "Lahana suyunu doğru gerekçeyle seçip zerdeçalın uygun olmama nedenini yazan ama çayı açıklamayan cevap 2 puan; yalnız lahana suyunu gerekçesiyle seçen cevap 1 puan."),
  ("Seçtiğiniz ayraçla içeceklerin test edilmesinde dikkat edilecek iki güvenlik ya da doğruluk kuralı yazınız.","İçeceklerin tadına bakılmaz (deney kabına alınanlar içilmez); her içeceğe eşit miktarda ayraç eklenir; damlalık her seferinde yıkanır; karşılaştırma için saf sulu bir bardak kullanılır (herhangi ikisi).",2,
   "Yalnız bir kural yazan cevap 1 puan."),
@@ -746,6 +746,7 @@ o("deney_yorumlama","kolay",
   "Kaynağı (liken) doğru yazıp tartışma yapmayan cevap 1 puan.")],"P57")
 # O8
 CIZ["P58"]=cubuklar(["Pembe-\nkırmızı","Mor","Yeşil","Kararsız"],[12,4,10,4],"Öğrenci sayısı",renk=["pembe-kırmızı","mor","yeşil","gri"],ylim=(0,14),gen=(4.6,2.8),xl="Tahmin edilen renk")
+CIZ["P58"]=(lambda c:((lambda ax:(c[0](ax),ax.set_yticks(range(0,15,2)))),c[1]))(CIZ["P58"])
 o("veri_yorumlama","orta",
 "Öğretmen, sabunlu suya lahana suyu eklemeden önce 30 öğrenciden oluşacak rengi tahmin etmelerini istiyor; sonuçlar grafikte gösterilmiştir.",
 [("Doğru tahmin yapan öğrenci sayısını gerekçesiyle yazınız.","10 öğrenci; sabunlu su baziktir ve lahana suyu bazik ortamda yeşil olur.",2,
@@ -755,22 +756,21 @@ o("veri_yorumlama","orta",
  ("Mor tahmini yapan öğrencilere tahminlerini sınamaları için bir deney öneriniz.","Eşit miktarda saf suya ve sabunlu suya aynı miktarda lahana suyu ekleyip renkleri karşılaştırmak; sabunlu sudaki renk saf sudaki mordan farklıysa tahmin çürütülür.",2,
   "Deney önerip karşılaştırma tüpünü (saf su) belirtmeyen cevap 1 puan.")],"P58")
 # O9
-GEM["P59"]=("""Single panel: a garden with two flowering hydrangea bushes of the same variety planted side by side, separated by a small stone path. The left bush has clearly blue flowers, the right bush has clearly pink flowers. In the foreground a gardener kneels holding a small trowel and a bag of white garden lime. No text, no numbers, no arrows.""",["Sol bahçe","Sağ bahçe"])
 o("model_benzetme","zor",
-"Bir bahçıvan, aynı tür ortancaların sol bahçede mavi, sağ bahçede pembe açtığını gösteriyor. Bu tür ortanca asidik toprakta mavi, bazik toprakta pembe çiçek açar.",
-[("İki bahçenin toprağı asitlik-bazlık bakımından nasıldır? Açıklayınız.","Sol bahçenin toprağı asidik (mavi çiçek), sağ bahçenin toprağı baziktir (pembe çiçek).",2,
-  "Bahçelerden yalnız birini doğru açıklayan cevap 1 puan."),
- ("Ortancanın bir ayraca benzetilmesinin uygun ve uygun olmayan yönlerini birer tane yazınız.","Uygun yönü: ortamın (toprağın) asitlik-bazlık durumuna göre farklı renk alması. Uygun olmayan yönü: renk değişimi hemen değil bitki büyürken ortaya çıkar; ortanca bir sıvıya eklenip kullanılamaz.",3,
-  "Uygun yönü doğru yazıp uygun olmayan yönü yazmayan cevap 2 puan; yalnız \"renk değiştirir\" diyen cevap 1 puan."),
- ("Bahçıvan elindeki kireci sol bahçeye serperse ortancaların çiçek rengi sonraki yıllarda nasıl değişebilir? Nedenini yazınız.","Pembeye doğru değişebilir; kireç bazik olduğu için toprağın asitliğini azaltır.",2,
-  "Değişimi doğru yönde verip nedenini yazmayan cevap 1 puan.")],"P59")
+"Teknoloji kulübü, ayraç kâğıdının rengini algılayan bir robot yapıyor. Robot zerdeçallı kâğıtla çalışıyor ve iki kurala uyuyor: Kâğıt sarıysa ekrana \"ASİDİK\", kırmızı-kahverengiyse \"BAZİK\" yazıyor.",
+[("Kâğıt saf suya batırıldığında robotun ekrana ne yazacağını ve bunun neden yanlış olduğunu açıklayınız.","Zerdeçal saf suda sarı kalır, robot \"ASİDİK\" yazar. Bu yanlıştır; saf su nötrdür, zerdeçal asidik ve nötr ortamda aynı renkte kaldığı için birinci kural nötr ortamı hesaba katmamıştır.",3,
+  "Robotun \"ASİDİK\" yazacağını ve saf suyun nötr olduğunu yazıp zerdeçalın iki ortamda da sarı kaldığını belirtmeyen cevap 2 puan; yalnız ekrandaki yazıyı doğru veren cevap 1 puan."),
+ ("Robot kırmızı lahana suyu emdirilmiş kâğıtla çalışsaydı üç ortamı ayırt etmesi için gereken kuralları yazınız.","Pembe-kırmızıysa \"ASİDİK\", morsa \"NÖTR\", yeşilse \"BAZİK\".",2,
+  "Üç kuraldan ikisini doğru yazan cevap 1 puan."),
+ ("Zerdeçallı kâğıdı değiştirmeden birinci kuralı doğru sonuç verecek biçimde düzeltiniz.","Kâğıt sarıysa ekrana \"ASİDİK YA DA NÖTR\" (ya da \"BAZİK DEĞİL\") yazılmalıdır.",2,
+  "Kurala nötr ortamı ekleyip hangi renkte yazılacağını belirtmeyen cevap 1 puan.")])
 # O10
 CIZ["P60"]=sema(["Sıvıya\nzerdeçal\nkâğıdı batır","Kırmızı-\nkahve oldu\nmu?","Sıvıya mavi\nturnusol\nbatır","Kırmızı\noldu mu?"],gen=(6,1.45),w=1.75,h=1.0,renk="#fff8e1",kenar="#ff8f00")
 o("surec_siralama","zor",
 "Bir öğrenci, bilinmeyen sıvıları iki ayraçla sınıflandırmak için akış şeması hazırlıyor. Şemadaki soruların \"Evet\" ve \"Hayır\" dalları henüz çizilmemiştir.",
-[("2. kutudaki soruya \"Evet\" cevabı veren sıvı için hangi sonuç yazılmalıdır? Neden?","Sıvı baziktir; zerdeçal yalnız bazik ortamda kırmızı-kahverengiye döner. Bu sıvı için 3. adıma geçmeye gerek yoktur.",2,
+[("2. kutudaki sorunun cevabı \"Evet\" olduğunda sıvı için yazılması gereken sonucu nedeniyle belirtiniz.","Sıvı baziktir; zerdeçal yalnız bazik ortamda kırmızı-kahverengiye döner. Bu sıvı için 3. kutuya geçmeye gerek yoktur.",2,
   "\"Bazik\" sonucunu gerekçesiz veren cevap 1 puan."),
- ("2. kutuya \"Hayır\", 4. kutuya \"Evet\" ve \"Hayır\" cevapları veren sıvılar için sonuçları yazınız.","2: Hayır, 4: Evet → asidik. 2: Hayır, 4: Hayır → nötr.",3,
+ ("2. kutunun cevabı \"Hayır\" olan bir sıvı için 4. kutunun cevabının \"Evet\" ve \"Hayır\" olduğu iki durumda yazılacak sonuçları ayrı ayrı belirtiniz.","2: Hayır, 4: Evet → asidik. 2: Hayır, 4: Hayır → nötr.",3,
   "İki sonucu doğru verip gerekçe yazmayan cevap 2 puan; yalnız birini doğru veren cevap 1 puan."),
  ("Bu şemayı yalnız kırmızı lahana suyu kullanarak kısaltınız. Kaç soru yeterli olur?","Lahana suyu eklenir; renk pembe-kırmızıysa asidik, morsa nötr, yeşilse baziktir. Tek bir renk gözlemi (ya da en fazla iki soru) yeterlidir.",2,
   "Lahana suyunun üç rengini doğru yazıp soru sayısını belirtmeyen cevap 1 puan.")],"P60")
@@ -796,13 +796,14 @@ o("tanilayici_agac","orta",
   "Kısmi puan yoktur.")],"P62")
 # O13
 CIZ["P63"]=cizgiler([0,1,2,3,4,5],[[0,0,0,1,2,2]],[""],"Eklenen sabunlu su (damla)","Renk kodu",ylim=(-.3,2.5),gen=(5,2.9))
+CIZ["P63"]=(lambda c:((lambda ax:(c[0](ax),ax.set_yticks([0,1,2]))),c[1]))(CIZ["P63"])
 o("grafik_yorumlama","zor",
 "Bir öğrenci, pembe-kırmızı renkli limonlu lahana suyuna damla damla sabunlu su ekliyor ve rengi kodluyor: pembe-kırmızı = 0, mor = 1, yeşil = 2. Sonuçlar grafikte verilmiştir (temsilî veriler).",
 [("Kaçıncı damladan sonra karışım nötr olmuştur? Grafikten gösteriniz.","3. damladan sonra; renk kodu 1 (mor) olmuştur.",1,
   "Kısmi puan yoktur."),
  ("İlk iki damlada renk neden değişmemiştir? Açıklayınız.","Karışımdaki limon asidi fazladır; ilk damlalardaki az miktarda baz asidin etkisini gidermeye yetmemiş, ortam asidik kalmıştır.",3,
   "Asidin fazla olduğunu belirtip bazın yetersizliğini açıklamayan cevap 2 puan; yalnız \"hâlâ asidik\" diyen cevap 1 puan."),
- ("Deney limon yerine sirkeyle tekrarlanırsa grafiğin biçimi hakkında ne söylenebilir? Neyin aynı tutulması gerekir?","Biçim benzer olur (önce pembe-kırmızı, sonra mor, sonra yeşil) ama renk değişimleri farklı damla sayılarında görülebilir; karşılaştırma için asit ve lahana suyu miktarları ile damla büyüklüğü aynı tutulmalıdır.",3,
+ ("Deney limon yerine sirkeyle tekrarlanırsa grafiğin biçiminin nasıl olacağını açıklayınız ve karşılaştırma için aynı tutulması gerekenleri yazınız.","Biçim benzer olur (önce pembe-kırmızı, sonra mor, sonra yeşil) ama renk değişimleri farklı damla sayılarında görülebilir; karşılaştırma için asit ve lahana suyu miktarları ile damla büyüklüğü aynı tutulmalıdır.",3,
   "Benzer biçimi ve değişebilecek damla sayısını yazıp aynı tutulacakları belirtmeyen cevap 2 puan; yalnız biçimin benzer olacağını yazan cevap 1 puan.")],"P63")
 # O14
 GEM["P64"]=("""Single panel: a classroom with a whiteboard (blank, no writing). Three students stand at the front, each holding one object: the first holds a glass of purple red-cabbage juice, the second holds a strip of yellow turmeric paper, the third holds a blue test paper strip. Each student has an empty speech bubble above the head (no text inside). The teacher sits at the side listening. No text, no numbers, no letters.""",["Gül","Hasan","İrem"])
@@ -812,7 +813,7 @@ o("gorus_degerlendirme","orta",
   "İki öğrenciyi bulup yalnız biri için gerekçe yazan cevap 2 puan; yalnız bir öğrenciyi gerekçesiyle veren cevap 1 puan."),
  ("Yanlış görüşü düzeltiniz.","Hasan yanılıyor: zerdeçal asidik ve nötr ortamda sarı kalır; sarı kalması sıvının asidik ya da nötr olduğunu gösterir, kesin asidik olduğunu göstermez.",2,
   "Hasan'ı bulup düzeltmeyi yapmayan cevap 1 puan."),
- ("Hasan'ın sıvısının asidik mi nötr mü olduğunu anlaması için ne yapması gerekir?","Sıvıyı mavi turnusolle ya da lahana suyuyla da denemelidir; mavi turnusol kırmızıya dönerse ya da lahana suyu pembe-kırmızı olursa sıvı asidiktir.",2,
+ ("Hasan'ın, sıvısının asidik mi nötr mü olduğunu anlamak için yapması gereken ek denemeyi beklenen sonucuyla yazınız.","Sıvıyı mavi turnusolle ya da lahana suyuyla da denemelidir; mavi turnusol kırmızıya dönerse ya da lahana suyu pembe-kırmızı olursa sıvı asidiktir.",2,
   "İkinci bir ayraç önerip beklenen sonucu yazmayan cevap 1 puan.")],"P64")
 # O15
 o("hipotez_sinama","zor",

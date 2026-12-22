@@ -120,9 +120,9 @@ q("veri_yorumlama","tablolu","kolay",
  "Kırılma açısı her ölçümde gelme açısının yarısı kadardır.",
  "Gelme açısı sıfır olduğunda ışık en çok kırılır."],
 [None,"Tabloda kırılma açısı 0°, 13°, 25°, 35°, 41° diye sürekli artmaktadır.",
- "20°'ye karşı 13°, 60°'a karşı 35° yarı değildir; tek bir sayı ilişkisi aramak veriyle uyuşmaz.",
+ "20°'ye karşı 13°, 60°'ye karşı 35° yarı değildir; tek bir sayı ilişkisi aramak veriyle uyuşmaz.",
  "Gelme açısı 0° iken kırılma açısı da 0°'dir; ışık doğrultusunu değiştirmemiştir."],
-"Tabloda gelme açısı 0°'den 80°'ye çıkarken kırılma açısı 0°'den 41°'ye çıkmaktadır; iki açı birlikte artar. Eğik gelişlerin hepsinde kırılma açısı gelme açısından küçüktür, çünkü ışık havadan cama geçerken normale yaklaşır. 1. ölçümde ışık dik geldiği için hiç kırılmamıştır; D seçeneği bu satırı yanlış okur.","P03")
+"Tabloda gelme açısı 0°'den 80°'ye çıkarken kırılma açısı 0°'den 41°'ye çıkmaktadır; iki açı birlikte artar. Eğik gelişlerin hepsinde kırılma açısı gelme açısından küçüktür, çünkü ışık havadan cama geçerken normale yaklaşır. 1. ölçümde ışık dik geldiği için hiç kırılmamıştır; D seçeneği bu satırı yanlış okur.","P03",kurgu="KG3",islev="Öğrenci ölçülen gelme ve kırılma açıları bilgisini yalnız görselden alır.")
 # 4
 def _p04(ax):
     x=[0,20,40,60,80]
@@ -171,7 +171,7 @@ def _p06(ax):
     # göz
     ax.add_patch(matplotlib.patches.Ellipse((gx+.12,gy+.1),.42,.24,fc="white",ec="#333",zorder=4)); ax.add_patch(Circle((gx+.02,gy+.07),.08,fc="#333",zorder=5))
     for lab,(x,y) in {"K":(px+dx*1.0,dy),"L":(fx+.05,fy),"M":(fx,fy-.8)}.items():
-        ax.plot(x,y,"o",c="#0d47a1",ms=5,zorder=6); ax.text(x-.3,y,lab,fontsize=11,weight="bold",color="#0d47a1",ha="center",va="center")
+        ax.plot(x,y,"o",c="#0d47a1",ms=5,zorder=6); ax.text(x+(-.3 if lab!="L" else .15),y-(0 if lab!="L" else .33),lab,fontsize=11,weight="bold",color="#0d47a1",ha="center",va="center")
     ax.text(W-.1,.25,"Hava",ha="right",fontsize=10,weight="bold"); ax.text(W-.1,-.35,"Su",ha="right",fontsize=10,weight="bold",va="top")
     ax.set_xlim(-W,W); ax.set_ylim(-2.7,2.7); ax.set_aspect("equal"); ax.axis("off")
 CIZ["P06"]=(_p06,(4.2,3.5))
@@ -184,18 +184,26 @@ q("cizim_yorumlama","görselli","orta",
 [None,"Göz, ışığın kırıldığını algılayamaz; cismi ışığın göze geldiği doğrultunun gerisinde görür. Bu yüzden balık gerçek yerinde görünmez.",
  "Sudan havaya geçen ışık normalden uzaklaşır; bu nedenle balık daha derinde değil daha yakında (yüksekte) görünür.",
  "Nokta doğru seçilmiş ama gerekçe yanlıştır; çizimde ışık yüzeyden yansımamış, havaya geçerek kırılmıştır."],
-"Çizimde balıktan çıkan ışık su yüzeyinde normalden uzaklaşarak kırılır ve Aras'ın gözüne ulaşır. Beyin ışığın düz bir çizgi boyunca geldiğini varsaydığı için Aras, gözüne gelen ışının kesikli uzantısı üzerindeki K noktasında bir balık görür. K, balığın gerçek yeri olan L'den daha yüksektedir; bu yüzden sudaki cisimler olduklarından yakında görünür. D seçeneği doğru noktayı verir ama olayı yansımayla açıklar.","P06")
+"Çizimde balıktan çıkan ışık su yüzeyinde normalden uzaklaşarak kırılır ve Aras'ın gözüne ulaşır. Beyin ışığın düz bir çizgi boyunca geldiğini varsaydığı için Aras, gözüne gelen ışının kesikli uzantısı üzerindeki K noktasında bir balık görür. K, balığın gerçek yeri olan L'den daha yüksektedir; bu yüzden sudaki cisimler olduklarından yakında görünür. D seçeneği doğru noktayı verir ama olayı yansımayla açıklar.","P06",kurgu="KG16",islev="Öğrenci noktaların yeri ve ışığın yolu bilgisini yalnız görselden alır.")
 # 7
-q("karar_tercih","uzun şıklı","orta",
-"Bir köyde dere kenarında yaşayan Ömer Dede, torununa mızrakla balık tutmayı öğretiyor. Torun, berrak suda gördüğü balığa tam gördüğü yere nişan alıp ıskalıyor.\n\n**Ömer Dede'nin torununa vereceği en doğru öğüt aşağıdakilerden hangisidir?**",
-["Balığı gördüğün yerin biraz altına nişan al; balıktan gelen ışık sudan havaya geçerken kırıldığı için balık olduğundan yukarıda görünür.",
- "Balığı gördüğün yerin biraz üstüne nişan al; balıktan gelen ışık sudan havaya geçerken kırıldığı için balık olduğundan aşağıda görünür.",
- "Balığı gördüğün yere nişan al ama mızrağı daha hızlı fırlat; ışık kırılmadığı için balık gerçek yerindedir.",
- "Balığı gördüğün yerin biraz altına nişan al; su, balığın görüntüsünü bir ayna gibi yansıttığı için balık yukarıda görünür."],
-[None,"Yön ters kurulmuştur: sudaki cisimler olduklarından derinde değil, daha yakında (yüksekte) görünür.",
- "Balıktan gelen ışık su yüzeyinde kırılır; görünen yer ile gerçek yer aynı değildir.",
- "Öğüdün yönü doğrudur ama gerekçe yansımaya dayanmaktadır; olay ışığın kırılmasıyla açıklanır."],
-"Balıktan gelen ışık sudan havaya eğik geçerken normalden uzaklaşarak kırılır. Göz, ışığın geldiği son doğrultunun gerisinde bir görüntü algıladığı için balık gerçek yerinden daha yüksekte görünür; bu yüzden gerçek balık, görülen yerin biraz altındadır. D seçeneği aynı yöne nişan aldırır, fakat olayı yansımayla açıkladığı için yanlıştır.")
+def _p70(ax):
+    D=2.4; ax.add_patch(Rectangle((-3,-D),7.6,D,fc=RR["Su"],ec="#333",lw=1.2)); ax.plot([0,0],[-D,1.9],c="#666",ls="--",lw=1)
+    a=math.radians(60); ax.plot([-1.9*math.tan(a),0],[1.9,0],c=KIR,lw=2.2); ok(ax,(-1.9*math.tan(a),1.9),(-1.9*math.tan(a)*.45,1.9*.45),KIR)
+    xs=[0,.51*D,.855*D,1.732*D]; ax.plot([0,xs[2]],[0,-D],c=KIR,lw=2.2); ok(ax,(0,0),(xs[2]*.6,-D*.6),KIR)
+    ax.plot([0,xs[3]],[0,-D],c="#999",ls=":",lw=1.4)
+    for i,x in enumerate(xs,1):
+        ax.add_patch(Rectangle((x-.2,-D-.22),.4,.22,fc="#455a64",ec="k",zorder=4)); ax.text(x,-D-.5,str(i),ha="center",va="center",fontsize=11,weight="bold")
+    ax.text(-2.85,.25,"Hava",fontsize=10,weight="bold"); ax.text(-2.85,-.45,"Su",fontsize=10,weight="bold")
+    ax.set_xlim(-3.5,4.8); ax.set_ylim(-3.1,2.1); ax.set_aspect("equal"); ax.axis("off")
+CIZ["P70"]=(_p70,(4.8,3.1))
+q(tip="varsayim",kalip="görselli",z="zor",g="P70",kurgu="KG5",islev="Öğrenci suya giren ışının hangi alıcıya ulaştığını ve alıcıların yerini yalnız görselden alır.",
+k="Robotik kulübündeki Ömer, ışık alıcılarıyla çalışan bir kilit yapıyor. Su dolu saydam kabın tabanına 1, 2, 3 ve 4 numaralı alıcıları yerleştirip yüzeye eğik bir lazer ışını gönderiyor ve ışının yolunu çiziyor. Noktalı çizgi, ışının su olmasaydı izleyeceği yolu gösteriyor. Ömer daha sonra suyu boşaltıp yerine aynı kalınlıkta, sudan daha yoğun saydam bir blok koyuyor.\n\n**Lazerin yeri ve açısı değişmediğine göre ışın bu kez hangi alıcıya ulaşabilir?**",
+sira=True,dogru="2",s=["1","2","3","4"],
+cel=["Yoğunluk arttıkça ışının normal üzerinde gideceğini düşünür; eğik gelen ışık normale yaklaşır ama onunla çakışmaz.",None,
+"Kırılmanın yalnız gelme açısına bağlı olduğunu düşünüp ışının yolunu değiştirmez; ortamın yoğunluğu da kırılmayı etkiler.",
+"Yoğun ortamda ışının doğrultusunu koruyacağını sanır; 4 numaralı alıcı kırılmanın hiç olmadığı yolun ucundadır."],
+coz="Işın havadan suya geçerken normale yaklaşmış ve 3 numaralı alıcıya ulaşmıştır. Sudan daha yoğun bir ortama aynı açıyla gelen ışık normale daha çok yaklaşır. Bu yüzden ışın, 3 numaralı alıcı ile normal arasındaki bir noktaya düşer. Normalin ucundaki 1 numaralı alıcıya ise yalnız dik gelen ışın ulaşabilir. Aradaki tek alıcı 2 numaralı olandır.")
+
 # 8
 CIZ["P07"]=isinlar([dict(ust="Hava",alt="Cam",aci=45,et="1"),dict(ust="Hava",alt="Su",aci=40,yukari=True,kir=24,et="2"),
                      dict(ust="Hava",alt="Su",aci=0,et="3"),dict(ust="Hava",alt="Cam",aci=30,yukari=True,et="4")],gen=(6,1.9),W=2.3)
@@ -213,7 +221,7 @@ q("dy_dizisi","D-Y","orta",
 [None,"Dik gelen ışık hiç kırılmaz; 2. ifadeyi doğru sanan öğrenci bu seçeneği işaretler.",
  "Sudan havaya geçen ışık normalden uzaklaşır; 3. ifade yanlıştır.",
  "Gelme açısı normalden ölçülür; 4. ifade doğrudur. Açıyı yüzeyden ölçen öğrenci bu ifadeye Y der."],
-"1. ifade kırılmanın tanımıdır (D). Dik gelen ışık doğrultu değiştirmez, bu yüzden 2. ifade yanlıştır (Y). Sudan havaya eğik geçen ışık normalden uzaklaşır; 3. ifade yanlıştır (Y). 4. ifade gelme açısının doğru tanımıdır (D), 5. ifade ise prizmada beyaz ışığın renklerine ayrılmasını anlatır (D). En güçlü çeldirici, dik gelen ışığın en çok kırıldığını sanan öğrencinin seçtiği B'dir.")
+"1. ifade kırılmanın tanımıdır (D). Dik gelen ışık doğrultu değiştirmez, bu yüzden 2. ifade yanlıştır (Y). Sudan havaya eğik geçen ışık normalden uzaklaşır; 3. ifade yanlıştır (Y). 4. ifade gelme açısının doğru tanımıdır (D), 5. ifade ise prizmada beyaz ışığın renklerine ayrılmasını anlatır (D). En güçlü çeldirici, dik gelen ışığın en çok kırıldığını sanan öğrencinin 2. ifadeye D demesidir.",kurgu="KG4")
 # 10
 CIZ["P08"]=agac(["Işık sudan havaya eğik geçerken normalden uzaklaşır.",
                  "Yüzeye dik gelen ışık doğrultusunu değiştirmez.","Işık havadan cama eğik geçerken normale yaklaşır.",
@@ -250,13 +258,14 @@ q("model_benzetme","uzun şıklı","kolay",
  "Gökkuşağı için güneş ışığının su damlalarından geçmesi gerekir; bulutlu havada ve birikintide bu koşul sağlanmaz."],
 "Gökkuşağı, güneş ışığının havadaki su damlalarına girip çıkarken kırılması ve renklerine ayrılmasıyla oluşur; bu sırada Güneş gözlemcinin arkasındadır. Hortumla püskürtülen ince su zerrecikleri yağmur damlalarının yerini tutar ve güneş arkadayken küçük bir gökkuşağı görülür. Ayna seçeneği ışıkla yapılan bir etkinlik olduğu için çekici görünür, ancak yansıma kırılmanın modeli değildir.")
 # 13
-q("gorus_degerlendirme","bağlam","kolay",
-"Bir yüzme havuzunun kenarında duran üç arkadaş, havuzun dibindeki fayansları izlerken konuşuyor.\nEce: \"Havuz bize olduğundan daha sığ görünüyor; bu yüzden derinliği gözle tahmin etmek tehlikeli olabilir.\"\nBerk: \"Havuz sığ görünüyor çünkü su, dipteki fayansları yukarı doğru itiyor.\"\nCan: \"Dipten gelen ışık sudan havaya geçerken kırıldığı için dip olduğundan yakın görünüyor.\"\n\n**Arkadaşlardan hangilerinin söyledikleri bilimsel olarak doğrudur?**",
-["Ece ve Can","Yalnız Ece","Berk ve Can","Ece, Berk ve Can"],
-[None,"Can'ın açıklaması da doğrudur; dipten gelen ışığın kırılması havuzun sığ görünmesinin nedenidir.",
- "Berk'in açıklaması yanlıştır; su fayansları hareket ettirmez, yalnız onlardan gelen ışığın yolu değişir.",
- "Berk, görünen ile gerçek konumu karıştırmaktadır; fayanslar yerinden oynamaz."],
-"Havuzun dibinden gelen ışık sudan havaya eğik geçerken normalden uzaklaşarak kırılır; göz bu ışığın uzantısında daha yüksekte bir dip algılar. Can bu nedeni doğru açıklamış, Ece de bunun güvenlik açısından sonucunu doğru söylemiştir. Berk'in görüşü yaygın bir yanılgıdır: değişen, nesnenin yeri değil ondan gelen ışığın izlediği yoldur.")
+q(tip="karsilastirma",kalip="bağlam",z="kolay",kurgu="KG2",
+k="Işıklı su gösterisi hazırlayan bir teknisyen, tek renkli yeşil bir ışını havuzun yüzeyine eğik olarak gönderiyor. Havuzun yan camından bakan Ece, ışının havadaki ve sudaki bölümlerini karşılaştırıyor.\n\n**Ece'nin karşılaştırması sonunda ışınla ilgili yazabileceği sonuç hangisidir?**",
+s=["Doğrultusu değişmiş, rengi değişmemiştir.","Rengi değişmiş, doğrultusu değişmemiştir.","Doğrultusu da rengi de değişmiştir.","Doğrultusu da rengi de değişmemiştir."],
+cel=[None,"Suyun ışığı boyadığını, ışığın ise her ortamda aynı doğrultuda gittiğini düşünür.",
+"Prizmadaki renkleri hatırlayıp her kırılmada renk oluşacağını sanır; tek renkli ışık ayrılacak başka renk içermez.",
+"Işının eğik geldiğini gözden kaçırır; doğrultunun korunması yalnız dik gelişte görülür."],
+coz="Işın havadan suya eğik geçerken kırılır ve normale yaklaşır; bu yüzden sudaki doğrultusu havadakinden farklıdır. Prizmada renklerin görülmesi, beyaz ışığın farklı renkleri içermesinden kaynaklanır. Burada gönderilen ışık tek renklidir; suya geçince yine yeşildir. Sonuçta doğrultu değişir, renk değişmez.")
+
 # 14
 CIZ["P10"]=isinlar([dict(ust="Hava",alt="K",aci=50,n=(1,1.3),ra="#e8f5e9",et="1"),dict(ust="Hava",alt="L",aci=50,n=(1,2.0),ra="#c8e6c9",et="2"),
                      dict(ust="Hava",alt="M",aci=50,n=(1,1.6),ra="#dcedc8",et="3")],gen=(6,2.15),W=2.3)
@@ -413,7 +422,7 @@ ONC,["II de doğrudur; çizimlerde gelme açısı büyüdükçe kırılma açıs
  None,
  "I ve III'ü birlikte seçen öğrenci, büyüyen kırılma açısını normale az yaklaşma diye yorumlamıştır.",
  "I de doğrudur; 1. çizimde ışın kırılmadan geçmiştir."],
-"1. çizimde ışık yüzeye dik gelmiş ve doğrultusunu değiştirmemiştir (I doğru). 2. ve 3. çizimler karşılaştırılınca gelme açısı 30°'den 60°'a çıkınca kırılma açısı da yaklaşık 19°'den 35°'e çıkmıştır (II doğru). Gelen ışın ile kırılan ışın arasındaki sapma 2. çizimde yaklaşık 11°, 3. çizimde yaklaşık 25°'dir; ışın normale daha az değil daha çok yaklaşmıştır, III yanlıştır.","P19",sira=True,dogru="I ve II")
+"1. çizimde ışık yüzeye dik gelmiş ve doğrultusunu değiştirmemiştir (I doğru). 2. ve 3. çizimler karşılaştırılınca gelme açısı 30°'den 60°'ye çıkınca kırılma açısı da yaklaşık 19°'den 35°'e çıkmıştır (II doğru). Gelen ışın ile kırılan ışın arasındaki sapma 2. çizimde yaklaşık 11°, 3. çizimde yaklaşık 25°'dir; ışın normale daha az değil daha çok yaklaşmıştır, III yanlıştır.","P19",sira=True,dogru="I ve II",kurgu="KG3",islev="Öğrenci gelme ve kırılma açıları bilgisini yalnız görselden alır.")
 # 25
 CIZ["P20"]=tablo(["Ölçüm","Işığın geçişi","Gelme açısı","Kırılma açısı"],[["1","Havadan suya","40°","29°"],["2","Havadan cama","40°","25°"],["3","Sudan cama","40°","35°"],["4","Havadan elmasa","40°","15°"]],gen=(5.2,2.0))
 q("veri_yorumlama","tablolu","zor",
@@ -488,14 +497,16 @@ q("olumsuz_kok","görselli","kolay",
  "Gökkuşağı, güneş ışığının yağmur damlalarında kırılıp renklerine ayrılmasıyla oluşur."],
 "1. fotoğraftaki kırık görünen kaşık, 3. fotoğraftaki olduğundan sığ görünen dere ve 4. fotoğraftaki gökkuşağı, ışığın bir saydam ortamdan diğerine geçerken kırılmasıyla açıklanır. 2. fotoğraftaki dağların ve ağaçların göl yüzeyindeki ters görüntüsü ise ışığın durgun su yüzeyinden yansımasıyla oluşur; bu ışık başka bir ortama geçmez. Su yüzeyi her iki olayda da rol aldığı için bazı öğrenciler 1 ile 2'yi karıştırabilir.","P24")
 # 30
-CIZ["P25"]=tablo(["Satır","Işığın geçişi","Geliş biçimi","Defne'nin kaydı"],[["1","Havadan suya","Eğik","Normale yaklaştı"],["2","Camdan havaya","Eğik","Normalden uzaklaştı"],["3","Havadan cama","Dik","Kırılmadan geçti"],["4","Sudan havaya","Eğik","Normale yaklaştı"],["5","Havadan elmasa","Eğik","Normale yaklaştı"]],gen=(6,2.6))
-q("hata_bulma","tablolu","orta",
-"Defne, ışık kutusuyla yaptığı gözlemleri bir tabloya kaydediyor. Öğretmeni, tabloyu kontrol ederken satırlardan birinde ışığın davranışının yanlış kaydedildiğini fark ediyor.\n\n**Defne'nin tablosunda hangi satırdaki kayıt hatalıdır?**",
-["4","2","3","5"],
-[None,"Camdan havaya, yani çok yoğundan az yoğuna eğik geçen ışık normalden uzaklaşır; kayıt doğrudur.",
- "Dik gelen ışık kırılmadan geçer; kayıt doğrudur.",
- "Elmas havadan çok daha yoğundur; havadan elmasa eğik geçen ışık normale yaklaşır."],
-"Tabloda 1, 3 ve 5. satırlar ışığın az yoğundan çok yoğuna geçişini ya da dik gelişini, 2. satır da çok yoğundan az yoğuna geçişini doğru anlatır. 4. satırda ışık sudan havaya, yani çok yoğun ortamdan az yoğun ortama eğik geçmektedir; ışık normalden uzaklaşmalıdır, oysa Defne \"normale yaklaştı\" yazmıştır. 2. satırı hatalı sanan öğrenci, ışığın her geçişte normale yaklaştığını düşünmektedir.","P25")
+
+CIZ["P71"]=tablo(["Ölçüm","Gelme açısı","Deftere yazılan açı"],[["1","20°","13°"],["2","40°","25°"],["3","50°","59°"],["4","60°","35°"]],gen=(4.6,2.0))
+q(tip="hata_bulma",kalip="tablolu",z="zor",g="P71",kurgu="KG4",islev="Öğrenci dört ölçümde yazılan açı değerlerini yalnız görselden alır.",
+k="Defne, ışık kutusuyla havadan cam bloğa ışın gönderip kırılma açılarını ölçüyor. Defterini kontrol eden öğretmeni, bir ölçümde açının normal yerine cam yüzeyinden başlanarak okunduğunu söylüyor.\n\n**Defne'nin hatalı okuduğu ölçüm ve bu ölçümdeki gerçek kırılma açısı hangi seçenekte verilmiştir?**",
+s=["3. ölçüm – 31°","3. ölçüm – 40°","4. ölçüm – 55°","2. ölçüm – 65°"],
+cel=[None,"Hatalı ölçümü bulur ama 90°'den yazılan açıyı değil gelme açısını çıkarır: 90 − 50 = 40 der.",
+"En büyük gelme açılı satırı hatalı sayıp 90 − 35 = 55 bulur; 35° ise gelme açısından küçüktür ve düzene uyar.",
+"Düzenin bozulduğu satırı aramadan ikinci ölçümü dönüştürür: 90 − 25 = 65; camda kırılma açısı gelme açısını geçemez."],
+coz="Havadan cama eğik geçen ışık normale yaklaşır; kırılma açısı gelme açısından küçük olmalıdır. 3. ölçümde ise 59° > 50° yazılmıştır; hatalı okuma budur. Normal yüzeye dik olduğundan yüzeyle yapılan açı ile normalle yapılan açının toplamı 90°'dir. Gerçek kırılma açısı 90 − 59 = 31°'dir. Bu değer, 25° ile 35° arasında kaldığı için diğer ölçümlerin düzenine de uyar.")
+
 # 31
 def _p27(ax):
     for k,(x0,ust,alt,gi,ki) in enumerate(((0,"K","L",(2,-4),(4,-4)),(10,"M","N",(4,-4),(2,-4)))):
@@ -515,7 +526,7 @@ q("karsilastirma","görselli","orta",
 [None,"İki çizimde de yoğunluk ilişkisi ters kurulmuştur; kırılan ışın normalden uzaklaşıyorsa ışık az yoğun ortama geçmiştir.",
  "2. çizimde ışın N'de normale yaklaşmıştır (4 kareden 2 kareye); N daha yoğundur.",
  "1. çizimde ışın L'de normalden uzaklaşmıştır (2 kareden 4 kareye); L daha az yoğundur."],
-"Işının normalden ne kadar uzaklaştığı, aynı dikey mesafede kaç kare yana kaydığına bakılarak karşılaştırılabilir. 1. çizimde ışın K'de 4 karelik inişte 2 kare, L'de ise 4 kare yana gitmektedir; ışın normalden uzaklaşmış, yani K'den daha az yoğun olan L'ye geçmiştir. 2. çizimde ışın M'de 4 kare, N'de 2 kare yana gitmektedir; normale yaklaştığı için N daha yoğundur. Çizimlerden yalnız birini doğru yorumlayan öğrenci C ya da D'yi seçer.","P26")
+"Işının normalden ne kadar uzaklaştığı, aynı dikey mesafede kaç kare yana kaydığına bakılarak karşılaştırılabilir. 1. çizimde ışın K'de 4 karelik inişte 2 kare, L'de ise 4 kare yana gitmektedir; ışın normalden uzaklaşmış, yani K'den daha az yoğun olan L'ye geçmiştir. 2. çizimde ışın M'de 4 kare, N'de 2 kare yana gitmektedir; normale yaklaştığı için N daha yoğundur. Çizimlerden yalnız birini doğru yorumlayan öğrenci, ortam çiftlerinden birinin sırasını ters yazar.","P26",kurgu="KG7",islev="Öğrenci ışınların karelere göre kayma miktarı bilgisini yalnız görselden alır.")
 # 32
 def _p28(ax):
     ad=["Buz\n(katı)","Su\n(sıvı)","Gliserin\n(sıvı)","Cam\n(katı)","Elmas\n(katı)"]; v=[33,32,29,28,17]
@@ -552,7 +563,7 @@ q("esleştirme","görselli","orta",
 [None,"Harf sırası ışın sırasıyla aynı sanılmıştır; kırılan ışınların normalle yaptığı açılara bakılmalıdır.",
  "En büyük gelme açısı en küçük kırılma açısıyla eşleştirilmiştir; iki açı birlikte artar.",
  "2 ve 3 karıştırılmıştır; normale en uzak gelen 3 numaralı ışın, sudaki en eğik ışın olan L'ye karşılık gelir."],
-"Havadan suya geçen ışıkta gelme açısı büyüdükçe kırılma açısı da büyür, ama her zaman gelme açısından küçük kalır. Normale en yakın gelen 1 numaralı ışın sudaki normale en yakın ışın olan M'ye, ortadaki 2 numaralı ışın K'ye, normalle en büyük açıyı yapan 3 numaralı ışın da sudaki en eğik ışın olan L'ye karşılık gelir. A dışındaki seçenekler ya harf sırasını ışın sırası sanır ya da açıların birlikte arttığını gözden kaçırır.","P28")
+"Havadan suya geçen ışıkta gelme açısı büyüdükçe kırılma açısı da büyür, ama her zaman gelme açısından küçük kalır. Normale en yakın gelen 1 numaralı ışın sudaki normale en yakın ışın olan M'ye, ortadaki 2 numaralı ışın K'ye, normalle en büyük açıyı yapan 3 numaralı ışın da sudaki en eğik ışın olan L'ye karşılık gelir. Yanlış eşleştirmeler ya harf sırasını ışın sırası sanır ya da açıların birlikte arttığını gözden kaçırır.","P28",kurgu="KG7",islev="Öğrenci ışınların normale göre konumu bilgisini yalnız görselden alır.")
 # 34
 q("onculu","öncüllü","kolay",
 "Fen ders kitabındaki \"Kırılma kanunları\" kutusunu özetleyen Eylül, defterine aşağıdaki maddeleri yazıyor.\n\nI. Gelen ışın, kırılan ışın ve normal aynı düzlemdedir.\nII. Az yoğun ortamdan çok yoğun ortama eğik geçen ışık normale yaklaşarak kırılır.\nIII. Ayırma yüzeyine dik gelen ışık en büyük kırılma açısıyla kırılır.\n\n**Eylül'ün yazdığı maddelerden hangileri kırılma kanunlarına uygundur?**",
@@ -562,16 +573,14 @@ ONC,["II de kanunlara uygundur; az yoğun ortamdan çok yoğun ortama eğik geç
  "I de doğrudur; gelen ışın, normal ve kırılan ışın aynı düzlemde bulunur."],
 "Kırılma kanunlarına göre gelen ışın, normal ve kırılan ışın aynı düzlemdedir (I). Işık az yoğundan çok yoğuna eğik geçerken normale yaklaşır, çok yoğundan az yoğuna geçerken normalden uzaklaşır (II). Ayırma yüzeyine dik gelen ışık ise kırılmadan, doğrultusunu koruyarak geçer; III bu kanunla çelişir. III'ü doğru sanan öğrenci \"dik\" geliş ile \"en çok kırılma\"yı karıştırmıştır.",sira=True,dogru="I ve II")
 # 35
-q("olumsuz_kok","bağlam","kolay",
-"Sınav öncesi tekrar yapan Zeynep, ışığın kırılmasıyla ilgili bildiklerini arkadaşına anlatıyor.\n\n**Zeynep'in anlattıklarından hangisi <u>yanlıştır</u>?**",
-["Işık bir saydam ortamda ilerlerken ortamın ortasında kendiliğinden kırılır.",
- "Işığın kırılması, ışık bir saydam ortamdan diğerine geçerken gerçekleşir.",
- "Sudan havaya eğik geçen ışık normalden uzaklaşır.",
- "Yüzeye dik gelen ışık doğrultusunu değiştirmeden geçer."],
-[None,"Bu, kırılmanın doğru tanımıdır; kırılma ortam değişirken olur.",
- "Çok yoğundan az yoğuna eğik geçen ışık normalden uzaklaşır; ifade doğrudur.",
- "Dik gelen ışığın kırılmadığı kırılma kanunlarından biridir; ifade doğrudur."],
-"Işık tek ve türdeş bir saydam ortamda doğrusal olarak yayılır; doğrultu değiştirmesi için başka bir saydam ortama geçmesi gerekir. Bu yüzden A'daki ifade yanlıştır. Diğer üç ifade, kırılmanın ortam değişirken gerçekleştiğini, sudan havaya eğik geçen ışığın normalden uzaklaştığını ve dik gelen ışığın kırılmadığını doğru anlatır.")
+q(tip="olumsuz_kok",kalip="bağlam",z="orta",kurgu="KG9",
+k="Bilgisayar oyunu tasarlayan Zeynep, \"Işık Labirenti\" oyununda bir ışının iki saydam ortamın sınırında nasıl davranacağını programa öğretiyor. Program her sınırda \"normale yaklaş\", \"normalden uzaklaş\" ya da \"düz devam et\" kararlarından birini verecek.\n\n**Programın doğru karar vermesi için aşağıdaki bilgilerden hangisine gereksinimi <u>yoktur</u>?**",
+s=["Işık kaynağının sınıra ne kadar uzak olduğuna","Işının yüzeye eğik mi, dik mi geldiğine","Ortamlardan hangisinin daha yoğun olduğuna","Işığın hangi ortamdan geldiğine"],
+cel=[None,"Dik gelen ışığın kırılmadığını hesaba katmaz; program bu bilgi olmadan \"düz devam et\" kararını veremez.",
+"Yoğunluğun kırılmanın yönünü belirlediğini atlar; yaklaşma mı uzaklaşma mı olacağı bu bilgiyle bulunur.",
+"Yolculuğun yönünü önemsiz sayar; aynı sınırda karşı taraftan gelen ışık ters yönde kırılır."],
+coz="Program önce ışının yüzeye dik gelip gelmediğine bakmalıdır; dik gelen ışık doğrultusunu korur. Eğik gelişte ise ışığın hangi ortamdan geldiği ve hangi ortamın daha yoğun olduğu bilinmelidir. Az yoğundan çok yoğuna geçen ışık normale yaklaşır, tersinde uzaklaşır. Kaynağın sınıra uzaklığı bu kararların hiçbirini değiştirmez.")
+
 # 36
 q("varsayim","bağlam","zor",
 "Bir bilim kurgu öyküsünde, ışığı kırma bakımından suyla tamamen aynı özellikte olan saydam bir cam türü icat ediliyor. Öykünün kahramanı bu camdan yapılmış bir bardağı suyla dolduruyor.\n\n**Bardağın içindeki suyun içinden geçip bardağın cam duvarına eğik ulaşan ışık nasıl ilerlerdi?**",
@@ -589,16 +598,14 @@ q("gorus_degerlendirme","bağlam","zor",
  "Kaan'ın görüşü yanlıştır; Duru ve Lina'nın görüşleri doğrudur."],
 "Kırılma, yoğunlukları farklı iki saydam ortam arasında eğik geçişte olur; ışığın hangi ortamdan hangisine geçtiği yalnız kırılmanın yönünü belirler. Duru bunu doğru söylemiştir: havadan cama geçen ışık normale yaklaşır, camdan havaya geçen ışık normalden uzaklaşır. Lina da dik gelen ışığın kırılmadığını doğru belirtmiştir. Kaan'ın görüşü yaygın bir yanılgıdır; hava az yoğundur ama ışık camdan havaya eğik geçerken yine kırılır.")
 # 38
-q("neden_sonuc","bağlam","kolay",
-"Bir akvaryum mağazasında müşterilere bilgi veren satış görevlisi, akvaryumdaki balıkların dışarıdan bakıldığında olduklarından daha yakında göründüğünü söylüyor.\n\n**Satış görevlisinin sözünü ettiği durumun nedeni aşağıdakilerden hangisidir?**",
-["Balıktan gelen ışığın sudan havaya geçerken kırılması",
- "Balıktan gelen ışığın akvaryumun camından yansıması",
- "Akvaryumdaki suyun balıkları büyütüp yakına taşıması",
- "Balıkların ışığı kendilerinin üretmesi"],
-[None,"Yansıma ışığın geldiği ortama geri dönmesidir; balığı yakında gösteren, ışığın ortam değiştirirken kırılmasıdır.",
- "Su balıkları yerinden oynatmaz; değişen, balıktan gelen ışığın izlediği yoldur.",
- "Balıklar ışık kaynağı değildir; üzerlerine düşen ışığı yansıtırlar."],
-"Balıktan gelen ışık sudan (ve akvaryumun ince camından) havaya geçerken kırılır ve doğrultusu değişir. Göz, ışığın son geldiği doğrultuyu düz bir çizgi olarak geriye uzattığı için balığı gerçek yerinden daha yakında görür. Akvaryum camı ışığın bir kısmını yansıtsa da balığın yakın görünmesini açıklayan olay kırılmadır.")
+q(tip="neden_sonuc",kalip="bağlam",z="orta",kurgu="KG15",
+k="Piknikte yanan mangalın üzerinden karşıya bakan Barış, uzaktaki ağaçların dalgalanıyormuş gibi göründüğünü fark ediyor. Mangalın yanından baktığında ise ağaçlar kıpırtısız görünüyor. Babası, ısınan havanın soğuk havadan daha az yoğun olduğunu ve sürekli yer değiştirdiğini söylüyor.\n\n**Barış'ın ağaçları dalgalanıyormuş gibi görmesinin nedeni aşağıdakilerden hangisidir?**",
+s=["Yoğunluğu farklı hava bölümleri arasında ışığın kırılması","Ağaçlardan gelen ışığın sıcak havadan geri yansıması","Mangalın yaydığı ışığın ağaçların ışığına karışması","Yükselen sıcak havanın ağaçların dallarını oynatması"],
+cel=[None,"Yansıma ile kırılmayı karıştırır; ışık geri dönseydi Barış ağaçları mangalın üzerinden göremezdi.",
+"Işık kaynağının parlaklığını nedene çevirir; kor ışığı ağaçların görünen yerini değiştirmez.",
+"Görüntüyü gerçek hareket sanır; mangalın yanından bakıldığında ağaçların kıpırtısız olduğu görülmektedir."],
+coz="Ağaçlardan gelen ışık, mangalın üzerindeki sıcak ve soğuk hava bölümlerinden geçerek göze ulaşır. Bu bölümlerin yoğunlukları farklı olduğu için ışık birinden ötekine geçerken kırılır. Hava sürekli yer değiştirdiğinden ışığın yolu da durmadan değişir ve ağaçlar dalgalanıyormuş gibi görünür. Yandan bakıldığında ışık bu bölgeden geçmediği için aynı görüntü oluşmaz.")
+
 # 39
 q("surec_siralama","öncüllü","orta",
 "Fen kulübündeki Batu, ışığın havadan suya geçerken izlediği yolu kaydetmek için aşağıdaki adımları karışık olarak not ediyor.\n\n1. Işık kutusunu açıp ışını su dolu yarım daire kabın düz yüzünün ortasına eğik göndermek\n2. Kabı açıölçerli kâğıdın ortasına, düz yüzü kâğıttaki çizgiyle çakışacak biçimde yerleştirmek\n3. Gelen ve kırılan ışınların izini kâğıda çizip açıları normalden ölçmek\n4. Gelme açısını değiştirip ölçümleri tekrarlamak ve sonuçları tabloya yazmak\n\n**Batu'nun adımları hangi sırayla uygulaması gerekir?**",
@@ -627,13 +634,15 @@ q("karar_tercih","bağlam","kolay",
  "Hava dolu kapta ışık aynı ortamda kalır; kırılma görülmez."],
 "Işık havadan geldiğine göre, kırılmanın en belirgin olması için hava ile yoğunluk farkı en büyük olan madde seçilmelidir. Verilen sıraya göre bu madde elmastır; aynı gelme açısında ışık elmasta normale en çok yaklaşır. Hava dolu kap ise ışığın ortam değiştirmediği bir düzenektir.")
 # 42
-q("dy_dizisi","D-Y","zor",
-"Bir sınav hazırlık kitabındaki etkinlikte aşağıdaki ifadelerin doğru (D) ya da yanlış (Y) olduğuna karar verilmesi isteniyor.\n\n1. Işık havadan cama eğik geçerken kırılma açısı gelme açısından küçüktür.\n2. İki ortamın yoğunluk farkı arttıkça eğik gelen ışığın kırılma miktarı artar.\n3. Işık camdan havaya dik çıkarken normalden uzaklaşır.\n4. Kırılan ışın, normalin gelen ışınla aynı tarafında bulunur.\n5. Su dolu bardaktaki kalemin kırık görünmesi, kalemden gelen ışığın kırılmasından kaynaklanır.\n\n**Etkinliği doğru tamamlayan bir öğrencinin cevapları sırasıyla hangisidir?**",
-["D, D, Y, Y, D","D, D, D, Y, D","D, D, Y, D, D","D, Y, Y, Y, D"],
-[None,"Dik gelen ışık hangi yönde ilerlerse ilerlesin kırılmaz; 3. ifade yanlıştır.",
- "Kırılan ışın normalin öbür tarafına geçer; 4. ifadeyi doğru sanan öğrenci çizimlerdeki ışının yolunu dikkatli izlememiştir.",
- "Yoğunluk farkı arttıkça kırılma artar; 2. ifade doğrudur."],
-"Havadan cama geçen ışık normale yaklaştığı için kırılma açısı gelme açısından küçüktür (1: D). Yoğunluk farkı büyüdükçe ışığın doğrultusu daha çok değişir (2: D). Dik gelen ışık kırılmaz (3: Y). Kırılan ışın, normale göre gelen ışının karşı tarafında ilerler (4: Y). Kalemin kırık görünmesi, kalemden gelen ışığın sudan havaya geçerken kırılmasından kaynaklanır (5: D).")
+CIZ["P72"]=tablo(["Ölçüm","Gelme açısı","Kırılma açısı"],[["1","15°","11°"],["2","30°","22°"],["3","45°","32°"],["4","60°","41°"]],gen=(4.2,2.0))
+q(tip="veri_yorumlama",kalip="tablolu",z="zor",g="P72",kurgu="KG10",islev="Öğrenci gelme ve kırılma açılarının değerlerini yalnız görselden alır.",
+k="Sualtı fotoğrafçısı Kaan, havadan suya gönderdiği ışınların açılarını ölçüyor. Yardımcısı ilk ölçümlere bakıp şu kuralı söylüyor: \"Gelme açısı iki katına çıkarsa kırılma açısı da iki katına çıkar.\" Kaan bu kuralın her zaman geçerli olmadığını göstermek istiyor.\n\n**Kaan'ın bunun için karşılaştırması gereken ölçümler hangileridir?**",
+s=["2 ve 4","1 ve 2","1 ve 3","3 ve 4"],
+cel=[None,"Kurala uyan örneği seçer: 15° → 30° olurken 11° → 22° olmuştur; bu ölçümler kuralı destekler.",
+"Gelme açısının iki değil üç katına çıktığı ölçümleri seçer; yardımcının kuralı bu durum için bir şey söylemez.",
+"En büyük iki açıyı karşılaştırır; 45°'den 60°'ye çıkış iki kat değildir, kural bu ölçümlerle sınanamaz."],
+coz="Kuralı çürütmek için gelme açısı iki katına çıktığı hâlde kırılma açısı iki katına çıkmayan bir çift gerekir. Gelme açısı 1. ölçümden 2. ölçüme (15° → 30°) ve 2. ölçümden 4. ölçüme (30° → 60°) iki katına çıkar. İlkinde kırılma açısı 11° → 22° olur ve kurala uyar. İkincisinde 22°'nin iki katı 44° beklenirken 41° ölçülmüştür. Bu yüzden 2 ve 4 numaralı ölçümler kuralı çürütür.")
+
 # 43
 def _p30(ax):
     W=3.2; ax.add_patch(Rectangle((-W,-2.6),2*W,2.6,fc=RR["Su"],ec="none")); ax.plot([-W,W],[0,0],c="#1565c0",lw=1.6)
@@ -734,8 +743,8 @@ q("varsayim","bağlam","orta",
 "Ortamlar ışığın yolunu farklı etkilemeseydi kırılma gerçekleşmezdi; kırılmaya bağlı olaylar da ortadan kalkardı. Kalemin kırık görünmesi, gökkuşağı ve havuzun sığ görünmesi kırılmayla açıklanır. Durgun suda ağaçların ters görüntüsü ise ışığın yüzeyden yansımasıyla oluşur ve kırılmaya bağlı değildir; bu nedenle gözlenmeye devam ederdi.")
 
 # ===================== OYSS =====================
-def o(tip,z,k,p,g=None):
-    d=dict(tip=tip,z=z,k=k,p=p)
+def o(tip,z,k,p,g=None,**e):
+    d=dict(tip=tip,z=z,k=k,p=p); d.update(e)
     if g: d["g"]=g
     O.append(d)
 # O1 — deney tasarlatan
@@ -749,7 +758,7 @@ o("deney_tasarimi","orta",
  ("Malzemeleri kullanarak deneyin adımlarını sırasıyla yazınız.","1) Cam bloğu açıölçerin ortasına, düz yüzü çaplı çizgiyle çakışacak biçimde koymak. 2) Işığı düz yüzün ortasına belirli bir gelme açısıyla (örneğin 40°) göndermek ve kırılma açısını okuyup kaydetmek. 3) Cam bloğun yerine su doldurulmuş plastik kabı aynı yere koyup aynı gelme açısıyla ölçümü tekrarlamak. 4) Farklı gelme açılarında ölçümleri yineleyip sonuçları tabloda karşılaştırmak.",3,
   "Cam ve su için ölçüm yapıldığını doğru sıralayıp gelme açısının aynı tutulduğunu belirtmeyen cevap 2 puan; yalnız \"ışığı gönderir, açıyı ölçerim\" düzeyinde kalan cevap 1 puan.")],"P32")
 # O2
-CIZ["P33"]=tablo(["Gelme açısı","Havadan K'ye kırılma açısı","Havadan L'ye kırılma açısı"],[["20°","15°","8°"],["40°","29°","15°"],["60°","41°","21°"],["80°","48°","24°"]],gen=(5.4,2.0))
+CIZ["P33"]=tablo(["Gelme açısı","Havadan K'ye kırılma açısı","Havadan L'ye kırılma açısı"],[["20°","15°","8°"],["40°","29°","15°"],["60°","41°","21°"],["80°","48°","24°"]],gen=(6.2,2.0))
 o("veri_yorumlama","orta",
 "Bir araştırma görevlisi, ışığı havadan K ve L adlı iki saydam maddeye aynı gelme açılarıyla gönderiyor ve ölçtüğü kırılma açılarını tabloya yazıyor.",
 [("K ve L maddelerinden hangisi daha yoğundur? Tablodan bir veriyle gerekçelendiriniz.","L daha yoğundur; örneğin 40°'lik gelişte kırılma açısı L'de 15°, K'de 29°'dir. Aynı gelme açısında ışık L'de normale daha çok yaklaşmıştır.",2,
@@ -757,7 +766,7 @@ o("veri_yorumlama","orta",
  ("Işık K maddesinden L maddesine eğik geçseydi normale göre nasıl kırılırdı? Açıklayınız.","Normale yaklaşarak kırılırdı; çünkü ışık az yoğun K'den çok yoğun L'ye geçmiş olur.",2,
   "\"Normale yaklaşır\" deyip gerekçe olarak yoğunluk ilişkisini yazmayan cevap 1 puan."),
  ("Işık havadan K'ye 0°'lik gelme açısıyla gönderilseydi kırılma açısı kaç derece olurdu? Nedenini yazınız.","0° olurdu; yüzeye dik gelen ışık doğrultusunu değiştirmeden geçer.",2,
-  "0° cevabını gerekçesiz veren cevap 1 puan; tablodaki değerlerden tahmin yürütüp sıfırdan farklı değer yazan cevap 0 puan.")],"P33")
+  "0° cevabını gerekçesiz veren cevap 1 puan; tablodaki değerlerden tahmin yürütüp sıfırdan farklı değer yazan cevap 0 puan.")],"P33",kurgu="KG3",islev="Öğrenci K ve L için ölçülen kırılma açıları bilgisini yalnız görselden alır.")
 # O3
 GEM["P34"]=("""One panel, side view with a cut-away cross-section of a clear, shallow, calm river. On the left, a barefoot adult fisherman in rolled-up trousers stands on a flat rock at the river bank, holding a long wooden spear raised in both hands, looking down diagonally at a fish in the water in front of him. The water surface is a straight horizontal line; under the water, drawn in cross-section, a single fish swims near the sandy bottom about two metres in front of him. Draw a second, faint, semi-transparent ghost image of the same fish slightly HIGHER and slightly closer to the fisherman than the real fish, to show where the fish appears to him; the real fish is solid and clearly coloured. No rays, no arrows, no text, no numbers.""",["Balıkçı","Görünen balık","Gerçek balık"])
 o("neden_sonuc","orta",
@@ -797,8 +806,8 @@ o("surec_siralama","kolay",
 "Bir çay bahçesinde garsonluk yapan Yusuf, çaylı bardaktaki kaşığın kırık göründüğünü, boş bardaktaki kaşığın ise düz göründüğünü fark ediyor.",
 [("Çaylı bardaktaki kaşığın kırık görünmesinin nedenini ışığın izlediği yolu adım adım anlatarak açıklayınız.","Kaşığa çarpan ışık kaşıktan yansır, çayın içinden geçerek yüzeye ulaşır, çaydan havaya geçerken normalden uzaklaşarak kırılır ve göze ulaşır. Göz ışığın düz bir çizgide geldiğini varsaydığı için kaşığın çaydaki parçasını farklı yerde görür.",3,
   "Kırılmanın çay yüzeyinde ve çaydan havaya geçişte olduğunu belirtip ışığın kaşıktan yansıdığını ya da gözün düz çizgi varsaydığını yazmayan cevap 2 puan; yalnız \"ışık kırılır\" diyen cevap 1 puan."),
- ("Boş bardaktaki kaşığın düz görünmesi, kırık görünmenin nedeni hakkında ne söyler?","Kırık görünmenin nedeni bardağın camı değil çaydır (sıvıdır); ışık sıvıdan havaya geçmediğinde kaşık düz görünür.",2,
-  "Farkın sıvıdan kaynaklandığını söyleyip camın etkisini dışlamayan ya da karşılaştırmayı açıklamayan cevap 1 puan.")],"P37")
+ ("Boş bardaktaki kaşığın düz görünmesinden yararlanarak kırık görünmenin nedeni hakkında bir çıkarım yazınız.","Kırık görünmenin nedeni bardağın camı değil çaydır (sıvıdır); ışık sıvıdan havaya geçmediğinde kaşık düz görünür.",2,
+  "Farkın sıvıdan kaynaklandığını söyleyip camın etkisini dışlamayan ya da karşılaştırmayı açıklamayan cevap 1 puan.")],"P37",kurgu="KG17",islev="Öğrenci kaşığın sıvı içindeki görünümü bilgisini yalnız görselden alır.")
 # O7
 def _p39(ax):
     W=2.6; H=[1.1,1.2,1.2]; ang=[50,25,38]; ad=["Hava","X","Y"]; rk=["#ffffff","#c5cae9","#e8eaf6"]; top=0
@@ -810,23 +819,41 @@ def _p39(ax):
         if i>0: ax.plot([px,px],[py+.5,py-.5],c="#666",ls="--",lw=1)
         px,py=nx,ny
     ax.set_xlim(-W,W); ax.set_ylim(-sum(H)-.05,.05); ax.set_aspect("equal"); ax.axis("off")
-CIZ["P38"]=(_p39,(3.4,2.7))
-o("karsilastirma","orta",
-"Bir camcı ustası, havadan gelen bir ışığı üst üste yapıştırılmış X ve Y adlı iki saydam levhadan geçiriyor ve ışığın izlediği yolu çiziyor.",
-[("Hava, X ve Y ortamlarını yoğunluklarına göre büyükten küçüğe sıralayınız. Gerekçesini yazınız.","X > Y > Hava. Işık havadan X'e geçerken normale çok yaklaşmış, X'ten Y'ye geçerken normalden uzaklaşmıştır; ışının normalle yaptığı açı en küçük X'te, en büyük havadadır.",3,
-  "Sıralamayı doğru verip gerekçe olarak yalnız bir ayırma yüzeyindeki davranışı kullanan cevap 2 puan; X'i en yoğun olarak bulup Y ile havayı karıştıran cevap 1 puan."),
- ("Işık Y'den havaya eğik çıkarken nasıl kırılır? Açıklayınız.","Normalden uzaklaşarak kırılır; çünkü Y havadan daha yoğundur ve ışık çok yoğundan az yoğuna geçmektedir.",2,
-  "\"Normalden uzaklaşır\" deyip yoğunluk ilişkisini gerekçe olarak yazmayan cevap 1 puan.")],"P38")
+
+def _p74(ax):
+    xs=[(0,2.6,"#ffffff","Dışarısı\n(hava)"),(2.6,1.1,"#b9cbd3","1. cam"),(3.7,1.9,"#ffffff","Boşluk\n(hava)"),(5.6,1.1,"#b9cbd3","2. cam"),(6.7,2.6,"#ffffff","Oda\n(hava)")]
+    for x,w,c,e in xs:
+        ax.add_patch(Rectangle((x,0),w,4,fc=c,ec="#555",lw=1)); ax.text(x+w/2,4.45,e,ha="center",va="center",fontsize=9,weight="bold")
+    ax.plot([.5,2.6],[3.6,2.2],c=KIR,lw=2.2); ok(ax,(.5,3.6),(1.7,2.8),KIR)
+    ax.plot([1.7,3.6],[2.2,2.2],c="#666",ls="--",lw=1); ax.text(1.15,2.02,"Normal",fontsize=8.5,color="#444",ha="center",va="center")
+    ax.set_xlim(-.1,9.4); ax.set_ylim(-.1,4.9); ax.set_aspect("equal"); ax.axis("off")
+CIZ["P74"]=(_p74,(5.2,2.8))
+o(tip="cizim_yorumlama",z="zor",g="P74",kurgu="KG5",islev="Öğrenci ışığın sırasıyla hangi ortamlardan geçeceğini yalnız görselden alır.",
+k="Cam ustası Nuri Bey, evlere taktığı çift camlı pencerenin kesitini çırağına çiziyor. İki camın arasında hava dolu bir boşluk var. Nuri Bey, dışarıdan eğik gelen ışığın yalnız ilk bölümünü çiziyor ve gerisini çırağından tamamlamasını istiyor.",
+p=[("Işığın odaya ulaşana kadar geçeceği dört yüzeyin her birinde normale yaklaşacağını mı, normalden uzaklaşacağını mı sırasıyla yazınız.",
+"1. camın dış yüzeyinde normale yaklaşır, 1. camdan boşluğa çıkarken uzaklaşır, 2. cama girerken yaklaşır, 2. camdan odaya çıkarken uzaklaşır.",3,
+"Dört yüzeyden üçünü doğru yazan cevap 2 puan; yalnız ilk iki yüzeyi doğru yazan cevap 1 puan."),
+("Boşluk, camla aynı yoğunlukta ve ışığı aynı biçimde kıran saydam bir sıvıyla doldurulsaydı ışığın kaç yüzeyde kırılacağını gerekçesiyle yazınız.",
+"İki yüzeyde kırılırdı: havadan 1. cama girerken ve 2. camdan odaya çıkarken. Cam ile sıvı arasında fark olmadığı için aradaki iki yüzeyde ışık doğrultusunu korurdu.",2,
+"'İki' yazıp aradaki yüzeylerde neden kırılma olmadığını açıklamayan cevap 1 puan."),
+("Işık pencereye yüzeye dik olarak gelseydi izleyeceği yolu nedeniyle açıklayınız.",
+"Işık dört yüzeyin hepsine dik ulaşır; dik gelen ışık doğrultu değiştirmediği için odaya düz bir çizgi boyunca geçerdi.",2,
+"Düz geçeceğini yazıp dik gelen ışığın kırılmadığını belirtmeyen cevap 1 puan.")])
+
 # O8 — deney tasarlatan
 GEM["P39"]=("""One panel, side view of a darkened classroom. A narrow beam of white sunlight comes through a small slit in a dark window curtain on the left and hits an equilateral triangular glass prism standing on a stand on a desk. On the right, on a white wall/screen, the light coming out of the prism forms a band of rainbow colours in the correct order (red at the top, violet at the bottom). Two students stand at the side watching, seen from the side, normal proportions. No arrows, no text, no numbers.""",["Prizma","Perde"])
-o("deney_tasarimi","zor",
-"Karartılmış bir sınıfta perdedeki küçük bir yarıktan giren güneş ışığı cam prizmadan geçiyor ve karşıdaki beyaz perdede renkli bir şerit oluşuyor. Öğrencilerden Ada, \"Bu renkleri prizmanın camı üretiyor.\" diyor.",
-[("Perdede renkli şerit oluşmasının nedenini açıklayınız.","Güneş ışığı (beyaz ışık) farklı renklerdeki ışıkların karışımıdır. Prizmaya girip çıkarken her renk farklı miktarda kırıldığı için renkler birbirinden ayrılır ve perdede farklı yerlere düşer.",2,
-  "Kırılmayı belirtip renklerin farklı miktarda kırıldığını ya da beyaz ışığın renklerin karışımı olduğunu yazmayan cevap 1 puan."),
- ("Ada'nın düşüncesini sınamak için bir deney tasarlayınız. Kullanacağınız ışığı ve gözleyeceğiniz sonucu yazınız.","Prizmaya beyaz ışık yerine tek renkli bir ışık (örneğin kırmızı lazer) gönderilir. Prizma renk üretiyorsa perdede başka renkler de görülür; yalnız kırmızı bir nokta görülürse prizmanın renk üretmediği, yalnız ışığı kırdığı anlaşılır.",3,
-  "Tek renkli ışık kullanmayı önerip beklenen sonucu ve bu sonucun nasıl yorumlanacağını yazmayan cevap 2 puan; yalnız \"başka bir ışıkla denerim\" diyen cevap 1 puan."),
- ("Doğada prizmaya benzer biçimde beyaz ışığı renklerine ayıran bir olay örneği yazınız ve prizmanın yerini neyin tuttuğunu belirtiniz.","Gökkuşağı; prizmanın yerini havadaki yağmur (su) damlaları tutar.",2,
-  "Gökkuşağını yazıp prizmanın yerini tutan su damlalarını belirtmeyen cevap 1 puan.")],"P39")
+o(tip="gozlem_yorumlama",z="zor",g="P39",kurgu="KG3",islev="Öğrenci perdedeki renklerin yukarıdan aşağıya dizilişini yalnız görselden alır.",
+k="Karartılmış bir sınıfta perdedeki küçük bir yarıktan giren güneş ışığı cam prizmadan geçiyor ve karşıdaki beyaz perdede renkli bir şerit oluşuyor. Öğrencilerden Ada, şeridin en üstündeki ve en altındaki rengi not edip düzenekte bazı değişiklikler yapmayı planlıyor.",
+p=[("Şeridin en üstündeki ve en altındaki rengi yazınız. Işık prizmada aşağı doğru kırıldığına göre bu iki renkten hangisinin daha çok kırıldığını belirtiniz.",
+"En üstte kırmızı, en altta mor vardır. Işık aşağı doğru kırıldığı için ilk doğrultusundan en çok ayrılan, en altta kalan mor ışıktır; en az kırılan kırmızıdır.",3,
+"Renkleri doğru yazıp kırılma miktarlarını ters sıralayan cevap 1 puan; mor ışığı seçip gerekçe göstermeyen cevap 2 puan."),
+("Perde prizmadan uzaklaştırıldığında renkli şeridin genişliğinde olacak değişimi nedeniyle yazınız.",
+"Şerit genişler; çünkü renkler prizmadan farklı doğrultularda çıkar ve ilerledikçe aralarındaki uzaklık artar.",2,
+"'Genişler' yazıp renklerin farklı doğrultularda ilerlediğini belirtmeyen cevap 1 puan."),
+("Ada, renkli ışıkları ters çevrilmiş özdeş bir prizmayla yeniden bir araya getiriyor. Perdede göreceği ışığın rengini gerekçesiyle tahmin ediniz.",
+"Beyaz ışık görür. İkinci prizma, renkleri ters yönde kırarak yeniden birleştirir; bu durum beyaz ışığın bu renklerin karışımı olduğunu gösterir.",2,
+"'Beyaz' yazıp renklerin birleşmesinden söz etmeyen cevap 1 puan.")])
+
 # O9
 def _p41(ax):
     for i in range(0,13): ax.plot([i,i],[-4,4],c="#ccc",lw=.6)
@@ -844,8 +871,8 @@ o("cizim_yorumlama","zor",
   "İki yüzeydeki davranışı doğru yazıp karelerden veri kullanmayan cevap 2 puan; yalnız bir yüzeydeki davranışı doğru açıklayan cevap 1 puan."),
  ("Levhadan çıkan ışın ile levhaya gelen ışın arasındaki ilişki nedir? Neden böyle olduğunu yazınız.","Birbirine paraleldir (aynı doğrultudadır, yalnız yana kaymıştır). Işık iki yüzeyde aynı iki ortam arasında ters yönde geçtiği ve yüzeyler paralel olduğu için girerken yaptığı sapmayı çıkarken geri alır.",2,
   "\"Paraleldir\" deyip gerekçe yazmayan cevap 1 puan."),
- ("Aynı düzenekte cam levha yerine aynı kalınlıkta su dolu ince duvarlı bir kap kullanılsaydı ışının kabın içindeki yolu nasıl değişirdi?","Su camdan daha az yoğun olduğu için ışık girerken normale daha az yaklaşır; kabın içinde daha eğik ilerler ve kaymanın miktarı azalır.",2,
-  "Işığın normale daha az yaklaşacağını yazıp gerekçe olarak yoğunluğu belirtmeyen cevap 1 puan.")],"P40")
+ ("Aynı düzenekte cam levha yerine aynı kalınlıkta su dolu ince duvarlı bir kap kullanılması durumunda ışının kabın içindeki yolunun nasıl değişeceğini açıklayınız.","Su camdan daha az yoğun olduğu için ışık girerken normale daha az yaklaşır; kabın içinde daha eğik ilerler ve kaymanın miktarı azalır.",2,
+  "Işığın normale daha az yaklaşacağını yazıp gerekçe olarak yoğunluğu belirtmeyen cevap 1 puan.")],"P40",kurgu="KG3",islev="Öğrenci ışının karelere göre kayma miktarı bilgisini yalnız görselden alır.")
 # O10
 GEM["P41"]=("""One panel, side view with a cut-away cross-section of an outdoor swimming pool with clear water. A boy of about twelve in swimming shorts stands at the pool edge looking down into the water at an angle. The real pool bottom is drawn deep (the water reaches about twice the boy's height), with blue tiles. A faint, semi-transparent dashed outline of a shallower "apparent" pool bottom is drawn at about three quarters of the real depth, to show how deep the pool appears to him. A lifeguard chair stands at the far side. No arrows, no rays, no text, no numbers, no signs with writing.""",["Görünen dip","Gerçek dip"])
 o("gunluk_yasam","kolay",
@@ -855,15 +882,24 @@ o("gunluk_yasam","kolay",
  ("Bu bilgiye dayanarak havuza girecek yüzme bilmeyen çocuklar için bir güvenlik önerisi yazınız ve önerinizi gerekçelendiriniz.","Havuzun derinliğini gözle tahmin etmeden kenardaki derinlik işaretlerine bakmak ya da önce sığ kısımdan girmek; çünkü havuz göründüğünden derindir.",2,
   "Uygun bir öneri yazıp gerekçesini havuzun göründüğünden derin olmasına bağlamayan cevap 1 puan.")],"P41")
 # O11
-CIZ["P42"]=tablo(["Gelme açısı","Havadan suya kırılma açısı","Havadan X sıvısına kırılma açısı"],[["30°","22°","20°"],["45°","32°","28°"],["60°","41°","35°"]],gen=(5.6,1.8))
-o("veri_yorumlama","orta",
-"Bir kimya laboratuvarında teknisyen, etiketi silinmiş saydam bir X sıvısını tanımak için ışığı havadan suya ve havadan X sıvısına aynı gelme açılarıyla gönderiyor. Her ölçümü yalnız bir kez yapıyor.",
-[("X sıvısı ile su arasında yoğunluk bakımından nasıl bir ilişki vardır? Tablodan iki veriyle açıklayınız.","X sudan daha yoğundur; örneğin 45°'de kırılma açısı X'te 28°, suda 32°; 60°'de X'te 35°, suda 41°'dir. Aynı gelişte ışık X'te normale daha çok yaklaşmıştır.",2,
-  "Doğru ilişkiyi yazıp yalnız bir veri kullanan cevap 1 puan."),
- ("Teknisyenin sonuçlarını daha güvenilir hâle getirmek için yapması gereken bir değişikliği gerekçesiyle yazınız.","Her gelme açısında ölçümü birkaç kez tekrarlayıp ortalama almalıdır; tek ölçümde açıölçeri okuma hatası sonucu etkileyebilir.",2,
-  "Tekrar ölçmeyi önerip gerekçesini yazmayan cevap 1 puan."),
- ("Işık havadan X sıvısına 0°'lik gelme açısıyla gönderilseydi kırılma açısı ne olurdu? Nedenini yazınız.","0° olurdu; yüzeye dik gelen ışık doğrultusunu değiştirmeden geçer.",2,
-  "0° yazıp dik gelen ışığın kırılmadığını belirtmeyen cevap 1 puan; tablodaki eğilimden tahminle sıfırdan farklı bir değer yazan cevap 0 puan.")],"P42")
+
+def _p73(ax):
+    x=[0,1,2,3,4]; ax.plot(x[:4],[0,.75,1.5,2.25],"-o",c="#1565c0",ms=5); ax.plot([0,4],[0,4],c="#999",ls="--",lw=1.2); ax.text(3.02,3.32,"Eşit olsaydı",fontsize=8.5,color="#666",ha="right")
+    ax.set_xlim(0,4.1); ax.set_ylim(0,4.1); ax.set_xticks([0,1,2,3,4]); ax.set_yticks([0,.75,1.5,2.25,3,4]); ax.grid(alpha=.35)
+    ax.set_xlabel("Tabağın gerçek derinliği (m)",fontsize=9.5); ax.set_ylabel("Tekneden görünen derinlik (m)",fontsize=9.5); ax.spines[["top","right"]].set_visible(False)
+CIZ["P73"]=vir((_p73,(4.6,3.3)))
+o(tip="grafik_yorumlama",z="orta",g="P73",kurgu="KG14",islev="Öğrenci gerçek ve görünen derinlik değerlerini yalnız görselden alır.",
+k="Sığ bir koyda batık arayan arkeologlar, deniz dibindeki tabaklara tekneden tam yukarıdan bakıyor. Her tabağın görünen derinliğini tahmin ediyor, ardından dalgıçlar gerçek derinliği ölçüyor. Sonuçlar bir grafikte toplanıyor.",
+p=[("Gerçek derinlik ile görünen derinlik arasındaki ilişkiyi grafikteki iki veriyle açıklayınız.",
+"Görünen derinlik her ölçümde gerçek derinliğin dörtte üçüdür; örneğin 2 m derinlikteki tabak 1,5 m, 3 m derinlikteki tabak 2,25 m derinlikte görünür.",3,
+"'Tabaklar daha yakın görünür' yazıp bir veri kullanan cevap 2 puan; veri kullanmayan cevap 1 puan."),
+("Ekip, 3 m derinlikte görünen bir vazoyu çıkaracak. Dalgıcın kaç metre dalması gerektiğini bulup hesabınızı gösteriniz.",
+"Görünen derinlik gerçek derinliğin dörtte üçüdür: 3 ÷ 3 × 4 = 4. Dalgıç 4 metre dalmalıdır.",2,
+"Oranı kullanıp işlemde hata yapan cevap 1 puan; 3 metrenin dörtte üçünü alıp 2,25 bulan cevaba puan verilmez."),
+("Tabakların olduğundan daha yakında görünmesinin nedenini ışığın izlediği yolla açıklayınız.",
+"Tabaktan gelen ışık sudan havaya geçerken kırılır ve normalden uzaklaşır. Göz ışığın düz geldiğini varsaydığı için tabağı gerçek yerinden daha yukarıda görür.",2,
+"Yalnız 'ışık kırılır' yazıp göze ulaşan ışığın doğrultusundan söz etmeyen cevap 1 puan.")])
+
 # O12
 CIZ["P43"]=tablo(["İfade","Öğrencinin cevabı"],[["1. Işık havadan suya eğik geçerken normale yaklaşır.","D"],["2. Dik gelen ışığın kırılma açısı gelme açısına eşittir (0°).","Y"],["3. Kırılma yalnız ışık sudan geçerken olur.","D"],["4. Kırılma açısı, kırılan ışın ile normal arasındaki açıdır.","D"]],gen=(6,2.0))
 o("hata_bulma","orta",
@@ -877,21 +913,33 @@ o("deney_tasarimi","zor",
 "Bir öğrenci, sınıf arkadaşlarına ışığın sudan havaya geçerken normalden uzaklaştığını göstermek istiyor. Elinde su geçirmez küçük bir lazer, cam akvaryum, su, bir miktar süt, tütsü ve büyük bir açıölçer var.",
 [("Bu gösteri için düzeneği nasıl kurmalıdır? Lazerin yerini ve yönünü belirterek yazınız.","Akvaryum suyla doldurulup birkaç damla süt eklenir, suyun üstüne tütsü dumanı verilir. Lazer akvaryumun içine, suyun altına yerleştirilip ışık su yüzeyine eğik olarak yukarı doğru gönderilir; açıölçer akvaryumun yan camına, merkezi ışığın yüzeye çarptığı noktada olacak biçimde tutulur.",3,
   "Lazerin su altında olup ışığı yüzeye eğik gönderdiğini yazıp ışının görünür kılınmasını (süt/duman) belirtmeyen cevap 2 puan; yalnız \"lazeri suya tutarım\" diyen cevap 1 puan."),
- ("Hangi ölçümleri yapmalı ve sonucun beklenen biçimde çıktığını neye bakarak anlamalıdır?","Gelme açısını (sudaki ışın ile normal arası) ve kırılma açısını (havadaki ışın ile normal arası) ölçmelidir. Kırılma açısı gelme açısından büyük çıkarsa ışığın normalden uzaklaştığı gösterilmiş olur.",2,
+ ("Öğrencinin yapması gereken ölçümleri yazınız. Sonucun beklenen biçimde çıktığını gösterecek ölçütü belirtiniz.","Gelme açısını (sudaki ışın ile normal arası) ve kırılma açısını (havadaki ışın ile normal arası) ölçmelidir. Kırılma açısı gelme açısından büyük çıkarsa ışığın normalden uzaklaştığı gösterilmiş olur.",2,
   "İki açıyı ölçmeyi yazıp karşılaştırma ölçütünü vermeyen cevap 1 puan."),
- ("Lazer yüzeye dik tutulursa ne gözlenir? Bu gözlem gösteriye nasıl bir katkı sağlar?","Işık kırılmadan, doğrultusunu koruyarak havaya çıkar. Bu, kırılmanın yalnız eğik gelişte olduğunu gösteren karşılaştırma (kontrol) gözlemi olur.",2,
-  "Kırılmadan geçtiğini yazıp gösteriye katkısını açıklamayan cevap 1 puan.")])
+ ("Lazer yüzeye dik tutulduğunda gözlenecek sonucu yazınız. Bu gözlemin gösteriye katkısını açıklayınız.","Işık kırılmadan, doğrultusunu koruyarak havaya çıkar. Bu, kırılmanın yalnız eğik gelişte olduğunu gösteren karşılaştırma (kontrol) gözlemi olur.",2,
+  "Kırılmadan geçtiğini yazıp gösteriye katkısını açıklamayan cevap 1 puan.")],kurgu="KG11")
 # O14
-o("gorus_degerlendirme","orta",
-"Bir fen sınıfında su dolu bardaktaki kalemin kırık görünmesi tartışılıyor.\nSarp: \"Kalem suyun içinde gerçekten bükülüyor; sudan çıkarınca düzeliyor.\"\nİpek: \"Kalem bükülmüyor; kalemden gelen ışık sudan havaya geçerken kırıldığı için kırık görünüyor.\"",
-[("Hangi öğrencinin görüşü bilimsel olarak doğrudur? Gerekçesiyle yazınız.","İpek'in görüşü doğrudur; kalemin biçimi değişmez, değişen kalemden gelen ışığın yoludur. Işık sudan havaya eğik geçerken normalden uzaklaşarak kırılır ve göz kalemin sudaki parçasını farklı yerde görür.",2,
-  "İpek'i seçip gerekçeyi yalnız \"ışık kırılır\" diye veren cevap 1 puan."),
- ("Sarp'ı ikna etmek için suya hiç dokunmadan yapılabilecek bir gözlem öneriniz ve bu gözlemin Sarp'ın görüşünü nasıl çürüttüğünü yazınız.","Bardağa farklı açılardan (örneğin tam yukarıdan ya da yandan) bakılması önerilir. Kalem gerçekten bükülmüş olsaydı her açıdan aynı biçimde bükük görünürdü; bakış açısı değişince kırık görünmenin değişmesi, olayın kalemde değil ışığın yolunda olduğunu gösterir.",3,
-  "Uygun bir gözlem önerip gözlemin sonucunu yorumlamayan cevap 2 puan; yalnız \"kalemi çıkarıp bakarım\" gibi suya dokunan bir öneri yapan cevap 1 puan.")])
+o(tip="gorus_degerlendirme",z="orta",kurgu="KG18",
+k="Akşamüstü bir mağazanın vitrinine bakan iki arkadaş, camda hem kendi görüntülerini hem de içerideki mankeni görüyor.\nSarp: \"Işık cama çarpınca ya tamamen geri döner ya da tamamen içeri geçer; ikisi birden olamaz.\"\nİpek: \"Işığın bir bölümü camdan yansır, bir bölümü kırılarak camın içine geçer.\"",
+p=[("Hangi arkadaşın görüşünün bilimsel olarak doğru olduğunu, vitrinde görülenlerden birer kanıt göstererek açıklayınız.",
+"İpek'in görüşü doğrudur. Arkadaşların camda kendilerini görmesi ışığın bir bölümünün yansıdığını, içerideki mankeni görmeleri ise ışığın camdan geçebildiğini gösterir.",3,
+"İpek'i seçip yalnız yansıma ya da yalnız geçiş için kanıt gösteren cevap 2 puan; kanıtsız cevap 1 puan."),
+("Mankenden gelen ışığın camdan eğik geçerek göze ulaşırken iki cam yüzeyinde nasıl kırıldığını yazınız.",
+"Havadan cama girerken normale yaklaşır, camdan havaya çıkarken normalden uzaklaşır.",2,
+"Yalnız bir yüzeydeki kırılmayı doğru yazan cevap 1 puan."),
+("Sarp'ın görüşünü sınamak için evde bir bardak su ve bir el feneriyle yapılabilecek bir gözlem öneriniz.",
+"Karanlık odada fener ışığı su yüzeyine eğik gönderilir; hem duvarda ya da tavanda yansıyan ışık lekesi hem de suyun içinde ilerleyen ışık gözlenirse ışığın iki yola ayrıldığı anlaşılır.",2,
+"Düzeneği yazıp hangi iki sonucun birlikte gözleneceğini belirtmeyen cevap 1 puan.")])
+
 # O15 — çözüm tasarlatan
-o("model_benzetme","orta",
-"Bir ortaokulun bilim şenliğinde öğrenciler, bahçede gökkuşağı oluşturan bir gösteri hazırlayacak. Ellerinde bahçe hortumu, püskürtme başlığı ve güneşli bir öğleden sonra var.",
-[("Gösteride izleyicilerin, Güneş'in ve su zerreciklerinin konumlarını nasıl ayarlamaları gerektiğini yazınız.","Güneş izleyicilerin arkasında kalmalı, su zerrecikleri ise izleyicilerin önüne doğru püskürtülmelidir; izleyiciler sırtları Güneş'e dönük olarak zerreciklere bakmalıdır.",2,
-  "Güneş'in arkada, suyun önde olması gerektiğini yazıp yalnız birini doğru konumlandıran cevap 1 puan."),
- ("Gösteride su zerreciklerinin ve güneş ışığının gerçek gökkuşağındaki karşılıklarını yazınız ve olayı ışığın kırılmasıyla açıklayınız.","Su zerrecikleri yağmur damlalarının, güneş ışığı ise gökkuşağını oluşturan beyaz ışığın karşılığıdır. Güneş ışığı damlacıklara girip çıkarken kırılır; her renk farklı miktarda kırıldığı için renkler ayrılır ve renkli bir yay görülür.",3,
-  "Karşılıkları doğru verip olayı kırılmayla açıklamayan cevap 2 puan; yalnız bir karşılığı doğru veren cevap 1 puan.")])
+o(tip="model_benzetme",z="orta",kurgu="KG12",
+k="Beyaz ışığın prizmada renklerine ayrılmasını canlandırmak isteyen öğrenciler okul bahçesinde bir oyun kuruyor. Kırmızı, yeşil ve mor formalı üç öğrenci asfaltta yan yana, aynı hızla yürüyüp kum havuzuna eğik olarak giriyor. Kuma girince kırmızı formalı az, yeşil formalı biraz daha çok, mor formalı en çok yavaşlıyor ve yön değiştirme miktarları da aynı sırayla artıyor.",
+p=[("Asfaltın, kum havuzunun ve formalı öğrencilerin ışık olayındaki karşılıklarını yazınız.",
+"Asfalt havayı, kum havuzu prizmanın camını, formalı öğrenciler beyaz ışığı oluşturan renkleri temsil eder.",3,
+"Her doğru eşleştirme 1 puandır."),
+("Üç öğrenci de kumda eşit miktarda yavaşlayıp eşit miktarda yön değiştirseydi modelin göstereceği sonucu ışık olayıyla ilişkilendirerek açıklayınız.",
+"Öğrenciler kumda da birlikte ilerlerdi. Bu, bütün renklerin eşit miktarda kırılması demektir; renkler birbirinden ayrılmaz ve renkli şerit oluşmazdı.",2,
+"Öğrencilerin ayrılmayacağını yazıp bunu renklerin ayrılmamasına bağlamayan cevap 1 puan."),
+("Modelin gerçek olayı tam olarak gösteremediği bir yönü yazınız.",
+"Örnek: Prizmadan çıkan ışık ikinci yüzeyde bir kez daha kırılır, model yalnız girişi gösterir. Gerçekte üçten çok renk vardır ya da renkler ayrı ayrı değil karışık hâlde gelir cevapları da kabul edilir.",2,
+"'Öğrenciler ışık değildir' gibi olayla ilişkilendirilmeyen cevap 1 puan.")])
+
