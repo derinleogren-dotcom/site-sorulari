@@ -114,6 +114,8 @@ def yama_yukle(hat, birim):
     if os.path.exists(f2):
         ns["duzelt"] = duzelt; ns["hat_birim"] = (hat, birim); ns["TABAN_GORSEL"] = lambda no: subprocess.run(["git", "show", f"{TABAN}:{os.path.join(os.path.dirname(yollar(hat, birim)['T']), eski[no]['gorsel'])}"], cwd=R, capture_output=True, check=True).stdout
         exec(compile(open(f2, encoding="utf-8").read(), f2, "exec"), dict(ns))   # kopya: yamanın yardımcılarını ezmesin
+        ns["TABAN_KOK"] = lambda t, no: next(q["kok"] for q in taban(yollar(hat, birim)[t])["sorular"] if q["no"] == no)
+        f4 = os.path.join(B, "meb_duzeltme.py"); exec(compile(open(f4, encoding="utf-8").read(), f4, "exec"), dict(ns))   # MEB kitabına göre düzeltmeler
     f3 = os.path.join(B, "sahne_yerlesim.py")       # gelen Gemini sahneleri: YER[kod] = çizim, varsa duzelt(...)
     if os.path.exists(f3):
         import sahne; n3 = dict(ns, YER={}, S=sahne.S, balon=sahne.balon, etiket=sahne.etiket, saat=sahne.saat); exec(compile(open(f3, encoding="utf-8").read(), f3, "exec"), n3)

@@ -226,13 +226,13 @@
     "Mina"
    ],
    "cevap": "D",
-   "ilke": "Yemek, içmek ve ağızdan ilaç almak orucu bozar; unutarak yemek, yıkanmak ve göz damlası bozmaz. Bozulan oruç kaza edilir.",
-   "veri": "Mina şurubu bilerek ve ağızdan içmiştir; öteki üç durumda oruç bozulmaz.",
+   "ilke": "Güneşin battığını sanarak iftar etmek orucu bozar; unutarak yemek, yıkanmak ve suyu yutmadan ağzı çalkalamak bozmaz. Bozulan oruç kaza edilir.",
+   "veri": "Mina, akşam ezanı okunmadan yemeğe başlamıştır; öteki üç durumda oruç bozulmaz.",
    "sonuc": "Kaza etmesi gereken öğrenci Mina'dır.",
    "celdiriciler": {
     "A": "Unutarak yemenin orucu bozduğunu sanır; kişi hatırlayınca orucuna devam eder.",
     "B": "Suyun tene değmesini su içmek gibi sayar; yıkanmak orucu bozmaz.",
-    "C": "Her ilacın orucu bozduğunu sanır; göz damlası orucu bozmaz."
+    "C": "Ağza su alınmasını su içmek sayar; yutulmadıkça ağzı çalkalamak orucu bozmaz."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
    "surum": 3,
@@ -559,7 +559,7 @@
    "kok_tipi": "olumlu",
    "kalip": "görselli · tanılayıcı ağaç · hükümler",
    "mantik": "K12",
-   "kok": "Bilgi yarışmasında Efe, oruçla ilgili üç yargıyı doğru-yanlış ağacında değerlendiriyor.\n\nI. Oruçlu olduğunu unutarak yiyip içen kişinin orucu bozulur.\nII. Göze damla damlatmak orucu bozmaz.\nIII. Yolculuk sebebiyle tutulamayan oruç sonra kaza edilir.\n\n**Yargıları doğru değerlendiren Efe kaç numaralı çıkışa ulaşır?**",
+   "kok": "Bilgi yarışmasında Efe, oruçla ilgili üç yargıyı doğru-yanlış ağacında değerlendiriyor.\n\nI. Oruçlu olduğunu unutarak yiyip içen kişinin orucu bozulur.\nII. Koku sürmek orucu bozmaz.\nIII. Yolculuk sebebiyle tutulamayan oruç sonra kaza edilir.\n\n**Yargıları doğru değerlendiren Efe kaç numaralı çıkışa ulaşır?**",
    "secenekler": [
     "1",
     "5",
@@ -567,12 +567,12 @@
     "6"
    ],
    "cevap": "B",
-   "ilke": "Unutarak yemek ve göz damlası orucu bozmaz; yolcu tutamadığı orucu kaza eder.",
+   "ilke": "Unutarak yemek ve koku sürmek orucu bozmaz; yolcu tutamadığı orucu sonra kaza eder.",
    "veri": "I yanlış (Y), II doğru (D), III doğru (D). Ağaçta sırayla Y, D, D yolu izlenir.",
    "sonuc": "Efe 5 numaralı çıkışa ulaşır.",
    "celdiriciler": {
     "A": "I. yargıyı doğru sayar; unutarak yemenin orucu bozduğunu düşünür.",
-    "C": "II. yargıyı yanlış sayar; göz damlasını ağızdan ilaç gibi değerlendirir.",
+    "C": "II. yargıyı yanlış sayar; güzel koku sürmeyi yiyip içmek gibi değerlendirir.",
     "D": "III. yargıyı yanlış sayar; yolcunun fidye vereceğini düşünür."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
@@ -873,7 +873,7 @@
    "kok_tipi": "öncüllü",
    "kalip": "bilgi · öncüllü · niyet",
    "mantik": "K1",
-   "kok": "Din kültürü dersinde Ozan, oruca niyetle ilgili öğrendiklerini üç maddeyle defterine yazmıştır:\n\nI. Oruca niyet kalpten yapılır.\nII. Oruç tutmak amacıyla sahura kalkmak niyet yerine geçer.\nIII. Niyet yalnızca Arapça yapılırsa geçerli olur.\n\n**Ozan'ın yazdığı yargılardan hangileri doğrudur?**",
+   "kok": "Din kültürü dersinde Ozan, oruca niyetle ilgili öğrendiklerini üç maddeyle defterine yazmıştır:\n\nI. Oruca başlamadan önce niyet edilir.\nII. Kalbinden niyet eden kişinin, bunu diliyle söylemeyi unutsa da niyeti geçerlidir.\nIII. Niyet yalnızca Arapça yapılırsa geçerli olur.\n\n**Ozan'ın yazdığı yargılardan hangileri doğrudur?**",
    "secenekler": [
     "Yalnız I",
     "I ve III",
@@ -881,13 +881,13 @@
     "I ve II"
    ],
    "cevap": "D",
-   "ilke": "Niyet kalbin kararıdır; oruç için sahura kalkmak bu kararı gösterir ve niyetin belli bir dille söylenmesi gerekmez.",
+   "ilke": "Oruca başlamadan önce niyet edilir. Niyet kalbin kararıdır; dille söylenmesi unutulsa da geçerlidir ve belli bir dille söylenmesi gerekmez.",
    "veri": "I ve II bu bilgiye uygundur; III, niyeti Arapça söze bağlıyor.",
    "sonuc": "I ve II doğru, III yanlıştır.",
    "celdiriciler": {
-    "A": "Sahura kalkmanın orucu amaçladığını, bunun da niyet olduğunu görmez.",
-    "B": "Niyetin kalple yapıldığını bilir, dille söylenen sözün Arapça olmasını şart sanır.",
-    "C": "Niyeti söz ve davranıştan ibaret görür, kalbin kararını atlar."
+    "A": "Niyetin dille söylenmesini şart sanır, kalpten yapılan niyeti yeterli görmez.",
+    "B": "Orucun niyetle başladığını bilir ama niyet sözünün Arapça olmasını şart sanır.",
+    "C": "Kalpten niyetin yettiğini bilir ama niyetin oruca başlamadan edildiğini atlar."
    },
    "kaynak": "Program 6.2.2 · Oruç ibadeti hakkında bilgi toplayabilme — dayanak",
    "surum": 3,
@@ -1933,8 +1933,8 @@
     "Niyet etmiştir; ama yeniden sahur yapar."
    ],
    "cevap": "A",
-   "ilke": "Niyet kalple yapılır; dille söylemek güzeldir ama şart değildir. Oruç için sahura kalkmak niyet sayılır.",
-   "veri": "Mert oruç tutmak için 03.30'da sahura kalktığını yazmış, yalnız niyet cümlesini söylememiştir.",
+   "ilke": "Niyet, oruç tutmaya kalbiyle karar vermektir; diliyle söylemeyi unutmak niyeti geçersiz kılmaz.",
+   "veri": "Mert oruç tutmaya kalbiyle karar vermiş, sahur yemeğini de bunun için yemiştir. Yalnız niyet cümlesini diliyle söylememiştir.",
    "sonuc": "Mert niyet etmiştir ve orucu geçerlidir.",
    "celdiriciler": {
     "B": "Niyeti dille söylenen bir cümle sanır, kalpteki kararı saymaz.",
