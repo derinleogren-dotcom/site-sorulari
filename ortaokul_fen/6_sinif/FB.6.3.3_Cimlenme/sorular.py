@@ -210,7 +210,7 @@ q("öncüllü çıkarım","öncüllü","kolay","KG3",
 
 CIZ["P11"]=tbl(["Ay","Toprak sıcaklığı","Beklenen yağış"],[["Mart","8 °C","60 mm"],["Nisan","13 °C","55 mm"],["Mayıs","18 °C","40 mm"],["Haziran","24 °C","5 mm"]],gw=[10,16,16])
 q("karar verme","tablolu","orta","KG15",
-"Pamuk tohumu, toprak en az 16 °C olunca çimlenir. Sulama olanağı bulunmayan bir çiftçi, ekimden sonraki ayda en az 30 mm yağış da istiyor. Elinde uzun yılların ortalamaları vardır.\n\n**Çiftçi pamuğu hangi ayda ekmelidir?**",
+"Pamuk tohumu, toprak en az 16 °C olunca çimlenir. Sulama olanağı bulunmayan bir çiftçi, tohumu ektiği ayda en az 30 mm yağış da bekliyor. Elinde uzun yılların ortalamaları vardır.\n\n**Çiftçi pamuğu hangi ayda ekmelidir?**",
 ["Mayıs","Mart","Nisan","Haziran"],
 ["Yalnız en yağışlı ayı seçer; toprak 8 °C'dir, tohum çimlenemez.","Yağış yeterlidir ama 13 °C, gereken 16 °C'den düşüktür.","En sıcak toprağı seçer; 5 mm yağışla tohum susuz kalır."],
 "Sıcaklık koşulunu mayıs (18 °C) ve haziran (24 °C) sağlar. Haziranda yalnız 5 mm yağış beklenir ve sulama yoktur. Mayısta 40 mm yağış vardır; iki koşul birlikte sağlanır. Çimlenme için su ve uygun sıcaklık aynı zamanda bulunmalıdır.","P11","ayların toprak sıcaklığı ve yağış miktarı")
@@ -487,7 +487,7 @@ q("genellemeyi sınama","uzun şıklı","zor","KG4",
 
 q("deney tasarımı","uzun şıklı","zor","KG11",
 "Bir öğrenci \"Tohumun hangi yöne bakarak konduğu, fasulyenin çimlenmesini etkiler.\" hipotezini kuruyor. Elinde aynı paketten 60 fasulye, üç eş kap, pamuk ve su vardır.\n\n**Hipotezi doğru biçimde sınayan plan hangisidir?**",
-["Her kaba 20 fasulyeyi farklı yönde koymak, su ve sıcaklığı eşit tutup çimlenenleri saymak","Her kaba 20 fasulyeyi aynı yönde koymak, su ve sıcaklığı eşit tutup çimlenenleri saymak","Her kaba 20 fasulyeyi farklı yönde koymak, suyu farklı tutup çimlenenleri saymak","Her kaba 20 fasulyeyi farklı yönde koymak, su ve sıcaklığı eşit tutup kapları tartmak"],
+["Her kaptaki 20 fasulyeyi o kaba özgü tek bir yöne baktırmak, su ve sıcaklığı eşit tutup çimlenenleri saymak","Bütün kaplardaki 20'şer fasulyeyi aynı yöne baktırmak, su ve sıcaklığı eşit tutup çimlenenleri saymak","Her kaptaki 20 fasulyeyi o kaba özgü tek bir yöne baktırmak, suyu farklı tutup çimlenenleri saymak","Her kaptaki 20 fasulyeyi o kaba özgü tek bir yöne baktırmak, su ve sıcaklığı eşit tutup kapları tartmak"],
 ["Araştırılan yön değiştirilmemiştir; kaplar arasında fark kalmaz.","Yönle birlikte su da değişir; sonucun nedeni ayrılamaz.","Kabın kütlesi çimlenmeyi göstermez; çimlenen tohum sayılmalıdır."],
 "Bağımsız değişken tohumun yönüdür; kaptan kaba değişmelidir. Su, sıcaklık ve tohum sayısı aynı tutulmalıdır. Bağımlı değişken çimlenmedir; bu, çimlenen tohumlar sayılarak ölçülür. Üç koşulu birden sağlayan plan, yönü değiştirip ötekileri eşit tutan ve sayım yapan plandır.")
 

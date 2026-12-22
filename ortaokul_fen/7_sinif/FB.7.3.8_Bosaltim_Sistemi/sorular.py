@@ -307,7 +307,7 @@ t(tip="gözlem yorumlama",kalip="görselli",z="orta",g="P06",
   coz="Yıldızla gösterilen atardamar böbreğe süzülmemiş kanı getirir. Böbrek bu kandaki üreyi, fazla su ve tuzu süzerek idrar oluşturur. Üçgenle gösterilen toplardamardan ayrılan kanda bu yüzden üre daha azdır. Üreter ise kan damarı değildir; böbrekte oluşan idrarı taşır.",kurgu="KG12",islev="Öğrenci damarlardaki kanın akış yönü bilgisini yalnız görselden alır.")
 
 CIZ["P70"]=tb(["Numune","Kan hücresi","Üre (birim)","Numunenin rengi"],
-              [["K","Var","30","Koyu kırmızı"],["L","Var","24","Koyu kırmızı"],["M","Yok","1800","Sarı"],["N","Yok","25","Renksiz"]],gen=(5.6,1.9))
+              [["K","Var","30","Kırmızı"],["L","Var","24","Kırmızı"],["M","Yok","1800","Sarı"],["N","Yok","25","Renksiz"]],gen=(5.6,1.9))
 t(tip="karşılaştırma",kalip="görselli",z="orta",g="P70",kurgu="KG15",islev="Öğrenci numunelerdeki kan hücresi ve üre bilgisini yalnız görselden alır.",
   k="Araştırma laboratuvarında dört numunenin etiketi düştü. Numunelerin aynı kişinin böbreğine kan getiren atardamardan, böbrekten kan götüren toplardamardan, üreterinden ve terinden alındığı biliniyor. Laborant Sevim Hanım, numuneleri yeniden etiketlemek için ölçüm sonuçlarını tabloya yazdı.\n\n**Sevim Hanım \"böbrekten kan götüren toplardamar\" etiketini hangi numuneye yapıştırmalıdır?**",
   sira=True,dogru="L",s=["K","L","M","N"],

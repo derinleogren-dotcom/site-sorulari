@@ -296,7 +296,7 @@ def agac(ax,ust,sol,sag,cik):
         ok(ax,(x0+(x-x0)*.4,2.3),(x,1.2)); yz(ax,x0+(x-x0)*.7+(-.35 if i%2==0 else .35),1.85,"DY"[i%2],11,weight="bold"); kutu(x,.7,2.2,.9,cik[i],"#fdf1d6",10.5)
 CIZ["P27"]=(lambda ax:agac(ax,"Gelme açısı, gelen ışın ile\nayna yüzeyi arasındaki açıdır.","Yansıma açısı en çok\n45° olabilir.","Gelme açısı 25° ise\nyansıma açısı da 25°'dir.",["Kalem","Defter","Silgi","Cetvel"]),(6,3))
 t("dallanmis_agac","görselli","KG8","kolay","Fen kulübünün standında ödüllü bir ağaç bulmaca var. Yarışmacı üstteki cümleden başlıyor; cümle doğruysa D, yanlışsa Y okunu izliyor ve sondaki ödülü alıyor.\n\n**Bütün kararları doğru olan yarışmacı hangi ödülü alır?**",
-["Kalem","Defter","Silgi","Cetvel"],
+["Silgi","Kalem","Defter","Cetvel"],
 ["İki cümleyi de doğru sayar; gelme açısı normalle ölçülür, yansıma açısı da 45°'yi aşabilir.","İkinci cümleyi doğru değerlendirir ama gelme açısının aynayla ölçüldüğünü sanıp baştan yanlış yola girer.","İlk cümlede doğru karar verir ama 25°'lik açıların eşit olacağını yanlış bulur."],
 "Gelme açısı gelen ışın ile normal arasındadır; ilk cümle yanlıştır ve Y oku izlenir. Gelme açısı 25° ise yansıma açısı da 25°'dir; ikinci cümle doğrudur ve D oku izlenir. Bu yolun sonunda silgi vardır.","P27","Öğrenci cümleleri ve ödüllerin yerini yalnız şemadan okur.")
 # ---- 26-50
@@ -370,7 +370,7 @@ t("varsayim","görselli","KG16","zor","Bilim müzesindeki ışık koridorunda ik
 ["İlk çarpmayı saymaz; ışın 2. karede alt aynaya çarptığında da bir kez yansımıştır.","Çıkışta, aynaların bittiği 10. karede bir yansıma daha olduğunu sanır; ayna 9. karede biter.","Işının her karede yansıdığını düşünür; ışın iki yansıma arasında 2 kare ilerler."],
 "Işın alt aynaya inerken 2 kare sağa ilerlemiştir. Açılar eşit olduğu için her geçişte yine 2 kare ilerler. Yansımalar 2. karede altta, 4'te üstte, 6'da altta, 8'de üstte olur. Sonraki nokta 10. karedir; aynalar 9'da bittiği için ışın çıkar. Toplam 4 yansıma olur.","P42","Öğrenci ışının eğimini ve aynaların uzunluğunu yalnız plandan sayar.",d=1)
 
-CIZ["P43"]=tab(["Gelme açısı","Yansıma açısı","İki ışının arasındaki açı"],[["15°","15°","30°"],["25°","25°","50°"],["40°","40°","80°"],["?","?","90°"]],(5.2,2.1))
+CIZ["P43"]=tab(["Gelme açısı","Yansıma açısı","İki ışının\narasındaki açı"],[["15°","15°","30°"],["25°","25°","50°"],["40°","40°","80°"],["?","?","90°"]],(5.2,2.1))
 t("cikarim","tablolu","KG14","kolay","Duru, üç ölçüm yapıp tablosuna yazıyor. Dördüncü ölçümde yalnız iki ışının arasındaki açıyı okuyabiliyor, sonra lazerin pili bitiyor.\n\n**Duru, tablodaki düzene bakarak gelme açısı için hangi değeri yazmalıdır?**",
 ["30°","45°","60°","90°"],
 ["Birinci satırdaki 30°'yi örnek alır; o değer iki ışının arasındaki açıdır.","90 − 30 işlemini yapar; tabloda böyle bir ilişki yoktur, iki açı birbirine eşittir.","İki ışının arasındaki açıyı gelme açısı sanır; o açı ikisinin toplamıdır."],
@@ -401,7 +401,7 @@ t("olumsuz_kok","bağlam","KG8","orta","Dört arkadaş, düz aynadan yansıyan �
 ["Yansıma açısı 20° olunca ışın aynayla 90 − 20 = 70° yapar; bu not kanuna uyar.","45°'de iki açı eşit çıkar: 90 − 45 = 45; bu not kanuna uyar.","Yansıma açısı 65° olunca ışın aynayla 90 − 65 = 25° yapar; bu not kanuna uyar."],
 "Yansıma açısı gelme açısına eşittir, yansıyan ışının aynayla yaptığı açı da bu açıyı 90°'ye tamamlar. Gelme açısı 50° ise yansıyan ışın aynayla 40° yapmalıdır; 50° yazılan not hatalıdır. Eşitlik yalnız 45°'de görülür.")
 
-t("karar","bağlam","KG13","zor","Bir depo robotu, yerdeki düz aynaya lazer gönderip yansıyan ışını okuyor. Robotun okuyabilmesi için yansıyan ışın ile ayna arasındaki açı en az 20° olmalıdır.\n\n**Robotun lazeri aynaya en çok kaç derecelik gelme açısıyla göndermesi gerekir?**",
+t("karar","bağlam","KG13","zor","Bir depo robotu, yerdeki düz aynaya lazer gönderip yansıyan ışını okuyor. Robotun okuyabilmesi için yansıyan ışın ile ayna arasındaki açı en az 20° olmalıdır.\n\n**Robotun yansıyan ışını okuyabilmesi için lazerin gelme açısı en çok kaç derece olabilir?**",
 ["20°","40°","70°","160°"],
 ["20°'yi gelme açısı sanır; bu değer yansıyan ışının aynayla yaptığı en küçük açıdır.","20°'nin iki katını alır; gelme ve yansıma açılarının toplamı istenmemektedir.","180 − 20 işlemini yapar; gelme açısı 90°'den büyük olamaz."],
 "Yansıyan ışın aynayla en az 20° yapacaksa yansıma açısı en çok 90 − 20 = 70° olabilir. Gelme açısı yansıma açısına eşit olduğundan en büyük gelme açısı da 70°'dir. Daha büyük açıda ışın aynaya 20°'den daha yakın olur.",d=2)

@@ -106,7 +106,7 @@ CIZ={
  "P32":tb(["Harf","İfade"],[["K","Yarasa doğurarak çoğalır."],["A","Tırtıl, kelebeğin yavrusudur."],["I","Civciv, tavuk olmadan önce pupa evresi geçirir."],["Z","İribaş, kurbağanın suda yaşayan yavrusudur."],["R","Kedi yavrusu başkalaşım geçirerek ergin olur."]],(.55,3.2),sol=(1,)),
  "P47":tb(["Kutu","Sıcaklık (°C)","Günlük yem (g)","Nem (%)"],[["1","22","10","50"],["2","30","10","50"],["3","22","15","50"],["4","30","10","70"]],(.8,1.15,1.2,.9)),
  # OYSS
- "P36":cz([0,5,10,15,20,25,30],[[0,.1,.3,.9,2.3,4.6,2.0]],[""],"Yumurtadan çıktıktan sonraki gün","Kütle (g)",5.2),
+ "P36":cz([5,10,15,20,25,30],[[.1,.3,.9,2.3,4.6,2.0]],[""],"Yumurtadan çıktıktan sonraki gün","Kütle (g)",5.2),
  "P38":tb(["Kuş","Yumurta sayısı","Kuluçka süresi (gün)","Yuvada bakım süresi (gün)"],[["Serçe","5","13","15"],["Leylek","4","33","60"],["Kaya kartalı","2","43","75"]],(1,1.05,1.1,1.15)),
  "P40":tb(["Sayfa","Albümdeki not"],[["Kelebek","Tırtıl çok yaprak yer. Pupa evresinde de yaprak yemeyi sürdürür."],["Yarasa","Kanatları vardır. Bu yüzden yumurtayla çoğalır."],["Tavuk","Civciv başkalaşım geçirmeden büyüyüp tavuk olur."],["Kurbağa","İribaş karada yaşar ve akciğerleriyle solur."]],(.85,3),sol=(1,)),
  "P42":yavru_ergin(),

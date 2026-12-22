@@ -206,7 +206,7 @@ T=[]
 def t(**k): T.append(k)
 
 # ---- v3 denetim (22.12.2026): yeni görseller
-CIZ["P70"]=venn(["Çalışan uydulara\nçarpma","Gözlemevi\nfotoğraflarında\nuydu izleri"],["Görevi biten\nroket gövdeleri"],["Yerleşime düşen\nparçalar","Fırlatma\natıkları"],"Sorun uzayda yaşanır","Sorun yeryüzünde yaşanır")
+CIZ["P70"]=venn(["Çalışan\nuydulara\nçarpma","Gözlemevi\nfotoğraflarında\nuydu izleri"],["Görevi biten\nroket gövdeleri"],["Yerleşime\ndüşen\nparçalar","Fırlatma\natıkları"],"Sorun uzayda yaşanır","Sorun yeryüzünde yaşanır")
 CIZ["P71"]=cizgi([0,5,10,15,20],[[25,10,5,4,3]],["Görev sonrası yörüngede kalma süresi"],"Uyduya eklenen yelkenin alanı (m²)","Süre (yıl)",stil=("-o",))
 CIZ["P72"]=tablo(["Konuşan","Söylediği"],
     [["Köy öğretmeni","Köyümüze kablo gelmiyor. Öğrencilerim derslere uydu internetiyle bağlanıyor."],["Gök bilimci","Bu ay çektiğimiz 100 fotoğrafın 30'unda uydu izi vardı, yeniden çektik."],

@@ -172,7 +172,7 @@ CIZ["P56"]=tbl(["An","Potansiyel enerji (J)","Kinetik enerji (J)"],[["1","20","4
 q(tip='veri yorumlama',
   kalip='görselli',
   z='orta',
-  k="Potaya atılan bir basketbol topunun üç andaki enerjileri hesaplanıp tabloya yazılıyor. İki değer sonradan siliniyor. Hava direnci ihmal ediliyor.\n\n**Tabloda silinen X ve Y değerleri sırasıyla kaç joule'dür?**",
+  k="Yukarı doğru atılan 2 kg kütleli bir sağlık topunun üç andaki enerjileri hesaplanıp tabloya yazılıyor. İki değer sonradan siliniyor. Hava direnci ihmal ediliyor.\n\n**Tabloda silinen X ve Y değerleri sırasıyla kaç joule'dür?**",
   s=['15 ve 35', '40 ve 20', '45 ve 25', '65 ve 5'],
   cel=[None, 'Silinen değerlerin 1. andakiyle aynı kaldığını sanır; yükseklik ve hız değiştiği için iki enerji de değişir.', 'Her anda kinetik ve potansiyel enerjiyi birbirine eşit sanır; eşit kalan, ikisinin toplamıdır.', 'İki enerjinin birlikte arttığını ve birlikte azaldığını sanır: 40 + 25 = 65, 20 - 15 = 5.'],
   coz="Hava direnci ihmal edildiği için kinetik ve potansiyel enerjinin toplamı değişmez. 1. anda toplam 20 + 40 = 60 J'dür. 2. anda X = 60 - 45 = 15 J, 3. anda Y = 60 - 25 = 35 J olur. Biri arttığında öteki aynı miktarda azalır.",
@@ -537,14 +537,14 @@ q("karar-tercih","uzun şıklı","zor",
 "Kaydıraktan inen çocuğun dipteki kinetik enerjisi, tepedeki potansiyel enerjisinden gelir. Kaydırak alçaldıkça bu potansiyel enerji küçülür; dipteki kinetik enerji ve hız da azalır. Yüzeyi cilalamak sürtünmeyi azaltacağı için çocukları hızlandırır. 'Daha yüksek ama kaygan' çeldiricisi, korunumu tasarım amacına ters biçimde uygulayan öğrenciyi yakalar.")
 
 # 39
-CIZ["P61"]=ec(["1. an","2. an","3. an"],[[100,70,40],[20,20,20],[0,30,60]],["Potansiyel enerji","Kinetik enerji","Isı"],yl="Enerji (kJ)",gen=(5.6,3.0))
+CIZ["P61"]=ec(["1. an","2. an","3. an"],[[100,70,40],[1,1,1],[0,30,60]],["Potansiyel enerji","Kinetik enerji","Isı"],yl="Enerji (kJ)",gen=(5.6,3.0))
 q(tip='veri yorumlama',
   kalip='grafikli',
   z='zor',
   k='Paraşütünü açan bir sporcu, yere doğru sabit hızla iniyor. İnişin üç anında sporcunun enerjileri ve o ana kadar oluşan ısı grafiğe aktarılıyor.\n\n**Bu iniş sırasında enerjiyle ilgili hangi çıkarım yapılabilir?**',
-  s=['Azalan potansiyel enerji, hava direnci nedeniyle ısıya dönüşmüştür.', 'Azalan potansiyel enerji, aynı miktarda kinetik enerjiye dönüşmüştür.', 'Kinetik enerji değişmediği için enerji dönüşümü gerçekleşmemiştir.', "Toplam enerji 120 kJ'den 60 kJ'ye düşmüştür."],
-  cel=[None, "Her düşüşte potansiyel enerjinin kinetik enerjiye dönüştüğünü sanır; grafikte kinetik enerji 20 kJ'de sabittir.", 'Dönüşümü yalnız kinetik ve potansiyel enerji arasında arar; potansiyel enerji azalırken ısı artmıştır.', 'Isıyı toplama katmaz; 3. anda 40 + 20 = 60 değil, 40 + 20 + 60 = 120 kJ enerji vardır.'],
-  coz="Hız sabit olduğu için kinetik enerji 20 kJ'de kalmıştır. Potansiyel enerji 100 kJ'den 40 kJ'ye inerken ısı 0'dan 60 kJ'ye çıkmıştır. Azalma ile artış eşittir; hava direnci potansiyel enerjiyi ısıya dönüştürmüş, toplam 120 kJ'de sabit kalmıştır.",
+  s=['Azalan potansiyel enerji, hava direnci nedeniyle ısıya dönüşmüştür.', 'Azalan potansiyel enerji, aynı miktarda kinetik enerjiye dönüşmüştür.', 'Kinetik enerji değişmediği için enerji dönüşümü gerçekleşmemiştir.', "Toplam enerji 101 kJ'den 41 kJ'ye düşmüştür."],
+  cel=[None, "Her düşüşte potansiyel enerjinin kinetik enerjiye dönüştüğünü sanır; grafikte kinetik enerji 1 kJ'de sabittir.", 'Dönüşümü yalnız kinetik ve potansiyel enerji arasında arar; potansiyel enerji azalırken ısı artmıştır.', 'Isıyı toplama katmaz; 3. anda 40 + 1 = 41 değil, 40 + 1 + 60 = 101 kJ enerji vardır.'],
+  coz="Hız sabit olduğu için kinetik enerji 1 kJ'de kalmıştır. Potansiyel enerji 100 kJ'den 40 kJ'ye inerken ısı 0'dan 60 kJ'ye çıkmıştır. Azalma ile artış eşittir; hava direnci potansiyel enerjiyi ısıya dönüştürmüş, toplam 101 kJ'de sabit kalmıştır.",
   g='P61',
   kurgu='KG3',
   islev='Öğrenci üç andaki enerji değerlerini yalnız görselden alır.')

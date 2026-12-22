@@ -741,7 +741,7 @@ def _p35(ax):
     ax.set_ylabel("Gündüz süresi (saat)"); ax.set_ylim(8,16.5); ax.grid(alpha=.3); ax.legend(fontsize=8.5,ncol=3,loc="upper center"); ax.tick_params(axis="x",labelsize=8.5); ax.spines[["top","right"]].set_visible(False)
 
 def _p72(ax):
-    ay=["Oca","Şub","Mar","Nis","May","Haz","Tem","Ağu","Eyl","Eki","Kas","Ara"]; v=[435,400,360,320,290,275,285,310,360,395,430,445]
+    ay=["Oca","Şub","Mar","Nis","May","Haz","Tem","Ağu","Eyl","Eki","Kas","Ara"]; v=[435,370,360,320,290,275,285,310,360,395,420,445]
     ax.bar(range(12),v,color="#ffe082",ec="#333"); ax.set_xticks(range(12)); ax.set_xticklabels(ay,fontsize=9); ax.set_ylim(0,500)
     for i,b in enumerate(v): ax.text(i,b+8,str(b),ha="center",fontsize=8)
     ax.set_ylabel("Lambaların aylık yanma süresi (saat)",fontsize=8.8); ax.spines[["top","right"]].set_visible(False)

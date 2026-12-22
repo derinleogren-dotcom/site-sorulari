@@ -203,7 +203,7 @@ def _(ax):
     ax.bar(x-.2,a,.38,color="#fff",ec="#333",hatch="//",label="Aç iken"); ax.bar(x+.2,b,.38,color="#8d6e63",ec="#333",label="Yemekten 2 saat sonra")
     for i in range(4): ax.text(i-.2,a[i]+4,a[i],ha="center",fontsize=9); ax.text(i+.2,b[i]+4,b[i],ha="center",fontsize=9)
     ax.set_xticks(x); ax.set_xticklabels(["Yavuz","Gönül","Sinan","Hülya"],fontsize=9.5); ax.set_ylim(0,320); sade(ax,None,"Kan şekeri (mg/dL)"); ax.legend(fontsize=9,frameon=False,ncol=2,loc="upper center")
-q("karsilastirma","grafikli","KG8","orta","Mahalledeki sağlık taramasında dört kişinin kan şekeri ölçülüyor. Hemşire, açken 100'ün **ve** yemekten 2 saat sonra 140'ın üzerinde olanları insülin testi için hastaneye yönlendirecektir.\n\n**Hemşire kimi hastaneye yönlendirmelidir?**".replace("**ve**","ve"),
+q("karsilastirma","grafikli","KG8","orta","Mahalledeki sağlık taramasında dört kişinin kan şekeri ölçülüyor. Hemşire, yalnız iki ölçümü de sınırı aşanları (açken 100'ün, yemekten 2 saat sonra 140'ın üzerinde olanları) insülin testi için hastaneye yönlendirecektir.\n\n**Hemşire kimi hastaneye yönlendirmelidir?**".replace("**ve**","ve"),
 ["Yalnız Sinan","Gönül ve Sinan","Yalnız Gönül","Hülya ve Sinan"],
 [None,"Tek ölçütü yeterli sayar; Gönül'ün açlık değeri 94'tür ve sınırın altındadır.","Sınıra en yakın yükselişi seçer; Gönül ölçütlerden yalnız birini aşmaktadır.","Hülya'nın değerlerini sınırla karşılaştırmaz; 97 ve 126 sınırların altındadır."],
 "İki ölçüt birlikte sağlanmalıdır. Sinan'ın değerleri 142 ve 238'dir; ikisi de sınırın üzerindedir. Gönül'ün yemek sonrası değeri 152 olsa da açlık değeri 94'tür. Yavuz ile Hülya iki ölçümde de sınırın altındadır.","P20","Öğrenci kişilerin iki ölçümünü yalnız grafikten okur.")
@@ -308,7 +308,7 @@ def _(ax):
     for i,(a,b) in enumerate(s):
         x=.05+i*2.4; ax.add_patch(Rectangle((x,.9),2.3,2.9,fc="#fffde7",ec="#333",lw=1.5)); ax.plot([x,x+2.3],[2.35,2.35],c="#333",lw=1.2)
         ax.text(x+1.15,3.08,a,ha="center",va="center",fontsize=9.5); ax.text(x+1.15,1.62,b,ha="center",va="center",fontsize=9.5,weight="bold"); ax.text(x+1.15,.4,f"{i+1}. taş",ha="center",va="center",fontsize=9.5)
-q("hata_bulma","görselli","KG4","kolay","Bez-hormon dominosunda her taşın üstünde bir hormon, altında bir bez yazıyor. Bir taşın altındaki bezin hormonu, **sonraki** taşın üstünde bulunmalıdır. Oyunda bir taş yanlış konmuştur.\n\n**Dominoda kurala uymayan taş kaçıncı taştır?**".replace("**sonraki**","sonraki"),
+q("hata_bulma","görselli","KG4","kolay","Bez-hormon dominosunda her taşın üstünde bir hormon, altında bir bez yazıyor. Bir taşın altındaki bezin hormonu, **sonraki** taşın üstünde bulunmalıdır. Oyunda bir yerde bu kural bozulmuştur.\n\n**Üstündeki hormon, bir önceki taşta yazan bezden salgılanmayan taş kaçıncı taştır?**".replace("**sonraki**","sonraki"),
 ["2","3","4","5"],
 ["Hipofiz ile büyüme hormonunun uyduğunu gözden kaçırır.","Tiroit ile tiroksinin uyduğunu gözden kaçırır.",None,"Böbrek üstü bezi ile adrenalinin uyduğunu gözden kaçırır."],
 "1. taşın altındaki hipofizden sonra büyüme hormonu, 2. taşın altındaki tiroitten sonra tiroksin gelmiştir; bunlar doğrudur. 3. taşın altında pankreas vardır ama 4. taşın üstünde östrojen yazar. Pankreas insülin ve glukagon salgılar; östrojen yumurtalıklardan salgılanır.","P35","Öğrenci taşların üst ve altındaki sözcükleri yalnız görselden okur.",dogru="4")

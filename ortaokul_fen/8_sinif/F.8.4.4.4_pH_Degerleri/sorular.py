@@ -558,7 +558,7 @@ q("hata_bulma","bağlam","kolay",
  "Sirke ve limon suyu asidiktir; ölçümler bu bilgiyle uyumludur."],
 "Ölçümler doğrudur: sirkenin pH değeri 3, limon suyununki 2'dir ve ikisi de asidiktir. Hata çıkarımdadır; pH değeri küçüldükçe asitlik artar. Limon suyunun pH değeri daha küçük olduğu için limon suyu sirkeden daha asidiktir.")
 # 36
-CIZ["P74"]=phmetreler([dict(ph="3,0",et="Başlangıçtaki\nçözelti"),dict(ph="4,2",et="Q eklenince"),dict(ph="9,0",et="R eklenince")],gen=(5.4,3.2),ara=2.1)
+CIZ["P74"]=phmetreler([dict(ph="3,0",et="Başlangıçtaki\nçözelti"),dict(ph="3,3",et="Q eklenince"),dict(ph="9,0",et="R eklenince")],gen=(5.4,3.2),ara=2.1)
 q("deney_yorumlama","görselli","zor",
 "Laborant Nevin Hanım, etiketleri düşmüş Q ve R şişelerinde ne olduğunu bilmiyor. pH değeri 3,0 olan çözeltiyi iki behere eşit miktarda bölüyor; birine Q, ötekine R sıvısından ekleyip ölçüm yapıyor.\n\n**Nevin Hanım'ın ölçümlerinden Q ve R için kesin olarak çıkarılabilecek sonuç hangisidir?**",
 ["R baziktir; Q ise saf su da olabilir, bazik bir sıvı da.",
@@ -568,7 +568,7 @@ q("deney_yorumlama","görselli","zor",
 [None,"pH değerini büyüten her sıvıyı bazik sayar; saf su da asidik çözeltiyi seyrelterek pH değerini büyütür.",
  "Suyun pH değerini 7'nin üstüne çıkarabileceğini sanır; R'li beher 9,0'a ulaşmıştır.",
  "İki sıvının sonucunu karıştırır; 7'yi aşan beher Q'nun değil R'nin eklendiğidir."],
-"Asidik çözeltiye saf su eklenirse pH değeri 7'ye doğru büyür ama 7'yi aşamaz. R eklenince değer 9,0 olmuş, yani 7 aşılmıştır; bunu yalnız bazik bir sıvı yapabilir. Q eklenince değer 4,2'dir; bu artış saf suyla seyreltmeden de az miktarda bazdan da kaynaklanabilir, bu ölçüm ikisini ayırt etmez.","P74",kurgu="KG6",islev="Öğrenci eklemeden önceki ve sonraki pH değerlerini yalnız görselden alır.")
+"Asidik çözeltiye saf su eklenirse pH değeri 7'ye doğru büyür ama 7'yi aşamaz. R eklenince değer 9,0 olmuş, yani 7 aşılmıştır; bunu yalnız bazik bir sıvı yapabilir. Q eklenince değer 3,3'tür; bu artış saf suyla seyreltmeden de az miktarda bazdan da kaynaklanabilir, bu ölçüm ikisini ayırt etmez.","P74",kurgu="KG6",islev="Öğrenci eklemeden önceki ve sonraki pH değerlerini yalnız görselden alır.")
 # 37
 q("model_benzetme","uzun şıklı","zor",
 "Tarkan, pH değerlerini bir koşu yarışının sonuç listesine benzetiyor: \"Listede sıra numarası küçüldükçe koşucu öne geçer. pH değeri küçüldükçe de çözelti asitlikte öne geçer.\" Öğretmeni, benzetmenin yararlı olduğunu ama pH'nin bir özelliğini göstermediğini söylüyor.\n\n**Tarkan'ın benzetmesinin gösteremediği özellik hangisidir?**",

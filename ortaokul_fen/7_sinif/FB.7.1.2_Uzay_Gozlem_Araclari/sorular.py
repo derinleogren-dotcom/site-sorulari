@@ -650,8 +650,8 @@ T.append({'tip': 'neden-sonuç',
  'kalip': 'görselli',
  'z': 'orta',
  'g': 'P29',
- 'k': 'Bir yaz okulunda gözlemevi maketi hazırlayan öğrenciler, gerçek bir gözlemevini gezerken teleskop her çevrildiğinde kubbenin de döndürüldüğünü gördü. Maket için '
-      'gözlemevinin iki farklı duruşunu çizdiler.\n'
+ 'k': 'Bir yaz okulunda gözlemevi maketi hazırlayan öğrenciler, gerçek bir gözlemevini gezerken teleskop her çevrildiğinde kubbenin de döndürüldüğünü gördü. Maket için, '
+      'birinin açıklığı, ötekinin kapalı yüzü öne dönük iki kubbe çizdiler.\n'
       '\n'
       '**Gözlemevi kubbesi hangi nedenle döndürülmektedir?**',
  's': ['Açıklığı teleskobun çevrildiği yöne getirmek için',

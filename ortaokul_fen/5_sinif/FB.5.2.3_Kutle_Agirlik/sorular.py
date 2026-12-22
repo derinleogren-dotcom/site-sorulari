@@ -118,11 +118,12 @@ def _c24(ax):
         ax.add_patch(Circle((x,y),.14,fc=KR,ec="k",zorder=5)); ax.text(x+dx,y+.75,s,ha="center",fontsize=10.5)
 CIZ["P24"]=(_c24,(5.6,2.8))
 def _c26(ax):
-    bos(ax,(0,16),(0,15.6)); ax.set_aspect("auto")
+    bos(ax,(0,16),(0,17.6)); ax.set_aspect("auto")
     for i in range(0,14): ax.plot([.3,15.7],[i+.5]*2,c="#d5dfe8",lw=.8)
     def yay(x,n,ad,yer):
-        y0=13.5; ys=np.linspace(y0,y0-n,60*max(1,n)); xs=x+.32*np.sin(np.linspace(0,2*np.pi*8,len(ys))); ax.plot(xs,ys,c="#444",lw=1.5); ax.plot([x-.6,x+.6],[y0]*2,c="k",lw=3); ax.add_patch(Rectangle((x-.55,y0-n-1),1.1,1,fc=CM,ec="k")); ax.text(x,y0-n-.5,ad,ha="center",va="center",fontsize=10.5); ax.text(x,14.2,yer,ha="center",fontsize=10)
-    yay(2,6,"P","Dünya'da"); yay(5.4,1,"P","Ay'da"); yay(9.8,2,"R","Ay'da"); ax.text(13.6,14.2,"Dünya'da",ha="center",fontsize=10); ax.text(13.6,8.5,"R henüz\nölçülmedi",ha="center",va="center",fontsize=10,color="#444"); ax.plot([13,14.2],[13.5]*2,c="k",lw=3)
+        t0=15.5; y0=13.5; ys=np.linspace(t0,y0-n,60*(n+2)); xs=x+.32*np.sin(np.linspace(0,2*np.pi*8,len(ys))); ax.plot(xs,ys,c="#444",lw=1.5); ax.plot([x-.6,x+.6],[t0]*2,c="k",lw=3); ax.text(x,16.2,yer,ha="center",fontsize=10)
+        if ad: ax.add_patch(Rectangle((x-.55,y0-n-1),1.1,1,fc=CM,ec="k")); ax.text(x,y0-n-.5,ad,ha="center",va="center",fontsize=10.5)
+    ax.plot([.3,15.7],[13.5]*2,c=KR,lw=1.5,ls="--"); yay(1.7,0,"","Boş yay"); yay(4.9,6,"P","Dünya'da"); yay(7.9,1,"P","Ay'da"); yay(10.9,2,"R","Ay'da"); ax.text(13.9,16.2,"Dünya'da",ha="center",fontsize=10); ax.text(13.9,8.5,"R henüz\nölçülmedi",ha="center",va="center",fontsize=10,color="#444"); ax.plot([13.3,14.5],[15.5]*2,c="k",lw=3)
 CIZ["P26"]=(_c26,(5.4,3.4))
 CIZ["P28"]=tab(["Öğrenci","Ölçülecek özellik","Seçtiği araç","Yazdığı sonuç"],[["Alp","karpuzun kütlesi","dinamometre","4 kg"],["Beste","karpuzun ağırlığı","dinamometre","40 N"],["Cihan","karpuzun ağırlığı","eşit kollu terazi","40 N"],["Derya","karpuzun kütlesi","eşit kollu terazi","4 N"]],gen=(5.8,2.2))
 def _c30(ax):
@@ -290,7 +291,7 @@ t("neden-sonuç","görselli","KG17","zor","""Bir çift ayakkabının teki, aynı
 **Terazinin Ay'daki durumunun nedeni hangisidir?**""",
 ["Ayakkabının da metal kütlelerin de ağırlığı aynı oranda azalmıştır.","Ayakkabının da metal kütlelerin de kütlesi aynı oranda azalmıştır.","Ay'da cisimlerin ağırlığı olmadığı için kollar hareket etmemiştir.","Ay'da yalnız metal kütlelerin ağırlığı değişmeden kalmıştır."],[None,"Kütle Ay'da azalmaz; azalan, cisimlere etki eden çekim kuvvetidir.","Ay da cisimleri çeker; ağırlık küçüktür ama yok değildir.","Yalnız biri değişseydi kefelerden biri aşağı inerdi; oysa kol yataydır."],
 "Terazi Ay'da da dengededir. Ay iki kefedeki cisimleri de daha küçük kuvvetle çeker; ağırlıklar aynı oranda azaldığı için denge bozulmaz. Bu yüzden eşit kollu terazi iki yerde de aynı kütleyi bulur.","P25","Öğrenci terazinin iki yerde de dengede olduğunu yalnız görselden görür.")
-t("genelleme","görselli","KG14","zor","""P ve R cisimleri özdeş yaylara asılıyor. Arkadaki çizgiler eşit aralıklıdır ve yay, ağırlıkla aynı oranda uzamaktadır. R cismi henüz yalnız Ay'da ölçülmüştür.
+t("genelleme","görselli","KG14","zor","""P ve R cisimleri özdeş yaylara asılıyor. Arkadaki çizgiler eşit aralıklıdır ve yay, ağırlıkla aynı oranda uzamaktadır. Uzama, boş yayın alt ucundaki kesikli çizgiden başlanarak sayılır. R cismi henüz yalnız Ay'da ölçülmüştür.
 
 **P'nin ölçümlerinden yararlanılırsa R, Dünya'da yayı kaç aralık uzatır?**""",
 ["2","7","8","12"],["Yayın iki yerde de aynı uzayacağını sanır; ağırlığın değiştiğini hesaba katmaz.","P'deki 5 aralıklık farkı R'nin 2 aralığına ekler; oran yerine fark kullanır.","R'nin 2 aralığı ile P'nin Dünya'daki 6 aralığını toplar.",None],

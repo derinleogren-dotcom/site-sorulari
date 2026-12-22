@@ -37,13 +37,13 @@ def c04(ax):
     for x, y in ((1, 1), (9, 1), (8.8, 5.3), (1.1, 5.3)): ax.add_patch(Circle((x, y), .2, fc="#bbb", ec="#777"))
 def c10(ax):
     bos(ax, (0, 10), (0, 5)); ax.add_patch(Rectangle((0, 0), 10, 5, fc="#263238"))
-    px = [0, 2.2, 2.7, 3.7, 6.3, 7.4, 7.9, 10, 10, 0]; py = [2.4, 2.5, 3.0, .8, .8, 3.0, 2.5, 2.4, 0, 0]
+    px = [0, 2.2, 2.7, 3.7, 6.3, 7.4, 10, 10, 0]; py = [2.4, 2.5, 3.0, .8, .8, 3.0, 3.0, 0, 0]
     ax.fill(px, py, fc="#bdbdbd", ec="#eee", lw=1.4)
-    for y0 in (3.15, 3.5, 3.9): 
-        y1 = y0 - .11 * 7.2; x1 = 7.2 if y0 < 3.6 else 9.5
+    for y0 in (3.15, 3.5, 3.72): 
+        y1 = y0 - .11 * 7.2; x1 = 7.2 if y0 < 3.6 else 9.15
         ok(ax, (.2, y0 + .28), (x1 if y0 > 3.2 else 7.08, (y0 + .28) - .11 * ((x1 if y0 > 3.2 else 7.08) - .2)), c="#ffd54f")
     ax.text(1.6, 4.55, "Güneş ışınları", color="#ffe082", fontsize=10, ha="center")
-    for x, y, e in ((1.2, 2.45, "K"), (5, .8, "L"), (7.15, 2.45, "M"), (9.2, 2.43, "N")):
+    for x, y, e in ((1.2, 2.45, "K"), (5, .8, "L"), (7.22, 2.64, "M"), (9.2, 3.0, "N")):
         ax.add_patch(Circle((x, y), .1, fc="k")); ax.text(x + (.0 if e != "M" else .28), y - .42 if e != "M" else y - .2, e, ha="center", va="center", fontsize=12, weight="bold")
 def c12(ax):
     bos(ax, (0, 12), (0, 6.4))

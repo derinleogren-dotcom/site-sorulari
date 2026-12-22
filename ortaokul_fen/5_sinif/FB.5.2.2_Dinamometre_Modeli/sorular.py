@@ -333,7 +333,7 @@ t("karar verme","görselli","KG10","zor","""Lastikli modelinin ölçeğini 1 N'l
 t("hata bulma","görselli","KG4","zor","""Defne'nin modelinde yay limonlar konunca uzuyor. Fakat Defne hem boş hem dolu file için hep aynı değeri okuyor.
 
 **Defne modelini nasıl düzeltmelidir?**""",
-["Çizgili şeridi yaydan ayırıp mukavvaya yapıştırmalıdır.","Kırmızı göstergeyi yaydan ayırıp mukavvaya yapıştırmalıdır.","Yayı daha kolay uzayan ince bir yayla değiştirmelidir.","Çizgili şeride daha sık aralıklı yeni çizgiler eklemelidir."],[None,"Gösterge mukavvaya yapışırsa yay uzasa da yeri değişmez; sorun sürer.","Yay zaten uzamaktadır; ince yayda da şerit gösterge ile birlikte iner.","Şerit gösterge ile birlikte indiği sürece kaç çizgi olursa olsun aynı çizgi okunur."],
+["Çizgili şeridi yaydan ayırıp mukavvaya yapıştırmalıdır.","Kırmızı göstergeyi de çizgili şeridi de mukavvaya yapıştırmalıdır.","Yayı daha kolay uzayan ince bir yayla değiştirmelidir.","Çizgili şeride daha sık aralıklı yeni çizgiler eklemelidir."],[None,"İkisi de sabit olursa yay uzasa bile okunan değer değişmez.","Yay zaten uzamaktadır; ince yayda da şerit gösterge ile birlikte iner.","Şerit gösterge ile birlikte indiği sürece kaç çizgi olursa olsun aynı çizgi okunur."],
 "Şerit, gösterge gibi yayın alt ucuna bağlanmıştır; limonlar konunca ikisi birlikte inmiştir. Bu yüzden gösterge hep üçüncü çizgide kalır. Ölçek yerinde durmalı, yalnız gösterge hareket etmelidir; bunun için şerit mukavvaya yapıştırılır.","P32","Öğrenci şeridin de yayla birlikte aşağı indiğini yalnız görselden görür.")
 t("karar verme","görselli","KG9","kolay","""Deniz, evdeki çalışma masasının çekmecesini açmak için kaç N kuvvet gerektiğini ölçecek. Elinde kendi yaptığı iki model vardır.
 

@@ -121,7 +121,7 @@ def cizelge(sat,xl,xt,gen=(5.8,2.6),xe=None):
         g=["#cfe2f3","#ffe2b8","#d5e8d4","#eadcf4"]; h=["","//","..","xx"]
         for i,(ad,p) in enumerate(sat):
             for j,(a,b,e) in enumerate(p):
-                ax.barh(i,b-a,left=a,height=.56,color=g[j%4],ec="#333"); ax.text((a+b)/2,i,e,ha="center",va="center",fontsize=9)
+                ax.barh(i,b-a,left=a,height=.56,color=g[2] if e=="Çiçek" else g[j%4],ec="#333"); ax.text((a+b)/2,i,e,ha="center",va="center",fontsize=9)
         ax.set_yticks(range(len(sat)),[s[0] for s in sat],fontsize=9.5); ax.invert_yaxis(); ax.set_xticks(xt,xe or xt,fontsize=9); ax.set_xlabel(xl); ax.grid(axis="x",alpha=.35); ax.set_axisbelow(True)
         ax.spines[["top","right"]].set_visible(False)
     return (f,gen)

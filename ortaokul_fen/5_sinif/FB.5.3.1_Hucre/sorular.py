@@ -256,7 +256,7 @@ Q("deney_yorumlama","görselli","KG5","orta","Bir öğrenci, içi su jeli dolu i
  ["Modelde ışık ya da besin yoktur; denenen şey yalnız biçim değişikliğidir.","Modelde yönetici bir parça bulunmaz; poşet ve kutu çekirdeği temsil etmez.","Enerjiyle ilgili bir ölçüm yapılmamıştır; yalnız bastırınca ne olduğu gözlenmiştir."],
  "1. modelde yalnız poşet vardır; bastırılınca biçimi değişir. 2. modelde poşet sert kutunun içindedir ve biçimi korunur. Kutu hücre duvarını temsil eder; bitki hücresinin köşeli biçimini koruması bu sayededir.",
  "P26","Öğrenci iki modelin bastırılınca ne olduğunu yalnız görselden görür.")
-Q("gorus_degerlendirme","bağlam","KG18","orta","Üç kardeş, bahçedeki salatalık fidesi hakkında konuşuyor.\nNil: \"Fidenin hücreleri besini kloroplastta üretir.\"\nOzan: \"Fidenin hücrelerinde hücre zarı yoktur, çünkü duvarı vardır.\"\nPelin: \"Fidenin kök hücreleri de mitokondri taşır.\"\n\n**Kardeşlerden hangilerinin söylediği doğrudur?**",
+Q("gorus_degerlendirme","bağlam","KG18","orta","Üç kardeş, bahçedeki salatalık fidesi hakkında konuşuyor.\nNil: \"Fidenin yaprak hücreleri besini kloroplastta üretir.\"\nOzan: \"Fidenin hücrelerinde hücre zarı yoktur, çünkü duvarı vardır.\"\nPelin: \"Fidenin kök hücreleri de mitokondri taşır.\"\n\n**Kardeşlerden hangilerinin söylediği doğrudur?**",
  ["Nil ve Pelin","Yalnız Nil","Nil ve Ozan","Ozan ve Pelin"],
  ["Kök hücresinin enerjiye ihtiyacı olmadığını sanır; bütün bölümler yaşamak için enerji kullanır.","Duvar varsa zarın olmayacağını düşünür; zar, duvarın hemen iç yanında bulunur.","Fidenin besin ürettiği yapıyı bilmez ve zarla duvarı aynı yapı sanır."],
  "Nil doğru söyler: yeşil bitki besinini kloroplastta üretir. Ozan yanlış söyler: bitki hücresinde hem hücre duvarı hem hücre zarı vardır. Pelin doğru söyler: kök hücresi de canlıdır, enerjisini mitokondride üretir.")
@@ -285,8 +285,8 @@ Q("model_benzetme","tablolu","KG12","kolay","Bir öğrenci, hücreyi fabrikaya b
  "Elektrik santrali fabrikaya enerji sağlar. Hücrede enerji sağlayan yapı mitokondridir; karşısına yazılan koful ise depo görevi yapar. Çekirdek, hücre zarı ve kloroplast doğru bölümlerle eşleştirilmiştir.",
  "P12","Öğrenci hangi bölüme hangi yapının yazıldığını yalnız çizelgeden okur.")
 Q("neden_sonuc","grafikli","KG3","orta","Bir ziraat öğrencisi, aynı bitkinin dört bölümünden hücre alıp kloroplastları sayıyor. Arkadaşı, bitkinin besini en çok nerede ürettiğini soruyor.\n\n**Grafiğe göre arkadaşına hangi cevabı vermelidir?**",
- ["Yaprağın üst yüzünde; kloroplast en çok oradadır.","Toprak altındaki kökte; besini topraktan alıp üretir.","Kırmızı taç yaprakta; renkli bölümler besin üretir.","Bütün bölümlerde eşit; hepsi aynı bitkiye aittir."],
- ["Kökün besin ürettiğini sanır; kök hücrelerinde kloroplast sayısı sıfırdır.","Her rengi besin üretimine bağlar; taç yaprakta kloroplast görülmemiştir.","Hücrelerin aynı bitkiden gelmesine bakar; kloroplast sayıları 60, 18 ve 0'dır."],
+ ["Yaprağın üst yüzünde; kloroplast en çok oradadır.","Yeşil gövdede; kloroplast en çok oradadır.","Kırmızı taç yaprakta; renkli bölümler besin üretir.","Bütün bölümlerde eşit; hepsi aynı bitkiye aittir."],
+ ["Çubukların yüksekliğini karşılaştırmaz; gövdede 18, yaprağın üst yüzünde 60 kloroplast vardır.","Her rengi besin üretimine bağlar; taç yaprakta kloroplast görülmemiştir.","Hücrelerin aynı bitkiden gelmesine bakar; kloroplast sayıları 60, 18 ve 0'dır."],
  "Besin, ışık yardımıyla kloroplastta üretilir. Kloroplast sayısı yaprağın üst yüzünde 60, yeşil gövdede 18, kök ve taç yaprakta sıfırdır. Kloroplastı en çok olan ve ışık alan yaprağın üst yüzünde en çok besin üretilir.",
  "P09","Öğrenci bölümlere göre kloroplast sayılarını yalnız grafikten okur.")
 # ================= TEST 26-50
