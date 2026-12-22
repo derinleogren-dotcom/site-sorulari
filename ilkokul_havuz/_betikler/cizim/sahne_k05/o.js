@@ -1,0 +1,32 @@
+const C='/home/user/site-sorulari/ilkokul_havuz/_betikler/cizim/';const Q=require(C+'kisi.js'),A=require(C+'arkaplan.js');
+const{K,TEN,D,R,E,O,G,T,ln,rot,mir,koy,clip,S,rr,el,RS,ES,limb,scal,kisi,parcalar,nokta}=Q;
+let ids=0;const iz=s=>{const p='z'+(++ids)+'_';return s.replace(/id="([^"]+)"/g,`id="${p}$1"`).replace(/url\(#([^)]+)\)/g,`url(#${p}$1)`)};
+const o24=require(C+'sahne_24/kod/o.js').o||require(C+'sahne_24/kod/o.js'),h2=require(C+'sahne_02/h.js'),p10=require(C+'sahne_10/kod/p.js'),d22=require(C+'sahne_22/kod/d.js').d;
+require(C+'sahne_24/kod/b4.js');const kop=o24.o||o24;
+const go=(x,y,a,b=a*.14)=>E(x,y,a,b,'#000',0,'opacity=".14"');
+const n3=['1. resim','2. resim','3. resim'];
+const boya=(w,h)=>R(0,0,w,h,'#fff',0,0);
+// yan yana paneller
+const pan=(ps,et,H=400)=>{const n=ps.length,W=n==3?288:436,x0=n==3?[8,306,604]:[8,456];return[900,H+(et?66:20),boya(900,H+66)+ps.map((p,i)=>A.panel(x0[i],10,W,H,p(W,H))+(et?T(x0[i]+W/2,H+50,et[i],et[i].length>18?24:28):'')).join('')]};
+const kulak=(o,c='#4F8FCB')=>{const n=nokta(o),s=o.s||1;return G(n.bas[0],n.bas[1],s,ln('M-51,4C-60,-92 60,-92 51,4',12)+ln('M-51,4C-60,-92 60,-92 51,4',7,c)+S(rr(-64,-14,22,40,9),c,-3,-3)+S(rr(42,-14,22,40,9),c,-3,-3))};
+const kitap=(k=1,c='#D94B45')=>G(0,0,k,D('M-50,-26Q-26,-34 0,-24Q26,-34 50,-26V24Q26,16 0,26Q-26,16 -50,24Z',c)+D('M-46,-28Q-24,-36 0,-26V22Q-24,12 -46,20Z','#fff',2)+D('M46,-28Q24,-36 0,-26V22Q24,12 46,20Z','#fff',2));
+const kitapArka=(k=1,c='#D94B45')=>G(0,0,k,S('M-50,-28Q-26,-36 0,-26Q26,-36 50,-28V26Q26,18 0,28Q-26,18 -50,26Z',c)+ln('M0,-26V28',3)+ln('M-40,-20Q-26,-24 -10,-18M40,-20Q26,-24 10,-18',2,koy(c,1.25)));
+const kagit=(w=44,h=58,f='#fff')=>R(-w/2,-h/2,w,h,f,2,2.2)+ln([.25,.42,.59,.76].map(t=>`M${-w/2+7},${-h/2+h*t}h${w-14}`).join(''),1.8,'#A9B7C2');
+const duman=(x,y,k=1,c='#8B9197')=>G(x,y,k,S(scal([[-20,0],[-44,-30],[-40,-66],[-66,-96],[-60,-140],[-84,-176],[-66,-222],[-20,-240],[26,-232],[64,-206],[66,-160],[44,-130],[50,-92],[30,-62],[34,-26],[18,0]],26),c,-12,-8)+ln('M-20,-60q14,-16 30,-2M-36,-120q16,-18 34,-2M-10,-170q18,-20 40,-2M-46,-190q14,-16 28,-4M4,-100q12,-12 24,0',2.6,koy(c,.72)));
+const madalya=(o,c='#D94B45')=>{const n=nokta(o),s=o.s||1;return G(n.gogus[0],n.gogus[1],s*(o.yas?1.3:1),ln('M-17,-46L0,-6L17,-46',9)+ln('M-17,-46L0,-6L17,-46',4.8,c)+ES(0,6,13,13,'#F5C842',-2,-2)+O(0,6,7.5,'none',1.8,''))};
+const top=(x,y,r,c='#EE8F3F')=>S(el(x,y,r,r),c,-r*.2,-r*.2)+clip(el(x,y,r,r),ln(`M${x-r},${y}Q${x},${y-r*.3} ${x+r},${y}M${x},${y-r}Q${x+r*.3},${y} ${x},${y+r}M${x-r*.7},${y-r}Q${x-r*.1},${y} ${x-r*.7},${y+r}M${x+r*.75},${y-r}Q${x+r*.35},${y} ${x+r*.75},${y+r}`,2.2,'#6b3a14'));
+const ftop=(x,y,k=1)=>G(x,y,k,ES(0,0,26,26,'#fff',-4,-4)+clip(el(0,0,26,26),D('M0,-9L9,-3L6,8H-6L-9,-3Z','#333',1.5)+D('M0,-30L10,-22L6,-17H-6L-10,-22ZM28,-10L20,-10L17,0L24,8H30ZM-28,-10L-20,-10L-17,0L-24,8H-30ZM16,26L10,17L16,12L26,18ZM-16,26L-10,17L-16,12L-26,18Z','#333',1.5)+ln('M0,-9V-17M9,-3L17,0M6,8L10,17M-6,8L-10,17M-9,-3L-17,0',1.8)));
+const semsiye=0;
+const kasaba=0;
+const bank=A.bank;
+const kulakCihaz=0;
+const seritler=(d,w=3,c='#6E767E')=>ln(d,w,c);
+const ekran=0;
+// tekil köpük (düşünce balonu)
+const dusBalon=(x,y,k,ic,m=1)=>G(x,y,k,S(scal([[-70,20],[-88,-10],[-78,-44],[-46,-64],[-8,-76],[34,-68],[70,-48],[86,-12],[70,22],[34,42],[-8,48],[-44,42]],22),'#fff',0,0)+ic+ES(m*-60,68,12,10,'#fff')+ES(m*-78,92,7,6,'#fff'));
+const kediOtur=(x,y,k,c='#EE8F3F',o={})=>G(x,y,k,iz(kop.kedi(c,o)));
+const kediUyur=(x,y,k,c)=>G(x,y,k,iz(kop.kediUyur(c)));
+const gok=(w,h,c='#CDEBFA')=>R(0,0,w,h,c,0,0);
+const cimen=(w,y,h,c='#A5D286',t=3,n=24)=>D(`M-5,${y}H${w+5}V${h+5}H-5Z`,c,2.2)+A.cim(w,y+4,h,n,c,t);
+const lale=(x,y,k,c)=>G(x,y,k,ln('M0,0V-44',4,'#4F8A45')+S('M0,-2C-16,-10 -20,-26 -18,-38C-8,-30 0,-18 0,-2C2,-18 10,-28 18,-34C18,-22 14,-8 0,-2Z','#6DB35A',-2,-1,2)+S('M-16,-70L-8,-60L0,-74L8,-60L16,-70C20,-50 14,-42 0,-42C-14,-42 -20,-50 -16,-70Z',c,-3,-2,2.2));
+module.exports={C,Q,A,K,TEN,D,R,E,O,G,T,ln,rot,mir,koy,clip,S,rr,el,RS,ES,limb,scal,kisi,parcalar,nokta,iz,kop,h2,p10,d22,go,n3,boya,pan,kulak,kitap,kitapArka,kagit,duman,madalya,top,ftop,dusBalon,kediOtur,kediUyur,gok,cimen,lale};

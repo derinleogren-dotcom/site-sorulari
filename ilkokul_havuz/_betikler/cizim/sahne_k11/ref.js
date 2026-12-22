@@ -1,0 +1,5 @@
+const L={},Q=require('/home/user/site-sorulari/ilkokul_havuz/_betikler/cizim/kisi.js'),A=require('/home/user/site-sorulari/ilkokul_havuz/_betikler/cizim/arkaplan.js');const{kisi,R,G,T}=Q;
+L.a=()=>{let q=R(0,0,1400,900,'#fff',0,0);const l=['doktor','hemsire','isci','koyluKadin','koyluErkek','ogretmen','asci'];l.forEach((m,i)=>q+=kisi({x:100+i*190,y:400,s:.6,meslek:m,stil:['kisa','topuz','kisa','topuz','kisa','kut','kisa'][i]})+T(100+i*190,430,m,18));
+[['egil'],['yerdenAl'],['bukul'],['diz'],['topuk'],['comel'],['oturYan'],['kos']].forEach(([d],i)=>q+=kisi({x:90+i*170,y:860,s:.7,durus:d,yon:1,giysi:'#EE8F3F'})+T(90+i*170,890,d,18));return[1400,900,q]};
+L.b=()=>{let q='';const f=[['sinif',{duzen:1}],['oda',{duzen:1}],['oda',{duzen:3,renk:'lila'}],['mutfak',{}],['koridor',{}],['park',{duzen:1}],['bahce',{}],['okulBahcesi',{}],['sokak',{duzen:1}],['orman',{}],['oda',{duzen:2,renk:'yesil'}],['park',{duzen:3}]];f.forEach(([k,o],i)=>q+=`<svg x="${(i%4)*350}" y="${(i/4|0)*250}" width="340" height="240" viewBox="0 0 900 620">${A[k](o)}</svg>`);return[1400,750,q]};
+Q.baski(L,'/tmp/w/ciz/k11/ref')

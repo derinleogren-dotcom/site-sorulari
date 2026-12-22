@@ -1,0 +1,2 @@
+const Q=require('/home/user/site-sorulari/ilkokul_havuz/_betikler/cizim/kisi.js');
+for(const y of['cocuk','yetiskin'])for(const [d,g] of [['ayakta'],['ayakta','yan'],['otur'],['oturYan'],['yuru'],['diz'],['topuk'],['comel'],['bagdas'],['egil'],['bukul'],['yerdenAl'],['dizOn'],['zipla'],['uzunOtur'],['oturArka'],['kos']]){const n=Q.nokta({x:0,y:0,s:1,yas:y,durus:d,govde:g});const f=a=>a&&a.map(v=>Math.round(v)).join(',');console.log(y,d,g||'','bas',f(n.bas),'tepe',f(n.tepe),'omuz',f(n.omuzSol),f(n.omuzSag),'bel',f(n.bel),'el',f(n.elSol),f(n.elSag))}

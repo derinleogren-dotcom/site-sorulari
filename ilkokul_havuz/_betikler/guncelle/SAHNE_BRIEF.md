@@ -19,3 +19,12 @@ Bunlar önce Gemini'ye yazılmıştı; hızlansın diye kendimiz çiziyoruz. Yan
 
 Yasak: git, soru metnini değiştirme, `/mnt/project-files` altına yazma, başka ajan başlatma, dosya silme, kapsam dışına yazma.
 Rapor (en çok 10 satır): çizilen sayısı, bırakılan kodlar, tarif-soru çelişkileri.
+
+
+## Kişili sahneler (kisi.js)
+Önce `_betikler/cizim/kisi.js` ve `_betikler/cizim/arkaplan.js` dosyalarının başındaki açıklamayı oku; kişi ve fonları onlardan kur, yeniden yazma. Örnek: `_betikler/cizim/sahne_d01/`. İki dosyayı DEĞİŞTİRME (başka ajanlar da kullanıyor); yeni parçaları kendi klasöründe yaz.
+- Kollar göğse çok yakınken dirsek yana kabarır: `dirsek:'asagi'` ver. Kavuşuk kol, eğilme, yatma, kucakta bebek, sarılma, bisiklet, tekerlekli sandalye, meslek giysileri hazır; başlıktaki listeye bak. "Düşünceli" yerine `normal` + `goz:'asagi'`.
+- Aynı kazanımın görsellerinde fon, kişi (saç, giysi, yaş) ve kadraj değişsin; art arda iki görsel birbirine benzemesin.
+- Ön planda en çok 4-5 kişi; kalabalıkta arkadakiler küçülür.
+- Duruş doğal çıkmıyorsa üç denemeden sonra bırak, kodu `birak.txt`ye yaz; kötü görsel bağlama.
+- Listeyi /tmp/w/ciz/<iş adın>/ içine yaz, ortak /tmp adlarını kullanma.

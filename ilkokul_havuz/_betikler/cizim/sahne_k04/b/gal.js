@@ -1,0 +1,4 @@
+const D0='/home/user/site-sorulari/ilkokul_havuz/_betikler/cizim/';const Q=require(D0+'kisi.js');const k=require(D0+'sahne_06/kod/k.js');const H2=require(D0+'sahne_02/h.js'),H5=require(D0+'sahne_05/hay.js'),O2=require(D0+'sahne_02/o.js'),L1=require(D0+'sahne_01/lib.js');
+const all=[];for(const[n,o]of Object.entries({M:k.M,A:k.A,N:k.N,N2:k.N2,H2,H5,O2}))for(const x in o)if(typeof o[x]=='function'){try{const s=o[x]();if(typeof s=='string'&&!s.includes('NaN')&&!s.includes('undefined'))all.push([n+'.'+x,s])}catch(e){}}
+const L={};const n=80;for(let p=0;p*n<all.length;p++)L['g'+p]=()=>[1300,1050,all.slice(p*n,p*n+n).map(([t,s],i)=>`<svg x="${i%10*130}" y="${(i/10|0)*130}" width="128" height="112" viewBox="-110 -110 220 200">${s}</svg>`+Q.T(i%10*130+64,(i/10|0)*130+124,t,12)).join('')];console.log(all.length);
+Q.baski(L,'/tmp/w/ciz/k04/t');
