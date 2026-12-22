@@ -80,7 +80,7 @@ def kok_html(k, vurgula=True):
             son = vurgula and i == len(paras) - 1 and not vurgulu
             satir.append(f'<p class="kok-soru">{p}</p>' if son else f"<p>{p}</p>")
         out.append("".join(satir))
-    return re.sub(r"<p><b>(.*?)</b></p>", r'<p class="kok-soru">\1</p>', "".join(out), flags=re.S)
+    return re.sub(r"<p><b>((?:(?!</b>).)*)</b></p>", r'<p class="kok-soru">\1</p>', "".join(out), flags=re.S)
 
 def tablo_html(t):
     h = "".join(f"<th>{md(x)}</th>" for x in t.get("baslik", []))

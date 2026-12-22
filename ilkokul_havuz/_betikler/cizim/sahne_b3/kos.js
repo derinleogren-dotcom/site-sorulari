@@ -1,0 +1,2 @@
+const o=require('./o.js');const{execFileSync}=require('child_process');const L=require('./'+process.argv[2]+'.js');const sec=process.argv.slice(3);const M={};for(const q in L)if(!sec.length||sec.some(s=>q.includes(s)))M[q]=L[q];
+o.Q.baski(M,'/tmp/w/ciz/b3/png').then(()=>{const ks=Object.keys(M);for(let i=0;i<ks.length;i+=12)execFileSync('python3',['/tmp/w/ciz/b3/k/t.py',process.argv[2]+'_'+(i/12),...ks.slice(i,i+12)])});
