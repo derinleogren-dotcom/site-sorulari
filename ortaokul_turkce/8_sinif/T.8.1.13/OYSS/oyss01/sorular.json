@@ -59,40 +59,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ela ile Bora, okul gezisiyle ilgili mesajlaşmaktadır.",
+   "kok": "Bir ayakkabı mağazasında baba ile oğlu alışveriş yapmaktadır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Mesajlardaki yüz simgelerinin yüz yüze iletişimdeki hangi sözsüz ögenin yerini tuttuğunu, mesajlardan bir örnekle açıklayınız.",
-     "beklenen": "Yüz ifadesi (mimik); ör. Bora'nın ☹ simgesi üzüntüsünü gösteriyor",
-     "puan": 6
+     "kok": "<b>Çocuğun sözsüz iletisini, sahnedeki iki ayrıntıya dayanarak yazınız.</b>",
+     "beklenen": "Ayakkabı ayağını sıkmakta ya da acıtmaktadır; almak istememektedir. Ayrıntılar: yüzünü buruşturması, ayağını tutması, tek ayağı üstünde durması, bakışıyla babasını araması (ikisi yeterlidir). Kısmi puan: İletiyi doğru yazan 2 puan, her doğru ayrıntı için 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Ayakkabı ayağını sıkmakta ya da acıtmaktadır; almak istememektedir. Ayrıntılar: yüzünü buruşturması, ayağını tutması, tek ayağı üstünde durması, bakışıyla babasını araması (ikisi yeterlidir).",
+      "kismi": "İletiyi doğru yazan 2 puan, her doğru ayrıntı için 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Ela'nın son mesajı neden yanlış anlaşılabilir? Yüz yüze konuşmayla karşılaştırarak açıklayınız.",
-     "beklenen": "Simge/ses tonu olmadığı için şaka mı kızgınlık mı anlaşılmıyor; yüz yüze ses tonu ve yüz ifadesi anlamı netleştirir",
-     "puan": 6
+     "kok": "<b>Bu iletiyi fark eden bir satıcının babaya söyleyeceği sözü yazınız ve bu sözün neden uygun olduğunu açıklayınız.</b>",
+     "beklenen": "Örnek söz: “Beyefendi, ayakkabı küçük geldi galiba, bir numara büyüğünü deneyelim mi?” Gerekçe: Çocuk rahatsızlığını sözle söylememiş, yüzü ve hareketiyle belli etmiştir; satıcı bu iletiyi babaya aktarır. Kısmi puan: Yalnız uygun sözü yazan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek söz: “Beyefendi, ayakkabı küçük geldi galiba, bir numara büyüğünü deneyelim mi?” Gerekçe: Çocuk rahatsızlığını sözle söylememiş, yüzü ve hareketiyle belli etmiştir; satıcı bu iletiyi babaya aktarır.",
+      "kismi": "Yalnız uygun sözü yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Yüz ifadesi + örnek; b) Sözsüz ipucu yokluğu, yüz yüze ses tonu/mimik",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Okunaklı mesajlaşma kartı: Ela ve Bora'nın üç mesajı, yanlarında ☺ ☹ simgeleri; bir mesajda simge yok.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T8_1_13_OYSS_02",
    "ogrenme_ciktisi": "T.8.1.13. Konuşmacının sözlü olmayan mesajlarını kavrar.",
    "hafta": "1. Tema · sözlü olmayan mesajlar",
    "no": 2,
-   "gorsel": "gorseller/T8_1_13_OYSS_02.png"
+   "gorsel": "gorseller/T8_1_13_OYSS_02_v2.png",
+   "gorsel_islev": "Çocuğun rahatsızlığı yalnız yüzünden ve duruşundan anlaşılır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
