@@ -69,7 +69,7 @@ def kok_html(k, vurgula=True):
             son = vurgula and i == len(paras) - 1 and not vurgulu
             satir.append(f'<p class="kok-soru">{p}</p>' if son else f"<p>{p}</p>")
         out.append("".join(satir))
-    return re.sub(r"<p><b>(.*?)</b></p>", r'<p class="kok-soru">\1</p>', "".join(out), flags=re.S)
+    return re.sub(r"<p><b>((?:(?!</b>|</p>).)*)</b></p>", r'<p class="kok-soru">\1</p>', "".join(out), flags=re.S)
 
 def tablo_html(t):
     h = "".join(f"<th>{md(x)}</th>" for x in t.get("baslik", []))
@@ -85,11 +85,23 @@ def belge_html(b):
                      else f'<div class="b-sat">{md(s)}</div>' for s in b.get("satirlar", []))
     return f'<div class="belge">{bas}{ic}</div>'
 
+def baski(yol, enb=1000, esik=250_000):
+    """Büyük resimleri PDF'e küçük JPEG olarak koyar (çizgi grafikler olduğu gibi kalır)."""
+    if yol.suffix.lower() == ".svg" or not yol.exists() or yol.stat().st_size < esik: return yol.as_uri()
+    import base64, io
+    from PIL import Image
+    im = Image.open(yol)
+    if im.mode in ("RGBA", "LA", "P"):
+        im = im.convert("RGBA"); zemin = Image.new("RGBA", im.size, "white"); zemin.alpha_composite(im); im = zemin
+    im = im.convert("RGB"); im.thumbnail((enb, enb), Image.LANCZOS)
+    b = io.BytesIO(); im.save(b, "JPEG", quality=88)
+    return "data:image/jpeg;base64," + base64.b64encode(b.getvalue()).decode()
+
 def uyaran(q, kok_dir):
     s = ""
     g = q.get("gorsel")
     for gg in ([g] if isinstance(g, str) else (g or [])):
-        s += f'<div class="gorsel"><img src="{(kok_dir / gg).resolve().as_uri()}"></div>'
+        s += f'<div class="gorsel"><img src="{baski((kok_dir / gg).resolve())}"></div>'
     if q.get("metin"): s += f'<div class="belge metin">{kok_html(q["metin"])}</div>'
     if q.get("tablo"): s += tablo_html(q["tablo"])
     if q.get("belge"): s += belge_html(q["belge"])

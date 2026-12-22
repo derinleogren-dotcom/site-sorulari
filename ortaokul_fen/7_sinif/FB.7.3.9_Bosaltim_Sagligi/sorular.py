@@ -361,7 +361,7 @@ t(tip="öncüllü çıkarım",kalip="öncüllü",z="kolay",sira=True,dogru="II v
   coz="İdrar ihtiyacını ertelemeden tuvalete gitmek idrar kesesinin aşırı gerilmesini önler (II). Tuzlu yiyecekleri sınırlı tüketmek, böbreklerin fazla tuzu atmak için zorlanmasını önler (III). Gazlı içecekler suyun yerini tutmaz; su yerine tüketilmeleri boşaltım sisteminin sağlığını desteklemez, bu yüzden I yanlıştır.")
 
 t(tip="neden-sonuç",kalip="görselli",z="orta",g="P08",
-  k="Hafta sonu saatlerce bilgisayar oyunu oynayan Ozan'ın odası, gece yarısına doğru çizildi.\n\n**Çizimdeki ipuçlarına göre Ozan'ın boşaltım sisteminin sağlığı için değiştirmesi gereken iki alışkanlık hangi seçenekte birlikte verilmiştir?**",
+  k="Hafta sonu saatlerce bilgisayar oyunu oynayan Ozan'ın odası, gece geç saatte çizildi.\n\n**Çizimdeki ipuçlarına göre Ozan'ın boşaltım sisteminin sağlığı için değiştirmesi gereken iki alışkanlık hangi seçenekte birlikte verilmiştir?**",
   s=["Su içmeyi ihmal etmek ve tuzlu atıştırmalık tüketmek",
      "Su içmeyi ihmal etmek ve kulaklık takmak",
      "Tuzlu atıştırmalık tüketmek ve oyun kolu kullanmak",
@@ -460,7 +460,7 @@ t(tip="karar-tercih",kalip="görselli",z="orta",g="P15",
   cel=[None,"Saatlerce su içmeyip sonra bir anda bol su içmek, gün boyu düzenli su içmenin yerini tutmaz.",
        "Gazlı içecek suyun yerini tutmaz; tuvalet ihtiyacını ertelemek de idrar kesesini zorlar.",
        "Tuzlu yiyecekler susuzluğu artırır ve böbreklerin işini zorlaştırır."],
-  coz="Uzun yolculuklarda su içmemek vücudun susuz kalmasına ve idrarın koyulaşmasına yol açar. Ece az az ve düzenli su içmeli, tuvalet ihtiyacını mola yerlerinde ertelemeden gidermelidir. Resimde otobüsün yaklaştığı mola yerindeki tuvalet işareti de bu fırsatı göstermektedir.")
+  coz="Uzun yolculuklarda su içmemek vücudun susuz kalmasına ve idrarın koyulaşmasına yol açar. Ece az az ve düzenli su içmeli, tuvalet ihtiyacını mola yerlerinde ertelemeden gidermelidir. Resimde koltuğun arkasındaki ekranda görünen tuvalet işareti de mola yerinin yaklaştığını göstermektedir.")
 
 t(tip="veri yorumlama",kalip="grafikli",z="zor",g="P16",
   k="Emre, bir gün boyunca hangi saat aralıklarında ne kadar su içtiğini kaydedip sütun grafiğine aktardı.\n\n**Emre'nin sütun grafiğine göre su içme alışkanlığıyla ilgili en uygun değerlendirme hangisidir?**",
@@ -655,7 +655,7 @@ t(tip="hipotez sınama",kalip="grafikli",z="zor",g="P28",
   coz="Kampanyadan sonra cips (120'den 70'e) ve gazlı içecek (100'den 60'a) satışı azalmış, şişe su (80'den 140'a) ve meyve (40'tan 75'e) satışı artmıştır; veriler hipotezi destekler. Ancak iki ay arasında hava sıcaklığı gibi başka etkenler de değişmiş olabilir; bu yüzden sonuç kesin bir kanıt sayılmaz. 'Kesin olarak kanıtlar' çeldiricisi, desteklemek ile kanıtlamayı karıştıran öğrenciyi yakalar.")
 
 t(tip="karar-tercih",kalip="görselli",z="orta",g="P29",
-  k="Okul koridorundaki su sebilinin bir haftadır boş ve bozuk olduğunu fark eden öğrenci temsilcisi Kuzey, bu durumla ilgili ne yapacağını düşünüyor.\n\n**Kuzey'in boşaltım sisteminin sağlığını da göz önünde bulundurarak yapacağı en uygun davranış hangisidir?**",
+  k="Okul koridorundaki su sebilinin bir haftadır bozuk olduğunu fark eden öğrenci temsilcisi Kuzey, bu durumla ilgili ne yapacağını düşünüyor.\n\n**Kuzey'in boşaltım sisteminin sağlığını da göz önünde bulundurarak yapacağı en uygun davranış hangisidir?**",
   s=["Durumu okul yönetimine bildirmek ve sorun giderilene kadar öğrencilere evden su şişesi getirmelerini önermek",
      "Sebil onarılana kadar öğrencilere kantinden gazlı içecek almalarını önermek",
      "Sebil bozuk olduğu için okulda bir süre su içilmemesinin sakıncası olmadığını söylemek",
@@ -893,7 +893,7 @@ o(tip="veri analizi",z="zor",g="P76",kurgu="KG3",islev="Öğrenci haftalık tuz 
 
 o(tip="planlama",z="orta",g="P44",
   k="7. sınıflar, sıcak bir yaz gününde sabahtan akşama sürecek bir doğa yürüyüşüne çıkacak. Rehber öğretmen, öğrencilerden boşaltım sisteminin sağlığını gözeten bir gezi planı hazırlamalarını istedi.",
-  p=[("Resimdeki öğrencilerden su şişesi olmayanın gezi boyunca karşılaşabileceği sorunu boşaltım sistemiyle ilişkilendirerek açıklayınız.",
+  p=[("Resimde elini alnına götüren öğrencinin su şişesi yoktur. Bu öğrencinin gezi boyunca karşılaşabileceği sorunu boşaltım sistemiyle ilişkilendirerek açıklayınız.",
       "Sıcakta yürürken terle çok su kaybeder; kaybettiği suyu yerine koyamazsa vücudu susuz kalır, idrarı azalır ve koyulaşır, böbrekler atıkları daha az suyla atmak zorunda kalır.",3,
       "Susuz kalacağını yazıp bunun idrara ya da böbreklere etkisini açıklamayan öğrenciye 1 puan verilir."),
      ("Gezi için su içme, beslenme ve tuvalet ihtiyacını kapsayan bir plan hazırlayınız.",
