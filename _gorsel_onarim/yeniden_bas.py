@@ -10,6 +10,7 @@ liste.txt: her satırda yeniden basılacak bir PDF yolu (repo köküne göre).
 import json, os, re, subprocess, sys, tempfile, shutil, copy
 from multiprocessing import Pool
 import cairosvg
+from PIL import Image
 
 A = "/mnt/project-files/sayfa_duzeni/kod/a_duzeni.py"
 
@@ -29,6 +30,7 @@ def bas(pdf):
         if au and os.path.basename(pdf) == "OYSS-cozumlu.pdf":   # İnkılap 2. ünite: OYSS dosyası setin açık uçlu maddeleri
             for j, x in enumerate(au, 1): x["no"] = j
             d["sorular"] = au; d["sinav_profili"] = "OYSS ortak"; d["baslik"] = d.get("baslik", "").replace("Site Testi", "OYSS")
+        uzun = False   # dik şema varsa görsel yüksekliği sınırı açılır; yoksa yazıları sütunda okunmayacak kadar küçülür
         for i, q in enumerate(d["sorular"]):
             g = q.get("gorsel")
             if not g: continue
@@ -40,11 +42,13 @@ def bas(pdf):
                 q["gorsel"] = out
             else:
                 q["gorsel"] = src
+                with Image.open(src) as im: uzun |= im.height > .82 * im.width
         sj = os.path.join(t, "sorular.json"); json.dump(d, open(sj, "w"), ensure_ascii=False)
         hp = os.path.join(t, "a.html"); coz = "cozumlu" in os.path.basename(pdf)
         r = subprocess.run(["python3", A, sj, "--html", "-o", hp] + (["--cozumlu"] if coz else []), capture_output=True, text=True)
         if r.returncode: return (pdf, "HTML " + r.stderr[-300:])
         h = open(hp).read().replace("await Promise.all([...document.images].map(i=>i.decode().catch(()=>0)));", "")
+        if uzun: h = h.replace("max-height:62mm", "max-height:92mm")
         open(hp, "w").write(h)
         tmp = os.path.join(t, "o.pdf")
         subprocess.run(["google-chrome", "--headless=new", "--no-sandbox", "--disable-gpu", "--allow-file-access-from-files",
