@@ -107,40 +107,46 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sınıftaki soru kartları kim, ne, nerede, ne zaman, nasıl ve niçin sorularını temsil etmektedir. Öğretmen bu kartlarla aşağıdaki haberin incelenmesini istemiştir.",
+   "kok": "Bir öykünün ilk sayfasında yalnız bu resim vardır; yazı ikinci sayfada başlamaktadır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Habere kim, ne, nerede ve ne zaman soruları sorup cevaplarını yazınız.",
-     "beklenen": "Kim: ortaokul öğrencileri (45 öğrenci); Ne: çevre temizliği yaptı/30 torba atık topladı; Nerede: Uzungöl kıyısında; Ne zaman: 12 Mayıs Cumartesi sabahı",
-     "puan": 8
+     "kok": "<b>Okurun ikinci sayfaya geçmeden bu resme sorabileceği kim, nerede, ne ve neden sorularından birer tane yazınız.</b>",
+     "beklenen": "Örnek: Bu yaşlı kadın kim? Olay nerede, hangi yapının içinde geçiyor? Kadın kutudan ne çıkarmış? Boş salonda neden tek başına film gösteriyor? Kısmi puan: Resme uygun ve istenen türde her soru 2 puandır; resimle çelişen soru puan almaz.",
+     "puan": 8,
+     "puanlama": {
+      "tam_cevap": "Örnek: Bu yaşlı kadın kim? Olay nerede, hangi yapının içinde geçiyor? Kadın kutudan ne çıkarmış? Boş salonda neden tek başına film gösteriyor?",
+      "kismi": "Resme uygun ve istenen türde her soru 2 puandır; resimle çelişen soru puan almaz.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Habere bir \"niçin\" sorusu yazınız ve bu sorunun haberden cevaplanıp cevaplanamayacağını açıklayınız.",
-     "beklenen": "Ör. \"Öğrenciler bu etkinliği niçin düzenledi?\" Haberde amaç belirtilmediği için cevaplanamaz.",
-     "puan": 4
+     "kok": "<b>Neden sorunuza, resimdeki iki ayrıntıya dayanan bir tahminle cevap veriniz.</b>",
+     "beklenen": "Örnek: Eskiden burada çalıştığı ve o günleri özlediği için; elindeki eski film makarasına gülümsemesi ve üzerindeki eski sinema görevlisi üniforması bunu düşündürür. Kısmi puan: Tahmini bir ayrıntıya dayandıran cevap 3 puan, ayrıntısız tahmin 1 puan alır.",
+     "puan": 4,
+     "puanlama": {
+      "tam_cevap": "Örnek: Eskiden burada çalıştığı ve o günleri özlediği için; elindeki eski film makarasına gülümsemesi ve üzerindeki eski sinema görevlisi üniforması bunu düşündürür.",
+      "kismi": "Tahmini bir ayrıntıya dayandıran cevap 3 puan, ayrıntısız tahmin 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Kim: ortaokul öğrencileri (45 öğrenci); Ne: çevre temizliği yaptı/30 torba atık topladı; Nerede: Uzungöl kıyısında; Ne zaman: 12 Mayıs Cumartesi sabahı; b) Ör. \"Öğrenciler bu etkinliği niçin düzenledi?\" Haberde amaç belirtilmediği için cevaplanamaz.",
-   "puanlama_anahtari": {
-    "tam": "Tüm bölümler doğru ve gerekçeli: 12 puan.",
-    "kismi": "a) 8 puan; b) 4 puan; eksik ya da gerekçesiz yanıtlara bölüm puanının yarısı verilir.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Gazete kupürü: Uzungöl kıyısında öğrencilerin çevre temizliği haberi.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "kod (PIL/matplotlib)"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T8_3_15_OYSS_03",
    "ogrenme_ciktisi": "T.8.3.15. Metinle ilgili sorular sorar.",
    "hafta": "2. Tema · metinle ilgili soru sorma",
    "no": 3,
-   "gorsel": "gorseller/T8_3_15_OYSS_03.png"
+   "gorsel": "gorseller/T8_3_15_OYSS_03_v2.png",
+   "baglam_alani": "eski sinema",
+   "gorsel_islev": "Öykünün başlangıcındaki durum yalnız resimden anlaşılır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
