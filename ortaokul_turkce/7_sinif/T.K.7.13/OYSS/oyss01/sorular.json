@@ -59,40 +59,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sağlıklı beslenme konulu konuşma yapacak olan İrem, sunumunda bir ağaç diyagramı kullanacaktır; üst kutuları henüz doldurmamıştır.",
+   "kok": "Eski eşya pazarında tezgâhını tanıtan satıcı, eşyaları gruplandırarak anlatmak istemektedir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Diyagramdaki soru işaretli kutuları doldurunuz.",
-     "beklenen": "En üst: Besinler; ikinci sıra: Meyveler, Sebzeler, Süt ürünleri.",
-     "puan": 6
+     "kok": "<b>Tezgâhtaki eşyaları tek ölçüte göre iki gruba ayırınız; ölçütünüzü belirtiniz.</b>",
+     "beklenen": "Örnek ölçüt: malzeme. Bakır olanlar: cezve, güğüm. Ahşap olanlar: kaşık, tarak, küçük sandık. (Kullanım yeri gibi tek ve tutarlı başka ölçütler de kabul edilir.) Kısmi puan: Ölçütü belirtmeden doğru gruplar kuran cevap 4 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek ölçüt: malzeme. Bakır olanlar: cezve, güğüm. Ahşap olanlar: kaşık, tarak, küçük sandık. (Kullanım yeri gibi tek ve tutarlı başka ölçütler de kabul edilir.)",
+      "kismi": "Ölçütü belirtmeden doğru gruplar kuran cevap 4 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Her dala yeni bir örnek ekleyiniz.",
-     "beklenen": "Örn. muz; domates/kabak; süt/ayran.",
-     "puan": 6
+     "kok": "<b>Satıcının bu gruplandırmayı kullanarak söyleyebileceği üç cümlelik bir tanıtım yazınız.</b>",
+     "beklenen": "Birinci cümlede grupları duyuran, sonraki iki cümlede her grubu tezgâhtan bir örnekle tanıtan metin. Kısmi puan: Grupları duyurmayan ya da gruplardan birini örneklemeyen cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Birinci cümlede grupları duyuran, sonraki iki cümlede her grubu tezgâhtan bir örnekle tanıtan metin.",
+      "kismi": "Grupları duyurmayan ya da gruplardan birini örneklemeyen cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) En üst: Besinler; ikinci sıra: Meyveler, Sebzeler, Süt ürünleri.; b) Örn. muz; domates/kabak; süt/ayran.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a: 6 puan (eksik/gerekçesiz 3); b: 6 puan (eksik/gerekçesiz 3).",
-    "sifir": "Yanıt yok ya da görselle ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Ağaç diyagramı: kök ve ikinci sıra kutuları \"?\" ile boş; yapraklarda elma, armut / ıspanak, havuç / peynir, yoğurt.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T7_K13_OYSS_02",
    "ogrenme_ciktisi": "T.K.7.13. Konuşmasında sınıflandırma yapabilme",
    "hafta": "1. Tema · 3-4. hafta · konuşmada sınıflandırma",
    "no": 2,
-   "gorsel": "gorseller/T7_K13_OYSS_02.png"
+   "gorsel": "gorseller/T7_K13_OYSS_02_v2.png",
+   "gorsel_islev": "Sınıflandırılacak eşyalar yalnız sahnededir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",

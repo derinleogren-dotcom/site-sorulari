@@ -13,41 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Emre, \"hikâye zarları\" etkinliğinde altı zar atmış ve gelen ögeleri bir karta yazmıştır.",
+   "kok": "Bir yaratıcı konuşma etkinliğinde konuşmacılardan bu resme bakarak öykü anlatmaları istenmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Karttaki ögelerden en az dördünü kullanarak bir hikâyenin ilk iki cümlesini yazınız. Kullandığınız ögelerin numaralarını belirtiniz.",
-     "beklenen": "Örn. Küçük robot, doğum günü pastasının mumlarını üflerken çöp kutusunda eski bir harita buldu. Haritadaki çarpı işaretine giden yolda, bir kartalın pençesinde sallanan kayıp bir eldiven gördü. (4, 6, 3, 5, 1)",
-     "puan": 6
+     "kok": "<b>Resimdeki olağan dışı durumu ve bu durumun doğurduğu bir soruyu yazınız.</b>",
+     "beklenen": "Durum: Kitapların kuş gibi uçup elektrik tellerine konması. Soru örneği: “Kitaplar neden kütüphaneden kaçtı?” ya da “Yaşlı adam onları geri çağırabilecek mi?” Kısmi puan: Durum 3, resme bağlı soru 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Durum: Kitapların kuş gibi uçup elektrik tellerine konması. Soru örneği: “Kitaplar neden kütüphaneden kaçtı?” ya da “Yaşlı adam onları geri çağırabilecek mi?”",
+      "kismi": "Durum 3, resme bağlı soru 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Hikâyeniz için merak uyandıran bir başlık öneriniz ve bu başlığı neden seçtiğinizi açıklayınız.",
-     "beklenen": "Örn. \"Robotun Doğum Günü Hazinesi\": hikâyenin ana olayını ve merak ögesini birlikte yansıtıyor.",
-     "puan": 6
+     "kok": "<b>Bu soruyu yanıtlayan, en çok dört cümlelik bir öykü başlangıcı yazınız.</b>",
+     "beklenen": "Örnek: “Kırk yıldır kapağı açılmayan kitaplar o sabah kanat çırptı. Kütüphaneci Rıza Amca ıslık çaldı, dönen olmadı. Cebinden bir masal çıkarıp yüksek sesle okumaya başladı. İlk kitap, omzuna kondu.” Başlangıç sorunu ve kahramanı içermelidir. Kısmi puan: Yalnız resmi betimleyen, sorun kurmayan cevap 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Kırk yıldır kapağı açılmayan kitaplar o sabah kanat çırptı. Kütüphaneci Rıza Amca ıslık çaldı, dönen olmadı. Cebinden bir masal çıkarıp yüksek sesle okumaya başladı. İlk kitap, omzuna kondu.” Başlangıç sorunu ve kahramanı içermelidir.",
+      "kismi": "Yalnız resmi betimleyen, sorun kurmayan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) En az dört ögeyi özgün biçimde birleştiren iki cümle. b) Merak uyandıran, hikâyeyle ilişkili başlık ve gerekçe.",
-   "puanlama_anahtari": {
-    "tam": "a'da dört öge ve tutarlı iki cümle, b'de başlık ve gerekçe: 12 puan.",
-    "kismi": "a: her öge 1 + tutarlılık 2; b: başlık 3 + gerekçe 3.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Hikâye zarı sonuç kartı: kayıp eldiven, dev karpuz, eski harita, robot, kartal, doğum günü pastası.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "kompoze.py (kart)",
-    "kaynak": "gorseller/T7_K7_OYSS_01.png"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T7_K7_OYSS_01",
    "ogrenme_ciktisi": "T.K.7.7. Yaratıcı konuşma yapabilme",
    "hafta": "1. Tema · 3-4. hafta · yaratıcı konuşma",
    "no": 1,
-   "gorsel": "gorseller/T7_K7_OYSS_01.png"
+   "gorsel": "gorseller/T7_K7_OYSS_01_v2.png",
+   "gorsel_islev": "Yanıt için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",

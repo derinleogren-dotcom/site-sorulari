@@ -105,40 +105,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Yerel bir televizyonun muhabiri, sokakta yürüyen Elif'i durdurup mahalleyle ilgili bir soru sormuştur.",
+   "kok": "Kütüphanenin önünde bekleyen Asude'ye, bir turist yol sormuştur. Asude'nin yanıtı hazırlıksız olacaktır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Muhabirin sorabileceği bir soru yazınız.",
-     "beklenen": "Yeni park hakkında ne düşünüyorsunuz?",
-     "puan": 6
+     "kok": "<b>Turistin sorusunu ve Asude'nin yanıtını birer konuşma cümlesi olarak yazınız; yanıtta sahnedeki iki yer ya da nesneden yararlanınız.</b>",
+     "beklenen": "Örnek: Turist: “Pardon, kaleye nasıl gidebilirim?” Asude: “Çeşmenin yanındaki merdivenlerden çıkın, büyük çınarı geçince kaleyi göreceksiniz.” Kısmi puan: Yalnız tek yer ya da nesne kullanan yanıt 4 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Turist: “Pardon, kaleye nasıl gidebilirim?” Asude: “Çeşmenin yanındaki merdivenlerden çıkın, büyük çınarı geçince kaleyi göreceksiniz.”",
+      "kismi": "Yalnız tek yer ya da nesne kullanan yanıt 4 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Elif'in görüş, gerekçe ve öneri içeren cevabını yazınız.",
-     "beklenen": "Özgün cevap",
-     "puan": 6
+     "kok": "<b>Turistin Türkçeyi az bildiğini fark eden Asude'nin yanıtını nasıl değiştireceğini açıklayıp yeni yanıtı yazınız.</b>",
+     "beklenen": "Kısa cümleler ve bilinen sözcükler kullanmalı, eliyle yönü göstermeli, turiste yinelettirmelidir. Örnek: “Çeşme, burada. Merdiven, yukarı. Sonra ağaç, sonra kale.” Kısmi puan: Değişikliği açıklayıp yeni yanıt yazmayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Kısa cümleler ve bilinen sözcükler kullanmalı, eliyle yönü göstermeli, turiste yinelettirmelidir. Örnek: “Çeşme, burada. Merdiven, yukarı. Sonra ağaç, sonra kale.”",
+      "kismi": "Değişikliği açıklayıp yeni yanıt yazmayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Yeni park hakkında ne düşünüyorsunuz?; b) Özgün cevap",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Elif'e sokak röportajı.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T7_K8_OYSS_03",
    "ogrenme_ciktisi": "T.K.7.8. Hazırlıksız konuşma yapabilme",
    "hafta": "1. Tema · 3-4. hafta · hazırlıksız konuşma",
    "no": 3,
-   "gorsel": "gorseller/T7_K8_V05.png"
+   "gorsel": "gorseller/T7_K8_OYSS_03_v2.png",
+   "gorsel_islev": "Yol tarifinde kullanılacak yerler yalnız sahnededir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
