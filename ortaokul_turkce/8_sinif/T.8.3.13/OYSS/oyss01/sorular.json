@@ -105,40 +105,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Can'ın parkta yaşadığı bir olay sekiz karelik bir şeritte anlatılmıştır.",
+   "kok": "Bir öykü dört sözsüz resimle anlatılmıştır; resimler soldan sağa okunur.",
    "parts": [
     {
      "label": "a",
-     "kok": "Sekiz karelik hikâyeyi en çok üç cümleyle özetleyiniz.",
-     "beklenen": "Uçurtma takılır, dede kurtarır, birlikte uçururlar",
-     "puan": 8
+     "kok": "<b>Öyküyü en çok üç cümleyle, olay sırasını koruyarak özetleyiniz.</b>",
+     "beklenen": "Örnek: \"Yoğun siste sürü dağılır ve kara kuzu kaybolur. Kız, çıngırağı çalarak kuzunun yolunu bulmasını sağlar. Akşam dedesiyle ateş başında otururken kuzu kucağında uyur.\" Kısmi puan: Kaybolma 2 puan, çıngırakla çağırma 2 puan, kuzunun dönmesi 2 puan, sıra ve üç cümle sınırı 2 puandır.",
+     "puan": 8,
+     "puanlama": {
+      "tam_cevap": "Örnek: \"Yoğun siste sürü dağılır ve kara kuzu kaybolur. Kız, çıngırağı çalarak kuzunun yolunu bulmasını sağlar. Akşam dedesiyle ateş başında otururken kuzu kucağında uyur.\"",
+      "kismi": "Kaybolma 2 puan, çıngırakla çağırma 2 puan, kuzunun dönmesi 2 puan, sıra ve üç cümle sınırı 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Özete almadığınız iki kareyi ve nedenini yazınız.",
-     "beklenen": "Kuş, rüzgâr; ayrıntı",
-     "puan": 4
+     "kok": "<b>Resimlerde görülen fakat özete almadığınız iki ayrıntıyı ve bunları neden almadığınızı yazınız.</b>",
+     "beklenen": "Örnek: Çiçeğe konan kelebek ve kızın turuncu ceketi. Bunlar çıkarılınca olayların akışı ve sonucu değişmez. Kısmi puan: Her uygun ayrıntı 1 puan, ortak ya da ayrı gerekçe 2 puandır.",
+     "puan": 4,
+     "puanlama": {
+      "tam_cevap": "Örnek: Çiçeğe konan kelebek ve kızın turuncu ceketi. Bunlar çıkarılınca olayların akışı ve sonucu değişmez.",
+      "kismi": "Her uygun ayrıntı 1 puan, ortak ya da ayrı gerekçe 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Uçurtma takılır, dede kurtarır, birlikte uçururlar; b) Kuş, rüzgâr; ayrıntı",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 8; b 4.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sekiz kare hikâye şeridi (iki sıra): 1) Can parkta uçurtma uçuruyor, 2) rüzgâr, 3) uçurtma ağaca takılıyor, 4) Can üzgün, 5) bir kuş geçiyor, 6) dede geliyor, 7) dede ağaçtaki uçurtmaya uzanıyor, 8) Can ve dede birlikte uçurtma uçuruyor.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T8_3_13_OYSS_03",
    "ogrenme_ciktisi": "T.8.3.13. Okuduklarını özetler.",
    "hafta": "2. Tema · özetleme",
    "no": 3,
-   "gorsel": "gorseller/T8_3_13_V01.png"
+   "gorsel": "gorseller/T8_3_13_OYSS_03_v2.png",
+   "gorsel_islev": "Olaylar yalnız resimlerdedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",

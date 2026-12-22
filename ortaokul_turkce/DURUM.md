@@ -312,4 +312,4 @@ Gemini kuyruğu 5. sınıf için kapandı: 1. dönem 52 kazanımın vektör gör
 - 7. sınıf 61, 8. sınıf 65 olmak üzere 126 kazanımın her birine bir etkinlik yazıldı: `etkinlik/<sınıf>/<KAZANIM>_E1.json`, yanında öğrenci ve öğretmen PDF'i.
 - Basım ve biçim denetimi: `_guncelleme/etkinlik.py`; yazım kuralları: `_guncelleme/BRIEF_ETKINLIK.md`.
 - Cevaplar yazanlarca kontrol edildi, 18 etkinlik ayrıca baştan sona okundu; bağımsız kör çözüm yapılmadı.
-- 5 ve 6. sınıfın 99 kazanımı sırada.
+- 5. sınıf 40, 6. sınıf 59 kazanıma da birer etkinlik yazıldı (toplam 225); bunların 6 tanesi baştan sona okundu.
