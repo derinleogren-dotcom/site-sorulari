@@ -1,0 +1,3 @@
+const{b,kisi,nokta,R,Q}=require('./b.js');const Qk=require('/home/user/site-sorulari/ilkokul_havuz/_betikler/cizim/kisi.js');
+const v=[['acik',12,-200,200],['acik',10,-170,150,1],['kavra',8,-130,130],['normal',12,-150,150],['avuc',10,-180,180],['acik',4,-155,155],['normal',7,-165,165],['acik',8,-190,170,1]];
+Qk.baski({x:()=>[1400,600,R(0,0,1400,600,'#fff',0,0)+v.map(([e,g,a,c,bp],i)=>{const o={x:100+i*170,y:580,s:.9,...(i%2?b.anne:b.baba)},n=nokta(o).gogus;return kisi({...o,dirsek:'asagi',sol:{hedef:[n[0]-g,n[1]-10],el:e,aci:a,bp},sag:{hedef:[n[0]+g,n[1]-10],el:e,aci:c,bp}})}).join('')]},'/tmp/w/ciz/n04/t');
