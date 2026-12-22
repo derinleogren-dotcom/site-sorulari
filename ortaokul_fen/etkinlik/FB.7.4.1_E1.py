@@ -7,7 +7,7 @@ E = dict(
  kazanim="Ortam değiştiren ışığın izlediği yolu gözlemleyerek kırılma olayına yönelik bilimsel çıkarım yapabilme",
  amac="Su dolu bir bardağın arkasındaki şekillerin görünüşünü gözlemlemek, nedeniyle ilgili bir tahmin ortaya koymak.",
  sayfalar=[[
-  dict(t="uyaran", gorsel="FB.7.4.1_E1_G1", en=96, metin="<p>Zeynep, lokantada yemeğini beklerken masadaki kartın üzerinde sağı gösteren bir ok görür. Garson, kartın önündeki boş bardağı suyla doldurunca Zeynep aynı karta yeniden bakar. Karta kimse dokunmamıştır ama ok artık sola dönüktür.</p>"),
+  dict(t="uyaran", gorsel="FB.7.4.1_E1_G1", en=80, metin="<p>Zeynep, lokantada yemeğini beklerken masadaki kartın üzerinde sağı gösteren bir ok görür. Garson, kartın önündeki boş bardağı suyla doldurunca Zeynep aynı karta yeniden bakar. Karta kimse dokunmamıştır ama ok artık sola dönüktür.</p>"),
   dict(t="gorev", no=1, tur="Gözlem", k="İki resmi karşılaştırınız. Değişen ve değişmeyen birer özellik yazınız.", satir=2,
        cev="Değişen: Bardağın içinde su var ve ok ters yöne bakıyor. Değişmeyen: Bardağın ve kartın yeri."),
   dict(t="gorev", no=2, tur="Tahmin et, sonra dene", k="Bir kâğıda ok çizip su dolu düz bir bardağın arkasına tutacaksınız. Önce ilk iki sütunu doldurunuz, sonra deneyip gördüğünüzü yazınız.",

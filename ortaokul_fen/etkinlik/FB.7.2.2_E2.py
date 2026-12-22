@@ -11,7 +11,7 @@ E = dict(
  kazanim="Enerji çeşitlerinden kinetik ve potansiyel enerjiyi karşılaştırabilme",
  amac="Kinetik ve potansiyel enerjinin hangi özelliklere bağlı olduğunu verilerden kendimiz bulmak, iki enerjiyi karşılaştırmak.",
  sayfalar=[[
-  dict(t="uyaran", gorsel="FB.7.2.2_E2_G1", metin="<p>Bir sahil kasabasında ilaç ve küçük paketler dronlarla taşınıyor. Operatör Defne, aynı anda havada olan beş dronun kütlesini, yerden yüksekliğini ve süratini ekrandan izliyor. Bilgisayar her dronun kinetik enerjisini ve yere göre çekim potansiyel enerjisini hesaplıyor.</p><p>Defne, bu enerjilerin neye göre değiştiğini merak ediyor.</p>"),
+  dict(t="uyaran", gorsel="FB.7.2.2_E2_G1", en=62, metin="<p>Bir sahil kasabasında ilaç ve küçük paketler dronlarla taşınıyor. Operatör Defne, aynı anda havada olan beş dronun kütlesini, yerden yüksekliğini ve süratini ekrandan izliyor. Bilgisayar her dronun kinetik enerjisini ve yere göre çekim potansiyel enerjisini hesaplıyor.</p><p>Defne, bu enerjilerin neye göre değiştiğini merak ediyor.</p>"),
   dict(t="gorev", no=1, tur="Şemayı ve verileri incele", k="Şema ile tablo aynı beş drona aittir. Tablodaki boş yerleri şemaya bakarak tamamlayınız.", ciz=SEMA,
        tablo=dict(yuk=8.2, bas=["Dron", "Kütle (kg)", "Yükseklik (m)", "Sürat (m/s)", "Kinetik enerji (J)", "Potansiyel enerji (J)"], satir=[
         ["K", "2", "10", "5", "25", "200"], ["L", "2", ("?", "20"), "5", "25", "400"], ["M", "2", "10", ("?", "10"), "100", "200"], ["N", ("?", "4"), "10", "5", "50", "400"], ["P", "2", "20", ("?", "0"), "0", "400"]])),
