@@ -68,14 +68,17 @@ def belge(e, o):
         D.tr = True; h = lambda b, i: f"<section><h3>{b}</h3>{i}</section>" if i else ""; li = lambda x: "<ul>" + "".join(f"<li>{i}</li>" for i in x) + "</ul>" if x else ""; p = lambda x: f"<p>{x}</p>" if x else ""
         ic += f'<div class="yeni" data-ust="{ust(f"{s}. SINIF", "ÖĞRETMEN SAYFASI", f"{kd} · {e["sinif"]} {SINIF[e["sinif"]]}", e["ad"])}"></div><div class="amac"><b>{kd}</b> {cm}</div>'
         if g["metin"]: ic += kit.METIN(g["metin"], "Sesli okunacak metin (iki kez, doğal hızda)")
-        ic += '<div class="iki">' + h("Uygulama", li(g["uyg"])) + h("Kabul edilen farklı yanıtlar", li(g["kabul"])) + h("Olası yanılgılar ve sorulacak soru", li(g["yan"])) + h("Bilgi notu", p(g["not_"])) + h("Destek", p(g["destek"])) + h("Zenginleştirme", p(g["zengin"])) + h("Dayanak", p(f"{'Program' if tr else '2018 İngilizce programı,'} {kd}. {g['dayanak'] or 'Kişiler ve olaylar kurgudur.'}")) + "</div>"
+        ic += '<div class="iki">' + h("Uygulama", li(g["uyg"])) + h("Kabul edilen farklı yanıtlar", li(g["kabul"])) + h("Olası yanılgılar ve sorulacak soru", li(g["yan"])) + h("Bilgi notu", p(g["not_"])) + h("Destek", p(g["destek"])) + h("Zenginleştirme", p(g["zengin"])) + h("Dayanak", p(f"{'Program' if tr else 'TYMM 2025 İngilizce programı,' if s in '56' else '2018 İngilizce programı,'} {kd}. {g['dayanak'] or 'Kişiler ve olaylar kurgudur.'}")) + "</div>"
         if g["rub"]: ic += "<div>" + kit.T(["Ölçüt", "Yeterli (3)", "Kısmen yeterli (2)", "Geliştirilmeli (1)"], g["rub"], [19, 27, 27, 27]) + "</div>"
     ic = re.sub(r"(?<=[\w.)])'(?=\w)", "’", ic)
     return f'<!doctype html><html lang="{"tr" if tr else "en"}"><meta charset="utf-8"><title>x</title><style>{FONT}{CSS}:root{{--c:{t[0]};--cd:{t[1]};--cl:{t[2]};--ck:{t[0]}55}}</style><body><div id="k" data-ust="{bant}">{ic}</div>{JS % o}'
 
 
 def kod(e): return cikti(e)[0]
-def klasor(e): return os.path.join(R, os.path.dirname(os.path.dirname(yollar(e["hat"], e["birim"])["T"])) if e["hat"] not in ("i5", "i6", "i7") else os.path.dirname(yollar(e["hat"], e["birim"])["T"]), "Etkinlik" if e["hat"] == "i8" else "etkinlik")
+def klasor(e):
+    t, h = os.path.dirname(yollar(e["hat"], e["birim"])["T"]), e["hat"]
+    if h not in ("i6", "i7"): t = os.path.dirname(t)          # test/ klasörünün bir üstü
+    return os.path.join(R, t, "Etkinlik" if h == "i8" else "etkinlik")
 
 
 def bas(is_):

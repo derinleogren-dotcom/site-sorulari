@@ -90,6 +90,18 @@ def GRAF(ay, deg, bas, W=420, H=176, ust=None, renk=None):
     return s + "</svg>"
 
 
+def SAAT(saatler, en=118):
+    """[(saat, dakika)]: yan yana çizilmiş duvar saatleri, altında sıra harfi"""
+    import math
+    W = en * len(saatler); s = f'<svg viewBox="0 0 {W} 118" style="width:{min(100, 18*len(saatler))}%;margin:0 auto">'
+    for i, (h, m) in enumerate(saatler):
+        x = en * i + en / 2; s += f'<circle cx="{x}" cy="50" r="44" fill="#fff" stroke="{D.renk}" stroke-width="5"/>'
+        for k in range(1, 13): a = k * math.pi / 6; s += f'<text x="{x+34*math.sin(a):.1f}" y="{54-34*math.cos(a):.1f}" font-size="11" font-weight="600" text-anchor="middle" fill="#333">{k}</text>'
+        for a, u, k in (((h % 12 + m / 60) * math.pi / 6, 19, 4.5), (m * math.pi / 30, 28, 3)): s += f'<line x1="{x}" y1="50" x2="{x+u*math.sin(a):.1f}" y2="{50-u*math.cos(a):.1f}" stroke="#222" stroke-width="{k}" stroke-linecap="round"/>'
+        s += f'<circle cx="{x}" cy="50" r="3.5" fill="#222"/><text x="{x}" y="113" font-size="13" font-weight="700" text-anchor="middle" fill="{D.renk}">{chr(65+i)}</text>'
+    return s + "</svg>"
+
+
 def ZAMAN(olay, W=560):
     """[(tarih, olay)]: yatay zaman çizgisi; "=" cevap, öğrencide boş kutu."""
     n = len(olay); g = W / n; H = 104; s = f'<svg viewBox="0 0 {W} {H}" style="width:100%"><line x1="6" x2="{W-6}" y1="28" y2="28" stroke="{D.renk}" stroke-width="3"/>'
