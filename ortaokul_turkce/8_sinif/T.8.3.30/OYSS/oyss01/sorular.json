@@ -56,44 +56,48 @@
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "metin",
+   "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kelime defteri tutan Toprak, Türkçe sözlükte yeni öğrendiği sözcükleri aramaktadır. Açtığı sayfanın bir bölümü aşağıdadır.",
+   "kok": "Bir gazetecinin çalışma anı resmedilmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Toprak \"müşfik\" sözcüğünü arıyor. Sayfanın üstündeki kılavuz sözcüklere bakarak bu sözcüğü bu sayfada mı, sonraki sayfalarda mı araması gerektiğini gerekçesiyle yazınız.",
-     "beklenen": "Sonraki sayfalarda; alfabede \"ş\", \"s\"den sonra gelir. \"müşfik\", sayfanın son sözcüğü \"müstakil\"den sonra sıralanır.",
-     "puan": 6
+     "kok": "<b>Gazetecinin aynı olay için yararlandığı üç ayrı bilgi kaynağını resimden bularak yazınız.</b>",
+     "beklenen": "Olay yerini gözlemlemesi ya da fotoğraf çekmesi, olayı gören kişiyle konuşması, görevlinin tuttuğu yazılı belgeye bakması. Kısmi puan: Her doğru kaynak 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Olay yerini gözlemlemesi ya da fotoğraf çekmesi, olayı gören kişiyle konuşması, görevlinin tuttuğu yazılı belgeye bakması.",
+      "kismi": "Her doğru kaynak 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "\"Öğretmenimiz, sınavdan önce sorularımız için bize müsait bir zaman ayırdı.\" cümlesindeki \"müsait\" sözcüğünün sözlükteki hangi anlamda kullanıldığını yazınız.",
-     "beklenen": "1. anlam: uygun, elverişli.",
-     "puan": 6
+     "kok": "<b>Bu üç kaynağı birlikte kullanmanın, tek kaynağa dayanmaya göre üstünlüğünü bir örnekle açıklayınız.</b>",
+     "beklenen": "Kaynaklar birbirini denetler. Örneğin tanık suyun ne zaman yükseldiğini yanlış hatırlasa bile görevlinin belgesindeki saat bunu düzeltir; duvardaki iz de yüksekliği gösterir. Kısmi puan: Yalnız “daha güvenilir olur” diyen cevap 2 puan alır; örnekle açıklanırsa 6 puan verilir.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Kaynaklar birbirini denetler. Örneğin tanık suyun ne zaman yükseldiğini yanlış hatırlasa bile görevlinin belgesindeki saat bunu düzeltir; duvardaki iz de yüksekliği gösterir.",
+      "kismi": "Yalnız “daha güvenilir olur” diyen cevap 2 puan alır; örnekle açıklanırsa 6 puan verilir.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Sonraki sayfalarda; alfabede \"ş\", \"s\"den sonra gelir. \"müşfik\", sayfanın son sözcüğü \"müstakil\"den sonra sıralanır.; b) 1. anlam: uygun, elverişli.",
-   "puanlama_anahtari": {
-    "tam": "a) Sonraki sayfa + alfabetik gerekçe 6 puan; b) 1. anlam 6 puan: 12 puan.",
-    "kismi": "a) Gerekçesiz doğru yanıt 3 puan; b) anlam numarası yerine \"uygun\" yazılmışsa tam puan.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 2,
+   "surum": 3,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Sözlük sayfası (gerçek metin): üstte kılavuz sözcükler \"müracaat ··· müstakil\"; dört madde — müracaat, müsamaha, müsait (iki anlamlı), müstakil.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T8_3_30_OYSS_02.png"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T8_3_30_OYSS_02",
    "ogrenme_ciktisi": "T.8.3.30. Bilgi kaynaklarını etkili bir şekilde kullanır.",
    "hafta": "2. Tema · bilgi kaynakları",
    "no": 2,
-   "gorsel": "gorseller/T8_3_30_OYSS_02.png"
+   "gorsel": "gorseller/T8_3_30_OYSS_02_v2.png",
+   "gorsel_islev": "Yanıt için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",

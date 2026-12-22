@@ -59,40 +59,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Defne, yazacağı hikâyenin kapağını çizdi; başlık ve yazar bantlarını ise boş bıraktı.",
+   "kok": "Bu resim, bir hikâye kitabının kapağı için çizilmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Kapak resmine uygun bir hikâye başlığı yazınız.",
-     "beklenen": "Uygun",
-     "puan": 4
+     "kok": "<b>Kapaktaki şaşırtıcı ayrıntıyı sezdiren bir hikâye başlığı yazınız.</b>",
+     "beklenen": "Örnek: \"Tepedeki Tekne\", \"Denizini Bekleyen Tekne\". Başlık, teknenin denizden uzakta olmasıyla ilgili bir merak uyandırmalıdır. Kısmi puan: Resimle ilgili olan ama merak uyandırmayan başlık 2 puan alır.",
+     "puan": 4,
+     "puanlama": {
+      "tam_cevap": "Örnek: \"Tepedeki Tekne\", \"Denizini Bekleyen Tekne\". Başlık, teknenin denizden uzakta olmasıyla ilgili bir merak uyandırmalıdır.",
+      "kismi": "Resimle ilgili olan ama merak uyandırmayan başlık 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu hikâyenin serim bölümünü yazınız (en az üç cümle).",
-     "beklenen": "Uygun",
-     "puan": 8
+     "kok": "<b>Hikâyenin serim bölümünü kişi, yer ve zamanı tanıtan en az üç cümleyle yazınız.</b>",
+     "beklenen": "Örnek: \"Gün batarken Zerrin yine tepeye çıktı. Dedesinin teknesi, denizden kilometrelerce uzakta, çimenlerin üstünde duruyordu. Dedesi her akşam olduğu gibi feneri yakıp pruvaya astı.\" Kısmi puan: Kişi 2, yer 2, zaman 2, resimdeki ayrıntılarla uyum 2 puandır.",
+     "puan": 8,
+     "puanlama": {
+      "tam_cevap": "Örnek: \"Gün batarken Zerrin yine tepeye çıktı. Dedesinin teknesi, denizden kilometrelerce uzakta, çimenlerin üstünde duruyordu. Dedesi her akşam olduğu gibi feneri yakıp pruvaya astı.\"",
+      "kismi": "Kişi 2, yer 2, zaman 2, resimdeki ayrıntılarla uyum 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Uygun; b) Uygun",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 4; b 8.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Kitap kapağı taslağı: kapakta fırtınalı denizde gemi, yağmur bulutları ve şimşek; altta boş yazar bandı, üstte boş başlık bandı; kapağı çizen Defne.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T8_4_3_OYSS_02",
    "ogrenme_ciktisi": "T.8.4.3. Hikâye edici metin yazar.",
    "hafta": "Yazma · hikâye edici metin",
    "no": 2,
-   "gorsel": "gorseller/T8_4_3_V15.png"
+   "gorsel": "gorseller/T8_4_3_OYSS_02_v2.png",
+   "gorsel_islev": "Hikâyenin kişileri, yeri ve şaşırtıcı ayrıntısı yalnız kapak resmindedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",

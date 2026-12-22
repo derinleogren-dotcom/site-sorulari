@@ -107,41 +107,46 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Duru, sosyal medyada çok beğeni almış bir paylaşımla karşılaşmış ve paylaşımı dikkatle incelemeye başlamıştır.",
+   "kok": "Bir balıkçı, “İnanılmaz! Boyumdan büyük balık yakaladım!” notuyla bir fotoğraf paylaşmıştır. Bu sahne, fotoğraf çekilirken yandan görülen durumu göstermektedir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Paylaşımın güvenilir olmadığını gösteren iki ipucunu paylaşımdan örnek vererek yazınız.",
-     "beklenen": "Bilim insanlarının adı ve araştırma belirtilmemiş (\"Araştırın!\"); paylaşan hesap bal satıyor, çıkar ilişkisi var; abartılı ve kesin ifade (\"%40\", büyük harf, ünlemler); beğeni sayısı kanıt gibi sunuluyor — bunlardan ikisi",
-     "puan": 6
+     "kok": "<b>Fotoğrafın yanıltıcı olmasını sağlayan yöntemi, sahnedeki iki ayrıntıyla açıklayınız.</b>",
+     "beklenen": "Balık merceğe çok yakın tutulmuş, balıkçı arkada kalmıştır; bu yüzden balık olduğundan büyük görünür. Ayrıntılar: çubuğun ucundaki küçük balık, balıkçının geride durması, telefonun balığın hemen önünde olması. Kısmi puan: Yöntemi doğru yazıp tek ayrıntı gösteren cevap 4 puan, ayrıntı göstermeyen cevap 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Balık merceğe çok yakın tutulmuş, balıkçı arkada kalmıştır; bu yüzden balık olduğundan büyük görünür. Ayrıntılar: çubuğun ucundaki küçük balık, balıkçının geride durması, telefonun balığın hemen önünde olması.",
+      "kismi": "Yöntemi doğru yazıp tek ayrıntı gösteren cevap 4 puan, ayrıntı göstermeyen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu paylaşımdaki bilgiyi doğrulamak için atılacak iki adımı yazınız.",
-     "beklenen": "Araştırmanın adını/yazarını resmî ya da bilimsel kaynaklarda aramak; sağlık kurumlarının sitelerine bakmak; bir uzmana (doktor) danışmak; birden çok güvenilir kaynağı karşılaştırmak — bunlardan ikisi",
-     "puan": 6
+     "kok": "<b>Paylaşımı yalnız internette gören birinin, doğruluğunu sınamak için yapabileceği iki şeyi yazınız.</b>",
+     "beklenen": "Örnek: Aynı balığın başka açıdan çekilmiş fotoğrafını istemek; balığın türünü bulup ulaşabileceği boyu güvenilir kaynaktan öğrenmek; görseli ters aramayla araştırmak; yanındaki kişilere sormak. Kısmi puan: Bilgiyi gerçekten sınayan her adım 3 puandır; “Yorumlara bakmak.” 1 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Aynı balığın başka açıdan çekilmiş fotoğrafını istemek; balığın türünü bulup ulaşabileceği boyu güvenilir kaynaktan öğrenmek; görseli ters aramayla araştırmak; yanındaki kişilere sormak.",
+      "kismi": "Bilgiyi gerçekten sınayan her adım 3 puandır; “Yorumlara bakmak.” 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Bilim insanlarının adı ve araştırma belirtilmemiş (\"Araştırın!\"); paylaşan hesap bal satıyor, çıkar ilişkisi var; abartılı ve kesin ifade (\"%40\", büyük harf, ünlemler); beğeni sayısı kanıt gibi sunuluyor — bunlardan ikisi; b) Araştırmanın adını/yazarını resmî ya da bilimsel kaynaklarda aramak; sağlık kurumlarının sitelerine bakmak; bir uzmana (doktor) danışmak; birden çok güvenilir kaynağı karşılaştırmak — bunlardan ikisi",
-   "puanlama_anahtari": {
-    "tam": "a) İki ipucu ve örnekleri (her biri 3 puan); b) iki doğrulama adımı (her biri 3 puan): 12 puan.",
-    "kismi": "a) Örneksiz ipucu 1-2 puan; b) her adım 3 puan.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 2,
+   "surum": 3,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Sosyal medya paylaşımı (gerçek metin): \"Bilim insanları kanıtladı: bal yiyen çocukların zekâsı %40 artıyor!!!\" — bilim insanı adı yok, aynı hesap bal satıyor, 48 bin beğeni.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T8_3_31_OYSS_03.png"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T8_3_31_OYSS_03",
    "ogrenme_ciktisi": "T.8.3.31. Bilgi kaynaklarının güvenilirliğini sorgular.",
    "hafta": "2. Tema · kaynakların güvenilirliği",
    "no": 3,
-   "gorsel": "gorseller/T8_3_31_OYSS_03.png"
+   "gorsel": "gorseller/T8_3_31_OYSS_03_v2.png",
+   "baglam_alani": "dev balık fotoğrafı",
+   "gorsel_islev": "Fotoğrafın nasıl çekildiği yalnız sahnedeki ayrıntılardan anlaşılır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
