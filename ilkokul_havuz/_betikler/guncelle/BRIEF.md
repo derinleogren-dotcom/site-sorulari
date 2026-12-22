@@ -6,8 +6,9 @@ Amaç: Mert'in ilkokul havuzunu yeni skill'e göre düzeltmek. İsteği: "tüm s
 
 ## Akış (her kazanım için, sırayla)
 1. `cd /home/user/site-sorulari/ilkokul_havuz && python3 _betikler/guncelle/is_listesi.py <ders>/<n>_sinif/<kod>` → 65 sorunun hepsi, başında kusur kodlarıyla. **Hepsini oku**; betik yalnız biçimi görür. Sen ayrıca şunlara bak: cevap doğru mu, ikinci savunulabilir şık var mı, soru saçma/ezber mi, aynı iş aynı bağlamla yineleniyor mu, görselsiz de çözülüyor mu.
+   Sonra `python3 _betikler/guncelle/temas.py <ders>/<n>_sinif/<kod>` çalıştır; setin eldeki görsellerini tek sayfada (`/tmp/w/temas/<kod>_1.jpg` …) toplar. Sayfaları aç, kök ve cevabın görselle tuttuğunu kontrol et. Görsel bozuksa (kesik baş, havada nesne, yanlış sayı) o soruya yeni `gorsel_istem` yaz.
 2. Yama yaz: `/tmp/w/yama/<kod>.json` (klasör yoksa aç). Yalnız değişen sorular girer; sağlam soruya dokunma.
-3. `python3 _betikler/guncelle/uygula.py <ders>/<n>_sinif/<kod> /tmp/w/yama/<kod>.json` → hata yazarsa hiçbir şey yazılmamıştır; yamayı düzeltip yeniden çalıştır. Başarıyla uygulanan yamayı ikinci kez uygulama.
+3. `python3 _betikler/guncelle/uygula.py <ders>/<n>_sinif/<kod> /tmp/w/yama/<kod>.json` → hata yazarsa hiçbir şey yazılmamıştır; yamayı düzeltip yeniden çalıştır. Yazmadan önce `--dene` ile sınayabilirsin. Başarıyla uygulanan yamayı ikinci kez uygulama; sonradan düzeltme gerekirse yalnız o soruları içeren ikinci bir yama yaz (yedek git'te var).
 4. İş listesini yeniden çalıştır; kalan kusur bilerek bırakıldıysa raporda söyle.
 
 ## Kusur kodları
@@ -36,6 +37,10 @@ Başka bir düzeltme gerekirse (yanlış cevap, belirsiz kök, bozuk dil) onu da
 - Çeldiriciler ayrı hatalardan gelir; bariz saçma şık yok. Bilgi doğru ve program sınırı içinde.
 - `yenile` sonrası soruyu anahtara bakmadan kendin çöz.
 
+- Kusur kodu olmasa da düzelt: kök resmi anlattığı için görselsiz çözülen soru, yalnız kişi/nesne saydırıp kazanımı ölçmeyen soru, "Resimde…" diye açılan ve gereksiz uzun kök. Kökteki soru işareti bir tane olmalı; alıntı içinde "?" kullanma.
+- Dinleme/okuma metni en çok 2 test + 1 OYSS'de geçebilir. "Öğretmenin okuduğu metin:" sözleri uzunluğa dâhil 32 sözcüğü (1. sınıf) aşma.
+- Çeldirici gerekçesi hep "Çocuk … görmemiştir" kalıbında olmasın; öğrencinin gerçekte yaptığı yanlış düşünmeyi söyle.
+
 ## Yeni görsel (`gorsel_istem`)
 - Gemini ve ChatGPT üretecek. İstem İngilizce, 40-90 sözcük: sahne, nesneler, **kesin sayılar**, konumlar (left/right, front), renkler, kişilerin ne yaptığı ve ne giydiği; cevabı sızdıran ya da karıştıran ne olmayacağı. Stil paragrafı yazma, sonradan eklenir.
 - Görselde yazı, harf, rakam istenmez. Gerekiyorsa `etiket` alanına yaz (kodla eklenecek): "1. resim / 2. resim / 3. resim; soldan sağa".
@@ -56,7 +61,7 @@ Başka bir düzeltme gerekirse (yanlış cevap, belirsiz kök, bozuk dil) onu da
  {"tur":"OYSS","no":3,"karar":"onar","parts":[{"kok":"… <b>söyleyiniz.</b>","beklenen":"…","puan":2,"kismi":"… 1 puan."}]}
 ]
 ```
-- `yanlis` 1-3. sınıfta 2, 4. sınıfta 3 çift. Cevap harfini betik yerleştirir (sayısal şıkları küçükten büyüğe sıralar). Şıkların belli bir sırası gerekiyorsa (1. resim, 2. resim…) `"sira":["1. resim","2. resim","3. resim"]` ekle.
+- `yanlis` 1-3. sınıfta 2, 4. sınıfta 3 çift. Cevap harflerini betik bütün sette kendisi dağıtır, sen uğraşma (sayısal şıkları küçükten büyüğe sıralar). Şıkların belli bir sırası gerekiyorsa (1. resim, 2. resim…) `"sira":["1. resim","2. resim","3. resim"]` ekle.
 - `yenile`de görsel alanı zorunlu: `gorsel_istem`, `gorsel_cizilecek`, `"gorsel":"yok"` ya da `"gorsel":"koru"`. "koru" yalnız GORSEL_COK olmayan soruda.
 - OYSS'de `parts` verilirse bütün alt sorular yazılır. OYSS sırası: belirle → açıkla → kendi cümlenle/yeni duruma uygula; 2-3 alt soru. GORSEL_COK olan OYSS için `kok` + `parts` + görsel alanı birlikte yenilenir.
 - JSON'da çift tırnak sorun çıkarmasın diye metin içinde “ ” kullan.

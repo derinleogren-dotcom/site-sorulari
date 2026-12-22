@@ -28,7 +28,7 @@ def main(kz):
         if g and (f,i) not in tut[g]: k.append('GORSEL_COK(%d)'%say[g])
         if n in t1: k.append('T1~%s%s'%t1[n])
         s=re.sub(r'<br\s*/?>',' ⏎ ',q['kok']); s=re.sub(r'<(?!/?u\b)[^>]+>','',s)
-        print(f"\n[{t} {q['no']}] {q.get('zorluk')} | {q.get('kalip') or q.get('gorev') or ''} | görsel: {os.path.basename(g) if g else '-'} | KUSUR: {' '.join(k) or 'yok'}\n{s}")
+        print(f"\n[{t} {q['no']}] {q.get('zorluk')} | {q.get('kalip') or q.get('gorev') or ''} | görsel: {os.path.basename(g) if g else 'BEKLEYEN' if q.get('gorsel_bekleyen') else 'ÇİZİLECEK' if q.get('gorsel_cizilecek') else 'görselsiz'} | KUSUR: {' '.join(k) or 'yok'}\n{s}")
         if q.get('secenekler'):
             print('  '+' · '.join(('*' if 'ABCD'[j]==q['cevap'] else '')+'ABCD'[j]+') '+x for j,x in enumerate(q['secenekler'])))
             print('  çözüm:',q.get('ilke') or q.get('cozum'),'| gerekçe:',json.dumps(q.get('celdiriciler'),ensure_ascii=False))
