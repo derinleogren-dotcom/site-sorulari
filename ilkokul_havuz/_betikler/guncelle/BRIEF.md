@@ -71,3 +71,12 @@ git, PDF, görsel dosyası, başka kazanımın dosyası, `/mnt/project-files` al
 
 ## Son mesajın (kısa)
 Kazanım başına: okunan, onarılan, yenilenen, yeni görsel istemi, çizilecek sayısı; bulduğun yanlış cevaplar (no ile); bilerek bırakılan kusurlar; emin olmadıkların.
+
+## Ek notlar (1 ve 2. sınıftan öğrenilenler)
+- Geçici dosyalarını `/tmp/w/<kazanım>/` altında tut; ortak adlı dosya kullanma, başkası üzerine yazar.
+- İsteme stil cümlesi yazma, parti betiği başa ekliyor. "exactly N" ile istenen nesne sayısı 6'yı geçmesin; fazlası ya da harfe bağlı olan `gorsel_cizilecek` olsun.
+- Kök resmi anlatmasın: görsel kapatılınca soru çözülüyorsa kökü kısalt. Yalnız nesne saydıran ya da tek işlem yaptıran soruyu kazanıma bağla.
+- Eldeki görsellerde havada duran nesne, kesik baş, boş konuşma balonu ara; varsa o görseli bırak.
+- OYSS kökleri "-ınız/-iniz" emriyle biter ("koyarsınız?" gibi soru kipi yok); puanlar tam sayı; kısmi puan soruya özel. `gorev_cumlesi` de aynı kiptedir.
+- Verilmemiş bilgi isteyen, iki şıkkı savunulabilen, kökü cevabı söyleyen soruları kusur kodu olmasa da düzelt.
+- Program metni: `/mnt/project-files/ilkokul_havuz/kazanimlar/ilkokul_kazanimlar_2026-27.json` (Matematik_3, Turkce_3 … anahtarları; `ciktilar` içinde kod ve metin). `ogrenme_ciktisi` metni plandan farklıysa raporda yaz.
