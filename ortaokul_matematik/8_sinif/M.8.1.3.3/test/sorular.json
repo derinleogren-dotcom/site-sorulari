@@ -80,29 +80,29 @@
   {
    "no": 3,
    "mantik": "K6",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Eşleştirme oyununda soldaki kareköklü sayılar, sağdaki a√b biçimindeki sayılardan eşit olanlarla birleştirilecektir.\n\nÜstten alta √12, √45, √32 ve √75 kartlarının eşleri sırasıyla hangisidir?",
+   "kok": "Eşleştirme oyununda soldaki kareköklü sayılar, sağdaki a√b biçimindeki sayılardan eşit olanlarla birleştiriliyor. İkinci turda öğretmen soldaki her kartta kök içindeki sayıyı 4 ile çarpıyor ve oyunculardan yeni sayıları a√b biçiminde (b en küçük) yazmalarını istiyor.\n\nSoldaki kartların üstten alta yeni yazılışları hangisidir?",
    "secenekler": [
-    "2√3, 5√3, 4√2, 3√5",
-    "4√2, 3√5, 2√3, 5√3",
-    "5√3, 3√5, 4√2, 2√3",
-    "2√3, 3√5, 4√2, 5√3"
+    "2√3, 3√5, 4√2, 5√3",
+    "8√3, 12√5, 16√2, 20√3",
+    "6√3, 7√5, 8√2, 9√3",
+    "4√3, 6√5, 8√2, 10√3"
    ],
    "cevap": "D",
-   "ilke": "Her sayının en büyük tam kare çarpanı kök dışına çıkarılır.",
+   "ilke": "Kök içindeki tam kare çarpan, karekökü alınarak kök dışına çıkar; katsayı kök içine karesi alınarak girer.",
    "veri": "",
-   "sonuc": "√12 = √(4 · 3) = 2√3; √45 = √(9 · 5) = 3√5; √32 = √(16 · 2) = 4√2; √75 = √(25 · 3) = 5√3.",
+   "sonuc": "√48 = 4√3, √180 = 6√5, √128 = 8√2 ve √300 = 10√3 olur. Kök içi 4 ile çarpılınca katsayı 2 katına çıkar.",
    "celdiriciler": {
-    "A": "√45 ile √75'i karıştıran öğrenci bunu seçer.",
-    "B": "√12 ile √32'yi karıştıran öğrenci bunu seçer.",
-    "C": "√12 ile √75'i karıştıran öğrenci bunu seçer."
+    "A": "Kök içindeki değişikliği hesaba katmaz, ilk eşleri yazar.",
+    "B": "4'ü karekökünü almadan katsayıyla çarpar.",
+    "C": "4 ile çarpmayı katsayıya 4 eklemek sanır."
    },
    "ogrenme_ciktisi": "M.8.1.3.3 Kareköklü bir ifadeyi a√b şeklinde yazar ve a√b şeklindeki ifadede katsayıyı kök içine alır.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.3/M8133_G03.png",
    "cizim": {
     "tur": "şema",
@@ -111,7 +111,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.3 · Kareköklü bir ifadeyi a√b şeklinde yazar ve a√b şeklindeki ifadede katsayıyı kök içine alır. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG5",
+   "baglam_alani": "eşleştirme oyunu",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 4,
@@ -155,21 +158,21 @@
   {
    "no": 5,
    "ogrenme_ciktisi": "M.8.1.3.3 Kareköklü bir ifadeyi a√b şeklinde yazar ve a√b şeklindeki ifadede katsayıyı kök içine alır.",
-   "surum": 2,
+   "surum": 3,
    "kaynak": "Program M.8.1.3.3 · Kareköklü bir ifadeyi a√b şeklinde yazar ve a√b şeklindeki ifadede katsayıyı kök içine alır. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K12",
    "kurgu": "KG14",
-   "kalip": "görselli",
-   "zorluk": "kolay",
-   "baglam": false,
-   "baglam_alani": "",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
+   "baglam": true,
+   "baglam_alani": "kareköklü sayı tablosu",
    "kok_tipi": "olumlu",
    "uyaran": "tablo",
-   "kok": "Bir tabloda sayılar a√b biçiminde, b en küçük olacak şekilde yazılıyor.\n\nDüzene göre soru işaretinin yerine hangisi gelir?",
-   "ilke": "Tam kare çarpanın karekökü dışarı çıkar, öteki çarpan içeride kalır.",
+   "kok": "Bir tabloda sayılar a√b biçiminde, b en küçük olacak şekilde yazılıyor ve satırlar belli bir düzenle ilerliyor. Mira önce soru işaretli hücreyi dolduruyor, sonra tablonun altına aynı düzene uyan bir satır daha ekliyor.\n\nEklediği satırdaki iki sayı hangisidir?",
+   "ilke": "Kök içindeki tam kare çarpan, karekökü alınarak kök dışına çıkar; katsayı kök içine karesi alınarak girer.",
    "veri": "",
-   "sonuc": "Tabloda katsayılar 2, 3, 4 diye artar, kök içi hep 7'dir. 175 = 25 · 7 → √175 = 5√7.",
+   "sonuc": "Katsayılar 2, 3, 4 diye artar; √175 = 5√7'dir. Yeni satır 6√7 olur. 6 · 6 · 7 = 252 olduğundan √252 = 6√7 bulunur.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
    "gorsel": "gorseller/005_tablo.svg",
    "cizim": {
@@ -179,44 +182,45 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "secenekler": [
-    "25√7",
-    "7√5",
-    "5√7",
-    "5√35"
+    "√343 ve 7√7",
+    "√210 ve 6√7",
+    "√252 ve 6√7",
+    "√252 ve 36√7"
    ],
    "cevap": "C",
    "celdiriciler": {
-    "A": "25'in karekökünü almadan dışarı çıkarır.",
-    "B": "Kök dışına çıkan ile içeride kalanı yer değiştirir; 7√5 = √245'tir.",
-    "D": "175'i 5 · 35 yazıp 5'i doğrudan dışarı çıkarır."
-   }
+    "A": "Arada kalan 6√7 satırını atlar.",
+    "B": "Kök içine her satırda 35 eklendiğini sanır: 175 + 35.",
+    "D": "Kök dışına çıkan 36'nın karekökünü almaz."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 6,
    "mantik": "K7",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "A, B, C, D ve E kartlarında, bazıları katsayılı olmak üzere beş kareköklü sayı yazılıdır.\n\nKartlar küçük sayıdan büyük sayıya doğru hangi sırayla dizilir?",
+   "kok": "A, B, C, D ve E kartlarında, bazıları katsayılı olmak üzere beş kareköklü sayı yazılıdır. Öğretmen A kartındaki sayının katsayısını 1 artırıyor, öteki kartları değiştirmiyor.\n\nKartlar yeni durumda küçükten büyüğe hangi sırayla dizilir?",
    "secenekler": [
-    "B, E, A, C, D",
     "E, B, A, C, D",
-    "E, B, C, A, D",
-    "A, B, D, C, E"
+    "E, B, C, D, A",
+    "A, D, C, B, E",
+    "D, B, A, E, C"
    ],
    "cevap": "B",
-   "ilke": "Katsayılar kök içine alınarak sayılar √n biçiminde karşılaştırılır.",
+   "ilke": "Kök içindeki tam kare çarpan, karekökü alınarak kök dışına çıkar; katsayı kök içine karesi alınarak girer.",
    "veri": "",
-   "sonuc": "2√7 = √28, 3√3 = √27, 4√2 = √32. √26 < √27 < √28 < √30 < √32 → E, B, A, C, D.",
+   "sonuc": "A = 3√7 = √63 olur. B = √27, C = √30, D = √32 ve E = √26'dır. 26 < 27 < 30 < 32 < 63 olduğundan sıra E, B, C, D, A bulunur.",
    "celdiriciler": {
-    "A": "√26 ile 3√3'ü karıştıran öğrenci bunu seçer.",
-    "C": "2√7'yi √30'dan büyük sanan öğrenci bunu seçer.",
-    "D": "Kök dışında katsayısı olan sayıları en küçük sanan öğrenci bunu seçer."
+    "A": "A kartındaki değişikliği hesaba katmaz, √28 alır.",
+    "C": "Kartları büyükten küçüğe doğru dizer.",
+    "D": "Katsayılara bakmaz, yalnız kök içlerini karşılaştırır."
    },
    "ogrenme_ciktisi": "M.8.1.3.3 Kareköklü bir ifadeyi a√b şeklinde yazar ve a√b şeklindeki ifadede katsayıyı kök içine alır.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.3/M8133_G06.png",
    "cizim": {
     "tur": "şema",
@@ -225,7 +229,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.3 · Kareköklü bir ifadeyi a√b şeklinde yazar ve a√b şeklindeki ifadede katsayıyı kök içine alır. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG5",
+   "baglam_alani": "sayı kartları",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 7,
@@ -359,29 +366,29 @@
   {
    "no": 11,
    "mantik": "K1",
-   "kalip": "öncüllü",
+   "kalip": "bağlam",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Soldaki kartta √18 yazılıdır. I-V numaralı kartlardan √18'e eşit olanlar aynı kutuya konacaktır.\n\nKutuya hangi kartlar konur?",
+   "kok": "Soldaki kartta √18 yazılıdır. I-V numaralı kartlardan √18'e eşit olanlar bir kutuya konuyor. Dışarıda kalan kartlarda katsayılar kök içine alınıyor ve sayılar √n biçiminde yazılıyor.\n\nDışarıda kalan kartların n sayıları toplamı kaçtır?",
    "secenekler": [
-    "I ve IV",
-    "I ve III",
-    "II, IV ve V",
-    "I, IV ve V"
+    "24",
+    "30",
+    "168",
+    "174"
    ],
    "cevap": "D",
-   "ilke": "Katsayı kök içine alınarak ya da kök içindeki çarpım yapılarak karşılaştırılır.",
+   "ilke": "Kök içindeki tam kare çarpan, karekökü alınarak kök dışına çıkar; katsayı kök içine karesi alınarak girer.",
    "veri": "",
-   "sonuc": "3√2 = √18 (I); 2√3 = √12 (II); 9√2 = √162 (III); √(2 · 9) = √18 (IV); √(6 · 3) = √18 (V). Eşit olanlar I, IV ve V'tir.",
+   "sonuc": "3√2 = √(2 · 9) = √(6 · 3) = √18'dir. Dışarıda 2√3 = √12 ve 9√2 = √162 kalır. 12 + 162 = 174 bulunur.",
    "celdiriciler": {
-    "A": "V. kartı gözden kaçıran öğrenci bunu seçer.",
-    "B": "9√2'de katsayının karekökünü alıp 3√2 sanan öğrenci bunu seçer.",
-    "C": "2√3 ile 3√2'yi karıştıran öğrenci bunu seçer."
+    "A": "Katsayıları karelerini almadan içeri sokar: 6 + 18.",
+    "B": "9√2'de 9'un karesini almaz: 12 + 18.",
+    "C": "2√3'te 2'nin karesini almaz: 6 + 162."
    },
    "ogrenme_ciktisi": "M.8.1.3.3 Kareköklü bir ifadeyi a√b şeklinde yazar ve a√b şeklindeki ifadede katsayıyı kök içine alır.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.3/M8133_G11.png",
    "cizim": {
     "tur": "şema",
@@ -390,7 +397,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.3 · Kareköklü bir ifadeyi a√b şeklinde yazar ve a√b şeklindeki ifadede katsayıyı kök içine alır. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "eşit kartlar kutusu",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 12,
@@ -535,29 +545,29 @@
   {
    "no": 16,
    "mantik": "K13",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Tahtaya birer eşitlik yazan Ali, Zeynep ve Can (soldan sağa), eşitliklerini konuşma balonlarında gösteriyor.\n\nHangilerinin eşitliği doğrudur?",
+   "kok": "Ali, Zeynep ve Can (soldan sağa) tahtaya yazdıkları eşitlikleri konuşma balonlarında gösteriyor; eşitliklerden biri yanlıştır. Öğretmen, yanlış eşitliğin sağ tarafını değiştirmeden yalnız sol tarafındaki sayıyı düzeltmesini istiyor.\n\nYanlış eşitliğin sol tarafına hangi sayı yazılmalıdır?",
    "secenekler": [
-    "Yalnız Ali",
-    "Ali ve Can",
-    "Zeynep ve Can",
-    "Ali, Zeynep ve Can"
+    "√81",
+    "√243",
+    "√729",
+    "√2187"
    ],
    "cevap": "B",
-   "ilke": "Her eşitlik katsayıyı kök içine alarak kontrol edilir.",
+   "ilke": "Kök içindeki tam kare çarpan, karekökü alınarak kök dışına çıkar; katsayı kök içine karesi alınarak girer.",
    "veri": "",
-   "sonuc": "4√3 = √48 (Ali doğru). 9√3 = √243 ≠ √27; doğrusu 3√3 (Zeynep yanlış). 5√2 = √50 (Can doğru).",
+   "sonuc": "√48 = 4√3 ve 5√2 = √50 doğrudur. Zeynep'in eşitliğinde sağ taraf 9√3'tür. 9√3 = √(81 · 3) = √243 yazılmalıdır.",
    "celdiriciler": {
-    "A": "Can'ın eşitliğini kontrol etmeyen öğrenci bunu seçer.",
-    "C": "Ali'nin eşitliğini yanlış sanan öğrenci bunu seçer.",
-    "D": "√27'de 9'u kök dışına karekökünü almadan çıkaran öğrenci bunu seçer."
+    "A": "Yalnız katsayının karesini alır, 3 ile çarpmaz.",
+    "C": "9 ile 3'ü çarpıp bulduğu 27'nin karesini alır.",
+    "D": "9'un karesini 3 yerine 27 ile çarpar."
    },
    "ogrenme_ciktisi": "M.8.1.3.3 Kareköklü bir ifadeyi a√b şeklinde yazar ve a√b şeklindeki ifadede katsayıyı kök içine alır.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.3/M8133_G16.png",
    "cizim": {
     "tur": "şema",
@@ -566,34 +576,37 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.3 · Kareköklü bir ifadeyi a√b şeklinde yazar ve a√b şeklindeki ifadede katsayıyı kök içine alır. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG4",
+   "baglam_alani": "tahtadaki eşitlikler",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 17,
    "mantik": "K9",
-   "kalip": "",
+   "kalip": "bağlam",
    "zorluk": "orta",
    "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Dört eşitliğin bulunduğu kontrol listesinde doğru eşitlikler D, yanlış eşitlikler Y sütununda işaretlenecektir.\n\nListe yukarıdan aşağıya hangi harflerle doldurulur?",
+   "kok": "Dört eşitliğin bulunduğu kontrol listesinde doğru eşitlikler D, yanlış eşitlikler Y sütununda işaretlenecektir. Listeyi hatasız dolduran Arda, yanlış eşitliğin sağ tarafını silip doğru a√b yazılışını yazıyor.\n\nİşaretlerin sırası ve Arda'nın yazdığı sayı hangisidir?",
    "secenekler": [
-    "D, D, Y, D",
-    "D, Y, Y, D",
-    "D, D, D, D",
-    "Y, D, Y, D"
+    "D, D, Y, D; 5√3",
+    "D, Y, Y, D; 5√3",
+    "D, D, Y, D; 25√3",
+    "D, D, Y, Y; 5√3"
    ],
    "cevap": "A",
-   "ilke": "Her eşitlik katsayı kök içine alınarak kontrol edilir.",
+   "ilke": "Kök içindeki tam kare çarpan, karekökü alınarak kök dışına çıkar; katsayı kök içine karesi alınarak girer.",
    "veri": "",
-   "sonuc": "√20 = 2√5 (D); 3√2 = √18 (D); √75 = 5√3 ≠ 3√5 (Y); 4√5 = √80 (D).",
+   "sonuc": "√20 = 2√5, 3√2 = √18 ve 4√5 = √80 doğrudur. √75 = √(25 · 3) = 5√3 olduğundan üçüncü eşitlik yanlıştır.",
    "celdiriciler": {
-    "B": "3√2'yi √6 sanan öğrenci bunu seçer.",
-    "C": "√75 ile 3√5'i kontrol etmeyen öğrenci bunu seçer.",
-    "D": "√20'yi 4√5 sanan öğrenci bunu seçer."
+    "B": "3√2'de 3'ün karesini almaz, √6 bulur.",
+    "C": "25'in karekökünü almadan kök dışına yazar.",
+    "D": "4√5'te 4'ün karesini almaz, √20 bulur."
    },
    "ogrenme_ciktisi": "M.8.1.3.3 Kareköklü bir ifadeyi a√b şeklinde yazar ve a√b şeklindeki ifadede katsayıyı kök içine alır.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.3/M8133_G17.png",
    "cizim": {
     "tur": "tablo",
@@ -602,7 +615,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.3 · Kareköklü bir ifadeyi a√b şeklinde yazar ve a√b şeklindeki ifadede katsayıyı kök içine alır. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG4",
+   "baglam_alani": "kontrol listesi",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 18,
@@ -819,29 +835,29 @@
   {
    "no": 24,
    "mantik": "K7",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "K, L, M ve N kartlarındaki sayılar, katsayıları kök içine alınarak karşılaştırılacaktır.\n\nKartların küçükten büyüğe sırası hangisidir?",
+   "kok": "K, L, M ve N kartlarındaki sayılar, katsayıları kök içine alınarak karşılaştırılacaktır. Karşılaştırmadan önce M kartındaki katsayı 1 artırılıyor, öteki kartlara dokunulmuyor.\n\nKartların küçükten büyüğe yeni sırası hangisidir?",
    "secenekler": [
+    "K, L, N, M",
     "M, K, L, N",
-    "K, M, L, N",
-    "M, L, K, N",
-    "N, L, K, M"
+    "N, L, K, M",
+    "M, N, L, K"
    ],
    "cevap": "A",
-   "ilke": "Katsayılar kök içine alınarak karşılaştırılır.",
+   "ilke": "Kök içindeki tam kare çarpan, karekökü alınarak kök dışına çıkar; katsayı kök içine karesi alınarak girer.",
    "veri": "",
-   "sonuc": "2√11 = √44, 3√5 = √45, 4√3 = √48, 5√2 = √50 → M, K, L, N.",
+   "sonuc": "M = 3√11 = √99 olur. K = √45, L = √48, N = √50'dir. 45 < 48 < 50 < 99 olduğundan sıra K, L, N, M bulunur.",
    "celdiriciler": {
-    "B": "2√11 ile 3√5'i karıştıran öğrenci bunu seçer.",
-    "C": "4√3 ile 3√5'i karıştıran öğrenci bunu seçer.",
-    "D": "Kök içindeki sayılara göre sıralayan öğrenci bunu seçer."
+    "B": "M kartının ilk hâlini kullanır: 2√11 = √44.",
+    "C": "Katsayılara bakmaz, yalnız kök içlerini karşılaştırır.",
+    "D": "Kartları büyükten küçüğe doğru dizer."
    },
    "ogrenme_ciktisi": "M.8.1.3.3 Kareköklü bir ifadeyi a√b şeklinde yazar ve a√b şeklindeki ifadede katsayıyı kök içine alır.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.3/M8133_G24.png",
    "cizim": {
     "tur": "şema",
@@ -850,7 +866,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.3 · Kareköklü bir ifadeyi a√b şeklinde yazar ve a√b şeklindeki ifadede katsayıyı kök içine alır. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG5",
+   "baglam_alani": "sayı kartları",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 25,
@@ -1724,33 +1743,34 @@
   {
    "no": 50,
    "ogrenme_ciktisi": "M.8.1.3.3 Kareköklü bir ifadeyi a√b şeklinde yazar ve a√b şeklindeki ifadede katsayıyı kök içine alır.",
-   "surum": 2,
+   "surum": 3,
    "kaynak": "Program M.8.1.3.3 · Kareköklü bir ifadeyi a√b şeklinde yazar ve a√b şeklindeki ifadede katsayıyı kök içine alır. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K2",
-   "kurgu": "KG7",
+   "kurgu": "KG15",
    "kalip": "bağlam",
-   "zorluk": "kolay",
+   "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "halat",
+   "baglam_alani": "dokuma tezgâhı",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Dokuma ustası, halatların uzunluklarını kök içinde yazıyor. Müşteri, 4√5 m uzunluğunda halat istiyor.\n\nUsta hangi etiketli halatı vermelidir?",
-   "ilke": "a√b = √(a² · b)",
+   "kok": "Dokuma ustası, halatların uzunluklarını kök içinde yazıp etiketliyor. Müşteri, tezgâhın iki yanına 4√5 m uzunluğunda birer parça halat gereceğini söylüyor ve bu iki parçanın kesileceği tek bir halat istiyor. Halat tam yetmeli, artmamalıdır.\n\nUsta hangi etiketli halatı vermelidir?",
+   "ilke": "Kök içindeki tam kare çarpan, karekökü alınarak kök dışına çıkar; katsayı kök içine karesi alınarak girer.",
    "veri": "",
-   "sonuc": "4√5 = √(16 · 5) = √80 m.",
+   "sonuc": "İki parça 2 · 4√5 = 8√5 m eder. 8√5 = √(64 · 5) = √320 olduğundan √320 m etiketli halat verilir.",
    "secenekler": [
-    "√100 m",
-    "√20 m",
-    "√400 m",
-    "√80 m"
+    "√40 m",
+    "√80 m",
+    "√160 m",
+    "√320 m"
    ],
    "cevap": "D",
    "celdiriciler": {
-    "A": "Katsayı yerine kök içindeki 5'in karesini alır: 4 · 25.",
-    "B": "Katsayının karesini almadan 4 · 5 yapar.",
-    "C": "4 ile 5'i çarpıp hepsinin karesini alır."
-   }
+    "A": "8 ile 5'i çarpar, 8'in karesini almaz.",
+    "B": "Yalnız bir parçanın uzunluğunu yazar.",
+    "C": "2 katını alırken kök içini 2 ile çarpar: 2 · 80."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 51,
@@ -1962,21 +1982,21 @@
   {
    "no": 57,
    "ogrenme_ciktisi": "M.8.1.3.3 Kareköklü bir ifadeyi a√b şeklinde yazar ve a√b şeklindeki ifadede katsayıyı kök içine alır.",
-   "surum": 2,
+   "surum": 3,
    "kaynak": "Program M.8.1.3.3 · Kareköklü bir ifadeyi a√b şeklinde yazar ve a√b şeklindeki ifadede katsayıyı kök içine alır. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K12",
-   "kurgu": "KG14",
-   "kalip": "görselli",
+   "kurgu": "KG13",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
-   "baglam": false,
-   "baglam_alani": "",
+   "baglam": true,
+   "baglam_alani": "kareköklü dizi",
    "kok_tipi": "olumlu",
    "uyaran": "tablo",
-   "kok": "Katsayıları birer birer artan √2'lerden oluşan bir dizinin ilk dört terimi, katsayılar kök içine alınarak tabloya yazılmıştır.\n\n10. terim hangisidir?",
-   "ilke": "k. terim k√2 = √(2 · k²)'dir.",
+   "kok": "Katsayıları birer birer artan √2'lerden oluşan bir dizinin ilk dört terimi, katsayılar kök içine alınarak tabloya yazılmıştır. Dizi aynı düzenle sürüyor ve terimler giderek büyüyor.\n\nDizide 20'den büyük olan ilk terim kaçıncı terimdir?",
+   "ilke": "Kök içindeki tam kare çarpan, karekökü alınarak kök dışına çıkar; katsayı kök içine karesi alınarak girer.",
    "veri": "",
-   "sonuc": "√2 = 1√2, √8 = 2√2, √18 = 3√2, √32 = 4√2. 10. terim 10√2 = √200.",
+   "sonuc": "a. terim a√2 = √(2 · a · a) olur. 20 = √400'dür. 14. terim √392 < √400, 15. terim √450 > √400 olduğundan yanıt 15'tir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
    "gorsel": "gorseller/057_tablo.svg",
    "cizim": {
@@ -1986,17 +2006,18 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "secenekler": [
-    "√100",
-    "√20",
-    "√200",
-    "√1024"
+    "11",
+    "14",
+    "15",
+    "201"
    ],
    "cevap": "C",
    "celdiriciler": {
-    "A": "10'un karesini alır ama 2 ile çarpmaz.",
-    "B": "10√2'yi kök içine alırken 10'un karesini almaz: 10 · 2.",
-    "D": "Her adımda √2 ile çarpar; 10 tane √2'nin çarpımı √(2¹⁰) olur."
-   }
+    "A": "a√2 yerine 2 · a alır: 2 · 11 = 22 > 20.",
+    "B": "20'den küçük olan son terimi yazar.",
+    "D": "a · a > 200 bulur ama karekökünü almaz."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 58,
@@ -2286,33 +2307,34 @@
   {
    "no": 66,
    "ogrenme_ciktisi": "M.8.1.3.3 Kareköklü bir ifadeyi a√b şeklinde yazar ve a√b şeklindeki ifadede katsayıyı kök içine alır.",
-   "surum": 2,
+   "surum": 3,
    "kaynak": "Program M.8.1.3.3 · Kareköklü bir ifadeyi a√b şeklinde yazar ve a√b şeklindeki ifadede katsayıyı kök içine alır. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K2",
    "kurgu": "KG6",
    "kalip": "bağlam",
-   "zorluk": "kolay",
+   "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "yırtık defter",
+   "baglam_alani": "lekeli not defteri",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Not defterinin köşesi yırtıldığı için bir eşitliğin kök içindeki sayısı okunmuyor. Eşitliğin sağında 6√5 yazdığı görülüyor.\n\nYırtılan yerde hangi sayı yazıyordu?",
-   "ilke": "Katsayı kök içine karesiyle girer.",
+   "kok": "Not defterinin iki yerindeki mürekkep lekesi, kök içindeki sayıları kapatmıştır. Birinci eşitliğin sağında 6√5, ikincisinin sağında 3√5 yazdığı görülüyor. İki eşitliğin de sol tarafında katsayısız birer kareköklü sayı vardır.\n\nKapanan ilk sayı, ikinci sayıdan kaç fazladır?",
+   "ilke": "Kök içindeki tam kare çarpan, karekökü alınarak kök dışına çıkar; katsayı kök içine karesi alınarak girer.",
    "veri": "",
-   "sonuc": "6√5 = √(36 · 5) = √180.",
+   "sonuc": "6√5 = √(36 · 5) = √180 ve 3√5 = √(9 · 5) = √45'tir. 180 − 45 = 135 bulunur.",
    "secenekler": [
-    "30",
-    "150",
-    "180",
-    "900"
+    "15",
+    "45",
+    "135",
+    "225"
    ],
    "cevap": "C",
    "celdiriciler": {
-    "A": "6 ile 5'i çarpar, 6'nın karesini almaz.",
-    "B": "5'in karesini alıp 6 ile çarpar.",
-    "D": "30'un karesini alır, kök içindeki 5'i de kareler."
-   }
+    "A": "Katsayıları karelerini almadan içeri sokar: 30 − 15.",
+    "B": "Katsayıları çıkarıp 3√5'i kök içine alır.",
+    "D": "Kapanan iki sayıyı çıkarmak yerine toplar."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 67,
