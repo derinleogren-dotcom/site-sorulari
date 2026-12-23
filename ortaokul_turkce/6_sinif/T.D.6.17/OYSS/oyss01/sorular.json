@@ -13,40 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kapadokya'yı tanıtan bir belgeselden dört altyazı numaralanarak verilmiştir.",
+   "kok": "Tuz üretimini anlatan bir belgeselden üç altyazı alınmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Her altyazıda kullanılan düşünceyi geliştirme yolunu yazınız.",
-     "beklenen": "1 tanımlama, 2 sayısal verilerden yararlanma, 3 benzetme, 4 tanık gösterme",
-     "puan": 6
+     "kok": "<b>Her altyazıda kullanılan düşünceyi geliştirme yolunu, onu gösteren sözle birlikte yazınız.</b>",
+     "beklenen": "1: Tanımlama (\"… yere tuzla denir\"). 2: Benzetme (\"kar yağmış gibi\"). 3: Sayısal verilerden yararlanma (\"40 derece, 3 ay\"). Kısmi puan: Her doğru yol 1, onu gösteren doğru söz 1 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "1: Tanımlama (\"… yere tuzla denir\"). 2: Benzetme (\"kar yağmış gibi\"). 3: Sayısal verilerden yararlanma (\"40 derece, 3 ay\").",
+      "kismi": "Her doğru yol 1, onu gösteren doğru söz 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Kapadokya'daki kaya evlerle apartmanları karşılaştıran bir cümle yazınız.",
-     "beklenen": "Örnek: Kaya evler yumuşak kayalar oyularak yapılırken apartmanlar beton ve tuğlayla yapılır.",
-     "puan": 6
+     "kok": "<b>Tuzla ile tarlayı karşılaştıran bir altyazı yazınız.</b>",
+     "beklenen": "İki yeri ortak bir yönden karşılaştıran cümle. Örnek: \"Tarlada ürün yağmurla büyür, tuzlada ise güneşle.\" Kısmi puan: İki yerden de söz etme 3, aralarındaki farkı ya da benzerliği belirtme 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "İki yeri ortak bir yönden karşılaştıran cümle. Örnek: \"Tarlada ürün yağmurla büyür, tuzlada ise güneşle.\"",
+      "kismi": "İki yerden de söz etme 3, aralarındaki farkı ya da benzerliği belirtme 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 1 tanımlama, 2 sayısal verilerden yararlanma, 3 benzetme, 4 tanık gösterme; b) Örnek: Kaya evler yumuşak kayalar oyularak yapılırken apartmanlar beton ve tuğlayla yapılır.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6 (her yol 1,5); b 6 puan.",
-    "sifir": "Yollar belirlenememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "kart",
-    "tarif": "Dört altyazı kartı: 1 peri bacasının tanımı, 2 40 metre, 3 şapkalı devler benzetmesi, 4 rehber Hasan Bey'in sözü.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "kompoze.py (kart)"
+    "cizen": "belge.py"
    },
    "kod": "T6_D17_OYSS_01",
    "ogrenme_ciktisi": "T.D.6.17. Bilgilendirici metinde düşünceyi geliştirme yollarını belirlemeye yönelik çözümleme yapabilme",
    "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · dinlediği metinde düşünceyi geliştirme yolları",
    "no": 1,
-   "gorsel": "gorseller/T6_D17_OYSS_01.png"
+   "gorsel": "gorseller/T6_D17_OYSS_01_v2.png",
+   "gorsel_islev": "Sorunun çözüldüğü metin ya da veri yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -54,122 +59,137 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Belgeselde anlatıcı, Kars ile Mersin'in aylık ortalama sıcaklıklarını bir çizgi grafikle karşılaştırmıştır.",
+   "kok": "Bir belgeselde ekranda bu kare görünürken anlatıcı “Bu çınar çok büyüktür.” demektedir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Grafiğe göre iki şehrin en sıcak aylarını ve sıcaklıklarını yazınız.",
-     "beklenen": "Kars: temmuz 17 °C · Mersin: temmuz 28 °C",
-     "puan": 6
+     "kok": "<b>Anlatıcının düşüncesini, karedeki çocukları kullanarak sayısal veriyle destekleyen bir cümle yazınız.</b>",
+     "beklenen": "Karedeki çocuk sayısına dayanan cümle. Örnek: \"Gövdesini ancak sekiz çocuk el ele tutuşarak çevreleyebiliyor.\" Kısmi puan: Sayıyı kullanma 3, bunu ağacın büyüklüğüne bağlama 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Karedeki çocuk sayısına dayanan cümle. Örnek: \"Gövdesini ancak sekiz çocuk el ele tutuşarak çevreleyebiliyor.\"",
+      "kismi": "Sayıyı kullanma 3, bunu ağacın büyüklüğüne bağlama 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Grafiği kullanarak sayısal verilerden yararlanan bir karşılaştırma cümlesi yazınız.",
-     "beklenen": "Örnek: Ocakta Kars −11 °C, Mersin 10 °C'dir; aralarında 21 derece fark vardır.",
-     "puan": 6
+     "kok": "<b>Aynı ağacı anlatan bir benzetme cümlesi yazıp benzetmenin hangi yönden yapıldığını belirtiniz.</b>",
+     "beklenen": "Örnek: \"Çınar, dallarıyla köyün üstüne açılmış dev bir çadır gibidir.\" Yön: genişliği ve örtmesi. Kısmi puan: Benzetme cümlesi 4, benzetme yönü 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: \"Çınar, dallarıyla köyün üstüne açılmış dev bir çadır gibidir.\" Yön: genişliği ve örtmesi.",
+      "kismi": "Benzetme cümlesi 4, benzetme yönü 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Kars: temmuz 17 °C · Mersin: temmuz 28 °C; b) Örnek: Ocakta Kars −11 °C, Mersin 10 °C'dir; aralarında 21 derece fark vardır.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6 (tek şehir 3); b 6 (sayısız 3).",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Çizgi grafik: Kars / Mersin: ocak −11/10, nisan 5/17, temmuz 17/28, ekim 7/20.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "matplotlib (kod)"
+    "cizen": "Claude (kodla çizim) + belge.py"
    },
    "kod": "T6_D17_OYSS_02",
    "ogrenme_ciktisi": "T.D.6.17. Bilgilendirici metinde düşünceyi geliştirme yollarını belirlemeye yönelik çözümleme yapabilme",
    "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · dinlediği metinde düşünceyi geliştirme yolları",
    "no": 2,
-   "gorsel": "gorseller/T6_D17_OYSS_02.png"
+   "gorsel": "gorseller/T6_D17_OYSS_02_v2.png",
+   "gorsel_islev": "Sahnedeki kişi, nesne ve olaylar yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Karıncaları anlatan bir belgeselde ekranda şu altyazı görünmektedir.",
+   "kok": "Radyoda bir uzman, “Kent ışıkları yıldızları gizliyor.” demiştir. Sunucu, dinleyiciler için bu grafiği yayımlamıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Altyazıdaki benzetmeleri yazınız.",
-     "beklenen": "Karınca yuvası yer altındaki bir şehre; tüneller sokaklara; odacıklar evlere benzetilmiştir.",
-     "puan": 6
+     "kok": "<b>Uzmanın düşüncesini, grafikteki iki yeri karşılaştırarak ve sayı kullanarak destekleyen bir cümle yazınız.</b>",
+     "beklenen": "Örnek: \"Dağ köyünde 2400 yıldız görülürken kent merkezinde yalnız 60 yıldız görülebiliyor.\" Kısmi puan: Karşılaştırma 3, grafikten doğru sayılar 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: \"Dağ köyünde 2400 yıldız görülürken kent merkezinde yalnız 60 yıldız görülebiliyor.\"",
+      "kismi": "Karşılaştırma 3, grafikten doğru sayılar 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Arı kovanıyla ilgili kendi benzetme cümlenizi yazınız.",
-     "beklenen": "Örnek: Arı kovanı, herkesin görevini bildiği çalışkan bir fabrika gibidir.",
-     "puan": 6
+     "kok": "<b>Uzmanın düşüncesini güçlendirmek için kimin tanık gösterilebileceğini ve bu kişinin ne söyleyebileceğini yazınız.</b>",
+     "beklenen": "Konuyu bilen ya da yaşayan bir kişi ve uygun söz. Örnek: Gök bilimci: \"Gözlem evimizi kentin ışığından kaçmak için dağa taşıdık.\" Kısmi puan: Uygun tanık 2, düşünceyi destekleyen söz 4 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Konuyu bilen ya da yaşayan bir kişi ve uygun söz. Örnek: Gök bilimci: \"Gözlem evimizi kentin ışığından kaçmak için dağa taşıdık.\"",
+      "kismi": "Uygun tanık 2, düşünceyi destekleyen söz 4 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Karınca yuvası yer altındaki bir şehre; tüneller sokaklara; odacıklar evlere benzetilmiştir.; b) Örnek: Arı kovanı, herkesin görevini bildiği çalışkan bir fabrika gibidir.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6 (her benzetme 2); b 6 puan.",
-    "sifir": "Benzetme belirlenememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "kart",
-    "tarif": "Altyazı kartı: karınca yuvası yer altı şehri, tüneller sokak, odacıklar ev.",
+    "tur": "grafik",
     "durum": "cizildi",
-    "cizen": "kompoze.py (kart)"
+    "cizen": "belge.py"
    },
    "kod": "T6_D17_OYSS_03",
    "ogrenme_ciktisi": "T.D.6.17. Bilgilendirici metinde düşünceyi geliştirme yollarını belirlemeye yönelik çözümleme yapabilme",
    "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · dinlediği metinde düşünceyi geliştirme yolları",
    "no": 3,
-   "gorsel": "gorseller/T6_D17_OYSS_03.png"
+   "gorsel": "gorseller/T6_D17_OYSS_03_v2.png",
+   "gorsel_islev": "Sorunun çözüldüğü metin ya da veri yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "zor",
-   "uyaran": "resim",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Belgeselde anlatıcının bir düşünceyi örneklerle desteklediği bölüm ekranda bir şemayla gösterilmiştir.",
+   "kok": "Ufuk, karıncalarla ilgili dinlediği bölümü çözümlemiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Şemadaki ana düşünceyi ve örnekleri yazınız.",
-     "beklenen": "Ana düşünce: İnsanlar yaşadıkları yerin koşullarına uyum sağlar · Örnekler: dik çatı, kalın kerpiç duvar, kış erzakı",
-     "puan": 6
+     "kok": "<b>Ufuk'un yanlış çözümlediği cümleyi bulup doğru yolu gerekçesiyle yazınız.</b>",
+     "beklenen": "Yanlış olan ikinci cümledir. Tanık gösterme değil, benzetmedir; çünkü bir kişinin sözü aktarılmamış, karınca yuvası kente benzetilmiştir. Kısmi puan: Yanlış cümleyi bulma 2, doğru yolu yazma 2, gerekçe 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Yanlış olan ikinci cümledir. Tanık gösterme değil, benzetmedir; çünkü bir kişinin sözü aktarılmamış, karınca yuvası kente benzetilmiştir.",
+      "kismi": "Yanlış cümleyi bulma 2, doğru yolu yazma 2, gerekçe 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Kutupta yaşayan insanlar için aynı ana düşünceyi destekleyen iki örnek yazınız.",
-     "beklenen": "Örnek: Kardan iglo yaparlar; hayvan kürkünden kalın giysiler giyerler.",
-     "puan": 6
+     "kok": "<b>Bölüme, karıncaların çalışkanlığını örnekleme yoluyla anlatan bir cümle ekleyiniz.</b>",
+     "beklenen": "\"Örneğin\" anlamı taşıyan somut bir durum. Örnek: \"Örneğin kırılan bir yuvanın girişini birkaç saatte yeniden açarlar.\" Kısmi puan: \"Karıncalar çok çalışkandır.\" gibi örnek içermeyen cümle 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "\"Örneğin\" anlamı taşıyan somut bir durum. Örnek: \"Örneğin kırılan bir yuvanın girişini birkaç saatte yeniden açarlar.\"",
+      "kismi": "\"Karıncalar çok çalışkandır.\" gibi örnek içermeyen cümle 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Ana düşünce: İnsanlar yaşadıkları yerin koşullarına uyum sağlar · Örnekler: dik çatı, kalın kerpiç duvar, kış erzakı; b) Örnek: Kardan iglo yaparlar; hayvan kürkünden kalın giysiler giyerler.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6 (tek örnek 3).",
-    "sifir": "Şema okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Şema: ortada ana düşünce, çevresinde üç örnek (Karadeniz dik çatı, çölde kalın duvarlı kerpiç ev, dağ köylerinde kış erzakı).",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "matplotlib (kod)"
+    "cizen": "belge.py"
    },
    "kod": "T6_D17_OYSS_04",
    "ogrenme_ciktisi": "T.D.6.17. Bilgilendirici metinde düşünceyi geliştirme yollarını belirlemeye yönelik çözümleme yapabilme",
    "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · dinlediği metinde düşünceyi geliştirme yolları",
    "no": 4,
-   "gorsel": "gorseller/T6_D17_OYSS_04.png"
+   "gorsel": "gorseller/T6_D17_OYSS_04_v2.png",
+   "gorsel_islev": "Sorunun çözüldüğü metin ya da veri yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +197,23 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Farklı Dünyalar\" temasında dinlediğiniz ya da izlediğiniz bir belgeseli düşününüz. Bu belgeselde kullanılan düşünceyi geliştirme yollarını çözümleyen bir yazı yazınız. Yazınızda en az dört farklı yolu (tanımlama, örnekleme, karşılaştırma, sayısal verilerden yararlanma, benzetme, tanık gösterme) belgeseldeki birer örnekle gösteriniz ve her yolun anlatıma katkısını açıklayınız. Yazınız en az 8 cümle olsun.",
+   "kok": "Çevrenizde bulunan bir yeri, bitkiyi ya da hayvanı tanıtan iki dakikalık bir belgeselin anlatıcısı olduğunuzu düşününüz. <b>Belgeselin anlatım metnini, tanımlama, karşılaştırma, benzetme ve örnekleme yollarını birer kez kullanarak yazınız.</b> Metnin altında, her yolu hangi cümlede ve ne amaçla kullandığınızı birer cümleyle açıklayınız.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Bir belgeselde kullanılan en az dört düşünceyi geliştirme yolunu örnekleriyle gösteren ve katkılarını açıklayan en az 8 cümlelik yazı.",
+   "beklenen": "Seçilen varlığı tanıtan bir anlatım metni; içinde doğru kurulmuş bir tanım, bir karşılaştırma, bir benzetme ve bir örnek; altında her yolun cümlesi ve amacı (ör. \"Benzetmeyi, dinleyicinin kuşun sesini hayal etmesi için kullandım.\"). Puanlama: dört yolun kullanılması 24, amaçların açıklanması 16, metnin bütünlüğü 7, yazım ve noktalama 6 puan.",
    "puanlama_anahtari": {
     "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Belgeselin tanıtılması 5; dört yol ve örnekleri (her biri 6) 24; yolların katkısının açıklanması 12; en az 8 cümle 4; yazım-noktalama 8.",
-    "sifir": "Yazı yazılmamış."
+    "kismi": "Doğru kullanılan her yol 6, uygun açıklanan her amaç 4 puandır; adı yazılıp cümlede bulunmayan yola puan verilmez.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 120,
    "kod": "T6_D17_OYSS_05",
    "ogrenme_ciktisi": "T.D.6.17. Bilgilendirici metinde düşünceyi geliştirme yollarını belirlemeye yönelik çözümleme yapabilme",
    "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · dinlediği metinde düşünceyi geliştirme yolları",
-   "no": 5
+   "no": 5,
+   "gorsel_islev": "Görsel yoktur; yazma görevidir.",
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

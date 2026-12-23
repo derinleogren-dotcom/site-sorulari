@@ -13,40 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Elif, sınıfta yapacağı konuşmaya evde hazırlanıyor.",
+   "kok": "Çiçek dikmeyi anlatan Mina, konuşmasını değerlendirmiş; bir dinleyicisi de aynı tabloyu doldurmuştur (en yüksek puan 5’tir).",
    "parts": [
     {
      "label": "a",
-     "kok": "Elif'in kaydını izlerken değerlendirebileceği iki konuşma ögesini yazınız.",
-     "beklenen": "Ses tonu, konuşma hızı, beden dili, göz teması, süre (herhangi ikisi)",
-     "puan": 6
+     "kok": "<b>Mina ile dinleyicinin puanlarının en çok ayrıldığı ölçütü ve aradaki farkı yazınız.</b>",
+     "beklenen": "Hız ölçütü. Mina 5, dinleyici 2 puan vermiştir; fark 3 puandır. Kısmi puan: Ölçütü doğru yazıp farkı yazmayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Hız ölçütü. Mina 5, dinleyici 2 puan vermiştir; fark 3 puandır.",
+      "kismi": "Ölçütü doğru yazıp farkı yazmayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Kayıt yöntemiyle değerlendirmenin bir yararını yazınız.",
-     "beklenen": "Kişi kendini dinleyicinin gözüyle görür, fark etmediği hataları yakalar.",
-     "puan": 6
+     "kok": "<b>Bu farktan yola çıkarak Mina’nın kendine söyleyebileceği bir değerlendirme cümlesi yazınız.</b>",
+     "beklenen": "Örnek: “Ben fark etmedim ama hızlı konuşmuşum; bir dahaki sefere daha yavaş konuşup ara vereceğim.” Kısmi puan: Yalnız eksiği söyleyen, hedef belirtmeyen cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Ben fark etmedim ama hızlı konuşmuşum; bir dahaki sefere daha yavaş konuşup ara vereceğim.”",
+      "kismi": "Yalnız eksiği söyleyen, hedef belirtmeyen cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Ses tonu, konuşma hızı, beden dili, göz teması, süre (herhangi ikisi); b) Kişi kendini dinleyicinin gözüyle görür, fark etmediği hataları yakalar.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her öge 3; b 6 puan.",
-    "sifir": "Değerlendirme ögesi yazılamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Evde Elif konuşma provası yapıyor; karşısında üç ayaklı sehpaya kurulmuş, kırmızı kayıt ışığı yanan bir fotoğraf makinesi.",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T5_K21_OYSS_01",
    "ogrenme_ciktisi": "T.K.5.21. Konuşma sürecini değerlendirebilme",
    "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · konuşma sürecini değerlendirme",
    "no": 1,
-   "gorsel": "gorseller/T5_K21_V01.png"
+   "gorsel": "gorseller/T5_K21_OYSS_01_v2.png",
+   "gorsel_islev": "Cevap için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,40 +100,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Arda, hedef süresi 2 dakika olan konuşmasını dört kez prova etti ve her seferinde süresini ölçtü.",
+   "kok": "Dört haftadır her hafta aynı uzunlukta bir konuşma yapan Derya, konuşurken kaç kez notlarına baktığını saymıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Arda'nın hedef süreyi yakaladığı provayı ve 1. provadaki aşım miktarını yazınız.",
-     "beklenen": "4. prova · 3,5 - 2 = 1,5 dakika",
-     "puan": 6
+     "kok": "<b>Derya’nın notlarına en çok baktığı ve en az baktığı haftayı sayılarıyla yazınız.</b>",
+     "beklenen": "En çok 1. hafta: 14 kez. En az 4. hafta: 3 kez. Kısmi puan: Her doğru hafta ve sayı 3 puandır; yalnız haftalar yazılırsa 3 puan verilir.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "En çok 1. hafta: 14 kez. En az 4. hafta: 3 kez.",
+      "kismi": "Her doğru hafta ve sayı 3 puandır; yalnız haftalar yazılırsa 3 puan verilir.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Grafikteki değişime dayanarak Arda'nın değerlendirme sürecinden nasıl yararlandığını yorumlayınız.",
-     "beklenen": "Her provadan sonra süresini değerlendirip kısaltmış, sonunda hedefe ulaşmıştır.",
-     "puan": 6
+     "kok": "<b>Bu değişimin Derya’nın konuşması için ne gösterdiğini grafikteki iki sayıyı kullanarak açıklayınız.</b>",
+     "beklenen": "Örnek: “Notlarına 14 kez bakarken 3 kez bakmaya başlamış. Konusunu daha iyi biliyor ve dinleyicilere daha çok bakabiliyor.” Kısmi puan: Sayıları kullanıp yorum yapmayan ya da sayı kullanmadan yorumlayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Notlarına 14 kez bakarken 3 kez bakmaya başlamış. Konusunu daha iyi biliyor ve dinleyicilere daha çok bakabiliyor.”",
+      "kismi": "Sayıları kullanıp yorum yapmayan ya da sayı kullanmadan yorumlayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 4. prova · 3,5 - 2 = 1,5 dakika; b) Her provadan sonra süresini değerlendirip kısaltmış, sonunda hedefe ulaşmıştır.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her bilgi 3 puan; b'de uygun yorum 6 puan.",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Çizgi grafik: Arda'nın prova süreleri (dakika): 1. prova 3,5, 2. prova 3, 3. prova 2,5, 4. prova 2; 2 dakikada kesikli hedef çizgisi.",
     "durum": "cizildi",
-    "cizen": "matplotlib (B)"
+    "cizen": "belge.py"
    },
    "kod": "T5_K21_OYSS_03",
    "ogrenme_ciktisi": "T.K.5.21. Konuşma sürecini değerlendirebilme",
    "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · konuşma sürecini değerlendirme",
    "no": 3,
-   "gorsel": "gorseller/T5_K21_OYSS_03.png"
+   "gorsel": "gorseller/T5_K21_OYSS_03_v2.png",
+   "gorsel_islev": "Cevap için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +146,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kerem'in sunumundan sonra iki arkadaşı aşağıdaki geri bildirim notlarını verdi. Yeşil not \"çok iyiydi\", sarı not \"geliştirilebilir\" anlamındadır.",
+   "kok": "Dinozorları anlatan Efe’ye iki dinleyicisi görüşünü yazmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Bora'nın sarı notunu, Kerem'e söylenecek yapıcı bir sözlü geri bildirim cümlesine dönüştürünüz.",
-     "beklenen": "Örnek: Örneklerin çok güzeldi Kerem; sonuç bölümünü biraz daha yavaş anlatırsan ana düşüncen daha iyi akılda kalır.",
-     "puan": 5
+     "kok": "<b>Hangi görüşün Efe’ye daha çok yardımcı olacağını nedeniyle yazınız.</b>",
+     "beklenen": "Cansu’nun görüşü. Neyin eksik olduğunu (uzun adların hızlı söylenmesi) ve ne yapılacağını (karta yazıp göstermek) açıkça belirtir. Kısmi puan: Doğru kişiyi yazıp nedenini açıklamayan cevap 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Cansu’nun görüşü. Neyin eksik olduğunu (uzun adların hızlı söylenmesi) ve ne yapılacağını (karta yazıp göstermek) açıkça belirtir.",
+      "kismi": "Doğru kişiyi yazıp nedenini açıklamayan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Kerem'in bu geri bildirime vermesi gereken uygun karşılığı yazınız.",
-     "beklenen": "Örnek: Teşekkür ederim Bora, bir sonraki sunumda sonucu daha yavaş ve açık anlatacağım.",
-     "puan": 6
+     "kok": "<b>Vedat’ın sözünü, aynı eksiği kırmadan anlatan bir öneriye dönüştürünüz.</b>",
+     "beklenen": "Örnek: “Konun çok ilginçti; dinozorların adlarını biraz yavaş söylersen daha kolay anlarım.” Belirli bir eksik ve öneri içerir, kırıcı söz bulunmaz. Kısmi puan: Yalnız kırıcı sözü çıkaran ama öneri eklemeyen cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Konun çok ilginçti; dinozorların adlarını biraz yavaş söylersen daha kolay anlarım.” Belirli bir eksik ve öneri içerir, kırıcı söz bulunmaz.",
+      "kismi": "Yalnız kırıcı sözü çıkaran ama öneri eklemeyen cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Örnek: Örneklerin çok güzeldi Kerem; sonuç bölümünü biraz daha yavaş anlatırsan ana düşüncen daha iyi akılda kalır.; b) Örnek: Teşekkür ederim Bora, bir sonraki sunumda sonucu daha yavaş ve açık anlatacağım.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a'da güzel yön 2, somut öneri 3 puan; b'de teşekkür ve hedef 6 puan.",
-    "sifir": "Geri bildirim yapıcı biçimde yazılamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "İki not kartı: Asya (yeşil): Örneklerin harikaydı, deneyi göstermen çok iyiydi. Bora (sarı): Sonucu çok hızlı geçtin, ne demek istediğini anlayamadım.",
+    "tur": "yorum",
     "durum": "cizildi",
-    "cizen": "kompoze kart (B)"
+    "cizen": "belge.py"
    },
    "kod": "T5_K21_OYSS_04",
    "ogrenme_ciktisi": "T.K.5.21. Konuşma sürecini değerlendirebilme",
    "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · konuşma sürecini değerlendirme",
    "no": 4,
-   "gorsel": "gorseller/T5_K21_OYSS_04.png"
+   "gorsel": "gorseller/T5_K21_OYSS_04_v2.png",
+   "gorsel_islev": "Cevap için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +192,23 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sınıfta yaptığınız bir sunumu ya da konuşmayı düşününüz (gerçek ya da hayalî olabilir). Bu konuşmanızı değerlendiren bir yazı yazınız. Yazınız en az 8 cümleden oluşsun. Önce konuşmanın konusunu kısaca belirtiniz. Ardından en az iki güçlü yönünüzü ve en az iki geliştirmeniz gereken yönünüzü (ses, beden dili, süre, içerik, bağlantı ifadeleri gibi) örnekle açıklayınız. Bir arkadaşınızdan aldığınız (ya da alabileceğiniz) bir geri bildirimi yazınız. Son olarak bir sonraki konuşmanız için iki somut hedef belirleyiniz.",
+   "kok": "Son günlerde yaptığınız bir konuşmayı (ders anlatımı, şiir okuma, tanıtım vb.) düşününüz. <b>Bu konuşmanızı değerlendiren bir yazı yazınız. Yazınızda iki güçlü yönünüzü ve iki eksiğinizi, konuşma sırasında olan birer olayla gösteriniz; her eksik için bir hedef belirleyiniz.</b>",
    "parts": [],
    "puan": 53,
-   "beklenen": "Konuşmanın konusunu belirten; iki güçlü ve iki geliştirilecek yönü örneklerle açıklayan; bir akran geri bildirimi ve iki somut hedef içeren en az 8 cümlelik öz değerlendirme yazısı.",
+   "beklenen": "Konuşmanın konusu ve yeri; iki güçlü yön; iki eksik; her yön için bir gözlem (ör. “Arkadakiler ‘duymuyoruz’ dedi.”); her eksik için denetlenebilir bir hedef (ör. “Kaydımda en çok üç kez ‘şey’ diyeceğim.”). Puanlama: güçlü yönler 12, eksikler 12, gözlemler 12, hedefler 10, düzen ile yazım ve noktalama 7 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Konu 3; iki güçlü yön örnekle 12; iki geliştirilecek yön örnekle 12; akran geri bildirimi 6; iki somut hedef 10; en az 8 cümle 4; yazım-noktalama 3; düzen 3.",
-    "sifir": "Yazı yazılmamış."
+    "tam": "Beş ölçütün tamamı: 53 puan.",
+    "kismi": "Her güçlü yön ve eksik 6, her gözlem 3, her hedef 5 puandır; “Daha iyi konuşacağım.” gibi genel hedef 2 puan alır.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 130,
    "kod": "T5_K21_OYSS_05",
    "ogrenme_ciktisi": "T.K.5.21. Konuşma sürecini değerlendirebilme",
    "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · konuşma sürecini değerlendirme",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile",
+   "gorsel": null
   }
  ],
  "set_no": "01"

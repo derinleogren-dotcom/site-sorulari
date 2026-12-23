@@ -1,0 +1,117 @@
+# İngilizce 6 · ENG.6.1_DilBilgisi_Sesletim
+def R(h, cd, ilke, veri, sonuc, **k): return dict(karar="onar", celdiriciler=dict(zip([x for x in "ABCD" if x != h], cd)), ilke=ilke, veri=veri, sonuc=sonuc, **k)
+def RS(s, ilke, veri, sonuc, **k): return dict(karar="onar", **s, ilke=ilke, veri=veri, sonuc=sonuc, **k)
+def N(kg, alan, neden, kok, s, ilke, veri, sonuc, **k):
+    assert "g" in k or "gorsel" in k, kok[:40]
+    k.setdefault("uyaran", "metin")
+    return dict(karar="yenile", kurgu=kg, baglam_alani=alan, neden=neden, kok=kok, **s, ilke=ilke, veri=veri, sonuc=sonuc, **k)
+def P(kg, *parts, **k): return dict(karar="onar", kurgu=kg, parts=list(parts), **k)
+def ON(kg, alan, neden, kok, *parts, **k):
+    assert "g" in k or "gorsel" in k, kok[:40]
+    return dict(karar="yenile", kurgu=kg, baglam_alani=alan, neden=neden, kok=kok, parts=list(parts), **k)
+BT = []; BO = []
+T = {
+1: N("KG4", "koro tanıtım yazısı", "Beş günlük hafta diyen kök yedi günlük çizelgeyle çelişiyordu; T18 ve O1 ile aynı sıklık çizelgesi",
+  "Yusuf writes about the school choir for the class wall. He wants to use pronouns, but one of them is wrong.\n\n**What should Yusuf change in his text?**",
+  sec("D", "He should write \"them\" in line 3.", [
+    ("He should write \"we\" in line 1.", "Şarkı söyleyenlerin kendileri olduğunu görüp özne zamiri seçer; 'leads' fiilinden sonra nesne zamiri gerekir."),
+    ("He should write \"it\" in line 2.", "'Song sheets' çoğul olduğu hâlde tek bir kâğıt düşünür; 'them' doğrudur."),
+    ("He should write \"her\" in line 3.", "Cümledeki Ece'ye bakar; yardım edilen Ece değil, küçük şarkıcılardır.")]),
+  "Nesne zamiri, yerine geçtiği adın tekil ya da çoğul oluşuna göre seçilir.",
+  "1: Mr Şen leads us (choir). 2: song sheets → them. 3: younger singers → it yazılmış, oysa ad çoğuldur.", "3. satırdaki 'it' yerine 'them' yazılmalıdır.",
+  uyaran="belge", gorsel_islev="Denetlenecek zamirler ve satır numaraları yalnız yazıdadır.",
+  g=lambda y: F.belge(y, "OUR CHOIR", "1.  We sing in the school choir, and Mr Şen leads us.\n2.  Ece brings the song sheets and gives them to the singers.\n3.  The younger singers are sometimes nervous, so Ece helps it.", ust="by Yusuf", boy=40)),
+2: R("D", ["'Usually' ile 'sometimes' sıklığını karıştırır; usually %80, sometimes %50'dir.", "Ölçeği sağdan sola okur; %0'dan %100'e giden sırayı seçer.", "İki uç sözcüğü baştan ayırmaz; 'never' en sonda olmalıdır."],
+  "Sıklık zarfları gerçekleşme oranına göre büyükten küçüğe dizilir.", "Sütunlar: %100 always, %80 usually, %50 sometimes, %20 rarely, %0 never.", "Doğru sıra always – usually – sometimes – rarely – never olur."),
+3: N("KG8", "yangın tatbikatı", "9, 19 ve O2 ile aynı 'must / mustn't' kural soruları",
+  "There is a fire drill at school, and Kerem is the leader of his group. He follows the instruction card. A younger student takes his bag and starts to run to the stairs.\n\n**What does Kerem say to the younger student?**",
+  sec("C", "Leave your bag here and walk to the stairs.", [
+    ("Leave your bag here and run to the stairs.", "Çantayla ilgili 2. talimatı uygular, 'Don't run' uyarısını atlar."),
+    ("Take your bag and walk slowly to the stairs.", "Koşmama kuralını uygular, çantanın sınıfta kalacağını okumaz."),
+    ("He leaves his bag and walks to the stairs.", "Bilgiyi doğru kurar ama karşısındakine talimat vermek yerine başkasını anlatır.")]),
+  "Talimat vermek için cümle yalın fiille başlar ve karttaki iki kurala da uyar.", "Kart: 2. Leave your bag in the classroom. 3. Walk to the stairs. Don't run.", "İki hatayı birden düzelten emir cümlesi C'dir.",
+  uyaran="belge", gorsel_islev="Tatbikat kuralları yalnız karttadır.",
+  g=lambda y: K8.akis(y, ["Stop your work and stand up.", "Leave your bag in the classroom.", "Walk to the stairs. Don't run.", "Wait for your teacher near the flag."], baslik="FIRE DRILL · INSTRUCTIONS", sutun=2, renk="kirmizi")),
+4: R("A", ["Yalnız okula gidiş saatine bakar; Can servisle gider, üstelik fiil 'goes' olmalıdır.", "Can'ın saat 8.00 bilgisini Elif'e yazar; Elif 7.30'da yürür.", "Saat 4.00 satırını iki öğrenci arasında karıştırır; resim yapan Elif'tir."],
+  "Kartlardaki saat ve etkinlik okunur; he/she öznesiyle geniş zaman fiili -s alır.", "Elif: 6.30 kahvaltı, 7.30 yürüyerek okul, 4.00 resim. Can: 7.00 kahvaltı, 8.00 servis, 4.00 futbol.", "Elif saat altı buçukta kahvaltı yapar; 'has' da doğru biçimdir."),
+5: R("B", ["Saat bildiren sözcükleri seçer; bunlar 'at' kutusuna girer.", "Ay, mevsim ve yılı gün sanır; bunlar 'in' ile kullanılır.", "'At night', 'at the weekend' kalıplarını tek tek ezberlemediği için güne benzetir."],
+  "Gün adı, tarih ve günün bir bölümü birlikte söylenince 'on' kullanılır.", "at → saat; on → takvimdeki gün; in → ay, mevsim, yıl.", "Üç ifadenin de gün bildirdiği grup B'dir."),
+6: R("D", ["Sözcükteki ünlü harfleri değil heceleri saymaz; pen-cil iki hecedir.", "En uzun sözcüğü seçer; cal-cu-la-tor dört hecedir.", "Harf sayısıyla hece sayısını karıştırır; bell tek hecedir."],
+  "Hece sayısı, sözcük söylenirken duyulan ünlü seslerin sayısıdır.", "bell 1, pen-cil 2, ba-na-na 3, cal-cu-la-tor 4 hece.", "Üç heceli sözcük banana'dır."),
+7: R("D", ["Tekil ve çoğul öznelerin fiil eklerini birbiriyle değiştirir.", "Ali'nin fiilini doğru yazar, iki kişilik özneye de -s ekler.", "Görevlerin yerini değiştirir ve Ali'nin fiiline -s koymaz."],
+  "Tekil üçüncü kişide fiil -s alır, 'Zeynep and Emre' gibi çoğul öznede yalın kalır.", "Resim I: Ali süpürüyor. Resim II: Zeynep ve Emre çiçek suluyor.", "Doğru anlatım: Ali sweeps; Zeynep and Emre water."),
+8: R("C", ["'Can' tekil olduğu hâlde soruyu 'Do' ile kurar.", "'Does' varken fiile yeniden -s taşır, 'has' yazar.", "'Have to' yapısını sıfat cümlesi gibi 'is' ile sorar."],
+  "Üçüncü tekil kişide soru 'Does' ile başlar, ardından yalın 'have to' gelir.", "Çizelge: Can – water the plants. Does + Can + have to…? – Yes, he does.", "Hem bilgisi hem yapısı doğru olan çift C'dir."),
+9: N("KG10", "sözcük defteri kuralı", "3 ve 19 ile aynı kural cümlesi; resmin çözümü doğrudan vermesi",
+  "Can writes a rule in his notebook: \"We always use <i>an</i> before a word when its first letter is a, e, i, o or u.\" His teacher smiles and says, \"That's not always true. We must listen to the first sound.\"\n\n**Which example shows that Can's rule is not always true?**",
+  sec("A", "a uniform", [
+    ("an instruction", "İlk harfi i olan sözcüğü görür; bu örnek kuralı bozmaz, destekler."),
+    ("an assembly", "'An' gördüğü için istisna sanır; a harfiyle başlayan bu örnek kurala uyar."),
+    ("a ceremony", "Başında 'a' olan ilk örneği seçer; ceremony ünsüz harfle başladığı için kurala aykırı değildir.")]),
+  "Bir kuralı çürüten örnek, kuraldaki koşulu taşıdığı hâlde sonuca uymamalıdır.", "Uniform 'u' harfiyle başlar ama /j/ sesiyle okunur (yuniform); bu yüzden 'a' alır.", "Harfe göre 'an' beklenirken 'a' kullanılan örnek 'a uniform'dur.",
+  gorsel=None),
+10: RS(sec("B", "What time do you leave home in the morning?", [("Where do you wait for the bus in the morning?", "'At' sözcüğünü görünce yer sorusu düşünür; cevap yer değil saattir."), ("How do you go to school in the morning?", "'School bus' ifadesine takılır; cevap ulaşım aracını değil zamanı bildirir."), ("What time does the last lesson finish?", "Saat sorusunu bulur, 'The school bus comes then' cümlesinin sabahı anlattığını atlar.")]),
+  "Sorunun türü cevaptaki bilgiden, konusu ise ikinci cümleden anlaşılır.", "'At half past seven' → What time; 'The school bus comes then' → evden ayrılma zamanı.", "Defne, Ali'nin sabah evden çıkış saatini sormuştur."),
+11: R("C", ["Satrancın pazartesi sütununda olduğunu okumaz, son sütuna yazar.", "İlk ve son sütundaki etkinliklerin yerini değiştirir.", "Gün ve etkinliği doğru bulur, gün adından önce 'in' kullanır."],
+  "Gün adlarından önce 'on' kullanılır; tekrarlanan işlerde gün adı -s alır.", "Planlayıcı: Pazartesi satranç, çarşamba gitar, cuma futbol.", "Hem gün hem edat bakımından doğru cümle C'dir."),
+12: N("KG14", "dil kutusu panosu", "Resimdeki eylemi söyleten tek adımlı olumsuz kök; şimdiki zaman bu temanın hedef yapısı değil",
+  "Ms Kaya puts four example sentences on the language board. The class looks at the place of <i>always, never, usually</i> and <i>sometimes</i>, finds the rule and writes new sentences.\n\n**Which new sentence follows the rule on the board?**",
+  sec("B", "Our guide is usually helpful.", [
+    ("Our guide usually is helpful.", "Zarfı her fiilden önce koyar; panoda 'is' ve 'are' zarftan önce gelir."),
+    ("Our guide greets often us.", "Zarfı fiilden sonra koyar; 'usually enters' örneğine bakmaz."),
+    ("Our guide greets us never.", "Türkçedeki serbest dizime güvenip zarfı cümlenin sonuna atar.")]),
+  "Örneklerden kural çıkarılır: am/is/are'dan sonra, öteki fiillerden önce sıklık zarfı gelir.", "is always, are never → be fiilinden sonra; usually enters, sometimes greet → fiilden önce.", "'is usually helpful' bu kurala uyar.",
+  uyaran="belge", gorsel_islev="Kuralın çıkarılacağı dört örnek yalnız panodadır.",
+  g=lambda y: F.belge(y, "LANGUAGE BOARD", "She is always cheerful.\nThey are never late.\nHe usually enters the classroom quietly.\nWe sometimes greet the head teacher.", renk="#3E7CB1", boy=42)),
+13: R("A", ["İki heceli her sözcükte vurguyu sona koyar; PEN-cil'de ilk hece vurguludur.", "'-er' ekinin vurgulu olduğunu sanır; TEA-cher'da ilk hece vurguludur.", "Gün adındaki 'day' bölümünü vurgular; MON-day'de vurgu baştadır."],
+  "Karttaki büyük daire vurgulu heceyi, sırası da hecenin yerini gösterir.", "PEN-cil ve TEA-cher: büyük–küçük; bal-LOON: küçük–büyük.", "Vurgusu ikinci hecede olan sözcük balloon'dur."),
+14: R("B", ["Yalnız zil saatini denetler; 8.20'de okulda olma bilgisini kaçırır.", "Son saatte yelkovanın 6'da olduğunu görür ama akrebi 4 diye okur.", "İlk iki saati doğru okuyunca üçüncüyü denetlemeden kabul eder."],
+  "Her cümledeki saat, şeritte aynı olayın altındaki saatle karşılaştırılır.", "Şerit: 8.20 okul, 8.30 zil, 12.00 yemek, 3.30 servis.", "I ve II doğru; okul 3.30'da bittiği için III yanlıştır."),
+15: R("D", ["Defne tekil olduğu hâlde olumsuzu 'don't' ile kurar.", "'Doesn't' varken fiile bir kez daha -es ekler.", "Resimdeki üstü çizili zili görmez, cumartesi okul olduğunu sanır."],
+  "He/she/it ile olumsuz geniş zaman 'doesn't + yalın fiil' biçimindedir.", "Cumartesi okul yok; özne Defne (she) → doesn't go.", "Hem anlamı hem yapısı doğru cümle D'dir."),
+16: R("B", ["Boşlukların sırasını değiştirir; 'never clean' tahtanın temiz kalmasıyla çelişir.", "İlk ipucunu gevşek okur; tahtanın hiç kirlenmemesi 'always' gerektirir.", "Zarfların sıklığını tersine çevirir; Ece işini her gün yapmaktadır."],
+  "Boşluğa gelecek zarf, sonraki cümlenin verdiği kanıtla uyumlu olmalıdır.", "'after every lesson … never dirty' → always; 'She waters the plants every day' → never forgets.", "Metni tamamlayan sözcükler always ve never'dır."),
+17: N("KG7", "okul radyosu sunucusu", "6 ve O3 ile aynı hece sayma işi",
+  "Zeynep reads the news on the school radio. She makes a note about her voice at the end of each sentence: does it go up or down? Ms Kaya checks her page and finds one wrong note.\n\n**Which sentence has the wrong note?**",
+  sec("A", "sentence 1", [
+    ("sentence 2", "Bütün cümlelerin alçalarak bittiğini sanır; evet/hayır sorusu yükselir."),
+    ("sentence 3", "Soru işaretini görünce ses yükselmeli diye düşünür; 'Where' sorusu genelde alçalır."),
+    ("sentence 4", "Olumlu cümlenin neşeli okununca yükseleceğini düşünür; tamamlanan bildirim alçalarak biter.")]),
+  "Olumlu bildirim cümlesi ve wh- sorusu alçalan, evet/hayır sorusu yükselen tonla biter.", "1. cümle olumlu bildirim olduğu hâlde 'goes up' yazılmış; 2 (Are you…?) yükselir, 3 (Where…?) ve 4 alçalır.", "Yanlış not 1. cümlededir.",
+  uyaran="tablo", gorsel_islev="Cümleler ve ses notları yalnız haber sayfasındadır.",
+  g=lambda y: K8.tablo(y, "School Radio · Zeynep's page", ["", "Sentence", "My voice"], [["1", "The parade starts at ten o'clock.", "goes up"], ["2", "Are you ready for the ceremony?", "goes up"], ["3", "Where do the visitors enter?", "goes down"], ["4", "Our teachers support us every day.", "goes down"]], ilk_gen=0.08, renk="mor", H=800)),
+18: R("A", ["En kısa çubuğu en uzun sanır; Can beş günün yalnız ikisinde yürümüştür.", "Grafikte boşluk bırakılan sütunu Ece'nin sütunu sanır; Ece beş gün yürümüştür.", "Kerem'in sütununun hiç yükselmediğini görmez; 0 gün 'never' demektir."],
+  "Beş okul gününde 5 gün always, 4 gün usually, 2 gün sometimes, 0 gün never ile anlatılır.", "Can 2, Zeynep 4, Ece 5, Kerem 0 gün.", "Beş günün dördünde yürüyen Zeynep için 'usually walks' doğrudur."),
+19: N("KG5", "bayrak taşıma görevi", "3 ve 9 ile aynı 'must' kuralı",
+  "Defne has a sentence about the Republic Day parade in her notebook: \"Ali leads our group. <u>He carries the flag, and we follow him.</u>\" Today Ali is ill, so Elif leads the group.\n\n**How should Defne write the underlined sentence now?**",
+  sec("C", "She carries the flag, and we follow her.", [
+    ("She carry the flag, and we follow her.", "Zamirleri doğru değiştirir, 'she' öznesinde fiilin -ies aldığını unutur."),
+    ("She carries the flag, and we follow she.", "Özne zamirini değiştirir, fiilden sonra nesne zamiri gerektiğini atlar."),
+    ("Her carries the flag, and we follow her.", "'Her' sözcüğünü iki yerde de kullanır; cümle başında özne zamiri gerekir.")]),
+  "Kişi değişince hem özne hem nesne zamiri değişir; tekil öznede fiil -s almayı sürdürür.", "Ali → Elif: he → she (özne), him → her (nesne); carry → carries.", "Yeni cümle: She carries the flag, and we follow her.", gorsel=None),
+20: R("B", ["Bütün soruların yükselerek bittiğini sanır; 'What time' alçalan tonla biter.", "Cevabı kısa olduğu için yükselen ton seçer; 'Where' wh- sorusudur.", "'Who' sözcüğünü soru yardımcısı sanır; cevabı evet/hayır değildir."],
+  "Yanıtı 'Yes' ya da 'No' olan sorular genellikle yükselen tonla biter.", "Anket: 1 At 8.30; 2 Yes, I am; 3 On the first floor; 4 Can does.", "Evet/hayır yanıtı alan tek soru 2. sorudur."),
+}
+O = {
+1: ON("KG5", "müzik öğretmeni tanıtımı", "T18 ile aynı sıklık çizelgesi",
+  "Defne writes about the music teacher for the school website. Her text is correct, but she repeats the same names many times.",
+  ("Rewrite sentences 2 and 4. Use object pronouns for the words in [ ].", "2. The students love him. 4. The choir thanks her.", 4, (2, "İki cümleden yalnız birinde doğru nesne zamirini kullanan cevap 2 puan alır; \"love he\" gibi özne zamiri kabul edilmez.")),
+  ("Explain why Defne can't use \"them\" for \"the choir's leader\".", "Because the leader is one person. \"Them\" is for two or more people. (Türkçe açıklama kabul edilir.)", 2, (1, "\"It is wrong\" yazıp tekil–çoğul farkını belirtmeyen cevap 1 puan alır.")),
+  ("Write one sentence about a person who helps you at school. Use him, her or them.", "Ms Aydın is our guide teacher, and we always listen to her.", 3, (1, "Kişiyi anlatıp nesne zamiri kullanmayan cevap 1 puan; zamiri yanlış kişi için seçen cevap 1 puan alır.")),
+  uyaran="belge", gorsel_islev="Yeniden yazılacak cümleler yalnız taslaktadır.",
+  g=lambda y: F.belge(y, "OUR MUSIC TEACHER", "1.  Mr Şen leads the school choir.\n2.  The students love [Mr Şen].\n3.  His wife plays the piano on national days.\n4.  The choir thanks [his wife].", ust="Defne's draft · Change the words in [ ].", boy=42)),
+2: P("KG7",
+  ("Write two rules with \"must\". Use the green signs.", "We must read books. / We must put the rubbish in the bin.", 4, (2, "Bir kuralı doğru yazan ya da iki kuralda \"must to\" kullanan cevap 2 puan alır.")),
+  ("Write two rules with \"mustn't\". Use the red signs.", "We mustn't run in the classroom. We mustn't eat or drink in the classroom.", 4, (2, "Bir yasağı doğru yazan ya da iki yasağı \"must\" ile yazan cevap 2 puan alır.")),
+  ("Choose one rule and explain why it is important for your class.", "We mustn't run because we can fall and hurt our friends.", 2, (1, "Kuralı yineleyip neden yazmayan cevap 1 puan alır."))),
+3: P("KG14",
+  ("Write the words in three groups: 1 syllable, 2 syllables, 3 or more syllables.", "1: bell, flag. 2: teacher, classroom. 3 or more: banana, calculator.", 6, (3, "En az üç sözcüğü doğru gruba yazan cevap 3 puan; her yanlış sözcük 1 puan düşürür.")),
+  ("Add one more school word to the \"2 syllables\" group. Divide it into syllables.", "win-dow / les-son / pen-cil (iki heceli her okul sözcüğü kabul edilir.)", 2, (1, "İki heceli bir sözcük yazıp hecelere ayırmayan cevap 1 puan alır."))),
+4: P("KG4",
+  ("Find the four mistakes and write the correct words.", "gets up, has, doesn't walk, goes", 4, (2, "Yanlışlardan ikisini ya da üçünü bulup düzelten cevap 2 puan alır.")),
+  ("Explain the rule for the verb after \"doesn't\". Use the sentence \"She doesn't walk to school.\"", "After \"doesn't\", the verb has no -s: walk, not walks. (Türkçe açıklama kabul edilir.)", 2, (1, "Yalnız doğru cümleyi yineleyip kuralı söylemeyen cevap 1 puan alır.")),
+  ("Write one more sentence about Ece's evening.", "She does her homework after dinner.", 2, (1, "Anlamlı ama fiilinde -s eksik olan cümle 1 puan alır."))),
+5: P("KG7",
+  ("Write three sentences about Kerem's day. Use \"at\" and the times.", "Kerem gets up at seven. He has lunch at half past twelve. He reads a book at five.", 6, (3, "Saatleri doğru okuyup -s ekini ya da \"at\" edatını kullanmayan cevap 3 puan alır.")),
+  ("Compare your day with Kerem's day in one sentence.", "Kerem has lunch at half past twelve, but I have lunch at one o'clock.", 3, (1, "Yalnız kendi gününü yazıp karşılaştırma yapmayan cevap 1 puan alır."))),
+}

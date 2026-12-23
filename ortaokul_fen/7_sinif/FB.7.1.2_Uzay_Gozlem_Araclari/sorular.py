@@ -191,7 +191,6 @@ CIZ={
              [["Folyo kaplı karton","Güneş paneli","Elektrik enerjisi sağlar."],["Pipet ve ataş","Anten","Dünya ile haberleşir."],
               ["Kibrit kutusu","Gövde","Aletleri taşır ve korur."],["Oyuncak tekerlek","Tekerlek","Uyduyu yörüngede ilerletir."]],gen=(6.2,2.3)),
  "P03":cizgi([5,10,15,20],[[40,160,360,640]],["Görülen yıldız sayısı"],"Ayna çapı (cm)","Aynı bölgede görülen yıldız sayısı",stil=("-o",)),
- "P05":cubuk(["1 cm","2 cm","3 cm","4 cm"],[9,5,3,2],"Kuma batma derinliği (mm)",renk="#a1887f",ylim=(0,11)),
  "P07":kartlar(["K. Malzeme seçip ilk gezici modelini yapmak","L. Gezici aracın Ay'daki görevini kaynaklardan araştırmak",
                 "M. Modeli kumlu bir tepside denemek","N. Deneme sonucuna göre tekerlekleri değiştirmek"],gen=(6.4,2.2)),
  "P08":tablo(["Özellik","Hubble","James Webb"],
@@ -200,8 +199,6 @@ CIZ={
  "P10":aynali_isin(),
  "P11":tablo(["Deneme","Borunun iç yüzeyi","Kullanılan aynalar","Ortalama netlik puanı (1-5)"],
              [["1","Parlak beyaz","Aynı aynalar","2,1"],["2","Mat gri","Aynı aynalar","3,0"],["3","Mat siyah","Aynı aynalar","4,4"]],gen=(6.4,1.8)),
- "P12":tablo(["Aday yer","Yükseklik","Şehre uzaklık","Yılda açık gece sayısı"],
-             [["K","300 m","5 km","180"],["L","2500 m","60 km","260"],["M","2600 m","8 km","250"],["N","1200 m","90 km","120"]],gen=(5.8,2.3)),
  "P13":uydu_anten(),
  "P14":cizgi([0,20,40,60,80,100],[[140,118,96,135,112,90]],["Panellerin ürettiği güç"],"Görev günü","Güç (W)",stil=("-o",)),
  "P15":tablo(["Düzenek","Şemsiyenin iç yüzeyi","Termometrenin yeri","5 dakikadaki sıcaklık artışı"],
@@ -210,38 +207,24 @@ CIZ={
  "P16":roket_kesit(),
  "P17":kalkan_panelleri(),
  "P19":cizgi([0,1,2,3,4],[[42,30,17,8,3]],["Görülen yıldız"],"Odadaki lambanın parlaklık kademesi","Görülen fosforlu yıldız sayısı",stil=("-s",)),
- "P20":tablo(["Ölçüt","Ece'nin grubu","Bora'nın grubu"],
-             [["Parçaların gerçek araca uygunluğu","3","4"],["Malzemenin dayanıklılığı","4","2"],
-              ["Kanıta göre yenileme","1","4"],["Sunumun anlaşılırlığı","4","2"]],gen=(5.6,2.3)),
  "P21":grid9(["Çanak anten","Objektif büyüteç","Güneş paneli","Göz merceği","Tırtıklı tekerlek","Kamera",
               "Robot kol","Çukur ayna","İtici motor"]),
- "P22":agac(["Aynalı teleskopta ışığı toplayan parça çukur aynadır.","Model, gerçek aracın her özelliğini aynen göstermelidir.",
-             "Yeni bir kanıt modelin yenilenmesini gerektirebilir.","Uydu modelinde tekerlek olmalıdır.",
-             "Modeller deneme yapmaya yaramaz.","Gezici araç modeli Ay yüzeyindeki görevlere göre tasarlanır.","Dürbün tek gözle bakılan bir araçtır."]),
+ "P22":sm_anahtar([("Uzayda mı görev yapar?","Hayır","Dağdaki dev\nteleskop"),("?","Evet","Tekerlekli\ngezici araç"),("Gök cisimlerinden gelen ışığı mı toplar?","Evet","Uzay teleskobu")],"Haberleşme uydusu",gen=(6,4.2)),
  "P23":tablo(["Borunun boyu","Uzaktaki tabelanın görüntüsü"],
              [["20 cm","Bulanık, harfler seçilemiyor"],["30 cm","Biraz bulanık"],["40 cm","Net, harfler okunuyor"],["50 cm","Bulanık"]],gen=(5.0,2.2)),
- "P26":venn(["Objektif büyüteç","Göz merceği","Boru gövde"],["Gözlem yapar","Uzaya bakar",""],["Güneş paneli","Anten","Yörüngede\ndolanır"],
-            "Teleskop modeli","Gözlem uydusu modeli"),
  "P28":cizgi([0,3,6,9,12,15,18,21,24,27],[[-150,40,105,120,100,30,-130,-170,-175,-160]],["Yüzey sıcaklığı"],"Gün","Ay yüzeyi sıcaklığı (°C)",stil=("-o",)),
  "P44":tablo(["No","İfade","Defne'nin işareti"],
              [["1","Yer teleskopları bulutlu havada gözlem yapamaz.","D"],["2","Dürbün tek borulu bir araçtır.","D"],
               ["3","Gezici araçlar yüzeyden örnek toplayabilir.","D"],["4","Uzay teleskoplarına ışık kirliliği etki etmez.","Y"],
               ["5","Yapay uydular enerjiyi Güneş panellerinden sağlar.","D"]],gen=(6.0,2.5)),
- "P45":tablo(["Gözlem yolu","Ziyaretçilerin notu"],
-             [["Çıplak göz","Krater seçilemedi."],["Dürbün","Krater küçük bir leke gibi görüldü."],
-              ["Teleskop","Kraterin kenarları ve içindeki gölgeler ayırt edildi."]],gen=(5.8,1.8)),
- # OYSS
  "P32":tablo(["Tekerlek türü","Düz zemin (cm)","Kumlu zemin (cm)","Taşlı zemin (cm)"],
              [["İnce, düz plastik","120","25","40"],["Geniş, düz plastik","115","70","55"],["Geniş, tırtıklı lastik","110","95","90"]],gen=(6.4,1.9)),
  "P34":cizgi([0,15,30,45,60,75,90],[[0.2,0.6,1.1,1.5,1.8,2.0,2.1]],["Panelin gerilimi"],"Işık ile panel yüzeyi arasındaki açı (derece)","Gerilim (V)",stil=("-o",)),
  "P36":gozlemevi_harita(),
- "P38":aynali_isin("L"),
  "P40":tablo(["Kanıt kartı","Bilgi"],
              [["1","Gözlem uydularının kamerası Dünya yüzeyine bakar."],["2","Uydular yıllarca çalışır, piller tek başına yetmez."],
               ["3","Uydu ile yer istasyonu arasında veri, anten aracılığıyla aktarılır."],["4","Uzayda Güneş'e bakan yüzey çok ısınır, gölgedeki yüzey çok soğur."]],gen=(6.4,2.3)),
- "P42":kartlar(["1. Ay gezici aracının görevini belirledik.","2. Kartondan gövde, plastik tekerlek ve folyo panel ile ilk modeli yaptık.",
-                "3. Modeli kum tepsisinde denedik: tekerlekler kuma gömüldü.","4. ?"],sutun=2,gen=(6.4,2.2)),
-}
+ }
 
 # ---------------------------------------------------------------- Gemini istemleri
 _ISARET="Markers are small solid dark-grey geometric symbols (star, triangle, circle, square), each placed outside the object with a thin dark-grey leader line whose end touches the indicated part; use each symbol only once."
@@ -256,7 +239,6 @@ GEM={
  "P27":("Three equal panels side by side, each a close-up side view of ONE wheel design for a Mars rover model resting on loose reddish sand with some sharp small rocks. Panel 1: a thin, smooth, narrow plastic wheel that has sunk deeply into the sand. Panel 2: a wide aluminium wheel with deep zig-zag ridges (treads) sitting on top of the sand, sunk only slightly. Panel 3: an inflated rubber tyre like a bicycle tyre, wide, with one sharp rock pressing into it and a visible small puncture with air escaping lines. Same wheel diameter in all panels. No text, letters or numbers; leave an empty band under the panels.",["1. tasarım","2. tasarım","3. tasarım"]),
  "P29":("Single scene: a modern astronomical observatory building with a white dome on top of a high rocky mountain at night, flat vector style, dark navy sky band at top with many stars. The dome has a long narrow vertical opening (slit) that is open, and a telescope tube is visible pointing out of the slit toward the sky. Next to it, drawn smaller, a second identical dome turned so its CLOSED side faces the viewer. No city lights anywhere. No text, letters or numbers.",[]),
  "P30":("Two equal panels side by side, each showing the same student pointing a homemade cardboard telescope model at the full Moon low above a rooftop at night, side view, simple flat style. Panel 1: the student is standing on a balcony of a building in a brightly lit city street with many street lamps and lit shop signs below (signs without any writing). Panel 2: the same student with the same model stands in a dark open field far from any buildings, only a small red flashlight on the ground. Same Moon in both panels. No text, letters or numbers; leave an empty band under the panels.",["1. gözlem","2. gözlem"]),
- "P43":("Two equal panels side by side, each showing a toy Moon rover model standing on the same tray of fine grey sand, side view. Panel 1: a rover with FOUR narrow wheels and a large, heavy-looking body made of a big wooden block. Panel 2: a rover with SIX clearly WIDER wheels and a small, light body made of a thin cardboard box. The difference in wheel number, wheel width and body size must be obvious. No people. No text, letters or numbers; leave an empty band under the panels.",["4 tekerlekli model","6 tekerlekli model"]),
  "P46":("Two equal panels side by side, flat textbook style, both with a black space band at top and the grey cratered Moon. Panel 1: a small box-shaped satellite with solar panels and a camera lens pointing down orbits high above the Moon along a dashed circular path; a wide pale cone from the camera covers a large area of the Moon surface. Panel 2: a six-wheeled rover stands on the grey cratered Moon surface; its robotic arm with a small scoop touches the ground in front of it and a small pile of soil is in the scoop; a narrow cone from its mast camera covers only a small nearby area. No text, letters or numbers; leave an empty band under the panels.",["Rana'nın modeli","Sinan'ın modeli"]),
  # OYSS
  "P31":("Single scene, side view, on a plain table: a student-made refracting telescope model with a problem. A cardboard tube lies on two books. At the RIGHT end there is a large magnifying lens. At the LEFT end there is a small lens fixed in a SLIDING inner tube (a narrower tube that fits inside the main tube and can be pushed in or out). The inner tube is pulled out about halfway. Next to the model on the table lie: a roll of black paper, a ruler and a small torch. No person. "+_ISARET+" Place a star pointing at the large lens, a triangle pointing at the small lens, a circle pointing at the sliding inner tube, and a square pointing at the roll of black paper. No text, letters or numbers.",[]),
@@ -270,6 +252,45 @@ GEM={
 # ---------------------------------------------------------------- TEST
 T=[]
 def t(**k): T.append(k)
+
+# ---- v3 denetim (22.12.2026): yeni görseller
+def vir(c):
+    """Eksen sayılarını ondalık virgülle yazar."""
+    fn,gen=c
+    def f(ax):
+        import matplotlib.ticker as mt
+        fn(ax); ax.yaxis.set_major_formatter(mt.FuncFormatter(lambda v,_: f"{v:g}".replace(".",",").replace("-","\u2212")))
+    return (f,gen)
+CIZ["P34"]=vir(CIZ["P34"])
+CIZ["P28"]=vir(CIZ["P28"])
+CIZ["P44"]=tablo(["No","İfade","Defne'nin işareti"],
+    [["1","Bulutlar, görünür ışıkla gözlem yapan yer teleskoplarını engeller.","D"],["2","Dürbün tek borulu bir araçtır.","D"],["3","Gezici araçlar yüzeyden örnek toplayabilir.","D"],
+     ["4","Şehir ışıkları, uzay teleskoplarının görüntüsünü bozmaz.","Y"],["5","Yapay uydular enerjilerini Güneş panellerinden sağlar.","D"]],gen=(6.0,2.8))
+CIZ["P70"]=cizgi([0,15,30,45,60,75,90],[[60,75,90,100,100,80,60]],["Pilin doluluk oranı"],"Yörüngede geçen süre (dakika)","Pilin doluluğu (%)",stil=("-o",))
+CIZ["P71"]=tablo(["Dürbün","Büyütme","Ön merceğin çapı","Kütle"],
+    [["K","8 kat","25 mm","300 g"],["L","7 kat","50 mm","900 g"],["M","15 kat","70 mm","1400 g"],["N","12 kat","42 mm","750 g"]],gen=(5.4,2.2))
+CIZ["P72"]=tablo(["Araç","Dünya yüzeyinden yüksekliği"],
+    [["Hubble Uzay Teleskobu","540 km"],["Navigasyon uydusu","20 000 km"],["Haberleşme uydusu","36 000 km"],["Ay çevresindeki uydu","384 000 km"]],w=30,gen=(5.4,2.1))
+def _venn_bos():
+    def f(ax):
+        ax.set_xlim(-3.9,3.9); ax.set_ylim(-4.3,2.4); ax.set_aspect("equal"); ax.axis("off")
+        ax.add_patch(mp.Circle((-.95,0),1.75,fc="#bbdefb",ec="#1565c0",alpha=.55,lw=1.5))
+        ax.add_patch(mp.Circle((.95,0),1.75,fc="#ffe0b2",ec="#e65100",alpha=.55,lw=1.5))
+        ax.text(-1.9,1.95,"Yer teleskobu",ha="center",fontsize=9.5,weight="bold"); ax.text(1.9,1.95,"Uzay teleskobu",ha="center",fontsize=9.5,weight="bold")
+        for x,h in ((-1.75,"K"),(0,"L"),(1.75,"M")): ax.text(x,0,h,ha="center",va="center",fontsize=15,weight="bold")
+        for (x,y),s in zip(((-1.95,-2.35),(1.95,-2.35),(-1.95,-3.55),(1.95,-3.55)),
+            ("1. Ana aynasıyla ışık toplar.","2. Enerjisini Güneş panellerinden alır.","3. Görüntüsü bulutlardan etkilenir.","4. Verilerini Dünya'ya antenle yollar.")):
+            _kutu(ax,x,y,s,w=22,fs=8.5,fc="#fff8e1",ec="#8d6e63")
+    return (f,(5.4,4.4))
+CIZ["P73"]=_venn_bos()
+CIZ["P74"]=tablo(["Deneme","Paraşütün çapı","Taşıdığı yük","3 m'den iniş süresi"],
+    [["K","30 cm","100 g","2,0 s"],["L","50 cm","100 g","3,1 s"],["M","50 cm","300 g","1,7 s"],["N","70 cm","100 g","4,0 s"]],gen=(5.6,2.2))
+CIZ["P75"]=tablo(["No","Denemede elde edilen kanıt","Modelde yapılan değişiklik"],
+    [["1","Alçaktaki kamera, taşın arkasını göremedi.","Kamera yüksek bir direğe takıldı."],["2","Işık kapatılınca panel elektrik üretmedi, araç durdu.","Panel sayısı iki katına çıkarıldı."],
+     ["3","Kum, tekerlek bağlantılarına doldu ve dönüşü zorlaştırdı.","Bağlantıların üstü kapakla örtüldü."],["4","Kol öne uzanıp taşı kaldırınca araç öne devrildi.","Kol daha uzun yapıldı."]],w=26,gen=(6.4,3.2))
+CIZ["P76"]=tablo(["Borular arası uzaklık","Ilgaz'ın gördüğü","Kardeşinin gördüğü"],
+    [["4 cm","İki ayrı daire","İki ayrı daire"],["5 cm","Kısmen üst üste iki daire","Tek daire"],["6 cm","Tek daire","Kısmen üst üste iki daire"],["7 cm","Kısmen üst üste iki daire","İki ayrı daire"]],gen=(6.0,2.5))
+GEM["P77"]=("Three equal panels side by side, each showing what an observer sees of the same nearly half-lit Moon against a dark navy night sky, inside a circular field of view on a plain white background. Panel 1: a strongly magnified close-up of a small part of the Moon surface filling the whole circle; crater rims, central peaks and long shadows inside the craters are sharply visible. Panel 2: the whole Moon very small in the middle of a wide sky with a few stars; only two or three soft grey patches on its bright side, no craters at all. Panel 3: the whole Moon clearly larger, about half of the circle's width; dark plains are distinct and a few large craters appear only as tiny dots. Same phase in all panels. Do not draw any instrument or person. No text, letters or numbers; leave an empty band under the panels.",["1","2","3"])
 
 t(tip="model-benzetme",kalip="görselli",z="kolay",g="P01",
   k="Astronomi kulübüne yeni katılan Kerem, karton boru ve iki büyüteçle bir teleskop modeli yaptı. Kulüp danışmanı modelin parçalarının yanına birer işaret koydu.\n\n**Kerem'in modelinde gök cisminden gelen ışığı ilk karşılayıp toplayan parça hangi işaretle gösterilmiştir?**",
@@ -306,13 +327,24 @@ t(tip="deney tasarımı",kalip="görselli",z="orta",g="P04",
        "Üç modelin birlikte kullanılması, iki değişkeni (genişlik ve ağırlık) aynı anda karıştırır; soruya tek başına yanıt vermez."],
   coz="Bir değişkenin etkisini sınamak için yalnız o değişken farklı, diğer her şey aynı olmalıdır. K'nin tekerlekleri ince, M'nin tekerlekleri geniştir; ikisinde de üstte ağırlık yoktur ve gövdeler aynıdır. K ve L seçeneği en güçlü çeldiricidir: tekerlek genişliği farklı olsa da L'nin üstünde ağırlık bulunduğu için batma farkının nedeni ayırt edilemez.")
 
-t(tip="karar",kalip="grafikli",z="kolay",g="P05",
-  k="Robotik kulübü, Ay gezici modeli için dört farklı genişlikte tekerlek denedi. Her denemede model aynı kütlede tutuldu ve tekerleklerin kuma ne kadar battığı ölçüldü.\n\n**Sütun grafiğine göre kulübün modeli için seçmesi gereken tekerlek genişliği hangisidir?**",
-  s=["4 cm","1 cm","2 cm","3 cm"],
-  cel=[None,"1 cm genişliğindeki tekerlek kuma en çok batandır (9 mm); gevşek zeminde modelin saplanma olasılığı en yüksektir.",
-       "2 cm'lik tekerlek 5 mm batmıştır; daha az batan seçenekler varken en uygun değildir.",
-       "3 cm'lik tekerlek iyi bir sonuç verse de (3 mm) 4 cm'lik tekerlek daha az batmıştır."],
-  coz="Grafikte tekerlek genişliği arttıkça batma derinliği 9 mm'den 2 mm'ye düşmüştür. Gevşek Ay tozunda en az batan tekerlek modelin ilerlemesini en çok kolaylaştırır; bu da 4 cm'lik tekerlektir. 3 cm en güçlü çeldiricidir; sonuç iyi olsa da grafikte daha az batan bir tekerlek vardır.")
+T.append({'tip': 'veri yorumlama',
+ 'kalip': 'grafikli',
+ 'z': 'kolay',
+ 'g': 'P70',
+ 'kurgu': 'KG3',
+ 'islev': 'Öğrenci pilin ne zaman dolduğu ve boşaldığı bilgisini yalnız görselden alır.',
+ 'k': 'Uydu modeli hazırlayan bir kulüp, gerçek bir uydunun Dünya çevresindeki 90 dakikalık bir turunda pilinin doluluk oranını grafiğe aktardı. Uydunun aletleri tur '
+      'boyunca aralıksız çalışmakta, pili Güneş panelleri doldurmaktadır. Kulüp, modeldeki yörünge çemberinin bir bölümüne "Dünya\'nın gölgesi" etiketi '
+      'yapıştıracaktır.\n'
+      '\n'
+      '**Bu etiket hangi zaman aralığına karşılık gelen bölüme yapıştırılmalıdır?**',
+ 's': ['60 - 90. dakikalar', '0 - 45. dakikalar', '45 - 60. dakikalar', '0 - 90. dakikalar'],
+ 'cel': [None,
+         'Pil turun başında tam dolu olmadığı için uydunun gölgede olduğunu düşünür; oysa bu aralıkta pil dolmaktadır, paneller ışık alır.',
+         'Doluluk artmadığı için panelin durduğunu sanır; pil %100 dolduğundan artmaz, azalmaması panellerin aletleri beslediğini gösterir.',
+         "Bütün turu gölgede sayar; o zaman pil hiç dolamaz, oysa grafikte %60'tan %100'e çıkmaktadır."],
+ 'coz': "Gölgede paneller ışık almaz, aletler enerjisini pilden alır ve doluluk azalır. Grafikte doluluk yalnız 60 - 90. dakikalar arasında %100'den %60'a düşmektedir. "
+        '0 - 45. dakikalar arasında pil dolmakta, 45 - 60. dakikalar arasında dolu kalmaktadır; bu sürelerde paneller ışık alır.'})
 
 t(tip="varsayım",kalip="görselli",z="orta",g="P06",
   k="Uydu modeliyle çalışan Deniz, modelin Güneş panelini lambaya iki farklı konumda tutarak paneldeki ışığın küçük bir LED'i yakıp yakmadığını gözledi.\n\n**Gerçek bir uydunun panelleri yörüngede sürekli 2. denemedeki konumda kalsaydı ne olurdu?**",
@@ -382,13 +414,23 @@ t(tip="hipotez sınama",kalip="görselli",z="zor",g="P11",
        "Parlak iç yüzey, boruya giren ışığın bir kısmını gelişigüzel yansıtarak görüntüyü bulanıklaştırabilir; iç renk ışığın yolunu etkiler."],
   coz="Tabloya göre aynalar her denemede aynıdır, yalnız borunun iç yüzeyi değişmiştir. Netlik puanı parlak beyazda 2,1, mat griye 3,0, mat siyahta 4,4'tür; sonuçlar hipotezi destekler. 'İç renk ışığın yoluyla ilgili değildir' çeldiricisi yanlıştır: parlak iç yüzey boruya yandan giren ışığı yansıtıp göze gönderir, mat siyah yüzey ise bu ışığı yansıtmaz.")
 
-t(tip="karar",kalip="görselli",z="orta",g="P12",
-  k="Bir belediye, gençlik kampına küçük bir gözlemevi kurmak için dört aday yeri inceledi ve bilgileri bir tabloya aktardı.\n\n**Tablodaki bilgilere göre gözlemevi için en uygun aday yer hangisidir?**",
-  s=["L","K","M","N"],
-  cel=[None,"K alçaktadır, şehre yalnızca 5 km uzaktadır ve açık gece sayısı azdır; ışık kirliliği gözlemi zorlaştırır.",
-       "M yüksek ve açık gece sayısı fazladır; ancak şehre 8 km uzaklıkta olduğu için şehir ışıkları gökyüzünü aydınlatır.",
-       "N şehre uzaktır ancak yılda yalnızca 120 açık gece vardır; bulutlu geceler gözlemi engeller."],
-  coz="Gözlemevi için yüksek, şehir ışıklarından uzak ve açık gece sayısı fazla olan yer seçilir. L 2500 m yükseklikte, şehre 60 km uzaklıkta ve yılda 260 açık geceye sahiptir; üç koşulu birlikte en iyi sağlayan yerdir. M en güçlü çeldiricidir; en yüksek yer olsa da şehre çok yakın olduğundan ışık kirliliği fazladır.")
+T.append({'tip': 'karar',
+ 'kalip': 'görselli',
+ 'z': 'orta',
+ 'g': 'P71',
+ 'kurgu': 'KG8',
+ 'islev': 'Öğrenci dürbünlerin mercek çapı ve kütle bilgisini yalnız görselden alır.',
+ 'k': 'Doğa yürüyüşünde gece gökyüzüne bakacak bir izci grubu, boyunda taşınacak dürbünün en çok 1000 g olmasını istiyor. Grup, bu koşula uyan dürbünler arasından sönük '
+      'yıldızları göstermeye en uygun olanı, yani en çok ışık toplayanı seçecektir.\n'
+      '\n'
+      '**İzci grubu hangi dürbünü seçmelidir?**',
+ 's': ['L', 'K', 'M', 'N'],
+ 'cel': [None,
+         "En hafif dürbünü en uygun sanır; K'nin 25 mm'lik ön merceği dört dürbün içinde en az ışığı toplar.",
+         "Yalnız mercek çapına bakar; 70 mm'lik M en çok ışığı toplar ama 1400 g'lık kütlesiyle 1000 g sınırını aşar.",
+         "Işık toplamayı büyütme sayısıyla karıştırır; N daha çok büyütür fakat 42 mm'lik merceği L'ninkinden az ışık toplar."],
+ 'coz': 'Toplanan ışık, öndeki merceğin büyüklüğüne bağlıdır; büyütme sayısı bunu göstermez. M 1400 g olduğu için elenir. Kalan K (25 mm), N (42 mm) ve L (50 mm) içinde '
+        "en büyük ön mercek L'dedir ve L'nin kütlesi 900 g'dır; iki koşulu birlikte L sağlar."})
 
 t(tip="hata bulma",kalip="görselli",z="kolay",g="P13",
   k="Doruk, haberleşme uydusu modellerinin Dünya çevresindeki dört konumunu çizdi. Her uydunun çanak anteninin yönünü ayrı ayrı belirledi.\n\n**Doruk'un çiziminde hangi uydunun anteni yer istasyonlarıyla haberleşmeye uygun yönde çizilmiştir?**",
@@ -459,32 +501,55 @@ t(tip="deney yorumlama",kalip="grafikli",z="kolay",g="P19",
        "Grafikteki eğilim tersidir: parlaklık arttıkça görülen yıldız sayısı düşmüştür."],
   coz="Grafikte lamba kapalıyken (0. kademe) 42 yıldız, en parlak kademede yalnızca 3 yıldız görülmüştür. Modelde lamba şehirlerdeki yapay ışığı, fosforlu yıldızlar gökyüzündeki yıldızları temsil eder; yapay ışık arttıkça sönük yıldızlar seçilemez. Bu nedenle gözlemevleri ışık kirliliğinin az olduğu yerlere kurulur. 'Yıldızların kendi ışığı artar' çeldiricisi, model ile temsil ettiği durumu karıştırır.")
 
-t(tip="veri yorumlama",kalip="görselli",z="orta",g="P20",
-  k="Fen öğretmeni, uydu modeli hazırlayan iki grubu analitik dereceli puanlama anahtarıyla değerlendirdi. Her ölçüt 1 ile 4 arasında puanlandı.\n\n**Puanlama tablosuna göre aşağıdakilerden hangisi doğrudur?**",
-  s=["Bora'nın grubu, modelini kanıtlara göre yenileme ölçütünde Ece'nin grubundan 3 puan fazla almıştır.",
-     "Ece'nin grubu tüm ölçütlerde Bora'nın grubundan yüksek puan almıştır.",
-     "İki grubun toplam puanı birbirinden farklıdır.",
-     "Bora'nın grubunun modeli malzeme dayanıklılığında daha başarılıdır."],
-  cel=[None,"Parçaların uygunluğu ve kanıta göre yenileme ölçütlerinde Bora'nın grubu daha yüksek puan almıştır.",
-       "Ece'nin grubu 3 + 4 + 1 + 4 = 12, Bora'nın grubu 4 + 2 + 4 + 2 = 12 puan almıştır; toplamlar eşittir.",
-       "Malzeme dayanıklılığında Ece'nin grubu 4, Bora'nın grubu 2 puan almıştır."],
-  coz="Tabloda 'Kanıta göre yenileme' ölçütünde Ece'nin grubu 1, Bora'nın grubu 4 puan almıştır; fark 3 puandır. Malzeme dayanıklılığında ise Ece'nin grubu daha başarılıdır (4'e karşı 2); iki grubun toplamı da 12'dir. Ece'nin grubunun 'tüm ölçütlerde yüksek' olduğu çeldiricisi, tabloyu yalnız ilk iki satıra bakarak okuyan öğrenciyi yakalar.")
+T.append({'tip': 'ölçek kurma',
+ 'kalip': 'görselli',
+ 'z': 'orta',
+ 'g': 'P72',
+ 'kurgu': 'KG13',
+ 'islev': 'Öğrenci araçların yüksekliklerini yalnız görselden alır.',
+ 'k': "Bilim şenliği için Dünya'yı bir küreyle temsil eden grup, uzay araçlarını kürenin yüzeyinden doğru uzaklığa yerleştirecek. Modelde 1 cm, gerçekte 200 km'yi "
+      "göstermektedir. Masada kürenin yüzeyinden başlayarak yalnız 2 m'lik boş yer vardır.\n"
+      '\n'
+      '**Grup, bu ölçeği bozmadan hangi araçları masaya yerleştirebilir?**',
+ 's': ['Yalnız Hubble', 'Yalnız Hubble ve navigasyon uydusu', 'Ay çevresindeki uydu dışındaki üç araç', 'Tablodaki dört aracın tümü'],
+ 'sira': True,
+ 'dogru': 'Ay çevresindeki uydu dışındaki üç araç',
+ 'cel': ["Navigasyon uydusu için 20 000 : 200 = 100 cm bulur ama bunu 10 m sanır; 100 cm, 1 m'dir ve masaya sığar.",
+         "Haberleşme uydusu için 36 000 : 200 = 180 cm bulur ama bunu 18 m sanır; 180 cm, 1,8 m'dir ve masaya sığar.",
+         None,
+         "Ay çevresindeki uydu için 384 000 : 200 = 1920 cm bulur ama bunu 1,92 m sanır; doğrusu 19,2 m'dir."],
+ 'coz': "Her yükseklik 200'e bölünür: Hubble 540 : 200 = 2,7 cm; navigasyon uydusu 20 000 : 200 = 100 cm = 1 m; haberleşme uydusu 36 000 : 200 = 180 cm = 1,8 m; Ay "
+        'çevresindeki uydu 384 000 : 200 = 1920 cm = 19,2 m. Masada 2 m yer olduğundan ilk üçü sığar, dördüncüsü sığmaz.'})
 
-t(tip="olumsuz kök",kalip="görselli",z="kolay",g="P21",
-  k="Yapılandırılmış grid etkinliğinde öğrencilerden, Ay gezici aracı modelinde yer alabilecek parçaları işaretlemeleri istendi.\n\n**Griddeki parçalardan hangisi bir Ay gezici aracı modelinde <u>bulunmaz</u>?**",
-  s=["9 numaralı itici motor","3 numaralı Güneş paneli","5 numaralı tırtıklı tekerlek","7 numaralı robot kol"],
-  cel=[None,"Ay gezici araçları enerjilerini Güneş panellerinden sağlar; bu parça modelde bulunur.",
-       "Tırtıklı tekerlek gezicinin gevşek Ay tozunda ilerlemesini sağlar.",
-       "Robot kol, yüzeyden örnek almak için gezicilerde kullanılır."],
-  coz="Gezici araç Ay yüzeyinde tekerlekleriyle dolaşır, enerjisini Güneş panelinden alır, robot koluyla örnek toplar ve kamerasıyla görüntü çeker. İtici motor ise roket ya da uzay aracını uzayda hareket ettiren parçadır; yüzeyde dolaşan gezicinin modelinde bulunmaz. Güneş paneli çeldiricisi, paneli yalnız uydulara özgü sanan öğrenciyi yakalar.")
+T.append({'tip': 'sınıflandırma',
+ 'kalip': 'görselli',
+ 'z': 'kolay',
+ 'g': 'P21',
+ 'kurgu': 'KG8',
+ 'islev': 'Öğrenci kutulardaki parçaların adını ve numarasını yalnız görselden alır.',
+ 'k': "Yapılandırılmış grid etkinliğinde öğrenciler, bir Ay gezici aracı modeli ile Dünya'yı izleyen bir gözlem uydusu modelinin parçalarını ayıracak.\n"
+      '\n'
+      '**Hangi kutulardaki parçalar Ay gezici aracı modelinde bulunur, gözlem uydusu modelinde <u>bulunmaz</u>?**',
+ 's': ['5 ve 7', '3 ve 6', '1 ve 5', '2 ve 8'],
+ 'cel': [None,
+         'Güneş paneli ve kamerayı yalnız geziciye özgü sanır; gözlem uydusu da panelle enerji üretir ve kamerayla görüntü alır.',
+         "Tekerleği doğru seçer ancak çanak anteni uyduda yok sayar; uydu verilerini anteniyle Dünya'ya gönderir.",
+         'Teleskop parçalarını seçer; objektif büyüteç ve çukur ayna gezici modelinin yüzeyde ilerleme ya da örnek alma görevinde yer almaz.'],
+ 'coz': 'Gezici araç yüzeyde ilerlemek için tırtıklı tekerleğe (5), örnek almak için robot kola (7) gereksinim duyar; uydu yüzeye değmediği için bunlar onda bulunmaz. '
+        'Çanak anten (1), Güneş paneli (3) ve kamera (6) iki araçta da vardır. 2, 4 ve 8 teleskop parçaları, 9 ise roket parçasıdır.'})
 
-t(tip="D-Y değerlendirme",kalip="görselli",z="zor",g="P22",
-  k="Ünite sonunda fen öğretmeni bir tanılayıcı dallanmış ağaç hazırladı. Öğrenci ilk ifadeden başlıyor; ifadeyi doğru bulursa D, yanlış bulursa Y okunu izleyerek bir çıkışa ulaşıyor.\n\n**Tüm ifadeleri doğru değerlendiren bir öğrenci hangi çıkışa ulaşır?**",
-  s=["4","2","3","6"],
-  cel=[None,"Modelin gerçek aracın aynısı olması gerektiğini düşünen öğrenci ikinci ifadeye D der; uyduda tekerlek olmadığını bilip Y okunu izlerse 2. çıkışa ulaşır.",
-       "İkinci ifadeyi doğru biçimde Y ile geçen, ancak 'Modeller deneme yapmaya yaramaz.' ifadesine D diyen öğrenci 3. çıkışa ulaşır.",
-       "İlk ifadeyi yanlış sayan öğrenci alt dala geçer; çukur aynanın görevini bilmeyen öğrenci 6. çıkışa ulaşabilir."],
-  coz="'Aynalı teleskopta ışığı toplayan parça çukur aynadır.' doğrudur; D okuyla 'Model, gerçek aracın her özelliğini aynen göstermelidir.' ifadesine geçilir. Bu yanlıştır; Y okuyla 'Modeller deneme yapmaya yaramaz.' ifadesine ulaşılır. O da yanlıştır (modeller denenerek geliştirilir); Y okuyla 4. çıkışa varılır. 3. çıkış en güçlü çeldiricidir; modellerin yalnız gösterim için yapıldığını, denenerek geliştirilmediğini düşünen öğrenci son adımda o yola sapar.")
+T.append(dict(tip="sınıflandırma",kalip="görselli",z="zor",g="P22",kurgu="KG9",
+ k="Bilim merkezinin sergi sorumlusu Ezgi, dört maketi gezenlere tanıtmak için bir ayırt etme anahtarı hazırlıyor. Anahtarı izleyen kişi, her maket için yalnız bir kutuya ulaşmalı; ama Ezgi bir soruyu henüz yazmamış.\n\n**Anahtarın dört aracı da doğru ayırması için soru işaretli kutuya hangisi yazılmalıdır?**",
+ s=["Bir gök cisminin yüzeyinde mi ilerler?",
+ "Topladığı bilgiyi Dünya'ya mı gönderir?",
+ "Elektriğini Güneş ışığından mı sağlar?",
+ "Dünya'nın çevresinde mi dolanır?"],
+ cel=[None,
+ "Uzaydaki üç araç da bilgi gönderir; hepsine \"Evet\" denir ve üçü birden gezici araç kutusunda toplanır.",
+ "Güneş paneli uyduda da uzay teleskobunda da bulunabilir; bu soru gezici aracı ötekilerden ayırmaz.",
+ "Bu soruya haberleşme uydusu \"Evet\" der ve gezici araç kutusuna gider; araçlar yanlış kutulara düşer."],
+ coz="İlk soruda yerdeki teleskop ayrılır; geriye gezici araç, uzay teleskobu ve haberleşme uydusu kalır. Boş kutudaki soruya yalnız gezici aracın \"Evet\", öteki ikisinin \"Hayır\" demesi gerekir. Yüzeyde ilerleme özelliği yalnız gezici araçta vardır. Ardından gelen ışık toplama sorusu uzay teleskobu ile haberleşme uydusunu ayırır.",
+ islev="Öğrenci anahtarın sorularını, ok yanıtlarını ve ulaşılan araçları yalnız görselden alır."))
 
 t(tip="deney yorumlama",kalip="görselli",z="orta",g="P23",
   k="İki büyüteçle teleskop modeli yapan Efe, iç içe geçen karton borular sayesinde modelin boyunu değiştirebiliyor. Her boyda okulun bahçesindeki uzak bir tabelaya bakıp gördüklerini not etti.\n\n**Efe'nin tablosuna göre modelini nasıl yenilemesi en uygundur?**",
@@ -497,62 +562,110 @@ t(tip="deney yorumlama",kalip="görselli",z="orta",g="P23",
        "Büyüteçler olmadan model teleskop olarak çalışmaz; uzak cisim büyütülmez."],
   coz="Tabloda görüntü 20 ve 30 cm'de bulanık, 40 cm'de net, 50 cm'de yeniden bulanıktır. Demek ki netlik belirli bir boyda en iyidir; model bu boya göre ayarlanmalıdır. 'Boru uzadıkça her zaman netleşir' en güçlü çeldiricidir; 20-40 cm arasındaki artışa bakıp 50 cm satırını gözden kaçıran öğrenciyi yakalar.")
 
-t(tip="hata bulma",kalip="görselli",z="orta",g="P24",
-  k="Sınıftaki model yarışmasında üç öğrenci dürbün modeli getirdi.\n\n**Hangi öğrencinin modeli dürbünü doğru temsil etmektedir?**",
-  s=["Lina","Toprak","Aras","Toprak ve Aras"],
-  cel=[None,"Toprak'ın modeli tek borulu ve iki mercekli olduğu için tek gözle bakılan teleskobu temsil eder.",
-       "Aras'ın modelinde iki boru vardır, ancak mercek yoktur; uzaktaki cisimler büyütülmez.",
-       "Her iki modelde de dürbünün temel özelliklerinden biri eksiktir: Toprak'ta ikinci boru, Aras'ta mercekler."],
-  coz="Dürbün iki gözle bakılan, yan yana iki borudan oluşan ve her borusunda büyüten mercekler bulunan bir araçtır. Lina'nın modelinde iki borunun her birinde öndeki büyük ve arkadaki küçük mercek vardır. Aras'ın modeli en güçlü çeldiricidir; dış görünüşü dürbüne benzese de mercek olmadığı için gözlem aracı işlevini temsil etmez.")
+T.append({'tip': 'hata bulma',
+ 'kalip': 'görselli',
+ 'z': 'orta',
+ 'g': 'P24',
+ 'k': 'Sınıftaki model yarışmasına üç öğrenci, karton rulolar ve büyüteçler kullanarak yaptıkları gözlem aracı modellerini getirdi. Yarışmanın konusu, iki gözle bakılıp '
+      'uzaktaki cisimleri yakındaymış gibi gösteren dürbündü.\n'
+      '\n'
+      '**Hangi öğrencinin modeli dürbünü doğru temsil etmektedir?**',
+ 's': ['Lina', 'Toprak', 'Aras', 'Toprak ve Aras'],
+ 'cel': [None,
+         "Toprak'ın modeli tek borulu ve iki mercekli olduğu için tek gözle bakılan teleskobu temsil eder.",
+         "Aras'ın modelinde iki boru vardır, ancak mercek yoktur; uzaktaki cisimler büyütülmez.",
+         "Her iki modelde de dürbünün temel özelliklerinden biri eksiktir: Toprak'ta ikinci boru, Aras'ta mercekler."],
+ 'coz': "Dürbün iki gözle bakılan, yan yana iki borudan oluşan ve her borusunda büyüten mercekler bulunan bir araçtır. Lina'nın modelinde iki borunun her birinde öndeki "
+        "büyük ve arkadaki küçük mercek vardır. Aras'ın modeli en güçlü çeldiricidir; dış görünüşü dürbüne benzese de mercek olmadığı için gözlem aracı işlevini temsil "
+        'etmez.'})
 
-t(tip="model-benzetme",kalip="görselli",z="kolay",g="P25",
-  k="Poyraz'ın Ay gezici aracı modeli kum tepsisi üzerinde sergileniyor. Jüri, modelin parçalarını işaretlerle gösterdi.\n\n**Poyraz'ın modelinde Ay yüzeyinden toprak örneği alma görevini temsil eden parça hangi işaretle gösterilmiştir?**",
-  s=["Daire","Yıldız","Üçgen","Kare"],
-  cel=[None,"Yıldız folyo kaplı Güneş panelini gösterir; bu parça aracın enerji ihtiyacını karşılar.",
-       "Üçgen direğin ucundaki kamerayı gösterir; kamera görüntü alır, örnek toplamaz.",
-       "Kare tekerleği gösterir; tekerlek aracın yüzeyde ilerlemesini sağlar."],
-  coz="Gezici araçlar yüzeyden örnek almak için ucunda kepçe ya da matkap bulunan bir robot kol taşır. Poyraz'ın modelinde telin ucundaki kaşık bu görevi temsil eder ve daireyle gösterilmiştir. Üçgen en güçlü çeldiricidir; kamera da yüzeyi inceler, ancak yalnız görüntü toplar.")
+T.append({'tip': 'neden-sonuç',
+ 'kalip': 'görselli',
+ 'z': 'kolay',
+ 'g': 'P25',
+ 'k': 'Poyraz\'ın Ay gezici aracı modeli kum tepsisi üzerinde sergileniyor. Jüri bir görev öyküsü anlattı: "Gerçek araç bir kayaya kadar ilerledi, kayanın fotoğrafını '
+      'çekti ve pilini doldurdu. Ancak kayanın dibindeki topraktan örnek alamadı."\n'
+      '\n'
+      '**Bu öyküde arızalanan parçayı modelde hangi işaret göstermektedir?**',
+ 's': ['Daire', 'Yıldız', 'Üçgen', 'Kare'],
+ 'cel': [None,
+         'Yıldız Güneş panelini gösterir; öyküde araç pilini doldurabildiğine göre bu parça çalışmaktadır.',
+         'Üçgen direğin ucundaki kamerayı gösterir; öyküde araç kayanın fotoğrafını çekebilmiştir.',
+         'Kare tekerleği gösterir; öyküde araç kayaya kadar ilerleyebilmiştir.'],
+ 'coz': 'Öyküde araç ilerlemiş (tekerlek çalışıyor), fotoğraf çekmiş (kamera çalışıyor) ve pilini doldurmuştur (Güneş paneli çalışıyor). Yapılamayan iş örnek almadır; '
+        'bunu ucunda kepçe bulunan kol yapar. Modelde telin ucundaki kaşık bu kolu temsil eder ve daireyle gösterilmiştir.',
+ 'kurgu': 'KG17',
+ 'islev': 'Öğrenci işaretlerin hangi parçayı gösterdiği bilgisini yalnız görselden alır.'})
 
-t(tip="karşılaştırma",kalip="görselli",z="kolay",g="P26",
-  k="Sena, teleskop modeli ile gözlem uydusu modelinin parçalarını ve özelliklerini Venn şemasında karşılaştırdı.\n\n**Sena'nın şemasına göre iki modelin ortak özelliği hangisidir?**",
-  s=["Gözlem yapmak","Yörüngede dolanmak","Göz merceği taşımak","Güneş paneli taşımak"],
-  cel=[None,"Yörüngede dolanmak şemada yalnız uydu modeli tarafına yazılmıştır.",
-       "Göz merceği yalnız teleskop modeli tarafındadır.",
-       "Güneş paneli yalnız uydu modeli tarafındadır."],
-  coz="Venn şemasında iki dairenin kesişim bölümüne yazılanlar ortak özelliklerdir; Sena kesişime 'Gözlem yapar' ve 'Uzaya bakar' ifadelerini yazmıştır. Yörüngede dolanmak, Güneş paneli ve anten yalnız uydu tarafında; büyüteçler ve boru gövde yalnız teleskop tarafındadır. 'Güneş paneli' çeldiricisi şemanın sağ dairesini kesişimle karıştıran öğrenciyi yakalar.")
+T.append({'tip': 'karşılaştırma',
+ 'kalip': 'görselli',
+ 'z': 'orta',
+ 'g': 'P73',
+ 'kurgu': 'KG12',
+ 'islev': 'Öğrenci bölgelerin hangi teleskoba ait olduğu ve kartlardaki özellikler bilgisini yalnız görselden alır.',
+ 'k': 'Sena, yerdeki aynalı bir teleskop ile uzaydaki bir teleskobun modellerini karşılaştırmak için boş bir Venn şeması hazırladı. Numaralı dört özellik kartını '
+      'şemadaki K, L ve M bölgelerine yerleştirecek.\n'
+      '\n'
+      '**Kartların doğru yerleşimi hangisidir?**',
+ 's': ['K: 3, L: 1, M: 2 ve 4', 'K: 1, L: 3, M: 2 ve 4', 'K: 3, L: 1 ve 4, M: 2', 'K: 1 ve 3, L: 2, M: 4'],
+ 'cel': [None,
+         "1 ile 3'ün yerini değiştirir; ana ayna iki teleskopta da vardır, bulut ise yalnız atmosferin altındaki teleskobu etkiler.",
+         "Verilerin antenle yollanmasını ortak sayar; yerdeki teleskobun verisi Dünya'ya gönderilmez, zaten Dünya'dadır.",
+         'Işık toplamayı yalnız yer teleskobuna verir ve Güneş panelini ortak sayar; uzay teleskobu da ışığı ana aynasıyla toplar.'],
+ 'coz': "İki teleskop da ışığı ana aynasıyla toplar, bu yüzden 1 ortak bölge L'dedir. Bulutlar atmosferin içinde olduğu için yalnız yer teleskobunu etkiler; 3, K'dedir. "
+        "Güneş panelinden enerji almak ve verileri antenle Dünya'ya yollamak uzayda çalışmanın gereğidir; 2 ve 4, M'dedir."})
 
 t(tip="karar",kalip="görselli",z="zor",g="P27",
   k="Bir araştırma ekibi Mars gezici modeli için üç tekerlek tasarımını kum ve keskin taşlarla dolu bir test alanında denedi. Kaynaklar, Mars yüzeyinin gevşek kum ve sivri kayalarla kaplı olduğunu belirtiyor.\n\n**Test görüntülerine göre ekibin modelinde kullanması gereken tasarım ve gerekçesi hangisidir?**",
-  s=["2. tasarım; geniş ve tırtıklı olduğu için kuma az batar ve havası olmadığı için taşlarda patlamaz.",
+  s=["2. tasarım; tırtıkları kuma tutunur, metal olduğu için de taşlarda patlamaz.",
      "3. tasarım; şişirilmiş lastik olduğu için taşlı zeminde en güvenli tekerlektir.",
-     "1. tasarım; ince ve düz olduğu için kumun içinde en kolay ilerleyen tekerlektir.",
+     "1. tasarım; yüzeyi düz olduğu için kumun içinde en kolay ilerleyen tekerlektir.",
      "1. tasarım; kuma gömüldüğü için aracın devrilmesini önler."],
   cel=[None,"3. tasarımda sivri taş lastiğe batmış ve hava kaçmaktadır; şişirilmiş lastik keskin kayalarda patlayabilir.",
-       "1. tasarım kuma derin gömülmüştür; ince tekerlek gevşek kumda saplanır.",
+       "1. tasarım kuma derin gömülmüştür; düz yüzeyli tekerlek gevşek kumda saplanır.",
        "Tekerleğin kuma gömülmesi aracın ilerlemesini engeller; devrilmeyi önlemek için tasarlanmış bir özellik değildir."],
-  coz="Test görüntülerinde ince tekerlek kuma derin gömülmüş, şişirilmiş lastik keskin taşla delinmiş, geniş tırtıklı metal tekerlek ise kumun üstünde kalmıştır. Mars'ın gevşek kum ve sivri kayalı yüzeyi için hem az batan hem delinmeyen 2. tasarım uygundur. 3. tasarım en güçlü çeldiricidir; Dünya'daki araçlarda yaygın olduğu için güvenli sanılır.")
+  coz="Test görüntülerinde düz tekerlek kuma derin gömülmüş, şişirilmiş lastik keskin taşla delinmiş, tırtıklı metal tekerlek ise kumun üstünde kalmıştır. Mars'ın gevşek kum ve sivri kayalı yüzeyi için hem az batan hem delinmeyen 2. tasarım uygundur. 3. tasarım en güçlü çeldiricidir; Dünya'daki araçlarda yaygın olduğu için güvenli sanılır.")
 
-t(tip="neden-sonuç",kalip="grafikli",z="zor",g="P28",
-  k="Ay gezici modeli geliştiren bir ekip, Ay yüzeyinin bir bölgesinde 27 gün boyunca ölçülen sıcaklık değerlerini çizgi grafiğine aktardı. Ekibin ilk modelinde araç yalnız Güneş paneliyle çalışıyor.\n\n**Grafiğe göre ekibin modelini neden yenilemesi gerekir?**",
-  s=["Yaklaşık iki hafta süren gecede panel çalışmaz ve sıcaklık -170 °C'ye iner; araca enerji deposu ve ısıtıcı gerekir.",
-     "Gündüz sıcaklığı 0 °C'nin altına indiği için panellerin buz tutması beklenir.",
-     "Ay'da gece ile gündüz birkaç saat sürdüğü için panelin kısa süre çalışmaması sorun oluşturmaz.",
-     "Sıcaklık gün boyunca hiç değişmediği için yalnız panelin büyütülmesi yeterlidir."],
-  cel=[None,"Grafikte gündüz değerleri 40-120 °C arasındadır; düşük sıcaklıklar gece dönemine aittir.",
-       "Grafikte düşük sıcaklıklar 18. ile 27. gün arasında sürmektedir; gece birkaç saat değil, günlerce sürer.",
-       "Sıcaklık 120 °C ile -175 °C arasında büyük ölçüde değişmiştir."],
-  coz="Grafikte sıcaklık yaklaşık 3. ile 15. gün arasında sıfırın üstünde (gündüz), 18. günden sonra -130 °C ile -175 °C arasındadır (gece). Ay'da gece yaklaşık iki hafta sürer; bu sürede panel elektrik üretmez ve araç donma tehlikesiyle karşılaşır. Bu kanıt, modele pil ve ısıtıcı eklenmesini gerektirir. 'Gece birkaç saat sürer' çeldiricisi, Dünya'daki gün uzunluğunu Ay'a taşıyan öğrenciyi yakalar.")
+T.append({'tip': 'neden-sonuç',
+ 'kalip': 'grafikli',
+ 'z': 'zor',
+ 'g': 'P28',
+ 'k': 'Ay gezici modeli geliştiren bir ekip, Ay yüzeyinin bir bölgesinde 27 gün boyunca ölçülen sıcaklık değerlerini çizgi grafiğine aktardı. Ekibin ilk modelinde araç '
+      'yalnız Güneş paneliyle çalışıyor.\n'
+      '\n'
+      '**Grafiğe göre ekibin modelini neden yenilemesi gerekir?**',
+ 's': ["Yaklaşık iki hafta süren gecede panel çalışmaz ve sıcaklık -170 °C'nin altına iner; araca enerji deposu ve ısıtıcı gerekir.",
+       "Gündüz sıcaklığı 0 °C'nin altına indiği için panellerin buz tutması beklenir.",
+       "Ay'da gece ile gündüz birkaç saat sürdüğü için panelin kısa süre çalışmaması sorun oluşturmaz.",
+       'Sıcaklık gün boyunca hiç değişmediği için yalnız panelin büyütülmesi yeterlidir.'],
+ 'cel': [None,
+         'Grafikte gündüz değerleri 40-120 °C arasındadır; düşük sıcaklıklar gece dönemine aittir.',
+         'Grafikte düşük sıcaklıklar 18. ile 27. gün arasında sürmektedir; gece birkaç saat değil, günlerce sürer.',
+         'Sıcaklık 120 °C ile -175 °C arasında büyük ölçüde değişmiştir.'],
+ 'coz': "Grafikte sıcaklık yaklaşık 3. ile 15. gün arasında sıfırın üstünde (gündüz), 18. günden sonra -130 °C ile -175 °C arasındadır (gece). Ay'da gece yaklaşık iki "
+        "hafta sürer; bu sürede panel elektrik üretmez ve araç donma tehlikesiyle karşılaşır. Bu kanıt, modele pil ve ısıtıcı eklenmesini gerektirir. 'Gece birkaç saat "
+        "sürer' çeldiricisi, Dünya'daki gün uzunluğunu Ay'a taşıyan öğrenciyi yakalar."})
 
-t(tip="neden-sonuç",kalip="görselli",z="orta",g="P29",
-  k="Bir yaz okulunda gözlemevi maketi hazırlayan öğrenciler, gerçek gözlemevlerinin kubbesinde dar ve uzun bir açıklık bulunduğunu ve kubbenin kendi ekseni etrafında dönebildiğini öğrendi.\n\n**Gözlemevi çiziminde görülen kubbenin dönebilmesi gözlem için neden gereklidir?**",
-  s=["Teleskop gökyüzünün farklı yönlerindeki cisimlere çevrildiğinde açıklığın da o yöne getirilebilmesi için",
-     "Kubbe döndükçe teleskobun aynası daha fazla ışık topladığı için",
-     "Dönen kubbe çevredeki şehir ışıklarını tamamen yok ettiği için",
-     "Kubbe dönmezse teleskobun içindeki mercekler kırılacağı için"],
-  cel=[None,"Toplanan ışık miktarı ayna büyüklüğüne bağlıdır; kubbenin dönmesi aynayı büyütmez.",
-       "Işık kirliliği kubbenin dönmesiyle azalmaz; bunun için gözlemevi şehirden uzağa kurulur.",
-       "Kubbenin dönmesi gözlem yönünü ayarlamak içindir; merceklerin korunmasıyla ilgili değildir."],
-  coz="Kubbenin açıklığı dar olduğundan teleskop yalnız açıklığın baktığı yönü görebilir. Teleskop başka bir yıldıza çevrildiğinde kubbe döndürülerek açıklık o yöne getirilir. Çizimdeki ikinci kubbede açıklık görünmemektedir; kubbe döndürülmeden o yön gözlenemez. 'Ayna daha çok ışık toplar' çeldiricisi, ışık toplamanın ayna büyüklüğüne bağlı olduğunu unutan öğrenciyi yakalar.")
+T.append({'tip': 'neden-sonuç',
+ 'kalip': 'görselli',
+ 'z': 'orta',
+ 'g': 'P29',
+ 'k': 'Bir yaz okulunda gözlemevi maketi hazırlayan öğrenciler, gerçek bir gözlemevini gezerken teleskop her çevrildiğinde kubbenin de döndürüldüğünü gördü. Maket için, '
+      'birinin açıklığı, ötekinin kapalı yüzü öne dönük iki kubbe çizdiler.\n'
+      '\n'
+      '**Gözlemevi kubbesi hangi nedenle döndürülmektedir?**',
+ 's': ['Açıklığı teleskobun çevrildiği yöne getirmek için',
+       'Teleskobun aynasının topladığı ışığı artırmak için',
+       'Çevredeki şehir ışıklarının etkisini yok etmek için',
+       'Teleskobun içindeki mercekleri soğutmak için'],
+ 'cel': [None,
+         'Toplanan ışık miktarını kubbenin hareketine bağlar; ışık miktarı ana aynanın ya da merceğin büyüklüğüne bağlıdır.',
+         'Işık kirliliğinin kubbe döndürülerek önlenebileceğini sanır; bunun için gözlemevi yerleşimden uzağa kurulur.',
+         'Kubbenin dönmesini bir vantilatör gibi düşünür; kubbe yavaşça yön değiştirmek için döner, soğutma görevi yoktur.'],
+ 'coz': 'Çizimde kubbenin her yanı kapalıdır, yalnız dar ve uzun bir açıklığı vardır. Teleskop gökyüzünü ancak bu açıklıktan görebilir. Teleskop başka bir gök cismine '
+        'çevrildiğinde kubbe de döndürülerek açıklık o yöne getirilir; kapalı yüz öne geldiğinde gözlem yapılamaz.',
+ 'kurgu': 'KG17',
+ 'islev': 'Öğrenci kubbede tek ve dar bir açıklık bulunduğu bilgisini yalnız görselden alır.'})
 
 t(tip="karşılaştırma",kalip="görselli",z="kolay",g="P30",
   k="Elif, karton teleskop modeliyle aynı gece iki farklı yerden Ay'ın yakınındaki yıldızları gözledi.\n\n**İki gözlem karşılaştırıldığında hangi sonuca ulaşılır?**",
@@ -619,32 +732,62 @@ t(tip="neden-sonuç",kalip="uzun şıklı",z="zor",
        "Bulanıklık tek bir aynanın üretim hatasından doğmuştur; aynalı teleskopların genel bir özelliği değildir."],
   coz="Hubble'ın görüntüleri (kanıt) aynada bir hata olduğunu göstermiş, bu kanıta göre teleskoba düzeltici parça takılarak sistem yenilenmiştir. Bu, bilimsel modellerin ve tasarımların yeni kanıtlara göre yenilenebileceğini gösterir. 'Bulanıklığın nedeni atmosferdir' çeldiricisi, metinde aynanın biçim hatasının açıkça belirtildiğini gözden kaçıran öğrenciyi yakalar.")
 
-t(tip="varsayım",kalip="bağlam",z="kolay",
-  k="Gözlem kulübü, gece yapılacak Satürn gözlemi için okulun çatısını kullanmayı planlıyor. Kulüp başkanı Mira, okulun bahçesine yeni ve çok parlak projektörler takılacağını öğrendi.\n\n**Projektörler takılırsa kulübün gözleminde ne olması beklenir?**",
-  s=["Gökyüzü aydınlanacağı için sönük gök cisimleri daha zor seçilir.",
-     "Projektör ışığı Satürn'ü aydınlatacağı için Satürn daha parlak görünür.",
-     "Projektörler teleskobun ışık toplama yeteneğini artırır.",
-     "Gözlem bundan etkilenmez; çünkü teleskop yalnız gökyüzüne bakar."],
-  cel=[None,"Projektör ışığı Satürn'e ulaşamayacak kadar zayıftır; gezegen, Güneş'ten aldığı ışığı yansıtarak görünür.",
-       "Teleskobun topladığı ışık ayna ya da mercek büyüklüğüne bağlıdır; yapay ışık bunu artırmaz.",
-       "Teleskop gökyüzüne bakar, ancak aydınlanan hava ve gökyüzü arka planı da görüntüye karışır."],
-  coz="Projektörlerin ışığı havadaki toz ve nem parçacıklarından yansıyarak gökyüzünü aydınlatır; buna ışık kirliliği denir. Aydınlık gökyüzünde sönük yıldızlar ve ayrıntılar seçilemez. 'Satürn daha parlak görünür' çeldiricisi, gezegenlerin Güneş'ten gelen ışığı yansıttığını unutan öğrenciyi yakalar.")
+T.append({'tip': 'varsayım',
+ 'kalip': 'bağlam',
+ 'z': 'kolay',
+ 'kurgu': 'KG5',
+ 'k': "Dünya'yı izleyen bir gözlem uydusunun modelini yapan Mira, bir arızayı canlandırmak istiyor. Bu arızada uydunun panelleri ve kamerası çalışmakta, ancak anteni "
+      'yer istasyonuna yönelememektedir.\n'
+      '\n'
+      '**Gerçek bir uyduda bu arıza olursa ne beklenir?**',
+ 's': ["Uydu görüntü almayı sürdürür ama görüntüler Dünya'ya ulaşmaz.",
+       'Uydu elektrik üretemediği için kamerası da kısa sürede durur.',
+       "Uydu yörüngesinde kalamaz ve hemen Dünya'ya düşmeye başlar.",
+       "Uydu görüntüleri Güneş panelleri aracılığıyla Dünya'ya gönderir."],
+ 'cel': [None,
+         'Antenin enerji sağladığını düşünür; elektriği Güneş panelleri üretir ve panellerin çalıştığı belirtilmiştir.',
+         'Uyduyu yörüngede antenin tuttuğunu sanır; antenin durması uydunun hareketini değiştirmez.',
+         'Panellere haberleşme görevi yükler; paneller yalnız ışıktan elektrik üretir, veri göndermez.'],
+ 'coz': 'Uydunun her parçasının ayrı bir görevi vardır: paneller elektrik üretir, kamera görüntü alır, anten veriyi yer istasyonuna iletir. Yalnız anten bozulduğunda '
+        "uydu görüntü almaya devam eder; ancak bu görüntüler Dünya'ya gönderilemez."})
 
-t(tip="görüş değerlendirme",kalip="bağlam",z="zor",
-  k="James Webb Uzay Teleskobu'nun maketini hazırlayan grupta tartışma çıktı:\nZehra: Webb kızılötesi gözlem yaptığı için aynası soğuk kalmalı; bu yüzden maketimize Güneş kalkanı eklemeliyiz.\nOğuz: Kalkan gereksiz; Webb uzayda olduğu için zaten hiç ısınmaz.\nBegüm: Kalkanı eklemeliyiz ama aynanın Güneş'e bakan tarafına değil, arka tarafına koymalıyız.\n\n**Hangi öğrencinin önerisi bilimsel kanıtlarla uyumludur?**",
-  s=["Yalnız Zehra","Yalnız Oğuz","Zehra ve Begüm","Oğuz ve Begüm"],
-  cel=[None,"Uzayda Güneş'e dönük yüzeyler çok ısınır; Webb'in aynasını Güneş'ten korumak gerekir.",
-       "Begüm kalkanın gerekliliğini kabul etse de onu aynanın Güneş'e bakmayan tarafına koymayı önermektedir; bu yerleşim aynayı korumaz.",
-       "Oğuz'un gerekçesi yanlıştır; Begüm'ün önerdiği yerleşim de aynayı korumaz."],
-  coz="Kızılötesi gözlem için ayna çok soğuk tutulmalıdır; bu nedenle Güneş ışığı ile ayna arasına kalkan konmalıdır. Zehra bu kanıta uygun öneri yapmıştır. Begüm kalkanı aynanın arkasına koymak istediği için Güneş ışığı yine aynaya ulaşır. 'Zehra ve Begüm' çeldiricisi, kalkan eklemeyi yeterli sayıp yerini önemsemeyen öğrenciyi yakalar.")
+T.append({'tip': 'görüş değerlendirme',
+ 'kalip': 'bağlam',
+ 'z': 'zor',
+ 'kurgu': 'KG18',
+ 'k': "Ay'ı gözleyen bir grup şu kayıtları tuttu: 10 kat büyüten dürbün elde tutulunca görüntü az, 20 kat büyüten dürbün elde tutulunca çok titredi. İki dürbün de "
+      'duvarın üzerine konunca titreme kalmadı. 20 kat büyütende daha çok ayrıntı görüldü.\n'
+      'Zehra: 20 kat büyüten dürbün için bir üçayak yaparsak ayrıntıyı kaybetmeden titremeyi önleriz.\n'
+      'Oğuz: 10 kat büyüten dürbünü elde kullanırsak titreme azalır ama gördüğümüz ayrıntı da azalır.\n'
+      'Begüm: Titremenin nedeni atmosferdir; dürbünü sabitlemek sonucu değiştirmez.\n'
+      '\n'
+      '**Hangi öğrencilerin sözleri gözlem kayıtlarıyla uyumludur?**',
+ 's': ['Zehra ve Oğuz', 'Yalnız Zehra', 'Yalnız Oğuz', 'Oğuz ve Begüm'],
+ 'cel': [None,
+         "Oğuz'un sözünü bir çözüm olmadığı için eler; oysa kayıtlarda 10 kat büyütende hem titreme hem ayrıntı daha azdır.",
+         "Üçayağın denenmediğini düşünüp Zehra'yı eler; duvara konan dürbün üçayaktaki gibi sabittir ve titreme kalmamıştır.",
+         'Titremeyi atmosfere bağlar; neden atmosfer olsaydı dürbün duvara konunca titreme sürerdi.'],
+ 'coz': 'Dürbün duvara konunca titremenin kalmaması, nedenin elin titremesi olduğunu gösterir; sabitleme işe yarar, Zehra haklı çıkar. 10 kat büyütende titreme ve '
+        "ayrıntı daha azdır; Oğuz'un sözü de kayıtlara uyar. Begüm'ün açıklaması, sabitlenince titremenin bitmesiyle çelişir."})
 
-t(tip="deney tasarımı",kalip="bağlam",z="kolay",
-  k="Furkan, teleskop modelinde öndeki büyütecin çapının görüntünün parlaklığını etkileyip etkilemediğini araştıracak.\n\n**Furkan'ın deneyinde değiştirmesi gereken tek değişken hangisidir?**",
-  s=["Öndeki büyütecin çapı","Bakılan cismin uzaklığı","Göze yakın büyütecin türü","Karton borunun uzunluğu"],
-  cel=[None,"Cismin uzaklığı değiştirilirse parlaklıktaki farkın büyüteçten mi uzaklıktan mı kaynaklandığı anlaşılmaz; sabit tutulmalıdır.",
-       "Göz merceği değiştirilirse büyütme de değişir; sabit tutulmalıdır.",
-       "Boru uzunluğu netliği etkileyebilir; bu deneyde sabit tutulmalıdır."],
-  coz="Araştırma sorusu öndeki büyütecin çapının etkisini sorduğuna göre değiştirilecek (bağımsız) değişken bu çaptır. Görüntünün parlaklığı gözlenecek (bağımlı) değişkendir; cismin uzaklığı, göz merceği ve boru uzunluğu ise sabit tutulmalıdır. 'Boru uzunluğu' çeldiricisi, modelde ayarlanabilen her şeyi değişken sanan öğrenciyi yakalar.")
+T.append({'tip': 'deney tasarımı',
+ 'kalip': 'bağlam',
+ 'z': 'kolay',
+ 'kurgu': 'KG11',
+ 'k': 'Furkan üç özdeş kutudan birini folyoyla, birini siyah kâğıtla, birini beyaz kumaşla kaplayarak uydu gövdesi modelleri yaptı. Kutuları aynı lambanın altına, eşit '
+      'uzaklığa koydu ve on dakika sonra içlerindeki sıcaklığı ölçtü.\n'
+      '\n'
+      "**Furkan'ın deneyi hangi soruyu yanıtlar?**",
+ 's': ['Uydu gövdesinin kaplaması içinin ısınmasını etkiler mi?',
+       'Uydu gövdesinin büyüklüğü içinin ısınmasını etkiler mi?',
+       'Uydunun ışık kaynağına uzaklığı ısınmasını etkiler mi?',
+       'Uydunun ışık altında kaldığı süre ısınmasını etkiler mi?'],
+ 'cel': [None,
+         'Gövde büyüklüğünün değiştirildiğini sanır; üç kutu özdeştir, büyüklükleri aynıdır.',
+         'Uzaklığın değiştirildiğini sanır; kutular lambadan eşit uzaklığa konmuştur.',
+         'Sürenin değiştirildiğini sanır; üç kutu da on dakika bekletilmiştir.'],
+ 'coz': 'Bir deney, yalnız değiştirilen değişkenle ilgili soruyu yanıtlar. Furkan kutuların büyüklüğünü, lambaya uzaklığını ve süreyi aynı tutmuş, yalnız kaplama '
+        'malzemesini değiştirmiştir. Ölçtüğü değer iç sıcaklıktır; öyleyse kaplamanın ısınmaya etkisini araştırmaktadır.'})
 
 t(tip="deney tasarımı",kalip="uzun şıklı",z="zor",
   k="Gözde, uydu modelindeki Güneş panelinin eğim açısının ürettiği elektriği nasıl etkilediğini araştıracak. Elinde bir lamba, bir panel, bir voltmetre ve bir açıölçer var.\n\n**Gözde'nin deneyi için en uygun plan hangisidir?**",
@@ -666,51 +809,79 @@ t(tip="karşılaştırma",kalip="görselli",z="orta",g="P46",
   cel=[None,"Yörüngedeki uydu yüzeye dokunmaz; örnek toplayan, robot kollu gezicidir.",
        "Uydu yüzeye inmez; yalnız gezici araç yüzeyde örnek alabilir.",
        "Gezici araç yörüngede değil yüzeyde dolaşır."],
-  coz="Yörüngedeki uydu yüksekten bakarak geniş bir alanı görüntüleyebilir ama yüzeye dokunamaz. Gezici araç ise yüzeyde dolaşarak dar bir alanı yakından inceler ve robot koluyla örnek alabilir. Görevleri ters veren ikinci seçenek en güçlü çeldiricidir; iki aracın çalıştığı yeri karıştıran öğrenciyi yakalar.")
+  coz="Yörüngedeki uydu yüksekten bakarak geniş bir alanı görüntüleyebilir ama yüzeye dokunamaz. Gezici araç ise yüzeyde dolaşarak dar bir alanı yakından inceler ve robot koluyla örnek alabilir. Görevleri ters veren B seçeneği en güçlü çeldiricidir; iki aracın çalıştığı yeri karıştıran öğrenciyi yakalar.")
 
-t(tip="hipotez sınama",kalip="görselli",z="orta",g="P43",
-  k="Göktuğ, \"Ay gezici modelinin tekerlek sayısı artırılırsa model kumda daha az batar.\" hipotezini sınamak için iki model hazırladı ve kum tepsisine koydu.\n\n**Göktuğ'un bu iki modelle elde edeceği sonuç hipotezi neden güvenilir biçimde sınayamaz?**",
-  s=["Tekerlek sayısı dışında genişlik ve kütle de farklı olduğu için batmadaki farkın nedeni ayırt edilemez.",
-     "Tekerlek sayısı kumda batmayı hiçbir zaman etkilemediği için deneye gerek yoktur.",
-     "İki modelin ikisi de aynı kum tepsisinde denendiği için sonuç güvenilir olmaz.",
-     "Hipotez yalnız gerçek Ay yüzeyinde sınanabileceği için model kullanılamaz."],
-  cel=[None,"Tekerlek sayısının etkisi deneyle sınanmadan bilinemez; deney tam da bunun için yapılır.",
-       "Aynı tepside denemek iyi bir uygulamadır; zemin sabit tutulmuş olur.",
-       "Modeller, gerçek ortama gidilemediğinde koşulları canlandırarak sınama yapmayı sağlar."],
-  coz="Hipotezde yalnız tekerlek sayısının etkisi sorulmaktadır. Göktuğ'un modellerinde sayıyla birlikte tekerlek genişliği ve gövde kütlesi de değiştiği için batma farkı bu üç değişkenden herhangi birinden kaynaklanabilir. 'Aynı tepside denendiği için güvenilir olmaz' çeldiricisi, sabit tutulması gereken bir değişkeni hata sanan öğrenciyi yakalar.")
+T.append({'tip': 'hipotez sınama',
+ 'kalip': 'görselli',
+ 'z': 'orta',
+ 'g': 'P74',
+ 'kurgu': 'KG10',
+ 'islev': 'Öğrenci çap, yük ve iniş süresi bilgisini yalnız görselden alır.',
+ 'k': 'Mars\'a inişi canlandıran Göktuğ, gezici modelini farklı paraşütlerle 3 m yükseklikten bıraktı. Hipotezi şöyleydi: "Çapı büyük olan paraşüt, taşıdığı yük ne '
+      'olursa olsun daha uzun sürede iner."\n'
+      '\n'
+      '**Hangi iki denemenin karşılaştırılması bu hipotezi çürütür?**',
+ 's': ['K ve M', 'K ve L', 'L ve N', 'K ve N'],
+ 'cel': [None,
+         'Yükleri eşit iki denemeyi seçer; burada büyük çaplı L daha uzun sürede indiği için hipotez desteklenir.',
+         "İki büyük paraşütü karşılaştırır; 70 cm'lik N, 50 cm'lik L'den uzun sürede inmiş, yani hipoteze uymuştur.",
+         'Süre farkı en büyük olan çifti çürütücü sanır; büyük çaplı N daha uzun sürede indiği için hipoteze uyar.'],
+ 'coz': "Hipotezi çürütmek için çapı büyük olduğu hâlde daha kısa sürede inen bir paraşüt gerekir. M'nin çapı 50 cm, K'ninki 30 cm'dir; ancak M 1,7 saniyede, K 2,0 "
+        'saniyede inmiştir. Öyleyse yük de iniş süresini etkiler ve "yük ne olursa olsun" ifadesi yanlıştır. Öteki çiftlerde büyük çaplı paraşüt daha yavaş inmiştir.'})
 
-t(tip="neden-sonuç",kalip="bağlam",z="kolay",
-  k="İzmir'de yaşayan Barış, Türkiye'nin en büyük teleskoplarının Erzurum'da yaklaşık 3170 m yükseklikteki bir tepeye kurulduğunu öğrendi.\n\n**Gözlemevlerinin yüksek tepelere kurulmasının nedeni hangisidir?**",
-  s=["Işığın geçtiği atmosfer katmanı incelir, ayrıca şehir ışıklarından ve bulutlardan uzaklaşılır.",
-     "Tepeye çıkınca yıldızlara olan uzaklık belirgin biçimde azalır.",
-     "Yüksek yerlerde hava daha sıcak olduğu için teleskoplar daha iyi çalışır.",
-     "Teleskopların büyüklüğü yalnız yüksek yerlerde artırılabilir."],
-  cel=[None,"Birkaç kilometrelik yükselme, yıldızlara olan çok büyük uzaklık yanında önemsizdir.",
-       "Yükseldikçe hava genellikle soğur; sıcaklık artışı gözlemevi seçiminin nedeni değildir.",
-       "Teleskobun büyüklüğü kurulduğu yerin yüksekliğine bağlı değildir."],
-  coz="Yükseğe çıkıldıkça ışığın geçmesi gereken hava katmanı incelir; atmosferin bozucu etkisi azalır. Ayrıca yüksek ve ıssız tepeler şehir ışıklarından ve çoğu zaman bulut katmanından uzaktır. 'Yıldızlara uzaklık azalır' çeldiricisi, yükseklik ile yıldız uzaklığını aynı ölçekte düşünen öğrenciyi yakalar.")
+T.append({'tip': 'neden-sonuç',
+ 'kalip': 'bağlam',
+ 'z': 'kolay',
+ 'k': "İzmir'de yaşayan Barış, Türkiye'nin en büyük teleskobunun Erzurum'da yaklaşık 3170 m yükseklikteki bir tepeye kurulduğunu öğrendi.\n"
+      '\n'
+      '**Gözlemevlerinin yüksek tepelere kurulmasının nedeni hangisidir?**',
+ 's': ['Işığın geçtiği atmosfer katmanı incelir, ayrıca şehir ışıklarından ve bulutlardan uzaklaşılır.',
+       'Tepeye çıkınca yıldızlara olan uzaklık belirgin biçimde azalır.',
+       'Yüksek yerlerde hava daha sıcak olduğu için teleskoplar daha iyi çalışır.',
+       'Teleskopların büyüklüğü yalnız yüksek yerlerde artırılabilir.'],
+ 'cel': [None,
+         'Birkaç kilometrelik yükselme, yıldızlara olan çok büyük uzaklık yanında önemsizdir.',
+         'Yükseldikçe hava genellikle soğur; sıcaklık artışı gözlemevi seçiminin nedeni değildir.',
+         'Teleskobun büyüklüğü kurulduğu yerin yüksekliğine bağlı değildir.'],
+ 'coz': 'Yükseğe çıkıldıkça ışığın geçmesi gereken hava katmanı incelir; atmosferin bozucu etkisi azalır. Ayrıca yüksek ve ıssız tepeler şehir ışıklarından ve çoğu '
+        "zaman bulut katmanından uzaktır. 'Yıldızlara uzaklık azalır' çeldiricisi, yükseklik ile yıldız uzaklığını aynı ölçekte düşünen öğrenciyi yakalar."})
 
-t(tip="hata bulma",kalip="bağlam",z="zor",
-  k="Lina'nın grubu uydu modelini yenilemek için bir plan yazdı: \"Kanıt: Uydu Dünya'nın gölgesine girdiğinde panelleri ışık almaz. Bu yüzden modelimizden Güneş panellerini çıkaracak, uyduyu yalnız pille çalıştıracağız.\"\n\n**Grubun planındaki akıl yürütme hatası hangisidir?**",
-  s=["Panel yalnız gölgede çalışmadığı hâlde tamamen kaldırılmıştır; gölgede pil kullanılıp aydınlıkta panelle pil doldurulmalıdır.",
-     "Uyduların Dünya'nın gölgesine hiç girmediği gözden kaçırılmıştır.",
-     "Kanıt yanlıştır; Güneş panelleri gölgede de ışık alarak çalışır.",
-     "Uydu modellerinde enerji kaynağına hiç gerek yoktur."],
-  cel=[None,"Pek çok uydu yörüngesinin bir bölümünde Dünya'nın gölgesine girer; kanıt doğrudur.",
-       "Panel elektriği ışıktan üretir; tam gölgede elektrik üretmez.",
-       "Uydunun aletleri ve anteni elektrik enerjisiyle çalışır; enerji kaynağı gereklidir."],
-  coz="Kanıt doğrudur, ancak yalnız gölgede geçen süre için bir sorun olduğunu gösterir. Panellerin kaldırılması, aydınlıkta enerji üretme olanağını da ortadan kaldırır ve pil kısa sürede biter. Doğru yenileme, panel ile pili birlikte kullanmaktır. 'Kanıt yanlıştır' çeldiricisi, panellerin her koşulda çalıştığını sanan öğrenciyi yakalar.")
+T.append({'tip': 'hata bulma',
+ 'kalip': 'bağlam',
+ 'z': 'zor',
+ 'k': 'Lina\'nın grubu uydu modelini yenilemek için bir plan yazdı: "Kanıt: Uydu Dünya\'nın gölgesine girdiğinde panelleri ışık almaz. Bu yüzden modelimizden Güneş '
+      'panellerini çıkaracak, uyduyu yalnız pille çalıştıracağız."\n'
+      '\n'
+      '**Grubun planındaki akıl yürütme hatası hangisidir?**',
+ 's': ['Panel aydınlıkta işe yaradığı hâlde tümüyle kaldırılmıştır.',
+       'Uydunun gölgeye hiç girmediği gözden kaçırılmıştır.',
+       'Panelin gölgede de elektrik ürettiği unutulmuştur.',
+       'Uydunun enerji kaynağına gerek duymadığı bilinmemektedir.'],
+ 'cel': [None,
+         "Pek çok uydu yörüngesinin bir bölümünde Dünya'nın gölgesine girer; kanıt doğrudur.",
+         'Panel elektriği ışıktan üretir; tam gölgede elektrik üretmez.',
+         'Uydunun aletleri ve anteni elektrik enerjisiyle çalışır; enerji kaynağı gereklidir.'],
+ 'coz': 'Kanıt doğrudur, ancak yalnız gölgede geçen süre için bir sorun olduğunu gösterir. Paneller kaldırılırsa aydınlıkta enerji üretilemez ve pil bir daha dolmaz. '
+        'Doğru yenileme, panelleri tutup gölgede kullanılmak üzere panellerle doldurulan bir pil eklemektir.',
+ 'kurgu': 'KG4'})
 
-t(tip="veri yorumlama",kalip="görselli",z="kolay",g="P45",
-  k="Bir gözlem şenliğinde ziyaretçiler aynı Ay kraterini üç farklı yolla izledi ve gördüklerini bir tabloya not etti.\n\n**Ziyaretçilerin tablosundan hangi sonuca ulaşılır?**",
-  s=["Teleskop, bu gözlemde dürbün ve çıplak göze göre daha fazla ayrıntı göstermiştir.",
-     "Dürbün, bu gözlemde teleskoptan daha fazla ayrıntı göstermiştir.",
-     "Üç gözlem yolu da aynı ayrıntıyı göstermiştir.",
-     "Çıplak göz, krateri en ayrıntılı gösteren yoldur."],
-  cel=[None,"Dürbünle krater yalnız bir leke gibi görülmüş, teleskopla ise kenarları ve gölgeleri seçilmiştir.",
-       "Notlarda üç gözlemin sonucu birbirinden farklıdır.",
-       "Çıplak gözle krater hiç seçilememiştir."],
-  coz="Notlara göre çıplak gözle krater seçilemezken dürbünle bir leke biçiminde, teleskopla kenarları ve gölgeleriyle görülmüştür. Ayrıntı düzeyi çıplak göz < dürbün < teleskop biçiminde artmıştır. 'Dürbün daha ayrıntılı gösterir' çeldiricisi, iki gözle bakmanın daha iyi görüntü verdiğini sanan öğrenciyi yakalar.")
+T.append({'tip': 'veri yorumlama',
+ 'kalip': 'görselli',
+ 'z': 'kolay',
+ 'g': 'P77',
+ 'kurgu': 'KG7',
+ 'islev': "Öğrenci her gözlemde Ay'ın ne kadar büyük ve ayrıntılı göründüğü bilgisini yalnız görselden alır.",
+ 'k': "Bir gözlem şenliğinde aynı gece Ay'a önce çıplak gözle, sonra dürbünle, en son teleskopla bakan ziyaretçiler gördüklerini çizdi. Çizimler panoya karışık sırayla "
+      'asıldı.\n'
+      '\n'
+      '**Çizimler "çıplak göz - dürbün - teleskop" sırasına konursa hangi dizilim elde edilir?**',
+ 's': ['2 - 3 - 1', '1 - 3 - 2', '3 - 2 - 1', '2 - 1 - 3'],
+ 'cel': [None,
+         'Ayrıntının çıplak gözde en çok olduğunu sanıp sıralamayı tersinden kurar.',
+         "Ay'ın küçük göründüğü çizimi dürbüne verir; dürbün Ay'ı çıplak göze göre daha büyük gösterir.",
+         'Dürbün ile teleskobu karıştırır; krater kenarlarını ve gölgeleri en ayrıntılı gösteren araç teleskoptur.'],
+ 'coz': 'Büyütme arttıkça Ay daha büyük ve ayrıntılı görünür. 2. çizimde Ay küçüktür, kraterler seçilmez: çıplak göz. 3. çizimde Ay büyümüş, büyük kraterler nokta gibi '
+        'belirmiştir: dürbün. 1. çizimde kraterlerin kenarları ve gölgeleri görülür: teleskop.'})
 
 t(tip="olumsuz kök",kalip="uzun şıklı",z="zor",
   k="Bir öğretmen, öğrencilerin hazırladığı gözlem aracı modellerini değerlendirirken \"yeni kanıta göre yenileme\" ölçütünü kullanıyor.\n\n**Aşağıdaki çalışmalardan hangisi bu ölçüte örnek <u>değildir</u>?**",
@@ -723,13 +894,21 @@ t(tip="olumsuz kök",kalip="uzun şıklı",z="zor",
        "Görüntünün bozulması bir gözlem sonucudur; iç yüzeyin siyaha boyanması bu kanıta dayalı bir değişikliktir."],
   coz="Kanıta göre yenilemede model, bir deneme, gözlem ya da kaynaktan elde edilen bilgiye dayanarak değiştirilir. Tekerlek genişletme, pil ekleme ve iç yüzeyi siyaha boyama birer kanıta dayanır. Modeli dikkat çeksin diye boyamak ise görünüşle ilgili bir değişikliktir; hiçbir bilimsel kanıta dayanmaz. Boruyu siyaha boyama seçeneği en güçlü çeldiricidir, çünkü iki seçenekte de boyama vardır; fark, birinin kanıta dayanmasıdır.")
 
-t(tip="D-Y değerlendirme",kalip="görselli",z="orta",g="P44",
-  k="Defne, uzay gözlem araçlarıyla ilgili beş ifadeyi doğru (D) ya da yanlış (Y) olarak işaretleyip bir çalışma kâğıdına yazdı.\n\n**Defne'nin çalışma kâğıdında yanlış işaretlediği ifadeler hangileridir?**",
-  s=["2 ve 4","1 ve 2","3 ve 4","4 ve 5"],
-  cel=[None,"1. ifade doğrudur; bulutlar yer teleskoplarının görüşünü engeller ve Defne bunu doğru işaretlemiştir.",
-       "3. ifade doğrudur; gezici araçların robot kolları örnek toplar.",
-       "5. ifade doğrudur; yapay uydular enerjiyi Güneş panellerinden sağlar."],
-  coz="Dürbün iki borulu ve iki gözle bakılan bir araçtır; 2. ifade yanlış olduğu hâlde D işaretlenmiştir. Uzay teleskopları atmosferin dışında olduğu için şehir ışıklarının oluşturduğu ışık kirliliğinden etkilenmez; 4. ifade doğru olduğu hâlde Y işaretlenmiştir. Diğer ifadeler doğru işaretlenmiştir. '1 ve 2' çeldiricisi, bulutların yer teleskoplarını etkilemediğini sanan öğrenciyi yakalar.")
+T.append({'tip': 'D-Y değerlendirme',
+ 'kalip': 'görselli',
+ 'z': 'orta',
+ 'g': 'P44',
+ 'k': 'Defne, uzay gözlem araçlarıyla ilgili beş ifadeyi doğru (D) ya da yanlış (Y) olarak işaretleyip bir çalışma kâğıdına yazdı.\n'
+      '\n'
+      "**Defne'nin çalışma kâğıdında yanlış işaretlediği ifadeler hangileridir?**",
+ 's': ['2 ve 4', '1 ve 2', '3 ve 4', '4 ve 5'],
+ 'cel': [None,
+         '1. ifade doğrudur; bulutlar yer teleskoplarının görüşünü engeller ve Defne bunu doğru işaretlemiştir.',
+         '3. ifade doğrudur; gezici araçların robot kolları örnek toplar.',
+         '5. ifade doğrudur; yapay uydular enerjiyi Güneş panellerinden sağlar.'],
+ 'coz': 'Dürbün iki borulu ve iki gözle bakılan bir araçtır; 2. ifade yanlış olduğu hâlde D işaretlenmiştir. Uzay teleskopları atmosferin dışında olduğu için şehir '
+        "ışıklarının oluşturduğu ışık kirliliğinden etkilenmez; 4. ifade doğru olduğu hâlde Y işaretlenmiştir. Diğer ifadeler doğru işaretlenmiştir. '1 ve 2' "
+        'çeldiricisi, bulutların yer teleskoplarını etkilemediğini sanan öğrenciyi yakalar.'})
 
 t(tip="görüş değerlendirme",kalip="uzun şıklı",z="kolay",
   k="Mete ile Nehir, okul bahçesinden gökyüzü gözlemi için dürbün mü teleskop mu kullanacaklarını tartışıyor. Amaçları Jüpiter'in uydularını ayırt etmek.\n\n**Hangi görüş bu amaca en uygundur?**",
@@ -742,113 +921,183 @@ t(tip="görüş değerlendirme",kalip="uzun şıklı",z="kolay",
        "Jüpiter'in büyük uyduları küçük yer teleskoplarıyla bile görülebilir."],
   coz="Jüpiter'in uyduları gezegene çok yakın ve sönük göründüğü için ayırt edilebilmeleri için daha çok büyütme ve ışık toplama gerekir; teleskop bu iki yönden dürbünden üstündür. 'Dürbün her zaman daha ayrıntılı gösterir' çeldiricisi, iki gözle bakmanın sağladığı rahatlığı ayrıntıyla karıştıran öğrenciyi yakalar.")
 
-t(tip="karşılaştırma",kalip="bağlam",z="zor",
-  k="Ömer, aynalı teleskop modeliyle mercekli teleskop modelini karşılaştırırken her iki modelde de bulunan, ancak farklı malzemeyle temsil edilen parçayı belirlemeye çalışıyor.\n\n**Ömer'in arayacağı parça hangisidir?**",
-  s=["Işığı toplayan ana parça","Işığı yana yönlendiren düz ayna","Çukur ana ayna","Uyduya enerji veren panel"],
-  cel=[None,"Düz ayna yalnız aynalı teleskopta bulunur; mercekli teleskopta ışık doğrudan göz merceğine ulaşır.",
-       "Çukur ayna yalnız aynalı teleskopta vardır; mercekli teleskopta ışığı büyük mercek toplar.",
-       "Panel teleskop modellerinin parçası değildir; uydu modeline aittir."],
-  coz="İki teleskopta da gök cisminden gelen ışığı toplayan bir ana parça bulunur: mercekli teleskopta büyük mercek, aynalı teleskopta çukur ayna. Görev aynıdır, malzeme farklıdır. 'Çukur ana ayna' çeldiricisi, aynalı teleskobun parçasını iki modelde ortak sanan öğrenciyi yakalar.")
+T.append({'tip': 'karşılaştırma',
+ 'kalip': 'bağlam',
+ 'z': 'orta',
+ 'k': 'Ömer iki teleskop modeli yaptı. Mercekli modelde karton boru, büyük büyüteç ve küçük büyüteç; aynalı modelde karton kutu, çukur makyaj aynası, küçük düz ayna ve '
+      'yine küçük büyüteç kullandı. Şimdi iki modelde aynı optik görevi yapan, ancak farklı malzemeyle temsil edilen parçaları arıyor.\n'
+      '\n'
+      "**Ömer'in aradığı ortak görev hangisidir?**",
+ 's': ['Gök cisminden gelen ışığı toplamak', 'Oluşan görüntüyü göze büyüterek iletmek', 'Toplanan ışığın yönünü yana çevirmek', 'Boruya yandan sızan ışığı engellemek'],
+ 'cel': [None,
+         'Görev iki modelde de vardır; ancak ikisinde de aynı malzeme, küçük büyüteç kullanılmıştır.',
+         'Bu görevi yalnız aynalı modeldeki küçük düz ayna yapar; mercekli modelde karşılığı yoktur.',
+         'Bu işi gövde (boru ya da kutu) yapar; gövde ışığın toplanmasında ya da görüntünün oluşmasında görev alan optik bir parça değildir.'],
+ 'coz': 'Işığı mercekli modelde büyük büyüteç, aynalı modelde çukur makyaj aynası toplar: görev aynı, malzeme farklıdır. Görüntüyü büyütme görevini iki modelde de küçük '
+        'büyüteç yaptığı için malzeme aynıdır. Işığın yönünü çevirme yalnız aynalı modelde vardır.',
+ 'kurgu': 'KG1'})
 
 # ---------------------------------------------------------------- OYSS
 O=[]
 def o(**k): O.append(k)
 
-o(tip="model değerlendirme",z="orta",g="P31",
-  k="Tuna'nın masasındaki teleskop modelinde parçalar işaretlerle gösterilmiştir. Tuna, modelle uzaktaki bir saat kulesine baktığında görüntünün bulanık olduğunu ve boruya yandan ışık sızdığını fark etti.",
-  p=[("Yıldız ve üçgenle gösterilen parçaların gerçek teleskopta neyi temsil ettiğini ve görevlerini yazınız.",
-      "Yıldız: objektif mercek; gök cisminden gelen ışığı toplar. Üçgen: göz merceği; oluşan görüntüyü büyüterek göze iletir.",4,
-      "İki parçayı adlandırıp görevlerden yalnız birini doğru yazan öğrenciye 3 puan; yalnız adları doğru yazana 2 puan; görevleri ters eşleştirene 1 puan verilir."),
-     ("Görüntünün bulanıklığını gidermek için daire ile gösterilen parçayı nasıl kullanmalıdır?",
-      "İç boruyu ileri geri kaydırarak iki mercek arasındaki uzaklığı değiştirmeli ve görüntünün net olduğu konumu bulmalıdır.",3,
-      "Kaydırma yapılacağını yazıp amacın mercekler arası uzaklığı ayarlamak olduğunu belirtmeyen öğrenciye 2 puan; yalnız 'boruyu ayarlar' yazana 1 puan verilir."),
-     ("Kare ile gösterilen malzemeyi kullanarak modeli nasıl yenileyebilir? Bu değişikliğin hangi kanıta dayandığını yazınız.",
-      "Siyah kâğıdı borunun içine ve ek yerlerine kaplayarak yandan sızan ışığı ve iç yansımaları önler; kanıt, boruya yandan ışık sızdığının gözlenmesidir.",3,
-      "Siyah kâğıdın boruya kaplanacağını yazıp dayandığı kanıtı belirtmeyen öğrenciye 2 puan; yalnız 'boyanır' yazana 1 puan verilir.")])
+O.append({'tip': 'model değerlendirme',
+ 'z': 'orta',
+ 'g': 'P31',
+ 'k': "Tuna'nın masasındaki teleskop modelinde parçalar işaretlerle gösterilmiştir. Tuna, modelle uzaktaki bir saat kulesine baktığında görüntünün bulanık olduğunu ve "
+      'boruya yandan ışık sızdığını fark etti.',
+ 'p': [('Yıldız ve üçgenle gösterilen parçaların gerçek teleskopta neyi temsil ettiğini ve görevlerini yazınız.',
+        'Yıldız: objektif mercek; gök cisminden gelen ışığı toplar. Üçgen: göz merceği; oluşan görüntüyü büyüterek göze iletir.',
+        4,
+        'İki parçayı adlandırıp görevlerden yalnız birini doğru yazan öğrenciye 3 puan; yalnız adları doğru yazana 2 puan; görevleri ters eşleştirene 1 puan verilir.'),
+       ('Görüntünün bulanıklığını gidermek için daire ile gösterilen parçanın nasıl kullanılması gerektiğini nedeniyle açıklayınız.',
+        'İç boruyu ileri geri kaydırarak iki mercek arasındaki uzaklığı değiştirmeli ve görüntünün net olduğu konumu bulmalıdır.',
+        3,
+        "Kaydırma yapılacağını yazıp amacın mercekler arası uzaklığı ayarlamak olduğunu belirtmeyen öğrenciye 2 puan; yalnız 'boruyu ayarlar' yazana 1 puan verilir."),
+       ('Kare ile gösterilen malzemeyle modelde yapılabilecek bir yenilemeyi, dayandığı kanıtı belirterek açıklayınız.',
+        'Siyah kâğıdı borunun içine ve ek yerlerine kaplayarak yandan sızan ışığı ve iç yansımaları önler; kanıt, boruya yandan ışık sızdığının gözlenmesidir.',
+        3,
+        "Siyah kâğıdın boruya kaplanacağını yazıp dayandığı kanıtı belirtmeyen öğrenciye 2 puan; yalnız 'boyanır' yazana 1 puan verilir.")]})
 
-o(tip="deney yorumlama",z="orta",g="P32",
-  k="Bir ekip, Ay gezici modeli için üç tekerlek türünü düz, kumlu ve taşlı zeminlerde denedi. Her denemede model aynı pil ve aynı sürede çalıştırıldı, gidilen yol ölçüldü.",
-  p=[("Tablodaki verilere göre düz zeminde ve kumlu zeminde en uzun yolu giden tekerlekler hangileridir?",
-      "Düz zeminde ince, düz plastik tekerlek (120 cm); kumlu zeminde geniş, tırtıklı lastik tekerlek (95 cm).",2,
-      "İki zeminden yalnız biri için doğru tekerleği yazan öğrenciye 1 puan verilir."),
-     ("Ay yüzeyi gevşek toz ve taşlarla kaplıdır. Ekip hangi tekerleği seçmelidir? Tablodaki iki veriyle gerekçelendiriniz.",
-      "Geniş, tırtıklı lastik tekerlek seçilmelidir; kumlu zeminde 95 cm ve taşlı zeminde 90 cm ile en uzun yolu bu tekerlek gitmiştir.",4,
-      "Doğru tekerleği seçip yalnız bir zeminin verisini gerekçe gösteren öğrenciye 3 puan; doğru tekerleği gerekçesiz seçene 1 puan verilir. Düz zemin verisine dayanarak ince tekerleği seçen öğrenciye puan verilmez."),
-     ("Bu deneyde sabit tutulan iki değişkeni yazınız ve neden sabit tutulduklarını açıklayınız.",
-      "Pil (enerji kaynağı) ve çalışma süresi sabit tutulmuştur; böylece gidilen yoldaki farkın yalnız tekerlek türünden ve zeminden kaynaklandığı söylenebilir.",4,
-      "İki değişkeni doğru yazıp nedenini açıklamayan öğrenciye 2 puan; bir değişkeni gerekçesiyle yazana 2 puan; yalnız bir değişkeni yazana 1 puan verilir.")])
+O.append({'tip': 'deney yorumlama',
+ 'z': 'orta',
+ 'g': 'P32',
+ 'k': 'Bir ekip, Ay gezici modeli için üç tekerlek türünü düz, kumlu ve taşlı zeminlerde denedi. Her denemede model aynı pil ve aynı sürede çalıştırıldı, gidilen yol '
+      'ölçüldü.',
+ 'p': [('Tablodaki verilere göre düz zeminde ve kumlu zeminde en uzun yolu giden tekerlekleri belirleyiniz.',
+        'Düz zeminde ince, düz plastik tekerlek (120 cm); kumlu zeminde geniş, tırtıklı lastik tekerlek (95 cm).',
+        2,
+        'İki zeminden yalnız biri için doğru tekerleği yazan öğrenciye 1 puan verilir.'),
+       ('Ay yüzeyi gevşek toz ve taşlarla kaplıdır. Ekibin seçmesi gereken tekerleği tablodaki iki veriyle gerekçelendirerek belirleyiniz.',
+        'Geniş, tırtıklı lastik tekerlek seçilmelidir; kumlu zeminde 95 cm ve taşlı zeminde 90 cm ile en uzun yolu bu tekerlek gitmiştir.',
+        4,
+        'Doğru tekerleği seçip yalnız bir zeminin verisini gerekçe gösteren öğrenciye 3 puan; doğru tekerleği gerekçesiz seçene 1 puan verilir. Düz zemin verisine '
+        'dayanarak ince tekerleği seçen öğrenciye puan verilmez.'),
+       ('Bu deneyde sabit tutulan iki değişkeni yazınız ve neden sabit tutulduklarını açıklayınız.',
+        'Pil (enerji kaynağı) ve çalışma süresi sabit tutulmuştur; böylece gidilen yoldaki farkın yalnız tekerlek türünden ve zeminden kaynaklandığı söylenebilir.',
+        4,
+        'İki değişkeni doğru yazıp nedenini açıklamayan öğrenciye 2 puan; bir değişkeni gerekçesiyle yazana 2 puan; yalnız bir değişkeni yazana 1 puan verilir.')]})
 
-o(tip="deney tasarlama",z="zor",
-  k="Sarp, ışık kirliliğinin gökyüzü gözlemine etkisini sınıfta gösterebilecek bir model deney tasarlamak istiyor. Elinde siyah karton, fosforlu yıldız çıkartmaları, parlaklığı ayarlanabilen bir masa lambası ve karanlık bir oda var.",
-  p=[("Sarp'ın deneyindeki bağımsız ve bağımlı değişkenleri yazınız.",
-      "Bağımsız değişken: lambanın parlaklığı (yapay ışık miktarı). Bağımlı değişken: kartonda görülebilen fosforlu yıldız sayısı.",3,
-      "Değişkenlerden yalnız birini doğru yazan öğrenciye 1 puan; değişkenleri doğru belirtip bağımsız-bağımlı adlandırmasını ters yapana 2 puan verilir."),
-     ("Deneyin adımlarını sırasıyla yazınız.",
-      "Yıldızlar siyah kartona yapıştırılır ve kart karanlık odada belirli bir uzaklığa konur. Lamba kapalıyken görülen yıldızlar sayılır. Lambanın parlaklığı kademe kademe artırılır; her kademede aynı yerden bakılarak görülen yıldızlar sayılıp kaydedilir.",4,
-      "Parlaklığı değiştirip sayım yapmayı içeren ama bakış yerinin ya da uzaklığın sabit tutulduğunu belirtmeyen plana 3 puan; yalnız 'lambayı açıp kapatır, yıldızları sayar' yazan öğrenciye 2 puan verilir."),
-     ("Modeldeki lamba ve fosforlu yıldızlar gerçekte neyi temsil eder? Deneyden gözlemevi yeri seçimi için nasıl bir sonuç çıkarılabilir?",
-      "Lamba şehirlerdeki yapay aydınlatmayı, fosforlu yıldızlar gökyüzündeki sönük yıldızları temsil eder. Yapay ışık arttıkça görülen yıldız azalacağı için gözlemevleri ışık kirliliği az olan, yerleşimden uzak yerlere kurulmalıdır.",3,
-      "Temsilleri doğru yazıp gözlemevi sonucunu yazmayan öğrenciye 2 puan; yalnız gözlemevi sonucunu yazana 1 puan verilir.")])
+O.append({'tip': 'deney tasarlama',
+ 'z': 'zor',
+ 'k': "Ay'a inecek bir aracın modelini yapan Sarp, iniş sırasında içteki hassas aletleri en iyi koruyacak dış kaplamayı bulmak istiyor. Elinde birbirine eş çiğ "
+      'yumurtalar, eş büyüklükte kutular, pamuk, balonlu naylon, köpük ve metre var. Kutunun içine konan yumurtayı kaplama malzemesiyle saracaktır.',
+ 'p': [("Sarp'ın deneyindeki bağımsız değişkeni, bağımlı değişkeni ve sabit tutulması gereken bir değişkeni yazınız.",
+        'Bağımsız değişken: yumurtayı saran kaplama malzemesinin türü. Bağımlı değişken: yumurtanın çatlayıp çatlamaması ya da çatlamadan bırakılabildiği en büyük '
+        'yükseklik. Sabit tutulan: bırakma yüksekliği, kutunun büyüklüğü, kaplamanın kalınlığı ya da zemin.',
+        3,
+        'Her doğru değişken 1 puandır. Kaplama türünü bağımlı, yumurtanın durumunu bağımsız değişken diye yazan ve bir sabit değişken veren cevap 2 puan alır.'),
+       ('Kaplamaları karşılaştıracak deneyin adımlarını sırasıyla yazınız.',
+        'Her yumurta aynı kalınlıkta farklı bir malzemeyle sarılıp eş kutulara konur. Kutular aynı yükseklikten aynı zemine bırakılır. Yumurtalar incelenir; sağlam '
+        'kalanlar için yükseklik eşit aralıklarla artırılır. Her yükseklikte sonuç tabloya yazılır ve deneme tekrarlanır.',
+        4,
+        'Eş yumurta ve aynı yükseklikle karşılaştırma yapan ancak kayıt ya da tekrar belirtmeyen plan 3 puan; kaplamaları farklı yüksekliklerden bırakan plan 1 puan; '
+        'yalnız "yumurtayı atar, bakar" yazan cevap 1 puan alır.'),
+       ('Bu modelde yumurtanın ve kaplamanın gerçek iniş aracında neyi temsil ettiğini açıklayınız.',
+        'Yumurta, aracın içindeki kırılabilecek hassas aletleri (kamera, bilgisayar gibi) temsil eder. Kaplama, çarpmanın etkisini azaltan iniş koruma sistemini (iniş '
+        'takımı, hava yastığı gibi) temsil eder.',
+        3,
+        'Yumurta için doğru karşılık 1 puan, kaplama için doğru karşılık 1 puan, kaplamanın çarpma etkisini azalttığını belirtmek 1 puandır.')]})
 
-o(tip="veri yorumlama",z="orta",g="P34",
-  k="Asya, uydu modelinin Güneş panelini sabit bir lambanın karşısında farklı açılara getirerek paneldeki gerilimi ölçtü. Grafikte 0°, lamba ışığının panel yüzeyini yalayıp geçtiği (panelin ışığa yan döndüğü) durumu; 90° ise ışığın panel yüzeyine dik geldiği durumu gösterir.",
-  p=[("Grafiğe göre en yüksek gerilim hangi açıda elde edilmiştir? Bu değer kaç volttur?",
-      "90°'de; yaklaşık 2,1 V.",2,
-      "Açıyı doğru okuyup gerilimi yanlış okuyan ya da gerilimi doğru okuyup açıyı yazmayan öğrenciye 1 puan verilir."),
-     ("Açı 0°'den 45°'ye çıkarken gerilimde nasıl bir değişim olmuştur? Bu değişimi grafikteki değerlerle açıklayınız.",
-      "Gerilim artmıştır: 0°'de 0,2 V, 15°'de 0,6 V, 30°'de 1,1 V, 45°'de 1,5 V ölçülmüştür. Işık panele dike yaklaştıkça panel daha çok ışık alır.",3,
-      "'Artar' deyip grafikten değer vermeyen öğrenciye 1 puan; yalnız iki değer vererek artışı gösteren öğrenciye 2 puan verilir."),
-     ("Asya, gerçek uydularda panellerin motorlarla Güneş'e doğru döndürüldüğünü öğrendi. Bu kanıta göre modelini nasıl yenilemelidir? Gerekçesiyle yazınız.",
-      "Paneli döndürülebilir bir eksene (ör. çubuk ve dönen kapak) bağlamalı, böylece panel ışığı her zaman dik alacak konuma getirilebilir; grafik, açının gerilimi 0,2 V ile 2,1 V arasında değiştirdiğini göstermektedir.",4,
-      "Döndürülebilir bağlantı önerip gerekçe yazmayan öğrenciye 2 puan; gerekçeyi yazıp yenilemeyi belirsiz bırakan ('paneli düzeltir' gibi) öğrenciye 1 puan verilir.")])
+O.append({'tip': 'veri yorumlama',
+ 'z': 'orta',
+ 'g': 'P34',
+ 'k': 'Asya, uydu modelinin Güneş panelini sabit bir lambanın karşısında farklı açılara getirerek paneldeki gerilimi ölçtü. Grafikte 0°, lamba ışığının panel yüzeyini '
+      'yalayıp geçtiği (panelin ışığa yan döndüğü) durumu; 90° ise ışığın panel yüzeyine dik geldiği durumu gösterir.',
+ 'p': [('Grafiğe göre en yüksek gerilimin elde edildiği açıyı ve bu gerilimin değerini belirleyiniz.',
+        "90°'de; yaklaşık 2,1 V.",
+        2,
+        'Açıyı doğru okuyup gerilimi yanlış okuyan ya da gerilimi doğru okuyup açıyı yazmayan öğrenciye 1 puan verilir.'),
+       ("Açı 0°'den 45°'ye çıkarken gerilimin nasıl değiştiğini grafikteki değerleri kullanarak açıklayınız.",
+        "Gerilim artmıştır: 0°'de 0,2 V, 15°'de 0,6 V, 30°'de 1,1 V, 45°'de 1,5 V ölçülmüştür. Işık panele dike yaklaştıkça panel daha çok ışık alır.",
+        3,
+        "'Artar' deyip grafikten değer vermeyen öğrenciye 1 puan; yalnız iki değer vererek artışı gösteren öğrenciye 2 puan verilir."),
+       ("Asya, gerçek uydularda panellerin motorlarla Güneş'e doğru döndürüldüğünü öğrendi. Bu kanıta göre modelde yapılması gereken yenilemeyi grafikten bir gerekçeyle "
+        'yazınız.',
+        'Paneli döndürülebilir bir eksene (ör. çubuk ve dönen kapak) bağlamalı, böylece panel ışığı her zaman dik alacak konuma getirilebilir; grafik, açının gerilimi '
+        '0,2 V ile 2,1 V arasında değiştirdiğini göstermektedir.',
+        4,
+        "Döndürülebilir bağlantı önerip gerekçe yazmayan öğrenciye 2 puan; gerekçeyi yazıp yenilemeyi belirsiz bırakan ('paneli düzeltir' gibi) öğrenciye 1 puan "
+        'verilir.')]})
 
-o(tip="model açıklama",z="zor",g="P33",
-  k="Bilim şenliğinde sergilenen James Webb Uzay Teleskobu maketinin bazı parçaları işaretlerle gösterilmiştir. Maketi hazırlayan grup, \"Webb kızılötesi gözlem yapar ve roketle tek parça hâlinde fırlatılamayacak kadar büyüktür.\" bilgisini kullanmıştır.",
-  p=[("Yıldızla gösterilen katlanmış kanat parçası hangi kanıta göre maketin tasarımına eklenmiştir? Açıklayınız.",
-      "Webb'in aynası roketin yük bölmesine tek parça sığmayacak kadar büyüktür; ayna fırlatmada katlanır, uzayda açılır. Kanat bu katlanmayı temsil eder.",4,
-      "Katlanmanın amacını (sığma) yazıp uzayda açılmayı belirtmeyen öğrenciye 3 puan; yalnız 'ayna büyüktür' yazan öğrenciye 1 puan verilir."),
-     ("Üçgenle gösterilen katmanlar ile daireyle gösterilen lambanın maketteki konumu neden önemlidir?",
-      "Üçgendeki katmanlar Güneş kalkanıdır; lamba Güneş'i temsil eder. Kalkan Güneş ile ayna arasında durmalıdır ki ayna gölgede kalsın ve kızılötesi gözlem için soğuk kalsın.",4,
-      "Kalkanın görevini yazıp konum ilişkisini açıklamayan öğrenciye 2 puan; yalnız 'lamba Güneş'tir' yazana 1 puan verilir."),
-     ("Bu maketin gerçek teleskoba göre bir sınırlılığını yazınız.",
-      "Örneğin: Maket ışık toplayıp görüntü oluşturamaz; ayna gerçek yansıtıcı değildir; ölçüleri ve malzemesi gerçek teleskoptan çok farklıdır.",2,
-      "Sınırlılık yerine maketin bir özelliğini (ör. 'altıgen parçalardan oluşur') yazan öğrenciye puan verilmez; sınırlılığı belirsiz yazan ('gerçek değildir') öğrenciye 1 puan verilir.")])
+O.append({'tip': 'model açıklama',
+ 'z': 'zor',
+ 'g': 'P33',
+ 'k': 'Bilim şenliğinde sergilenen James Webb Uzay Teleskobu maketinin bazı parçaları işaretlerle gösterilmiştir. Maketi hazırlayan grup, "Webb kızılötesi gözlem yapar '
+      've roketle tek parça hâlinde fırlatılamayacak kadar büyüktür." bilgisini kullanmıştır.',
+ 'p': [('Yıldızla gösterilen katlanmış kanat parçasının maketin tasarımına hangi kanıta göre eklendiğini açıklayınız.',
+        "Webb'in aynası roketin yük bölmesine tek parça sığmayacak kadar büyüktür; ayna fırlatmada katlanır, uzayda açılır. Kanat bu katlanmayı temsil eder.",
+        4,
+        "Katlanmanın amacını (sığma) yazıp uzayda açılmayı belirtmeyen öğrenciye 3 puan; yalnız 'ayna büyüktür' yazan öğrenciye 1 puan verilir."),
+       ('Üçgenle gösterilen katmanların, daireyle gösterilen lamba ile ayna arasında durmasının nedenini açıklayınız.',
+        "Üçgendeki katmanlar Güneş kalkanıdır; lamba Güneş'i temsil eder. Kalkan Güneş ile ayna arasında durmalıdır ki ayna gölgede kalsın ve kızılötesi gözlem için "
+        'soğuk kalsın.',
+        4,
+        "Kalkanın görevini yazıp konum ilişkisini açıklamayan öğrenciye 2 puan; yalnız 'lamba Güneş'tir' yazana 1 puan verilir."),
+       ('Bu maketin gerçek teleskoba göre bir sınırlılığını yazınız.',
+        'Örneğin: Maket ışık toplayıp görüntü oluşturamaz; ayna gerçek yansıtıcı değildir; ölçüleri ve malzemesi gerçek teleskoptan çok farklıdır.',
+        2,
+        "Sınırlılık yerine maketin bir özelliğini (ör. 'altıgen parçalardan oluşur') yazan öğrenciye puan verilmez; sınırlılığı belirsiz yazan ('gerçek değildir') "
+        'öğrenciye 1 puan verilir.')]})
 
-o(tip="karar verme",z="orta",g="P36",
-  k="Gençlik ve Spor İl Müdürlüğü, öğrenciler için kurulacak bir gözlemevine dört aday yer belirledi. Aday yerler, yükseklikleri ve çevreleriyle birlikte haritada gösterilmiştir.",
-  p=[("Haritaya göre K yeri neden gözlemevi için uygun değildir? İki gerekçe yazınız.",
-      "K şehre çok yakındır ve şehir ışığının yayıldığı alanın içindedir (ışık kirliliği); ayrıca yüksekliği yalnız 300 m'dir.",3,
-      "Bir gerekçeyi doğru yazan öğrenciye 2 puan verilir."),
-     ("L ve M yerlerinden hangisi daha uygundur? Haritadaki bilgilere dayanarak açıklayınız.",
-      "L daha uygundur. L ile M'nin yüksekliği birbirine yakındır (2500 m ve 2400 m); ancak L şehir ışıklarından uzaktayken M, ışığın yayıldığı alanın kenarına yakındır.",4,
-      "L'yi seçip yalnız yükseklikten söz eden öğrenciye 2 puan; L'yi gerekçesiz seçene 1 puan verilir."),
-     ("N yeri şehirden uzak olduğu hâlde neden en uygun yer değildir?",
-      "N'nin yanında göl vardır ve sık sis oluşur; sis gökyüzünü kapatır. Ayrıca yüksekliği 1100 m ile L'den düşüktür.",3,
-      "Yalnız sisi ya da yalnız düşük yüksekliği yazan öğrenciye 2 puan; 'göle yakın' yazıp nedenini açıklamayan öğrenciye 1 puan verilir.")])
+O.append({'tip': 'karar verme',
+ 'z': 'orta',
+ 'g': 'P36',
+ 'k': 'Gençlik ve Spor İl Müdürlüğü, öğrenciler için kurulacak bir gözlemevine dört aday yer belirledi. Aday yerler, yükseklikleri ve çevreleriyle birlikte haritada '
+      'gösterilmiştir.',
+ 'p': [('Haritaya göre K yerinin gözlemevi için uygun olup olmadığını iki gerekçeyle değerlendiriniz.',
+        "K uygun değildir. Şehre çok yakındır ve şehir ışığının yayıldığı alanın içindedir (ışık kirliliği); ayrıca yüksekliği yalnız 300 m'dir.",
+        3,
+        'Uygun olmadığını yazıp bir gerekçe gösteren öğrenciye 2 puan; gerekçesiz "uygun değildir" yazan öğrenciye 1 puan verilir.'),
+       ('L ve M yerlerinden hangisinin daha uygun olduğunu haritadaki bilgilere dayanarak açıklayınız.',
+        "L daha uygundur. L ile M'nin yüksekliği birbirine yakındır (2500 m ve 2400 m); ancak L şehir ışıklarından uzaktayken M, ışığın yayıldığı alanın kenarına "
+        'yakındır.',
+        4,
+        "L'yi seçip yalnız yükseklikten söz eden öğrenciye 2 puan; L'yi gerekçesiz seçene 1 puan verilir."),
+       ('"Şehirden uzak olan her yer gözlemevi için uygundur." görüşünü N yerinin özelliklerini kullanarak değerlendiriniz.',
+        "Görüş yanlıştır. N şehirden uzaktır, ancak yanında göl vardır ve sık sis oluşur; sis gökyüzünü kapatır. Ayrıca N'nin yüksekliği 1100 m ile L'den azdır.",
+        3,
+        'Görüşün yanlış olduğunu yalnız sisle ya da yalnız yükseklikle açıklayan öğrenciye 2 puan; gerekçesiz "yanlıştır" yazan öğrenciye 1 puan verilir.')]})
 
-o(tip="hata bulma",z="zor",g="P38",
-  k="Bir öğrenci, aynalı teleskop modelinin şemasını çizerken bir parçayı unuttu. Öğrencinin çizdiği ışınlar şemada gösterilmiştir.",
-  p=[("Şemadaki K parçasının adını ve görevini yazınız.",
-      "K çukur aynadır (ana ayna); gök cisminden gelen ışığı yansıtarak toplar.",3,
-      "Yalnız adı ya da yalnız görevi doğru yazan öğrenciye 1 puan verilir."),
-     ("Şemada eksik olan parça hangisidir? Bu parça eksik olduğu için ışınlar nereye gitmektedir?",
-      "Eksik parça küçük düz aynadır. Bu ayna olmadığından K'de yansıyan ışınlar göz merceğine (M) gitmez, teleskobun ağzından dışarı doğru ilerler.",4,
-      "Eksik parçayı doğru belirtip ışınların nereye gittiğini yazmayan öğrenciye 2 puan; yalnız ışınların M'ye ulaşmadığını yazan öğrenciye 1 puan verilir."),
-     ("Eksik parça şemaya nereye ve nasıl yerleştirilmelidir?",
-      "M'nin tam altına, K'de yansıyan ışınların yolu üzerine, yaklaşık 45° eğik olarak konmalıdır; böylece ışınları yukarıdaki göz merceğine yansıtır.",3,
-      "Yerini doğru belirtip eğimden söz etmeyen öğrenciye 2 puan; yalnız 'göz merceğinin altına' yazana 1 puan verilir.")])
+O.append({'tip': 'hata bulma',
+ 'z': 'zor',
+ 'g': 'P75',
+ 'k': 'Bir grup, Ay gezici aracı modelini denedi ve her denemeden sonra modelde bir değişiklik yaptı. Grubun yenileme raporu tabloda verilmiştir. Öğretmen, bazı '
+      'değişikliklerin elde edilen kanıta uymadığını söyledi.',
+ 'p': [('Raporda kanıta uygun olan iki değişikliği nedenleriyle yazınız.',
+        '1 ve 3 uygundur. Yüksek direk kameranın engellerin arkasını görmesini sağlar. Kapak, kumun tekerlek bağlantılarına girmesini önler.',
+        3,
+        'Yalnız numaraları doğru yazan cevap 1 puan; iki numarayla birlikte bir neden yazan ya da tek değişikliği nedeniyle yazan cevap 2 puan alır.'),
+       ('Kanıta uymayan iki değişikliği, yerlerine yapılması gerekeni yazarak düzeltiniz.',
+        '2: Panel sayısını artırmak karanlıkta işe yaramaz; aydınlıkta panellerle doldurulan bir pil eklenmelidir. 4: Kolu uzatmak devrilmeyi artırır; kol kısaltılmalı, '
+        'gövdenin arkasına ağırlık konmalı ya da tekerlek aralığı genişletilmelidir.',
+        4,
+        'Her satır için hatayı belirtmek 1 puan, uygun düzeltmeyi yazmak 1 puandır. Pil önerip bunun panellerle doldurulacağını yazmayan cevap 2. satırdan yine 2 puan '
+        'alır.'),
+       ('Düzelttiğiniz 4. değişikliğin işe yarayıp yaramadığını gösterecek bir deneme planlayınız.',
+        'Yenilenen model aynı zemine konur, kola aynı taş kaldırtılır ve aracın devrilip devrilmediğine bakılır; sonuç ilk denemeyle karşılaştırılır.',
+        3,
+        'Aynı taşla yeniden denemeyi yazıp ilk denemeyle karşılaştırmayan cevap 2 puan; taşı ya da zemini değiştiren, yalnız "yine dener" diyen cevap 1 puan alır.')]})
 
-o(tip="görüş değerlendirme",z="orta",g="P35",
-  k="Fen dersinde üç öğrenci, haberleşme ve gözlem görevi yapacak birer uydu modelini küçük bir Dünya küresinin üzerine astı.",
-  p=[("Hangi öğrencinin modeli gerçek bir gözlem ve haberleşme uydusunu en iyi temsil etmektedir? Gerekçesini yazınız.",
-      "Kuzey'in modeli; Güneş panelleri vardır, anteni ve kamerası Dünya'ya dönüktür.",3,
-      "Kuzey'i seçip gerekçede yalnız bir özelliği yazan öğrenciye 2 puan; gerekçesiz seçene 1 puan verilir."),
-     ("Irmak ve Batu'nun modellerindeki eksik ya da hatalı yönleri yazınız.",
-      "Irmak'ın modelinde Güneş paneli yoktur; uydu enerji sağlayamaz. Batu'nun modelinde anten ve kamera Dünya'nın ters yönüne bakar; Dünya'yı gözleyemez ve yer istasyonuyla haberleşemez.",4,
-      "İki modelden yalnız birinin hatasını doğru açıklayan öğrenciye 2 puan; Batu için yalnız anteni ya da yalnız kamerayı belirten öğrenciye o kısım için 1 puan verilir."),
-     ("Irmak, \"Modelime pil koydum, panele gerek yok.\" diyor. Bu görüşü değerlendiriniz.",
-      "Görüş eksiktir. Uydular yıllarca çalışır; pil tek başına bu süre boyunca yetmez. Pil, panellerle doldurularak özellikle gölgede kalınan süreler için kullanılır.",3,
-      "Görüşün yanlış olduğunu söyleyip yalnız 'pil biter' yazan öğrenciye 2 puan; gerekçesiz itiraz edene 1 puan verilir.")])
+O.append({'tip': 'görüş değerlendirme',
+ 'z': 'orta',
+ 'g': 'P35',
+ 'k': 'Fen dersinde üç öğrenci, haberleşme ve gözlem görevi yapacak birer uydu modelini küçük bir Dünya küresinin üzerine astı.',
+ 'p': [('Hangi modelin gerçek bir gözlem ve haberleşme uydusunu en iyi temsil ettiğini iki özelliğine dayanarak açıklayınız.',
+        "Kuzey'in modeli; Güneş panelleri vardır, anteni ve kamerası Dünya'ya dönüktür.",
+        3,
+        "Kuzey'i seçip gerekçede yalnız bir özelliği yazan öğrenciye 2 puan; gerekçesiz seçene 1 puan verilir."),
+       ("Irmak ve Batu'nun modellerindeki eksik ya da hatalı yönleri yazınız.",
+        "Irmak'ın modelinde Güneş paneli yoktur; uydu enerji sağlayamaz. Batu'nun modelinde anten ve kamera Dünya'nın ters yönüne bakar; Dünya'yı gözleyemez ve yer "
+        'istasyonuyla haberleşemez.',
+        4,
+        'İki modelden yalnız birinin hatasını doğru açıklayan öğrenciye 2 puan; Batu için yalnız anteni ya da yalnız kamerayı belirten öğrenciye o kısım için 1 puan '
+        'verilir.'),
+       ('Irmak, "Modelime pil koydum, panele gerek yok." diyor. Bu görüşü değerlendiriniz.',
+        'Görüş eksiktir. Uydular yıllarca çalışır; pil tek başına bu süre boyunca yetmez. Pil, panellerle doldurularak özellikle gölgede kalınan süreler için '
+        'kullanılır.',
+        3,
+        "Görüşün yanlış olduğunu söyleyip yalnız 'pil biter' yazan öğrenciye 2 puan; gerekçesiz itiraz edene 1 puan verilir.")]})
 
 o(tip="deney tasarlama",z="zor",g="P37",
   k="Ay'daki kraterlerin kenarları eğimlidir. Eylem'in grubu, gezici modelinin tırmanabildiği en büyük eğimi bulmak ve modelini buna göre geliştirmek istiyor. Grubun kullanabileceği malzemeler düzenekte görülmektedir.",
@@ -862,53 +1111,86 @@ o(tip="deney tasarlama",z="zor",g="P37",
       "Tekerleklere tırtıklı ya da kauçuk kaplama eklenebilir; tırtıklar zeminle tutunmayı artırarak kaymayı azaltır.",3,
       "Yenilemeyi yazıp gerekçeyi açıklamayan öğrenciye 2 puan; yalnız 'tekerlek değiştirilir' yazana 1 puan verilir.")])
 
-o(tip="model açıklama",z="orta",g="P39",
-  k="Bilim şenliğinde iki öğrenci, ters çevrilmiş ve içi folyo kaplı bir şemsiyeden yaptıkları radyo teleskobu modelini sunuyor. Lamba çanağın içine tutuluyor, şemsiyenin önündeki küçük kaba bir termometre bağlı.",
-  p=[("Modelde şemsiye, lamba ve küçük kap gerçekte neyi temsil eder?",
-      "Şemsiye: radyo teleskobunun çanağı; lamba: gök cisminden gelen dalgalar; küçük kap: çanağın odağındaki alıcı.",3,
-      "Üç eşleştirmeden ikisini doğru yapan öğrenciye 2 puan, birini doğru yapana 1 puan verilir."),
-     ("Şemsiyenin içinin folyo ile kaplanmasının nedeni nedir?",
-      "Folyo parlak, yansıtıcı bir yüzeydir; gelen ışığı yansıtarak odaktaki alıcıda toplar. Gerçek çanak da gelen dalgaları yansıtıp alıcıda toplar.",3,
-      "Folyonun yansıttığını yazıp odakta toplanmaya değinmeyen öğrenciye 2 puan verilir."),
-     ("Öğretmen, \"Çanak büyüdükçe daha sönük kaynaklardan gelen dalgalar algılanır mı?\" diye sordu. Bu soruyu modelle sınamak için nasıl bir deney yaparsınız?",
-      "Aynı lamba aynı uzaklıktan, farklı büyüklükte iki folyo kaplı şemsiyeye tutulur; termometre her şemsiyenin odağına konur. Aynı sürede ölçülen sıcaklık artışları karşılaştırılır; daha büyük çanakta artış fazlaysa daha çok enerji toplandığı söylenir.",4,
-      "Farklı büyüklükte çanak kullanıp ölçmeyi öneren ama lamba uzaklığı ya da sürenin sabit tutulmasını belirtmeyen öğrenciye 3 puan; yalnız 'büyük şemsiye kullanılır' yazana 1 puan verilir.")])
+O.append({'tip': 'model açıklama',
+ 'z': 'orta',
+ 'g': 'P39',
+ 'k': 'Bilim şenliğinde iki öğrenci, ters çevrilmiş ve içi folyo kaplı bir şemsiyeden yaptıkları radyo teleskobu modelini sunuyor. Lamba çanağın içine tutuluyor, '
+      'şemsiyenin önündeki küçük kaba bir termometre bağlı.',
+ 'p': [('Modelde şemsiyenin, lambanın ve küçük kabın gerçekte neyi temsil ettiğini yazınız.',
+        'Şemsiye: radyo teleskobunun çanağı; lamba: gök cisminden gelen dalgalar; küçük kap: çanağın odağındaki alıcı.',
+        3,
+        'Üç eşleştirmeden ikisini doğru yapan öğrenciye 2 puan, birini doğru yapana 1 puan verilir.'),
+       ('Şemsiyenin içinin folyo ile kaplanmasının nedenini, gerçek çanakla ilişki kurarak açıklayınız.',
+        'Folyo parlak, yansıtıcı bir yüzeydir; gelen ışığı yansıtarak odaktaki alıcıda toplar. Gerçek çanak da gelen dalgaları yansıtıp alıcıda toplar.',
+        3,
+        'Folyonun yansıttığını yazıp odakta toplanmaya değinmeyen öğrenciye 2 puan verilir.'),
+       ('Öğretmen, "Büyük çanak, küçük çanaktan daha çok enerji toplar mı?" diye sordu. Bu soruyu modelle sınayacak, tek değişkenli bir deney tasarlayınız.',
+        'Aynı lamba aynı uzaklıktan, farklı büyüklükte iki folyo kaplı şemsiyeye tutulur; termometre her şemsiyenin odağına konur. Aynı sürede ölçülen sıcaklık '
+        'artışları karşılaştırılır; daha büyük çanakta artış fazlaysa daha çok enerji toplandığı söylenir.',
+        4,
+        "Farklı büyüklükte çanak kullanıp ölçmeyi öneren ama lamba uzaklığı ya da sürenin sabit tutulmasını belirtmeyen öğrenciye 3 puan; yalnız 'büyük şemsiye "
+        "kullanılır' yazana 1 puan verilir.")]})
 
-o(tip="görüş değerlendirme",z="kolay",
-  k="Sınıftaki bir tartışmada iki öğrenci şöyle konuştu:\nCemre: \"Modelimizi bir kez yaptık, artık değiştirmememiz gerekir; yoksa ilk modelimizin yanlış olduğunu kabul etmiş oluruz.\"\nAlp: \"Arkadaşlarımızın modellerinde gördüğümüz iyi fikirleri ve deneme sonuçlarımızı kullanarak modelimizi geliştirmeliyiz.\"",
-  p=[("Hangi öğrencinin görüşü bilimsel model oluşturma sürecine uygundur? Gerekçesiyle yazınız.",
-      "Alp'in görüşü uygundur; bilimsel modeller yeni kanıtlara, deneme sonuçlarına ve diğer modellerle karşılaştırmalara göre geliştirilir.",3,
-      "Alp'i seçip gerekçede yalnız 'model değişebilir' yazan öğrenciye 2 puan verilir."),
-     ("Cemre'nin görüşündeki yanılgıyı düzelterek yazınız.",
-      "Modeli değiştirmek ilk modelin değersiz olduğu anlamına gelmez; ilk model bir başlangıçtır ve yeni kanıtlarla daha iyi hâle getirilir. Bilimde modellerin yenilenmesi olağandır.",3,
-      "Cemre'nin yanıldığını söyleyip düzeltmeyi yalnız 'model değişebilir' biçiminde yazan öğrenciye 1 puan verilir."),
-     ("Alp'in yaklaşımına bilim tarihinden ya da uzay araştırmalarından bir örnek veriniz.",
-      "Örneğin: Hubble'ın aynasındaki hata görüntülerle fark edilmiş ve astronotlar düzeltici parça takmıştır; ya da Mars gezicilerinin tekerlek tasarımları önceki görevlerin sonuçlarına göre değiştirilmiştir.",2,
-      "Örneği verip kanıt ile değişiklik arasındaki ilişkiyi açıklamayan öğrenciye 1 puan verilir.")])
+O.append({'tip': 'görüş değerlendirme',
+ 'z': 'kolay',
+ 'k': 'Bir şehir, gençler için yeni bir teleskop yaptıracaktır. Proje toplantısında iki öğrenci şöyle konuştu:\n'
+      'Cemre: "Uzay teleskopları her bakımdan üstündür; artık yere teleskop kurmaya gerek yok."\n'
+      'Alp: "İkisinin üstünlükleri farklıdır. Yerdeki teleskoba parça takmak kolaydır, uzaydaki ise atmosferden etkilenmez."',
+ 'p': [('Hangi öğrencinin görüşünün daha iyi desteklendiğini gerekçesiyle açıklayınız.',
+        'Alp\'in görüşü daha iyi desteklenir; iki teleskop türünün de üstün ve zayıf yönleri vardır. Cemre "her bakımdan" diyerek bakım, maliyet ve büyüklük gibi '
+        'yönleri göz ardı eder.',
+        3,
+        "Alp'i seçip gerekçede yalnız tek bir teleskop türünün üstünlüğünü yazan cevap 2 puan; gerekçesiz Alp'i seçen cevap 1 puan alır."),
+       ('Yer ve uzay teleskoplarının, konuşmalarda geçmeyen birer üstünlüğünü yazınız.',
+        'Yer teleskobu: Daha büyük aynayla yapılabilir, daha ucuzdur, roketle taşınması gerekmez. Uzay teleskobu: Bulut, gece-gündüz ve şehir ışığı gözlemini '
+        'engellemez.',
+        3,
+        'Teleskoplardan yalnız biri için doğru üstünlük yazan cevap 2 puan alır. Konuşmadaki bakım kolaylığını ya da atmosferden etkilenmemeyi yineleyen bölüm puan '
+        'almaz.'),
+       ('Öğrencilerin her yıl yeni bir kamera takıp deneyeceği bir teleskobun yere mi uzaya mı kurulması gerektiğine karar vererek nedenini yazınız.',
+        'Yere kurulmalıdır; her yıl parça değiştirmek için teleskoba kolayca ulaşılabilmelidir. Uzaya her seferinde roketle gitmek gerekir.',
+        2,
+        'Yer teleskobunu seçip nedenini parça değiştirme gereğiyle ilişkilendirmeyen cevap 1 puan alır.')]})
 
-o(tip="veri yorumlama",z="orta",g="P40",
-  k="Bir grup, uydu modelini geliştirmek için öğretmenlerinden dört kanıt kartı aldı. Grubun ilk modelinde yalnız kutu biçiminde bir gövde ve gövdenin bir yüzüne yapıştırılmış kamera vardı.",
-  p=[("1. ve 3. kanıt kartlarına göre modelde hangi değişiklikler yapılmalıdır?",
-      "1. kart: Kamera, Dünya modeline bakan yüze yerleştirilmelidir. 3. kart: Modele anten eklenmeli ve anten de Dünya'ya yöneltilmelidir.",4,
-      "İki karttan yalnız birine göre doğru değişikliği yazan öğrenciye 2 puan; anteni ekleyip yönünü belirtmeyen öğrenciye o kısım için 1 puan verilir."),
-     ("2. kanıt kartına göre modele hangi parçalar eklenmelidir? Açıklayınız.",
-      "Güneş panelleri eklenmelidir; ayrıca gölgede kalınan süre için panellerle doldurulan bir pil bulunmalıdır. Uydu yıllarca çalıştığından enerji Güneş'ten sağlanmalıdır.",3,
-      "Yalnız Güneş paneli ekleyen öğrenciye 2 puan; yalnız pil ekleyene 1 puan verilir."),
-     ("4. kanıt kartı modelin malzeme seçimini nasıl etkiler?",
-      "Gövde, ısıyı yansıtan ya da yalıtan bir malzemeyle (ör. folyo) kaplanmalıdır; böylece gerçek uydunun aşırı ısınma ve soğumaya karşı korunması temsil edilir.",3,
-      "Kaplama önerip amacını açıklamayan öğrenciye 2 puan; yalnız 'dayanıklı malzeme' yazana 1 puan verilir.")])
+O.append({'tip': 'veri yorumlama',
+ 'z': 'orta',
+ 'g': 'P40',
+ 'k': 'Bir grup, uydu modelini geliştirmek için öğretmenlerinden dört kanıt kartı aldı. Grubun ilk modelinde yalnız kutu biçiminde bir gövde ve gövdenin bir yüzüne '
+      'yapıştırılmış kamera vardı.',
+ 'p': [('1. ve 3. kanıt kartlarına göre modelde yapılması gereken değişiklikleri yazınız.',
+        "1. kart: Kamera, Dünya modeline bakan yüze yerleştirilmelidir. 3. kart: Modele anten eklenmeli ve anten de Dünya'ya yöneltilmelidir.",
+        4,
+        'İki karttan yalnız birine göre doğru değişikliği yazan öğrenciye 2 puan; anteni ekleyip yönünü belirtmeyen öğrenciye o kısım için 1 puan verilir.'),
+       ('2. kanıt kartına göre modele eklenmesi gereken parçaları nedeniyle açıklayınız.',
+        "Güneş panelleri eklenmelidir; ayrıca gölgede kalınan süre için panellerle doldurulan bir pil bulunmalıdır. Uydu yıllarca çalıştığından enerji Güneş'ten "
+        'sağlanmalıdır.',
+        3,
+        'Yalnız Güneş paneli ekleyen öğrenciye 2 puan; yalnız pil ekleyene 1 puan verilir.'),
+       ('4. kanıt kartının modelin gövdesi için malzeme seçimini nasıl etkileyeceğini açıklayınız.',
+        'Gövde, ısıyı yansıtan ya da yalıtan bir malzemeyle (ör. folyo) kaplanmalıdır; böylece gerçek uydunun aşırı ısınma ve soğumaya karşı korunması temsil edilir.',
+        3,
+        "Kaplama önerip amacını açıklamayan öğrenciye 2 puan; yalnız 'dayanıklı malzeme' yazana 1 puan verilir.")]})
 
-o(tip="süreç tamamlama",z="kolay",g="P42",
-  k="Ilgaz'ın grubu, Ay gezici modelini hazırlarken izlediği adımları kartlara yazdı. Son kart boş bırakıldı.",
-  p=[("3. kartta yazan deneme sonucu modelle ilgili ne gösterir?",
-      "Modelin tekerlekleri gevşek, kumlu zemine uygun değildir; model bu zeminde ilerleyemez.",2,
-      "Yalnız 'model çalışmadı' yazan, nedenini tekerleğe bağlamayan öğrenciye 1 puan verilir."),
-     ("4. karta ne yazılmalıdır? Bu adımın bilimsel model oluşturmadaki adı nedir?",
-      "Tekerlekler daha geniş ve tırtıklı olanlarla değiştirildi ve model yeniden denendi. Bu adım, modelin yeni kanıta göre yenilenmesidir.",4,
-      "Doğru değişikliği yazıp adımın adını belirtmeyen öğrenciye 2 puan; yalnız 'model yenilenir' yazan, değişikliği belirtmeyen öğrenciye 2 puan verilir."),
-     ("Grubun modelini yeniledikten sonra yapması gereken bir sonraki adımı yazınız.",
-      "Yenilenmiş model aynı kum tepsisinde yeniden denenmeli ve sonuçlar ilk denemeyle karşılaştırılmalıdır; ayrıca model sınıfa sunulup diğer modellerle karşılaştırılabilir.",3,
-      "Yeniden denemeyi önerip karşılaştırma yapılacağını belirtmeyen öğrenciye 2 puan verilir.")])
+O.append({'tip': 'model yenileme',
+ 'z': 'kolay',
+ 'g': 'P76',
+ 'k': 'Ilgaz, iki karton boruyu yan yana takarak bir dürbün modeli yaptı. Boruların arasındaki uzaklığı değiştirerek modele önce kendisi, sonra kardeşi baktı. İyi '
+      'ayarlanmış bir dürbünde iki göz tek bir daire görür. Ilgaz gözlemlerini tabloya yazdı.',
+ 'p': [('Ilgaz ve kardeşi için en uygun boru aralıklarını tablodan belirleyiniz.',
+        'Ilgaz için 6 cm, kardeşi için 5 cm uygundur; bu aralıklarda tek daire görmüşlerdir.',
+        2,
+        'Yalnız bir kişi için doğru aralığı yazan cevap 1 puan alır.'),
+       ('Aynı dürbünü ikisinin de kullanabilmesi için modelde yapılması gereken yenilemeyi kanıta dayanarak açıklayınız.',
+        'Borular birbirine sabit yapıştırılmamalı, araları menteşe ya da kayan bir bağlantıyla 5 cm ile 6 cm arasında ayarlanabilmelidir; çünkü iki kardeş tek daireyi '
+        'farklı aralıklarda görmektedir.',
+        4,
+        'Ayarlanabilir bağlantı önerip tablodaki farkı kanıt göstermeyen cevap 2 puan; iki aralığın farklı olduğunu yazıp yenileme önermeyen cevap 2 puan; aralığı 5,5 '
+        "cm'de sabitlemeyi öneren cevap 1 puan alır."),
+       ('Yenilenen modelin işe yarayıp yaramadığını sınayacak bir deneme yazınız.',
+        "Model önce 6 cm'ye ayarlanıp Ilgaz, sonra 5 cm'ye ayarlanıp kardeşi bakar; ikisi de tek daire görüyorsa yenileme başarılıdır. Göz aralığı farklı başka "
+        'kişilerle de denenebilir.',
+        3,
+        'İki kişiye baktırıp başarı ölçütünü (tek daire görme) yazmayan cevap 2 puan; yalnız "bir daha bakar" yazan cevap 1 puan alır.')]})
 
 o(tip="deney tasarlama",z="zor",g="P41",
   k="Melek, ışık kirliliği modelini iki durumda fotoğrafladı: oda lambası kapalıyken ve açıkken. İki fotoğraf aynı karttan, aynı uzaklıktan çekilmiştir.",
@@ -922,14 +1204,19 @@ o(tip="deney tasarlama",z="zor",g="P41",
       "Örneğin: Gerçek yıldızlar çok uzaktadır ve ışığı atmosferden geçer, modelde bu yoktur; fosforlu yıldızların parlaklığı zamanla azalır, gerçek yıldızlarınki değişmez.",3,
       "Sınırlılığı yazıp gerçek durumla karşılaştırmayan öğrenciye 2 puan; yalnız 'model gerçek değildir' yazana 1 puan verilir.")])
 
-o(tip="model önerme",z="orta",
-  k="Bir yarışmada öğrencilerden, okyanus yüzeyindeki sıcaklığı ve büyük gemilerin konumunu sürekli izleyecek bir uzay gözlem aracının modelini önermeleri isteniyor.",
-  p=[("Bu görev için hangi uzay gözlem aracı seçilmelidir? Gerekçesiyle yazınız.",
-      "Yapay (gözlem) uydu seçilmelidir; Dünya'nın çevresinde dolanarak geniş okyanus alanlarını sürekli izleyebilir ve verileri Dünya'ya gönderebilir.",3,
-      "Uyduyu seçip gerekçede yalnız 'uzaydan bakar' yazan öğrenciye 2 puan; gezici ya da teleskop seçen öğrenciye puan verilmez."),
-     ("Önerdiğiniz modelde bulunması gereken üç parçayı ve her birinin görevini yazınız.",
-      "Kamera/algılayıcı: Okyanus yüzeyini ve gemileri görüntüler, sıcaklığı ölçer. Anten: Verileri yer istasyonuna gönderir. Güneş paneli: Uydunun elektrik enerjisini sağlar.",4,
-      "Üç parçadan ikisini görevleriyle yazan öğrenciye 3 puan; parçaları görevsiz sıralayan öğrenciye 1 puan verilir."),
-     ("Modeliniz için hangi malzemeleri kullanırdınız? İki malzeme ve temsil ettiği parçayı yazınız.",
-      "Örneğin: Folyo kaplı karton - Güneş paneli; pipet ve ataş - anten; şişe kapağı - kamera; küçük kutu - gövde.",3,
-      "Bir malzemeyi doğru parçayla eşleştiren öğrenciye 1 puan verilir; malzemeyi parçayla eşleştirmeden sıralayan öğrenciye puan verilmez.")])
+O.append({'tip': 'model önerme',
+ 'z': 'orta',
+ 'k': 'Bir yarışmada öğrencilerden, okyanus yüzeyindeki sıcaklığı ve büyük gemilerin konumunu sürekli izleyecek bir uzay gözlem aracının modelini önermeleri isteniyor.',
+ 'p': [('Bu görev için seçilmesi gereken uzay gözlem aracını gerekçesiyle yazınız.',
+        "Yapay (gözlem) uydu seçilmelidir; Dünya'nın çevresinde dolanarak geniş okyanus alanlarını sürekli izleyebilir ve verileri Dünya'ya gönderebilir.",
+        3,
+        "Uyduyu seçip gerekçede yalnız 'uzaydan bakar' yazan öğrenciye 2 puan; gezici ya da teleskop seçen öğrenciye puan verilmez."),
+       ('Önerdiğiniz modelde bulunması gereken üç parçayı ve her birinin görevini yazınız.',
+        'Kamera/algılayıcı: Okyanus yüzeyini ve gemileri görüntüler, sıcaklığı ölçer. Anten: Verileri yer istasyonuna gönderir. Güneş paneli: Uydunun elektrik '
+        'enerjisini sağlar.',
+        4,
+        'Üç parçadan ikisini görevleriyle yazan öğrenciye 3 puan; parçaları görevsiz sıralayan öğrenciye 1 puan verilir.'),
+       ('Modelinizde kullanacağınız iki malzemeyi, temsil ettikleri parçalarla eşleştirerek yazınız.',
+        'Örneğin: Folyo kaplı karton - Güneş paneli; pipet ve ataş - anten; şişe kapağı - kamera; küçük kutu - gövde.',
+        3,
+        'Bir malzemeyi doğru parçayla eşleştiren öğrenciye 1 puan verilir; malzemeyi parçayla eşleştirmeden sıralayan öğrenciye puan verilmez.')]})

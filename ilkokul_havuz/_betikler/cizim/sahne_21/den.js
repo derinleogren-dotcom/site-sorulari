@@ -1,0 +1,3 @@
+const n=require('./nes.js'),p=require('./p.js'),ek=require('./ek.js'),x=require('./x.js');const{G,T}=n;
+n.basla(async()=>{await require('./tortak.js').hazirla();const L=[['M',n.M],['A',n.A],['N2',n.N2],['N',n.N],['PM',p.M||{}],['PB',{...n.P,...n.B}],['S',n.S],['ekI',ek.I],['xI',x.I]];
+for(const [ad,M] of L){const ks=Object.keys(M).filter(k=>k!='ek');let s='';ks.forEach((k,i)=>{let v='';try{v=typeof M[k]=='function'?M[k]():M[k]}catch(e){}if(typeof v!='string')v='';s+=G(60+(i%16)*110,65+(i/16|0)*130,.8,v)+T(60+(i%16)*110,125+(i/16|0)*130,k,15)});await n.uret('t4f/den',{[ad]:[1770,130*Math.ceil(ks.length/16)+10,s]})}})

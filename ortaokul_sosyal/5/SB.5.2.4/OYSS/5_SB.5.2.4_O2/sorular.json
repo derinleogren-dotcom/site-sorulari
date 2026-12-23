@@ -28,13 +28,13 @@
      "puanlama": {
       "tam": "1.1. TAM PUAN (8 PUAN)",
       "tam_cevap": "1 → N (Gürcistan) · 2 → M (Suriye) · 3 → L (Bulgaristan) · 4 → K (İran). Her doğru eşleştirme 1, ülke adı 1 puan.",
-      "kismi": "1.1. KISMİ PUAN (4 PUAN): İşlemi doğru kurup («1 → N (Gürcistan) · 2 → M (Suriye) · 3 → L (Bulgaristan) ·…») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 4 puan verilir.",
+      "kismi": "1.1. KISMİ PUAN: Doğru harfe eşleştirilen her şekil 1 puan; adı doğru yazılan her ülke 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Bu dört ülkeden hangilerinin Karadeniz'e, hangisinin Akdeniz'e kıyısı vardır? Yazınız.",
+     "kok": "Bu dört ülkeden Karadeniz'e kıyısı olanları ve Akdeniz'e kıyısı olanı yazınız.",
      "beklenen": "Karadeniz: Gürcistan, Bulgaristan · Akdeniz: Suriye. Karadeniz 2, Akdeniz 2 puan.",
      "puan": 4,
      "surec_bileseni": "b",
@@ -42,7 +42,7 @@
      "puanlama": {
       "tam": "1.2. TAM PUAN (4 PUAN)",
       "tam_cevap": "Karadeniz: Gürcistan, Bulgaristan · Akdeniz: Suriye. Karadeniz 2, Akdeniz 2 puan.",
-      "kismi": "1.2. KISMİ PUAN (2 PUAN): İşlemi doğru kurup («Karadeniz – Gürcistan, Bulgaristan · Akdeniz – Suriye.…») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "kismi": "1.2. KISMİ PUAN: Karadeniz için yazılan her doğru ülke 1 puan; Akdeniz için Suriye 2 puan. İran herhangi bir denize yazılırsa 1 puan düşülür.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -52,8 +52,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Ülkelerin şekli ve konumu bilgi bulmada ipucu verir.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) 1 → N (Gürcistan) · 2 → M (Suriye) · 3 → L (Bulgaristan) · 4 → K (İran). Her doğru eşleştirme 1, ülke adı 1 puan. b) Karadeniz: Gürcistan, Bulgaristan · Akdeniz: Suriye. Karadeniz 2, Akdeniz 2 puan.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O2_01.svg",
@@ -69,7 +69,10 @@
    "no": 1,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "372e21f1"
   },
   {
    "tur": "açık uçlu",
@@ -91,13 +94,13 @@
      "puanlama": {
       "tam": "2.1. TAM PUAN (6 PUAN)",
       "tam_cevap": "Suriye, İran, Irak. Her doğru sıradaki ülke 2 puan.",
-      "kismi": "2.1. KISMİ PUAN (3 PUAN): Beklenen cevabın ana fikrini («Suriye, İran, Irak») içerip öğelerin bir kısmını eksik bırakan cevaba 3 puan verilir.",
+      "kismi": "2.1. KISMİ PUAN: Doğru sırada yazılan her ülke 2 puan; üç ülke doğru, sıra ters yazılırsa 3 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "En kısa sınıra sahip komşumuz hangisidir? Bu ülkeyle sınırımızın haritada zor fark edilmesinin nedenini açıklayınız.",
+     "kok": "En kısa sınıra sahip komşumuzu ve bu sınırın haritada zor fark edilme nedenini yazınız.",
      "beklenen": "Azerbaycan. Sınırımız yalnızca Nahçıvan üzerinden geçer ve çok kısadır. Ülke 2, açıklama 2 puan.",
      "puan": 4,
      "surec_bileseni": "b",
@@ -105,13 +108,13 @@
      "puanlama": {
       "tam": "2.2. TAM PUAN (4 PUAN)",
       "tam_cevap": "Azerbaycan. Sınırımız yalnızca Nahçıvan üzerinden geçer ve çok kısadır. Ülke 2, açıklama 2 puan.",
-      "kismi": "2.2. KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Azerbaycan») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "kismi": "2.2. KISMİ PUAN: Azerbaycan ya da Nahçıvan yazan cevap 2 puan; sınırın çok kısa olduğunu söyleyen açıklama 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Sınır uzunluklarıyla ilgili kesin sayıları öğrenmek için hangi kaynağa başvurursunuz?",
+     "kok": "Sınır uzunluklarının kesin sayılarını öğrenmek için başvuracağınız kaynağı yazınız.",
      "beklenen": "Resmî kurumların internet siteleri, güncel atlas ya da ansiklopedi.",
      "puan": 2,
      "surec_bileseni": "a",
@@ -119,7 +122,7 @@
      "puanlama": {
       "tam": "2.3. TAM PUAN (2 PUAN)",
       "tam_cevap": "Resmî kurumların internet siteleri, güncel atlas ya da ansiklopedi.",
-      "kismi": "2.3. KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Resmî kurumların internet siteleri, güncel atlas ya da ansiklopedi») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "kismi": "2.3. KISMİ PUAN: Yalnız “internet” yazıp resmî bir site belirtmeyen cevap 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -129,8 +132,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Grafikler karşılaştırma yapmayı kolaylaştırır.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) Suriye, İran, Irak. Her doğru sıradaki ülke 2 puan. b) Azerbaycan. Sınırımız yalnızca Nahçıvan üzerinden geçer ve çok kısadır. Ülke 2, açıklama 2 puan. c) Resmî kurumların internet siteleri, güncel atlas ya da ansiklopedi.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O2_02.svg",
@@ -146,7 +149,10 @@
    "no": 2,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "372e21f1"
   },
   {
    "tur": "açık uçlu",
@@ -168,13 +174,13 @@
      "puanlama": {
       "tam": "3.1. TAM PUAN (6 PUAN)",
       "tam_cevap": "Haritada bütün komşular aynı anda görülür; ülkelerin Türkiye'ye göre konumu ve yönleri doğrudan görülür; renkler ülkeleri ayırt etmeyi kolaylaştırır; sınıftaki herkes aynı anda görebilir. Her uygun gerekçe 3 puan.",
-      "kismi": "3.1. KISMİ PUAN (3 PUAN): İstenen 2 öğeden her doğru öğe için 3 puan verilir (beklenen öğeler «Haritada bütün komşular aynı anda görülür; ülkelerin Türkiye'ye göre konumu ve yönleri doğrudan görülür;…»).",
+      "kismi": "3.1. KISMİ PUAN: Haritanın yön ya da konum göstermesiyle ilgili her gerekçe 3 puan; “harita güzeldir” gibi konuyla ilgisiz gerekçeye puan verilmez.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Defne'nin sunumunda komşu ülkelerin dillerini de anlatabilmesi için hangi kaynaktan yararlanması gerektiğini yazınız.",
+     "kok": "Defne'nin komşu ülkelerin dillerini de anlatabilmesi için yararlanacağı kaynağı, nedeniyle yazınız.",
      "beklenen": "Ansiklopedi, resmî internet siteleri ya da güncel kitaplar. Haritada dil bilgisi yer almaz.",
      "puan": 4,
      "surec_bileseni": "a",
@@ -182,7 +188,7 @@
      "puanlama": {
       "tam": "3.2. TAM PUAN (4 PUAN)",
       "tam_cevap": "Ansiklopedi, resmî internet siteleri ya da güncel kitaplar. Haritada dil bilgisi yer almaz.",
-      "kismi": "3.2. KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («Ansiklopedi, resmî internet siteleri ya da güncel kitaplar») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "kismi": "3.2. KISMİ PUAN: Ansiklopedi ya da resmî site yazan cevap 2 puan; siyasi haritada dil bilgisi bulunmadığını belirten cevap 2 puan daha alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -192,8 +198,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Her bilgi türü için uygun kaynak kullanılır.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) Haritada bütün komşular aynı anda görülür; ülkelerin Türkiye'ye göre konumu ve yönleri doğrudan görülür; renkler ülkeleri ayırt etmeyi kolaylaştırır; sınıftaki herkes aynı anda görebilir. Her uygun gerekçe 3 puan. b) Ansiklopedi, resmî internet siteleri ya da güncel kitaplar. Haritada dil bilgisi yer almaz.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O2_03.svg",
@@ -209,7 +215,10 @@
    "no": 3,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "372e21f1"
   },
   {
    "tur": "açık uçlu",
@@ -231,13 +240,13 @@
      "puanlama": {
       "tam": "4.1. TAM PUAN (4 PUAN)",
       "tam_cevap": "Bariyer (kapı kolu), kontrol kulübesi, sırada bekleyen kamyonlar. Her doğru öğe 2 puan.",
-      "kismi": "4.1. KISMİ PUAN (2 PUAN): İstenen 2 öğeden her doğru öğe için 2 puan verilir (beklenen öğeler «Bariyer (kapı kolu), kontrol kulübesi, sırada bekleyen kamyonlar. Her doğru öğe 2 puan»).",
+      "kismi": "4.1. KISMİ PUAN: Resimde görülen her doğru öğe 2 puan; sınır kapısına özgü olmayan ağaç, yol gibi öğelere puan verilmez.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Kamyonların sınır kapısında beklemesi, Türkiye ile komşuları arasındaki hangi ilişkiyi gösterir? Açıklayınız.",
+     "kok": "Kamyonların sınır kapısında beklemesinin komşularımızla hangi ilişkimizi gösterdiğini açıklayınız.",
      "beklenen": "Ticaret. Kamyonlar ülkeler arasında mal taşır; sınır kapıları komşularla ticareti sağlar. İlişki 2, açıklama 2 puan.",
      "puan": 4,
      "surec_bileseni": "b",
@@ -245,13 +254,13 @@
      "puanlama": {
       "tam": "4.2. TAM PUAN (4 PUAN)",
       "tam_cevap": "Ticaret. Kamyonlar ülkeler arasında mal taşır; sınır kapıları komşularla ticareti sağlar. İlişki 2, açıklama 2 puan.",
-      "kismi": "4.2. KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Ticaret») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "kismi": "4.2. KISMİ PUAN: Ticaret yazan cevap 2 puan; kamyonların mal taşıdığını belirten açıklama 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Bu sınır kapısıyla ilgili bilgi toplamak isteseydiniz hangi İKİ kaynağı kullanırdınız?",
+     "kok": "Bu sınır kapısı hakkında bilgi toplamak için kullanacağınız İKİ kaynağı yazınız.",
      "beklenen": "Resmî kurumların siteleri, gazeteler, haber siteleri, o bölgede yaşayan kişilerle görüşme vb. Her uygun kaynak 2 puan.",
      "puan": 4,
      "surec_bileseni": "a",
@@ -259,7 +268,7 @@
      "puanlama": {
       "tam": "4.3. TAM PUAN (4 PUAN)",
       "tam_cevap": "Resmî kurumların siteleri, gazeteler, haber siteleri, o bölgede yaşayan kişilerle görüşme vb. Her uygun kaynak 2 puan.",
-      "kismi": "4.3. KISMİ PUAN (2 PUAN): İşlemi doğru kurup («Resmî kurumların siteleri, gazeteler, haber siteleri, o…») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "kismi": "4.3. KISMİ PUAN: Her uygun kaynak 2 puan; “internet” gibi genel yazılan kaynak 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -269,8 +278,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Sınır kapıları komşu ülkelerle ilişkilerde önemlidir.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) Bariyer (kapı kolu), kontrol kulübesi, sırada bekleyen kamyonlar. Her doğru öğe 2 puan. b) Ticaret. Kamyonlar ülkeler arasında mal taşır; sınır kapıları komşularla ticareti sağlar. İlişki 2, açıklama 2 puan. c) Resmî kurumların siteleri, gazeteler, haber siteleri, o bölgede yaşayan kişilerle görüşme vb. Her uygun kaynak 2 puan.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O2_04.svg",
@@ -286,7 +295,10 @@
    "no": 4,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "372e21f1"
   },
   {
    "tur": "açık uçlu",
@@ -308,7 +320,7 @@
      "puanlama": {
       "tam": "5.1. TAM PUAN (8 PUAN)",
       "tam_cevap": "1. Kaynak belirleme · 2. Bilgiyi bulma · 3. Doğrulama · 4. Kaydetme. Her doğru aşama 2 puan.",
-      "kismi": "5.1. KISMİ PUAN (4 PUAN): İşlemi doğru kurup («1. Kaynak belirleme · 2. Bilgiyi bulma · 3. Doğrulama · 4.…») hesaplama hatası yapan cevaba 4 puan verilir.",
+      "kismi": "5.1. KISMİ PUAN: Doğru kutuya yazılan her aşama 2 puan; doğrulama ile kaydetmenin yeri değişirse diğer iki aşamanın 4 puanı verilir.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -322,7 +334,7 @@
      "puanlama": {
       "tam": "5.2. TAM PUAN (8 PUAN)",
       "tam_cevap": "Örnek: 1. Atlas ve ansiklopedi kullanmaya karar veririm. 2. Atlasta Irak'ın başkentini ve komşularını bulurum. 3. Bulduğum bilgiyi ansiklopedide kontrol ederim. 4. Bilgileri kaynaklarıyla tabloya yazarım. Her uygun cümle 2 puan.",
-      "kismi": "5.2. KISMİ PUAN (4 PUAN): Beklenen cevabın ana fikrini («1») içerip öğelerin bir kısmını eksik bırakan cevaba 4 puan verilir.",
+      "kismi": "5.2. KISMİ PUAN: Irak ile ilgili yazılan her uygun cümle 2 puan; yalnız aşamanın adını yineleyen cümleye puan verilmez.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -332,8 +344,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Bilgi toplama; kaynak belirleme, bulma, doğrulama ve kaydetme aşamalarından oluşur.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) 1. Kaynak belirleme · 2. Bilgiyi bulma · 3. Doğrulama · 4. Kaydetme. Her doğru aşama 2 puan. b) Örnek: 1. Atlas ve ansiklopedi kullanmaya karar veririm. 2. Atlasta Irak'ın başkentini ve komşularını bulurum. 3. Bulduğum bilgiyi ansiklopedide kontrol ederim. 4. Bilgileri kaynaklarıyla tabloya yazarım. Her uygun cümle 2 puan.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O2_05.svg",
@@ -349,7 +361,10 @@
    "no": 5,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "372e21f1"
   },
   {
    "tur": "açık uçlu",
@@ -371,7 +386,7 @@
      "puanlama": {
       "tam": "6.1. TAM PUAN (16 PUAN)",
       "tam_cevap": "Ülke adı 2, başkent 3, dil 3, deniz bilgisi 2, sınır ili 3, kaynak 3 puan. Kabul edilecek bilgiler: Yunanistan · Atina · Yunanca · Ege/Akdeniz · Edirne. Bulgaristan · Sofya · Bulgarca · Karadeniz · Edirne, Kırklareli. Ermenistan · Erivan · Ermenice · denize kıyısı yok · Kars, Iğdır, Ardahan. Azerbaycan · Bakü · Azerbaycan Türkçesi · Hazar Denizi · Iğdır (Nahçıvan). İran · Tahran · Farsça · Hazar Denizi, Basra Körfezi · Iğdır, Ağrı, Van, Hakkari. Irak · Bağdat · Arapça, Kürtçe · Basra Körfezi · Hakkari, Şırnak. Suriye · Şam · Arapça · Akdeniz · Hatay, Kilis, Gaziantep, Şanlıurfa, Mardin, Şırnak. Kaynak olarak atlas, ansiklopedi, resmî site vb. kabul edilir.",
-      "kismi": "6.1. KISMİ PUAN (8 PUAN): İşlemi doğru kurup («Ülke adı 2, başkent 3, dil 3, deniz bilgisi 2, sınır ili 3,…») hesaplama hatası yapan cevaba 8 puan verilir.",
+      "kismi": "6.1. KISMİ PUAN: Ülke adı 2, başkent 3, dil 3, deniz bilgisi 2, sınır ili 3, kaynak 3 puan. Yanlış ya da boş bırakılan bölümün puanı düşülür. Ermenistan'ı seçip “kıyısı yok” yazan cevap deniz puanını alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -381,8 +396,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Bilgiler düzenli kartlarla kaynak gösterilerek kaydedilir.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) Ülke adı 2, başkent 3, dil 3, deniz bilgisi 2, sınır ili 3, kaynak 3 puan. Kabul edilecek bilgiler: Yunanistan · Atina · Yunanca · Ege/Akdeniz · Edirne. Bulgaristan · Sofya · Bulgarca · Karadeniz · Edirne, Kırklareli. Ermenistan · Erivan · Ermenice · denize kıyısı yok · Kars, Iğdır, Ardahan. Azerbaycan · Bakü · Azerbaycan Türkçesi · Hazar Denizi · Iğdır (Nahçıvan). İran · Tahran · Farsça · Hazar Denizi, Basra Körfezi · Iğdır, Ağrı, Van, Hakkari. Irak · Bağdat · Arapça, Kürtçe · Basra Körfezi · Hakkari, Şırnak. Suriye · Şam · Arapça · Akdeniz · Hatay, Kilis, Gaziantep, Şanlıurfa, Mardin, Şırnak. Kaynak olarak atlas, ansiklopedi, resmî site vb. kabul edilir.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O2_06.svg",
@@ -398,7 +413,10 @@
    "no": 6,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "372e21f1"
   },
   {
    "tur": "açık uçlu",
@@ -407,36 +425,34 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "K4",
-   "kok": "Ali (solda) ve Zeynep (sağda), komşu ülkeler hakkında bilgi toplamak için hangi kaynağın daha iyi olduğunu tartışıyor.\n\nAşağıdaki soruları cevaplayınız.",
+   "kalip": "tablolu + ölçütle karar",
+   "kok": "Zeynep, İran hakkında iki bilgi arıyor: ülkenin bugünkü nüfusu ve kıyısı olduğu bir deniz. Kütüphanede bulduğu iki kaynak tabloda verilmiştir.\n\nAşağıdaki soruları cevaplayınız.",
    "parts": [
     {
-     "label": "a",
-     "kok": "Her iki görüşün de doğru olan yönünü birer cümleyle yazınız.",
-     "beklenen": "Ali: İnternette güncel bilgiye hızlı ulaşılabilir. Zeynep: Ansiklopedilerdeki bilgiler uzmanlarca hazırlanır, güvenilirdir. Her doğru yön 3 puan.",
-     "puan": 6,
-     "surec_bileseni": "a",
-     "oy_no": "7.1.",
      "puanlama": {
       "tam": "7.1. TAM PUAN (6 PUAN)",
-      "tam_cevap": "Ali: İnternette güncel bilgiye hızlı ulaşılabilir. Zeynep: Ansiklopedilerdeki bilgiler uzmanlarca hazırlanır, güvenilirdir. Her doğru yön 3 puan.",
-      "kismi": "7.1. KISMİ PUAN (3 PUAN): Beklenen cevabın ana fikrini («Ali») içerip öğelerin bir kısmını eksik bırakan cevaba 3 puan verilir.",
+      "tam_cevap": "2. kaynak. Tarihi 2026'dır, bilgi günceldir. Hazırlayan resmî bir kurumdur, güvenilirdir.",
+      "kismi": "7.1. KISMİ PUAN: 2. kaynağı seçen cevap 2 puan; tarihin yeni olduğunu yazan cevap 2, resmî kurumun hazırladığını yazan cevap 2 puan daha alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
-     }
+     },
+     "kok": "İran'ın bugünkü nüfusu için Zeynep'in kullanması gereken kaynağı yazınız. Seçiminizi tablodaki İKİ bilgiyle açıklayınız.",
+     "puan": 6,
+     "beklenen": "2. kaynak. Tarihi 2026'dır, bilgi günceldir. Hazırlayan resmî bir kurumdur, güvenilirdir.",
+     "label": "a",
+     "oy_no": "7.1."
     },
     {
-     "label": "b",
-     "kok": "İki kaynağın birlikte kullanılmasının bilgi toplamaya katkısını açıklayınız.",
-     "beklenen": "Bir kaynakta bulunan bilgi diğer kaynakla doğrulanabilir; güncellik ve güvenilirlik birlikte sağlanır.",
-     "puan": 4,
-     "surec_bileseni": "c",
-     "oy_no": "7.2.",
      "puanlama": {
       "tam": "7.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Bir kaynakta bulunan bilgi diğer kaynakla doğrulanabilir; güncellik ve güvenilirlik birlikte sağlanır.",
-      "kismi": "7.2. KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Bir kaynakta bulunan bilgi diğer kaynakla doğrulanabilir») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam_cevap": "Kullanılabilir. Ülkenin kıyısı olduğu deniz, nüfus gibi yıldan yıla değişen bir bilgi değildir.",
+      "kismi": "7.2. KISMİ PUAN: “Kullanılabilir” yazan cevap 1 puan; bu bilginin zamanla değişmediğini açıklayan cevap 3 puan daha alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
-     }
+     },
+     "kok": "İran'ın kıyısı olduğu denizi öğrenmek için 2008 tarihli ansiklopedinin kullanılıp kullanılamayacağını nedeniyle yazınız.",
+     "puan": 4,
+     "beklenen": "Kullanılabilir. Ülkenin kıyısı olduğu deniz, nüfus gibi yıldan yıla değişen bir bilgi değildir.",
+     "label": "b",
+     "oy_no": "7.2."
     }
    ],
    "puan": 10,
@@ -444,24 +460,54 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Farklı kaynaklar birlikte kullanılarak bilgi doğrulanır.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) 2. kaynak. Tarihi 2026'dır, bilgi günceldir. Hazırlayan resmî bir kurumdur, güvenilirdir. b) Kullanılabilir. Ülkenin kıyısı olduğu deniz, nüfus gibi yıldan yıla değişen bir bilgi değildir.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
-   "gorsel": "gorseller/O2_07.svg",
+   "gorsel": "gorseller/O2_07_g2.svg",
    "ek_uyaran": [
     "gorsel"
    ],
    "cizim": {
-    "tur": "görüş",
-    "tarif": "Ali ve Zeynep (V14)",
-    "kaynak": "vektör ders kitabı görseli + metin katmanı",
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Zeynep'in bulduğu kaynaklar",
+     "basliklar": [
+      "",
+      "1. kaynak",
+      "2. kaynak"
+     ],
+     "satirlar": [
+      [
+       "Türü",
+       "Basılı ansiklopedi",
+       "İnternet sitesi"
+      ],
+      [
+       "Hazırlayan",
+       "Uzman yazarlar",
+       "Resmî istatistik kurumu"
+      ],
+      [
+       "Tarihi",
+       "2008",
+       "2026"
+      ]
+     ]
+    },
+    "cizen": "kod",
     "sizdirma": "yok"
    },
    "no": 7,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "K4",
+   "baglam_alani": "kaynak karşılaştırma",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "konuşma balonlu resim üç soruda kullanılıyordu",
+   "yama": "372e21f1"
   },
   {
    "tur": "açık uçlu",
@@ -475,7 +521,7 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Hangi bilgiler doğrudan \"Kaydedilecek bilgi\" sütununa yazılabilir? Nedenini açıklayınız.",
+     "kok": "“Kaydedilecek bilgi” sütununa hemen yazılabilecek bilgileri nedeniyle yazınız.",
      "beklenen": "Başkent (Bağdat) ve dil (Arapça, Kürtçe). İki kaynakta aynıdır. Bilgiler 2, neden 2 puan.",
      "puan": 4,
      "surec_bileseni": "c",
@@ -483,13 +529,13 @@
      "puanlama": {
       "tam": "8.1. TAM PUAN (4 PUAN)",
       "tam_cevap": "Başkent (Bağdat) ve dil (Arapça, Kürtçe). İki kaynakta aynıdır. Bilgiler 2, neden 2 puan.",
-      "kismi": "8.1. KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Başkent (Bağdat) ve dil (Arapça, Kürtçe)») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "kismi": "8.1. KISMİ PUAN: Başkent ve dilin her biri 1 puan; iki kaynakta aynı olduklarını belirten neden 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Hangi bilgi doğrulanmalıdır? Bu bilgiyi nasıl doğrularsınız?",
+     "kok": "Doğrulanması gereken bilgiyi ve bu bilgiyi nasıl doğrulayacağınızı yazınız.",
      "beklenen": "Sınırı olan illerimiz. Güncel bir atlas ya da resmî bir kaynakla karşılaştırarak. Bilgi 2, yol 2 puan.",
      "puan": 4,
      "surec_bileseni": "c",
@@ -497,13 +543,13 @@
      "puanlama": {
       "tam": "8.2. TAM PUAN (4 PUAN)",
       "tam_cevap": "Sınırı olan illerimiz. Güncel bir atlas ya da resmî bir kaynakla karşılaştırarak. Bilgi 2, yol 2 puan.",
-      "kismi": "8.2. KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Sınırı olan illerimiz») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "kismi": "8.2. KISMİ PUAN: Sınır illerini yazan cevap 2 puan; atlas ya da resmî bir kaynağa bakmayı yazan cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Atlasta Irak ile sınırı olan illerimizin Hakkari ve Şırnak olduğunu gördünüz. Hangi kaynak hatalıdır? Doğru bilgiyi tabloya nasıl kaydedersiniz?",
+     "kok": "Atlasta Irak ile sınırı olan illerimizin Hakkâri ve Şırnak olduğunu gördünüz. Hatalı kaynağı ve tabloya yazacağınız doğru bilgiyi yazınız.",
      "beklenen": "2. kaynak hatalıdır (Mardin, Irak ile değil Suriye ile sınırdır). Sütuna \"Hakkari, Şırnak (Kaynak: atlas)\" yazılır. Kaynak 2, kayıt 2 puan.",
      "puan": 4,
      "surec_bileseni": "ç",
@@ -511,7 +557,7 @@
      "puanlama": {
       "tam": "8.3. TAM PUAN (4 PUAN)",
       "tam_cevap": "2. kaynak hatalıdır (Mardin, Irak ile değil Suriye ile sınırdır). Sütuna \"Hakkari, Şırnak (Kaynak: atlas)\" yazılır. Kaynak 2, kayıt 2 puan.",
-      "kismi": "8.3. KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («2. kaynak hatalıdır (Mardin, Irak ile değil Suriye ile…») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "kismi": "8.3. KISMİ PUAN: 2. kaynağın hatalı olduğunu yazan cevap 2 puan; iki ili doğru yazıp kaynağı eklemeyen kayıt 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -521,8 +567,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Kaynaklar arasında farklılık olan bilgiler doğrulanarak kaydedilir.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) Başkent (Bağdat) ve dil (Arapça, Kürtçe). İki kaynakta aynıdır. Bilgiler 2, neden 2 puan. b) Sınırı olan illerimiz. Güncel bir atlas ya da resmî bir kaynakla karşılaştırarak. Bilgi 2, yol 2 puan. c) 2. kaynak hatalıdır (Mardin, Irak ile değil Suriye ile sınırdır). Sütuna \"Hakkari, Şırnak (Kaynak: atlas)\" yazılır. Kaynak 2, kayıt 2 puan.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O2_08.svg",
@@ -538,7 +584,10 @@
    "no": 8,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "372e21f1"
   }
  ],
  "set_no": "O2"

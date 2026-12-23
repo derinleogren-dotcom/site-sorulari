@@ -6,190 +6,136 @@
  "kazanim": "Çevrim içi ortamlarda kişisel güvenliğini sağlayabilme",
  "baslik": "İnternette Güvendeyim",
  "sure": "2 ders saati",
- "bicim": "bireysel",
+ "bicim": "ikili",
  "sayfalar": [
   [
    {
-    "tip": "gorsel",
-    "ikon": "gozle",
-    "yonerge": "Ece’ye tanımadığı biri mesaj attı. Ece ne yaptı? Resimleri anlat ve yaz.",
-    "gorseller": [
-     {
-      "yol": "/mnt/project-files/gorseller/hayat_bilgisi/2/HB.2.2.2/HB.2.2.2_V01.png",
-      "kirp": [
-       0.0,
-       0.0,
-       0.5,
-       1.0
-      ]
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/hayat_bilgisi/2/HB.2.2.2/HB.2.2.2_V01.png",
-      "kirp": [
-       0.5,
-       0.0,
-       1.0,
-       1.0
-      ]
-     }
+    "tip": "tablo",
+    "baslik": [
+     "Şunu yaparsam",
+     "                              Ne olabilir?                              "
     ],
-    "gsutun": 50,
-    "gyuk": 30,
-    "satir": 2,
-    "cevap": "Ece mesajı yanıtlamadı, tableti annesine götürüp durumu anlattı."
+    "satir_yuk": 17,
+    "satirlar": [
+     [
+      "Yeşil düğmeye basarsam",
+      {
+       "cevap": "Bilgilerim istenebilir, zararlı bir şey inebilir."
+      }
+     ],
+     [
+      "Bir büyüğüme gösterirsem",
+      {
+       "cevap": "Bana yardım eder, ekranı birlikte kapatırız."
+      }
+     ]
+    ],
+    "ikon": "gozle",
+    "yonerge": "Oyun oynarken ekrana “Hediye kazandın!” yazısı çıktı. Tabloyu doldur.",
+    "gorsel": "gorseller/hayat_bilgisi/2/HB.2.2.2/HB.2.2.2_V03.png",
+    "gyuk": 54
    },
    {
     "tip": "gorsel",
-    "ikon": "isaretle",
-    "yonerge": "Hangileri kişisel bilgimizi gösteriyor? İnternette tanımadığımız kişilere söylenmez. Altına ✗ koy.",
+    "ikon": "dusun",
+    "yonerge": "Tanımadığın biri bunları öğrenirse seni bulabilir mi? Bulabilirse altına ✗ koy, bir tanesinin nedenini yaz.",
     "gorseller": [
      {
-      "yol": "/mnt/project-files/gorseller/hayat_bilgisi/2/HB.2.2.2/HB.2.2.2_V02.png",
+      "yol": "gorseller/hayat_bilgisi/2/HB.2.2.2/HB.2.2.2_V02.png",
       "kirp": [
        0.0,
        0.0,
        0.25,
        1.0
       ],
+      "etiket": "Evimin adresi",
       "bos": true,
       "cevap": "✗"
      },
      {
-      "yol": "/mnt/project-files/gorseller/hayat_bilgisi/2/HB.2.2.2/HB.2.2.2_V02.png",
+      "yol": "gorseller/hayat_bilgisi/2/HB.2.2.2/HB.2.2.2_V02.png",
       "kirp": [
        0.25,
        0.0,
        0.5,
        1.0
       ],
+      "etiket": "Telefonum",
       "bos": true,
       "cevap": "✗"
      },
      {
-      "yol": "/mnt/project-files/gorseller/hayat_bilgisi/2/HB.2.2.2/HB.2.2.2_V02.png",
+      "yol": "gorseller/hayat_bilgisi/2/HB.2.2.2/HB.2.2.2_V02.png",
       "kirp": [
        0.5,
        0.0,
        0.75,
        1.0
       ],
+      "etiket": "Okulum",
       "bos": true,
       "cevap": "✗"
      },
      {
-      "yol": "/mnt/project-files/gorseller/hayat_bilgisi/2/HB.2.2.2/HB.2.2.2_V02.png",
+      "yol": "gorseller/hayat_bilgisi/2/HB.2.2.2/HB.2.2.2_V02.png",
       "kirp": [
        0.75,
        0.0,
        1.0,
        1.0
       ],
+      "etiket": "Sevdiğim oyuncak",
       "bos": true,
       "cevap": ""
      }
     ],
     "gsutun": 25,
-    "gyuk": 20,
-    "cevap": "Ev adresi, telefon numarası, okulun adı ✗ (top kişisel bilgi değildir)"
-   },
-   {
-    "tip": "gorsel",
-    "genislik": "yarim",
-    "ikon": "dusun",
-    "yonerge": "Ekranda “Hediye kazandın!” yazıyor. Hangi düğmeye basmalısın?",
-    "gorsel": "/mnt/project-files/gorseller/hayat_bilgisi/2/HB.2.2.2/HB.2.2.2_V03.png",
-    "gyuk": 30,
-    "alt": [
-     {
-      "tip": "isaretle",
-      "secenekler": [
-       {
-        "metin": "Büyük yeşil düğmeye",
-        "dogru": false
-       },
-       {
-        "metin": "Küçük çarpıya, sonra büyüğüme söylerim",
-        "dogru": true
-       }
-      ]
-     }
-    ],
-    "cevap": "Küçük kapatma çarpısına basar, bir büyüğüne söyler."
-   },
-   {
-    "tip": "gorsel",
-    "genislik": "yarim",
-    "ikon": "dusun",
-    "yonerge": "Ayşe şifresini Kerem’e söylüyor. Doğru mu? Neden?",
-    "gorsel": "/mnt/project-files/gorseller/hayat_bilgisi/2/HB.2.2.2/HB.2.2.2_V04.png",
     "gyuk": 30,
     "satir": 2,
-    "cevap": "Yanlış. Şifre gizlidir; yalnız ailemizle paylaşılır."
+    "cevap": "Adres, telefon ve okul ✗. Örnek: “Okulumu bilirse çıkışta kapıya gelebilir.” Sevilen oyuncak tek başına yerini belli etmez."
    }
   ],
   [
    {
-    "tip": "gorsel",
-    "ikon": "isaretle",
-    "yonerge": "Tableti nerede kullanmak daha güvenli? Altına ✓ koy.",
-    "gorseller": [
-     {
-      "yol": "/mnt/project-files/gorseller/hayat_bilgisi/2/HB.2.2.2/HB.2.2.2_V05.png",
-      "kirp": [
-       0.0,
-       0.0,
-       0.5,
-       1.0
-      ],
-      "bos": true,
-      "cevap": ""
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/hayat_bilgisi/2/HB.2.2.2/HB.2.2.2_V05.png",
-      "kirp": [
-       0.5,
-       0.0,
-       1.0,
-       1.0
-      ],
-      "bos": true,
-      "cevap": "✓"
-     }
+    "tip": "tablo",
+    "baslik": [
+     "Ece’nin yazdığı",
+     "                      Güvenli hâli                      "
     ],
-    "gsutun": 50,
-    "gyuk": 28,
-    "cevap": "2. resim (salonda, annesinin yanında)"
-   },
-   {
-    "tip": "dy",
-    "ikon": "isaretle",
-    "yonerge": "Doğruysa D, yanlışsa Y harfini daire içine al.",
-    "ifadeler": [
-     {
-      "ifade": "Tanımadığım biri fotoğrafımı isterse gönderirim.",
-      "cevap": "Y"
-     },
-     {
-      "ifade": "Beni rahatsız eden bir mesajı aileme gösteririm.",
-      "cevap": "D"
-     },
-     {
-      "ifade": "Oyun indirmeden önce aileme sorarım.",
-      "cevap": "D"
-     },
-     {
-      "ifade": "Şifremi en yakın arkadaşıma söylerim.",
-      "cevap": "Y"
-     }
-    ]
+    "satir_yuk": 17,
+    "satirlar": [
+     [
+      "“Ben Ece. Lale Sokak’ta oturuyorum.”",
+      {
+       "cevap": "Hiç yanıt vermem, büyüğüme gösteririm."
+      }
+     ],
+     [
+      "“Annem evde yok, sen de gelsene.”",
+      {
+       "cevap": "Yazmam. Konuşmayı kapatır, anneme anlatırım."
+      }
+     ]
+    ],
+    "ikon": "yaz",
+    "yonerge": "Tanımadığı biri Ece’ye mesaj attı. Ece’nin yazmayı düşündüklerini düzelt.",
+    "gorsel": "gorseller/hayat_bilgisi/2/HB.2.2.2/HB.2.2.2_V01.png",
+    "kirp": [
+     0,
+     0,
+     0.5,
+     0.8145
+    ],
+    "gyuk": 44
    },
    {
     "tip": "cizim",
     "ikon": "grup",
-    "rozet": "Grupla",
-    "yonerge": "Grubunla “İnternette güvenlik kuralımız” afişi çizin. Bir kuralı büyük harflerle yazın.",
-    "yuk": 34,
-    "etiket": "Afişimiz"
+    "yonerge": "Ailenle tabletin yanına asılacak bir kural kartı yap. Kuralını yaz ve çiz.",
+    "rozet": "Ailemle",
+    "yuk": 44,
+    "etiket": "Bizim evin tablet kuralı",
+    "cevap": "Örnek: “Bilmediğim bir şey çıkarsa dokunmam, önce anneme sorarım.”"
    }
   ]
  ],
@@ -199,22 +145,36 @@
   "İnterneti büyüklerimin yanında kullanıyorum."
  ],
  "ogretmen": {
-  "amac": "Öğrenci çevrim içi ortamlarda kişisel bilgilerini korur, şüpheli mesaj ve açılır pencerelere karşı doğru davranışı seçer, bir yetişkinden yardım ister.",
+  "amac": "Öğrenci çevrim içi bir teklifin sonucunu düşünür, onu bulmaya yarayan bilgileri ayırır, riskli bir yanıtı düzeltir ve ev için kural üretir.",
   "materyal": [
-   "Boya kalemleri",
-   "A3 kâğıt (afiş)"
+   "Karton, boya kalemleri"
   ],
   "uygulama": [
-   "“İnternette ne yapıyorsunuz?” sorusuyla başlayın; korkutmadan, bilinçlendirerek konuşun.",
-   "2. görevde kişisel bilginin ne olduğunu örneklerle açıklayın; top kişisel bilgi değildir, ayırt etmeleri beklenir.",
-   "3. görevde “kazandın” gibi mesajların tuzak olabileceğini konuşun.",
-   "Altın kural: “Dur, kapat, bir büyüğüne söyle.” Tahtaya yazın.",
-   "7. görevde afişleri koridora asın."
+   "“Tablette neler yapmayı seviyorsun?” sorusuyla başlayın. Korkutmadan, çözüm göstererek konuşun.",
+   "1. görevde çocuğun suçlu olmadığını, böyle ekranların herkese çıkabildiğini söyleyin.",
+   "2. görevde ✗ kararının nedenini sorun. Şifrenin de kimseye söylenmeyeceğini, yalnız ailenin bildiğini ekleyin.",
+   "3. görevden sonra ikililer “Ece ile annesi” konuşmasını canlandırsın.",
+   "4. görevi eve gönderin; kartları ertesi gün paylaştırın."
   ],
   "farklilastirma": {
-   "destek": "4. görevde sözlü yanıt kabul edin.",
-   "zengin": "Öğrenci güçlü bir şifrenin özelliklerini araştırıp ailesine anlatsın."
+   "destek": "3. görevi sözlü yaptırın; öğrenci yalnız bir cümleyi yazsın.",
+   "zengin": "Öğrenci bir oyunda kullanabileceği, kendini belli etmeyen üç takma ad bulsun."
   },
-  "olcme": "Öğrenci kişisel bilgiyi ayırt edebiliyor mu? Şüpheli bir durumda bir yetişkine başvurmayı seçiyor mu?"
- }
+  "olcme": "Öğrenci kişisel bilgiyi ayırt edebiliyor mu? Şüpheli bir durumda bir yetişkine başvurmayı seçiyor mu?",
+  "kabul": [
+   "3. görev: “Seni tanımıyorum, konuşmak istemiyorum.” deyip büyüğe gösterme",
+   "2. görev: Oyuncağın fotoğrafında ev görünüyorsa onun da saklanması gerektiği açıklaması"
+  ],
+  "yanilgilar": [
+   {
+    "yanilgi": "Ekranda resmi olan kişiyi tanıyorum demektir.",
+    "soru": "Bir fotoğrafı başka biri de koyabilir mi?"
+   },
+   {
+    "yanilgi": "Büyüğüme söylersem tablet elimden alınır.",
+    "soru": "Ece söylemeseydi sorunu tek başına çözebilir miydi?"
+   }
+  ]
+ },
+ "etk_sinifi": "E3"
 }

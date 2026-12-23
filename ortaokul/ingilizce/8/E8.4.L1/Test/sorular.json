@@ -26,16 +26,16 @@
     "Speak louder, please."
    ],
    "cevap": "B",
-   "ilke": "'Hold on' = beklemek.",
-   "veri": "Zeynep'i çağırmak için bekletiyor.",
-   "sonuc": "Bekleyin.",
+   "ilke": "'Hold on' telefonda 'hatta kalın, biraz bekleyin' demektir.",
+   "veri": "Ardından gelen 'I'll get her' cümlesi, Zeynep'i çağırmaya gittiğini gösterir.",
+   "sonuc": "Anlamı 'Wait a moment, please.' ifadesidir.",
    "celdiriciler": {
-    "A": "Geri arama istemiyor; bekletiyor.",
-    "C": "Yanlış numara denmiyor.",
-    "D": "Sesi yükseltmek 'speak up'."
+    "A": "Beklemeyi, kapatıp sonra yeniden aramak olarak anlar ('call back').",
+    "C": "Aranan kişinin orada olmadığını sanır; oysa kardeşi Zeynep'i çağırıyor.",
+    "D": "'Hold on' ile sesi yükseltme isteği olan 'speak up'ı karıştırır."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/01.png",
    "cizim": {
     "tur": "resim",
@@ -43,7 +43,8 @@
     "tarif": "Emre salonda, Zeynep'in kız kardeşi mutfakta telefonda.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 2,
@@ -64,24 +65,24 @@
     "Can dialled the wrong number."
    ],
    "cevap": "D",
-   "ilke": "'Wrong number' anahtar ifade.",
-   "veri": "Pizzacı yerine bir ev açıyor.",
-   "sonuc": "Yanlış numara.",
+   "ilke": "Konuşmadaki sorun, karşı tarafın verdiği yanıttan anlaşılır.",
+   "veri": "Can pizzacıyı arıyor; yanıt: 'you have the wrong number. This is a house.'",
+   "sonuc": "Can yanlış numara çevirmiştir.",
    "celdiriciler": {
-    "A": "Dükkân değil, ev çıkıyor.",
-    "B": "Pil sorunu yok.",
-    "C": "Hat açıldı; meşgul değil."
+    "A": "'Sorry' sözcüğünden dükkânın kapalı olduğunu çıkarır; açan bir evdir.",
+    "B": "Telefon sorunlarını pille sınırlar; konuşma kesilmeden sürüyor.",
+    "C": "Hat meşgul olsaydı telefon hiç açılmazdı; bunu düşünmez."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/02.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T02.png",
    "cizim": {
     "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Can pizza siparişi veriyor; karşıda bir ev.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "Gemini/ChatGPT sahnesi + kodla yazı",
+    "tarif": "",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 3,
@@ -102,16 +103,17 @@
     "charge"
    ],
    "cevap": "A",
-   "ilke": "Çalan telefonu açmak = answer.",
-   "veri": "Pick up + Hello.",
-   "sonuc": "answer.",
+   "ilke": "'Pick up' ile 'answer the phone' aynı işi, çalan telefonu açmayı anlatır.",
+   "veri": "Telefon çalıyor, açıp 'Hello' diyoruz.",
+   "sonuc": "Boşluğa 'answer' gelir.",
    "celdiriciler": {
-    "B": "Kapatmak; tersi.",
-    "C": "Numara çevirmek; aramak.",
-    "D": "Şarj etmek."
+    "B": "'Pick up'ın tersini seçer; 'hang up' telefonu kapatmaktır.",
+    "C": "'Dial' numara çevirmektir; bunu arayan kişi yapar.",
+    "D": "Telefonla ilgili bildiği başka bir fiili seçer; ortada pil yoktur."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 4,
@@ -126,30 +128,31 @@
    "kok_tipi": "olumlu",
    "kok": "After school, Ali calls Elif's house, and Elif's mother answers. The two pictures show the phone call.\n\n**What does Elif's mother offer to do in the phone call?**",
    "secenekler": [
-    "To call Ali's mother",
+    "To call Ali back in the evening",
     "To bring Elif to the phone now",
     "To take a message for Elif",
-    "To give Ali Elif's new number"
+    "To give Ali another phone number"
    ],
    "cevap": "C",
-   "ilke": "'Can I take a message?' = mesaj alayım mı?",
-   "veri": "Elif dışarıda.",
-   "sonuc": "Mesaj almak.",
+   "ilke": "'Can I take a message?' cümlesi, not alıp iletme önerisidir.",
+   "veri": "Elif dışarıda ('she's out'); annesi Ali'nin sözünü iletmeyi öneriyor.",
+   "sonuc": "Anne, Elif için mesaj almayı öneriyor.",
    "celdiriciler": {
-    "A": "Böyle bir teklif yok.",
-    "B": "Elif evde değil.",
-    "D": "Numara verilmiyor."
+    "A": "Mesaj almayı geri arama sözüyle karıştırır.",
+    "B": "'She's out' ifadesinin evde olmadığını bildirdiğini atlar.",
+    "D": "Kişi yoksa başka numara verildiğini varsayar; numara geçmiyor."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/04.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T04.png",
    "cizim": {
     "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Ali sınıfta; Elif'in annesi salonda.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Annenin yanıtı yalnız görüşmenin ikinci resmindedir.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar",
+   "gorsel_islev": "Annenin yanıtı yalnız görüşmenin ikinci resmindedir."
   },
   {
    "no": 5,
@@ -170,16 +173,16 @@
     "Defne"
    ],
    "cevap": "B",
-   "ilke": "Half an hour = 30 dakika.",
-   "veri": "Can 10, Elif 45, Emre 30, Defne 20.",
-   "sonuc": "Emre.",
+   "ilke": "Konuşmadaki süre ifadesi grafikteki dakikaya çevrilir.",
+   "veri": "Half an hour = 30 dakika. Can 10, Elif 45, Emre 30, Defne 20.",
+   "sonuc": "30 dakikalık sütun Emre'ye aittir.",
    "celdiriciler": {
-    "A": "Can 10 dakika.",
-    "C": "Elif 45 dakika.",
-    "D": "Defne 20 dakika."
+    "A": "'Half' sözcüğünü en kısa süre gibi düşünür; Can 10 dakikadır.",
+    "C": "Yarım saati 45 dakika sanır, 'three quarters' ile karıştırır.",
+    "D": "Sütunu 30 yerine 20 çizgisinden okur."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/05.png",
    "cizim": {
     "tur": "grafik",
@@ -187,7 +190,8 @@
     "tarif": "Başlıklı grafik (dk): Can 10, Elif 45, Emre 30, Defne 20.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 6,
@@ -208,16 +212,17 @@
     "III and IV"
    ],
    "cevap": "A",
-   "ilke": "Kapanış ifadeleri.",
-   "veri": "Talk to you later, Bye for now.",
-   "sonuc": "I ve III.",
+   "ilke": "Bir görüşmeyi bitiren ifadeler vedalaşma ya da sonra konuşma bildirir.",
+   "veri": "I ve III veda ifadesidir; II bekletir, IV görüşmenin başında arayanı sorar.",
+   "sonuc": "Görüşmeyi bitirenler I ve III'tür.",
    "celdiriciler": {
-    "B": "II bekletmek için.",
-    "C": "İkisi de görüşme ortasında/başında.",
-    "D": "IV başta sorulur."
+    "B": "'Hold the line' ifadesini telefonu kapatmak sanır.",
+    "C": "'Please' geçen iki kibar cümleyi veda olarak düşünür.",
+    "D": "'Who's calling?' sorusunun başta sorulduğunu bilmez."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 7,
@@ -226,36 +231,39 @@
    "ogrenme_ciktisi": "E8.4.L1 Students will be able to understand phrases and related vocabulary items.",
    "beceri": "sözcük-görsel eşleme",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Defne is talking to her friend on the phone, but she has to stop quickly:\n\"Sorry, I can't talk long. My phone is going to switch off. I must charge it now.\"\n\n**Which of the pictures A–D shows Defne's problem?**",
+   "kok": "Defne's phone screen has broken. She lives in İzmir. She calls the phone company from her dad's phone, and the screen shows the words of the recorded voice.\n\n**Which number should Defne press?**",
    "secenekler": [
-    "A",
-    "B",
-    "C",
-    "D"
+    "one",
+    "two",
+    "three",
+    "four"
    ],
    "cevap": "D",
-   "ilke": "'Charge' = şarj; sorun pil.",
-   "veri": "Telefon kapanacak.",
-   "sonuc": "Pil (D).",
+   "ilke": "Menüdeki seçenek, arayanın hem işini hem de yerini karşılamalıdır.",
+   "veri": "İş: ekran onarımı (repair); yer: İzmir, yani İstanbul dışındaki şehirler.",
+   "sonuc": "Defne dört tuşuna basmalıdır.",
    "celdiriciler": {
-    "A": "Mektup; telefon sorunu değil.",
-    "B": "Bilet ilgisiz.",
-    "C": "Pizza ilgisiz."
+    "A": "Ekran kırılınca yeni telefon alınacağını düşünür; onarımı atlar.",
+    "B": "'Questions' sözcüğünü duyup her soru için iki tuşunu seçer.",
+    "C": "'Repair' sözcüğünü duyar duymaz karar verir, şehri denetlemez."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/07.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T07.png",
    "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "4 panel: mektup, bilet, pizza, pil.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Sesli menünün seçenekleri yalnız ekrandadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "telefoncunun sesli menüsü",
+   "gorsel_islev": "Sesli menünün seçenekleri yalnız ekrandadır."
   },
   {
    "no": 8,
@@ -270,22 +278,22 @@
    "kok_tipi": "olumlu",
    "kok": "In the afternoon, Defne finally reaches Ali on the phone. The two pictures show the start of their call.\n\n**Why couldn't Defne reach Ali in the morning, according to the call?**",
    "secenekler": [
-    "Ali's phone was broken.",
-    "Defne had the wrong number.",
-    "The line was busy because Ali's brother was on the phone.",
-    "Ali didn't want to talk to her."
+    "Ali's phone was broken all morning.",
+    "Defne dialled the wrong number.",
+    "Ali's brother was using the phone.",
+    "Ali was angry with his brother."
    ],
    "cevap": "C",
-   "ilke": "Hat meşgul = biri konuşuyor.",
-   "veri": "Kardeşi bir saat telefonda.",
-   "sonuc": "Hat meşguldü.",
+   "ilke": "Sebep, olayın hemen ardından verilen açıklamada aranır.",
+   "veri": "Defne sabah üç kez aramış; Ali'nin kardeşi bir saat telefonda konuşmuş.",
+   "sonuc": "Hat meşgul olduğu için ulaşamamıştır.",
    "celdiriciler": {
-    "A": "Kırık telefon yok.",
-    "B": "Numara doğru; kardeşi konuşuyordu.",
-    "D": "Özür diliyor; istemediği yok."
+    "A": "Ulaşılamayan telefonu bozuk sanır; telefon o sırada kullanılıyordu.",
+    "B": "Üç aramanın da yanlış numaraya yapıldığını düşünür; numara Ali'nindir.",
+    "D": "Ali'nin açıklamasını kardeşine kızgınlık diye yorumlar; Defne'den özür diliyor."
    },
    "uzun_sikli": true,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/08.png",
    "cizim": {
     "tur": "resim",
@@ -293,7 +301,8 @@
     "tarif": "Defne parkta, Ali salonda.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 9,
@@ -314,16 +323,16 @@
     "Mrs. Kaya must send a text message to Ms. Arslan."
    ],
    "cevap": "A",
-   "ilke": "Mesaj notunu okuma.",
-   "veri": "To: Kaya, From: Arslan, call back before 5.",
-   "sonuc": "Doğru seçenek.",
+   "ilke": "Mesaj notunda 'To' notun kime, 'From' kimden olduğunu gösterir.",
+   "veri": "To: Mrs. Kaya, From: Ms. Arslan, 'call me back before 5 p.m.'",
+   "sonuc": "Ms. Arslan saat beşten önce geri aranmak istiyor.",
    "celdiriciler": {
-    "B": "Arayan Arslan.",
-    "C": "Geri aranmak isteyen Arslan.",
-    "D": "Mesaj değil, geri arama."
+    "B": "'To' ile 'From' satırlarını yer değiştirerek okur.",
+    "C": "'Call me back' cümlesinde kimin arayacağını karıştırır.",
+    "D": "'Message' sözcüğünden yazılı mesaj istendiğini sanır."
    },
    "uzun_sikli": true,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/09.png",
    "cizim": {
     "tur": "belge",
@@ -331,7 +340,8 @@
     "tarif": "Telefon mesajı notu: Ms. Arslan'dan Mrs. Kaya'ya, 17.00'den önce geri ara.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 10,
@@ -352,24 +362,24 @@
     "He wants to leave a message."
    ],
    "cevap": "B",
-   "ilke": "'Hang up' = kapatmak; 'Don't hang up' = kapatma.",
-   "veri": "Bir sorusu daha var.",
-   "sonuc": "Hatta kalmasını.",
+   "ilke": "'Hang up' telefonu kapatmaktır; 'don't hang up' hatta kalmayı ister.",
+   "veri": "Can bir sorusu daha olduğunu söylüyor, dedesi 'I'm still here' diyor.",
+   "sonuc": "Can dedesinin hatta kalmasını istiyor.",
    "celdiriciler": {
-    "A": "'Don't hang up' tersini söylüyor.",
-    "C": "Şimdi konuşmak istiyor.",
-    "D": "Mesaj yok."
+    "A": "'Hang up' fiilini anlar, önündeki 'don't' sözcüğünü atlar.",
+    "C": "Ek sorunun başka bir aramada sorulacağını sanır.",
+    "D": "Dede zaten telefonda; mesaj bırakmaya gerek olmadığını düşünmez."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/10.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T10.png",
    "cizim": {
     "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Can odasında, dede köyde.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "Gemini/ChatGPT sahnesi + kodla yazı",
+    "tarif": "",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 11,
@@ -382,24 +392,28 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Mr. Yarar calls a company, and the secretary answers:\n\"Good morning, Yıldız Company. Who's calling, please?\"\n\n**What does the secretary want to learn?**",
+   "kok": "Mr. Yarar calls a big company:\nMr. Yarar: Hello. Can I speak to Ms. Selma Tok, please?\nOperator: One moment, please. I'll put you through.\n(music)\nWoman: Hello, Selma Tok speaking.\n\n**What does \"I'll put you through\" mean in this call?**",
    "secenekler": [
-    "The caller's phone number",
-    "The time of the meeting",
-    "The reason for the call",
-    "The name of the caller"
+    "I'll take a message for the person that you want.",
+    "I'll give you the number of the person that you want.",
+    "I'll call you back when the person is available.",
+    "I'll connect you to the person that you want."
    ],
    "cevap": "D",
-   "ilke": "'Who's calling?' = kim arıyor.",
-   "veri": "İsim.",
-   "sonuc": "Arayanın adı.",
+   "ilke": "Bilinmeyen ifade, konuşmanın devamında ne olduğuna bakılarak çözülür.",
+   "veri": "Operatör bu sözü söylüyor, müzik çalıyor, ardından Selma Tok konuşuyor.",
+   "sonuc": "'Put through' aranan kişiye bağlamak demektir.",
    "celdiriciler": {
-    "A": "Numara sorulmuyor.",
-    "B": "İlgisiz.",
-    "C": "Kim sorusu; neden değil."
+    "A": "Aranan kişinin yerinde olmadığını varsayar; Selma hemen yanıt veriyor.",
+    "B": "'Through' sözcüğünden yeni bir numara verileceğini çıkarır.",
+    "C": "Müzikli bekletmeyi, telefonun kapanması olarak yorumlar."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "şirket santrali",
+   "gorsel": null
   },
   {
    "no": 12,
@@ -408,36 +422,39 @@
    "ogrenme_ciktisi": "E8.4.L1 Students will be able to understand phrases and related vocabulary items.",
    "beceri": "mekân çıkarma",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ece's mum calls her while she is out, and Ece answers:\n\"Mum, can you speak up, please? I'm buying some fruit and vegetables for dinner, and there are a lot of people here.\"\n\n**Which of the pictures A–D shows where Ece is?**",
+   "kok": "Ece calls 112:\nOperator: 112, what's the emergency?\nEce: Hello, my name is Ece Demir. My neighbour fell down the stairs. He can't move his leg.\nThe operator fills in a form during the call.\n\n**What will the operator ask next?**",
    "secenekler": [
-    "A",
-    "B",
-    "C",
-    "D"
+    "Who's calling, please?",
+    "What happened to your neighbour?",
+    "Can you give me the address, please?",
+    "Can I have your phone number?"
    ],
    "cevap": "C",
-   "ilke": "Mekân ipuçları: meyve, sebze, kalabalık.",
-   "veri": "Alışveriş yeri.",
-   "sonuc": "Market (C).",
+   "ilke": "Sorulacak soru, formda boş kalan bilgiyi tamamlar.",
+   "veri": "Formda ad, olay ve numara dolu; adres satırı boş.",
+   "sonuc": "Operatör adresi sormalıdır.",
    "celdiriciler": {
-    "A": "Kütüphanede alışveriş yok.",
-    "B": "Parkta sebze alınmaz.",
-    "D": "Sınıfta alışveriş yok."
+    "A": "Formda arayanın adının yazılı olduğunu görmez.",
+    "B": "Olay satırının doldurulduğuna bakmaz.",
+    "D": "Numara satırının boş olduğunu varsayar; ekranda yazıyor."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/12.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T12.png",
    "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "4 mekân: kütüphane, park, market, sınıf.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Hangi bilginin eksik olduğu yalnız formdan görülür.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG9",
+   "baglam_alani": "112 acil çağrı",
+   "gorsel_islev": "Hangi bilginin eksik olduğu yalnız formdan görülür."
   },
   {
    "no": 13,
@@ -453,21 +470,22 @@
    "kok": "Yusuf meets his friend at school and says:\n\"I sent you a text message yesterday, but you didn't reply. Did you read it?\"\n\n**What did Yusuf do yesterday?**",
    "secenekler": [
     "He wrote a short message on the phone.",
-    "He made a video call.",
-    "He left a voice message.",
-    "He sent a letter by post."
+    "He made a video call from his phone.",
+    "He left a voice message on the phone.",
+    "He sent his friend a letter by post."
    ],
    "cevap": "A",
-   "ilke": "'Text message' = yazılı kısa mesaj.",
-   "veri": "Cevap gelmedi.",
-   "sonuc": "SMS.",
+   "ilke": "'Text message' telefondan yazılı olarak gönderilen kısa iletidir.",
+   "veri": "'I sent you a text message', 'you didn't reply', 'Did you read it?'; okunan bir ileti.",
+   "sonuc": "Yusuf dün telefondan kısa bir mesaj yazmıştır.",
    "celdiriciler": {
-    "B": "Görüntülü arama değil.",
-    "C": "Sesli değil, yazılı.",
-    "D": "Posta değil."
+    "B": "'Message' sözcüğünden görüntülü görüşmeyi anlar; 'read' ipucunu atlar.",
+    "C": "Sesli mesajla karıştırır; sesli mesaj okunmaz, dinlenir.",
+    "D": "'Sent' fiilini postayla ilişkilendirir, 'text' sözcüğünü atlar."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 14,
@@ -480,32 +498,28 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "In a podcast about families, Kerem talks about his grandma:\n\"My grandma doesn't use a mobile phone. So I write to her on paper, put it in an envelope and post it every month.\"\n\n**Which of the pictures I–IV shows how Kerem contacts his grandma?**",
+   "kok": "Kerem's uncle works on a ship. He leaves a voice message for Kerem on Monday:\n\"Hi Kerem! From tomorrow until Sunday we'll be at sea, so my mobile won't have any signal. There's Internet on the ship, but it's too slow for video calls. I can only read my e-mails in the evening. Talk to you soon!\"\n\n**How can Kerem contact his uncle on Thursday?**",
    "secenekler": [
-    "I",
-    "II",
-    "III",
-    "IV"
+    "By calling him on his mobile",
+    "By making a video call to him",
+    "By sending a text message to him",
+    "By writing an e-mail to him"
    ],
    "cevap": "D",
-   "ilke": "Kâğıt + zarf + posta = mektup.",
-   "veri": "Telefon yok.",
-   "sonuc": "Mektup (IV).",
+   "ilke": "Her iletişim yolu, mesajdaki koşullarla ayrı ayrı sınanır.",
+   "veri": "Perşembe denizde: telefon çekmiyor; internet yavaş, görüntülü arama olmuyor; akşam e-posta okunuyor.",
+   "sonuc": "Çalışan tek yol e-postadır.",
    "celdiriciler": {
-    "A": "Cep telefonu kullanmıyor.",
-    "B": "Radyo iletişim aracı değil.",
-    "C": "Pil ilgisiz."
+    "A": "Denizde sinyal olmadığını söyleyen cümleyi kaçırır.",
+    "B": "İnternet olduğunu duyar, yavaşlığın görüntülü aramayı engellediğini atlar.",
+    "C": "Yazılı iletinin sinyal istemediğini sanır; telefon hiç çekmiyor."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/14.png",
-   "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "I telefon, II radyo, III pil, IV mektup.",
-    "sizdirma": "Görselde cevap yazmaz.",
-    "durum": "cizildi"
-   }
+   "surum": 3,
+   "gorsel": null,
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "gemideki amca"
   },
   {
    "no": 15,
@@ -523,19 +537,19 @@
     "50%",
     "30%",
     "20%",
-    "100%"
+    "80%"
    ],
    "cevap": "B",
-   "ilke": "Sıklık zarfları + dilimler.",
-   "veri": "usually 50, sometimes 30, rarely 20.",
-   "sonuc": "30%.",
+   "ilke": "Sıklık zarfları büyükten küçüğe dizilip dilimlerle eşlenir.",
+   "veri": "usually (arama) %50, sometimes (mesaj) %30, rarely (görüntülü) %20.",
+   "sonuc": "Mesajların dilimi %30'dur.",
    "celdiriciler": {
-    "A": "En büyük dilim: arama (usually).",
-    "C": "En küçük: görüntülü (rarely).",
-    "D": "Bütün grafik."
+    "A": "'Usually' ile 'sometimes' sıklığını karıştırır.",
+    "C": "'Sometimes'ı en seyrek sanır; 'rarely' daha seyrektir.",
+    "D": "Aramayı ve mesajı birlikte toplar: 50 + 30."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/15.png",
    "cizim": {
     "tur": "grafik",
@@ -543,7 +557,8 @@
     "tarif": "Elif'in iletişim yolları pasta grafiği.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 16,
@@ -564,16 +579,16 @@
     "I, II and III"
    ],
    "cevap": "C",
-   "ilke": "Diyalogdan doğru bilgi.",
-   "veri": "Yusuf derste; Emre not alacak.",
-   "sonuc": "II ve III.",
+   "ilke": "Her öncül, iki resimdeki sözlerle ayrı ayrı sınanır.",
+   "veri": "Defne Yusuf için mesaj bırakmak istiyor; Yusuf derste; Emre 'Go ahead, I'm listening' diyor.",
+   "sonuc": "II ve III doğrudur; Defne Emre'yi değil Yusuf'u aradığı için I yanlıştır.",
    "celdiriciler": {
-    "A": "Defne Yusuf'u istiyor.",
-    "B": "I yanlış.",
-    "D": "I yanlış."
+    "A": "Telefonu açan kişiyi, aranan kişi sanır.",
+    "B": "Yusuf'un meşgul olduğunu bulur, 'Go ahead' ifadesinin mesaj almak olduğunu atlar.",
+    "D": "II ve III'ü doğru bulur, Defne'nin kimi aradığını denetlemez."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/16.png",
    "cizim": {
     "tur": "resim",
@@ -581,7 +596,8 @@
     "tarif": "Defne okul bahçesinde, Emre kütüphanede.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 17,
@@ -602,16 +618,17 @@
     "Can will phone Elif again after his piano lesson."
    ],
    "cevap": "D",
-   "ilke": "'Call back' = geri aramak.",
-   "veri": "Bir saat sonra.",
-   "sonuc": "Can Elif'i geri arayacak.",
+   "ilke": "'Call back' daha önce arayan kişiyi sonra geri aramaktır.",
+   "veri": "Can piyano dersinin ortasında; 'Can I call you back in an hour?' diyor, Elif kabul ediyor.",
+   "sonuc": "Can dersten sonra Elif'i arayacaktır.",
    "celdiriciler": {
-    "A": "Böyle bir plan yok.",
-    "B": "Bir saat sonra arayacak.",
-    "C": "Mesaj bırakılmıyor."
+    "A": "'Free' sorusunu davet sanır; derse katılma planı konuşulmuyor.",
+    "B": "'Call back' yerine hemen yazılı mesaj geleceğini düşünür.",
+    "C": "Can meşgul olduğu için mesaj bırakılacağını varsayar; ikisi zaten konuşuyor."
    },
    "uzun_sikli": true,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 18,
@@ -620,36 +637,39 @@
    "ogrenme_ciktisi": "E8.4.L1 Students will be able to understand phrases and related vocabulary items.",
    "beceri": "tabloyla dinleneni eşleme",
    "zorluk": "zor",
-   "uyaran": "tablo",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Three friends recorded how they contacted others yesterday (✓ = yes, ✗ = no). In a short recording, one of them says:\n\"Yesterday I called my grandma and sent a text message to my cousin. I didn't write any e-mails.\"\n\n**According to the table, who is speaking?**",
+   "kok": "Elif's phone was on silent this afternoon. Now she looks at the call list and says to her mum:\n\"I missed some calls. I'm going to ring back the person who tried to call me first.\"\n\n**Who is Elif going to call?**",
    "secenekler": [
-    "Elif",
-    "Can",
     "Emre",
-    "Nobody in the table"
+    "Defne",
+    "Zeynep",
+    "Can"
    ],
    "cevap": "A",
-   "ilke": "Tabloda tik/çarpı eşleme.",
-   "veri": "Elif: arama ✓, mesaj ✓, e-posta ✗.",
-   "sonuc": "Elif.",
+   "ilke": "İki ölçüt birlikte aranır: arama cevapsız olmalı ve cevapsızların en erkeni olmalı.",
+   "veri": "Cevapsızlar: Emre 15.50, Can 16.10, Zeynep 16.45. Defne'nin 15.30 araması yanıtlanmış.",
+   "sonuc": "Elif Emre'yi geri arayacak.",
    "celdiriciler": {
-    "B": "Can e-posta yazmış.",
-    "C": "Emre aramamış.",
-    "D": "Elif'in satırı uyuyor."
+    "B": "En erken aramayı bulur, onun yanıtlandığını görmez.",
+    "C": "Listenin en üstündeki aramayı ilk arama sanır.",
+    "D": "Yalnız cevapsız aramalara bakar, saatleri karşılaştırmaz."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/18.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T18.png",
    "cizim": {
-    "tur": "tablo",
-    "uretici": "kod (_onarim/kart8.py, 2. aşama)",
-    "tarif": "Adlı tablo: Can üçü de; Elif arama+mesaj; Emre mesaj+e-posta.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Aramaların saati ve durumu yalnız listededir.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "cevapsız aramalar",
+   "gorsel_islev": "Aramaların saati ve durumu yalnız listededir."
   },
   {
    "no": 19,
@@ -670,16 +690,17 @@
     "Bye for now. Talk to you later."
    ],
    "cevap": "B",
-   "ilke": "Arayan kişi kendini tanıtır ve kişiyi ister.",
-   "veri": "Arayan Ece.",
-   "sonuc": "Doğru açılış.",
+   "ilke": "Arayan kişi önce selam verir, kendini tanıtır ve kiminle konuşmak istediğini söyler.",
+   "veri": "Arayan Ece; telefonu Zeynep'in annesi açıyor.",
+   "sonuc": "Uygun ilk söz B'dir.",
    "celdiriciler": {
-    "A": "Bunu telefonu açan söyler.",
-    "C": "Arayan söylemez.",
-    "D": "Kapanış ifadesi."
+    "A": "Telefonu açanın söyleyeceği sözü arayana söyletir.",
+    "C": "'Wrong number' ifadesini telefonu açan kişi söyler; ev doğrudur.",
+    "D": "Konuşma başlamadan veda ifadesi kullanır."
    },
    "uzun_sikli": true,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 20,
@@ -692,32 +713,28 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Zeynep is at the beach and calls Can at home. The two pictures show their call.\n\n**What is the problem in this phone call?**",
+   "kok": "Zeynep is on a train to Eskişehir, and she calls Can:\nZeynep: Hi Can! I'm going to be at the station at ... (silence) ... with my cousin.\nCan: Sorry? You're breaking up. What time?\nZeynep: ... (silence) ... tunnels here. I'll send you a text!\n\n**Why does Zeynep decide to send a text?**",
    "secenekler": [
-    "Can can't find Zeynep's number.",
-    "Zeynep's battery is dead.",
-    "Zeynep can't hear Can well.",
-    "Can dialled the wrong number."
+    "Can doesn't know her new number.",
+    "Her phone battery is very low.",
+    "Can can't hear some of her words.",
+    "The people on the train are too noisy."
    ],
    "cevap": "C",
-   "ilke": "'Speak up' = daha yüksek sesle konuş.",
-   "veri": "Rüzgâr ve dalgalar.",
-   "sonuc": "Ses duyulmuyor.",
+   "ilke": "Kararın nedeni, konuşmada yaşanan iletişim sorunudur.",
+   "veri": "Sözlerin arası sessiz; Can 'You're breaking up' diyor; Zeynep tünellerin olduğunu söylüyor.",
+   "sonuc": "Can sözlerin bir bölümünü duyamıyor; bu yüzden mesaj yazılacak.",
    "celdiriciler": {
-    "A": "Numara sorunu yok.",
-    "B": "Pil değil; ses.",
-    "D": "Doğru kişi."
+    "A": "Sorunun numarada olduğunu sanır; ikisi konuşabiliyor.",
+    "B": "Kesilmeyi pile bağlar; Zeynep tünellerden söz ediyor.",
+    "D": "Trende gürültü olacağını varsayar; sorun sesin kesilmesidir."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/20.png",
-   "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Zeynep sahilde, Can salonda.",
-    "sizdirma": "Görselde cevap yazmaz.",
-    "durum": "cizildi"
-   }
+   "surum": 3,
+   "gorsel": null,
+   "duzeltme": "yenile",
+   "kurgu": "KG17",
+   "baglam_alani": "tünelden geçen tren"
   }
  ]
 }

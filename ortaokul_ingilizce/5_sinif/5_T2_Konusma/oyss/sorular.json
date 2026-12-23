@@ -40,21 +40,21 @@
      "puanlama": {
       "tam": "1.1. TAM PUAN (3 PUAN)",
       "tam_cevap": "Can I borrow your pencil, please?",
-      "kismi": "1.1. KISMİ PUAN: 'pencil' ve izin isteme anlamı var ama yapı eksik (ör. 'Give pencil please') ise 1 puan.",
-      "sifir": "SIFIR PUAN: Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+      "kismi": "1.1. KISMİ PUAN (1 PUAN)\n'pencil' ve izin isteme anlamı var ama yapı eksik (ör. 'Give pencil please') ise 1 puan.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "**Write what Ece says when she gives it.**",
+     "kok": "**Write what Ece says when she gives the pencil.**",
      "beklenen": "Sure, here you are.",
      "puan": 2,
      "oy_no": "1.2.",
      "puanlama": {
       "tam": "1.2. TAM PUAN (2 PUAN)",
       "tam_cevap": "Sure, here you are.",
-      "kismi": null,
-      "sifir": "SIFIR PUAN: Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+      "kismi": "1.2. KISMİ PUAN (1 PUAN)\nYalnız \"Yes\" ya da \"OK\" yazıp verme sözünü (\"Here you are\") eklemeyen cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
@@ -66,15 +66,28 @@
      "puanlama": {
       "tam": "1.3. TAM PUAN (1 PUAN)",
       "tam_cevap": "Thank you!",
-      "kismi": null,
-      "sifir": "SIFIR PUAN: Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+      "kismi": "1.3. KISMİ PUAN\nBu maddede kısmi puan yoktur.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "d",
+     "kok": "**Ece needs her pencil, too. Write what she can say to Emre politely and give a reason.**",
+     "beklenen": "Sorry, I need it. I have only one pencil. / Sorry, I'm drawing a picture with it.",
+     "puan": 3,
+     "oy_no": "1.4.",
+     "puanlama": {
+      "tam": "1.4. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Sorry, I need it. I have only one pencil. / Sorry, I'm drawing a picture with it.",
+      "kismi": "1.4. KISMİ PUAN (1 PUAN)\nYalnız \"No\" ya da \"Sorry\" yazıp neden bildirmeyen cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "puan": 6,
+   "puan": 9,
    "ilke": "Ödünç isteme diyaloğu.",
    "sonuc": "Bkz. alt maddelerin beklenen yanıtları ve puanlama.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/01.png",
    "cizim": {
     "tur": "resim",
@@ -83,7 +96,9 @@
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
    },
-   "kaynak": "Program ENG.5.2.S2 · Students can use the model/example for producing verbal content about the current content on “classroom life with classroom rules and language; school subjects; timetables; classroom objects; days of the week; time”. — dayanak"
+   "kaynak": "Program ENG.5.2.S2 · Students can use the model/example for producing verbal content about the current content on “classroom life with classroom rules and language; school subjects; timetables; classroom objects; days of the week; time”. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG6"
   },
   {
    "no": 2,
@@ -108,8 +123,8 @@
      "puanlama": {
       "tam": "2.1. TAM PUAN (2 PUAN)",
       "tam_cevap": "Sorry, I'm late. Can I come in?",
-      "kismi": null,
-      "sifir": "SIFIR PUAN: Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+      "kismi": "2.1. KISMİ PUAN (1 PUAN)\nYalnız \"Sorry\" ya da yalnız \"I'm late\" yazan, izin istemeyen cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
@@ -121,8 +136,8 @@
      "puanlama": {
       "tam": "2.2. TAM PUAN (2 PUAN)",
       "tam_cevap": "Can you repeat, please?",
-      "kismi": null,
-      "sifir": "SIFIR PUAN: Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+      "kismi": "2.2. KISMİ PUAN (1 PUAN)\n\"Again, please\" gibi isteği anlaşılan ama soru yapısı olmayan cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
@@ -134,16 +149,31 @@
      "puanlama": {
       "tam": "2.3. TAM PUAN (2 PUAN)",
       "tam_cevap": "How do you spell it?",
-      "kismi": null,
-      "sifir": "SIFIR PUAN: Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+      "kismi": "2.3. KISMİ PUAN (1 PUAN)\n\"Spell it\" gibi soru sözcüğü eksik cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "d",
+     "kok": "**Your friend says to the teacher, \"Give me a board marker!\" Write a better sentence and explain why it is better.**",
+     "beklenen": "Can I borrow a board marker, please? It is polite.",
+     "puan": 3,
+     "oy_no": "2.4.",
+     "puanlama": {
+      "tam": "2.4. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Can I borrow a board marker, please? It is polite.",
+      "kismi": "2.4. KISMİ PUAN (2 PUAN)\nKibar cümleyi doğru yazıp nedenini açıklamayan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "puan": 6,
+   "puan": 9,
    "ilke": "Sınıf dili kalıplarını duruma göre kullanma.",
    "sonuc": "Bkz. alt maddelerin beklenen yanıtları ve puanlama.",
-   "surum": 2,
-   "kaynak": "Program ENG.5.2.S3 · Students can organise a new verbal content on “classroom life with classroom rules and language; school subjects; timetables; classroom objects; days of the week; time” by speaking accurately, efficiently, and authentically. — dayanak"
+   "surum": 3,
+   "kaynak": "Program ENG.5.2.S3 · Students can organise a new verbal content on “classroom life with classroom rules and language; school subjects; timetables; classroom objects; days of the week; time” by speaking accurately, efficiently, and authentically. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG8"
   },
   {
    "no": 3,
@@ -161,15 +191,15 @@
    "parts": [
     {
      "label": "a",
-     "kok": "**Your pen friend asks: 'When do you have Music?' Write your answer.**",
+     "kok": "**Your pen friend asks, \"When do you have Music?\" Write your answer.**",
      "beklenen": "We have Music on Tuesday and Thursday.",
      "puan": 3,
      "oy_no": "3.1.",
      "puanlama": {
       "tam": "3.1. TAM PUAN (3 PUAN)",
       "tam_cevap": "We have Music on Tuesday and Thursday.",
-      "kismi": "3.1. KISMİ PUAN: Tuesday ve Thursday'den yalnız biri yazılmışsa 1 puan; iki gün doğru ama tam cümle değilse 2 puan.",
-      "sifir": "SIFIR PUAN: Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+      "kismi": "3.1. KISMİ PUAN (2 PUAN)\nTuesday ve Thursday'den yalnız biri yazılmışsa 1 puan; iki gün doğru ama tam cümle değilse 2 puan.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
@@ -181,15 +211,28 @@
      "puanlama": {
       "tam": "3.2. TAM PUAN (4 PUAN)",
       "tam_cevap": "On Friday we have English first. Then we have PE. (Her cümle 2 puan.)",
-      "kismi": "3.2. KISMİ PUAN: Cuma dersleri (English, PE) için yalnız bir doğru cümle 2 puan; iki ders doğru ama tek cümlede ise 3 puan.",
-      "sifir": "SIFIR PUAN: Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+      "kismi": "3.2. KISMİ PUAN (3 PUAN)\nCuma dersleri (English, PE) için yalnız bir doğru cümle 2 puan; iki ders doğru ama tek cümlede ise 3 puan.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "c",
+     "kok": "**Your pen friend says, \"Bring your sports shoes on Thursday!\" Explain if this is right or wrong. Use the timetable.**",
+     "beklenen": "It is wrong. We have PE on Friday, not on Thursday.",
+     "puan": 3,
+     "oy_no": "3.3.",
+     "puanlama": {
+      "tam": "3.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "It is wrong. We have PE on Friday, not on Thursday.",
+      "kismi": "3.3. KISMİ PUAN (1 PUAN)\n\"Wrong\" yazıp beden dersinin gününü belirtmeyen cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "puan": 7,
+   "puan": 10,
    "ilke": "Programdan sözlü/yazılı cevap.",
    "sonuc": "Bkz. alt maddelerin beklenen yanıtları ve puanlama.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/03.png",
    "cizim": {
     "tur": "tablo",
@@ -198,7 +241,9 @@
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
    },
-   "kaynak": "Program ENG.5.2.S4 · Students can construct a new verbal content on “classroom life with classroom rules and language; school subjects; timetables; classroom objects; days of the week; time” by speaking accurately, efficiently, and authentically. — dayanak"
+   "kaynak": "Program ENG.5.2.S4 · Students can construct a new verbal content on “classroom life with classroom rules and language; school subjects; timetables; classroom objects; days of the week; time” by speaking accurately, efficiently, and authentically. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 4,
@@ -216,15 +261,15 @@
    "parts": [
     {
      "label": "a",
-     "kok": "**Write the most common way.**",
+     "kok": "**Write how most students come to school.**",
      "beklenen": "by school bus",
      "puan": 2,
      "oy_no": "4.1.",
      "puanlama": {
       "tam": "4.1. TAM PUAN (2 PUAN)",
       "tam_cevap": "by school bus",
-      "kismi": null,
-      "sifir": "SIFIR PUAN: Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+      "kismi": "4.1. KISMİ PUAN\nBu maddede kısmi puan yoktur.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
@@ -236,15 +281,28 @@
      "puanlama": {
       "tam": "4.2. TAM PUAN (4 PUAN)",
       "tam_cevap": "Eleven students come by school bus. Six students come on foot. (Her cümle 2 puan.)",
-      "kismi": "4.2. KISMİ PUAN: Grafikteki bir sonucu (ör. by school bus 11, by car 7) doğru sayıyla veren tek cümle 2 puan; sayı yanlış ama ulaşım yolu doğru ise o cümle 1 puan.",
-      "sifir": "SIFIR PUAN: Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+      "kismi": "4.2. KISMİ PUAN (2 PUAN)\nGrafikteki bir sonucu (ör. by school bus 11, by car 7) doğru sayıyla veren tek cümle 2 puan; sayı yanlış ama ulaşım yolu doğru ise o cümle 1 puan.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "c",
+     "kok": "**Kerem says, \"More students come by bus than by car.\" Explain if he is right or wrong. Use two numbers.**",
+     "beklenen": "He is wrong. Four students come by bus, but seven students come by car.",
+     "puan": 3,
+     "oy_no": "4.3.",
+     "puanlama": {
+      "tam": "4.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "He is wrong. Four students come by bus, but seven students come by car.",
+      "kismi": "4.3. KISMİ PUAN (1 PUAN)\n\"Wrong\" yazıp grafikten sayı vermeyen cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "puan": 6,
+   "puan": 9,
    "ilke": "Anket sonucunu sunma.",
    "sonuc": "Bkz. alt maddelerin beklenen yanıtları ve puanlama.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/04.png",
    "cizim": {
     "tur": "grafik",
@@ -253,7 +311,9 @@
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
    },
-   "kaynak": "Program ENG.5.2.S5 · Students can reorganise (reconstruct) and use information about the “classroom life with classroom rules and language; school subjects; timetables; classroom objects; days of the week; time” to communicate with other people. — dayanak"
+   "kaynak": "Program ENG.5.2.S5 · Students can reorganise (reconstruct) and use information about the “classroom life with classroom rules and language; school subjects; timetables; classroom objects; days of the week; time” to communicate with other people. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG7"
   },
   {
    "no": 5,
@@ -278,8 +338,8 @@
      "puanlama": {
       "tam": "5.1. TAM PUAN (2 PUAN)",
       "tam_cevap": "She said hello. / She spoke clearly.",
-      "kismi": null,
-      "sifir": "SIFIR PUAN: Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+      "kismi": "5.1. KISMİ PUAN (1 PUAN)\nListede tik almış maddeyi yalnız sözcükle (\"hello\") yazan cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
@@ -291,15 +351,15 @@
      "puanlama": {
       "tam": "5.2. TAM PUAN (4 PUAN)",
       "tam_cevap": "She can look at the class. She can practise in front of her family. (Hedef 2 + yol 2.)",
-      "kismi": "5.2. KISMİ PUAN: Yalnız hedef (ör. 'She can look at the class') yazılmış, nasıl yapacağı yoksa 2 puan.",
-      "sifir": "SIFIR PUAN: Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+      "kismi": "5.2. KISMİ PUAN (2 PUAN)\nYalnız hedef (ör. 'She can look at the class') yazılmış, nasıl yapacağı yoksa 2 puan.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 6,
    "ilke": "Konuşma sürecini değerlendirme.",
    "sonuc": "Bkz. alt maddelerin beklenen yanıtları ve puanlama.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/05.png",
    "cizim": {
     "tur": "tablo",
@@ -308,7 +368,9 @@
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
    },
-   "kaynak": "Program ENG.5.2.S6 · Students can convey their knowledge, experiences, thoughts, and feelings related to the speaking-expression process about the current content, “classroom life with classroom rules and language; school subjects; timetables; classroom objects; days of the week; time” to communicate with other people in relation to themselves or others, both individually and/or with others. — dayanak"
+   "kaynak": "Program ENG.5.2.S6 · Students can convey their knowledge, experiences, thoughts, and feelings related to the speaking-expression process about the current content, “classroom life with classroom rules and language; school subjects; timetables; classroom objects; days of the week; time” to communicate with other people in relation to themselves or others, both individually and/or with others. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG4"
   }
  ]
 }

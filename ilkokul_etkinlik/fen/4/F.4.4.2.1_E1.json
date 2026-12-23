@@ -7,233 +7,48 @@
  "baslik": "Ölç, Karşılaştır!",
  "sure": "2 ders saati",
  "bicim": "deney",
+ "etk_sinifi": "E4",
  "sayfalar": [
   [
    {
     "tip": "gorsel",
-    "ikon": "isaretle",
-    "yonerge": "Araçları incele. Kartların harflerini doğru kutuya yaz.",
-    "gyuk": 22,
-    "gsutun": 16.6,
-    "gorseller": [
-     {
-      "yol": "/mnt/project-files/gorseller/fen/4/F.4.4.2.1/F.4.4.2.1_V01.png",
-      "kirp": [
-       0,
-       0,
-       0.3333,
-       0.5
-      ],
-      "etiket": "A"
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/fen/4/F.4.4.2.1/F.4.4.2.1_V01.png",
-      "kirp": [
-       0.3333,
-       0,
-       0.6667,
-       0.5
-      ],
-      "etiket": "B"
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/fen/4/F.4.4.2.1/F.4.4.2.1_V01.png",
-      "kirp": [
-       0.6667,
-       0,
-       1,
-       0.5
-      ],
-      "etiket": "C"
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/fen/4/F.4.4.2.1/F.4.4.2.1_V01.png",
-      "kirp": [
-       0,
-       0.5,
-       0.3333,
-       1
-      ],
-      "etiket": "D"
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/fen/4/F.4.4.2.1/F.4.4.2.1_V01.png",
-      "kirp": [
-       0.3333,
-       0.5,
-       0.6667,
-       1
-      ],
-      "etiket": "E"
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/fen/4/F.4.4.2.1/F.4.4.2.1_V01.png",
-      "kirp": [
-       0.6667,
-       0.5,
-       1,
-       1
-      ],
-      "etiket": "F"
-     }
-    ],
-    "alt": [
-     {
-      "tip": "siniflandir",
-      "gruplar": [
-       {
-        "ad": "Kütle ölçer",
-        "cevap": "A, B"
-       },
-       {
-        "ad": "Sıvı hacmi ölçer",
-        "cevap": "C, D"
-       },
-       {
-        "ad": "Kütle ya da hacim ölçmez",
-        "cevap": "E, F"
-       }
-      ],
-      "yuk": 10
-     }
-    ],
-    "cevap": "Kütle: A eşit kollu terazi, B dijital tartı · Hacim: C dereceli silindir, D ölçü kabı · Ölçmez: E cetvel (uzunluk), F termometre (sıcaklık)"
-   },
-   {
-    "tip": "gorsel",
-    "genislik": "yarim",
-    "ikon": "dusun",
-    "yonerge": "Terazide küçük taş ile büyük pamuk karşılaştırıldı. Hangisinin kütlesi daha büyük? Büyük görünen her madde daha mı ağırdır?",
-    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.4.2.1/F.4.4.2.1_V02.png",
-    "gyuk": 26,
-    "satir": 3,
-    "cevap": "Taşın kütlesi daha büyük (kefesi aşağıda). Hayır, büyük görünen madde her zaman daha ağır değildir."
-   },
-   {
-    "tip": "gorsel",
-    "genislik": "yarim",
-    "ikon": "yaz",
-    "yonerge": "Terazi dengede. Elmanın kütlesi kaç birim küptür?",
-    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.4.2.1/F.4.4.2.1_V03.png",
-    "gyuk": 26,
-    "satir": 3,
-    "cevap": "6 birim küp."
-   },
-   {
-    "tip": "gorsel",
     "ikon": "gozle",
-    "yonerge": "Dereceli silindirlerde su, süt ve yağ var. Her çentik 1 birimdir. Sıvıların hacimlerini yaz ve büyükten küçüğe sırala.",
-    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.4.2.1/F.4.4.2.1_V04.png",
-    "gyuk": 30,
-    "alt": [
-     {
-      "tip": "tablo",
-      "baslik": [
-       "Su",
-       "Süt",
-       "Yağ",
-       "Büyükten küçüğe"
-      ],
-      "satir_yuk": 10,
-      "satirlar": [
-       [
-        {
-         "cevap": "4 birim"
-        },
-        {
-         "cevap": "7 birim"
-        },
-        {
-         "cevap": "2,5 birim"
-        },
-        {
-         "cevap": "süt > su > yağ"
-        }
-       ]
-      ]
-     }
-    ],
-    "cevap": "Su 4, süt 7, yağ 2,5 birim; süt > su > yağ"
-   }
-  ],
-  [
-   {
-    "tip": "gorsel",
-    "ikon": "deney",
-    "yonerge": "Dereceli silindirde 4 çentik su vardı. İçine bir taş bırakılınca su 6. çentiğe çıktı. Taşın hacmi kaç birimdir? Nasıl buldun?",
+    "yonerge": "Önce ölçü okumayı dene: Taş bırakılınca su kaç çentik yükseldi? Taşın hacmini nasıl bulduğunu yaz.",
     "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.4.2.1/F.4.4.2.1_V06.png",
-    "gyuk": 28,
+    "gyuk": 44,
     "satir": 2,
-    "cevap": "2 birim. Suyun yükselmesi taşın hacmi kadardır: 6 − 4 = 2."
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "dusun",
-    "yonerge": "Aynı büyüklükteki tahta ve demir küpler teraziye kondu. Hacimlerini ve kütlelerini karşılaştır.",
-    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.4.2.1/F.4.4.2.1_V07.png",
-    "gyuk": 28,
-    "alt": [
-     {
-      "tip": "tablo",
-      "baslik": [
-       "",
-       "Tahta küp",
-       "Demir küp"
-      ],
-      "satir_yuk": 9,
-      "satirlar": [
-       [
-        "Hacim",
-        {
-         "cevap": "Eşit"
-        },
-        {
-         "cevap": "Eşit"
-        }
-       ],
-       [
-        "Kütle",
-        {
-         "cevap": "Daha küçük"
-        },
-        {
-         "cevap": "Daha büyük"
-        }
-       ]
-      ]
-     }
-    ],
-    "cevap": "Hacimleri eşit; demirin kütlesi daha büyük. Aynı hacimdeki farklı maddelerin kütleleri farklı olabilir."
+    "cevap": "Su 4. çentikten 6. çentiğe çıktı: 6 − 4 = 2. Taşın hacmi 2 çentiktir; su, taşın kapladığı yer kadar yükselir."
    },
    {
     "tip": "tablo",
-    "ikon": "grup",
+    "ikon": "deney",
+    "yonerge": "Üç cisim seç. Kütlelerini terazide, hacimlerini ölçü kabında ölç, sonuçları kaydet.",
     "rozet": "Grup",
-    "yonerge": "Ölçüm istasyonu! Grubunuzla üç cismin kütlesini terazide birim küp (ya da ataç) ile, hacmini taşırma yöntemiyle ölçün.",
-    "satir_yuk": 9,
+    "satir_yuk": 14,
     "baslik": [
      "Cisim",
-     "Kütlesi (birim küp)",
-     "Hacmi (çentik)"
+     "Tahminim: en ağırı 1, en hafifi 3",
+     "Kütlesi (birim küp ya da g)",
+     "Su: önce",
+     "Su: sonra",
+     "Hacmi (fark)"
     ],
     "satirlar": [
-     [
-      {
-       "cevap": "Örn. silgi"
-      },
-      {
-       "cevap": "2"
-      },
-      {
-       "cevap": "1"
-      }
-     ],
      [
       {
        "cevap": "Örn. taş"
       },
       {
-       "cevap": "5"
+       "cevap": "1"
+      },
+      {
+       "cevap": "8"
+      },
+      {
+       "cevap": "4"
+      },
+      {
+       "cevap": "6"
       },
       {
        "cevap": "2"
@@ -244,47 +59,168 @@
        "cevap": "Örn. bilye"
       },
       {
-       "cevap": "1"
+       "cevap": "3"
+      },
+      {
+       "cevap": "3"
+      },
+      {
+       "cevap": "4"
+      },
+      {
+       "cevap": "5"
       },
       {
        "cevap": "1"
+      }
+     ],
+     [
+      {
+       "cevap": "Örn. oyun hamuru"
+      },
+      {
+       "cevap": "2"
+      },
+      {
+       "cevap": "5"
+      },
+      {
+       "cevap": "4"
+      },
+      {
+       "cevap": "7"
+      },
+      {
+       "cevap": "3"
       }
      ]
     ],
     "alt": [
      {
       "tip": "metin",
-      "metin": "En büyük kütleli cisim: ______________   En büyük hacimli cisim: ______________"
+      "metin": "⚠ <b>Güvenlik:</b> Cismi suya yavaşça bırak, su sıçramasın. Kabı tepsinin üstünde tut, yere dökülen suyu hemen sil."
      }
     ],
-    "cevap": "Ölçümlere göre değişir."
+    "cevap": "Ölçümler seçilen cisimlere göre değişir."
+   },
+   {
+    "tip": "tablo",
+    "ikon": "dusun",
+    "yonerge": "Cisimlerini büyükten küçüğe sırala. İki sıralamayı karşılaştırıp farkı yaz.",
+    "satir_yuk": 11,
+    "baslik": [
+     "",
+     "Büyükten küçüğe",
+     "İki sıralama aynı mı, neden?"
+    ],
+    "satirlar": [
+     [
+      "Kütleye göre",
+      {
+       "cevap": "Örn. taş > hamur > bilye"
+      },
+      {
+       "cevap": "Aynı değil."
+      }
+     ],
+     [
+      "Hacme göre",
+      {
+       "cevap": "Örn. hamur > taş > bilye"
+      },
+      {
+       "cevap": "Hacmi büyük olanın kütlesi büyük olmayabilir."
+      }
+     ]
+    ],
+    "cevap": "Sıralama, 2. görevdeki ölçümlerle uyuşmalıdır."
+   }
+  ],
+  [
+   {
+    "tip": "gorsel",
+    "ikon": "dusun",
+    "yonerge": "Tahta ve demir küplerin büyüklükleri eşit. Marangoz hangisini daha kolay taşır? Kütle ve hacim sözcükleriyle açıkla.",
+    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.4.2.1/F.4.4.2.1_V07.png",
+    "gyuk": 50,
+    "satir": 2,
+    "cevap": "Tahta küpü. Hacimleri eşittir ama demirin kütlesi daha büyüktür; demirin olduğu kefe aşağıda."
+   },
+   {
+    "tip": "gorsel",
+    "ikon": "konus",
+    "yonerge": "Teraziye bak, pazarcının sözündeki yanlışı düzelt. Kendi ölçümlerinden de bir örnek ver.",
+    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.4.2.1/F.4.4.2.1_V02.png",
+    "gyuk": 50,
+    "alt": [
+     {
+      "tip": "yazi",
+      "satir": 3,
+      "balon": "Pazarcı: “Büyük olan her zaman daha ağırdır!”",
+      "cevap": "Yanlış. Resimde küçük taşın kütlesi, büyük pamuğun kütlesinden daha fazla. Örnek ölçüm: Hamurun hacmi taştan büyüktü ama kütlesi daha küçüktü."
+     }
+    ]
+   },
+   {
+    "tip": "yazi",
+    "ikon": "dusun",
+    "yonerge": "Başka bir grup aynı taşı ölçtü, farklı sonuç buldu. Bunun iki nedenini yaz.",
+    "satir": 2,
+    "cevap": "Örnek: Çentiğe göz hizasından bakmamış olabilirler. Taş ıslak kalmış ya da su dökülmüş olabilir. Terazi başta dengede olmayabilir."
    }
   ]
  ],
  "oz_degerlendirme": [
-  "Kütle ve hacim ölçen araçları tanıyorum.",
-  "Eşit kollu terazi ve dereceli silindirle ölçüm yapabiliyorum.",
-  "Maddelerin kütle ve hacimlerini karşılaştırabiliyorum."
+  "Bir cismin kütlesini ölçebiliyorum.",
+  "Bir cismin hacmini ölçebiliyorum.",
+  "Kütle ve hacim ölçümlerimi karşılaştırabiliyorum."
  ],
  "ogretmen": {
   "amac": "Öğrenci eşit kollu terazi ve dereceli silindir (taşırma) kullanarak farklı maddelerin kütle ve hacimlerini ölçer ve karşılaştırır.",
   "materyal": [
-   "Eşit kollu terazi (ya da askı terazisi)",
-   "Birim küpler ya da ataçlar",
-   "Dereceli silindir/ölçü kabı, su",
-   "Taş, silgi, bilye; tahta ve metal küp"
+   "Eşit kollu terazi ya da mutfak tartısı",
+   "Birim küp ya da ataç",
+   "Dereceli silindir ya da ölçü kabı, su, tepsi, bez",
+   "Taş, bilye, oyun hamuru gibi suda batan cisimler"
   ],
   "uygulama": [
-   "Bir avuç pamuk ve küçük bir taşı gösterip “Hangisi daha ağır?” diye tahmin aldırın.",
-   "1. görevde cetvel ve termometrenin başka büyüklükleri ölçtüğünü belirtin.",
-   "4-5. görevlerde çentik okurken göz hizasında bakılması gerektiğini gösterin.",
-   "5. görevde taşırma yöntemini sınıfta yapın.",
-   "7. görevde 4 istasyon kurun; suyun dökülmesine karşı tepsi kullanın."
+   "Bir avuç pamukla küçük bir taş gösterip “Hangisi daha ağır?” diye tahmin aldırın.",
+   "1. görevde silindirin çentiklerini sıfırdan başlayarak birlikte saydırın.",
+   "2. görevde tahmin sütunu ölçümden önce doldurulsun. Cisimler suda batan ve ıslanınca bozulmayan türden olsun.",
+   "Her grup teraziyi boşken dengelesin; çentiğe göz hizasından bakılsın.",
+   "4 ve 5. görevlerde terazide aşağı inen kefenin anlamını sorun.",
+   "6. görevde grupların gerçek ölçüm farklarını karşılaştırın."
   ],
   "farklilastirma": {
    "destek": "Öğrenci iki nesneyi önce ellerinde tartarak tahmin etsin, sonra terazide kontrol etsin.",
    "zengin": "Öğrenci aynı kütleli ama farklı hacimli iki cisim bulup göstersin."
   },
-  "olcme": "Öğrenci büyük görünenin daha ağır olduğu yanılgısını sürdürüyor mu? Çentikleri doğru okuyor mu? Kütle ile hacmi karıştırıyor mu?"
+  "olcme": "3 = Kütle ve hacmi doğru ölçüp kaydeder, iki sıralamayı karşılaştırıp hata kaynağı söyler. 2 = Ölçer ve sıralar, açıklaması eksiktir. 1 = Ölçümü yardımla yapar.",
+  "yanilgilar": [
+   {
+    "yanilgi": "Büyük cisim her zaman daha ağırdır.",
+    "soru": "Pamuk taştan büyük; terazinin hangi kefesi aşağıda?"
+   },
+   {
+    "yanilgi": "Kütle ile hacim aynı şeydir.",
+    "soru": "Hangisini teraziyle, hangisini ölçü kabıyla buldun?"
+   },
+   {
+    "yanilgi": "Taşın hacmi, suyun son geldiği çentiktir.",
+    "soru": "Taş yokken su kaçıncı çentikteydi?"
+   }
+  ],
+  "kabul": [
+   "Kütlenin ataç ya da gram ile verilmesi.",
+   "4. görevde “ikisini de zor taşır, demir daha zor” gibi doğru karşılaştırmalar."
+  ],
+  "cevaplar": [
+   "6 − 4 = 2 çentik. Su, taşın kapladığı yer kadar yükselir.",
+   "Ölçümler seçilen cisimlere göre değişir.",
+   "Sıralama, 2. görevdeki ölçümlerle uyuşmalıdır.",
+   "Tahta küpü. Hacimleri eşittir ama demirin kütlesi daha büyüktür; demirin olduğu kefe aşağıda.",
+   "Yanlış. Resimde küçük taşın kütlesi, büyük pamuğun kütlesinden daha fazla.",
+   "Örnek: Çentiğe göz hizasından bakmamış olabilirler. Taş ıslak kalmış ya da su dökülmüş olabilir."
+  ]
  }
 }

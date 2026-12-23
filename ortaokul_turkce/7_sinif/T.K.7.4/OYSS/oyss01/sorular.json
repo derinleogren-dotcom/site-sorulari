@@ -13,41 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Nil, \"Kelebekler\" konulu konuşmasına hazırlanırken aşağıdaki tabloyu doldurmuştur.",
+   "kok": "Nazlı, “Çöpe giden ekmek” konulu konuşmasına hazırlanırken önceden bildiklerini defterine yazmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Tablonun üç sütununun işlevini yazınız. Nil'in konuşmaya hazırlığın hangi aşamasında olduğunu tablodan bir kanıtla açıklayınız.",
-     "beklenen": "Biliyorum: ön bilgi; Öğrenmek istiyorum: araştırılacak sorular; Öğrendim: araştırma sonrası bilgiler. Nil araştırmaya henüz başlamamıştır, çünkü \"Öğrendim\" sütunu boştur.",
-     "puan": 6
+     "kok": "<b>Defterdeki bilgilerin her birinin hangi ön bilgi kaynağından geldiğini yazınız.</b>",
+     "beklenen": "1: kişisel yaşantı (anneannesinin evinde gördüğü iş). 2: önceki ders (fen dersi). 3: okuduğu bir kitap (roman). Kısmi puan: Doğru yazılan her kaynak 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "1: kişisel yaşantı (anneannesinin evinde gördüğü iş). 2: önceki ders (fen dersi). 3: okuduğu bir kitap (roman).",
+      "kismi": "Doğru yazılan her kaynak 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Nil'in araştırma yaptıktan sonra \"Öğrendim\" sütununa yazabileceği, sorularından birini cevaplayan bir bilgi yazınız.",
-     "beklenen": "Örn. Kanatlardaki parlak renkler düşmanları uyarır ya da kelebeğin çevresine karışıp gizlenmesini sağlar. / Kelebeklerin çoğu türe göre birkaç hafta ile birkaç ay arasında yaşar.",
-     "puan": 6
+     "kok": "<b>Bu bilgilerden birini seçiniz ve konuşmanın konusuna bağlayan bir cümle kurunuz.</b>",
+     "beklenen": "Bilgi ile ekmeğin çöpe gitmesi arasında ilişki kuran cümle. Örnek: “Anneannem bayat ekmeği tarhanaya katardı; onun evinde çöpe giden bir dilim bile görmedim.” Kısmi puan: Bilgiyi yineleyip konuya bağlamayan cümle 2 puan, bağı dolaylı kalan cümle 4 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Bilgi ile ekmeğin çöpe gitmesi arasında ilişki kuran cümle. Örnek: “Anneannem bayat ekmeği tarhanaya katardı; onun evinde çöpe giden bir dilim bile görmedim.”",
+      "kismi": "Bilgiyi yineleyip konuya bağlamayan cümle 2 puan, bağı dolaylı kalan cümle 4 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Üç sütunun işlevi; \"Öğrendim\" boş olduğu için araştırma öncesi aşama. b) Sorulardan birini cevaplayan doğru bilgi.",
-   "puanlama_anahtari": {
-    "tam": "a'da işlevler ve kanıtlı aşama, b'de soruyla ilişkili doğru bilgi: 12 puan.",
-    "kismi": "a: işlevler 3 + aşama 3; b: bilgi doğru ama soruyla ilişkisizse 3.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "BİÖ tablosu (Nil, Kelebekler): Biliyorum — tırtıldan dönüşür; Öğrenmek istiyorum — ne kadar yaşar, kanat renkleri neye yarar; Öğrendim — boş.",
+    "tur": "defter",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T7_K4_OYSS_01.png"
+    "cizen": "belge.py"
    },
    "kod": "T7_K4_OYSS_01",
    "ogrenme_ciktisi": "T.K.7.4. Konuşmasında ön bilgilerinden yararlanabilme",
    "hafta": "1. Tema · 1-2. hafta · ön bilgiden yararlanma",
    "no": 1,
-   "gorsel": "gorseller/T7_K4_OYSS_01.png"
+   "gorsel": "gorseller/T7_K4_OYSS_01_v2.png",
+   "gorsel_islev": "Bilgiler yalnız defterdedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -55,41 +59,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Zehra, tarih kulübündeki ikinci sunumuna hazırlanmaktadır.",
+   "kok": "Kaya tırmanışı kulübünün tanıtım gününde Baran, eğitmenin elindeki düzeneği ilk kez gören ortaokul öğrencilerine anlatacaktır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Zehra'nın bu haftaki konuşmasında hangi ön bilgi kaynağından yararlanabileceğini yazınız ve bunun dinleyicilere yararını açıklayınız.",
-     "beklenen": "Önceki sunumdan (geçen haftaki Lale Devri sunumu); dinleyiciler yeni konuyu bildikleri bir bilgiye bağlayarak daha kolay anlar.",
-     "puan": 6
+     "kok": "<b>Sahnedeki düzeneği, dinleyicilerin günlük yaşamdan bildiği bir eşyaya ya da duruma bağlayarak anlatan bir cümle yazınız.</b>",
+     "beklenen": "Tepedeki halkadan geçen ip bir ucu çekilince öteki ucu yükseltir. Örnek: “Kuyudan kova çeker gibi düşünün; ipin bu ucunu aşağı çektikçe öteki uçtaki tırmanıcı güvende kalır.” (Bayrak direği, perde ipi gibi benzer örnekler kabul edilir.) Kısmi puan: Bilinen bir eşya söyleyip düzenekle ortak yönünü belirtmeyen cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Tepedeki halkadan geçen ip bir ucu çekilince öteki ucu yükseltir. Örnek: “Kuyudan kova çeker gibi düşünün; ipin bu ucunu aşağı çektikçe öteki uçtaki tırmanıcı güvende kalır.” (Bayrak direği, perde ipi gibi benzer örnekler kabul edilir.)",
+      "kismi": "Bilinen bir eşya söyleyip düzenekle ortak yönünü belirtmeyen cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Yeni konuyu geçen haftaki sunuma bağlayan bir giriş cümlesi yazınız.",
-     "beklenen": "Örn. Geçen hafta lalelerle süslenen İstanbul'u gezmiştik; bugün aynı dönemde İstanbul'da kurulan ilk Türk matbaasını tanıyacağız.",
-     "puan": 6
+     "kok": "<b>Seçtiğiniz eşyanın ya da durumun bu dinleyicilere neden uygun olduğunu ve düzeneğin hangi özelliğini açıkladığını yazınız.</b>",
+     "beklenen": "Uygunluk: Dinleyicilerin çoğu onu görmüş ya da kullanmıştır. Özellik: İpin halkadan geçip iki ucu birbirine bağlaması, bir ucun hareketinin ötekini etkilemesi. Kısmi puan: Uygunluk 3 puan, açıklanan özellik 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Uygunluk: Dinleyicilerin çoğu onu görmüş ya da kullanmıştır. Özellik: İpin halkadan geçip iki ucu birbirine bağlaması, bir ucun hareketinin ötekini etkilemesi.",
+      "kismi": "Uygunluk 3 puan, açıklanan özellik 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Önceki sunum; yeni bilgiyi bilinenle ilişkilendirme. b) İki konuyu bağlayan giriş cümlesi.",
-   "puanlama_anahtari": {
-    "tam": "a'da kaynak ve yarar, b'de bağ kuran giriş: 12 puan.",
-    "kismi": "a: kaynak 3 + yarar 3; b: bağ kurulmamışsa 2.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Tarih kulübü sunum programı: geçen hafta Zehra \"Lale Devri'nde İstanbul\", bu hafta Zehra \"İbrahim Müteferrika ve ilk Türk matbaası\".",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "kompoze.py (kart)",
-    "kaynak": "gorseller/T7_K4_OYSS_02.png"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T7_K4_OYSS_02",
    "ogrenme_ciktisi": "T.K.7.4. Konuşmasında ön bilgilerinden yararlanabilme",
    "hafta": "1. Tema · 1-2. hafta · ön bilgiden yararlanma",
    "no": 2,
-   "gorsel": "gorseller/T7_K4_OYSS_02.png"
+   "gorsel": "gorseller/T7_K4_OYSS_02_v2.png",
+   "gorsel_islev": "Düzeneğin nasıl çalıştığı yalnız sahnede görülür.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -97,41 +105,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Mehmet, sınıfta yapacağı konuşma için aşağıdaki zaman çizelgesini hazırlamıştır.",
+   "kok": "Aynı konuşma iki ayrı topluluğa yapılacaktır. Konuşmacı, topluluklarla ilgili bilgileri bir tabloya yazmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Mehmet'in bu çizelgeyle hangi ön bilgi kaynağından yararlandığını yazınız ve konuşması için uygun bir başlık öneriniz.",
-     "beklenen": "Kişisel yaşantısından. Başlık örn. \"Kitaplarla Büyüdüm\" / \"Okurluktan Yazarlığa\".",
-     "puan": 6
+     "kok": "<b>“Rüzgârdan elektrik üretme” konulu konuşmaya her topluluk için hangi ön bilgiden yararlanarak başlanabileceğini yazınız.</b>",
+     "beklenen": "Balıkçılar: rüzgârın yönünü ve gücünü denizde izlemeleri ya da yelken kullanmaları. İlkokul öğrencileri: fırıldak yapmaları. Kısmi puan: Her topluluk için tablodan doğru seçilen bilgi 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Balıkçılar: rüzgârın yönünü ve gücünü denizde izlemeleri ya da yelken kullanmaları. İlkokul öğrencileri: fırıldak yapmaları.",
+      "kismi": "Her topluluk için tablodan doğru seçilen bilgi 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Çizelgedeki dönemlerden birini kullanarak dinleyicilerin ilgisini çekecek bir giriş cümlesi yazınız.",
-     "beklenen": "Örn. Altı yaşımdayken annemin okuduğu masallar bitmesin diye uyumamak için gözlerimi zorla açık tutardım.",
-     "puan": 6
+     "kok": "<b>Bu topluluklardan biri için, seçtiğiniz ön bilgiyi konuya bağlayan iki cümlelik bir giriş yazınız.</b>",
+     "beklenen": "Bilinen durum ile rüzgârın bir şeyi döndürmesi ya da itmesi ilişkilendirilmelidir. Örnek (öğrenciler): “Yaptığınız fırıldağı pencereye tutunca döner. Tepedeki dev türbinler de aynı rüzgârla döner, ama dönerken elektrik üretir.” Kısmi puan: Bilinen durumu anlatıp elektrik üretmeye bağlamayan giriş 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Bilinen durum ile rüzgârın bir şeyi döndürmesi ya da itmesi ilişkilendirilmelidir. Örnek (öğrenciler): “Yaptığınız fırıldağı pencereye tutunca döner. Tepedeki dev türbinler de aynı rüzgârla döner, ama dönerken elektrik üretir.”",
+      "kismi": "Bilinen durumu anlatıp elektrik üretmeye bağlamayan giriş 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Kişisel yaşantı; uygun başlık. b) Çizelgeden bir döneme dayanan ilgi çekici giriş.",
-   "puanlama_anahtari": {
-    "tam": "a'da kaynak ve başlık, b'de çizelgeye dayalı giriş: 12 puan.",
-    "kismi": "a: kaynak 3 + başlık 3; b: çizelgeyle ilişki 3 + ilgi çekicilik 3.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Zaman çizelgesi: Mehmet'in \"Kitapla yolculuğum\" — 6 yaş annesinin masalları, 8 yaş ilk kendi okuduğu kitap, 10 yaş kütüphane üyeliği, 12 yaş ilk öyküsü.",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T7_K4_OYSS_03.png"
+    "cizen": "belge.py"
    },
    "kod": "T7_K4_OYSS_03",
    "ogrenme_ciktisi": "T.K.7.4. Konuşmasında ön bilgilerinden yararlanabilme",
    "hafta": "1. Tema · 1-2. hafta · ön bilgiden yararlanma",
    "no": 3,
-   "gorsel": "gorseller/T7_K4_OYSS_03.png"
+   "gorsel": "gorseller/T7_K4_OYSS_03_v2.png",
+   "gorsel_islev": "Toplulukların bildikleri yalnız tablodadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -139,41 +151,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "20 kişilik 8/B sınıfında her öğrenci konuşmalarında en çok yararlandığı tek ön bilgi kaynağını belirtmiştir.",
+   "kok": "Eski bir köy oyununu anlatacak olan Yavuz, konuşmasından önce dinleyicilerine bu oyunla ilgili ne bildiklerini sormuştur. Her dinleyici tek yanıt vermiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "En çok ve en az yararlanılan kaynakları yazınız; her birini seçen öğrenci sayısını hesaplayınız.",
-     "beklenen": "En çok kişisel yaşantı: %40 → 8 öğrenci; en az izlenen belgesel: %15 → 3 öğrenci.",
-     "puan": 6
+     "kok": "<b>Yavuz’un oyunun kurallarını baştan anlatmasının gerekip gerekmediğini, grafikteki bir veriyle gerekçelendirerek yazınız.</b>",
+     "beklenen": "Gerekir. Oyunun kurallarını bilenler yalnız 5 kişidir; 30 dinleyicinin 25’i kuralları bilmiyor. Kısmi puan: “Gerekir.” deyip veri göstermeyen cevap 2 puan, veriyi yanlış okuyan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Gerekir. Oyunun kurallarını bilenler yalnız 5 kişidir; 30 dinleyicinin 25’i kuralları bilmiyor.",
+      "kismi": "“Gerekir.” deyip veri göstermeyen cevap 2 puan, veriyi yanlış okuyan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Belgeselden yararlanmanın konuşmaya bir katkısını yazınız ve bunu bir konu örneğiyle açıklayınız.",
-     "beklenen": "Örn. Görsel ve güncel bilgi sağlar: \"Kutup ayıları\" konuşmasında bir belgeselde görülen erimiş buzullar dinleyiciye somut biçimde aktarılabilir.",
-     "puan": 6
+     "kok": "<b>Grafikteki en kalabalık topluluğun bildiğinden yararlanarak Yavuz’un konuşmasına bir giriş cümlesi yazınız.</b>",
+     "beklenen": "En kalabalık topluluk, oyunun yalnız adını duymuş 16 kişidir. Örnek: “Çoğunuz çelik çomağın adını duymuşsunuz; bugün o çeliğin nasıl havalandığını göreceksiniz.” Kısmi puan: Topluluğu doğru bulan 3 puan, onların bildiğine dayanan giriş cümlesi 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "En kalabalık topluluk, oyunun yalnız adını duymuş 16 kişidir. Örnek: “Çoğunuz çelik çomağın adını duymuşsunuz; bugün o çeliğin nasıl havalandığını göreceksiniz.”",
+      "kismi": "Topluluğu doğru bulan 3 puan, onların bildiğine dayanan giriş cümlesi 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
-   "puan": 11,
-   "beklenen": "a) Kişisel yaşantı 8, belgesel 3. b) Belgeselin katkısı ve örnek.",
-   "puanlama_anahtari": {
-    "tam": "a'da iki kaynak ve doğru sayılar, b'de katkı ve örnek: 12 puan.",
-    "kismi": "a: kaynaklar 2 + sayılar 4; b: katkı 3 + örnek 3.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "puan": 12,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Etiketli pasta grafik: 8/B (20 öğrenci) ön bilgi kaynakları — kişisel yaşantı %40, okunan kitap %25, önceki dersler %20, izlenen belgesel %15.",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T7_K4_OYSS_04.png"
+    "cizen": "belge.py"
    },
    "kod": "T7_K4_OYSS_04",
    "ogrenme_ciktisi": "T.K.7.4. Konuşmasında ön bilgilerinden yararlanabilme",
    "hafta": "1. Tema · 1-2. hafta · ön bilgiden yararlanma",
    "no": 4,
-   "gorsel": "gorseller/T7_K4_OYSS_04.png"
+   "gorsel": "gorseller/T7_K4_OYSS_04_v2.png",
+   "gorsel_islev": "Dinleyicilerin yanıtları yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -181,21 +197,23 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Doğayı korumak\" konulu kısa bir konuşma metni yazınız. Metninizde en az üç farklı ön bilgi kaynağından (kişisel yaşantı, okuduğunuz bir kitap/öykü, önceki bir ders, izlediğiniz bir belgesel vb.) yararlanınız; her ön bilgiyi konunuzla anlamlı biçimde ilişkilendiriniz ve kullandığınız kaynağın türünü ilgili cümlenin sonunda ayraç içinde belirtiniz.",
+   "kok": "“Beklemeyi öğrenmek” konulu bir konuşma metni yazınız. <b>Metninizde bir yaşantınızdan, okuduğunuz ya da izlediğiniz bir eserden ve bir derste öğrendiğiniz bilgiden yararlanınız; her birini konuya bağlayan bir cümle kurunuz.</b> Yararlandığınız her ön bilginin altını çiziniz ve türünü ayraç içinde belirtiniz.",
    "parts": [],
-   "puan": 53,
-   "beklenen": "Üç farklı ön bilgi kaynağını konuyla ilişkilendiren konuşma metni.",
+   "puan": 52,
+   "beklenen": "Beklemekle ilgili bir düşünce ve onu destekleyen üç ayrı kaynaktan ön bilgi. Örnek: “Fasulyemi her sabah topraktan çıkarıp bakardım, o yüzden hiç büyümedi. (yaşantı) Beklemek, bir şeyi kendi hâline bırakabilmekmiş.” Ders bilgisi doğru olmalı, her bilgi konuya bağlanmalıdır.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Üç farklı kaynak (18); konuyla ilişkilendirme (18); kaynak türünü belirtme (6); bütünlük ve yazım (11).",
-    "sifir": "Metin yok."
+    "tam": "Üç kaynaktan ön bilgi (18), her birinin konuya bağlanması (18), türlerin doğru belirtilmesi (6), bütünlük ile yazım ve noktalama (10): 52 puan.",
+    "kismi": "Her kaynak 6 puan, her bağlantı 6 puan, her doğru tür 2 puandır. Aynı kaynaktan iki bilgi yazılmışsa yalnız biri sayılır; konuya bağlanmayan bilgi bağlantı puanı almaz.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 140,
    "kod": "T7_K4_OYSS_05",
    "ogrenme_ciktisi": "T.K.7.4. Konuşmasında ön bilgilerinden yararlanabilme",
    "hafta": "1. Tema · 1-2. hafta · ön bilgiden yararlanma",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile",
+   "gorsel": null
   }
  ],
  "set_no": "01"

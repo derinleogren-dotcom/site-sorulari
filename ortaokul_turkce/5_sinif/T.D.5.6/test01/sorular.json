@@ -14,41 +14,42 @@
     "metin",
     "çıkarım"
    ],
-   "uyaran": "resim",
+   "uyaran": "görsel",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir kısa filmin açılış sahnesinde kamera, evin giriş holünde bir süre bekliyor.\n\n<b>Bu sahneden çıkarılabilecek en uygun sonuç hangisidir?</b>",
+   "kok": "Bir çizgi filmin ilk sahnesinde bakkalın önü gösterilmektedir. Sahnede hiç konuşma yoktur.\n\n<b>Bu sahneden aşağıdakilerden hangisi çıkarılır?</b>",
    "secenekler": [
-    "Hava güneşli ve sıcaktır.",
-    "Evde kimse yaşamamaktadır.",
-    "Dışarıda yağmur yağmaktadır ve biri az önce eve girmiştir.",
-    "Kapı uzun zamandır açılmamıştır."
+    "Sokakta kuvvetli bir rüzgâr esmektedir.",
+    "Bakkal, dükkânını başka yere taşımaktadır.",
+    "Bakkal, dükkânının önünü yıkamaktadır.",
+    "Sokakta bir şenlik kutlanmaktadır."
    ],
-   "cevap": "C",
-   "ilke": "Çıkarım, açıkça söylenmeyeni ipuçlarından bulmaktır.",
-   "veri": "Islak şemsiye ve su birikintisi yağmuru; taze çamurlu ayak izleri birinin girdiğini gösterir.",
-   "sonuc": "Doğru cevap C'dir.",
+   "cevap": "A",
+   "ilke": "İzlenen bir sahnede açıkça söylenmeyen bilgi, görünen ipuçları birleştirilerek bulunur.",
+   "sonuc": "Tente şişmiş, şemsiye ters dönmüş, gazeteler havalanmıştır. Elma kasası devrilmiştir. Bu ipuçlarının hepsini kuvvetli rüzgâr açıklar. Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Ters ilişki: ayak izleri vardır.",
-    "A": "Ters ilişki: şemsiye ıslaktır.",
-    "D": "Ters ilişki: biri az önce girmiştir."
+    "B": "Dışarıdaki dağınık eşyaya bakıp taşınma düşünür; eşyalar taşınmamakta, rüzgârda savrulmaktadır.",
+    "C": "Dükkânın önündeki telaşı temizlik sanır; sahnede su, kova ya da süpürge yoktur.",
+    "D": "Havada uçuşan şeyleri kutlama süsü sayar; uçanlar gazete ile şemsiyedir, kutlama yapan kimse yoktur."
    },
    "beceri": "görüntüden çıkarım",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K4 çıkarım",
-   "gorsel": "gorseller/T5_D6_V01.png",
+   "gorsel": "gorseller/T5_D6_001_v2.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Evin girişi: kapının yanında ıslak şemsiye, altında su birikintisi; yerde koridora giden çamurlu ayak izleri.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.D.5.6/T5_D6_V01.png"
+    "cizen": "Claude (kodla çizim) + belge.py"
    },
    "no": 1,
    "kod": "T5_D6_001",
    "ogrenme_ciktisi": "T.D.5.6. Basit çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım"
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım",
+   "kurgu": "KG3",
+   "baglam_alani": "bakkalın önü",
+   "gorsel_islev": "Havanın durumu yalnız sahnedeki ipuçlarından anlaşılır.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "orta",
@@ -57,41 +58,42 @@
     "metin",
     "ipucu"
    ],
-   "uyaran": "resim",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Filmi izleyen Tuna, eve giren kişinin nereye gittiğini merak ediyor.\n\n<b>Eve giren kişinin evin içine doğru ilerlediğini gösteren ipucu hangisidir?</b>",
+   "kok": "Bir filmde baba, kızına büyük bir kutu uzatmaktadır. Kız, kutuda <b>bisiklet</b> olduğunu daha açmadan anlamıştır.\n\n<b>Kutuda ne olduğunu en açık biçimde sezdiren söz aşağıdakilerden hangisidir?</b>",
    "secenekler": [
-    "Kapının rengi",
-    "Koridora doğru giden çamurlu ayak izleri",
-    "Şemsiyenin rengi",
-    "Kapı kolunun biçimi"
+    "“Bugün senin günün”",
+    "“Önce kaskını tak”",
+    "“Bahçeye çıkaralım”",
+    "“Pedallar biraz sert”"
    ],
-   "cevap": "B",
-   "ilke": "Çıkarımda doğrudan ilgili ipucu seçilir.",
-   "veri": "Ayak izleri kapıdan koridora doğru sıralanmıştır.",
-   "sonuc": "Doğru cevap B'dir.",
+   "cevap": "D",
+   "ilke": "Güçlü bir ipucu, yalnız tek bir sonuca götüren ipucudur.",
+   "sonuc": "Kutudan patenden topa kadar pek çok şey çıkabilir. Pedal ise bu seçeneklerin içinde yalnız bisiklette bulunur. Bu yüzden en açık ipucu pedallarla ilgili sözdür. Doğru cevap D'dir.",
    "celdiriciler": {
-    "A": "Doğru ama ilgisiz: ilerlemeyi göstermez.",
-    "C": "Doğru ama ilgisiz: ilerlemeyi göstermez.",
-    "D": "Doğru ama ilgisiz: ilerlemeyi göstermez."
+    "A": "Armağan verildiğini anlamayı yeterli bulur; bu söz kutunun içindekini belirtmez.",
+    "B": "Kaskı yalnız bisikletle eşler; kask paten ya da kaykay için de takılır.",
+    "C": "Dışarıda kullanılan her şeyi bisiklet sayar; top ya da salıncak da bahçede kullanılabilir."
    },
    "beceri": "ipucu seçme",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K4b ipucu",
-   "gorsel": "gorseller/T5_D6_V01.png",
+   "gorsel": "gorseller/T5_D6_002_v2.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Evin girişi: kapının yanında ıslak şemsiye, altında su birikintisi; yerde koridora giden çamurlu ayak izleri.",
+    "tur": "diyalog",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.D.5.6/T5_D6_V01.png"
+    "cizen": "belge.py"
    },
    "no": 2,
    "kod": "T5_D6_002",
    "ogrenme_ciktisi": "T.D.5.6. Basit çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım"
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım",
+   "kurgu": "KG18",
+   "baglam_alani": "kutudaki sürpriz",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "kolay",
@@ -100,41 +102,42 @@
     "metin",
     "kim"
    ],
-   "uyaran": "resim",
+   "uyaran": "tablo",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Videoda anne mutfağa girince şaşkınlıkla \"Tabaktaki köfteler nereye gitti?\" diye soruyor.\n\n<b>Kareye göre köfteleri en büyük olasılıkla kim yemiştir?</b>",
+   "kok": "Bir radyo oyununda dinleyici, olayın yerini ve zamanını yalnız seslerden anlamaktadır.\n\n<b>Tabloya göre olay nerede ve ne zaman geçmektedir?</b>",
    "secenekler": [
-    "Anne",
-    "Köpek",
-    "Babası",
-    "Komşu"
+    "Sabah erken, bir kümeste",
+    "Akşamüstü, bir kümeste",
+    "Sabah erken, bir pazarda",
+    "Akşamüstü, bir pazarda"
    ],
-   "cevap": "B",
-   "ilke": "İpuçları birleştirilerek olayın faili çıkarılır.",
-   "veri": "Tabak boş, kırıntılar var; mutfakta yalnızca köpek bulunuyor.",
-   "sonuc": "Doğru cevap B'dir.",
+   "cevap": "A",
+   "ilke": "Dinlenen metinde yer ve zaman, sesler ile sözler birleştirilerek bulunur.",
+   "sonuc": "Horoz sesi ve “Günaydın” sözü sabahı gösterir. Gıdaklama ve sıcak yumurtalar olayın kümeste geçtiğini gösterir. Doğru cevap A'dır.",
    "celdiriciler": {
-    "A": "Ters ilişki: anne şaşırmıştır.",
-    "C": "Doğru ama ilgisiz: karede yoktur.",
-    "D": "Doğru ama ilgisiz: karede yoktur."
+    "B": "Yeri doğru bulur; günün yeni başladığını gösteren horoz sesini ve “Günaydın” sözünü atlar.",
+    "C": "Zamanı doğru bulur; yumurta sözünü alışverişle eşler ama satıcı sesi yoktur.",
+    "D": "Yumurtaları satılık sanır; hem “Günaydın” sözünü hem tavuk seslerini gözden kaçırır."
    },
    "beceri": "fail çıkarımı",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K2 belirleme",
-   "gorsel": "gorseller/T5_D6_V02.png",
+   "gorsel": "gorseller/T5_D6_003_v2.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Mutfak: masada boş tabak ve kırıntılar; masanın yanında köpek.",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.D.5.6/T5_D6_V02.png"
+    "cizen": "belge.py"
    },
    "no": 3,
    "kod": "T5_D6_003",
    "ogrenme_ciktisi": "T.D.5.6. Basit çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım"
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım",
+   "kurgu": "KG15",
+   "baglam_alani": "komşu kümes",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "orta",
@@ -143,41 +146,42 @@
     "metin",
     "olumsuz"
    ],
-   "uyaran": "resim",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kok": "Annenin mutfağa girince sorduğu \"Tabaktaki köfteler nereye gitti?\" sorusunu duyan Ela, sahneyle ilgili çıkarımlar yapıyor.\n\n<b>Sahneden ve annenin sözünden aşağıdakilerin hangisi <u>çıkarılamaz</u>?</b>",
+   "kok": "Bir öykü kaydında Umut ile dedesi telefonda konuşmaktadır.\n\n<b>Bu konuşmadan aşağıdakilerin hangisi <u>çıkarılamaz</u>?</b>",
    "secenekler": [
-    "Köpeğin adı Pamuk'tur.",
-    "Tabakta daha önce yiyecek vardı.",
-    "Anne köftelerin yendiğini bilmiyordu.",
-    "Mutfakta köpek dışında kimse yoktur."
+    "Umut, dedesinin evinin önündedir.",
+    "Umut, dedesi için kaygılanmıştır.",
+    "Dede, sevinçli bir olay yaşamaktadır.",
+    "Dede, bebeğe bir armağan almıştır."
    ],
-   "cevap": "A",
-   "ilke": "Çıkarım, ipuçlarına dayanmalıdır.",
-   "veri": "Köpeğin adıyla ilgili hiçbir ipucu yoktur.",
-   "sonuc": "Doğru cevap A'dır.",
+   "cevap": "D",
+   "ilke": "Çıkarım, konuşmada dayanağı bulunan sonuçtur; dayanağı olmayan bilgi yalnız tahmindir.",
+   "sonuc": "Zil sözü Umut’un kapıda olduğunu, sorusu kaygısını, doğum haberi sevinci gösterir. Armağanla ilgili hiçbir ipucu yoktur; bu bilgi konuşmadan çıkarılamaz. Doğru cevap D'dir.",
    "celdiriciler": {
-    "B": "Ters ilişki: kırıntılar ve sözler gösterir.",
-    "C": "Ters ilişki: şaşkınlığı gösterir.",
-    "D": "Ters ilişki: karede görülür."
+    "A": "Umut’un yerini belirsiz sanır; zili çalıp kapıda beklediğini söylemesi bunu gösterir.",
+    "B": "Kaygının adı geçmediği için eler; “Hastane mi? Ne oldu sana?” sözü bunu sezdirir.",
+    "C": "Hastaneyi yalnız hastalıkla eşler; dede bir bebeğin doğduğunu haber vermektedir."
    },
    "beceri": "dayanaksız çıkarım",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K3 olumsuz",
-   "gorsel": "gorseller/T5_D6_V02.png",
+   "gorsel": "gorseller/T5_D6_004_v2.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Mutfak: masada boş tabak ve kırıntılar; masanın yanında köpek.",
+    "tur": "diyalog",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.D.5.6/T5_D6_V02.png"
+    "cizen": "belge.py"
    },
    "no": 4,
    "kod": "T5_D6_004",
    "ogrenme_ciktisi": "T.D.5.6. Basit çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım"
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım",
+   "kurgu": "KG10",
+   "baglam_alani": "telefon konuşması",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "kolay",
@@ -186,41 +190,42 @@
     "metin",
     "zaman"
    ],
-   "uyaran": "resim",
+   "uyaran": "görsel",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Okul hayatını anlatan bir videonun sınıfta geçen sahnesi aşağıdadır.\n\n<b>Sahnedeki ipuçlarına göre sınıfta hangi zaman dilimi yaşanmaktadır?</b>",
+   "kok": "Bir belgeselin ilk karesinde bir ağacın altı gösterilmektedir.\n\n<b>Bu kareden önce ne yapılmış olmalıdır?</b>",
    "secenekler": [
-    "Okulun bittiği akşam saati",
-    "Sabah ilk ders",
-    "Öğle yemeği arası",
-    "Gece"
+    "Ağaç silkelenip dut toplanmıştır.",
+    "Ağacın dalları budanıp istiflenmiştir.",
+    "Ağacın altında çamaşır kurutulmuştur.",
+    "Ağacın gövdesi mor renge boyanmıştır."
    ],
-   "cevap": "C",
-   "ilke": "Zaman, saat ve etkinlik ipuçlarından çıkarılır.",
-   "veri": "Saat 12.30'dur; öğrenciler beslenme kutularını açmış, sandviç yiyor.",
-   "sonuc": "Doğru cevap C'dir.",
+   "cevap": "A",
+   "ilke": "Bir sahnenin sonucuna bakılarak ondan önce ne olduğu çıkarılabilir.",
+   "sonuc": "Bez, dutlar yere düşmesin diye serilmiştir. Sırık dalları silkelemeye yarar. Dolu sepet ve beze düşmüş dutlar, meyvelerin toplandığını gösterir. Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Grafik okuma hatası: saat öğleni gösterir.",
-    "A": "Grafik okuma hatası: öğrenciler sınıftadır.",
-    "D": "Grafik okuma hatası: hava aydınlıktır."
+    "B": "Ağacın altındaki uzun sırığı budama aracı sanır; yerde kesilmiş dal yoktur.",
+    "C": "Yere serili bezi çamaşır sanır; bezin üstü dökülmüş dutlarla kaplıdır.",
+    "D": "Bezdeki mor lekeleri boya sanır; ağacın gövdesi doğal rengindedir, boya kabı yoktur."
    },
    "beceri": "zaman çıkarımı",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K10 zaman",
-   "gorsel": "gorseller/T5_D6_V03.png",
+   "gorsel": "gorseller/T5_D6_005_v2.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sınıf: duvar saati 12.30; masada açık beslenme kutusu ve sandviç; iki öğrenci karşılıklı oturuyor.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.D.5.6/T5_D6_V03.png"
+    "cizen": "Claude (kodla çizim) + belge.py"
    },
    "no": 5,
    "kod": "T5_D6_005",
    "ogrenme_ciktisi": "T.D.5.6. Basit çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım"
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım",
+   "kurgu": "KG6",
+   "baglam_alani": "dut ağacı",
+   "gorsel_islev": "Olayın ipuçları yalnız sahnededir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "orta",
@@ -229,30 +234,29 @@
     "metin",
     "durum"
    ],
-   "uyaran": "resim",
+   "uyaran": "metin",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Yerel televizyonun okul haberinde bu görüntülere yer verildi.\n\n<b>Görüntüdeki ipuçlarına göre okulda ne yapılmaktadır?</b>",
+   "kok": "Haber sunucusu şöyle demektedir: “Kasabada itfaiye erleri botla çalışıyor. Alt katlarda oturanlar komşularının üst katlardaki evlerine geçti. Köprünün iki yanında araçlar bekletiliyor.”\n\n<b>Dinleyici bu haberden aşağıdakilerden hangisini çıkarmalıdır?</b>",
    "secenekler": [
-    "Sıradan bir ders yapılmaktadır.",
-    "Bir kutlama ya da tören düzenlenmektedir.",
-    "Okul tatile girdiği için boştur.",
-    "Bahçede futbol maçı oynanmaktadır."
+    "Evlerde yangın çıkmış, itfaiye söndürmüştür.",
+    "Dere taşmış, yollar su altında kalmıştır.",
+    "Köprü çökmüş, araçlar dereye düşmüştür.",
+    "Köprü onarılmış, yeniden geçişe açılmıştır."
    ],
    "cevap": "B",
-   "ilke": "Ortamdaki nesneler yaşanan durumu gösterir.",
-   "veri": "Bayrak dizileri, balonlar, kürsü ve sıraya dizilmiş öğrenciler tören ipuçlarıdır.",
-   "sonuc": "Doğru cevap B'dir.",
+   "ilke": "Olayın adı söylenmese de ayrıntıların hepsini birden açıklayan durum bulunabilir.",
+   "sonuc": "Bot suyun yükseldiğini, üst katlara geçmek alt katların su aldığını gösterir. Araçların bekletilmesi yolun kapandığını bildirir. Üçünü birlikte açıklayan olay taşkındır. Doğru cevap B'dir.",
    "celdiriciler": {
-    "A": "Ters ilişki: süsleme ve kürsü vardır.",
-    "C": "Ters ilişki: öğrenciler oradadır.",
-    "D": "Grafik okuma hatası: top ve kale yoktur."
+    "A": "İtfaiyeyi yalnız yangınla eşler; yangında botla çalışılmaz ve üst katlara çıkılmaz.",
+    "C": "Bekleyen araçlardan kaza çıkarır; araçların köprünün iki yanında durduğu söylenmiştir.",
+    "D": "Köprü sözünden onarım çıkarır; geçişe açılan köprünün iki yanında araç bekletilmez."
    },
    "beceri": "durum çıkarımı",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K8 durum",
-   "gorsel": "gorseller/T5_D6_V04.png",
+   "gorsel": null,
    "cizim": {
     "tur": "resim",
     "tarif": "Okul bahçesi: bayrak dizileri ve balonlar; öğretmen kürsüde; öğrenciler sıra hâlinde.",
@@ -263,7 +267,10 @@
    "no": 6,
    "kod": "T5_D6_006",
    "ogrenme_ciktisi": "T.D.5.6. Basit çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım"
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım",
+   "kurgu": "KG3",
+   "baglam_alani": "akşam bülteni",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "kolay",
@@ -272,30 +279,29 @@
     "metin",
     "tahmin"
    ],
-   "uyaran": "resim",
+   "uyaran": "metin",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Haberi izleyen Eda, kürsüdeki öğretmenin ne yaptığını tahmin etmeye çalışıyor.\n\n<b>Kürsüdeki öğretmenin bu sırada en çok ne yapıyor olması beklenir?</b>",
+   "kok": "Bir videoda şunlar görülür: “Kara bulutlar tepeye yaklaşır. Dede önce göğe, sonra ipte asılı çamaşırlara bakar. Ardından telaşla eve seslenir.”\n\n<b>Dede büyük olasılıkla ne söylemektedir?</b>",
    "secenekler": [
-    "Bahçeyi süpürüyordur.",
-    "Öğrencilere sınav kâğıdı dağıtıyordur.",
-    "Törende öğrencilere bir konuşma yapıyordur.",
-    "Balonları patlatıyordur."
+    "“Çabuk olun, çiçekleri sulayalım!”",
+    "“Çabuk olun, sofrayı dışarı kuralım!”",
+    "“Çabuk olun, çamaşırları toplayalım!”",
+    "“Çabuk olun, uçurtmaları çıkaralım!”"
    ],
    "cevap": "C",
-   "ilke": "Kişinin konumu ve ortam, yaptığı işi çıkarmayı sağlar.",
-   "veri": "Kürsü konuşma yapılan yerdir; öğrenciler karşısında sıradadır.",
-   "sonuc": "Doğru cevap C'dir.",
+   "ilke": "Kahramanın baktığı yer ve davranışı, ne düşündüğünü sezdirir.",
+   "sonuc": "Kara bulutlar yağmurun yaklaştığını gösterir. Dede hemen ardından çamaşırlara bakmış ve telaşlanmıştır. Çamaşırların ıslanmasını önlemek istemektedir. Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Doğru ama ilgisiz: ipucu yoktur.",
-    "A": "Doğru ama ilgisiz: ipucu yoktur.",
-    "D": "Doğru ama ilgisiz: ipucu yoktur."
+    "A": "Bahçe işini düşünür; yağmur yağacaksa çiçekleri sulamaya gerek kalmaz.",
+    "B": "Açık havada olmaya bakar; kara bulutlar gelirken sofra dışarı kurulmaz.",
+    "D": "Göğe bakmayı uçurtmayla eşler; dedenin ikinci baktığı yer çamaşırlardır."
    },
    "beceri": "davranış çıkarımı",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K7 tahmin",
-   "gorsel": "gorseller/T5_D6_V04.png",
+   "gorsel": null,
    "cizim": {
     "tur": "resim",
     "tarif": "Okul bahçesi: bayrak dizileri ve balonlar; öğretmen kürsüde; öğrenciler sıra hâlinde.",
@@ -306,7 +312,10 @@
    "no": 7,
    "kod": "T5_D6_007",
    "ogrenme_ciktisi": "T.D.5.6. Basit çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım"
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım",
+   "kurgu": "KG17",
+   "baglam_alani": "bulut izleme",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "orta",
@@ -315,41 +324,42 @@
     "metin",
     "duygu"
    ],
-   "uyaran": "resim",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Videoda küçük kız şöyle diyor: \"Babaanne bak, sonunda geldi! Bir aydır her gün takvime bakıyordum.\"\n\n<b>Kızın bu andaki duygusu en çok hangisidir?</b>",
+   "kok": "İrem, annesinin gönderdiği sesli mesajların yazıya dökülmüş hâlini okumaktadır.\n\n<b>Bu mesajlardan anneyle ilgili aşağıdakilerden hangisi çıkarılır?</b>",
    "secenekler": [
-    "Kıskançlık",
-    "Korku",
-    "Sevinç ve kavuşma heyecanı",
-    "Pişmanlık"
+    "Kaplumbağayı aradığı için yorgundur.",
+    "Kaplumbağa kaçtığı için kızgındır.",
+    "Kaplumbağaya marul aldığı için gururludur.",
+    "Kaplumbağayı bulduğu için sevinçlidir."
    ],
-   "cevap": "C",
-   "ilke": "Duygu, sözlerden ve durumdan çıkarılır.",
-   "veri": "\"Sonunda geldi\" ve bir ay takvime bakması, özlemle beklediğini ve sevindiğini gösterir.",
-   "sonuc": "Doğru cevap C'dir.",
+   "cevap": "D",
+   "ilke": "Dinlerken yalnız sözlere değil, gülme ve nefes gibi ses ipuçlarına da dikkat edilir.",
+   "sonuc": "Anne “Buldum!” demekte ve gülmektedir. Kaplumbağa taşların arasındaymış, marulu görünce başını çıkarmış. Sözler ve gülüş birlikte sevinci gösterir. Doğru cevap D'dir.",
    "celdiriciler": {
-    "B": "Ters ilişki: kavuşma anıdır.",
-    "A": "Doğru ama ilgisiz: ipucu yoktur.",
-    "D": "Doğru ama ilgisiz: ipucu yoktur."
+    "A": "Aramanın onu yorduğunu varsayar; mesajlarda yorgunluk bildiren söz yoktur, anne gülmektedir.",
+    "B": "Geçmişteki olaya bakar; mesajlarda kızgınlık bildiren bir söz ya da ses yoktur.",
+    "C": "Marul ayrıntısını öne çıkarır; marul, kaplumbağayı ortaya çıkarmak için kullanılmıştır."
    },
    "beceri": "duygu çıkarımı",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K6 duygu",
-   "gorsel": "gorseller/T5_D6_V05.png",
+   "gorsel": "gorseller/T5_D6_008_v2.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Tren istasyonu: valizli adam; karşısında yaşlı kadın ve küçük kız.",
+    "tur": "mesaj",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.D.5.6/T5_D6_V05.png"
+    "cizen": "belge.py"
    },
    "no": 8,
    "kod": "T5_D6_008",
    "ogrenme_ciktisi": "T.D.5.6. Basit çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım"
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım",
+   "kurgu": "KG3",
+   "baglam_alani": "kayıp kaplumbağa",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "kolay",
@@ -358,30 +368,29 @@
     "metin",
     "durum"
    ],
-   "uyaran": "resim",
+   "uyaran": "metin",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Bir aile filminden alınan sahne aşağıdadır.\n\n<b>Sahneye göre battaniyeye sarılı çocukla ilgili en uygun çıkarım hangisidir?</b>",
+   "kok": "Belgeseldeki kampçı sabah çadırından çıkar ve “Gece epey yağmur yağmış, ben hiç duymamışım.” der.\n\n<b>Kampçı bu sonuca aşağıdaki görüntülerin hangisinden varmıştır?</b>",
    "secenekler": [
-    "Kitap okumaktan sıkılmıştır.",
-    "Okula gitmek için hazırlanmaktadır.",
-    "Arkadaşlarıyla oyun oynamaktadır.",
-    "Hastadır ve dinlenmektedir."
+    "Çadırın çevresinde oluşan derin su birikintilerinden",
+    "Kamp ateşinin yanına dizilmiş kuru odunlardan",
+    "Ağaçların arasından süzülen sabah güneşinden",
+    "Uyku tulumunun içinde kalan sıcaklıktan"
    ],
-   "cevap": "D",
-   "ilke": "Nesneler kişinin durumunu gösterir.",
-   "veri": "Battaniye, termometre, ilaç kutusu ve su bardağı hastalığı gösterir.",
-   "sonuc": "Doğru cevap D'dir.",
+   "cevap": "A",
+   "ilke": "Kahramanın çıkarımı, gördüğü bir ipucuna dayanır.",
+   "sonuc": "Kampçı yağmuru duymamıştır, öyleyse izini görmüştür. Çok yağan yağmur yerde su birikintileri bırakır. Öteki görüntüler yağmurun izi değildir. Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Ters ilişki: battaniyeye sarılıdır.",
-    "C": "Ters ilişki: tek başına oturuyor.",
-    "A": "Doğru ama ilgisiz: ipucu yoktur."
+    "B": "Ateşin yanmamasına bakar; kuru kalan odunlar yağmur yağdığını göstermez.",
+    "C": "Sabahın geldiğini gösteren ipucunu seçer; güneş, gece yağan yağmuru göstermez.",
+    "D": "Kampçının rahat uyumasına takılır; tulumun sıcaklığı dışarıdaki havayı göstermez."
    },
    "beceri": "durum çıkarımı",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K11 durum",
-   "gorsel": "gorseller/T5_D6_V06.png",
+   "gorsel": null,
    "cizim": {
     "tur": "resim",
     "tarif": "Oda: battaniyeye sarılı çocuk; masada termometre, ilaç kutusu, su bardağı; yanında ayakta anne.",
@@ -392,7 +401,10 @@
    "no": 9,
    "kod": "T5_D6_009",
    "ogrenme_ciktisi": "T.D.5.6. Basit çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım"
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım",
+   "kurgu": "KG18",
+   "baglam_alani": "çadır kampı",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "orta",
@@ -401,41 +413,42 @@
     "metin",
     "duygu"
    ],
-   "uyaran": "resim",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Videoda anne, termometreye bakıp \"Ateşin hâlâ düşmedi, yarın sabah doktora gidelim.\" diyor.\n\n<b>Annenin bu sözlerinden çıkarılabilecek duygu hangisidir?</b>",
+   "kok": "Bir dizide iki komşu merdivende karşılaşmıştır.\n\n<b>Nihat Bey, bu sözleriyle komşusundan ne istemektedir?</b>",
    "secenekler": [
-    "Öfke",
-    "Endişe",
-    "Neşe",
-    "Şaşkınlık"
+    "Saksılardaki çiçekleri daha sık sulamasını",
+    "Saksıları geçişi kolaylaştıracak bir yere almasını",
+    "Saksılardan birini babasına armağan etmesini",
+    "Merdivenleri babasıyla birlikte temizlemesini"
    ],
    "cevap": "B",
-   "ilke": "Konuşmacının duygusu, söyledikleri ve durum birlikte düşünülerek çıkarılır.",
-   "veri": "Ateşin düşmemesi ve doktora gitme kararı annenin endişelendiğini gösterir.",
-   "sonuc": "Doğru cevap B'dir.",
+   "ilke": "Kimi istekler doğrudan söylenmez, nazik bir sözle sezdirilir.",
+   "sonuc": "Nihat Bey önce çiçekleri övmüş, sonra babasının saksılara takıldığını söylemiştir. Kırmadan, saksıların geçişi zorlaştırdığını anlatmaktadır. İstediği, saksıların yerinin değişmesidir. Doğru cevap B'dir.",
    "celdiriciler": {
-    "A": "Doğru ama ilgisiz: ipucu yoktur.",
-    "C": "Ters ilişki: hastalık durumu vardır.",
-    "D": "Doğru ama ilgisiz: ateşi zaten biliyordu."
+    "A": "Çiçeklerin övülmesine bakar; Nihat Bey suyla ilgili bir şey söylememiştir.",
+    "C": "Övgüyü istek sanır; babanın sözde geçme nedeni saksılara takılmasıdır.",
+    "D": "Merdiven sözüne takılır; konuşmada temizlikten değil geçişten söz edilmektedir."
    },
    "beceri": "duygu çıkarımı",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K6b konuşmacı duygusu",
-   "gorsel": "gorseller/T5_D6_V06.png",
+   "gorsel": "gorseller/T5_D6_010_v2.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Oda: battaniyeye sarılı çocuk; masada termometre, ilaç kutusu, su bardağı; yanında ayakta anne.",
+    "tur": "diyalog",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.D.5.6/T5_D6_V06.png"
+    "cizen": "belge.py"
    },
    "no": 10,
    "kod": "T5_D6_010",
    "ogrenme_ciktisi": "T.D.5.6. Basit çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım"
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım",
+   "kurgu": "KG3",
+   "baglam_alani": "apartman girişi",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "kolay",
@@ -444,41 +457,42 @@
     "metin",
     "sonuç"
    ],
-   "uyaran": "resim",
+   "uyaran": "görsel",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Postacı Hasan Bey, her gün uğradığı sokaktaki bir evin önünde durdu.\n\n<b>Bu sahneden ev hakkında çıkarılabilecek en uygun sonuç hangisidir?</b>",
+   "kok": "Bir belgesel, kahramanını göstermeden önce onun çalıştığı yeri tanıtmaktadır.\n\n<b>Kareye göre bu atölyede kim çalışmaktadır?</b>",
    "secenekler": [
-    "Ev sahipleri az önce dışarı çıkmıştır.",
-    "Evde uzun süredir kimse bulunmamaktadır.",
-    "Evde bir kutlama yapılmaktadır.",
-    "Evin bahçesi yeni düzenlenmiştir."
+    "Keman çalan bir müzisyen",
+    "Sandalye yapan bir marangoz",
+    "Eski çalgı satan bir esnaf",
+    "Keman yapan bir usta"
    ],
-   "cevap": "B",
-   "ilke": "Birikmiş ipuçları geçen süreyi gösterir.",
-   "veri": "Yığılmış mektuplar, solmuş çiçekler ve örümcek ağı uzun süreli yokluğu gösterir.",
-   "sonuc": "Doğru cevap B'dir.",
+   "cevap": "D",
+   "ilke": "Bir yerdeki araçlar ve yarım kalan iş, orada kimin çalıştığını sezdirir.",
+   "sonuc": "Tezgâhta yontma aletleri, talaş ve henüz telleri takılmamış keman parçaları vardır. Bunlar kemanın orada yapıldığını gösterir. Çalışan kişi keman ustasıdır. Doğru cevap D'dir.",
    "celdiriciler": {
-    "A": "Ters ilişki: mektuplar birikmiştir.",
-    "C": "Ters ilişki: terk edilmişlik vardır.",
-    "D": "Grafik okuma hatası: bahçe yoktur."
+    "A": "Kemanı görünce çalgıcıyı düşünür; yontma aletleri ve bitmemiş parçalar üretimi gösterir.",
+    "B": "Tahta ve talaşa bakar; tezgâhtaki parçaların hepsi keman biçimindedir.",
+    "C": "Duvardaki kemanı satılık sanır; tezgâhta satış değil yapım işi sürmektedir."
    },
    "beceri": "sonuç çıkarımı",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K13 sonuç",
-   "gorsel": "gorseller/T5_D6_V07.png",
+   "gorsel": "gorseller/T5_D6_011_v2.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Kapı önünde yığılmış mektuplar ve gazeteler; pencerede solmuş çiçekler; kapıda örümcek ağı.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.D.5.6/T5_D6_V07.png"
+    "cizen": "elle SVG (cizimler/T5_D6_011.svg)"
    },
    "no": 11,
    "kod": "T5_D6_011",
    "ogrenme_ciktisi": "T.D.5.6. Basit çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım"
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım",
+   "kurgu": "KG18",
+   "baglam_alani": "atölye",
+   "gorsel_islev": "Atölyede ne yapıldığı yalnız karedeki eşyadan anlaşılır.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "orta",
@@ -487,41 +501,42 @@
     "metin",
     "öncüllü"
    ],
-   "uyaran": "resim",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Komşular, sokaktaki evin önünde gördükleri ayrıntılar hakkında konuşuyor.\n\nI. Kapının önünde yığılmış mektuplar ve gazeteler\nII. Penceredeki solmuş çiçekler\nIII. Kapının kahverengi olması\n\n<b>\"Evde uzun süredir kimse yok.\" çıkarımını destekleyen ipuçları hangileridir?</b>",
+   "kok": "Öğretmen, sınıfa bir öyküden bu bölümü dinletmiştir.\n\n<b>Buna göre</b>\n\nI. Nine, torununun hayal kurmasını istemektedir.\nII. Torun, bu masalı ilk kez dinlemektedir.\nIII. Torun, başlangıçta çekinmiştir.\n\n<b>ifadelerinden hangileri doğrudur?</b>",
    "secenekler": [
-    "I ve II",
     "Yalnız I",
+    "I ve II",
     "I ve III",
-    "II ve III"
+    "I, II ve III"
    ],
-   "cevap": "A",
-   "ilke": "Çıkarımı destekleyen ipuçları seçilir.",
-   "veri": "Mektuplar alınmamış, çiçekler sulanmamıştır; kapının rengi bilgi vermez.",
-   "sonuc": "Doğru olanlar I ve II'dir.",
+   "cevap": "C",
+   "ilke": "Çıkarım yaparken her yargı, dinlenen metindeki bir ayrıntıyla karşılaştırılır.",
+   "sonuc": "I doğrudur, nine masalın sonunu toruna bırakmıştır. II yanlıştır, masal her gece anlatılmaktadır. III doğrudur, torun önce susup yutkunmuştur. Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Eksik adım: II de destekler.",
-    "C": "Doğru ama ilgisiz: III bilgi vermez.",
-    "D": "Doğru ama ilgisiz: III bilgi vermez."
+    "A": "“Yutkundu” sözünü önemsemez; konuşmadan önce yutkunmak çekingenliği sezdirir.",
+    "B": "Sonun söylenmemesini masalın bilinmemesi sayar; masalın her gece anlatıldığı belirtilmiştir.",
+    "D": "Bütün yargıları olası bulur; “her gece” sözü II. yargıyla çelişmektedir."
    },
    "beceri": "ipucu değerlendirme",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K1c öncüllü",
-   "gorsel": "gorseller/T5_D6_V07.png",
+   "gorsel": "gorseller/T5_D6_012_v2.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Kapı önünde yığılmış mektuplar ve gazeteler; pencerede solmuş çiçekler; kapıda örümcek ağı.",
+    "tur": "kitap",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.D.5.6/T5_D6_V07.png"
+    "cizen": "belge.py"
    },
    "no": 12,
    "kod": "T5_D6_012",
    "ogrenme_ciktisi": "T.D.5.6. Basit çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım"
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım",
+   "kurgu": "KG18",
+   "baglam_alani": "nine masalları",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "kolay",
@@ -534,37 +549,38 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Grafikte, kısa bir film izleyen 5-C sınıfındaki 24 öğrencinin kahramanın duygusunu çıkarırken en çok yararlandığı ipucu gösterilmiştir. Her öğrenci bir ipucu seçmiştir.\n\n<b>Grafiğe göre en çok yararlanılan ipucu hangisidir?</b>",
+   "kok": "Bir videoda Nehir şöyle demektedir: “Ayağımı burktuğum gün bütün gün yattım, neredeyse hiç yürümedim.”\n\n<b>Nehir, ayağını hangi gün burkmuştur?</b>",
    "secenekler": [
-    "Nesneler",
-    "Ses tonu",
-    "Ortam",
-    "Yüz ifadesi"
+    "Cuma",
+    "Cumartesi",
+    "Pazar",
+    "Pazartesi"
    ],
-   "cevap": "D",
-   "ilke": "En yüksek sütun en çok tercihi gösterir.",
-   "veri": "Yüz ifadesi 9 ile en yüksektir.",
-   "sonuc": "Doğru cevap D'dir.",
+   "cevap": "C",
+   "ilke": "Dinlenen söz ile grafikteki bilgi birleştirilerek yeni bir sonuca ulaşılır.",
+   "sonuc": "Nehir o gün neredeyse hiç yürümemiştir. Grafikte en az adım pazar gününde, 1 bindir. Öyleyse ayağını pazar günü burkmuştur. Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Grafik okuma hatası: 7'dir.",
-    "C": "Grafik okuma hatası: 5'tir.",
-    "A": "Grafik okuma hatası: en azdır."
+    "A": "İlk sütunu olayın başlangıcı sanır; cuma günü 9 bin adım atılmıştır.",
+    "B": "En yüksek sütunu olay günü sanır; o gün en çok yürünen gündür.",
+    "D": "Adımların az olduğu herhangi bir günü seçer; pazartesi günü pazardan daha çok yürünmüştür."
    },
    "beceri": "grafik okuma",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K12 grafik",
-   "gorsel": "gorseller/T5_D6_G01.png",
+   "gorsel": "gorseller/T5_D6_013_v2.png",
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: 5-C sınıfının kısa filmdeki kahramanın duygusunu çıkarırken yararlandığı ipucu: yüz ifadesi 9, ses tonu 7, ortam 5, nesneler 3.",
     "durum": "cizildi",
-    "cizen": "matplotlib",
-    "kaynak": "gorseller/turkce/5/T.D.5.6/T5_D6_G01.png"
+    "cizen": "belge.py"
    },
    "no": 13,
    "kod": "T5_D6_013",
    "ogrenme_ciktisi": "T.D.5.6. Basit çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım"
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım",
+   "kurgu": "KG15",
+   "baglam_alani": "adım sayar",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "orta",
@@ -577,36 +593,38 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Grafikte, kısa bir film izleyen 5-D sınıfındaki 28 öğrencinin kahramanın yorgun olduğunu hangi ipucundan anladığı gösterilmiştir. Her öğrenci bir ipucu seçmiştir.\n\n<b>Yavaş yürümeden ve kanepeye yığılmaktan yararlanan öğrencilerin toplamı, esnemeden yararlananlarla karşılaştırıldığında aşağıdakilerden hangisi doğrudur?</b>",
+   "kok": "Bir radyo programında sunucu şöyle demektedir: “Dün bütün gün yağan yağmur bugün yerini güneşe bıraktı.” Grafik, aynı haftada bir bakkalın dondurma satışını göstermektedir. Bakkal, yağmurlu günde çok az dondurma satmıştır.\n\n<b>Radyo programı hangi gün yayımlanmıştır?</b>",
    "secenekler": [
-    "Toplam 1 eksiktir.",
-    "Toplam 2 fazladır.",
-    "İkisi eşittir.",
-    "Toplam 4 fazladır."
+    "Pazartesi",
+    "Salı",
+    "Çarşamba",
+    "Perşembe"
    ],
-   "cevap": "A",
-   "ilke": "Grafikten iki değer okunup toplanır, sonra üçüncü değerle karşılaştırılır.",
-   "veri": "Yavaş yürüme 6 + kanepeye yığılma 4 = 10; esneme 11'dir. 10, 11'den 1 eksiktir.",
-   "sonuc": "Doğru cevap A'dır.",
+   "cevap": "D",
+   "ilke": "Birden çok ipucu varsa önce biri çözülür, sonra öteki ona eklenir.",
+   "sonuc": "Satışın 8’e düştüğü çarşamba yağmurlu gündür. Sunucu yağmur için “dün” demektedir. Program, çarşambadan bir gün sonra, perşembe günü yayımlanmıştır. Doğru cevap D'dir.",
    "celdiriciler": {
-    "B": "Ters ilişki: toplam esnemeden fazla değil, azdır.",
-    "C": "Grafik okuma hatası: yavaş yürüme yerine göz altı halkaları (7) alınırsa 7 + 4 = 11 bulunur.",
-    "D": "Ters ilişki: toplam 4 fazla değil, 1 eksiktir."
+    "A": "Satışın yüksek olduğu ilk günü güneşli gün sayar; pazartesiden önceki gün grafikte yoktur.",
+    "B": "Yağmurdan bir gün sonrası yerine bir gün öncesini alır; “dün” sözünü ters uygular.",
+    "C": "Yağmurlu günü bulur ve orada durur; sunucu yağmurun “dün” yağdığını söylemektedir."
    },
    "beceri": "grafik hesap",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K15 hesap",
-   "gorsel": "gorseller/T5_D6_014.png",
+   "gorsel": "gorseller/T5_D6_014_v2.png",
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: 5-D sınıfının kahramanın yorgun olduğunu anladığı ipucu: esneme 11, göz altı halkaları 7, yavaş yürüme 6, kanepeye yığılma 4.",
     "durum": "cizildi",
-    "cizen": "matplotlib (B)"
+    "cizen": "belge.py"
    },
    "no": 14,
    "kod": "T5_D6_014",
    "ogrenme_ciktisi": "T.D.5.6. Basit çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım"
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım",
+   "kurgu": "KG15",
+   "baglam_alani": "dondurma satışı",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "zor",
@@ -615,40 +633,42 @@
     "metin",
     "öncüllü"
    ],
-   "uyaran": "grafik",
+   "uyaran": "tablo",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Bir videodaki hava durumunu tahmin eden 30 kişilik 5-E sınıfının hangi ipucuna baktığı grafikte verilmiştir. Öğrenciler şu yorumları yaptı:\n\nI. İnsanların kıyafetine bakanlar, ağaç dallarına bakanların üç katıdır.\nII. Öğrencilerin yarısı gökyüzüne bakmıştır.\nIII. Şemsiyelere bakanlar, kıyafetlere bakanlardan fazladır.\n\n<b>Öğrencilerin yorumlarından hangileri grafikle desteklenir?</b>",
+   "kok": "Bir öğrenci, izlediği kısa filmdeki üç çocuğun davranışını tabloya yazmıştır.\n\n<b>Buna göre</b>\n\nI. Kuzey, arkadaşını gol sevincinden önde tutmuştur.\nII. Berfin, sonuçla övünmek istemektedir.\nIII. Ilgaz, oyuna alınmamayı önemsememiştir.\n\n<b>ifadelerinden hangileri doğrudur?</b>",
    "secenekler": [
     "Yalnız I",
     "I ve II",
     "I ve III",
-    "II ve III"
+    "I, II ve III"
    ],
-   "cevap": "A",
-   "ilke": "Her yorum grafikteki sayılarla tek tek karşılaştırılır.",
-   "veri": "I: 9 = 3 × 3; doğru. II: Gökyüzüne 12 kişi bakmıştır, 30'un yarısı 15'tir; yanlış. III: Şemsiye 6, kıyafet 9'dur; yanlış.",
-   "sonuc": "Doğru cevap A'dır.",
+   "cevap": "B",
+   "ilke": "Kişinin gerçek duygusu, birbirini tutmayan davranışları birlikte düşünülerek anlaşılır.",
+   "sonuc": "I doğrudur, Kuzey golü kutlamadan rakibine yardım etmiştir. II doğrudur, Berfin sorulmadan skoru yinelemiştir. III yanlıştır, Ilgaz’ın gözünü silmesi üzüldüğünü gösterir. Doğru cevap B'dir.",
    "celdiriciler": {
-    "B": "Eksik adım: 12, 30'un yarısı değildir.",
-    "C": "Grafik okuma hatası: şemsiye (6) kıyafetten (9) azdır.",
-    "D": "Eksik adım: I doğrudur; II ve III yanlıştır."
+    "A": "Berfin’in davranışını bilgi vermek sayar; kimse sormadan skoru üç kez söylemesi övünmeyi sezdirir.",
+    "C": "Ilgaz’ın gülümsemesine inanır; gizlice gözünü silmesi üzüldüğünü gösterir.",
+    "D": "Söylenen ve görünen her şeyi gerçek duygu sayar; Ilgaz gülümsese de üzüntüsünü saklamaktadır."
    },
    "beceri": "grafik yorumu",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K1 öncüllü",
-   "gorsel": "gorseller/T5_D6_015.png",
+   "gorsel": "gorseller/T5_D6_015_v2.png",
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Yatay sütun grafik: 5-E sınıfı videodaki hava durumunu tahmin ederken baktığı ipucu: gökyüzü ve bulutlar 12, insanların kıyafeti 9, şemsiyeler 6, ağaç dalları 3.",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "matplotlib (B)"
+    "cizen": "belge.py"
    },
    "no": 15,
    "kod": "T5_D6_015",
    "ogrenme_ciktisi": "T.D.5.6. Basit çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım"
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım",
+   "kurgu": "KG1",
+   "baglam_alani": "sokak maçı",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "zor",
@@ -661,29 +681,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir radyo öyküsünde şöyle deniyor: \"Can, öğretmeninden sınav kâğıdını alınca hemen katlayıp çantasının en dibine koydu. Akşam yemeğinde annesi okulu sorduğunda gözlerini tabağından kaldırmadı ve hiç konuşmadı.\"\n\n<b>Aşağıdakilerden hangisi, Can'la ilgili çıkarımı ve dayandığı ipuçlarını en doğru biçimde birlikte vermektedir?</b>",
+   "kok": "“Satıcı, teraziyi parmağıyla hafifçe bastırdı. ‘Tam bir kilo!’ dedi. Yaşlı kadın gülümsedi: ‘Evladım, parmağının parasını da mı ödeyeceğim?’”\n\n<b>Yaşlı kadının sözünden ne anlaşılmaktadır?</b>",
    "secenekler": [
-    "Can annesine kızgındır; çünkü annesi ona hep aynı soruyu sorar.",
-    "Can sınavdan yüksek not almıştır; çünkü kâğıdını hemen katlamıştır.",
-    "Can çok acıkmıştır; çünkü akşam yemeğinde sürekli tabağına bakmıştır.",
-    "Can sınav sonucundan memnun değildir ve üzgündür; çünkü kâğıdı saklamış, okul sorulunca konuşmamış ve gözlerini kaldırmamıştır."
+    "Satıcıyı beğenmiş, ona fazla para vermiştir.",
+    "Teraziyi görmemiş, satıcıya güvenmiştir.",
+    "Hileyi görmüş, bunu şakayla söylemiştir.",
+    "Fiyatı yüksek bulmuş, alışverişten vazgeçmiştir."
    ],
-   "cevap": "D",
-   "ilke": "Çıkarım, birden çok ipucu birlikte değerlendirilerek yapılır.",
-   "veri": "Kâğıdı saklamak ve konuşmamak, sonucu paylaşmak istemediğini gösterir.",
-   "sonuc": "Doğru cevap D'dir.",
+   "cevap": "C",
+   "ilke": "Kimi sözlerin asıl anlamı, söylendiği durumla birlikte düşünülünce ortaya çıkar.",
+   "sonuc": "Parmakla basılan terazi olduğundan ağır gösterir. Kadın “parmağının parası” diyerek bunu gördüğünü belli eder. Gülümsemesi, uyarısını kırıcı olmadan yaptığını gösterir. Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Ters ilişki: saklamak memnuniyeti göstermez.",
-    "C": "Aşırı genelleme: tek ipucuna dayanır.",
-    "A": "Doğru ama ilgisiz: metinde öyle bir bilgi yoktur."
+    "A": "Gülümsemeyi beğeni sayar; kadın sorusuyla satıcının davranışını eleştirmektedir.",
+    "B": "Satıcının sözüne inanıldığını düşünür; “parmağının parası” sözü kadının gördüğünü gösterir.",
+    "D": "Ödeme sözünü pahalı bulmak sanır; metinde fiyattan ya da vazgeçmekten söz edilmez."
    },
    "beceri": "ipuçlarıyla gerekçeli çıkarım",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K5b gerekçe",
    "no": 16,
    "kod": "T5_D6_016",
    "ogrenme_ciktisi": "T.D.5.6. Basit çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım"
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım",
+   "kurgu": "KG12",
+   "baglam_alani": "pazardaki terazi",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "orta",
@@ -692,33 +714,42 @@
     "olumsuz",
     "dayanaksız çıkarım"
    ],
-   "uyaran": "metin",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": false,
    "kok_tipi": "olumsuz",
-   "kok": "Bir videoda şöyle anlatılıyor: \"Elif, bahçedeki kuru yaprakları tırmıkla topladı. Ağaçların dalları neredeyse çıplaktı ve rüzgâr serin esiyordu.\" Dört öğrenci şu çıkarımları yaptı:\n\nEge: Mevsim sonbahardır.\nNil: Hava biraz soğumuştur.\nBerk: Elif bahçeyi temizlemiştir.\nAda: Elif'in en sevdiği mevsim sonbahardır.\n\n<b>Hangi öğrencinin çıkarımı dinlenen metindeki ipuçlarıyla <u>desteklenmez</u>?</b>",
+   "kok": "Bir filmde şu görülür: “Sude trenden indi. Peronda kimse yoktu. Bir telefonuna, bir istasyon saatine baktı. Sonra bavulunun üstüne oturdu.” İzleyiciler çıkarımlarını yazmıştır.\n\n<b>Hangi yorum, sahnedeki ipuçlarına <u>dayanmamaktadır</u>?</b>",
    "secenekler": [
-    "Berk",
-    "Ege",
-    "Nil",
-    "Ada"
+    "I",
+    "II",
+    "III",
+    "IV"
    ],
-   "cevap": "D",
-   "ilke": "Çıkarım, metindeki ipuçlarına dayanmalıdır.",
-   "veri": "Metinde Elif'in hangi mevsimi sevdiğine dair ipucu yoktur.",
-   "sonuc": "Doğru cevap D'dir.",
+   "cevap": "B",
+   "ilke": "Sahnede ipucu bulunmayan bir olay, çıkarım değil hayal ürünüdür.",
+   "sonuc": "Saate bakması ve oturması beklediğini, bavulu yolculuktan geldiğini gösterir. Gelecek kişinin kaza yaptığını gösteren hiçbir ayrıntı yoktur; II. yorum dayanaksızdır. Doğru cevap B'dir.",
    "celdiriciler": {
-    "B": "Ters ilişki: kuru yaprak ve çıplak dallar sonbaharı gösterir.",
-    "C": "Ters ilişki: serin rüzgâr gösterir.",
-    "A": "Ters ilişki: yaprakları toplamıştır."
+    "A": "Birinin beklendiğini kesin bulmaz; telefona ve saate bakması bekleyişi gösterir.",
+    "C": "Oturmayı yalnız yorgunluk sayar; saate baktıktan sonra bavula oturması beklemeye hazırlandığını gösterir.",
+    "D": "Trenle gelmenin yolculuk olduğunu atlar; bavul ve tren bu çıkarımı destekler."
    },
    "beceri": "dayanaksız çıkarım",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K3b yanlış seçim",
    "no": 17,
    "kod": "T5_D6_017",
    "ogrenme_ciktisi": "T.D.5.6. Basit çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım"
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım",
+   "kurgu": "KG4",
+   "baglam_alani": "tren istasyonu",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile",
+   "gorsel": "gorseller/T5_D6_017_v2.png",
+   "cizim": {
+    "tur": "yorum",
+    "durum": "cizildi",
+    "cizen": "belge.py"
+   }
   },
   {
    "zorluk": "zor",
@@ -731,29 +762,31 @@
    "uyaranlar": [],
    "baglam": false,
    "kok_tipi": "olumlu",
-   "kok": "İpuçları:\nI. Kapı yanında damlayan ıslak şemsiye\nII. Masada termometre ve ilaç kutusu\nIII. Bahçede bayrak dizileri ve balonlar\n\nÇıkarımlar: kutlama yapılıyor, dışarıda yağmur yağıyor, evde hasta biri var\n\n<b>İpuçları ile çıkarımların doğru eşleştirilmesi hangisidir?</b>",
+   "kok": "“Yusuf cebinden anahtar çıkardı, kapıyı açtı, içeri girdi.” Bu sahneyi gören izleyici, “Yusuf bu evde yaşıyor.” diye düşünmüştür.\n\n<b>Filme eklenecek hangi görüntü, izleyicinin bu çıkarımını değiştirir?</b>",
    "secenekler": [
-    "I: dışarıda yağmur yağıyor · II: evde hasta biri var · III: kutlama yapılıyor",
-    "I: evde hasta biri var · II: dışarıda yağmur yağıyor · III: kutlama yapılıyor",
-    "I: dışarıda yağmur yağıyor · II: kutlama yapılıyor · III: evde hasta biri var",
-    "I: kutlama yapılıyor · II: evde hasta biri var · III: dışarıda yağmur yağıyor"
+    "Duvarda Yusuf’un küçüklüğünü gösteren aile fotoğrafı",
+    "Dolaptan çıkarıp ayağına geçirdiği kendi terliği",
+    "Masadaki “Çiçeklerimi suladığın için sağ ol komşum.” notu",
+    "Mutfak rafında üzerinde “Yusuf” yazan bir bardak"
    ],
-   "cevap": "A",
-   "ilke": "Her ipucu, onunla mantıksal olarak ilişkili çıkarımla eşleştirilir.",
-   "veri": "Islak şemsiye: yağmur; termometre-ilaç: hastalık; bayrak-balon: kutlama.",
-   "sonuc": "Doğru cevap A'dır.",
+   "cevap": "C",
+   "ilke": "Yeni bir ipucu ilk çıkarımla uyuşmazsa çıkarım değiştirilir.",
+   "sonuc": "Anahtar, evin sahibi olmayan birinde de bulunabilir. Not, Yusuf’un komşu olduğunu ve çiçekleri sulamaya geldiğini gösterir. Öteki görüntüler evde yaşadığı düşüncesini güçlendirir. Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Karıştırılan kavram: I ile II karışmıştır.",
-    "C": "Karıştırılan kavram: II ile III karışmıştır.",
-    "D": "Karıştırılan kavram: I ile III karışmıştır."
+    "A": "Yeni eklenen her görüntünün düşünceyi değiştireceğini sanır; bu fotoğraf evin Yusuf’un olduğunu destekler.",
+    "B": "Terliği önemsiz bir ayrıntı sayar; evde kendi terliğinin olması orada yaşadığını düşündürür.",
+    "D": "Adın görülmesini yeterli bulur; adının yazdığı bardak çıkarımı güçlendirir, değiştirmez."
    },
    "beceri": "ipucu-çıkarım eşleştirme",
-   "surum": 1,
+   "surum": 2,
    "mantik": "Tip3k eşleştirme",
    "no": 18,
    "kod": "T5_D6_018",
    "ogrenme_ciktisi": "T.D.5.6. Basit çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım"
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım",
+   "kurgu": "KG5",
+   "baglam_alani": "anahtar",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "kolay",
@@ -766,29 +799,31 @@
    "uyaranlar": [],
    "baglam": false,
    "kok_tipi": "olumlu",
-   "kok": "Kaan şöyle diyor: \"Bir video izlerken çıkarım yaparken ipuçlarına bakmam, aklıma ilk geleni söylerim.\"\n\n<b>Kaan'ın düşüncesi hangi biçimde düzeltilirse doğru olur?</b>",
+   "kok": "“Mutfağa girdim. Kardeşim beni görünce ellerini arkasına sakladı. Pastanın kenarı bozulmuştu, onun burnunun ucunda da krema vardı.”\n\n<b>Bu öyküyü dinleyen kişi, kardeşin ne yaptığını düşünmelidir?</b>",
    "secenekler": [
-    "\"Çıkarım yaparken arkadaşımın ne düşündüğünü sorar, onu söylerim.\"",
-    "\"Çıkarım yaparken yalnızca videonun adına bakarım.\"",
-    "\"Çıkarım yapmak gereksizdir, yalnızca söyleneni dinlerim.\"",
-    "\"Çıkarım yaparken görüntüdeki ve sözlerdeki ipuçlarını birlikte değerlendiririm.\""
+    "Pastadan gizlice tattığını",
+    "Pastayı kendisinin yaptığını",
+    "Pastayı yere düşürdüğünü",
+    "Pastayı ağabeyine ayırdığını"
    ],
-   "cevap": "D",
-   "ilke": "Çıkarım, ipuçlarına dayanarak yapılır.",
-   "veri": "A, görüntü ve söz ipuçlarının birlikte kullanılmasını içerir.",
-   "sonuc": "Doğru cevap D'dir.",
+   "cevap": "A",
+   "ilke": "Birbirini tamamlayan ipuçları, görülmeyen bir olayı ortaya çıkarır.",
+   "sonuc": "Pastanın kenarı bozuktur, çocuğun burnunda krema vardır. Ellerini saklaması yaptığını gizlediğini gösterir. Üç ipucu, pastadan gizlice tattığı sonucunda birleşir. Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Eksik adım: tek bir ipucudur.",
-    "C": "Ters ilişki: derin anlam kaçırılır.",
-    "A": "Eksik adım: kendi değerlendirmesi yoktur."
+    "B": "Kremayı yemek hazırlığına yorar; kendi yaptığı pasta için ellerini saklamazdı.",
+    "C": "Bozulan kenarı düşmeye bağlar; burundaki krema düşürmeyi değil yemeyi gösterir.",
+    "D": "Pastanın durmasını paylaşma sayar; elleri saklamak gizlenen bir davranışı sezdirir."
    },
    "beceri": "çıkarım tutumu",
-   "surum": 1,
+   "surum": 2,
    "mantik": "Tip3d düzeltme",
    "no": 19,
    "kod": "T5_D6_019",
    "ogrenme_ciktisi": "T.D.5.6. Basit çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım"
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım",
+   "kurgu": "KG17",
+   "baglam_alani": "doğum günü pastası",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "kolay",
@@ -801,29 +836,31 @@
    "uyaranlar": [],
    "baglam": false,
    "kok_tipi": "olumlu",
-   "kok": "Dinlenen bir öyküde şöyle deniyor: \"Zeynep okuldan gelince çantasını yere fırlattı. Hiç kimseyle konuşmadan odasına koştu ve kapıyı sertçe kapattı.\"\n\n<b>Aşağıdakilerden hangisi metinde açıkça söylenmeyip çıkarım yoluyla bulunan bir bilgidir?</b>",
+   "kok": "“Rüzgâr kesildi. Uçurtmalar birer birer yere indi. Nazlı ipini sararken üç kez durup tepeye baktı.”\n\n<b>Aşağıdakilerden hangisi metinde söylenmemiş, <b>çıkarımla</b> bulunan bilgidir?</b>",
    "secenekler": [
-    "Zeynep çantasını yere fırlatmıştır.",
-    "Zeynep okuldan gelmiştir.",
-    "Zeynep bir şeye kızmış ya da üzülmüştür.",
-    "Zeynep odasına koşmuştur."
+    "Uçurtmalar gökyüzünden yere inmişti.",
+    "Nazlı tepeden ayrılmak istemiyordu.",
+    "Nazlı uçurtmasının ipini sarıyordu.",
+    "Tepede esen rüzgâr artık durmuştu."
    ],
-   "cevap": "C",
-   "ilke": "Yüzey anlam açıkça söylenendir; çıkarım ise söylenmeyeni bulmaktır.",
-   "veri": "B, C ve D metinde açıkça vardır; Zeynep'in duygusu davranışlarından çıkarılır.",
-   "sonuc": "Doğru cevap C'dir.",
+   "cevap": "B",
+   "ilke": "Metinde aynen ya da başka sözcüklerle söylenen bilgi çıkarım değildir.",
+   "sonuc": "Rüzgârın durduğu, uçurtmaların indiği ve ipin sarıldığı metinde vardır. Nazlı’nın ne istediği söylenmemiştir; üç kez dönüp bakmasından ayrılmak istemediği anlaşılır. Doğru cevap B'dir.",
    "celdiriciler": {
-    "B": "Karıştırılan kavram: açıkça söylenmiştir.",
-    "A": "Karıştırılan kavram: açıkça söylenmiştir.",
-    "D": "Karıştırılan kavram: açıkça söylenmiştir."
+    "A": "Metinde açıkça yazan bilgiyi çıkarım sayar; ikinci cümle bunu doğrudan söyler.",
+    "C": "Kahramanla ilgili her bilgiyi çıkarım sanır; ip sarma son cümlede açıkça geçer.",
+    "D": "Farklı sözcükle yazılınca yeni bilgi sanır; “Rüzgâr kesildi.” aynı şeyi söyler."
    },
    "beceri": "yüzey-derin anlam ayrımı",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K9 ayırt etme",
    "no": 20,
    "kod": "T5_D6_020",
    "ogrenme_ciktisi": "T.D.5.6. Basit çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım"
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım",
+   "kurgu": "KG2",
+   "baglam_alani": "uçurtma tepesi",
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

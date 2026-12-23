@@ -317,16 +317,17 @@ q("gorus_degerlendirme","görselli","orta",
  "İki görüş de derinlik yerine su miktarı ya da taban genişliği gibi etkisiz değişkenlere dayanır."],
 "Cetvele göre üç kapta su 20 cm yüksekliktedir ve K, L, M noktaları tabana yakın, aynı yüksekliktedir; yani su yüzeyine uzaklıkları eşittir. Sıvı basıncı sıvının cinsine ve derinliğe bağlıdır, kabın şekline ya da su miktarına bağlı değildir. Bu yüzden üç noktadaki basınç eşittir. Irmak'ın görüşü en güçlü yanılgıdır: 3. kapta su daha fazla olsa da derinlik aynıdır.","P07")
 # 8
-q("model_benzetme","bağlam","kolay",
-"Kütüphaneci Cem Bey, rafa yerleştirilecek özdeş ansiklopedileri masanın üzerine üst üste diziyor. En alttaki kitabın kapağının en çok ezildiğini fark eden öğrencisi Sude, bu durumun sıvı basıncına benzediğini söylüyor.\n\n**Sude'nin benzetmesinde en alttaki kitabın en çok ezilmesi, sıvılarla ilgili hangi durumu temsil eder?**",
-["Sıvının derin noktalarında basıncın daha büyük olmasını",
- "Sıvının yalnızca kabın yan yüzeylerine basınç uygulamasını",
- "Sıvı miktarı azaldıkça yoğunluğun artmasını",
- "Sıvının yüzeyindeki basıncın en büyük olmasını"],
-[None,"Benzetmede kitaplar alttakine aşağı doğru bastırır; yan yüzeylerle ilgili bir durum anlatılmaz.",
- "Kitapların sayısı yoğunlukla değil, üstteki ağırlıkla ilgilidir; yoğunluk değişmez.",
- "En üstteki kitabın üzerinde kitap yoktur; en az ezilen odur, yani yüzeyde basınç en küçüktür."],
-"Üst üste dizilen kitaplarda her kitap, üzerindeki bütün kitapların ağırlığını taşır; en alttaki kitabın üzerinde en çok kitap olduğu için en çok o ezilir. Sıvılarda da derin bir noktanın üzerinde daha yüksek bir sıvı sütunu bulunduğundan, derinlik arttıkça sıvı basıncı artar. D seçeneği benzetmeyi ters kurar: en üstteki kitap en az yük taşır.")
+q("model_benzetme","bağlam","orta",
+"Fen kulübündeki Sude, sıvı basıncını modellemek için aynı boyuttaki küplerden iki kule yapıyor. Birinci kulede beş tahta küp, ikinci kulede beş demir küp üst üste duruyor. Sude kuleleri özdeş terazilere koyduğunda demir küplü kulenin altındaki terazi daha büyük değer gösteriyor.\n\n**Sude'nin modelinde iki terazinin farklı değer göstermesi, sıvılarla ilgili hangi durumu temsil eder?**",
+["Aynı derinlikte, yoğunluğu büyük olan sıvının daha büyük basınç oluşturmasını",
+ "Aynı sıvıda, derindeki noktada yüzeye yakın noktadan daha büyük basınç oluşmasını",
+ "Aynı derinlikte, geniş kaptaki sıvının dar kaptakinden daha büyük basınç oluşturmasını",
+ "Aynı sıvıda, sıvı miktarı arttıkça her noktada daha büyük basınç oluşmasını"],
+[None,"Derinliği kulelerin yüksekliği temsil eder; iki kulede de beş küp olduğu için yükseklikler eşittir.",
+ "Küplerin boyutları aynıdır; modelde kap genişliğini değiştiren bir fark yoktur.",
+ "Kulelerdeki küp sayısı eşittir; fark miktardan değil, küplerin cinsinden kaynaklanır."],
+"İki kulenin yüksekliği ve küplerin boyutu aynıdır; değişen yalnız küplerin yapıldığı maddedir. Demirin yoğunluğu tahtanınkinden büyük olduğu için demir kule teraziye daha çok bastırır. Bu durum, aynı derinlikte yoğunluğu büyük olan sıvının daha büyük basınç oluşturmasına karşılık gelir. B seçeneği için kulelerin yüksekliği farklı olmalıydı.",kurgu="KG12")
+
 # 9
 CIZ["P09"]=kartlar([("I","Sondayı suya 5 cm derinliğe indirip manometredeki seviye farkını ölçmek."),
  ("II","Sondayı 10 cm ve 15 cm derinliğe indirip ölçümü tekrarlamak."),
@@ -401,13 +402,19 @@ q("dy_dizisi","görselli","orta",
 CIZ["P16"]=agac("Sıvı basıncı, sıvının derinliği arttıkça artar.",
  "Aynı derinlikte sıvı basıncı, kabın tabanı genişledikçe artar.",
  "Sıvı basıncı yalnızca kabın tabanına etki eder.")
-q("dallanmis_agac","görselli","zor",
-"Ezgi'nin öğretmeni sıvı basıncı konusunun sonunda bir tanılayıcı dallanmış ağaç hazırlıyor. Öğrenci ilk ifadeden başlayıp ifadeyi doğru bulursa D, yanlış bulursa Y okunu izleyerek bir çıkışa ulaşıyor.\n\n**Bütün ifadeleri doğru değerlendiren Ezgi hangi çıkışa ulaşır?**",
-["1. çıkış","2. çıkış","3. çıkış","4. çıkış"],
-["İkinci ifadeyi doğru sayan öğrenci buraya ulaşır; oysa taban genişliği sıvı basıncını değiştirmez.",None,
- "İlk ifadeyi yanlış sayıp alttaki ifadeyi doğru bulan öğrenci buraya ulaşır; iki değerlendirme de hatalıdır.",
- "İlk ifadeyi yanlış sayan öğrenci alt dala geçer; oysa sıvı basıncı derinlikle artar."],
-"İlk ifade doğrudur; sıvı basıncı derinlikle artar, D okuyla üstteki ifadeye geçilir. Bu ifade yanlıştır; aynı derinlikte sıvı basıncı kabın taban genişliğine bağlı değildir. Y okunu izleyen Ezgi 2. çıkışa ulaşır. 1. çıkışı seçen öğrenci, geniş tabanlı kaplarda daha çok sıvı bulunduğu için basıncın da büyük olacağını sanmıştır.","P16",sira=True,dogru="2. çıkış")
+T.append(dict(tip="dallanmis_agac",kalip="görselli",z="zor",g="P16",kurgu="KG5",
+ k="Köy gezisinde bir kuyu ile bir gölü karşılaştıran Nazlı şöyle diyor: \"5 metre derinlikte gölün suyu kuyununkinden daha çok basınç yapar; çünkü gölün tabanı çok geniş.\" Nazlı, derine inildikçe basıncın arttığını da biliyor.\n\n**Nazlı ağaçta kendi düşüncesine göre ilerlerse hangi çıkışa ulaşır?**",
+ s=["1. çıkış",
+ "2. çıkış",
+ "3. çıkış",
+ "4. çıkış"],
+ cel=[None,
+ "Nazlı'nın taban genişliğiyle ilgili sözü göz ardı edilmiş, ikinci ifade bilimsel doğruya göre değerlendirilmiştir.",
+ "Nazlı'nın derinlik bilgisinin yanlış olduğu sanılıp ilk ifadede Y oku izlenmiştir.",
+ "Nazlı'nın ilk ifadeye Y dediği varsayılmıştır; oysa derine inildikçe basıncın arttığını bilmektedir."],
+ coz="Nazlı derinlik arttıkça basıncın arttığını bildiği için ilk ifadeye D der. Aynı derinlikte tabanı geniş olan gölün daha çok basınç yaptığını düşündüğünden ikinci ifadeye de D der ve 1. çıkışa ulaşır. Oysa aynı sıvıda aynı derinlikteki basınç, kabın genişliğine bağlı değildir; doğru yol 2. çıkışa gider.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır.",
+ sira=True,dogru="1. çıkış"))
 # 17
 q("deney_tasarimi","uzun şıklı","orta",
 "Burcu, \"Kaptaki su miktarı arttıkça kabın tabanındaki sıvı basıncı artar.\" tahminini test etmek istiyor. Elinde farklı genişlikte kaplar, su ve tabana yerleştirilebilen bir basınç sensörü var.\n\n**Burcu'nun tahminini test etmek için en uygun düzenek hangisidir?**",
@@ -577,36 +584,40 @@ q("oncullu_cikarim","öncüllü","orta",
 ONC,["II de çıkarılabilir; balon her yönde eşit biçimde şişmektedir.",None,"III çıkarılamaz; 1. gösteride su yanlardan ve çapraz yönlerden de fışkırmaktadır.","I de çıkarılabilir; delikli torbadan su her yöne fışkırmaktadır."],
 "1. gösteride su, torbanın sağındaki, solundaki ve altındaki deliklerin hepsinden fışkırmaktadır; sıvı her yöne basınç uygular, I çıkarılabilir. 2. gösteride balonun her yönde eşit biçimde şişmesi, içindeki havanın balonun her yanına basınç uyguladığını gösterir; II çıkarılabilir. III, 1. gösterideki yan ve çapraz fışkırmalarla çelişir.","P32",sira=True,dogru="I ve II")
 # 33
-q("dy_dizisi","bağlam","kolay",
-"Fen öğretmeni tahtaya sıvı basıncıyla ilgili üç ifade yazıp öğrencilerden bunları doğru (D) ya da yanlış (Y) olarak değerlendirmelerini istiyor:\nI. Aynı sıvıda derinlik arttıkça sıvı basıncı artar.\nII. Sıvı basıncı kabın biçimine bağlıdır.\nIII. Aynı derinlikte tuzlu suyun basıncı tatlı suyun basıncından büyüktür.\n\n**İfadelerin doğru değerlendirilmesi hangi seçenekte verilmiştir?**",
+q("dy_dizisi","bağlam","orta",
+"Yüzme havuzu görevlisi Tarık, havuzun tabanına bir basınç sensörü yerleştiriyor. Su yüksekliği 2 m iken ilk ölçümü yapıyor. Suyu 1 m kalana kadar boşaltıp ikinci ölçümü alıyor. Son olarak su yüksekliğini 1 m'de tutup suya tuz karıştırıyor ve üçüncü ölçümü yapıyor. Tarık'ın öngörüleri doğru (D) ya da yanlış (Y) olarak değerlendirilecektir:\nI. İkinci ölçümdeki basınç ilk ölçümdekinden küçüktür.\nII. İlk ölçüm, su yüksekliği 2 m olan küçük bir havuzda yapılsaydı daha küçük bir değer bulunurdu.\nIII. Üçüncü ölçümdeki basınç ikinci ölçümdekinden büyüktür.\n\n**Tarık'ın öngörüleri sırasıyla nasıl değerlendirilmelidir?**",
 ["D, Y, D","D, D, D","Y, Y, D","D, Y, Y"],
-[None,"II yanlıştır; aynı derinlikte farklı biçimli kaplarda aynı sıvının basıncı eşittir.",
- "I doğrudur; derinlik arttıkça üstteki sıvı sütunu yükselir ve basınç artar.",
- "III doğrudur; tuzlu suyun yoğunluğu daha büyük olduğu için aynı derinlikte basıncı da büyüktür."],
-"Sıvı basıncı derinlik arttıkça artar; I doğrudur. Sıvı basıncı kabın biçimine, genişliğine ya da sıvı miktarına bağlı değildir; II yanlıştır. Aynı derinlikte yoğunluğu büyük olan sıvının basıncı daha büyüktür; tuzlu suyun yoğunluğu tatlı sudan büyük olduğu için III doğrudur. D, D, D seçeneği kabın biçimini de etkili sanan öğrencinin seçimidir.",None,sira=True,dogru="D, Y, D")
+[None,"II yanlıştır; su yüksekliği aynıysa havuzun büyüklüğü tabandaki basıncı değiştirmez.",
+ "I doğrudur; su yüksekliği 2 m'den 1 m'ye inince sensörün derinliği azalır.",
+ "III doğrudur; tuz karıştırılınca suyun yoğunluğu, dolayısıyla aynı derinlikteki basınç artar."],
+"Su boşaltılınca sensörün derinliği azalır ve basınç küçülür; I doğrudur. Sıvı basıncı havuzun büyüklüğüne bağlı değildir; 2 m derinlikte küçük havuzda da aynı basınç ölçülür, II yanlıştır. Tuzlu suyun yoğunluğu daha büyük olduğundan aynı derinlikte basınç artar; III doğrudur. D, D, D seçeneği basıncı sıvı miktarına bağlayan yanılgıya dayanır.",kurgu="KG2")
+
 # 34
-CIZ["P34"]=agac("Açık hava basıncı yalnızca yukarıdan aşağıya doğru etki eder.",
- "Havanın ağırlığı olmadığı için açık hava basıncı oluşmaz.",
- "Pipetle su içerken suyu pipete iten, dışarıdaki açık hava basıncıdır.")
-q("dallanmis_agac","görselli","orta",
-"Açık hava basıncı konusunu işleyen Nihan Hanım, öğrencilerine bir tanılayıcı dallanmış ağaç veriyor. Öğrenci ilk ifadeden başlıyor; ifadeyi doğru bulursa D, yanlış bulursa Y okunu izliyor.\n\n**İfadelerin hepsini doğru değerlendiren bir öğrenci hangi çıkışa ulaşır?**",
-["1. çıkış","2. çıkış","3. çıkış","4. çıkış"],
-["İlk ifadeyi doğru, ikinci ifadeyi de doğru sayan öğrenci buraya ulaşır; iki değerlendirme de hatalıdır.",
- "İlk ifadeyi doğru sayan öğrenci üst dala geçer; oysa açık hava basıncı her yöne etki eder.",None,
- "Alttaki ifadeyi yanlış sayan öğrenci buraya ulaşır; oysa pipetteki suyu dışarıdaki hava basıncı iter."],
-"İlk ifade yanlıştır; açık hava basıncı her yöne etki eder, ters çevrilen bardaktaki kartonun düşmemesi bunu gösterir. Y okuyla alttaki ifadeye geçilir. Bu ifade doğrudur: pipetle içerken ağızdaki basınç azalır, bardaktaki suyun yüzeyine etki eden açık hava basıncı suyu pipete iter. D okunu izleyen öğrenci 3. çıkışa ulaşır.","P34",sira=True,dogru="3. çıkış")
+CIZ["P34"]=sm_tablo(["Vantuzun yapıştırıldığı yer","Koparmak için gereken kuvvet"],[["Laboratuvarın zemini","52 N"],["Laboratuvarın duvarı","51 N"],["Laboratuvarın tavanı","52 N"],["Havası boşaltılmış fanusun içi","2 N"]],[3,2.4],gen=(5.6,2.5),fs=10.5)
+T.append(dict(tip="veri_yorumlama",kalip="tablolu",z="orta",g="P34",kurgu="KG18",
+ k="Oyuncak fabrikasında çalışan Sevda, aynı vantuzu düzgün ve temiz yüzeylere yapıştırıp dinamometreyle koparıyor. Arkadaşı ise \"Hava yalnız aşağı doğru bastırır; tavandaki vantuz neredeyse kendiliğinden düşer.\" diyor.\n\n**Sevda'nın ölçümlerinden hangi sonuç çıkarılır?**",
+ s=["Vantuzu yüzeye hava bastırır ve bu etki her yönde görülür.",
+ "Vantuzu yüzeye hava bastırır ve bu etki en çok aşağı doğrudur.",
+ "Vantuzu yüzeyde içindeki hava tutar ve etki yöne göre değişir.",
+ "Vantuzu yüzeyde kendi lastiği tutar ve havanın etkisi yoktur."],
+ cel=[None,
+ "Zemindeki 52 N, etkinin en büyüğü sanılmıştır; oysa tavanda da aynı kuvvet ölçülmüştür.",
+ "Vantuz bastırılınca içindeki havanın çoğu dışarı çıkar; ölçümler de yöne göre belirgin değişmemiştir.",
+ "Lastik fanusta da aynıdır, ama hava boşaltılınca kuvvet 52 N'dan 2 N'a düşmüştür."],
+ coz="Zemin, duvar ve tavanda gereken kuvvetler birbirine çok yakındır; demek ki etki yalnız aşağı doğru değildir. Havası boşaltılmış fanusta ise vantuz 2 N ile kopmuştur; vantuzu tutan, dışarıdaki havanın basıncıdır. İki bulgu birlikte açık hava basıncının her yönde etki ettiğini gösterir ve arkadaşının sözünü çürütür.",
+ islev="Öğrenci dört yerde ölçülen kuvvetleri yalnız tablodan alır."))
 # 35
 GEM["P35"]=("""Two panels side by side in a hospital room, side view, two adult patients lying in identical beds with an IV drip line in the left forearm. Panel 1: the IV bag of clear saline hangs very high on a tall pole, far above the patient's arm (about one metre above the arm); in the transparent drip chamber below the bag, many drops are falling quickly (several drops visible in the air at once). Panel 2: the same type of IV bag with the same amount of liquid hangs only slightly above the patient's arm (just a little higher than the bed); in its drip chamber only a single slow drop is visible. Same tubing in both. A nurse stands in panel 2 looking at the drip. No text, no numbers.""",["1. hasta","2. hasta"])
 q("neden_sonuc","görselli","zor",
 "Hemşire Gül Hanım, aynı serumun iki hastada farklı hızlarda damladığını fark ediyor. Hastaların serum düzenekleri çizimde gösterilmiştir.\n\n**1. hastadaki serumun daha hızlı damlamasının nedeni hangisidir?**",
-["Serum şişesindeki sıvı yüzeyi ile koldaki iğne arasındaki yükseklik farkının daha büyük olması",
+["1. hastanın serumunun kola göre daha yükseğe asılması",
  "1. hastanın serum şişesinde daha fazla sıvı bulunması",
  "1. hastanın serum hortumunun daha kalın olması",
  "2. hastanın kolundaki basıncın sıfır olması"],
 [None,"Kökte ve çizimde iki şişedeki serum miktarı aynıdır; ayrıca sıvı miktarı basıncı belirlemez.",
  "Çizimde iki düzenekte de aynı hortum kullanılmıştır.",
  "Hastanın damarında da bir basınç vardır; 2. hastada serum yine de yavaş akmaktadır, basınç sıfır değildir."],
-"Çizimde 1. hastanın serum şişesi koldan çok yükseğe, 2. hastanınki ise koldan biraz yukarıya asılmıştır. İğnenin ucundaki sıvı basıncı, şişedeki sıvı yüzeyi ile iğne arasındaki yükseklik farkına bağlıdır; bu fark 1. hastada çok daha büyük olduğu için serum daha hızlı akar. B seçeneği basıncı sıvı miktarına bağlayan yaygın bir yanılgıdır.","P35")
+"Çizimde 1. hastanın serum şişesi koldan çok yükseğe, 2. hastanınki ise koldan biraz yukarıya asılmıştır. İğnenin ucundaki sıvı basıncı, şişedeki sıvı yüzeyi ile iğne arasındaki yükseklik farkına bağlıdır; bu fark 1. hastada çok daha büyük olduğu için serum daha hızlı akar. B seçeneği basıncı sıvı miktarına bağlayan yaygın bir yanılgıdır.","P35",kurgu="KG17",islev="Öğrenci serumların asıldığı yükseklik bilgisini yalnız görselden alır.")
 # 36
 CIZ["P36"]=kaplar([dict(sekil="dik",h=4,et="1",alt="su",noktalar=[(.5,.3,"K")],**CM),dict(sekil="genis",h=4,sivi="tuzlu su",et="2",alt="tuzlu su",noktalar=[(.5,.3,"L")],**CM),
                    dict(sekil="konik",h=3,sivi="zeytinyağı",et="3",alt="zeytinyağı",noktalar=[(.5,.3,"M")],**CM)],gen=(5.6,2.9),not_="(cetvel: cm)")
@@ -650,16 +661,17 @@ q("grafik_yorumlama","grafikli","orta",
  "Değerler düzenli biçimde artmaktadır; bu tutarlı artış ölçüm hatasıyla açıklanamaz."],
 "Grafikte deliğin derinliği 5, 10, 15 ve 20 cm iken 10 saniyede akan su sırasıyla 40, 57, 69 ve 80 mL'dir; derinlik arttıkça akan su düzenli biçimde artmaktadır. Delikler aynı büyüklükte olduğuna göre bu artış, derin deliklerde sıvı basıncının daha büyük olmasından kaynaklanır. B seçeneği güçlü bir çeldiricidir: artış vardır ama derinlik iki katına çıkınca akan su iki katına çıkmamaktadır.","P39")
 # 40
-q("olumsuz_kok","uzun şıklı","zor",
-"Bir fen dergisi, \"Derinlik arttıkça sıvı basıncı artar\" bilgisinin günlük yaşamdaki sonuçlarını derleyen bir köşe hazırlıyor. Editör, köşeye yanlışlıkla bu bilgiyle ilgisi olmayan bir örneğin de konduğunu fark ediyor.\n\n**Aşağıdaki örneklerden hangisi derinlikle artan sıvı basıncının bir sonucu <u>değildir</u>?**",
-["Kar ayakkabısı giyen bir kişinin karda daha az batması",
- "Derin dalış yapan dalgıçların kulaklarında ağrı hissetmesi",
- "Akvaryumların alt kısımlarında daha kalın cam kullanılması",
- "Derin denizlere inen denizaltıların gövdelerinin çok dayanıklı yapılması"],
-[None,"Dalgıç derine indikçe kulak zarına etki eden su basıncı artar; ağrının nedeni budur.",
- "Akvaryumun alt kısmında suyun derinliği ve dolayısıyla cama etki eden basınç en büyüktür.",
- "Derin denizlerde gövdeye etki eden su basıncı çok büyük olduğu için gövde dayanıklı yapılır."],
-"Dalgıcın kulak ağrısı, akvaryum camının altta kalın olması ve denizaltı gövdesinin dayanıklı yapılması, derinlik arttıkça büyüyen sıvı basıncıyla açıklanır. Kar ayakkabısı ise kişinin ağırlığını daha büyük bir yüzeye dağıtarak kara uygulanan katı basıncını azaltır; sıvı basıncıyla ilgili değildir.")
+q("olumsuz_kok","uzun şıklı","orta",
+"Belgesel yapımcısı Aslı, bir gölde batık bir köyü çekmek için kamerasını koruyucu bir kutuya koyacak. Çekimden önce, kutunun suyun basıncına dayanıp dayanamayacağına karar vermek için bilgi topluyor.\n\n**Aslı'nın bu kararı verirken aşağıdaki bilgilerden hangisine ihtiyacı <u>yoktur</u>?**",
+["Gölün yüzeyinin kapladığı alana",
+ "Kameranın indirileceği derinliğe",
+ "Göldeki suyun yoğunluğuna",
+ "Kutunun dayanabildiği en büyük basınca"],
+[None,"Derinlik arttıkça kutuya etki eden sıvı basıncı artar; bu bilgi gereklidir.",
+ "Aynı derinlikte yoğunluğu büyük olan su daha büyük basınç uygular; bu bilgi gereklidir.",
+ "Suyun basıncı, kutunun dayanabildiği değerle karşılaştırılmadan karar verilemez."],
+"Kutuya etki eden sıvı basıncını derinlik ve suyun yoğunluğu belirler. Aslı bu ikisiyle basıncı öngörür, sonra kutunun dayanabildiği en büyük basınçla karşılaştırır. Gölün geniş ya da dar olması aynı derinlikteki basıncı değiştirmez; bu bilgi gereksizdir. Alanı gerekli sanan öğrenci, büyük göllerde basıncın daha büyük olduğunu düşünmektedir.",kurgu="KG9")
+
 # 41
 GEM["P41"]=("""Four separate small panels in a single row, each a close-up of a nurse's gloved hands with a plastic syringe and a small glass medicine vial with a rubber cap, side view. The panels are deliberately shown in a MIXED order. Panel 1: the needle is inside the upside-down vial and the hand is pulling the plunger back; liquid is entering the syringe barrel, which is about half full. Panel 2: the syringe is completely full of liquid and the needle has been pulled out of the vial; a drop at the needle tip. Panel 3: an empty syringe with the plunger pushed all the way in, needle cap removed, held next to the closed vial (not yet inserted). Panel 4: the needle has just been pushed through the rubber cap of the upside-down vial; the plunger is still fully pushed in and the syringe barrel is empty. No text, no numbers.""",["K","L","M","N"])
 q("surec_siralama","görselli","zor",
@@ -670,16 +682,18 @@ q("surec_siralama","görselli","zor",
  "İlaç çekilebilmesi için önce pistonun ileri itilmesi ve iğnenin şişeye girmesi gerekir; K ilk aşama olamaz."],
 "İlaç çekmeye başlamadan önce piston sonuna kadar itilir ve enjektör boşaltılır (M). İğne şişenin lastik kapağına batırılır (N). Piston geri çekilince enjektörün içindeki basınç azalır ve şişedeki ilaç enjektöre dolar (K). Enjektör dolunca iğne şişeden çıkarılır (L). K'yi N'den önce koyan sıralamalar, iğne şişeye girmeden ilacın çekilebileceğini varsayar.","P41",sira=True,dogru="M, N, K, L")
 # 42
-q("hipotez_sinama","bağlam","kolay",
-"Barış, \"Kaptaki su miktarı arttıkça kabın tabanındaki sıvı basıncı artar.\" hipotezini sınamak için farklı kaplara su dolduruyor ve tabanlardaki basıncı ölçüyor.\n\n**Aşağıdaki sonuçlardan hangisi Barış'ın hipotezini çürütür?**",
-["Su yükseklikleri aynı olan geniş ve dar kapların tabanlarında eşit basınç ölçülmesi",
- "Aynı kaba su eklendikçe tabandaki basıncın artması",
- "Su yüksekliği fazla olan kabın tabanında daha büyük basınç ölçülmesi",
- "Boş bir kabın tabanında sıvı basıncı ölçülmemesi"],
-[None,"Aynı kaba su eklenince hem su miktarı hem derinlik artar; bu sonuç hipotezle çelişmez.",
- "Bu sonuçta derinlik de artmıştır; hipotezi çürütmez, derinliğin etkisini gösterir.",
- "Boş kapta sıvı olmadığı için basınç olmaması hipotezle çelişmez."],
-"Hipotezi çürütmek için su miktarı farklı olduğu hâlde basıncın aynı çıktığı bir sonuç gerekir. Geniş kapta dar kaptakinden çok daha fazla su vardır; su yükseklikleri aynıysa tabanlardaki basınç eşit çıkar. Bu sonuç, basıncın su miktarına değil derinliğe bağlı olduğunu gösterir. B seçeneği hipotezi destekliyor gibi görünür ama su miktarıyla birlikte derinliği de artırdığı için kanıt değildir.")
+GEM["P70"]=("""Two panels side by side, same scale, each showing an identical clear empty plastic water bottle with its cap tightly screwed on, standing on a flat stone, straight side view. Panel 1: high mountain pasture with snowy peaks far below eye level in the background; the bottle has its full normal round shape with smooth, straight walls. Panel 2: a sandy seaside with calm sea in the background, the same bottle still tightly capped, its side walls visibly buckled and pushed inward, clearly dented. The bottle contains no liquid. Weather looks similar in both panels. No hands, no people, no arrows, no gauges, no text, no numbers, no letters.""",["Yayla","Sahil"])
+q("hipotez_sinama","görselli","zor",
+"Yaylada piknik yapan Barış, içinde yalnız hava bulunan plastik şişenin kapağını orada sıkıca kapatıyor. Sahile indiğinde şişeye yeniden bakıyor. İki yerde hava sıcaklığı aynıdır ve şişe hiç açılmamıştır. Barış \"Deniz seviyesine inildikçe açık hava basıncı artar.\" hipotezini kuruyor.\n\n**Şişedeki değişim bu hipotezi nasıl etkiler?**",
+["Destekler; sahilde dışarıdaki havanın basıncı, şişedeki havanınkinden büyüktür.",
+ "Çürütür; sahilde dışarıdaki havanın basıncı, şişedeki havanınkinden küçüktür.",
+ "Destekler; sahile inerken şişedeki havanın bir bölümü dışarı kaçmıştır.",
+ "Çürütür; kapalı şişeye dışarıdaki havanın basıncı etki edemez."],
+[None,"Dışarıdaki basınç küçük olsaydı şişenin yan yüzleri içe değil dışa doğru zorlanırdı.",
+ "Şişenin kapağı sıkıca kapalıdır ve hiç açılmamıştır; içindeki hava miktarı değişmemiştir.",
+ "Açık hava basıncı kapalı cisimlere de her yönden etki eder; şişenin biçim değiştirmesi bunu gösterir."],
+"Şişe yaylada kapatıldığında içindeki havanın basıncı oradaki açık hava basıncına eşittir. Sahilde şişenin yan yüzleri içe doğru çökmüştür; demek ki dışarıdan etki eden basınç içeridekinden büyüktür. Kapak açılmadığı ve sıcaklık değişmediği için fark, sahildeki açık hava basıncının yayladakinden büyük olmasıyla açıklanır; gözlem hipotezi destekler.","P70",kurgu="KG18",islev="Öğrenci şişenin yaylada ve sahildeki biçimi bilgisini yalnız görselden alır.")
+
 # 43
 CIZ["P43"]=kaplar([dict(sekil="dik",h=4,et="1",alt="su",**CM),dict(sekil="konik",h=4,et="2",alt="su",**CM),dict(sekil="ters",h=4,et="3",alt="su",**CM),
                    dict(sekil="ters",h=4,sivi="zeytinyağı",et="4",alt="zeytinyağı",**CM),dict(sekil="genis",h=3,et="5",alt="su",**CM)],gen=(6,2.6),cetvel="ilk",ara=.9,not_="(cetvel: cm; bütün kaplar aynı zemindedir)")
@@ -715,17 +729,15 @@ q("varsayim","görselli","zor",
  "Kapak kapalıyken şişenin ağzından su çıkamaz; beklenen sonuç taşma değil, delikteki akışın durmasıdır."],
 "Kapak açıkken suyun yüzeyine açık hava basıncı etki eder ve su derinliğin oluşturduğu basınçla delikten fışkırır. Kapak kapatılınca su aktıkça şişede kalan hava genişler ve basıncı azalır; bir süre sonra delikteki su, dışarıdaki açık hava basıncını yenemez ve akış durur. C seçeneği, şişedeki havanın basıncının akışa etkisini gözden kaçıran öğrencinin seçimidir.","P45")
 # 46
-CIZ["P46"]=tabloG(["Sondanın derinliği (cm)","Seviye farkı (cm)"],[["5","3"],["10","6"],["15","9"],["20","12"]],gen=(4,2.3))
-q("deney_yorumlama","tablolu","kolay",
-"Okulun fen laboratuvarında Mustafa, U borulu manometrenin sondasını su dolu bir kapta farklı derinliklere indiriyor ve ölçümlerini çizelgeye yazıyor.\n\n**Çizelgedeki ölçümlerden hangi sonuç çıkarılır?**",
-["Derinlik arttıkça sıvı basıncı artar.",
- "Derinlik arttıkça sıvı basıncı azalır.",
- "Sıvı basıncı derinliğe bağlı değildir.",
- "Sıvı basıncı yalnızca kabın tabanında oluşur."],
-[None,"Çizelgede derinlik arttıkça seviye farkı 3 cm'den 12 cm'ye çıkmıştır; basınç azalmamıştır.",
- "Seviye farkı her derinlikte farklıdır; basınç derinliğe bağlıdır.",
- "Sonda tabana değmeden de 5, 10 ve 15 cm'de basınç ölçülmüştür."],
-"Manometredeki seviye farkı sondaya etki eden basıncın göstergesidir. Çizelgede sonda 5 cm'den 20 cm'ye indirildikçe seviye farkı 3 cm'den 12 cm'ye düzenli olarak artmaktadır. Bu, aynı sıvıda derinlik arttıkça sıvı basıncının arttığını gösterir. D seçeneği, sondanın tabana değmediği ara derinliklerde de basınç ölçüldüğünü gözden kaçırır.","P46")
+CIZ["P72"]=tabloG(["Sondanın tabana uzaklığı (cm)","Seviye farkı (cm)"],[["5","15"],["10","12"],["20","6"],["25","3"]],gen=(4.6,2.3))
+q("deney_yorumlama","tablolu","zor",
+"Mustafa, su yüksekliği 30 cm olan bir kapta U borulu manometrenin sondasını farklı yerlere yerleştiriyor. Kabın dibine cetvel dayadığı için her ölçümde sondanın su yüzeyine değil, tabana uzaklığını yazıyor.\n\n**Mustafa sondayı tabandan 15 cm yukarıda tutsaydı manometrede kaç cm seviye farkı okurdu?**",
+["6","9","12","18"],
+["Sonda tabandan 20 cm yukarıdayken okunan değerdir; 15 cm'de sonda daha derindedir.",None,
+ "Sonda tabandan 10 cm yukarıdayken okunan değerdir; 15 cm'de sonda daha yüzeye yakındır.",
+ "Tabana uzaklık arttıkça farkın büyüdüğü sanılıp 5 cm'deki 15 değerine 3 eklenmiştir."],
+"Su yüksekliği 30 cm olduğundan tabandan 25, 20, 10 ve 5 cm yukarıdaki noktaların derinlikleri 5, 10, 20 ve 25 cm'dir. Derinlik her 5 cm arttığında seviye farkı 3 cm artmaktadır. Tabandan 15 cm yukarıdaki noktanın derinliği 30 − 15 = 15 cm'dir; seviye farkı 3 × 3 = 9 cm olur. 18 cevabı, tabana uzaklığı derinlik sanan öğrencinin seçimidir.","P72",sira=True,dogru="9",kurgu="KG14",islev="Öğrenci sondanın yeri ve seviye farkı bilgisini yalnız görselden alır.")
+
 # 47
 CIZ["P47"]=kartlar([("1","Sıvı basıncı derinlik arttıkça artar."),("2","Aynı derinlikte yoğunluğu büyük sıvının basıncı daha büyüktür."),
  ("3","Sıvı basıncı kaptaki sıvı miktarı arttıkça artar."),("4","Sıvılar bulundukları kabın her yönüne basınç uygular.")],n=27,renk=("#fff8e1","#f57f17"))
@@ -737,27 +749,27 @@ q("hata_bulma","görselli","kolay",
  "Sıvılar kabın tabanına ve yan yüzeylerine, yani her yöne basınç uygular; bu kart doğrudur."],
 "Sıvı basıncı derinliğe ve sıvının yoğunluğuna bağlıdır; sıvı her yöne basınç uygular. 1, 2 ve 4. kartlar bu bilgilerle uyumludur. 3. karttaki ifade yanlıştır: aynı derinlikte geniş bir kapta dar bir kaba göre çok daha fazla su bulunsa da basınç eşittir; sıvı basıncı sıvı miktarına bağlı değildir.","P47")
 # 48
-CIZ["P48"]=bilesik([(1.8,"K"),(.9,"L"),(1.4,"M")],h=4.4,noktalar=[(0,2.6,"X"),(1,.8,"Y"),(2,2.6,"Z")],gen=(4.4,2.9))
 q("oncullu_cikarim","öncüllü","kolay",
-"Bir fen kitabındaki etkinlikte, tabanları birbirine bağlı K, L ve M kollarından oluşan bir kaba su konuyor ve kollardaki X, Y ve Z noktaları işaretleniyor.\n\nI. K, L ve M kollarındaki su yüzeyleri aynı yüksekliktedir.\nII. X ve Z noktalarındaki sıvı basınçları eşittir.\nIII. Y noktasındaki sıvı basıncı X noktasındakinden küçüktür.\n\n**Çizime göre yukarıdaki yargılardan hangileri doğrudur?**",
-ONC,["II de doğrudur; X ve Z aynı yükseklikte, yani aynı derinliktedir.",None,"III yanlıştır; Y noktası X'ten daha derindedir, basıncı daha büyüktür.","I de doğrudur; bileşik kabın kollarında su yüzeyleri aynı çizgidedir."],
-"Çizimde üç kolun su yüzeyleri aynı yüksekliktedir; I doğrudur. X ve Z aynı yükseklikte olduğundan su yüzeyinden aynı derinliktedir ve basınçları eşittir; II doğrudur. Y noktası X ve Z'den daha aşağıdadır, yani daha derindedir; Y'deki basınç X'tekinden büyüktür, III yanlıştır. L kolunun dar olması Y'deki basıncı azaltmaz.","P48",sira=True,dogru="I ve II")
+"Aşçı Melek, yiyecekleri el pompalı bir saklama kabına koyuyor. Kapağı kapatıp pompayla kabın içindeki havanın bir bölümünü çıkarınca kapağı eliyle açamıyor. Kapaktaki düğmeye basıp içeri hava girmesini sağlayınca kapak kolayca açılıyor. Melek üç yargı yazıyor:\n\nI. Pompa kullanılınca kabın içindeki havanın basıncı azalır.\nII. Kapağı kaba bastıran, dışarıdaki açık hava basıncıdır.\nIII. İçeri hava girince iç ve dış basınç arasındaki fark büyür.\n\n**Melek'in yargılarından hangileri doğrudur?**",
+ONC,["II de doğrudur; içerideki basınç azalınca dışarıdaki hava kapağı kaba doğru iter.",None,"III yanlıştır; içeri giren hava iç basıncı artırır ve fark ortadan kalkar.","I de doğrudur; kaptan hava çıkarılınca içerideki havanın basıncı düşer."],
+"Pompa kaptan hava çıkardığı için içerideki basınç azalır; I doğrudur. Dışarıdaki açık hava basıncı artık içeridekinden büyüktür ve kapağı kaba bastırır; II doğrudur. Düğmeye basılınca giren hava iç basıncı dış basınca eşitler; fark büyümez, ortadan kalkar ve kapak kolay açılır. Bu yüzden III yanlıştır.",sira=True,dogru="I ve II",kurgu="KG17")
+
 # 49
 CIZ["P49"]=cizgiG([0,10,20,30],[[0,3,6,9],[0,2,4,6]],["K sıvısı","L sıvısı"],"Derinlik (cm)","Basınç (birim)",ylim=(0,10),deger=(0,1))
 q("dy_dizisi","grafikli","zor",
-"İki farklı sıvının basınç-derinlik grafiğini inceleyen Mehmet, defterine şu üç yargıyı yazıyor:\nI. Aynı derinlikte L sıvısının basıncı K sıvısınınkinden büyüktür.\nII. K sıvısının yoğunluğu L sıvısınınkinden büyüktür.\nIII. L sıvısında 30 cm derinlikteki basınç, K sıvısında 20 cm derinlikteki basınca eşittir.\n\n**Mehmet'in yargıları doğru (D) ya da yanlış (Y) olarak değerlendirildiğinde hangi sıralama elde edilir?**",
-["Y, D, D","D, Y, D","Y, D, Y","D, D, Y"],
+"İki farklı sıvının basınç-derinlik grafiğini inceleyen Mehmet, defterine şu üç yargıyı yazıyor:\nI. Aynı derinlikte L sıvısının basıncı K sıvısınınkinden büyüktür.\nII. K sıvısının yoğunluğu L sıvısınınkinden büyüktür.\nIII. Derinlik 10 cm arttığında iki sıvıdaki basınç eşit miktarda artar.\n\n**Mehmet'in yargıları doğru (D) ya da yanlış (Y) olarak değerlendirildiğinde hangi sıralama elde edilir?**",
+["Y, D, Y","D, Y, D","Y, D, D","D, D, Y"],
 [None,"Grafikte her derinlikte K'nin çizgisi L'ninkinin üstündedir; I yanlış, II doğrudur.",
- "L'de 30 cm'de basınç 6 birim, K'de 20 cm'de de 6 birimdir; III doğrudur.",
- "Aynı derinlikte K'nin basıncı daha büyüktür; I yanlıştır. III ise grafikle doğrulanır."],
-"Grafikte örneğin 20 cm'de K'nin basıncı 6, L'ninki 4 birimdir; aynı derinlikte K'nin basıncı büyüktür, I yanlıştır. Aynı derinlikte basıncı büyük olan sıvının yoğunluğu da büyüktür; II doğrudur. L'de 30 cm'deki basınç 6 birim, K'de 20 cm'deki basınç da 6 birimdir; III doğrudur. D, Y, D seçeneği iki sıvının çizgilerini karıştıran öğrencinin seçimidir.","P49",sira=True,dogru="Y, D, D")
+ "Her 10 cm'de basınç K'de 3, L'de 2 birim artar; artışlar eşit olmadığından III yanlıştır.",
+ "Aynı derinlikte K'nin basıncı daha büyüktür; I yanlıştır. Yalnız II ve III doğru değerlendirilmiştir."],
+"Grafikte örneğin 20 cm'de K'nin basıncı 6, L'ninki 4 birimdir; aynı derinlikte K'nin basıncı büyüktür, I yanlıştır. Aynı derinlikte basıncı büyük olan sıvının yoğunluğu da büyüktür; II doğrudur. Derinlik her 10 cm arttığında basınç K'de 3, L'de 2 birim artar; III yanlıştır. D, Y, D seçeneği iki sıvının çizgilerini karıştıran öğrencinin seçimidir.","P49",sira=True,dogru="Y, D, Y",kurgu="KG3",islev="Öğrenci iki sıvının basınç değerleri bilgisini yalnız görselden alır.")
 # 50
 GEM["P50"]=("""Side-view cut-away drawing of a five-storey apartment building. On the flat roof stands a large cylindrical water tank, cut away to show it is about three quarters full of blue water. A single vertical pipe runs from the bottom of the tank straight down through all floors. On every floor a kitchen tap is connected to the pipe, and each tap is running: on the top (fifth) floor the stream of water is weak and thin, falling almost straight down; on each lower floor the stream is a little stronger; on the ground floor the stream is strong and thick, shooting out further. A woman stands at the ground floor tap and a man at the fifth floor tap. No text, no numbers.""",[])
 q("gorus_degerlendirme","görselli","kolay",
-"Beş katlı bir apartmanda su, çatıdaki depodan tek bir boruyla dairelere iniyor. Apartman toplantısında daire sakinleri musluklardaki suyun akışını konuşuyor:\nAysel Hanım (zemin kat): \"Bizim musluktan su daha güçlü akıyor; çünkü depodaki su yüzeyi ile musluğumuz arasındaki yükseklik farkı en fazla.\"\nRıza Bey (5. kat): \"Depo bize en yakın olduğu için bizim musluktaki su basıncı en büyük olmalı.\"\nNecla Hanım (3. kat): \"Depodaki su azaldıkça bütün katlardaki musluklarda akış biraz zayıflar.\"\n\n**Çizime göre hangi sakinlerin görüşü doğrudur?**",
+"Beş katlı bir apartmanda su, çatıdaki depodan tek bir boruyla dairelere iniyor. Apartman toplantısında daire sakinleri musluklardaki suyun akışını konuşuyor:\nAysel Hanım (zemin kat): \"Bizim musluktan su daha güçlü akıyor; çünkü depodaki su yüzeyi ile musluğumuz arasındaki yükseklik farkı en fazla.\"\nRıza Bey (en üst kat): \"Depo bize en yakın olduğu için bizim musluktaki su basıncı en büyük olmalı.\"\nNecla Hanım (3. kat): \"Depodaki su azaldıkça bütün katlardaki musluklarda akış biraz zayıflar.\"\n\n**Çizime göre hangi sakinlerin görüşü doğrudur?**",
 ["Aysel Hanım ve Necla Hanım","Yalnız Rıza Bey","Aysel Hanım ve Rıza Bey","Yalnız Necla Hanım"],
-[None,"Çizimde 5. kattaki su en zayıf akmaktadır; depoya yakın olmak basıncı artırmaz, azaltır.",
- "Rıza Bey'in görüşü çizimle çelişir; 5. kattaki musluk depoya en yakın olduğu için basıncı en küçüktür.",
+[None,"Çizimde en üst kattaki su en zayıf akmaktadır; depoya yakın olmak basıncı artırmaz, azaltır.",
+ "Rıza Bey'in görüşü çizimle çelişir; en üst kattaki musluk depoya en yakın olduğu için basıncı en küçüktür.",
  "Aysel Hanım'ın görüşü de doğrudur; zemin kattaki su en güçlü akmaktadır."],
 "Musluktaki su basıncı, depodaki su yüzeyi ile musluk arasındaki yükseklik farkına bağlıdır. Çizimde zemin kattaki musluk bu farkın en büyük olduğu yerdedir ve su en güçlü orada akar; Aysel Hanım haklıdır. Depodaki su azaldıkça su yüzeyi alçalır ve her katta bu fark küçülür, bu yüzden Necla Hanım da haklıdır. Rıza Bey, depoya yakınlığı basıncın artması sanmıştır.","P50")
 
@@ -785,12 +797,12 @@ o("deney_yorumlama","orta",
 # O3
 CIZ["P53"]=cizgiG([0,10,20,30,40],[[0,1,2,3,4],[0,1.3,2.6,3.9,5.2]],["1. sıvı","2. sıvı"],"Derinlik (cm)","Sensörün ölçtüğü basınç (kPa)",ylim=(0,6),deger=(1,))
 o("grafik_yorumlama","zor",
-"Bir öğrenci, birinin saf su, diğerinin bal karıştırılmış şekerli su olduğunu bildiği iki sıvının etiketlerini karıştırıyor. Basınç sensörüyle iki sıvıda farklı derinliklerde ölçüm yapıp grafiği çiziyor. Bal karıştırılmış suyun yoğunluğu saf sudan büyüktür.",
-[("Grafiğe göre hangi sıvı bal karıştırılmış sudur? Grafikten bir veriyle gerekçelendiriniz.","2. sıvı; örneğin 20 cm'de 2. sıvı 2,6 kPa, 1. sıvı 2 kPa basınç oluşturmuştur. Aynı derinlikte basıncı büyük olan sıvının yoğunluğu büyüktür.",2,
+"Bir öğrenci, birinin saf su, diğerinin derişik şekerli su olduğunu bildiği iki sıvının etiketlerini karıştırıyor. Basınç sensörüyle iki sıvıda farklı derinliklerde ölçüm yapıp grafiği çiziyor. Şekerli suyun yoğunluğu saf suyunkinden büyüktür.",
+[("Şekerli su olan sıvıyı bulunuz ve grafikten bir veriyle gerekçelendiriniz.","2. sıvı; örneğin 20 cm'de 2. sıvı 2,6 kPa, 1. sıvı 2 kPa basınç oluşturmuştur. Aynı derinlikte basıncı büyük olan sıvının yoğunluğu büyüktür.",2,
   "2. sıvıyı seçip grafikten değer okumadan yalnız \"çizgisi daha yukarıda\" diyen cevap 1 puan."),
- ("1. sıvıda 26 cm derinlikteki basınca eşit basınç, 2. sıvıda yaklaşık kaç cm derinlikte oluşur? Grafikten yararlanarak açıklayınız.","Yaklaşık 20 cm; 1. sıvıda basınç her 10 cm'de 1 kPa arttığından 26 cm'de yaklaşık 2,6 kPa'dır. 2. sıvıda 2,6 kPa 20 cm derinliğe karşılık gelir.",3,
+ ("1. sıvıda 26 cm derinlikteki basınca eşit basınç, 2. sıvıda yaklaşık kaç cm derinlikte oluşacağını grafikten yararlanarak bulunuz.","Yaklaşık 20 cm; 1. sıvıda basınç her 10 cm'de 1 kPa arttığından 26 cm'de yaklaşık 2,6 kPa'dır. 2. sıvıda 2,6 kPa 20 cm derinliğe karşılık gelir.",3,
   "1. sıvıdaki 2,6 kPa değerini doğru bulup 2. sıvıda karşılık gelen derinliği yanlış okuyan cevap 2 puan; iki sıvıda aynı derinlik (26 cm) diyen cevap 0 puan, yalnız grafiğin artan olduğunu söyleyen cevap 1 puan."),
- ("Bu iki sıvının etiketlerini ayırt etmek için sıvı basıncı dışında kullanılabilecek bir yöntem yazınız.","Eşit hacimdeki iki sıvıyı tartmak (kütlesi büyük olan bal karıştırılmış sudur) ya da aynı yumurtayı iki sıvıya bırakıp hangisinde daha çok yüzdüğüne bakmak.",2,
+ ("Bu iki sıvının etiketlerini ayırt etmek için sıvı basıncı dışında kullanılabilecek bir yöntem yazınız.","Eşit hacimdeki iki sıvıyı tartmak (kütlesi büyük olan şekerli sudur) ya da aynı yumurtayı iki sıvıya bırakıp hangisinde daha çok yüzdüğüne bakmak.",2,
   "Yöntem yazıp hangi sonucun hangi sıvıyı göstereceğini belirtmeyen cevap 1 puan.")],"P53")
 # O4
 GEM["P54"]=("""Side-view cut-away of a deep sea, textbook style, the water surface a straight line at the top. Three objects at increasing depth from top to bottom: near the surface, a snorkeller with only a mask; in the middle depth, a scuba diver with a tank; very deep near the dark sea floor, a small round yellow research submarine with a very thick round hull and small round windows. Near the submarine, a crushed empty plastic water bottle drifts (squeezed inward from all sides). The water gets gradually darker blue with depth. No text, no numbers, no scale.""",[])
@@ -807,29 +819,33 @@ CIZ["P55"]=tabloG(["Deneme","Sıvı","Kabın şekli","Sondanın derinliği (cm)"
  [["1","su","dar","10","6"],["2","tuzlu su","geniş","10","7"],["3","su","geniş","15","9"]],gen=(5.8,1.9))
 o("hata_bulma","zor",
 "Leyla, \"Kabın şekli sıvı basıncını etkiler mi?\" sorusunu araştırıyor. Yaptığı ölçümleri çizelgeye yazıp dar ve geniş kaplarda farklı sonuçlar bulunca \"Kabın şekli sıvı basıncını etkiler.\" sonucuna varıyor.",
-[("Leyla'nın amacına göre çizelgedeki hangi denemeler hatalı kurulmuştur? Her birinin hatasını yazınız.","2. deneme: sıvı olarak tuzlu su kullanılmıştır, sıvının cinsi değişmiştir. 3. deneme: sonda 15 cm derinliğe indirilmiştir, derinlik değişmiştir.",3,
+[("Leyla'nın amacına göre çizelgede hatalı kurulan denemeleri bulunuz ve her birinin hatasını yazınız.","2. deneme: sıvı olarak tuzlu su kullanılmıştır, sıvının cinsi değişmiştir. 3. deneme: sonda 15 cm derinliğe indirilmiştir, derinlik değişmiştir.",3,
   "İki hatalı denemeyi de bulup yalnız birinin hatasını doğru açıklayan cevap 2 puan; yalnız bir hatalı denemeyi hatasıyla birlikte yazan cevap 1 puan."),
  ("Leyla'nın deneyi doğru biçimde nasıl yapması gerektiğini yazınız.","Dar ve geniş (ve farklı biçimli) kaplara aynı sıvıyı (su) koyup sondayı hepsinde aynı derinliğe (ör. 10 cm) indirerek seviye farklarını karşılaştırmalıdır.",2,
   "Sıvının ya da derinliğin sabit tutulmasından yalnız birini belirten cevap 1 puan."),
- ("Deney doğru yapılsaydı Leyla hangi sonuca ulaşırdı?","Farklı biçimli kaplarda aynı derinlikteki seviye farkları eşit çıkardı; sıvı basıncı kabın biçimine bağlı değildir.",2,
+ ("Deney doğru yapılsaydı ulaşılacak sonucu ölçümlerle ilişkilendirerek yazınız.","Farklı biçimli kaplarda aynı derinlikteki seviye farkları eşit çıkardı; sıvı basıncı kabın biçimine bağlı değildir.",2,
   "\"Kabın şekli etkilemez\" deyip ölçümlerin eşit çıkacağını belirtmeyen cevap 1 puan.")],"P55")
 # O6 — deney tasarlatan
 o("deney_tasarimi","zor",
-"Ece, kardeşinin \"Kaba ne kadar çok su koyarsak tabanındaki basınç o kadar artar.\" düşüncesinin doğru olup olmadığını göstermek istiyor. Evde farklı genişlikte saydam kaplar, su, cetvel ve tabana yerleştirilebilen küçük bir dijital basınç ölçer var.",
-[("Kardeşinin düşüncesini sınamak için bir deney tasarlayınız; hangi kapları nasıl dolduracağınızı ve neyi ölçeceğinizi yazınız.","Farklı genişlikteki kapları cetvelle ölçerek aynı yüksekliğe kadar (ör. 15 cm) suyla doldurmak ve her kabın tabanındaki basıncı ölçmek. Geniş kapta daha çok su olur ama yükseklik aynıdır.",3,
-  "Farklı genişlikte kapları kullanıp su yüksekliğinin aynı tutulacağını belirtmeyen cevap 1 puan; yükseklik aynı tutulup ölçülecek değişken (taban basıncı) yazılmamışsa 2 puan."),
- ("Kardeşinin düşüncesi yanlışsa deneyde hangi sonuç elde edilir?","Su miktarları farklı olduğu hâlde bütün kapların tabanında eşit basınç ölçülür.",2,
-  "\"Basınç değişmez\" deyip su miktarlarının farklı olduğunu belirtmeyen cevap 1 puan."),
- ("Kardeşinin düşüncesini destekliyor gibi görünen ama hatalı olan bir deney örneği yazınız ve neden hatalı olduğunu açıklayınız.","Aynı kaba su ekledikçe tabandaki basıncın artması; bu deneyde su miktarıyla birlikte su yüksekliği (derinlik) de arttığı için artışın nedeni miktar değil derinliktir.",2,
-  "Hatalı deney örneğini yazıp hatanın derinliğin de değişmesi olduğunu açıklamayan cevap 1 puan.")])
+"Ece'nin kardeşi, \"Su yalnız altındaki yüzeye basınç uygular, yanlara uygulamaz.\" diyor. Ece bu düşüncenin doğru olup olmadığını evde göstermek istiyor. Elinde boş bir pet şişe, iğne, su geçirmez bant, cetvel, geniş bir leğen ve su var.",
+[("Kardeşinin düşüncesini sınayacak bir deneyin adımlarını sırasıyla yazınız.","1) Şişenin yan yüzünde, tabandan aynı yükseklikte ve farklı yönlere bakan özdeş delikler açmak. 2) Delikleri bantla kapatıp şişeyi suyla doldurmak ve leğene koymak. 3) Bandı bir anda çekip bütün deliklerden su çıkıp çıkmadığına bakmak ve suyun ulaştığı uzaklıkları cetvelle ölçmek.",3,
+  "Yan yüzde delik açmayı yazan 1 puan, deliklerin aynı yükseklikte ve farklı yönlerde olduğunu yazan 1 puan, gözlenecek ya da ölçülecek şeyi yazan 1 puan alır."),
+ ("Kardeşinin düşüncesinin yanlış olduğunu gösterecek gözlemi yazınız.","Yan yüzdeki deliklerden dışarıya su fışkırmasıdır; su yan yüzlere basınç uygulamasaydı bu deliklerden dışarı itilmezdi.",2,
+  "Yan deliklerden su çıkacağını yazıp bunu yan yüzlere etki eden basınçla ilişkilendirmeyen cevap 1 puan."),
+ ("Delikler farklı yüksekliklerde açılsaydı, basıncın bütün yönlerde eşit olup olmadığına neden karar verilemeyeceğini açıklayınız.","Yükseklikleri farklı deliklerin su yüzeyine göre derinlikleri de farklı olur. Suyun farklı uzaklıklara gitmesinin yönden mi derinlikten mi kaynaklandığı ayırt edilemez.",2,
+  "Derinliğin değiştiğini yazıp yönün etkisinin ayırt edilemeyeceğini belirtmeyen cevap 1 puan.")])
+
 # O7
-GEM["P57"]=("""Side-view cut-away scene of a hillside town. On top of a hill on the right stands a large water tower (a tall concrete column with a big water tank on top, tank cut away to show the water level). A pipe runs from the bottom of the tank down the hill to three houses at different heights: house 1 high on the hillside just a little below the tank; house 2 halfway down the hill; house 3 at the bottom of the valley. Each house has a garden tap running: the tap at house 1 gives a weak, short stream; house 2 a medium stream; house 3 a strong, long stream. No people, no text, no numbers.""",["1. ev","2. ev","3. ev"])
-o("gunluk_yasam","kolay",
-"Bir kasabaya su, tepedeki su kulesinden tek bir boru hattıyla dağıtılıyor. Farklı yüksekliklerdeki üç evin bahçe musluklarından akan su çizimde gösterilmiştir.",
-[("Musluklardaki suyun akış gücünü büyükten küçüğe sıralayınız ve nedenini açıklayınız.","3 > 2 > 1. Musluk ile depodaki su yüzeyi arasındaki yükseklik farkı en çok 3. evde, en az 1. evde olduğu için musluktaki su basıncı en çok 3. evde büyüktür.",3,
-  "Sıralamayı doğru verip nedeni yükseklik farkıyla açıklamayan cevap 2 puan; nedeni doğru açıklayıp sıralamayı yanlış veren cevap 1 puan."),
- ("1. evde suyun daha güçlü akması için belediyenin yapabileceği bir değişikliği bilimsel gerekçesiyle yazınız.","Su deposunu daha yüksek bir yere taşımak ya da kulenin yüksekliğini artırmak; depodaki su yüzeyi ile musluk arasındaki yükseklik farkı artar ve musluktaki basınç büyür.",2,
-  "Uygun değişikliği yazıp gerekçeyi yükseklik farkıyla ilişkilendirmeyen cevap 1 puan.")],"P57")
+CIZ["P73"]=tabloG(["Saat modeli","Dayanabildiği en büyük derinlik (tatlı suda, m)"],[["K","30"],["L","45"],["M","80"]],gen=(5.6,1.9),n=30)
+o("gunluk_yasam","orta",
+"Dalış okulundaki Umut, öğrencileri için su geçirmez saat alacak. Üretici, saatlerin dayanabildiği en büyük derinliği tatlı suda deneyerek çizelgeye yazmıştır. Öğrenciler 45 metreye kadar dalacaktır.",
+[("Tatlı su gölünde 45 metreye yapılacak dalış için uygun olan saat modellerini gerekçesiyle yazınız.","L ve M. Bu saatler tatlı suda 45 m derinlikteki basınca dayanır; K en çok 30 m'deki basınca dayanabildiği için uygun değildir.",2,
+  "Modellerden yalnız birini gerekçesiyle yazan ya da ikisini gerekçesiz yazan cevap 1 puan."),
+ ("Aynı derinliğe tuzlu suyla dolu bir denizde dalınacak olsaydı L saatinin neden riskli olacağını açıklayınız.","Deniz suyunun yoğunluğu tatlı suyunkinden büyüktür; 45 m derinlikte denizin basıncı tatlı suyun basıncından büyük olur ve L saatinin dayanabildiği sınırı aşar.",3,
+  "Yoğunluğun büyük olduğunu yazan 1 puan, aynı derinlikte basıncın arttığını yazan 1 puan, saatin sınırının aşılacağını yazan 1 puan alır."),
+ ("Bir öğrenci \"Küçük bir tatlı su gölünde 45 metreye dalarsak K saati yeter.\" diyor. Bu görüşü bilimsel gerekçesiyle değerlendiriniz.","Görüş yanlıştır; sıvı basıncı gölün büyüklüğüne değil derinliğe ve sıvının yoğunluğuna bağlıdır. Küçük gölde de 45 m'deki basınç aynıdır ve K saatinin sınırını aşar.",2,
+  "Görüşün yanlış olduğunu yazıp gölün büyüklüğünün etkisiz olduğunu belirtmeyen cevap 1 puan.")],"P73")
+
 # O8
 GEM["P58"]=("""Two panels side by side, kitchen scene, side view. Panel 1: a girl drinks lemonade from a glass using a transparent straw; the lemonade is rising up inside the straw toward her mouth. Panel 2: the same girl tries to drink from a closed glass bottle of lemonade through a straw that passes through a tight-fitting rubber stopper sealing the bottle mouth (no gaps around the straw); she sucks hard, her cheeks are hollow, but the lemonade in the straw has risen only a tiny bit and stopped. No text, no numbers.""",["1","2"])
 o("neden_sonuc","orta",
@@ -858,7 +874,7 @@ o("karsilastirma","orta",
   "Yüzeylerin aynı yükseklikte olduğunu yazıp nedenini açıklamayan cevap 1 puan."),
  ("X, Y ve Z noktalarındaki sıvı basınçlarını büyükten küçüğe sıralayınız ve sıralamanızı açıklayınız.","Y > X = Z. Y noktası su yüzeyinden en derindedir; X ve Z aynı yükseklikte olduğu için aynı derinliktedir.",3,
   "Y'yi en büyük bulup X ile Z'nin eşitliğini belirtmeyen cevap 2 puan; L kolu geniş olduğu için Y'yi en büyük bulan, derinlikten söz etmeyen cevap 1 puan."),
- ("K koluna bir miktar su eklenirse kolların su yüzeylerinde ne gözlenir?","Su üç kola dağılır; bir süre sonra üç kolda da su yüzeyleri yine aynı yükseklikte (öncekinden biraz yukarıda) olur.",2,
+ ("K koluna bir miktar su eklenirse kolların su yüzeylerinde gözlenecek değişimi yazınız.","Su üç kola dağılır; bir süre sonra üç kolda da su yüzeyleri yine aynı yükseklikte (öncekinden biraz yukarıda) olur.",2,
   "Yalnız K kolunun yükseleceğini söyleyen cevap 0 puan; yüzeylerin yükseleceğini yazıp eşitlendiğini belirtmeyen cevap 1 puan.")],"P60")
 # O11
 CIZ["P61"]=delikli([dict(h=5.4,delikler=[(1,"K"),(3.4,"L")],et="1"),dict(h=3.2,delikler=[(1,"K"),(3.4,"L")],et="2")],gen=(5.2,3.1))
@@ -879,7 +895,7 @@ o("karsilastirma","zor",
   "K ile L'nin eşitliğini doğru gösterip N ya da M'nin yerini yanlış veren cevap 1 puan."),
  ("K ve L noktalarındaki basınçlar için yaptığınız karşılaştırmanın gerekçesini yazınız.","İki kapta da su vardır ve su yükseklikleri aynıdır (25 cm); noktalar aynı derinliktedir. Kabın genişliği ve su miktarı sıvı basıncını etkilemez.",2,
   "Derinliğin aynı olduğunu yazıp kap genişliğinin etkisiz olduğunu belirtmeyen cevap 1 puan."),
- ("M noktasındaki basıncı K noktasındakine eşitlemek için 3. kapta nasıl bir değişiklik yapılmalıdır?","3. kaba, su yüksekliği 25 cm olana kadar su eklenmelidir.",2,
+ ("M noktasındaki basıncı K noktasındakine eşitlemek için 3. kapta yapılması gereken değişikliği yazınız.","3. kaba, su yüksekliği 25 cm olana kadar su eklenmelidir.",2,
   "Su eklenmesi gerektiğini yazıp hangi yüksekliğe kadar ekleneceğini belirtmeyen cevap 1 puan.")],"P62")
 # O13
 o("gorus_degerlendirme","orta",

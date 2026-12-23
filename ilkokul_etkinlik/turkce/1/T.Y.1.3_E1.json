@@ -7,135 +7,88 @@
  "sayfalar": [
   [
    {
-    "tip": "gorsel",
-    "ikon": "isaretle",
-    "yonerge": "Hangi defter düzenli? Altına ✓ koy.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/1/T.Y.1.1/T.Y.1.1_V05.png",
-    "gyuk": 38,
-    "genislik": "yarim",
-    "alt": [
-     {
-      "tip": "isaretle",
-      "secenekler": [
-       {
-        "metin": "1. defter",
-        "dogru": true
-       },
-       {
-        "metin": "2. defter"
-       }
-      ]
-     }
+    "tip": "metin",
+    "ikon": "gozle",
+    "yonerge": "Bu cümlelerin ilk harfine ve en sonuna bak. Aynı olan ne? Onları renkli kalemle boya.",
+    "metin": "Ali okula koştu.<br>Kedi süt içti.<br>Bugün hava güzel.<br>Ela kitap okudu.",
+    "cevap": "İlk harfler (A, K, B, E) büyüktür; hepsinin sonunda nokta vardır."
+   },
+   {
+    "tip": "adimlar",
+    "ikon": "konus",
+    "yonerge": "Ne buldun?",
+    "adimlar": [
+     "Cümle nasıl başlıyor, nasıl bitiyor? Arkadaşına anlat.",
+     "Kitabından bir cümle bul. Orada da böyle mi?"
     ],
-    "cevap": "1. defter (satırların içinde, boşluklu)"
+    "cevap": "Cümle büyük harfle başlar, noktayla biter. Kitapta ? ve ! ile biten cümle de çıkabilir.",
+    "rozet": "İkili"
    },
    {
     "tip": "gorsel",
-    "ikon": "isaretle",
-    "yonerge": "Hangi satırda sözcükler arasında doğru boşluk var? ✓ koy.",
+    "ikon": "deney",
+    "yonerge": "Bu satırlarda her çizgi bir sözcük. Kalemini aralara koy. Hangi satırı okumak kolay olur, neden?",
     "gorsel": "/mnt/project-files/gorseller/turkce/2/T.Y.2.3/T.Y.2.3_V07.png",
-    "gyuk": 38,
-    "genislik": "yarim",
-    "alt": [
-     {
-      "tip": "isaretle",
-      "secenekler": [
-       {
-        "metin": "1. satır",
-        "dogru": true
-       },
-       {
-        "metin": "2. satır"
-       },
-       {
-        "metin": "3. satır"
-       }
-      ]
-     }
-    ],
-    "cevap": "1. satır"
-   },
-   {
-    "tip": "eslestir",
-    "ikon": "eslestir",
-    "yonerge": "Küçük harfi büyük harfiyle eşleştir.",
-    "sol": [
-     "a",
-     "e",
-     "t",
-     "i",
-     "l"
-    ],
-    "sag": [
-     "L",
-     "A",
-     "İ",
-     "E",
-     "T"
-    ],
-    "cevap": "a → A · e → E · t → T · i → İ · l → L"
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Kişi adı olan resmi daire içine al. Adını büyük harfle başlayarak yaz.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/2/T.Y.2.3/T.Y.2.3_V09.png",
-    "gyuk": 38,
-    "satir": 1,
-    "cevap": "Ece"
+    "gyuk": 50,
+    "cevap": "1. satır: aralar açık ve birbirine yakın büyüklükte. 2. satırda sözcükler bitişik, 3. satırda aralar çok geniş.",
+    "rozet": "Dene"
    }
   ],
   [
    {
-    "tip": "yazi",
+    "tip": "tablo",
     "ikon": "yaz",
-    "yonerge": "Cümleyi doğru yaz. Büyük harfle başla, sonuna nokta koy.",
-    "satir": 1,
-    "balon": "ali okula koştu",
-    "cevap": "Ali okula koştu."
-   },
-   {
-    "tip": "yazi",
-    "ikon": "yaz",
-    "yonerge": "Bu cümleyi de doğru yaz.",
-    "satir": 1,
-    "balon": "emel lale al",
-    "cevap": "Emel lale al."
-   },
-   {
-    "tip": "isaretle",
-    "ikon": "isaretle",
-    "yonerge": "Hangisi doğru yazılmış? ✓ koy.",
-    "secenekler": [
-     {
-      "metin": "ela kitap okudu"
-     },
-     {
-      "metin": "Ela kitap okudu."
-     },
-     {
-      "metin": "Elakitapokudu."
-     }
+    "yonerge": "Kuralını dene. Cümleleri doğru yaz.",
+    "baslik": [
+     "Böyle yazılmış",
+     "Doğrusu"
     ],
-    "cevap": "Ela kitap okudu."
-   },
-   {
-    "tip": "cizim",
-    "ikon": "boya",
-    "yonerge": "Adının ilk harfini büyük harf olarak kocaman yaz. Süsle, boya.",
-    "yuk": 28,
-    "cevap": "Öğrenciye özgü (adının ilk harfi büyük harf)."
+    "satirlar": [
+     [
+      "emel lale al",
+      {
+       "cevap": "Emel, lale al."
+      }
+     ],
+     [
+      "kuş uçtu",
+      {
+       "cevap": "Kuş uçtu."
+      }
+     ],
+     [
+      "Elasütiçti.",
+      {
+       "cevap": "Ela süt içti."
+      }
+     ]
+    ],
+    "satir_yuk": 15,
+    "cevap": "Emel, lale al. (virgülsüz de kabul) · Kuş uçtu. · Ela süt içti."
    },
    {
     "tip": "adimlar",
     "ikon": "grup",
-    "yonerge": "Sırtıma yaz",
+    "yonerge": "Parmak boşluğu",
     "adimlar": [
-     "Arkadaşın sırtına parmağıyla bir harf yazsın; sen bul.",
-     "Harfi defterine büyük ve küçük olarak yaz. Sonra yer değiştirin."
+     "Üç çocuk bir cümlenin sözcükleri olsun, yan yana dursun.",
+     "Aralarına birer adım boşluk bırakın. Sonra dip dibe durun. Sınıf okusun: Ne değişti?"
     ],
-    "rozet": "İkili",
-    "cevap": "Gözlem: harfleri tanır ve doğru yazar."
+    "cevap": "Boşluk olmayınca sözcükler birbirine karışır.",
+    "rozet": "Oyun"
+   },
+   {
+    "tip": "cizim",
+    "ikon": "boya",
+    "yonerge": "Adının ilk harfini kocaman yaz, süsle. Altına adını yaz.",
+    "yuk": 66,
+    "cevap": "Öğrenciye özgü; ilk harf büyük, ötekiler küçük.",
+    "alt": [
+     {
+      "tip": "yazi",
+      "satir": 1
+     }
+    ]
    }
   ]
  ],
@@ -145,24 +98,38 @@
   "Sözcüklerin arasında boşluk bırakıyorum."
  ],
  "ogretmen": {
-  "amac": "Öğrenci harfleri satır içinde yazar; cümleye ve kişi adlarına büyük harfle başlar, sözcükler arasında boşluk bırakır, cümle sonuna nokta koyar.",
+  "amac": "Öğrenci örnek cümlelerden büyük harf, nokta ve sözcük boşluğu kurallarını kendisi çıkarır, yeni cümlelerde uygular.",
   "materyal": [
-   "Kurşun kalem, silgi"
+   "Kurşun kalem, renkli kalem",
+   "Her öğrenciye bir hikâye kitabı",
+   "Üç sözcük kartı (Ela – süt – içti)"
   ],
   "uygulama": [
-   "Yönergeleri siz okuyun; öğrenci resme bakarak cevaplar.",
-   "Bu etkinlik o, ş, ç sesleri öğrenildikten sonra (15-18. haftalar) uygundur.",
-   "2. görevde sözcük arası boşluğu “bir parmak boşluk” kuralıyla gösterin.",
-   "4. görevdeki resimler: Ece, şehir, kedi, bayrak, köpek, okul. Yalnız Ece bir kişi adıdır.",
-   "5 ve 6. görevlerde cümleyi önce birlikte okuyun, hatayı buldurun, sonra yazdırın."
+   "Yönergeleri siz okuyun; öğrenci resme bakarak ve konuşarak yanıtlar.",
+   "Harf öğretimi bittikten sonra (18. haftadan sonra) uygulayın.",
+   "1. görevde cümleleri önce birlikte okuyun. Kuralı siz söylemeyin; 2. görevde öğrenciden alın.",
+   "3. görevde gri çizgiler sözcüklerin yerini tutar; kalemin ucu aralara konarak denenir.",
+   "4. görevde çıkarılan kural yeni cümlelerde sınanır. Kişi adının cümle içinde de büyük harfle başladığını örnekle sorun: “Bugün Ela geldi.”",
+   "5. görevde sözcük kartlarını çocuklara tutturun."
+  ],
+  "yanilgilar": [
+   {
+    "yanilgi": "Her sözcüğe büyük harfle başlar.",
+    "soru": "“Kedi süt içti.” cümlesinde kaç büyük harf var?"
+   },
+   {
+    "yanilgi": "Noktayı satır sonuna koyar, cümle sonuna değil.",
+    "soru": "Cümle burada bitti mi, yoksa sürüyor mu?"
+   }
   ],
   "farklilastirma": {
-   "destek": "Büyük harfleri kırmızı kalemle yazdırın; nokta için satır sonuna küçük bir daire çizdirin.",
-   "zengin": "Sınıftaki üç arkadaşının adını büyük harfle başlayarak yazsın."
+   "destek": "4. görevde ilk iki cümleyi yapsın; büyük harfi renkli kalemle yazsın.",
+   "zengin": "İçinde arkadaşının adı geçen bir cümle yazsın; ad cümlenin ortasında olsun."
   },
-  "olcme": "Harfleri satır çizgisine oturtuyor mu? Büyük harf ve nokta kuralını uyguluyor mu? Sözcük aralarında yeterli boşluk bırakıyor mu?"
+  "olcme": "Kuralı kendi sözüyle söylüyor mu? Üç kuralı birlikte uyguluyor mu? Harfleri satıra oturtuyor mu?"
  },
  "ders_kod": "turkce",
  "sure": "2 ders saati",
- "bicim": "bireysel"
+ "bicim": "bireysel",
+ "etk_sinifi": "E2"
 }

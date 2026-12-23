@@ -10,43 +10,48 @@
   {
    "tur": "açık uçlu",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Öğretmen, \"Konuşma Yöntemleri\" dersinde sınıfa dört numaralı kareden oluşan bu afişi göstermiştir.",
+   "kok": "Birce, orman işletmesinde çalışan bir gözcüyle konuşmuştur.",
    "parts": [
     {
      "label": "a",
-     "kok": "Numaralı karelerdeki konuşma yöntemlerini yazınız.",
-     "beklenen": "1 tartışma · 2 sunum · 3 söyleşi · 4 canlandırma",
-     "puan": 6
+     "kok": "<b>Birce’nin kullandığı konuşma yöntemini ve bunu gösteren iki ipucunu yazınız.</b>",
+     "beklenen": "Yöntem görüşmedir. İpuçları: Birce’nin soru sorması, gözcünün cevap vermesi, bilgilerin işi yapan kişiden alınması, konuğa hitap edilmesi (ikisi yeterlidir). Kısmi puan: Yöntemi doğru yazmak 2 puan, her doğru ipucu 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Yöntem görüşmedir. İpuçları: Birce’nin soru sorması, gözcünün cevap vermesi, bilgilerin işi yapan kişiden alınması, konuğa hitap edilmesi (ikisi yeterlidir).",
+      "kismi": "Yöntemi doğru yazmak 2 puan, her doğru ipucu 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Canlandırma yöntemini hangi amaçla kullanacağınızı bir örnekle yazınız.",
-     "beklenen": "Örnek: Bir hikâyedeki olayı ve kahramanları sınıfa canlı biçimde göstermek için.",
-     "puan": 6
+     "kok": "<b>Gözcünün son cevabından yola çıkarak Birce’nin sorabileceği iki yeni soru yazınız.</b>",
+     "beklenen": "Son cevapla, yani gece görülen dumanla bağlantılı iki soru. Örnek: “Dumanı görünce ilk ne yaptınız?” “O gece korktunuz mu?” Kısmi puan: Son cevapla bağlantılı her soru 3 puandır; başka konuya geçen soru puan almaz.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Son cevapla, yani gece görülen dumanla bağlantılı iki soru. Örnek: “Dumanı görünce ilk ne yaptınız?” “O gece korktunuz mu?”",
+      "kismi": "Son cevapla bağlantılı her soru 3 puandır; başka konuya geçen soru puan almaz.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 1 tartışma · 2 sunum · 3 söyleşi · 4 canlandırma; b) Örnek: Bir hikâyedeki olayı ve kahramanları sınıfa canlı biçimde göstermek için.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her yöntem 1,5; b 6 puan.",
-    "sifir": "Yöntemler belirlenememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Dört numaralı kare: 1 iki öğrenci masada karşılıklı, farklı renk balonlar ve terazi; 2 sahnede mikrofonla tek konuşmacı; 3 kız öğrenci dedesine mikrofon tutuyor; 4 taçlı ve pelerinli iki öğrenci canlandırma yapıyor.",
+    "tur": "diyalog",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T6_K2_OYSS_01",
    "ogrenme_ciktisi": "T.K.6.2. Konuşma yöntem ve tekniklerine yönelik seçimlerini yönetebilme",
    "hafta": "1. Tema Dilimizin Zenginliği · 1-6. hafta · konuşma yöntem ve teknikleri",
    "no": 1,
-   "gorsel": "gorseller/T6_K2_V01.png"
+   "gorsel": "gorseller/T6_K2_OYSS_01_v2.png",
+   "gorsel_islev": "Konuşmalar yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -92,84 +97,48 @@
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir hafta sonu dede, torunlarına eski bir kalenin hikâyesini anlatmaktadır. Yanındaki turuncu dalga çizgisi, dedenin ses tonunu göstermektedir.",
+   "kok": "Bir okulda aynı konu üç sınıfa üç ayrı yöntemle anlatılmış; bir hafta sonra konuyu hatırlayan öğrenciler sayılmıştır. Her sınıfta 30 öğrenci vardır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Dedenin kullandığı iki anlatım tekniğini yazınız.",
-     "beklenen": "El hareketleri (jest) · sesini yükseltip alçaltma",
-     "puan": 6
+     "kok": "<b>Yöntemleri, hatırlayan öğrenci sayısına göre çoktan aza sıralayınız ve ilk ile son arasındaki farkı yazınız.</b>",
+     "beklenen": "Canlandırma (24), soru-cevap (18), yazıyı okuma (9). Fark 24 - 9 = 15 öğrencidir. Kısmi puan: Doğru sıralama 4 puan, doğru fark 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Canlandırma (24), soru-cevap (18), yazıyı okuma (9). Fark 24 - 9 = 15 öğrencidir.",
+      "kismi": "Doğru sıralama 4 puan, doğru fark 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu tekniklerin dinleyicilere etkisini açıklayınız.",
-     "beklenen": "Hikâyeyi canlandırır, merak uyandırır, ilgiyi sürekli tutar.",
-     "puan": 6
+     "kok": "<b>Konuyu kâğıttan okuyarak anlatacak bir arkadaşınıza, grafikteki bir veriyi kullanarak öneride bulununuz.</b>",
+     "beklenen": "Veri içeren gerekçeli öneri. Örnek: “Yalnız okursan 30 kişiden 9’u hatırlıyor. Araya sorular eklersen bu sayı 18’e çıkabilir.” Kısmi puan: Öneri yazıp veri kullanmayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Veri içeren gerekçeli öneri. Örnek: “Yalnız okursan 30 kişiden 9’u hatırlıyor. Araya sorular eklersen bu sayı 18’e çıkabilir.”",
+      "kismi": "Öneri yazıp veri kullanmayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) El hareketleri (jest) · sesini yükseltip alçaltma; b) Hikâyeyi canlandırır, merak uyandırır, ilgiyi sürekli tutar.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her teknik 3; b 6 puan.",
-    "sifir": "Teknikler belirlenememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Dede ayakta eliyle işaret ederek anlatıyor, düşünce balonunda bayraklı bir kale, yanında inişli çıkışlı ses dalgası; iki çocuk oturup dinliyor.",
+    "tur": "grafik",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T6_K2_OYSS_03",
    "ogrenme_ciktisi": "T.K.6.2. Konuşma yöntem ve tekniklerine yönelik seçimlerini yönetebilme",
    "hafta": "1. Tema Dilimizin Zenginliği · 1-6. hafta · konuşma yöntem ve teknikleri",
    "no": 3,
-   "gorsel": "gorseller/T6_K2_V04.png"
-  },
-  {
-   "tur": "açık uçlu",
-   "zorluk": "zor",
-   "uyaran": "grafik",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "6-D sınıfındaki 28 öğrenciye en çok sevdikleri konuşma yöntemi sorulmuş, sonuçlar grafiğe aktarılmıştır.",
-   "parts": [
-    {
-     "label": "a",
-     "kok": "En çok ve en az sevilen yöntemleri öğrenci sayılarıyla yazınız.",
-     "beklenen": "En çok: söyleşi (9) · En az: münazara (2)",
-     "puan": 5
-    },
-    {
-     "label": "b",
-     "kok": "En az sevilen yöntemi daha sevilir kılmak için grafiğe dayalı bir öneri yazınız.",
-     "beklenen": "Örnek: Münazara konuları öğrencilerin sevdiği söyleşilerden seçilebilir ya da önce küçük gruplarda kısa süreli münazaralar yapılabilir.",
-     "puan": 6
-    }
-   ],
-   "puan": 11,
-   "beklenen": "a) En çok: söyleşi (9) · En az: münazara (2); b) Örnek: Münazara konuları öğrencilerin sevdiği söyleşilerden seçilebilir ya da önce küçük gruplarda kısa süreli münazaralar yapılabilir.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her yöntem 3; b 6 puan.",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
-   "cizim": {
-    "tur": "grafik",
-    "tarif": "Yatay sütun grafik: 6-D (28 öğrenci) sunum 7, canlandırma 6, münazara 2, söyleşi 9, hikâye anlatma 4.",
-    "durum": "cizildi",
-    "cizen": "matplotlib"
-   },
-   "kod": "T6_K2_OYSS_04",
-   "ogrenme_ciktisi": "T.K.6.2. Konuşma yöntem ve tekniklerine yönelik seçimlerini yönetebilme",
-   "hafta": "1. Tema Dilimizin Zenginliği · 1-6. hafta · konuşma yöntem ve teknikleri",
-   "no": 4,
-   "gorsel": "gorseller/T6_K2_OYSS_04.png"
+   "gorsel": "gorseller/T6_K2_OYSS_03_v2.png",
+   "gorsel_islev": "Veriler yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +146,68 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okulunuzda \"Türkçemizin Zenginliği\" haftasında bir konuşma yapacağınızı düşününüz. Konuşmanız için sunum, söyleşi, münazara, canlandırma ya da hikâye anlatma yöntemlerinden birini seçiniz. Seçtiğiniz yöntemi, konuşmanızın amacını, yöntemi neden seçtiğinizi, kullanacağınız en az iki tekniği ya da aracı ve bunların dinleyicilere katkısını anlatan bir yazı yazınız. Yazınız en az 8 cümle olsun.",
+   "kok": "Ferit, mahallesindeki çocuk parkının yenilenmesi için belediye meclisinde konuşacaktır. Planını hazırlamıştır.",
+   "parts": [
+    {
+     "label": "a",
+     "kok": "<b>Planın amaca uymayan bölümünü nedeniyle birlikte yazınız.</b>",
+     "beklenen": "Üç dakikanın ikisini fıkraya ayırması. Amaç meclisi ikna etmektir; fıkra parkın niçin yenilenmesi gerektiğini göstermez ve sürenin çoğunu alır. Kısmi puan: Bölümü bulup nedenini yazmayan cevap 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Üç dakikanın ikisini fıkraya ayırması. Amaç meclisi ikna etmektir; fıkra parkın niçin yenilenmesi gerektiğini göstermez ve sürenin çoğunu alır.",
+      "kismi": "Bölümü bulup nedenini yazmayan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "b",
+     "kok": "<b>Bu iki dakikada kullanabileceği iki tekniği, her birinin katkısıyla birlikte yazınız.</b>",
+     "beklenen": "Örnek: Kırık salıncağın fotoğrafını göstermek, sorunu kanıtlar. Parkta düşen bir çocuğun yaşadığını anlatmak, dinleyicileri etkiler. Sayı verme ve çocuklardan söz aktarma da kabul edilir. Kısmi puan: Her teknik 1,5 puan, her doğru katkı 1,5 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Kırık salıncağın fotoğrafını göstermek, sorunu kanıtlar. Parkta düşen bir çocuğun yaşadığını anlatmak, dinleyicileri etkiler. Sayı verme ve çocuklardan söz aktarma da kabul edilir.",
+      "kismi": "Her teknik 1,5 puan, her doğru katkı 1,5 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    }
+   ],
+   "puan": 11,
+   "surum": 2,
+   "cizim": {
+    "tur": "kunye",
+    "durum": "cizildi",
+    "cizen": "belge.py"
+   },
+   "kod": "T6_K2_OYSS_04",
+   "ogrenme_ciktisi": "T.K.6.2. Konuşma yöntem ve tekniklerine yönelik seçimlerini yönetebilme",
+   "hafta": "1. Tema Dilimizin Zenginliği · 1-6. hafta · konuşma yöntem ve teknikleri",
+   "no": 4,
+   "gorsel": "gorseller/T6_K2_OYSS_04_v2.png",
+   "gorsel_islev": "Bilgiler yalnız formdadır.",
+   "duzeltme": "yenile"
+  },
+  {
+   "tur": "açık uçlu",
+   "zorluk": "zor",
+   "uyaran": "metin",
+   "baglam": true,
+   "kok_tipi": "olumlu",
+   "kok": "Mahallenize yeni taşınan çocuklara çevrenizi tanıtacağınızı düşününüz. <b>Bunun için hazırlayacağınız konuşmayı planlayan bir yazı yazınız: Seçtiğiniz konuşma yöntemini nedeniyle belirtiniz, kullanacağınız iki tekniği açıklayınız, konuşmanız beklediğiniz gibi gitmezse yapacağınız bir değişikliği anlatınız ve konuşmanızın ilk üç cümlesini yazınız.</b>",
    "parts": [],
    "puan": 53,
-   "beklenen": "Seçilen konuşma yöntemini, amacını, gerekçesini, en az iki tekniği ve katkılarını açıklayan en az 8 cümlelik yazı.",
+   "beklenen": "Yöntem ve amaca, dinleyiciye uygun nedeni; iki teknik ve katkıları; olası bir sorun (ilgisizlik, süre, gürültü vb.) ve buna uygun değişiklik; selamlama içeren üç cümlelik başlangıç. Puanlama: yöntem ve neden 12, teknikler 14, değişiklik 12, başlangıç 9, yazım ve noktalama 6 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Yöntem ve amaç 10; seçim gerekçesi 12; iki teknik/araç (her biri 6) 12; dinleyiciye katkı 11; en az 8 cümle 3; yazım-noktalama 5.",
-    "sifir": "Yazı yazılmamış."
+    "tam": "Beş ölçütün tamamı: 53 puan.",
+    "kismi": "Yöntem yazılıp nedeni belirtilmemişse 5 puan; tekniklerin katkısı açıklanmamışsa her teknik için 3 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 120,
    "kod": "T6_K2_OYSS_05",
    "ogrenme_ciktisi": "T.K.6.2. Konuşma yöntem ve tekniklerine yönelik seçimlerini yönetebilme",
    "hafta": "1. Tema Dilimizin Zenginliği · 1-6. hafta · konuşma yöntem ve teknikleri",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

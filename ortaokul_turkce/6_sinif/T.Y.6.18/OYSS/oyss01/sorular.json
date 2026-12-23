@@ -10,43 +10,48 @@
   {
    "tur": "açık uçlu",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ali, babasıyla fırtınalı bir akşam deniz kıyısında köpüklü dalgaları izlemiştir.",
+   "kok": "Bir öğrenci, dağ yolculuğunu anlatan sade bir taslak yazmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Görseli anlatmak için iki ikileme ve bir benzetme yazınız.",
-     "beklenen": "Örnek: köpük köpük, uğul uğul · şimşek kılıç gibi",
-     "puan": 6
+     "kok": "<b>Taslaktaki 1 ve 2 numaralı cümleleri birer ikileme kullanarak yeniden yazınız.</b>",
+     "beklenen": "Örnek: “Yağmur şakır şakır yağdı.” ve “Minibüs, yokuşu ağır ağır çıktı.” Cümlenin anlamına uygun başka ikilemeler de kabul edilir. Kısmi puan: Anlama uygun ikilemeyle yazılan her cümle 3 puandır; anlama uymayan ikilemeye 1 puan verilir.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Yağmur şakır şakır yağdı.” ve “Minibüs, yokuşu ağır ağır çıktı.” Cümlenin anlamına uygun başka ikilemeler de kabul edilir.",
+      "kismi": "Anlama uygun ikilemeyle yazılan her cümle 3 puandır; anlama uymayan ikilemeye 1 puan verilir.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu ögeleri kullanarak görseli anlatan iki cümle yazınız.",
-     "beklenen": "İkileme ve benzetme içeren iki cümle",
-     "puan": 6
+     "kok": "<b>3 numaralı cümleyi bir benzetme kullanarak yeniden yazınız ve neyi neye benzettiğinizi belirtiniz.</b>",
+     "beklenen": "Örnek: “Köyün ışıkları gökten dökülmüş yıldızlar gibiydi.” Köyün ışıkları yıldızlara benzetilmiştir. Kısmi puan: Benzetme kurup neyin neye benzetildiğini belirtmeyen cevap 4 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Köyün ışıkları gökten dökülmüş yıldızlar gibiydi.” Köyün ışıkları yıldızlara benzetilmiştir.",
+      "kismi": "Benzetme kurup neyin neye benzetildiğini belirtmeyen cevap 4 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Örnek: köpük köpük, uğul uğul · şimşek kılıç gibi; b) İkileme ve benzetme içeren iki cümle",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a her öge 2; b her cümle 3.",
-    "sifir": "Söz varlığı ögesi yazılmamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Fırtınalı deniz kıyısı: köpüklü dalgalar, gökte şimşek ve martılar, adacıkta ışık saçan deniz feneri; kıyıda baba ve oğlu.",
+    "tur": "defter",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T6_Y18_OYSS_01",
    "ogrenme_ciktisi": "T.Y.6.18. Yazısını zenginleştirecek biçimde söz varlığını kullanabilme",
    "hafta": "1. Tema Dilimizin Zenginliği · 1-6. hafta · söz varlığıyla zenginleştirme",
    "no": 1,
-   "gorsel": "gorseller/T6_Y18_V01.png"
+   "gorsel": "gorseller/T6_Y18_OYSS_01_v2.png",
+   "gorsel_islev": "Zenginleştirilecek cümleler yalnız defterdedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -92,84 +97,94 @@
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Lale, pazar kahvaltısını anlatan taslağını zenginleştirerek son metnini yazmıştır; iki metin kartlarda verilmiştir.",
+   "kok": "Bir öğrenci, yazısında üç deyim kullanmış; öğretmeni her deyimin yanına açıklama yazmasını istemiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Son metne eklenen ikileme, deyim ve benzetmeyi metinden bularak yazınız.",
-     "beklenen": "İkileme: çıtır çıtır · deyim: ağzı kulaklarına vardı · benzetme: gözleri iki yıldız gibi parlıyordu",
-     "puan": 6
+     "kok": "<b>Tabloda anlamı yanlış yazılan deyimi bularak doğru anlamını yazınız.</b>",
+     "beklenen": "Yanlış olan “kulak asmamak” satırıdır. Doğru anlamı: Önem vermemek, söyleneni dikkate almamak. Kısmi puan: Yanlış satırı bulup doğru anlamı yazmayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Yanlış olan “kulak asmamak” satırıdır. Doğru anlamı: Önem vermemek, söyleneni dikkate almamak.",
+      "kismi": "Yanlış satırı bulup doğru anlamı yazmayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "\"Çocuklar parkta oynadı.\" cümlesini bir deyim ve bir ikilemeyle zenginleştiriniz.",
-     "beklenen": "Örnek: Çocuklar parkta koşa koşa oynadı, zamanın nasıl geçtiğini anlamadılar.",
-     "puan": 6
+     "kok": "<b>Bu deyimi doğru anlamıyla kullandığınız iki cümlelik bir olay yazınız.</b>",
+     "beklenen": "Örnek: “Annem hava soğuyacak, demişti. Ben kulak asmadım, akşam titreyerek döndüm.” Söyleneni dikkate almamayı anlatan iki cümle kabul edilir. Kısmi puan: Deyimi doğru anlamda tek cümlede kullanıp olayı tamamlamayan cevap 4 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Annem hava soğuyacak, demişti. Ben kulak asmadım, akşam titreyerek döndüm.” Söyleneni dikkate almamayı anlatan iki cümle kabul edilir.",
+      "kismi": "Deyimi doğru anlamda tek cümlede kullanıp olayı tamamlamayan cevap 4 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) İkileme: çıtır çıtır · deyim: ağzı kulaklarına vardı · benzetme: gözleri iki yıldız gibi parlıyordu; b) Örnek: Çocuklar parkta koşa koşa oynadı, zamanın nasıl geçtiğini anlamadılar.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her öge 2; b'de deyim 3, ikileme 3 puan.",
-    "sifir": "Ögeler bulunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "kart",
-    "tarif": "İki kart: 1 üç cümlelik taslak; 2 ikileme (çıtır çıtır), deyim (ağzı kulaklarına vardı) ve benzetme (iki yıldız gibi) eklenmiş son metin.",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "kod": "T6_Y18_OYSS_03",
    "ogrenme_ciktisi": "T.Y.6.18. Yazısını zenginleştirecek biçimde söz varlığını kullanabilme",
    "hafta": "1. Tema Dilimizin Zenginliği · 1-6. hafta · söz varlığıyla zenginleştirme",
    "no": 3,
-   "gorsel": "gorseller/T6_Y18_OYSS_03.png"
+   "gorsel": "gorseller/T6_Y18_OYSS_03_v2.png",
+   "gorsel_islev": "Deyimler ve açıklamaları yalnız tablodadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "zor",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Defne, köydeki ninesiyle bahçede yaptığı kahvaltıyı yazısında anlatacaktır.",
+   "kok": "Aynı yazıya iki okur farklı yorum yapmıştır. Yazıda şu bölüm yer almaktadır: “Güneş pırıl pırıl, deniz ışıl ışıl, kumsal cıvıl cıvıldı; çocuklar koşa koşa, güle oynaya suya giriyordu.”",
    "parts": [
     {
      "label": "a",
-     "kok": "Görseldeki sofrayı anlatmak için üç duyuya ait birer ifade yazınız.",
-     "beklenen": "Örnek: buram buram buhar (görme), mis gibi gözleme (koku), çıtır çıtır ekmek (tat/işitme)",
-     "puan": 5
+     "kok": "<b>Yorumlardan hangisine katıldığınızı, metinden bir örnek göstererek yazınız.</b>",
+     "beklenen": "İkinci yoruma katılır: Tek cümlede beş ikileme vardır (pırıl pırıl, ışıl ışıl, cıvıl cıvıl, koşa koşa, güle oynaya); fazla olduğu için etkisi azalır. İlk yoruma katılıp ikilemelerin coşkuyu artırdığını örnekle savunan cevap da kabul edilir. Kısmi puan: Görüşünü yazıp metinden örnek göstermeyen cevap 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "İkinci yoruma katılır: Tek cümlede beş ikileme vardır (pırıl pırıl, ışıl ışıl, cıvıl cıvıl, koşa koşa, güle oynaya); fazla olduğu için etkisi azalır. İlk yoruma katılıp ikilemelerin coşkuyu artırdığını örnekle savunan cevap da kabul edilir.",
+      "kismi": "Görüşünü yazıp metinden örnek göstermeyen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu ifadelerle sofrayı anlatan iki cümle yazınız.",
-     "beklenen": "Duyu ifadeleri içeren iki cümle",
-     "puan": 6
+     "kok": "<b>Bu bölümü tek ikileme ve bir benzetme kalacak biçimde yeniden yazınız.</b>",
+     "beklenen": "Örnek: “Güneş pırıl pırıldı, deniz cam gibi parlıyordu; çocuklar gülerek suya giriyordu.” Kısmi puan: İkilemeyi teke indiren 3 puan, uygun bir benzetme ekleyen 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Güneş pırıl pırıldı, deniz cam gibi parlıyordu; çocuklar gülerek suya giriyordu.”",
+      "kismi": "İkilemeyi teke indiren 3 puan, uygun bir benzetme ekleyen 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Örnek: buram buram buhar (görme), mis gibi gözleme (koku), çıtır çıtır ekmek (tat/işitme); b) Duyu ifadeleri içeren iki cümle",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a 5; b her cümle 3.",
-    "sifir": "İfade yazılmamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Köy manzarası önünde bahçe sofrası: buharı tüten çaydanlık, çay bardakları, gözleme, ekmek; nine ve kız; yanda tavuk ve civciv.",
+    "tur": "yorum",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T6_Y18_OYSS_04",
    "ogrenme_ciktisi": "T.Y.6.18. Yazısını zenginleştirecek biçimde söz varlığını kullanabilme",
    "hafta": "1. Tema Dilimizin Zenginliği · 1-6. hafta · söz varlığıyla zenginleştirme",
    "no": 4,
-   "gorsel": "gorseller/T6_Y18_V02.png"
+   "gorsel": "gorseller/T6_Y18_OYSS_04_v2.png",
+   "gorsel_islev": "İki karşıt görüş yalnız yorum kutusundadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +192,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Dilimizin zenginliği\" temasına uygun olarak, unutamadığınız bir günü anlatan bir yazı yazınız. Yazınızda en az iki deyim, iki ikileme, bir benzetme ve bir atasözü kullanınız; kullandığınız bu ögelerin altını çiziniz. Yazınızda aynı kelimeyi gereksiz yere tekrar etmekten kaçınınız. Yazınız en az 8 cümle olsun.",
+   "kok": "“Hayvanların konuştuğu bir pazar yeri” konulu kısa bir öykü yazınız. <b>Öykünüzde en az iki ikileme, iki deyim ve iki benzetme kullanınız; bu ögelerin altını çiziniz.</b> Aynı sözcüğü gereksiz yere yinelemeyiniz. Öykünüz en az üç paragraf olsun.",
    "parts": [],
    "puan": 53,
-   "beklenen": "İki deyim, iki ikileme, bir benzetme ve bir atasözü yerinde kullanılmış, en az 8 cümlelik yazı.",
+   "beklenen": "Hayvan kahramanların konuştuğu, pazar yerinde geçen bir olay; altı çizili ve anlamına uygun iki ikileme, iki deyim, iki benzetme; serim, düğüm ve çözüm bölümleri. Puanlama: ikilemeler 8, deyimler 10, benzetmeler 10, olay ve bölümler 15, sözcük çeşitliliği 5, yazım ve noktalama 5 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "İki deyim (her biri 5) 10; iki ikileme (her biri 4) 8; benzetme 6; atasözü 6; ögelerin yerinde kullanımı 8; gereksiz tekrar olmaması 4; en az 8 cümle 3; yazım-noktalama 8.",
-    "sifir": "Yazı yazılmamış."
+    "tam": "Altı ölçütün tamamı: 53 puan.",
+    "kismi": "Her ögeden yalnız biri kullanılmışsa o ölçütün yarısı verilir; öge kullanılmış ama anlamı olaya uymuyorsa o öge için 1 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 120,
    "kod": "T6_Y18_OYSS_05",
    "ogrenme_ciktisi": "T.Y.6.18. Yazısını zenginleştirecek biçimde söz varlığını kullanabilme",
    "hafta": "1. Tema Dilimizin Zenginliği · 1-6. hafta · söz varlığıyla zenginleştirme",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

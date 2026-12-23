@@ -1,0 +1,1 @@
+const e=require('./e.js');const{B,G,T}=e;e.calis('',()=>{let s='',i=0;for(const n in B){if(n in e.N&&n!='kul')continue;let v=B[n];if(typeof v=='function')v=v();s+=G(70+(i%12)*140,75+(i/12|0)*160,.9,v)+T(70+(i%12)*140,152+(i/12|0)*160,n,17);i++}return{'_n':{B:[1690,160*Math.ceil(i/12)+10,s]}}})

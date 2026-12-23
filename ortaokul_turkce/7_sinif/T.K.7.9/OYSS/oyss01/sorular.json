@@ -10,128 +10,140 @@
   {
    "tur": "açık uçlu",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "sahne",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Mert, ses düzeyi provasından sonra öğretmeninin verdiği dört durum kartı üzerinde çalışmaktadır.",
+   "kok": "Bir balıkçı kasabasındaki yaz gösterisinden bir an çizilmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Her durum için uygun ses düzeyini (fısıltı, alçak, orta, yüksek ya da mikrofonla) yazınız.",
-     "beklenen": "1: alçak (yaklaşıp alçak sesle); 2: mikrofonla; 3: fısıltı; 4: orta (arka sıranın duyacağı kadar).",
-     "puan": 6
+     "kok": "<b>Sunucunun sesini kullanmasını güçleştiren iki durumu çizimden yararlanarak yazınız.</b>",
+     "beklenen": "Dalga ve rüzgâr sesi ya da çalışan tekne motoru; dinleyicilerin bir bölümünün uzakta oturması; mikrofonun kablosunun kopuk olması (ikisi yeterlidir). Kısmi puan: Her doğru durum 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Dalga ve rüzgâr sesi ya da çalışan tekne motoru; dinleyicilerin bir bölümünün uzakta oturması; mikrofonun kablosunun kopuk olması (ikisi yeterlidir).",
+      "kismi": "Her doğru durum 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Seçimlerinizi belirlerken dikkate aldığınız iki ölçütü yazınız ve birer kartla örneklendiriniz.",
-     "beklenen": "Ortamın kuralları/özelliği (hastane ve kütüphanede sessizlik: 1, 3); dinleyici sayısı ve uzaklığı (200 kişilik açık alan: 2; 25 kişilik sınıf: 4).",
-     "puan": 6
+     "kok": "<b>Sunucunun ses düzeyi ve durakları için birer öneriyi gerekçesiyle yazınız.</b>",
+     "beklenen": "Ses düzeyi: Mikrofon çalışmadığı için uzaktakilerin duyacağı gür ama bağırmayan bir ses kullanmalıdır. Durak: Motor ve dalga sesi yükselince beklemeli, cümle aralarında durmalıdır. Kısmi puan: Her uygun öneri 2 puan, gerekçesi 1 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Ses düzeyi: Mikrofon çalışmadığı için uzaktakilerin duyacağı gür ama bağırmayan bir ses kullanmalıdır. Durak: Motor ve dalga sesi yükselince beklemeli, cümle aralarında durmalıdır.",
+      "kismi": "Her uygun öneri 2 puan, gerekçesi 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 1 alçak, 2 mikrofon, 3 fısıltı, 4 orta. b) Ortamın kuralları; dinleyici sayısı/uzaklık, kart örnekleriyle.",
-   "puanlama_anahtari": {
-    "tam": "a'da dört uygun düzey, b'de iki ölçüt ve örnek: 12 puan.",
-    "kismi": "a: her durum 1,5; b: her ölçüt ve örnek 3.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Dört durum kartı: hastane koridorunda annesine seslenme, 200 kişilik bahçe töreninde sunuculuk, kütüphanede arkadaşına sayfa sorma, sınıfta 25 kişiye sunum.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "kompoze.py (kart)",
-    "kaynak": "gorseller/T7_K9_OYSS_01.png"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T7_K9_OYSS_01",
    "ogrenme_ciktisi": "T.K.7.9. Konuşmasında sesini uygun şekilde kullanabilme",
    "hafta": "1. Tema · 3-4. hafta · ses kullanımı",
    "no": 1,
-   "gorsel": "gorseller/T7_K9_OYSS_01.png"
+   "gorsel": "gorseller/T7_K9_OYSS_01_v2.png",
+   "gorsel_islev": "Ses koşulları yalnız çizimdedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "kartlar",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Öğretmen, \"Bugün maç var\" sözünün üç farklı söylenişini ton eğrileriyle tahtaya çizmiştir.",
+   "kok": "Bir oyuncu, “Sen yaptın.” repliğini üç ayrı sahnede kullanacaktır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Her satırdaki ton eğrisinin hangi cümle türüne ait olduğunu yazınız ve eğrinin hangi özelliğine dayandığınızı belirtiniz.",
-     "beklenen": "1: ünlem (ses birden yükselip yüksek kalıyor); 2: soru (ses sonda yükseliyor); 3: bildirme (ses sona doğru alçalıyor).",
-     "puan": 6
+     "kok": "<b>Repliğin her sahnede hangi duyguyla ve nasıl bir tonla söylenmesi gerektiğini yazınız.</b>",
+     "beklenen": "1: suçlama ya da öfke; sert, “sen” vurgulu. 2: hayranlık ya da gurur; yumuşak, sıcak. 3: merak ya da kuşku; sonda yükselen soru tonu. Kısmi puan: Her sahne için duygu 1 puan, ton 1 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "1: suçlama ya da öfke; sert, “sen” vurgulu. 2: hayranlık ya da gurur; yumuşak, sıcak. 3: merak ya da kuşku; sonda yükselen soru tonu.",
+      "kismi": "Her sahne için duygu 1 puan, ton 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Her söylenişin hangi durumda kullanılabileceğini birer kısa örnekle açıklayınız.",
-     "beklenen": "1: Sevinç/heyecan: tuttuğu takımın maçını öğrenen çocuk. 2: Şaşkınlık ya da bilgi isteme: maç olduğundan emin olmayan kişi. 3: Bilgi verme: haberi aktaran kişi.",
-     "puan": 6
+     "kok": "<b>Sözcükler aynı kaldığı hâlde anlamın nasıl değiştiğini bir kendi örneğinizle açıklayınız.</b>",
+     "beklenen": "Vurgu ve ton, konuşanın duygusunu ve amacını gösterir. Örnek: “Geç kaldın.” sözü sevinçle söylenince özlemi, sert söylenince kızgınlığı anlatır. Kısmi puan: Yalnız açıklama ya da yalnız örnek yazan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Vurgu ve ton, konuşanın duygusunu ve amacını gösterir. Örnek: “Geç kaldın.” sözü sevinçle söylenince özlemi, sert söylenince kızgınlığı anlatır.",
+      "kismi": "Yalnız açıklama ya da yalnız örnek yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 1 ünlem, 2 soru, 3 bildirme; eğri özellikleriyle. b) Her söyleyişe uygun durum.",
-   "puanlama_anahtari": {
-    "tam": "a'da üç tür ve dayanak, b'de üç uygun durum: 12 puan.",
-    "kismi": "a: her satır 2; b: her durum 2.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 3,
    "cizim": {
-    "tur": "resim",
-    "tarif": "\"Bugün maç var\" sözünün üç ton eğrisi: 1 ani yükselen, 2 sonda yükselen, 3 alçalan.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T7_K9_OYSS_02.png"
+    "cizen": "belge.py"
    },
    "kod": "T7_K9_OYSS_02",
    "ogrenme_ciktisi": "T.K.7.9. Konuşmasında sesini uygun şekilde kullanabilme",
    "hafta": "1. Tema · 3-4. hafta · ses kullanımı",
    "no": 2,
-   "gorsel": "gorseller/T7_K9_OYSS_02.png"
+   "gorsel": "gorseller/T7_K9_OYSS_02_v2.png",
+   "gorsel_islev": "Sahneler yalnız kartlardadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "defter",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Zeynep, \"Plastik kirliliği\" sunumunda söyleyeceği iki cümleyi vurgu ve duraklama işaretleriyle hazırlamıştır.",
+   "kok": "Haber spikerliği kursundaki Sevda, kayıttan önce haber metnini işaretlemiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Kâğıttaki vurgulu sözcüklerin ve uzun durağın bu konuşmadaki işlevini açıklayınız.",
-     "beklenen": "\"450 YIL\" vurgusu sürenin uzunluğunu, \"KİM\" vurgusu sorumluluğu öne çıkarır. Uzun durak, şaşırtıcı bilgiden sonra dinleyiciye düşünme payı bırakıp soruya hazırlar.",
-     "puan": 6
+     "kok": "<b>Metindeki iki yanlış durağı bulup bu durakların anlamı nasıl bozduğunu yazınız.</b>",
+     "beklenen": "“Kuzey / rüzgârı” ve “iki / gün” durakları yanlıştır. Birincisi rüzgârın adını, ikincisi süreyi bildiren söz öbeğini böler; dinleyici “kuzey” ve “iki” sözlerinin neye ait olduğunu anlayamaz. Kısmi puan: Her doğru durak 2 puan, her açıklama 1 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "“Kuzey / rüzgârı” ve “iki / gün” durakları yanlıştır. Birincisi rüzgârın adını, ikincisi süreyi bildiren söz öbeğini böler; dinleyici “kuzey” ve “iki” sözlerinin neye ait olduğunu anlayamaz.",
+      "kismi": "Her doğru durak 2 puan, her açıklama 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "\"Okulumuzda her gün çöpe giden ekmek yüz kilogramı buluyor\" cümlesini aynı işaretlerle yeniden yazınız ve vurgu yaptığınız sözcüğü neden seçtiğinizi açıklayınız.",
-     "beklenen": "Örn. Okulumuzda / her gün / çöpe giden ekmek // YÜZ KİLOGRAMI buluyor. Vurgu miktara: israfın büyüklüğünü dinleyiciye hissettirmek için.",
-     "puan": 6
+     "kok": "<b>Metni, durakları doğru yerlere koyarak yeniden yazınız ve vurgulanacak bir sözcüğün altını çiziniz.</b>",
+     "beklenen": "Örnek: “Kuzey rüzgârı / kıyıda <u>dalgaları</u> yükseltti. / Vapurlar / <u>iki gün</u> çalışmayacak.” Söz öbeklerini bölmeyen başka duraklar kabul edilir. Kısmi puan: Durakları doğru yerleştirip vurgu göstermeyen cevap 4 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Kuzey rüzgârı / kıyıda <u>dalgaları</u> yükseltti. / Vapurlar / <u>iki gün</u> çalışmayacak.” Söz öbeklerini bölmeyen başka duraklar kabul edilir.",
+      "kismi": "Durakları doğru yerleştirip vurgu göstermeyen cevap 4 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Vurgu: önemli bilgiyi ve sorumluluğu öne çıkarır; uzun durak: düşünme payı. b) Uygun işaretleme ve gerekçeli vurgu.",
-   "puanlama_anahtari": {
-    "tam": "a'da vurgu ve durak işlevi, b'de doğru işaretleme ve gerekçe: 12 puan.",
-    "kismi": "a: vurgu 3 + durak 3; b: işaretleme 3 + gerekçe 3.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 3,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Zeynep'in konuşma kâğıdı: plastik şişe cümlesi; eğik çizgilerle kısa/uzun duraklar, büyük harfle vurgu.",
+    "tur": "defter",
     "durum": "cizildi",
-    "cizen": "kompoze.py (kart)",
-    "kaynak": "gorseller/T7_K9_OYSS_03.png"
+    "cizen": "belge.py"
    },
    "kod": "T7_K9_OYSS_03",
    "ogrenme_ciktisi": "T.K.7.9. Konuşmasında sesini uygun şekilde kullanabilme",
    "hafta": "1. Tema · 3-4. hafta · ses kullanımı",
    "no": 3,
-   "gorsel": "gorseller/T7_K9_OYSS_03.png"
+   "gorsel": "gorseller/T7_K9_OYSS_03_v2.png",
+   "gorsel_islev": "İşaretli haber metni yalnız defterdedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -139,41 +151,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "8. sınıflarda yapılan 40 sunumun her birine, ses kullanımıyla ilgili tek bir geri bildirim verilmiştir.",
+   "kok": "Bir masal anlatıcısının iki akşamki konuşma hızı bölüm bölüm ölçülmüştür. Masalın 3. bölümünde kahraman, uyuyan devin yanından geçmektedir. Dinleyiciler ikinci akşamı daha heyecanlı bulmuştur.",
    "parts": [
     {
      "label": "a",
-     "kok": "Ses kullanımında sorun yaşayan ve yaşamayan öğrenci sayılarını hesaplayıp karşılaştırınız.",
-     "beklenen": "Sorun yaşamayan %40 → 16; sorun yaşayan %60 → 24. Sorun yaşayanlar 8 kişi fazla.",
-     "puan": 6
+     "kok": "<b>İki akşam arasında hızın en çok değiştiği bölümü ve değişim miktarını yazınız.</b>",
+     "beklenen": "3. bölüm; 140 − 80 = 60 sözcük azalmıştır. Kısmi puan: Bölümü doğru yazıp farkı yanlış bulan cevap 3 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "3. bölüm; 140 − 80 = 60 sözcük azalmıştır.",
+      "kismi": "Bölümü doğru yazıp farkı yanlış bulan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Tekdüze konuşan öğrencilere iki öneri yazınız.",
-     "beklenen": "Tonlamayı cümlenin duygusuna göre değiştirmek; önemli sözcükleri vurgulamak; uygun yerlerde duraklamak; metni sesli okuyup kaydederek dinlemek.",
-     "puan": 6
+     "kok": "<b>Dinleyicilerin ikinci akşamı neden daha heyecanlı bulduğunu grafikten ve olaydan yararlanarak açıklayınız.</b>",
+     "beklenen": "Anlatıcı, devin yanından geçilen gerilimli bölümde hızını 140’tan 80’e düşürmüştür. Yavaş anlatım ve duraklar, kahramanın sessizce ilerleyişini duyurmuş, merakı artırmıştır. Kısmi puan: Yalnız “Yavaş anlatmıştır.” yazıp olayla bağ kurmayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Anlatıcı, devin yanından geçilen gerilimli bölümde hızını 140’tan 80’e düşürmüştür. Yavaş anlatım ve duraklar, kahramanın sessizce ilerleyişini duyurmuş, merakı artırmıştır.",
+      "kismi": "Yalnız “Yavaş anlatmıştır.” yazıp olayla bağ kurmayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) 24 sorunlu, 16 sorunsuz. b) Tonlama, vurgu, duraklama gibi iki öneri.",
-   "puanlama_anahtari": {
-    "tam": "a'da iki sayı ve karşılaştırma, b'de iki öneri: 12 puan.",
-    "kismi": "a: sayılar 4 + karşılaştırma 2; b: her öneri 3.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 3,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Etiketli pasta grafik: 40 sunumun ses geri bildirimi — uygun %40, çok hızlı %25, tekdüze %20, çok alçak %15.",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T7_K9_OYSS_04.png"
+    "cizen": "belge.py"
    },
    "kod": "T7_K9_OYSS_04",
    "ogrenme_ciktisi": "T.K.7.9. Konuşmasında sesini uygun şekilde kullanabilme",
    "hafta": "1. Tema · 3-4. hafta · ses kullanımı",
    "no": 4,
-   "gorsel": "gorseller/T7_K9_OYSS_04.png"
+   "gorsel": "gorseller/T7_K9_OYSS_04_v2.png",
+   "gorsel_islev": "Hız değişimi yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -181,21 +197,24 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okul törenindeki büyük salonda 200 kişiye \"Kitap okumanın önemi\" konulu üç dakikalık bir konuşma yapacağınızı düşününüz. Bu konuşmada sesinizi nasıl kullanacağınızı anlatan bir plan yazınız. Planınızda ses düzeyi, konuşma hızı, tonlama, vurgu ve duraklama ile mikrofon kullanımı konularının her birinde ne yapacağınızı gerekçeleriyle açıklayınız; konuşmanızdan bir cümle seçip vurgu ve duraklama yerlerini işaretleyiniz.",
+   "kok": "Bir deniz fenerinin son bekçisini kasaba meydanında, açık havada yüz kişiye tanıtacaksınız. <b>Bir dakikalık tanıtım konuşmanızın metnini yazınız ve sesinizi nasıl kullanacağınızı metin üzerinde gösteriniz.</b> Metinde durakları “/” ile, vurgulayacağınız dört sözcüğü altını çizerek belirtiniz; metnin altına ses düzeyi, hız ve ton seçimlerinizi gerekçeleriyle yazınız.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Ses ögelerinin her birini ortama göre gerekçelendiren ve örnek cümlede uygulayan plan.",
+   "beklenen": "Fener bekçisini tanıtan tutarlı bir metin; söz öbeklerini bölmeyen duraklar; anlamı taşıyan sözcüklerde dört vurgu; açık hava ve yüz kişi dikkate alınarak seçilmiş gür ses, izlenebilir hız ve duyguya uygun ton. Puanlama: metnin içeriği ve bütünlüğü 15, duraklar 10, vurgular 8, üç seçimin gerekçesi 12, yazım ve noktalama 8 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Ses düzeyi (8); hız (8); tonlama (8); vurgu-duraklama (8); mikrofon (7); işaretli cümle (8); yazım (6).",
-    "sifir": "Plan yok."
+    "tam": "Beş ölçütün tamamı: 53 puan.",
+    "kismi": "Her yerinde vurgu 2 puandır. Ses düzeyi, hız ve tonun her biri 4 puandır; gerekçe yazılmamışsa o bölümden 2 puan verilir. Söz öbeklerini bölen her durak için 2 puan düşülür.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 3,
    "cevap_mm": 140,
    "kod": "T7_K9_OYSS_05",
    "ogrenme_ciktisi": "T.K.7.9. Konuşmasında sesini uygun şekilde kullanabilme",
    "hafta": "1. Tema · 3-4. hafta · ses kullanımı",
-   "no": 5
+   "no": 5,
+   "gorsel_islev": "",
+   "duzeltme": "yenile",
+   "gorsel": null
   }
  ],
  "set_no": "01"

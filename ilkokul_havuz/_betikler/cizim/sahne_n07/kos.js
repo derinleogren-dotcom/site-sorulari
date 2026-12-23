@@ -1,0 +1,1 @@
+const L={};for(const f of process.argv[2].split(','))Object.assign(L,require('./'+f+'.js'));const q=process.argv[3];const K=Object.fromEntries(Object.entries(L).filter(([k])=>!q||new RegExp(q).test(k)));require('./o.js').baski(K,__dirname+'/png').then(()=>{});

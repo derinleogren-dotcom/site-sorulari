@@ -13,40 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Emre, okul gazetesi için konuk duyurusundaki ustayla röportaj yapacak.",
+   "kok": "Yusuf, arkadaşı Mina'dan bir mesaj almıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Duyurudaki bilgilerden yola çıkarak Emre'nin sorabileceği iki açık uçlu soru yazınız.",
-     "beklenen": "Örnek: Eski bir bisikleti yenilerken hangi adımları izliyorsunuz? Otuz yılda bisiklet tamirciliğinde neler değişti?",
-     "puan": 6
+     "kok": "<b>Mina'nın konuşmayı sürdürmesini sağlayacak bir soru yazınız ve bu soruyu Mina'nın hangi sözünden çıkardığınızı belirtiniz.</b>",
+     "beklenen": "Örnek: “Kapıda ne oldu, anlatmak ister misin?” Dayanak: “Kapıda bir şey oldu” ya da “boş ver” sözü. Soru nazik ve anlatmaya çağıran bir soru olmalıdır. Kısmi puan: Uygun soru 4 puan, dayanılan söz 2 puandır; “evet/hayır” ile biten soru 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Kapıda ne oldu, anlatmak ister misin?” Dayanak: “Kapıda bir şey oldu” ya da “boş ver” sözü. Soru nazik ve anlatmaya çağıran bir soru olmalıdır.",
+      "kismi": "Uygun soru 4 puan, dayanılan söz 2 puandır; “evet/hayır” ile biten soru 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Rıza Usta \"Eskiden yedek parça bulmak çok zordu.\" derse sorulabilecek bir takip sorusu yazınız.",
-     "beklenen": "Örnek: Parça bulamadığınızda bisikletleri nasıl onarıyordunuz?",
-     "puan": 6
+     "kok": "<b>Mina “Köpeğim kaçtı.” diye yanıt verirse sorulabilecek iki takip sorusu yazınız.</b>",
+     "beklenen": "Örnek: “En son nerede gördün?” “Aramana yardım edeyim mi, nereden başlayalım?” Sorular köpeğin kaçmasıyla ilgili olmalı, bilgi almalı ya da destek sunmalıdır. Kısmi puan: Her uygun soru 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “En son nerede gördün?” “Aramana yardım edeyim mi, nereden başlayalım?” Sorular köpeğin kaçmasıyla ilgili olmalı, bilgi almalı ya da destek sunmalıdır.",
+      "kismi": "Her uygun soru 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Örnek: Eski bir bisikleti yenilerken hangi adımları izliyorsunuz? Otuz yılda bisiklet tamirciliğinde neler değişti?; b) Örnek: Parça bulamadığınızda bisikletleri nasıl onarıyordunuz?",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da duyurudaki bir bilgiye dayanan her açık uçlu soru 3; b 6 puan.",
-    "sifir": "Duyuruyla bağlantılı soru yazılamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "kart",
-    "tarif": "Okul gazetesi konuk duyurusu kartı",
+    "tur": "mesaj",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "kod": "T5_K4_OYSS_01",
    "ogrenme_ciktisi": "T.K.5.4. İletişimi sürdürmek amacıyla soru sorabilme",
    "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma",
    "no": 1,
-   "gorsel": "gorseller/T5_K4_OYSS_01.png"
+   "gorsel": "gorseller/T5_K4_OYSS_01_v2.png",
+   "gorsel_islev": "Mina'nın sözleri yalnız mesajlardadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,40 +100,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "5-E sınıfı, okula gelen milli voleybolcu Ece Hanım'la söyleşi yaptı. Sorulan sorular türlerine göre grafikte gösterilmiştir.",
+   "kok": "5-D sınıfı iki ayrı konukla söyleşi yapmıştır. Her söyleşide sorulan soruların türü grafikte gösterilmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Grafiğe göre her soru türünün sayısını yazınız ve en çok hangi türde soru sorulduğunu belirtiniz.",
-     "beklenen": "Açık uçlu 9 · Evet-hayır 12 · Konu dışı 3; en çok evet-hayır sorusu sorulmuştur.",
-     "puan": 6
+     "kok": "<b>Hangi konuğun daha uzun ve ayrıntılı yanıtlar vermiş olabileceğini, grafikteki sayıları kullanarak açıklayınız.</b>",
+     "beklenen": "Fotoğrafçı. Ona 9 açık uçlu soru sorulmuş, aşçıya ise 3 açık uçlu soru sorulmuştur; açık uçlu sorular açıklama gerektirir. Kısmi puan: Konuğu doğru yazıp sayı kullanmayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Fotoğrafçı. Ona 9 açık uçlu soru sorulmuş, aşçıya ise 3 açık uçlu soru sorulmuştur; açık uçlu sorular açıklama gerektirir.",
+      "kismi": "Konuğu doğru yazıp sayı kullanmayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu dağılımın söyleşiyi nasıl etkilediğini açıklayınız ve \"Antrenman yapmayı seviyor musunuz?\" sorusunu açık uçlu bir soruya dönüştürünüz.",
-     "beklenen": "Evet-hayır soruları kısa cevaplara yol açtığı için söyleşi derinleşmemiştir. Örnek: \"Antrenmanlarınızda en çok nelerden keyif alıyorsunuz?\"",
-     "puan": 6
+     "kok": "<b>Aşçıya sorulan “Yemek yapmayı seviyor musunuz?” sorusunu açıklama isteyen bir soruya dönüştürünüz ve bunun söyleşiye katkısını yazınız.</b>",
+     "beklenen": "Örnek: “Yemek yaparken sizi en çok ne mutlu ediyor?” Katkı: Aşçı “evet” deyip geçemez; duygusunu ve deneyimini anlatır, söyleşi uzar. Kısmi puan: Uygun soru 4 puan, katkı 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Yemek yaparken sizi en çok ne mutlu ediyor?” Katkı: Aşçı “evet” deyip geçemez; duygusunu ve deneyimini anlatır, söyleşi uzar.",
+      "kismi": "Uygun soru 4 puan, katkı 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Açık uçlu 9 · Evet-hayır 12 · Konu dışı 3; en çok evet-hayır sorusu sorulmuştur.; b) Evet-hayır soruları kısa cevaplara yol açtığı için söyleşi derinleşmemiştir. Örnek: \"Antrenmanlarınızda en çok nelerden keyif alıyorsunuz?\"",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b'de açıklama 3, dönüştürülmüş soru 3 puan.",
-    "sifir": "Grafik okunamamış, soru dönüştürülememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: 5-E sınıfının milli voleybolcuya sorduğu sorular (9, 12, 3)",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "belge.py"
    },
    "kod": "T5_K4_OYSS_03",
    "ogrenme_ciktisi": "T.K.5.4. İletişimi sürdürmek amacıyla soru sorabilme",
    "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma",
    "no": 3,
-   "gorsel": "gorseller/T5_K4_OYSS_03.png"
+   "gorsel": "gorseller/T5_K4_OYSS_03_v2.png",
+   "gorsel_islev": "Soru sayıları yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +146,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sınıfınız bir müze gezisinde arkeolog Zehra Hanım'la tanışıyor. Zehra Hanım'ın sözleri bilgi panosunda da yazılıdır.",
+   "kok": "Bir öğrenci, deniz feneri bekçisiyle yaptığı söyleşiyi yazıya geçirmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Zehra Hanım'ın sözlerinden yola çıkan iki takip sorusu yazınız.",
-     "beklenen": "Örnek: Evin yaşını nasıl belirlediniz? Kil heykellerin tabanın altına neden konduğunu düşünüyorsunuz?",
-     "puan": 5
+     "kok": "<b>Öğrencinin konuşmanın sürmesini engelleyen sorusunu bulunuz ve nedenini açıklayınız.</b>",
+     "beklenen": "“Yemekte ne yersiniz?” sorusu. Bekçi fırtınalı bir geceyi anlatmaya başlamışken soru konuyu değiştirmiş, olay yarım kalmıştır. Kısmi puan: Soruyu doğru bulup nedenini yazmayan cevap 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "“Yemekte ne yersiniz?” sorusu. Bekçi fırtınalı bir geceyi anlatmaya başlamışken soru konuyu değiştirmiş, olay yarım kalmıştır.",
+      "kismi": "Soruyu doğru bulup nedenini yazmayan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Sorunuzu sormadan önce ve sorduktan sonra nasıl davranacağınızı yazınız.",
-     "beklenen": "Önce: sözün bitmesini beklemek, el kaldırıp söz istemek · Sonra: cevabı dikkatle dinlemek, teşekkür etmek",
-     "puan": 6
+     "kok": "<b>Bu sorunun yerine, bekçinin sözünden yola çıkan iki soru yazınız.</b>",
+     "beklenen": "Örnek: “O gece ışık sönünce ne yaptınız?” “Gemiler feneri göremeyince yollarını nasıl buldu?” Sorular ışığın sönmesiyle ilgili olmalıdır. Kısmi puan: Her uygun soru 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “O gece ışık sönünce ne yaptınız?” “Gemiler feneri göremeyince yollarını nasıl buldu?” Sorular ışığın sönmesiyle ilgili olmalıdır.",
+      "kismi": "Her uygun soru 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Örnek: Evin yaşını nasıl belirlediniz? Kil heykellerin tabanın altına neden konduğunu düşünüyorsunuz?; b) Önce: sözün bitmesini beklemek, el kaldırıp söz istemek · Sonra: cevabı dikkatle dinlemek, teşekkür etmek",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da panodaki bir bilgiye dayanan her soru 3; b 6 puan.",
-    "sifir": "Uygun soru ve davranış yazılamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "kart",
-    "tarif": "Müze bilgi panosu: arkeoloğun sözleri",
+    "tur": "diyalog",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "kod": "T5_K4_OYSS_04",
    "ogrenme_ciktisi": "T.K.5.4. İletişimi sürdürmek amacıyla soru sorabilme",
    "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma",
    "no": 4,
-   "gorsel": "gorseller/T5_K4_OYSS_04.png"
+   "gorsel": "gorseller/T5_K4_OYSS_04_v2.png",
+   "gorsel_islev": "Söyleşi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +192,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okulunuza bir hayvan barınağında çalışan gönüllü konuk olarak gelecek. Gönüllü konuşmasına \"Barınağımızda yüzden fazla kedi ve köpek var.\" diye başlayacak. Bu söyleşide soracağınız soruları planlayan en az 8 cümlelik bir yazı yazınız. Yazınızda en az üç açık uçlu soru ve gönüllünün olası bir cevabına yönelik bir takip sorusu yazınız; sorularınızı neden seçtiğinizi, hangi nezaket ifadelerini kullanacağınızı ve söz sırasına nasıl uyacağınızı açıklayınız. Yazınıza bir başlık koyunuz.",
+   "kok": "Yüz yıl önce yaşamış bir çocukla telefonda konuşabildiğinizi düşününüz. <b>Bu konuşmayı karşılıklı sözler hâlinde yazınız. Konuşmada en az beş soru sorunuz; bunların üçü açık uçlu, ikisi karşıdakinin yanıtından doğan takip sorusu olsun.</b> Takip sorularının altını çiziniz.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Barınak konusuna bağlı en az üç açık uçlu soru ve olası bir cevaba yönelik takip sorusu yazan; soruları gerekçelendiren; nezaket ifadelerini ve söz sırasına uymayı açıklayan, başlıklı, en az 8 cümlelik yazı.",
+   "beklenen": "Karşılıklı konuşma biçiminde, selamlaşma ve bitişi bulunan bir metin; en az beş soru (üçü açık uçlu); önceki yanıta bağlı, altı çizili iki takip sorusu; nazik ve döneme uygun söyleyiş. Puanlama: açık uçlu sorular 15, takip soruları 16, konuşmanın akışı 12, yazım ile noktalama 10 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Başlık 3; üç açık uçlu soru 15; takip sorusu 8; soruların gerekçesi 9; nezaket ifadeleri 6; söz sırası 4; en az 8 cümle 4; yazım-noktalama 4.",
-    "sifir": "Yazı yazılmamış."
+    "tam": "Dört ölçütün tamamı: 53 puan.",
+    "kismi": "Her açık uçlu soru 5 puan, önceki yanıta gerçekten bağlı her takip sorusu 8 puandır; yanıtla ilgisi kurulmayan takip sorusu 3 puan alır.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 130,
    "kod": "T5_K4_OYSS_05",
    "ogrenme_ciktisi": "T.K.5.4. İletişimi sürdürmek amacıyla soru sorabilme",
    "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

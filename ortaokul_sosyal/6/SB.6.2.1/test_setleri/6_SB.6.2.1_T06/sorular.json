@@ -14,44 +14,85 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "görselli + kodlama",
-   "kok": "Bir atlas sayfasında Türkiye turuncuyla gösterilmiş; çevresindeki kıtalar ve denizler numaralandırılmış.\n\nAtlastaki haritada Asya ile Avrupa arasında bulunan ve okyanuslarla hiçbir bağlantısı olmayan deniz kaç numarayla gösterilmiştir?",
+   "kalip": "tablolu + iki kaynak",
+   "kok": "Tabloda bazı denizlerin açıldığı yer ve bu bağlantıyı sağlayan su yolu verilmiştir. Karadeniz kıyısındaki bir limandan kalkan gemi yalnızca bu yolları kullanacaktır.\n\n<b>Geminin ulaşamayacağı liman hangisidir?</b>",
    "secenekler": [
-    "4",
-    "5",
-    "6",
-    "2"
+    "Hazar kıyısındaki Bakü",
+    "Ege kıyısındaki İzmir",
+    "Akdeniz kıyısındaki Mersin",
+    "Atlas kıyısındaki Lizbon"
    ],
-   "cevap": "C",
-   "ilke": "Hazar Denizi okyanuslarla bağlantısı olmayan kapalı bir denizdir.",
+   "cevap": "A",
+   "ilke": "Hazar Denizi'nin okyanuslara doğal bir su yolu yoktur.",
    "veri": "",
-   "sonuc": "6 numara Türkiye'nin doğusunda, Asya ile Avrupa arasındaki Hazar Denizi'dir; okyanuslarla bağlantısı yoktur. Cevap C.",
+   "sonuc": "Gemi sırasıyla Marmara, Ege, Akdeniz ve Cebelitarık'tan Atlas'a çıkabilir. Hazar Denizi'nin karşısında bağlantı bulunmadığı için Bakü'ye ulaşamaz. Cevap A.",
    "celdiriciler": {
-    "B": "5 numara Karadeniz'dir; boğazlarla Akdeniz'e bağlanır.",
-    "D": "2 numara Asya kıtasıdır.",
-    "A": "4 numara Akdeniz'dir; Atlas Okyanusu'na bağlanır."
+    "B": "İki boğazı ve Marmara'yı geçince Ege'ye varılacağını atlar.",
+    "C": "Ege'den Akdeniz'e geçildiğini tabloda göremez.",
+    "D": "Cebelitarık Boğazı'nın Akdeniz'i Atlas'a bağladığını atlar."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip2a",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
    "surec_bileseni": "a",
    "beceri": "KB2.4 çözümleme",
    "tur": "T02",
-   "gorsel": "gorseller/T06_01.svg",
+   "gorsel": "gorseller/T06_01_g2.svg",
    "ek_uyaran": [
     "gorsel"
    ],
    "cizim": {
-    "tur": "harita",
-    "tarif": "Üç kıta arasında Türkiye (V04)",
-    "kaynak": "vektör ders kitabı görseli + metin katmanı",
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Denizler arasındaki bağlantılar",
+     "basliklar": [
+      "Deniz",
+      "Açıldığı yer",
+      "Su yolu"
+     ],
+     "satirlar": [
+      [
+       "Karadeniz",
+       "Marmara Denizi",
+       "İstanbul Boğazı"
+      ],
+      [
+       "Marmara Denizi",
+       "Ege Denizi",
+       "Çanakkale Boğazı"
+      ],
+      [
+       "Ege Denizi",
+       "Akdeniz",
+       "Doğrudan"
+      ],
+      [
+       "Akdeniz",
+       "Atlas Okyanusu",
+       "Cebelitarık Boğazı"
+      ],
+      [
+       "Hazar Denizi",
+       "—",
+       "—"
+      ]
+     ]
+    },
+    "cizen": "kod",
     "sizdirma": "yok"
    },
    "no": 1,
    "ogrenme_ciktisi": "SB.6.2.1 Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme",
    "kaynak": "Program SB.6.2.1 · Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG15",
+   "baglam_alani": "gemi yolları",
+   "gorsel_islev": "Öğrenci denizlerin bağlantılarını yalnız tablodan izler.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "aynı kalıp ve taban öteki setlerde vardı",
+   "yama": "55d6d287"
   },
   {
    "zorluk": "orta",
@@ -59,44 +100,71 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "görselli + koordinat",
-   "kok": "Bir bilgisayar oyununda harita, kırmızı yatay çizgisi Ekvator'u, kırmızı dikey çizgisi Başlangıç meridyenini gösteren bir koordinat ağına bölünmüş; ağda renkli noktalar var.\n\nOyun haritasındaki sarı ve mor noktaların bulunduğu yarım küreler hangi seçenekte doğru verilmiştir?",
+   "kalip": "tablolu + zihinde ilerletme",
+   "kok": "Bir keşif uçağının uçuş planı aşağıda verilmiştir.\n\n<b>Uçak planı tamamladığında hangi yarım kürelerde bulunur?</b>",
    "secenekler": [
-    "Sarı: kuzey ve batı · Mor: güney ve doğu",
-    "Sarı: kuzey ve doğu · Mor: güney ve batı",
-    "Sarı: güney ve batı · Mor: kuzey ve doğu",
-    "Sarı: kuzey ve batı · Mor: kuzey ve doğu"
+    "Kuzey ve batı",
+    "Güney ve batı",
+    "Güney ve doğu",
+    "Kuzey ve doğu"
    ],
-   "cevap": "A",
-   "ilke": "Ekvator'un üstü kuzey, altı güney; Başlangıç meridyeninin sağı doğu, solu batı yarım küredir.",
+   "cevap": "C",
+   "ilke": "Ekvator ya da Başlangıç meridyeni geçilince yarım küre değişir.",
    "veri": "",
-   "sonuc": "Sarı nokta Ekvator'un üstünde ve Başlangıç meridyeninin solundadır (kuzey-batı). Mor nokta Ekvator'un altında ve sağındadır (güney-doğu). Cevap A.",
+   "sonuc": "10° kuzeyden 30° güneye giden uçak Ekvator'u geçip 20° güney paraleline varır. 20° batıdan 40° doğuya gidince Başlangıç meridyenini geçip 20° doğu meridyenine ulaşır. Cevap C.",
    "celdiriciler": {
-    "B": "Doğu ve batı yer değiştirmiştir.",
-    "C": "Kuzey ve güney yer değiştirmiştir.",
-    "D": "Mor nokta Ekvator'un altındadır."
+    "A": "Başlangıç noktasındaki yarım küreleri yazar; uçağın hareketini hesaba katmaz.",
+    "B": "Güneye geçişi bulur ama 40° doğuya gidince meridyenin aşıldığını atlar.",
+    "D": "Doğuya geçişi bulur ama 30° güneye gidince Ekvator'un aşıldığını atlar."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3b",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
    "surec_bileseni": "a",
    "beceri": "KB2.4 çözümleme",
    "tur": "T02",
-   "gorsel": "gorseller/T06_02.svg",
+   "gorsel": "gorseller/T06_02_g2.svg",
    "ek_uyaran": [
     "gorsel"
    ],
    "cizim": {
-    "tur": "koordinat ağı",
-    "tarif": "Dört nokta (V06)",
-    "kaynak": "vektör ders kitabı görseli + metin katmanı",
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Uçuş planı",
+     "basliklar": [
+      "Aşama",
+      "Bilgi"
+     ],
+     "satirlar": [
+      [
+       "Kalkış noktası",
+       "10° K, 20° B"
+      ],
+      [
+       "1. bölüm",
+       "30° güneye git"
+      ],
+      [
+       "2. bölüm",
+       "40° doğuya git"
+      ]
+     ]
+    },
+    "cizen": "kod",
     "sizdirma": "yok"
    },
    "no": 2,
    "ogrenme_ciktisi": "SB.6.2.1 Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme",
    "kaynak": "Program SB.6.2.1 · Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG16",
+   "baglam_alani": "uçuş planı",
+   "gorsel_islev": "Öğrenci uçağın hareketini yalnız plandan izler.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "aynı kalıp ve taban öteki setlerde vardı",
+   "yama": "55d6d287"
   },
   {
    "zorluk": "orta",
@@ -104,44 +172,58 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "grafikli + okuma",
-   "kok": "Deniz bilimleri kulübü, okyanusların yaklaşık alanlarını milyon km² olarak bir sütun grafiğinde gösteriyor.\n\nKulübün grafiğine göre Atlas Okyanusu'nun alanı yaklaşık kaç milyon km²'dir?",
+   "kalip": "grafikli + yorum",
+   "kok": "Uzaydan bakıldığında Dünya büyük ölçüde mavi görünür. Bunun nedenini araştıran bir öğrenci yandaki grafiğe ulaşmıştır.\n\n<b>Grafiğe göre sularla kaplı alan, karaların yaklaşık kaç katıdır?</b>",
    "secenekler": [
-    "165",
-    "105",
-    "70",
-    "135"
+    "1,5",
+    "2,5",
+    "4",
+    "7"
    ],
    "cevap": "B",
-   "ilke": "Grafik okunurken sütun yüksekliği eksendeki değerlerle karşılaştırılır.",
+   "ilke": "Bir grafikteki paylar oranlanarak karşılaştırılır.",
    "veri": "",
-   "sonuc": "Atlas sütunu 90 ile 120 arasında, ikisinin ortasına yakındır; yaklaşık 105 milyon km²'dir. Cevap B.",
+   "sonuc": "Sular %71, karalar %29'dur. 29'un 2 katı 58, 3 katı 87'dir; 71 bu ikisinin ortasına yakındır, yani yaklaşık 2,5 kattır. Cevap B.",
    "celdiriciler": {
-    "C": "70 Hint Okyanusu'nun alanıdır.",
-    "D": "Atlas sütunu 120'nin altındadır.",
-    "A": "165 Pasifik'in alanıdır."
+    "A": "Yarıdan çok olduğunu görüp tahmin eder; 29'un 1,5 katı yaklaşık 44'tür.",
+    "C": "Karaların payını dörtte birden az sanır; 29'un 4 katı 100'ü aşar.",
+    "D": "Yalnız 71 sayısındaki 7'ye bakar; karaların payıyla karşılaştırmaz."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip5c",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
    "surec_bileseni": "a",
    "beceri": "KB2.4 çözümleme",
    "tur": "T03",
-   "gorsel": "gorseller/T06_03.svg",
+   "gorsel": "gorseller/T06_03_g2.svg",
    "ek_uyaran": [
     "gorsel"
    ],
    "cizim": {
-    "tur": "sütun grafiği",
-    "tarif": "Okyanus alanları (V08)",
-    "kaynak": "vektör ders kitabı görseli + metin katmanı",
+    "tur": "daire",
+    "veri": {
+     "tur": "daire",
+     "baslik": "Dünya yüzeyinin yaklaşık dağılımı",
+     "dilimler": {
+      "Okyanus ve denizler": 71,
+      "Karalar": 29
+     },
+     "birim": "%"
+    },
+    "cizen": "kod",
     "sizdirma": "yok"
    },
    "no": 3,
    "ogrenme_ciktisi": "SB.6.2.1 Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme",
    "kaynak": "Program SB.6.2.1 · Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG3",
+   "baglam_alani": "mavi gezegen",
+   "gorsel_islev": "Öğrenci su ve kara oranını yalnız grafikten okur.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "aynı kalıp ve taban öteki setlerde vardı",
+   "yama": "55d6d287"
   },
   {
    "zorluk": "orta",
@@ -150,7 +232,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + özetleme",
-   "kok": "Öğretmen küre başında Türkiye'nin konumunu anlatıyor ve Ali, Defne ile Can'dan konumu tek cümleyle özetlemelerini istiyor.\n\nAşağıdaki özetlerden hangisi hem mutlak hem göreceli konum bilgisi içermektedir?",
+   "kok": "Öğretmen küre başında Türkiye'nin konumunu anlatıyor ve Ali, Defne ile Can'dan konumu tek cümleyle özetlemelerini istiyor.\n\n<b>Aşağıdaki özetlerden hangisi hem mutlak hem göreceli konum bilgisi içermektedir?</b>",
    "secenekler": [
     "Türkiye'nin kuzeyinde Karadeniz, güneyinde Akdeniz bulunur.",
     "Türkiye Asya ile Avrupa arasında, üç tarafı denizlerle çevrili bir ülkedir.",
@@ -162,11 +244,11 @@
    "veri": "",
    "sonuc": "\"Kuzey yarım kürede\" Ekvator'a göre verilen mutlak konum, \"Asya ile Avrupa arasında\" göreceli konum bilgisidir. Cevap D.",
    "celdiriciler": {
-    "B": "Yalnızca göreceli konum içerir.",
-    "C": "Yalnızca mutlak konum içerir.",
-    "A": "Yalnızca göreceli konum içerir."
+    "B": "Kıta ve deniz bilgisini ayrı türler sanır; ikisi de görecelidir.",
+    "C": "Paralel ile meridyeni iki ayrı konum türü sanır; ikisi de mutlaktır.",
+    "A": "İki deniz adını iki tür bilgi sayar; ikisi de görecelidir."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3k",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -186,7 +268,11 @@
    "no": 4,
    "ogrenme_ciktisi": "SB.6.2.1 Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme",
    "kaynak": "Program SB.6.2.1 · Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG8",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldirici gerekçeleri kısaydı",
+   "yama": "55d6d287"
   },
   {
    "zorluk": "kolay",
@@ -194,44 +280,75 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "görselli + harita",
-   "kok": "Bir ders kitabında Türkiye'nin konumu A ve B adlı iki haritayla anlatılıyor. B haritasında Türkiye turuncuyla gösterilmiş, çevresindeki bazı yerler numaralandırılmış.\n\nB haritasında Türkiye'nin batısındaki deniz kaç numarayla gösterilmiştir?",
+   "kalip": "tablolu + yön",
+   "kok": "Meteoroloji, Türkiye'nin kuzeyindeki ve güneyindeki denizler için fırtına uyarısı yapmıştır.\n\n<b>Tablodaki şehirlerden hangilerinde balıkçılar bu uyarı nedeniyle denize açılmamalıdır?</b>",
    "secenekler": [
-    "3",
-    "1",
-    "2",
-    "4"
+    "Sinop ve İzmir",
+    "İzmir ve Mersin",
+    "Tekirdağ ve Mersin",
+    "Sinop ve Mersin"
    ],
-   "cevap": "A",
-   "ilke": "Türkiye'nin batısında Ege Denizi bulunur.",
+   "cevap": "D",
+   "ilke": "Türkiye'nin kuzeyinde Karadeniz, güneyinde Akdeniz vardır.",
    "veri": "",
-   "sonuc": "3 numara Türkiye'nin batı kıyısındaki Ege Denizi'dir. Cevap A.",
+   "sonuc": "Uyarı Karadeniz ve Akdeniz içindir. Tabloda Karadeniz kıyısındaki şehir Sinop, Akdeniz kıyısındaki şehir Mersin'dir. Cevap D.",
    "celdiriciler": {
-    "B": "1 numara kuzeydeki Karadeniz'dir.",
-    "C": "2 numara güneydeki Akdeniz'dir.",
-    "D": "4 numara kuzeybatıdaki kara parçasıdır (Balkanlar)."
+    "A": "Ege'yi güneydeki deniz sanır; Ege Denizi batıdadır.",
+    "B": "Ege'yi kuzeydeki deniz sanır; kuzeyde Karadeniz vardır.",
+    "C": "Marmara'yı kuzeydeki deniz sanır; Marmara bir iç denizdir."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip2b",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
    "surec_bileseni": "a",
    "beceri": "KB2.4 çözümleme",
    "tur": "T02",
-   "gorsel": "gorseller/T06_05.svg",
+   "gorsel": "gorseller/T06_05_g2.svg",
    "ek_uyaran": [
     "gorsel"
    ],
    "cizim": {
-    "tur": "2 panel",
-    "tarif": "Mutlak ve göreceli konum (V11)",
-    "kaynak": "vektör ders kitabı görseli + metin katmanı",
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Şehirlerin kıyısı olduğu deniz",
+     "basliklar": [
+      "Şehir",
+      "Deniz"
+     ],
+     "satirlar": [
+      [
+       "Sinop",
+       "Karadeniz"
+      ],
+      [
+       "İzmir",
+       "Ege Denizi"
+      ],
+      [
+       "Mersin",
+       "Akdeniz"
+      ],
+      [
+       "Tekirdağ",
+       "Marmara Denizi"
+      ]
+     ]
+    },
+    "cizen": "kod",
     "sizdirma": "yok"
    },
    "no": 5,
    "ogrenme_ciktisi": "SB.6.2.1 Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme",
    "kaynak": "Program SB.6.2.1 · Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG15",
+   "baglam_alani": "fırtına uyarısı",
+   "gorsel_islev": "Öğrenci şehirlerin hangi denizde olduğunu yalnız tablodan alır.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "aynı kalıp ve taban öteki setlerde vardı",
+   "yama": "55d6d287"
   },
   {
    "zorluk": "kolay",
@@ -240,43 +357,72 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "tablolu + hata bulma",
-   "kok": "Kaan, Türkiye'nin çevresindeki kıtaların Türkiye'ye göre yönlerini bir tabloya yazıyor.\n\nKaan'ın tablosundaki hangi bilgi <u>yanlıştır</u>?",
+   "kok": "Kaan, bazı kıtaların Türkiye'ye göre yönlerini bir tabloya yazmıştır.\n\n<b>Kaan'ın tablosunda hangi kıtanın yönü <u>yanlıştır</u>?</b>",
    "secenekler": [
-    "Asya",
     "Avrupa",
     "Afrika",
-    "Bilgilerin hepsi doğrudur."
+    "Asya",
+    "Okyanusya"
    ],
-   "cevap": "C",
+   "cevap": "B",
    "ilke": "Türkiye'nin batısında ve kuzeybatısında Avrupa, güneyinde Afrika, doğusunda Asya vardır.",
    "veri": "",
-   "sonuc": "Afrika, Akdeniz'in karşı kıyısında, Türkiye'nin güneyinde (güneybatısında) yer alır; kuzeyinde değildir. Cevap C.",
+   "sonuc": "Afrika, Akdeniz'in karşı kıyısında, Türkiye'nin güneyinde (güneybatısında) yer alır; kuzeyinde değildir. Cevap B.",
    "celdiriciler": {
-    "B": "Avrupa Türkiye'nin batı ve kuzeybatısındadır.",
-    "D": "Afrika satırı yanlıştır.",
-    "A": "Asya kıtasının büyük bölümü Türkiye'nin doğusundadır."
+    "A": "Trakya'yı düşünmez; Avrupa gerçekten kuzeybatıda ve batıdadır.",
+    "C": "Türkiye de Asya'da olduğu için yönü yanlış sanır; kıtanın büyük bölümü doğudadır.",
+    "D": "Çok uzak olduğu için yön verilemez sanır; kıta güneydoğudadır."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip5b",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
    "surec_bileseni": "a",
    "beceri": "KB2.4 çözümleme",
    "tur": "T03",
-   "gorsel": "gorseller/T06_06.svg",
+   "gorsel": "gorseller/T06_06_g2.svg",
    "ek_uyaran": [
     "gorsel"
    ],
    "cizim": {
     "tur": "tablo",
-    "tarif": "Kıtaların yönleri",
-    "kaynak": "kod (svg)",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Kaan'ın tablosu",
+     "basliklar": [
+      "Kıta",
+      "Türkiye'ye göre yönü"
+     ],
+     "satirlar": [
+      [
+       "Avrupa",
+       "Kuzeybatı ve batı"
+      ],
+      [
+       "Afrika",
+       "Kuzey"
+      ],
+      [
+       "Asya",
+       "Doğu"
+      ],
+      [
+       "Okyanusya",
+       "Güneydoğu"
+      ]
+     ]
+    },
+    "cizen": "kod",
     "sizdirma": "yok"
    },
    "no": 6,
    "ogrenme_ciktisi": "SB.6.2.1 Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme",
    "kaynak": "Program SB.6.2.1 · Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG4",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "“hepsi doğrudur” şıkkı ve üç satırlık tablo vardı",
+   "yama": "55d6d287"
   },
   {
    "zorluk": "kolay",
@@ -285,7 +431,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "öncüllü + kavram",
-   "kok": "Su kütleleri konulu bir bulmacada şu adlar geçiyor:\n\nI. Hint\nII. Arktik\nIII. Hazar\n\nBulmacadaki adlardan hangileri okyanustur?",
+   "kok": "Su kütleleri konulu bir bulmacada şu adlar geçiyor:\n\nI. Hint\nII. Arktik\nIII. Hazar\n\n<b>Bulmacadaki adlardan hangileri okyanustur?</b>",
    "secenekler": [
     "Yalnız I",
     "I ve II",
@@ -297,11 +443,11 @@
    "veri": "",
    "sonuc": "Hint ve Arktik birer okyanustur. Hazar ise okyanuslarla bağlantısı olmayan kapalı bir denizdir. Cevap B.",
    "celdiriciler": {
-    "A": "Arktik de bir okyanustur.",
-    "C": "Hazar bir denizdir.",
-    "D": "Hazar bir denizdir."
+    "A": "Kutup çevresindeki Arktik'i okyanus saymaz; o da bir okyanustur.",
+    "C": "Hazar'ı büyüklüğü nedeniyle okyanus sanır; Hazar kapalı bir su kütlesidir.",
+    "D": "Hint'i ülke adıyla karıştırıp eler, Hazar'ı ise okyanus sayar."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip1",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -311,7 +457,11 @@
    "no": 7,
    "ogrenme_ciktisi": "SB.6.2.1 Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme",
    "kaynak": "Program SB.6.2.1 · Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG3",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldirici gerekçeleri kısaydı",
+   "yama": "55d6d287"
   },
   {
    "zorluk": "orta",
@@ -319,24 +469,24 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kalip": "olumsuz + konum",
-   "kok": "Göreceli konum, bir yerin çevresindeki yerlere göre konumudur. Bir öğrenci, Türkiye'nin göreceli konum özelliklerini sıralarken listesine yanlışlıkla bir mutlak konum bilgisi ekliyor.\n\nAşağıdakilerden hangisi Türkiye'nin göreceli konumuyla ilgili bir özellik DEĞİLDİR?",
+   "kalip": "olumsuz + amaca uygunluk",
+   "kok": "Bir öğrenci, “Türkiye'nin göreceli konumu” başlıklı bir poster için dilsiz haritayı boyayacaktır.\n\n<b>Aşağıdakilerden hangisi posterin amacına <u>uygun değildir</u>?</b>",
    "secenekler": [
-    "26°–45° doğu meridyenleri arasında olması",
-    "Asya ile Avrupa arasında köprü olması",
-    "Üç tarafının denizlerle çevrili olması",
-    "Afrika kıtasına yakın olması"
+    "39° kuzey paralelini çizip değerini yazmak",
+    "Üç denizi mavi boyayıp adlarını yazmak",
+    "Asya ve Avrupa'yı iki ayrı renge boyamak",
+    "Yunanistan ile İran'ın yerini işaretlemek"
    ],
    "cevap": "A",
-   "ilke": "Meridyen değerleri mutlak konumdur.",
+   "ilke": "Göreceli konum çevredeki kıta, deniz ve ülkelerle görselleştirilir.",
    "veri": "",
-   "sonuc": "26°–45° doğu meridyenleri arasında olmak, meridyen değerleriyle verilen mutlak konumdur. Diğerleri çevredeki kıta ve denizlere göre anlatılan göreceli konum özellikleridir. Cevap A.",
+   "sonuc": "Paralel çizip derecesini yazmak mutlak konumu gösterir. Deniz, kıta ve komşuları göstermek ise göreceli konumu anlatır. Cevap A.",
    "celdiriciler": {
-    "B": "Kıtalara göre konumdur.",
-    "C": "Denizlere göre konumdur.",
-    "D": "Bir kıtaya göre konumdur."
+    "B": "Denizlere göre konum göreceli konumdur; amaca uygundur.",
+    "C": "Kıtalara göre konum göreceli konumdur; amaca uygundur.",
+    "D": "Komşulara göre konum göreceli konumdur; amaca uygundur."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3a",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -346,7 +496,12 @@
    "no": 8,
    "ogrenme_ciktisi": "SB.6.2.1 Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme",
    "kaynak": "Program SB.6.2.1 · Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG8",
+   "baglam_alani": "poster hazırlama",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "T05'teki sorunun tersine çevrilmiş hâliydi",
+   "yama": "55d6d287"
   },
   {
    "zorluk": "kolay",
@@ -355,7 +510,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + kavram",
-   "kok": "Zeynep ve Can, Ankara'nın konumunu birer cümleyle anlatıyor.\n\nZeynep ile Can'ın Ankara'yı anlatma biçimleri hangi seçenekte doğru verilmiştir?",
+   "kok": "Zeynep ve Can, Ankara'nın konumunu birer cümleyle anlatıyor.\n\n<b>Zeynep ile Can'ın Ankara'yı anlatma biçimleri hangi seçenekte doğru verilmiştir?</b>",
    "secenekler": [
     "İkisi de göreceli konum",
     "Zeynep: göreceli konum · Can: mutlak konum",
@@ -367,11 +522,11 @@
    "veri": "",
    "sonuc": "Zeynep paralel ve meridyen değerlerini kullanmıştır; mutlak konumdur. Can Ankara'yı Türkiye'deki yerine ve bölgesine göre anlatmıştır; göreceli konumdur. Cevap D.",
    "celdiriciler": {
-    "B": "Kavramlar yer değiştirmiştir.",
-    "C": "Can koordinat kullanmamıştır.",
-    "A": "Zeynep koordinat kullanmıştır."
+    "B": "İki kavramı tanır ama öğrencilerle ters eşleştirir.",
+    "C": "Can'ın bölge bilgisini kesin yer sandığı için mutlak sayar.",
+    "A": "Zeynep'in derece değerlerini çevreye göre bilgi sanır."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3e",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -391,7 +546,11 @@
    "no": 9,
    "ogrenme_ciktisi": "SB.6.2.1 Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme",
    "kaynak": "Program SB.6.2.1 · Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG7",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldirici gerekçeleri kısaydı",
+   "yama": "55d6d287"
   },
   {
    "zorluk": "orta",
@@ -399,24 +558,24 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "bağlam + varsayım",
-   "kok": "Karadeniz'e kıyısı olan ülkelerin gemileri, İstanbul ve Çanakkale boğazlarından geçerek Akdeniz'e ve oradan dünya denizlerine ulaşır.\n\nBu boğazlar olmasaydı Karadeniz için ne söylenebilirdi?",
+   "kalip": "bağlam + çürüten örnek",
+   "kok": "Bir öğrenci, dünya haritasındaki birkaç ülkeye bakıp “Her ülkenin toprakları tek bir kıtadadır.” genellemesini yapmıştır.\n\n<b>Hangi ülke bu genellemenin yanlış olduğunu gösterir?</b>",
    "secenekler": [
-    "Karadeniz'in Pasifik Okyanusu'na doğrudan bağlanması",
-    "Karadeniz'in Akdeniz ile deniz yoluyla bağlantısının kesilmesi",
-    "Türkiye'nin güney yarım küreye geçmesi",
-    "Karadeniz'deki ülkelerin sayısının artması"
+    "Brezilya",
+    "Kanada",
+    "Türkiye",
+    "Avustralya"
    ],
-   "cevap": "B",
-   "ilke": "Boğazlar Karadeniz'i dünya denizlerine bağlayan tek su yoludur.",
+   "cevap": "C",
+   "ilke": "Bir genellemeyi çürütmek için ona uymayan tek örnek yeter.",
    "veri": "",
-   "sonuc": "Boğazlar olmasaydı Karadeniz Akdeniz'e bağlanamaz; Karadeniz ülkelerinin gemileri dünya denizlerine ulaşamazdı. Cevap B.",
+   "sonuc": "Türkiye'nin Anadolu toprakları Asya'da, Trakya toprakları Avrupa'dadır. Bu nedenle genelleme Türkiye için geçerli değildir. Cevap C.",
    "celdiriciler": {
-    "C": "Yarım küre boğazlarla değişmez.",
-    "D": "Ülke sayısı boğazlara bağlı değildir.",
-    "A": "Karadeniz'in Pasifik'le bağlantısı yoktur."
+    "A": "İki yarım kürede toprağı olmasını iki kıtada olmasıyla karıştırır.",
+    "B": "Birden çok okyanusa kıyısı olmasını iki kıtada olmasıyla karıştırır.",
+    "D": "Hem ülke hem kara parçası olarak bilinmesini iki kıta sanır."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3c",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -426,7 +585,12 @@
    "no": 10,
    "ogrenme_ciktisi": "SB.6.2.1 Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme",
    "kaynak": "Program SB.6.2.1 · Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG10",
+   "baglam_alani": "ülke genellemesi",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "“olmasaydı” kalıbı altı sette vardı",
+   "yama": "55d6d287"
   },
   {
    "zorluk": "zor",
@@ -435,23 +599,23 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "uzun şıklı + bağlam",
-   "kok": "Avrupa kıtasının kuzeyinde Arktik Okyanusu, batısında Atlas Okyanusu, güneyinde Akdeniz bulunur. Avrupa, doğuda Ural Dağları ile Asya'dan ayrılır. Güneydoğuda ise İstanbul ve Çanakkale boğazları Avrupa'yı Asya'dan ayırır.\n\nAvrupa'nın konumuyla ilgili bu bilgilerden hangi sonuca ulaşılabilir?",
+   "kok": "Avrupa kıtasının kuzeyinde Arktik Okyanusu, batısında Atlas Okyanusu, güneyinde Akdeniz bulunur. Avrupa, doğuda Ural Dağları ile Asya'dan ayrılır. Güneydoğuda ise İstanbul ve Çanakkale boğazları Avrupa'yı Asya'dan ayırır.\n\n<b>Avrupa'nın konumuyla ilgili bu bilgilerden hangi sonuca ulaşılabilir?</b>",
    "secenekler": [
-    "Avrupa'nın güneyinde Hint Okyanusu, kuzeyinde ise Akdeniz bulunmaktadır.",
-    "Avrupa'nın dört tarafı okyanuslarla çevrilidir ve hiçbir kıtayla kara bağlantısı yoktur.",
-    "Avrupa'nın üç tarafı sularla çevrilidir ve doğuda Asya'ya karadan bağlıdır.",
-    "Avrupa, doğudaki Ural Dağları ile Afrika kıtasından ayrılmaktadır."
+    "Avrupa'nın Asya ile sınırını boydan boya denizler ve boğazlar oluşturur.",
+    "Avrupa'nın üç yönü sularla çevrilidir ve doğuda Asya'ya karadan bağlıdır.",
+    "Avrupa'nın batısı ve güneyi aynı okyanusun kıyısındadır.",
+    "Avrupa ile Asya, Ural Dağları'nda birbirinden bir boğazla ayrılır."
    ],
-   "cevap": "C",
+   "cevap": "B",
    "ilke": "Kıtaların göreceli konumu çevresindeki okyanus, deniz ve kıtalara göre özetlenir.",
    "veri": "",
-   "sonuc": "Avrupa'nın kuzeyi, batısı ve güneyi sularla çevrilidir; doğuda Ural Dağları boyunca Asya ile karadan bağlantılıdır. Cevap C.",
+   "sonuc": "Avrupa'nın kuzeyi, batısı ve güneyi sularla çevrilidir; doğuda Ural Dağları boyunca Asya ile karadan bağlantılıdır. Cevap B.",
    "celdiriciler": {
-    "B": "Doğuda Asya ile kara bağlantısı vardır.",
-    "D": "Ural Dağları Avrupa'yı Asya'dan ayırır.",
-    "A": "Güneyde Akdeniz, kuzeyde Arktik vardır."
+    "A": "Güneydoğudaki boğazları bütün sınıra geneller; doğuda Ural Dağları vardır.",
+    "C": "Akdeniz'i Atlas Okyanusu'nun parçası sayar; metinde ayrı verilmiştir.",
+    "D": "Dağ sınırı ile boğaz sınırını birleştirir; boğazlar güneydoğudadır."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3f",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -461,7 +625,11 @@
    "no": 11,
    "ogrenme_ciktisi": "SB.6.2.1 Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme",
    "kaynak": "Program SB.6.2.1 · Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG3",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldiriciler metinle açıkça çelişiyordu",
+   "yama": "55d6d287"
   },
   {
    "zorluk": "kolay",
@@ -470,7 +638,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "bağlam + kavram",
-   "kok": "İki denizi birbirine bağlayan doğal ve dar su yoluna ne ad verilir?",
+   "kok": "<b>İki denizi birbirine bağlayan doğal ve dar su yoluna ne ad verilir?</b>",
    "secenekler": [
     "Ada",
     "Körfez",
@@ -495,7 +663,9 @@
    "tur": "Sözel",
    "no": 12,
    "ogrenme_ciktisi": "SB.6.2.1 Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme",
-   "kaynak": "Program SB.6.2.1 · Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme — dayanak"
+   "kaynak": "Program SB.6.2.1 · Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme — dayanak",
+   "kurgu": "KG14",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "orta",
@@ -504,7 +674,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "grafikli + işlem",
-   "kok": "Kıtaların yaklaşık yüzölçümlerini gösteren sütun grafiğini inceleyen Lale, Türkiye'nin güneyindeki kıtayı batısındaki kıtayla karşılaştırıyor.\n\nGrafiğe göre Türkiye'nin güneyindeki kıtanın yüzölçümü, batısındaki kıtanın yaklaşık kaç katıdır?",
+   "kok": "Kıtaların yaklaşık yüzölçümlerini gösteren sütun grafiğini inceleyen Lale, Türkiye'nin güneyindeki kıtayı batısındaki kıtayla karşılaştırıyor.\n\n<b>Grafiğe göre Türkiye'nin güneyindeki kıtanın yüzölçümü, batısındaki kıtanın yaklaşık kaç katıdır?</b>",
    "secenekler": [
     "3",
     "2",
@@ -516,11 +686,11 @@
    "veri": "",
    "sonuc": "Afrika 30, Avrupa 10 milyon km²'dir. 30 ÷ 10 = 3 kat. Cevap A.",
    "celdiriciler": {
-    "B": "30, 10'un 3 katıdır.",
+    "B": "Afrika yerine Kuzey ya da Güney Amerika sütununa bakar; 30, 10'un 3 katıdır.",
     "C": "Asya ile Avrupa karşılaştırılırsa yaklaşık 4,5 kat çıkar; soru Afrika'yı sorar.",
     "D": "30 ÷ 10 = 3'tür."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip5a",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -540,7 +710,11 @@
    "no": 13,
    "ogrenme_ciktisi": "SB.6.2.1 Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme",
    "kaynak": "Program SB.6.2.1 · Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG15",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldirici gerekçeleri kısaydı",
+   "yama": "55d6d287"
   },
   {
    "zorluk": "orta",
@@ -549,23 +723,23 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + tamamlama",
-   "kok": "İzmir limanından yola çıkan bir geminin Atlas Okyanusu'na kadar geçtiği yerler bir akış şemasında sırayla gösteriliyor. Üçüncü kutu boş bırakılmış.\n\nGeminin rotasındaki soru işaretli kutuya ne yazılmalıdır?",
+   "kok": "İzmir limanından yola çıkan bir geminin Atlas Okyanusu'na kadar geçtiği yerler bir akış şemasında sırayla gösteriliyor. Üçüncü kutu boş bırakılmış.\n\n<b>Geminin rotasındaki soru işaretli kutuya ne yazılmalıdır?</b>",
    "secenekler": [
     "İstanbul Boğazı",
-    "Cebelitarık Boğazı",
     "Süveyş Kanalı",
+    "Cebelitarık Boğazı",
     "Marmara Denizi"
    ],
-   "cevap": "B",
+   "cevap": "C",
    "ilke": "Akdeniz, Cebelitarık Boğazı ile Atlas Okyanusu'na bağlanır.",
    "veri": "",
-   "sonuc": "Akdeniz'in batı ucundaki Cebelitarık Boğazı, Akdeniz'i Atlas Okyanusu'na bağlar. Cevap B.",
+   "sonuc": "Akdeniz'in batı ucundaki Cebelitarık Boğazı, Akdeniz'i Atlas Okyanusu'na bağlar. Cevap C.",
    "celdiriciler": {
-    "C": "Süveyş Kanalı Akdeniz'i Kızıldeniz'e bağlar.",
-    "D": "Marmara Denizi Ege'nin kuzeydoğusundadır.",
-    "A": "İstanbul Boğazı Karadeniz ile Marmara arasındadır."
+    "A": "İstanbul Boğazı Karadeniz ile Marmara arasındadır.",
+    "B": "Süveyş Kanalı Akdeniz'i Kızıldeniz'e bağlar.",
+    "D": "Ege'den kuzeye çıkan yolu düşünür; gemi batıya, Atlas'a gitmektedir."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3i",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -585,7 +759,11 @@
    "no": 14,
    "ogrenme_ciktisi": "SB.6.2.1 Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme",
    "kaynak": "Program SB.6.2.1 · Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG8",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldirici gerekçeleri kısaydı",
+   "yama": "55d6d287"
   }
  ],
  "set_no": "T06"

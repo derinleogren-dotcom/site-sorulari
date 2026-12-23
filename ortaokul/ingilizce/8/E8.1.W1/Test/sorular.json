@@ -43,7 +43,8 @@
     "tarif": "Can'ın Elif'e mektubu; ikinci cümle boş.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "birak"
   },
   {
    "no": 2,
@@ -58,9 +59,9 @@
    "kok_tipi": "olumsuz",
    "kok": "Four friends can't come to Ece's party. The pictures I–IV show where they will be on that day.\n\n**Which reason is <u>NOT</u> shown in the pictures?**",
    "secenekler": [
-    "I'm flying to another city with my family.",
+    "I'm flying to another city with my family at the weekend.",
     "My grandma is ill, so I'm visiting her in hospital.",
-    "My cousin is getting married on that day.",
+    "My cousin is getting married on that day, so I'm going to the wedding.",
     "I have an important exam on Monday, so I must study."
    ],
    "cevap": "C",
@@ -68,20 +69,20 @@
    "veri": "I uçak, II hastane, III ders, IV futbol turnuvası.",
    "sonuc": "Düğün gerekçesi resimlerde yok.",
    "celdiriciler": {
-    "A": "Resim I (uçak, aile).",
-    "B": "Resim II (hasta büyükanne, doktor).",
-    "D": "Resim III (kitaplar, saat)."
+    "A": "I. resimdeki aile ile uçağı tatil dışı bir sahne sanır.",
+    "B": "II. resimde yatan kişinin büyükanne olduğunu görmez.",
+    "D": "III. resimdeki kitapları sınav hazırlığıyla eşleyemez."
    },
    "uzun_sikli": true,
-   "surum": 2,
-   "gorsel": "gorseller/02.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T02.png",
    "cizim": {
     "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "4 panel gerekçe.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "Gemini/ChatGPT sahnesi + kodla yazı",
+    "tarif": "",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 3,
@@ -90,36 +91,39 @@
    "ogrenme_ciktisi": "E8.1.W1 Students will be able to write a short and simple letter apologizing and giving reasons for not attending a party in response to an invitation.",
    "beceri": "mektuba uygun cümle",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kok": "In his room, Emre is writing a reply to his friend's birthday invitation. His thought bubble shows how he feels about it.\n\n**Which sentence should <u>NOT</u> be in Emre's letter?**",
+   "kok": "Mr. Kaya is retiring, and he has invited his old students to a dinner. Selin is writing a letter to him, but the first sentence is missing.\n\n**Which sentence completes Selin's letter?**",
    "secenekler": [
-    "I'm really happy to come to your party!",
-    "I'm sorry I can't come to your party.",
-    "I hope you have a great day.",
-    "Happy birthday in advance!"
+    "I'm very sorry, but I can't attend because I have a high fever.",
+    "I'm very sorry, but I can't attend because my train is on Friday.",
+    "Thank you for the invitation. I will be there, but a little late.",
+    "Hey, what's up? No dinner for me tonight because I feel terrible."
    ],
    "cevap": "A",
-   "ilke": "Balonda pasta + çarpı + üzgün yüz: partiye gidemiyor.",
-   "veri": "Düşünce balonu.",
-   "sonuc": "Kabul cümlesi mektupla çelişir.",
+   "ilke": "Eksik cümle hem sonraki cümleyle anlamca bağlanmalı hem alıcıya uygun dilde olmalıdır.",
+   "veri": "Sonraki cümle: doktor cumaya kadar dışarı çıkmamasını söylüyor → hastalık. Alıcı öğretmen → resmî dil.",
+   "sonuc": "Hastalık gerekçesini saygılı dille veren cümle A'dır.",
    "celdiriciler": {
-    "B": "Balondaki çarpıyla uyumlu.",
-    "C": "İyi dilek; uygun.",
-    "D": "Önceden kutlama; uygun."
+    "B": "Özür ve gerekçe arar, sonraki 'doctor' cümlesiyle bağını kurmaz.",
+    "C": "Teşekkürü görür, evden çıkamayan birinin gelemeyeceğini atlar.",
+    "D": "Gerekçe uygundur ama öğretmene yazılan mektupta sokak dili kullanır."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/03.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T03.png",
    "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Masada mektup yazan Emre; balonda pasta ve çarpı.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Gerekçeyi belirleyen sonraki cümle yalnız mektuptadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "öğretmenin emeklilik yemeği",
+   "gorsel_islev": "Gerekçeyi belirleyen sonraki cümle yalnız mektuptadır."
   },
   {
    "no": 4,
@@ -134,22 +138,22 @@
    "kok_tipi": "olumlu",
    "kok": "A letter has just arrived at a house in İzmir. Everything we know about it is on the envelope.\n\n**Which of the following is correct according to the envelope?**",
    "secenekler": [
-    "Elif is sending the letter to Can.",
-    "Can lives on Lale Street.",
-    "The letter is going to Ankara.",
-    "Can is sending the letter from Ankara to İzmir."
+    "Elif is writing from İzmir to Can.",
+    "Can lives on Lale Street in Ankara.",
+    "The letter is going to Gül Street.",
+    "Can is writing from Ankara to Elif."
    ],
    "cevap": "D",
    "ilke": "Sol üst = gönderen, sağ alt = alıcı.",
    "veri": "From: Can Yılmaz, Ankara; To: Elif Kaya, 12 Lale Street, İzmir.",
    "sonuc": "Ankara'dan İzmir'e.",
    "celdiriciler": {
-    "A": "Gönderen (sol üst) Can.",
-    "B": "Lale Sokak Elif'in adresi.",
-    "C": "Alıcı adresi İzmir."
+    "A": "'From' ve 'To' sözcüklerini ters okur, alıcıyı gönderen sanır.",
+    "B": "Alıcının sokağını gönderenin adresi sanır; Can Gül Sokak'ta oturuyor.",
+    "C": "Mektubun çıktığı adresi varacağı adres sanır."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/04.png",
    "cizim": {
     "tur": "belge",
@@ -157,7 +161,8 @@
     "tarif": "Zarf: gönderen Can Yılmaz (Gül Sk., Ankara), alıcı Elif Kaya (Lale Sk., İzmir), pul.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 5,
@@ -195,7 +200,8 @@
     "tarif": "Mektup bölümleri şeması (4 kutu, ikonlu).",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "birak"
   },
   {
    "no": 6,
@@ -220,12 +226,12 @@
    "veri": "Emre: 'Thanks… I'm sorry, but I can't come. My cousin is getting married…'",
    "sonuc": "I ve II.",
    "celdiriciler": {
-    "A": "II: 'My cousin is getting married' gerekçedir.",
-    "B": "Başka gün önerisi yok; I doğru.",
-    "D": "III yanlış."
+    "A": "Kuzeninin düğününü yazmasının bir gerekçe olduğunu görmez.",
+    "B": "'I hope you enjoy the party' sözünü başka gün önerisi sanır, teşekkürü atlar.",
+    "D": "Mektuplarda başka gün önerisi hep bulunur diye düşünür; e-postada yok."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/06.png",
    "cizim": {
     "tur": "belge",
@@ -233,7 +239,8 @@
     "tarif": "İki e-posta kartı: Defne'nin daveti, Emre'nin teşekkür+özür+gerekçe içeren yanıtı.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 7,
@@ -258,12 +265,12 @@
    "veri": "Cumartesi: pasta + uçak.",
    "sonuc": "Aile uçak yolculuğu gerekçedir.",
    "celdiriciler": {
-    "A": "Gitar dersi salı.",
-    "C": "Maç pazar.",
-    "D": "Cumartesi uçak (aile gezisi) de var; boş değil."
+    "A": "Salı satırındaki gitar dersini cumartesiye taşır.",
+    "C": "Pazar günkü maçı parti günündeki plan sanır.",
+    "D": "Sabahki uçuştan sonra Trabzon'da olacağını düşünmez, öğleden sonrayı boş sayar."
    },
    "uzun_sikli": true,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/07.png",
    "cizim": {
     "tur": "tablo",
@@ -271,7 +278,8 @@
     "tarif": "Can'ın haftalık planı: salı gitar, perşembe kitap kulübü, cumartesi aileyle uçak, pazar maç.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 8,
@@ -280,36 +288,39 @@
    "ogrenme_ciktisi": "E8.1.W1 Students will be able to write a short and simple letter apologizing and giving reasons for not attending a party in response to an invitation.",
    "beceri": "mektup cümlelerinin işlevi",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Can couldn't come to Elif's party, so there was an empty chair at the table. Later, Can wrote Elif a letter.\n\n**Which sentence from Can's letter is an apology?**",
+   "kok": "Four friends got this invitation from Zeynep, and none of them is going to the party. Each friend gave Zeynep a reason. But Zeynep thinks, \"Only one of these reasons is a real problem for the time of my party.\"\n\n**Which reason is Zeynep thinking about?**",
    "secenekler": [
-    "Your party was on Saturday afternoon.",
-    "I was at my aunt's house in Bursa.",
-    "See you at school on Monday.",
-    "I'm really sorry I missed your party."
+    "I have a piano lesson on that day before lunch.",
+    "I'm visiting my aunt on Sunday evening with my mum.",
+    "My swimming course finishes at four o'clock that day.",
+    "I'm taking the six o'clock train to Sivas on that day."
    ],
    "cevap": "D",
-   "ilke": "Özür cümlesi 'sorry' ile pişmanlık bildirir.",
-   "veri": "Boş sandalye: Can partiye gelmedi.",
-   "sonuc": "Özür cümlesi seçilir.",
+   "ilke": "Bir gerekçenin geçerli olması için plan ile partinin günü ve saati çakışmalıdır.",
+   "veri": "Parti cumartesi 17.00–20.00. Piyano sabah, teyze pazar, kurs 16.00'da bitiyor, tren cumartesi 18.00.",
+   "sonuc": "Partiyle çakışan tek plan altı trenidir.",
    "celdiriciler": {
-    "A": "Bilgi veriyor; özür değil.",
-    "B": "Gerekçe; özür değil.",
-    "C": "Kapanış; özür değil."
+    "A": "Günün aynı olmasına bakar, dersin partiden saatler önce bittiğini atlar.",
+    "B": "Akşam saatini görür, günün pazar olduğunu kaçırır.",
+    "C": "Kursun partiden bir saat önce bittiğini hesaplamaz."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/08.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T08.png",
    "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Partide boş sandalye.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Partinin günü ve saati yalnız davetiyededir.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "kostüm partisi, saat çakışması",
+   "gorsel_islev": "Partinin günü ve saati yalnız davetiyededir."
   },
   {
    "no": 9,
@@ -334,12 +345,12 @@
    "veri": "Mesaj: özür + ateş + hediye okulda.",
    "sonuc": "Hafta sonu buluşma önerisi yok.",
    "celdiriciler": {
-    "B": "'I'm so sorry' var.",
-    "C": "Ateş ve doktor gerekçesi var.",
-    "D": "'at school on Monday' var."
+    "B": "'I'm so sorry' sözünü özür saymaz, mesajda özür yok sanır.",
+    "C": "Ateş ve doktor bilgisinin gerekçe olduğunu fark etmez.",
+    "D": "'At school on Monday' ifadesini hediye zamanı olarak okumaz."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/09.png",
    "cizim": {
     "tur": "belge",
@@ -347,7 +358,8 @@
     "tarif": "Can'ın Elif'e özür mesajı (ateş, yatak, pazartesi hediye) ve Elif'in yanıtı.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 10,
@@ -356,36 +368,39 @@
    "ogrenme_ciktisi": "E8.1.W1 Students will be able to write a short and simple letter apologizing and giving reasons for not attending a party in response to an invitation.",
    "beceri": "gerekçeli özür",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "The pictures tell what happened after Elif invited Can to her party. In picture III, Can is writing a letter to Elif.\n\n**Which sentence should Can write in his letter?**",
+   "kok": "Ece's farewell party was on Friday, 8 May. Mert wasn't there, and he wrote her this letter later. The first sentence is missing.\n\n**Which sentence completes Mert's letter?**",
    "secenekler": [
-    "I can come because I'm free that day.",
-    "I'm sorry I lost your invitation.",
-    "I'm sorry I can't come because I'll be on holiday with my family.",
-    "Would you like to come to the beach with me?"
+    "I'm sorry I can't come to your party. I will be ill in bed.",
+    "I'm sorry I won't come to your party. I have to stay in bed.",
+    "I'm sorry I couldn't come to your party. I was ill in bed.",
+    "I'm sorry you couldn't come to my party. You were ill in bed."
    ],
    "cevap": "C",
-   "ilke": "Panel sırası: davetiye → tatil → yanıt mektubu.",
-   "veri": "II: ailece sahil.",
-   "sonuc": "Tatil gerekçeli özür.",
+   "ilke": "Özür cümlesinin zamanı, mektubun yazıldığı tarihle parti tarihi karşılaştırılarak seçilir.",
+   "veri": "Parti 8 Mayıs, mektup 11 Mayıs; Naz partiyi anlatmış. Olay geçmişte kaldı.",
+   "sonuc": "'Couldn't come' ve 'was ill' geçmişteki durumu doğru anlatır.",
    "celdiriciler": {
-    "A": "Resim II tatili gösteriyor.",
-    "B": "Resim I'de davetiyeyi alıyor.",
-    "D": "Davet değil, yanıt yazıyor."
+    "A": "Mektubun partiden sonra yazıldığını gösteren tarihi atlar.",
+    "B": "Partiyi hâlâ gelecek bir olay sanır; oysa üç gün geçmiştir.",
+    "D": "Zamanı doğru seçer, davet eden ile gelemeyen kişiyi karıştırır."
    },
    "uzun_sikli": true,
-   "surum": 2,
-   "gorsel": "gorseller/10.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T10.png",
    "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "3 panel.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Mektubun tarihi yalnız görseldedir.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG2",
+   "baglam_alani": "partiden sonra yazılan mektup",
+   "gorsel_islev": "Mektubun tarihi yalnız görseldedir."
   },
   {
    "no": 11,
@@ -400,22 +415,22 @@
    "kok_tipi": "olumlu",
    "kok": "Ece invited her classmates to her party. Zeynep (A) and Selin (B) wrote these letters to answer her.\n\n**Which of the following is correct about the two letters?**",
    "secenekler": [
-    "Both letters give a reason.",
-    "Letter B doesn't have a good wish.",
-    "Letter A accepts the invitation.",
-    "Letter A doesn't give a reason, but letter B does."
+    "Both letters give a reason for not coming.",
+    "Letter A has a good wish, but letter B doesn't.",
+    "Letter A accepts the invitation of Ece.",
+    "Letter B gives a reason, but letter A doesn't."
    ],
    "cevap": "D",
    "ilke": "Mektup ölçütleri: selamlama, teşekkür, özür, gerekçe, iyi dilek, imza.",
    "veri": "A: teşekkür + ret; B: + gerekçe + dilek + hediye.",
    "sonuc": "A'da gerekçe eksik.",
    "celdiriciler": {
-    "A": "A'da gerekçe yok.",
-    "B": "B 'I hope you have a great party' diyor.",
-    "C": "A da reddediyor."
+    "A": "B mektubundaki taşınma gerekçesini iki mektupta da var sanır.",
+    "B": "'I hope you have a great party' cümlesinin B'de olduğunu görmez.",
+    "C": "'Thanks for the invitation' sözünü kabul sanır; ardından ret geliyor."
    },
    "uzun_sikli": true,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/11.png",
    "cizim": {
     "tur": "belge",
@@ -423,7 +438,8 @@
     "tarif": "İki mektup kartı: A (gerekçesiz), B (gerekçe + iyi dilek + hediye).",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 12,
@@ -432,36 +448,39 @@
    "ogrenme_ciktisi": "E8.1.W1 Students will be able to write a short and simple letter apologizing and giving reasons for not attending a party in response to an invitation.",
    "beceri": "gerekçe-görsel",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Defne is writing to her friend about a party. Here is part of her letter: \"…I'm sorry, but I can't come to your party. I have to go to the hospital for a check-up on Saturday morning…\"\n\n**Which of the pictures A–D shows Defne's reason?**",
+   "kok": "Yusuf got an invitation from Zeynep, and he answered her with this letter.\n\n**Which invitation did Yusuf get?**",
    "secenekler": [
-    "A",
-    "B",
-    "C",
-    "D"
+    "Ice-skating party – Sunday, 4 p.m.",
+    "Ice-skating party – Sunday, 11 a.m.",
+    "Swimming party – Sunday, 11 a.m.",
+    "Ice-skating party – Saturday, 11 a.m."
    ],
    "cevap": "B",
-   "ilke": "'hospital… check-up' → doktor.",
-   "veri": "Gerekçe: hastane kontrolü.",
-   "sonuc": "B (doktor).",
+   "ilke": "Yanıt mektubundaki gün, saat ve etkinlik ipuçları birleştirilerek davet bulunur.",
+   "veri": "'on Sunday', 'can't be back before noon', 'I hope the ice is good'.",
+   "sonuc": "Pazar öğleden önceki buz pateni partisi: B.",
    "celdiriciler": {
-    "A": "Yolculuk gerekçesi değil.",
-    "C": "Ders çalışma değil.",
-    "D": "Maç değil."
+    "A": "Günü ve etkinliği bulur; öğleden sonra dönmüş olacağı için gelebileceğini görmez.",
+    "C": "Gün ve saati bulur, 'the ice is good' ipucunu kaçırır.",
+    "D": "Etkinliği ve saati bulur, mektuptaki pazar gününe bakmaz."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/12.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T12.png",
    "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "4 gerekçe ikonu.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Davete götüren ipuçları yalnız mektuptadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG6",
+   "baglam_alani": "buz pateni partisi, yanıttan davete",
+   "gorsel_islev": "Davete götüren ipuçları yalnız mektuptadır."
   },
   {
    "no": 13,
@@ -499,7 +518,8 @@
     "tarif": "Antalya'dan kartpostal: tatil aylar önce ayarlanmış, hediye getirecek.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "birak"
   },
   {
    "no": 14,
@@ -520,16 +540,16 @@
     "an apology and a good wish"
    ],
    "cevap": "D",
-   "ilke": "İşaretsiz kutular eksik öğeleri gösterir.",
-   "veri": "İşaretsiz: Apology, Good wish/present.",
-   "sonuc": "Özür ve iyi dilek eklemeli.",
+   "ilke": "Listede işaretlenen bölümler yazılmış, boş kalan bölümler eksiktir.",
+   "veri": "İşaretli: selam, gerekçe, imza. Boş: özür, iyi dilek ya da hediye.",
+   "sonuc": "Emre mektuba bir özür ve bir iyi dilek eklemelidir.",
    "celdiriciler": {
-    "A": "İkisi işaretli.",
-    "B": "İkisi de işaretli.",
-    "C": "Selamlama işaretli; eksikler başka."
+    "A": "İşaretli kutuları eksik sanır; selam ve imza yazılmış.",
+    "B": "Gerekçenin ve imzanın yanındaki işaretleri görmez.",
+    "C": "Listenin ilk satırına bakıp ötekileri incelemez; selam zaten işaretli."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/14.png",
    "cizim": {
     "tur": "resim",
@@ -537,7 +557,8 @@
     "tarif": "5 maddelik kontrol listesi; 3'ü işaretli.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 15,
@@ -546,36 +567,39 @@
    "ogrenme_ciktisi": "E8.1.W1 Students will be able to write a short and simple letter apologizing and giving reasons for not attending a party in response to an invitation.",
    "beceri": "kısa kart",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Can couldn't go to Elif's party last Saturday. Now he is leaving a present and a card at her door.\n\n**What could Can's card say?**",
+   "kok": "Can can't go to Naz's party, so he sends her flowers with a small card. The flower shop has a rule for the cards, and Can also wants to write an apology, a reason and a good wish.\n\n**Which text should Can write on the card?**",
    "secenekler": [
-    "Thanks for coming to my party!",
-    "Please come to my party next week!",
-    "Sorry I couldn't come to your party. Happy birthday!",
-    "I'm sorry I broke your window."
+    "Sorry, I can't come to your party. Enjoy it with everyone!",
+    "I can't come because I have a match. Enjoy your party!",
+    "Sorry, I can't come. I have a match. Enjoy your party!",
+    "I'm sorry I can't come to your party because I have a match on Sunday. Enjoy it!"
    ],
    "cevap": "C",
-   "ilke": "Kart; özür + kutlama içerir.",
-   "veri": "Kapıya hediye bırakan Can.",
-   "sonuc": "Özür + kutlama.",
+   "ilke": "Metin iki koşula uymalıdır: en çok 12 sözcük; özür, gerekçe ve iyi dilek birlikte.",
+   "veri": "C 11 sözcüktür ve üç öğeyi taşır. D 17 sözcüktür.",
+   "sonuc": "Koşulların hepsini sağlayan metin C'dir.",
    "celdiriciler": {
-    "A": "Partiye gelen Can değil; ev sahibi de değil.",
-    "B": "Davet; durumla ilgisiz.",
-    "D": "İlgisiz özür."
+    "A": "Özür ve iyi dileği bulur, gerekçenin yazılmadığını görmez.",
+    "B": "Gerekçe ve dileği bulur, özür sözcüğünün olmadığını atlar.",
+    "D": "Üç öğeyi de bulur ama 12 sözcük sınırını aşar."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/15.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T15.png",
    "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Elif'in kapısına hediye bırakan Can.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Sözcük sınırı yalnız çiçekçinin levhasındadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG13",
+   "baglam_alani": "çiçekçi kartı, sözcük sınırı",
+   "gorsel_islev": "Sözcük sınırı yalnız çiçekçinin levhasındadır."
   },
   {
    "no": 16,
@@ -600,12 +624,13 @@
    "veri": "Beş bölüm.",
    "sonuc": "b – c – e – d – a.",
    "celdiriciler": {
-    "B": "Gerekçe özürden önce gelmiş.",
-    "C": "Selamlama başta olmalı.",
-    "D": "İyi dilek gerekçeden önce gelmiş."
+    "B": "Gerekçeyi özür cümlesinden önceye koyar; neyin gerekçesi olduğu belli olmaz.",
+    "C": "Mektuba selamlama yerine özürle başlar.",
+    "D": "İyi dileği gerekçeden önceye alıp özür ile gerekçeyi ayırır."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 17,
@@ -613,29 +638,40 @@
    "tip": "Uygunsuz cümle",
    "ogrenme_ciktisi": "E8.1.W1 Students will be able to write a short and simple letter apologizing and giving reasons for not attending a party in response to an invitation.",
    "beceri": "kibar dil",
-   "zorluk": "kolay",
-   "uyaran": "metin",
+   "zorluk": "orta",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kok": "In a writing lesson, students wrote sentences for an apology letter to a friend. The teacher put four of them on the board.\n\n**Which sentence on the board is <u>NOT</u> suitable for an apology letter to a friend?**",
+   "kok": "Kerem can't go to his neighbour's garden party, and he writes this letter. His sister reads it and says, \"One of your sentences gives the opposite message. Mrs. Şahin will wait for you!\"\n\n**Which sentence should Kerem change?**",
    "secenekler": [
-    "I'm really sorry I can't make it.",
-    "Your parties are always boring anyway.",
-    "My cousin's wedding is on the same day.",
-    "I hope you have lots of fun!"
+    "sentence 1",
+    "sentence 2",
+    "sentence 3",
+    "sentence 4"
    ],
    "cevap": "B",
-   "ilke": "Özür mektubu kibar olmalı.",
-   "veri": "Kaba cümle aranıyor.",
-   "sonuc": "Kırıcı cümle uygun değil.",
+   "ilke": "'I can't come' ret bildirir; 'I can't wait to come' ise çok istemek demektir.",
+   "veri": "2. cümle: 'I can't wait to come to your party.' = gelmek için sabırsızlanıyorum.",
+   "sonuc": "Yanlış anlam veren cümle 2. cümledir; 'I can't come to your party.' olmalıdır.",
    "celdiriciler": {
-    "A": "Uygun özür.",
-    "C": "Uygun gerekçe.",
-    "D": "Uygun iyi dilek."
+    "A": "Davete teşekkür etmeyi kabul sanır; teşekkür ret mektubunda da bulunur.",
+    "C": "Mezuniyetin aynı gün olması gerekçedir; ters bir anlam taşımaz.",
+    "D": "İyi dileği katılacağım anlamında yorumlar."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "yenile",
+   "kurgu": "KG4",
+   "baglam_alani": "bahçe partisi, yanlış anlam veren cümle",
+   "gorsel_islev": "Hatalı cümle yalnız mektupta görülür.",
+   "gorsel": "gorseller/v3_T17.png",
+   "cizim": {
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Hatalı cümle yalnız mektupta görülür.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 18,
@@ -643,29 +679,40 @@
    "tip": "Bağlaç",
    "ogrenme_ciktisi": "E8.1.W1 Students will be able to write a short and simple letter apologizing and giving reasons for not attending a party in response to an invitation.",
    "beceri": "gerekçe bağlacı",
-   "zorluk": "kolay",
-   "uyaran": "metin",
+   "zorluk": "zor",
+   "uyaran": "şema",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "In a short note to her friend, Zeynep writes:\n\"I'm sorry I can't come to your party ______ I have a piano exam that day.\"\n\n**Which word completes Zeynep's note?**",
+   "kok": "Ms. Aydın gives her students three rules for a good reason in an apology letter. Four students write their reasons for not going to a party at 3 p.m. on Saturday.\n\n**Which reason follows all of the rules?**",
    "secenekler": [
-    "so",
-    "but",
-    "and",
-    "because"
+    "I have something important to do on Saturday at 3 p.m.",
+    "I'm playing in the final of a big chess tournament.",
+    "I'm going to tidy my room on Saturday at 3 p.m.",
+    "I'm playing in the chess final on Saturday at 3 p.m."
    ],
    "cevap": "D",
-   "ilke": "Gerekçe 'because' ile bağlanır.",
-   "veri": "Sınav = neden.",
-   "sonuc": "because.",
+   "ilke": "Her gerekçe üç kurala göre ayrı ayrı sınanır.",
+   "veri": "A: ne yapacağı belirsiz. B: zaman yok. C: oda başka gün toplanabilir. D: iş, zaman var; final başka güne alınamaz.",
+   "sonuc": "Üç kurala da uyan gerekçe D'dir.",
    "celdiriciler": {
-    "A": "'so' sonuç bildirir; burada neden gerekir.",
-    "B": "Zıtlık yok.",
-    "C": "Ekleme; gerekçe bağı kurmaz."
+    "A": "Zamanı görür, ne yapacağını söylemediğini fark etmez.",
+    "B": "Gerekçeyi güçlü bulur, ne zaman olduğunun yazmadığını atlar.",
+    "C": "İş ve zamanı görür, bu işin başka güne bırakılabileceğini düşünmez."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "yenile",
+   "kurgu": "KG14",
+   "baglam_alani": "iyi gerekçenin ölçütleri",
+   "gorsel_islev": "İyi gerekçenin kuralları yalnız kutulardadır.",
+   "gorsel": "gorseller/v3_T18.png",
+   "cizim": {
+    "tur": "şema",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "İyi gerekçenin kuralları yalnız kutulardadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 19,
@@ -673,29 +720,30 @@
    "tip": "En iyi mektup",
    "ogrenme_ciktisi": "E8.1.W1 Students will be able to write a short and simple letter apologizing and giving reasons for not attending a party in response to an invitation.",
    "beceri": "mektup değerlendirme",
-   "zorluk": "zor",
+   "zorluk": "orta",
    "uyaran": "metin",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
    "kok": "Ali invited Kerem to his birthday party on Friday. Kerem can't go because he has a basketball tournament that day.\n\n**Which is the best letter for Kerem to send?**",
    "secenekler": [
-    "Dear Ali, I can't come. I have a basketball tournament. Kerem",
-    "Dear Ali, thanks for the invitation. I'd love to come! See you on Friday. Kerem",
-    "Dear Ali, thanks for the invitation. I'm sorry, but I can't come because I have a basketball tournament on Friday. Have a great birthday! Kerem",
-    "Dear Ali, I'm sorry, but I can't come because I don't like birthday parties. Kerem"
+    "Dear Ali, thanks for the invitation. I can't come to your party. I have a tournament that day. See you at school! Kerem",
+    "Dear Ali, thanks for the invitation. I'd love to come. My tournament finishes early that day. See you there! Kerem",
+    "Dear Ali, thanks for the invitation. I'm sorry I can't come. I have a tournament that day. Have a great time! Kerem",
+    "Dear Ali, I'm sorry I can't come. Birthday parties are not my favourite thing, you know. Have a great time! Kerem"
    ],
    "cevap": "C",
-   "ilke": "En iyi mektup tüm öğeleri doğru gerekçeyle içerir.",
-   "veri": "Gerekçe: basketbol turnuvası.",
-   "sonuc": "Tam ve kibar mektup.",
+   "ilke": "Eksiksiz bir özür mektubu teşekkür, özür, gerçek gerekçe ve iyi dilek taşır.",
+   "veri": "Gerekçe basketbol turnuvasıdır; C'de dört öğe de var.",
+   "sonuc": "En uygun mektup C'dir.",
    "celdiriciler": {
-    "A": "Teşekkür, özür ve iyi dilek eksik.",
-    "B": "Kabul ediyor; durumla çelişir.",
-    "D": "Gerçek gerekçe değil ve kırıcı."
+    "A": "Teşekkür ve gerekçeyi yeterli sayar, özrün ve iyi dileğin eksik olduğunu görmez.",
+    "B": "Kibar dile bakar, mektubun daveti kabul ettiğini fark etmez.",
+    "D": "Özür ve dileği bulur, gerekçenin gerçek olmadığını ve kırıcı olduğunu atlar."
    },
    "uzun_sikli": true,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 20,
@@ -710,22 +758,23 @@
    "kok_tipi": "olumlu",
    "kok": "Ali wrote a short letter to Kerem:\n\"Dear Kerem, I can't come to your football party on Saturday. I have to go to my cousin's wedding. Bye, Ali\"\n\n**Which sentence can Ali add to make his letter more polite?**",
    "secenekler": [
-    "Don't call me again.",
-    "I'm really sorry, and I hope you all have fun!",
-    "I don't like football anyway.",
-    "Can you change the party day for me?"
+    "You know, I don't really like football anyway.",
+    "I'm really sorry, and I hope you have fun!",
+    "Can you change the day of the party for me?",
+    "Next time, tell me about your party earlier."
    ],
    "cevap": "B",
-   "ilke": "Kibarlık: özür + iyi dilek.",
-   "veri": "Mektupta özür ve dilek yok.",
-   "sonuc": "Özür + iyi dilek eklenir.",
+   "ilke": "Kibar bir ret mektubunda özür ve iyi dilek bulunur.",
+   "veri": "Ali'nin mektubunda selam, ret ve gerekçe var; özür ve iyi dilek yok.",
+   "sonuc": "İki eksiği birden tamamlayan cümle B'dir.",
    "celdiriciler": {
-    "A": "Kaba.",
-    "C": "Kırıcı.",
-    "D": "Ev sahibinden talepte bulunuyor; kibarlığı artırmaz."
+    "A": "Dürüst olmayı kibarlık sanır; cümle davet edeni kırar.",
+    "C": "Rica kalıbını kibar bulur, isteğin mektubu daha kibar yapmadığını görmez.",
+    "D": "Öneri verdiğini sanır; cümle suçu davet edene atar."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   }
  ]
 }

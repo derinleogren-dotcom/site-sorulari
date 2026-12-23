@@ -165,8 +165,6 @@ def avci_bet():
 
 # ---------------------------------------------------------------- kodla çizilen veri görselleri
 CIZ={
- "P02":(cubuk(["Kırmızı","Turuncu","Sarı","Beyaz","Mavi"],[3000,4500,5500,10000,25000],"Yaklaşık yüzey sıcaklığı (°C)",
-             renk=["#e53935","#fb8c00","#fdd835","#eeeeee","#42a5f5"])[0],(5.4,3.2)),
  "P03":tablo(["Yıldızın kütlesi (Güneş = 1)","Ana evrede kalma süresi (yaklaşık)"],
              [["1","10 milyar yıl"],["2","1,5 milyar yıl"],["5","100 milyon yıl"],["10","30 milyon yıl"],["20","10 milyon yıl"]],gen=(5.0,2.4)),
  "P06":agac(["Bütün yıldızlar bulutsuda doğar.","Güneş yaşamını süpernova patlamasıyla bitirir.",
@@ -192,10 +190,8 @@ CIZ={
  "P24":grid9(["Bulutsu","Kırmızı süperdev","Beyaz cüce","Süpernova","Önyıldız","Gezegenimsi bulutsu","Nötron yıldızı","Kırmızı dev","Kara delik"]),
  "P25":kavram_haritasi(),
  "P26":madde_dongusu(),
- "P32":renk_yildiz(["#ef5350","#fff176","#ffffff","#64b5f6"],["K","L","M","N"]),
  "P33":tablo(["Yıldız","Rengi","Yüzey sıcaklığı","Uzaklık","Gökyüzünde görünüşü"],
              [["K","Kırmızı","3 500 °C","50 ışık yılı","Çok parlak"],["L","Mavi","20 000 °C","2 000 ışık yılı","Sönük"],["M","Sarı","5 800 °C","300 ışık yılı","Orta parlak"]],gen=(6.4,1.9)),
- "P34":afis([("bulutsu","?"),("onyildiz","Önyıldız"),("kucuk","Küçük kütleli\nyıldız"),("dev","Kırmızı dev"),("gb","Gezegenimsi\nbulutsu"),("bc","Beyaz cüce")],None),
  "P04":tablo(["Yıldız","Rengi","Başlangıç kütlesi (Güneş = 1)","Bugün bulunduğu evre"],
              [["R","Kırmızı","15","Kırmızı süperdev"],["S","Mavi","20","Ana evre"],["T","Sarı","1","Ana evre"],["U","Kırmızı","1,2","Kırmızı dev"]],gen=(6.2,2.2)),
  "P05":gunes_cap(),
@@ -206,7 +202,6 @@ CIZ={
               ["4. Önyıldızın merkezinde henüz enerji üretimi başlamamıştır.","D","D","D","D"]],gen=(6.4,2.8),w=14),
  "P43":kume_cubuk(),
  # OYSS
- "P36":(yasam_ciz(et={"onyildiz":"K","dev":"L","gb":"M","superdev":"N","notron":"P"})[0],(6.4,2.9)),
  "P38":tablo(["Yıldız","Başlangıç kütlesi (Güneş = 1)","Bugün bulunduğu evre"],
              [["X","1","Ana evre (sarı yıldız)"],["Y","12","Kırmızı süperdev"],["Z","30","Kırmızı süperdev"],["T","0,9","Kırmızı dev"]],gen=(6.0,2.2)),
  "P40":(lambda: (lambda f:(f,(5.4,3.2)))(lambda ax:(ax.plot([3000,4500,5500,7500,10000,25000],[0,1,2,3,4,5],"o",ms=9,c="#333"),
@@ -216,8 +211,7 @@ CIZ={
  "P42":tablo(["Pompalama sayısı","Pompa ucundaki sıcaklık (°C)"],[["0","22"],["10","25"],["20","29"],["30","33"],["40","36"]],gen=(4.6,2.2)),
  "P44":tablo(["Evre","Yaklaşık çap (bugünkü Güneş = 1)","Yüzey rengi"],
              [["Bugünkü Güneş","1","Sarı"],["Kırmızı dev","100","Kırmızı"],["Beyaz cüce","0,01","Beyaz"]],gen=(5.6,1.8)),
- "P46":avci_bet(),
-}
+ }
 
 # ---------------------------------------------------------------- Gemini istemleri
 _ISARET="Markers are small solid light-grey geometric symbols with a dark outline (star, triangle, circle, square), each placed beside the object with a thin light-grey leader line whose end touches the indicated region; use each symbol only once."
@@ -238,7 +232,6 @@ GEM={
  "P09":("Two panels side by side, flat textbook style, school lab table. Panel 1: a large fluffy ball of white cotton sitting on a small digital kitchen scale; the scale display shows a few plain bars (no digits). Panel 2: the same cotton squeezed by two hands into a tiny hard pellet about the size of a pea, sitting on the same scale; the display shows exactly the same bars as panel 1. A small ruler lies beside each scale to show the size difference. No text, letters or numbers; leave an empty band under the panels.",["Önce","Sıkıştırıldıktan sonra"]),
  "P45":("Three equal square panels in one row, flat textbook style, each a dark navy telescope photo of the same small patch of sky with the same pattern of about ten faint white background stars. Panel 1: at the centre, an ordinary faint reddish star. Panel 2: at exactly the same position, an extremely bright blue-white point of light with rays, outshining every other star in the panel. Panel 3: the bright point is gone; at the same position there is a small, faint, irregular glowing cloud of red and blue gas threads spreading outward, with a tiny dot at its centre. No text, letters or numbers; leave an empty band under the panels.",["1. fotoğraf","2. fotoğraf (1 yıl sonra)","3. fotoğraf (20 yıl sonra)"]),
  # OYSS
- "P35":("Single image, flat textbook style, dark navy background: a planetary nebula: a glowing, roughly hourglass-shaped double shell of pink and blue gas expanding outward (small outward arrows), with a tiny bright white star exactly at its centre. "+_ISARET+" Place a star pointing at the tiny central white star and a triangle pointing at the expanding gas shell. No text, letters or numbers.",[]),
  "P37":("Single scene, flat textbook style, school lab: an old-style clear glass bulb lamp with a visible coiled filament, connected to a rotary dimmer switch on the table. Three small inset circles in a row above the lamp show the filament at three dimmer settings: dull red glow, orange-yellow glow, bright white glow. A small handheld infrared thermometer lies on the table. No text, letters or numbers.",[]),
  "P39":("Two equal panels side by side, flat textbook style, dark navy background. Panel 1: a black hole drawn as a perfectly black circle with a glowing orange accretion disk around it. Panel 2: a neutron star drawn as a small bright blue-white sphere spinning (circular arrows) with two narrow opposite light beams. Under each panel draw a tiny Earth at the same scale for size comparison (the neutron star is much smaller than Earth). No text, letters or numbers; leave an empty band under the panels.",["1","2"]),
  "P41":("Single image, flat textbook style: a classroom wall with a student-made poster on the life of stars, drawn as a row of pictures connected by arrows (no writing on the poster): a purple gas cloud, then a reddish clump, then a big blue star, then a huge dark-red star, then an explosion burst, then a tiny spinning dot with beams. Below the row, a second branch of pictures starts from the reddish clump: a yellow star, then a big red star, then a glowing ring with a white dot in the centre, then a tiny white dot. No text, letters or numbers.",[]),
@@ -248,6 +241,46 @@ GEM={
 T=[]
 def t(**k): T.append(k)
 
+# ---- v3 denetim (22.12.2026): yeni görseller
+
+def _binlik(c,eksen="y"):
+    fn,gen=c
+    def f(ax):
+        import matplotlib.ticker as mt
+        fn(ax); (ax.yaxis if eksen=="y" else ax.xaxis).set_major_formatter(mt.FuncFormatter(lambda v,_: f"{v:,.0f}".replace(","," ")))
+    return (f,gen)
+CIZ["P40"]=_binlik(CIZ["P40"],"x")
+def _yakit():
+    def f(ax):
+        for x,y,et,c,m in (([0,10,20,30],[100,67,33,0],"K yıldızı","#c62828","o"),([0,20,40,60,80,100],[100,80,60,40,20,0],"L yıldızı","#1565c0","s"),([0,20,40,60,80,100],[100,98,96,94,92,90],"M yıldızı","#2e7d32","^")):
+            ax.plot(x,y,"-"+m,c=c,label=et)
+        ax.set_xlim(0,104); ax.set_ylim(0,108); ax.set_xticks(range(0,101,10)); ax.grid(alpha=.3); ax.legend(fontsize=9,loc="center right")
+        ax.set_xlabel("Ana evrenin başlangıcından sonra geçen süre (milyon yıl)"); ax.set_ylabel("Ana evrede kullanılacak\nyakıtın kalan kısmı (%)")
+        ax.spines[["top","right"]].set_visible(False)
+    return (f,(6.0,3.2))
+CIZ["P71"]=_yakit()
+CIZ["P72"]=tablo(["Kayıt","Yaklaşık çapı","Rengi","Ek bilgi"],
+    [["K","1,4 milyon km","Sarı","Merkezinde düzenli enerji üretiyor"],["L","20 km","Mavimsi beyaz","Çevresinde süpernova kalıntısı var"],["M","140 milyon km","Kırmızı","Şişmiş, yakıtı azalmış"],["N","12 000 km","Beyaz","Çevresindeki gaz halkası dışa yayılıyor"]],gen=(6.2,2.5))
+CIZ["P73"]=tablo(["Sıra","Çapı","Merkezde enerji üretimi","Evrenin adı"],
+    [["1","Çok geniş, büzülmeye başlıyor","Yok","Bulutsu"],["2","Küçülüyor, merkezi ısınıyor","Yok","?"],["3","Uzun süre hemen hemen aynı","Var","Ana evredeki yıldız"],["4","Yüz katına kadar büyüyor","Var","Kırmızı dev"]],gen=(6.2,2.5))
+def _anahtar():
+    def f(ax):
+        ax.set_xlim(0,10.4); ax.set_ylim(.2,7.6); ax.axis("off")
+        S=[(2.4,6.8,"Işık yayıyor mu?"),(2.4,4.7,"Çapı Güneş'in bugünkü çapından büyük mü?"),(2.4,2.6,"Süpernovadan sonra mı kalmış?")]
+        for i,(x,y,t) in enumerate(S):
+            _kutu(ax,x,y,t,w=22,fs=9,fc="#fffde7",ec="#f9a825")
+            sag=("Hayır","Evet","Evet")[i]; alt=("Evet","Hayır","Hayır")[i]
+            ax.annotate("",(6.9,y),(4.6,y),arrowprops=dict(arrowstyle="-|>",lw=1.3)); ax.text(5.7,y+.15,sag,ha="center",fontsize=9,style="italic")
+            ax.annotate("",(x,y-1.45),(x,y-.6),arrowprops=dict(arrowstyle="-|>",lw=1.3)); ax.text(x+.2,y-1.02,alt,fontsize=9,style="italic",va="center")
+        for (x,y),t in zip(((8.5,6.8),(8.5,4.7),(8.5,2.6),(2.4,.8)),("1. çıkış: ?","2. çıkış: Kırmızı dev ya da kırmızı süperdev","3. çıkış: ?","4. çıkış: ?")):
+            _kutu(ax,x,y,t,w=20,fs=9,fc="#e3f2fd",ec="#1565c0")
+    return (f,(6.2,4.4))
+CIZ["P74"]=_anahtar()
+CIZ["P75"]=tablo(["Süpernova","Dünya'dan görüldüğü yıl","Dünya'ya yaklaşık uzaklığı"],
+    [["K","1054","6 500 ışık yılı"],["L","1987","168 000 ışık yılı"],["M","1993","12 000 000 ışık yılı"]],gen=(5.8,2.0))
+GEM["P70"]=("Two equal panels side by side, flat textbook style, plain light background, a school science table seen from the side. Panel 1: a large, fully inflated, semi-transparent red balloon resting in a simple ring stand; through its thin skin a single small shiny white marble is clearly visible lying inside at the bottom; the balloon is much larger than the marble. Panel 2: the same ring stand and table after the balloon has burst; several small torn pieces of red balloon skin are scattered outward on the table in all directions around the stand, and the same small white marble remains alone in the middle. The marble has exactly the same size in both panels. Do not draw any stars, planets, space objects, posters or people. No text, letters or numbers; leave an empty band under the panels.",["1. aşama","2. aşama"])
+
+
 t(tip="sıralama-süreç",kalip="görselli",z="kolay",g="P01",
   k="Bir gök bilim dergisinin \"Yıldız nasıl doğar?\" sayfasında üç çizim karışık sırayla verilmiştir.\n\n**Çizimler yıldızın doğum sürecine göre sıralanırsa doğru dizilim hangisi olur?**",
   s=["L - M - K","M - L - K","L - K - M","K - M - L"],
@@ -256,13 +289,23 @@ t(tip="sıralama-süreç",kalip="görselli",z="kolay",g="P01",
        "K ışık saçan bir yıldızdır; süreç yıldızla değil gaz ve toz bulutuyla başlar."],
   coz="Yıldızlar, L'deki gibi geniş gaz ve toz bulutlarında (bulutsu) doğar. Bulutsunun bir bölümü kütle çekimiyle büzülerek M'deki gibi merkezi ısınmış bir önyıldıza dönüşür; merkezde enerji üretimi başlayınca K'deki gibi ışık saçan bir yıldız oluşur. 'M - L - K' en güçlü çeldiricidir; önyıldızı bulutsunun başlangıcı sanan öğrenciyi yakalar.")
 
-t(tip="karşılaştırma",kalip="grafikli",z="kolay",g="P02",
-  k="Gözlem kulübündeki Zeynep, farklı renkteki yıldızların yaklaşık yüzey sıcaklıklarını sütun grafiğine aktardı. Güneş sarı renkli bir yıldızdır.\n\n**Zeynep'in grafiğine göre yüzey sıcaklığı Güneş'inkinden yüksek olan yıldızlar hangi renktedir?**",
-  s=["Beyaz ve mavi","Kırmızı ve turuncu","Yalnız kırmızı","Turuncu ve beyaz"],
-  cel=[None,"Kırmızı (3000 °C) ve turuncu (4500 °C) yıldızlar Güneş'ten (5500 °C) soğuktur.",
-       "Kırmızı yıldızlar grafikteki en soğuk yıldızlardır.",
-       "Turuncu yıldızların sıcaklığı (4500 °C) Güneş'inkinden düşüktür."],
-  coz="Grafikte sarı yıldızların yüzey sıcaklığı yaklaşık 5500 °C'dir. Beyaz yıldızlar yaklaşık 10 000 °C, mavi yıldızlar yaklaşık 25 000 °C ile Güneş'ten sıcaktır. 'Kırmızı ve turuncu' çeldiricisi, günlük yaşamda kırmızıyı sıcak, maviyi soğuk renk olarak görmekten kaynaklanan yanılgıyı yakalar.")
+T.append({'tip': 'grafik okuma',
+ 'kalip': 'grafikli',
+ 'z': 'kolay',
+ 'g': 'P71',
+ 'kurgu': 'KG6',
+ 'islev': 'Öğrenci yıldızların yakıtını tüketme sürelerini yalnız görselden alır.',
+ 'k': 'Bir üniversitenin bilgisayar modelinde K, L ve M yıldızlarının ana evreye aynı anda başladığı kabul edildi. Model, her yıldızın ana evrede kullanacağı yakıtın '
+      'zamanla nasıl azaldığını hesapladı. Yıldızların kütleleri ise araştırmayı izleyen öğrencilere söylenmedi.\n'
+      '\n'
+      '**Bu yıldızların başlangıç kütleleri büyükten küçüğe nasıl sıralanır?**',
+ 's': ['K - L - M', 'M - L - K', 'L - K - M', 'K - M - L'],
+ 'cel': [None,
+         'Yakıtı geç biten yıldızın kütlesini büyük sanır; büyük kütleli yıldız yakıtını daha hızlı tüketir.',
+         "K'nin yakıtının 30, L'ninkinin 100 milyon yılda bittiğini ters okur; daha çabuk bitiren K'nin kütlesi daha büyüktür.",
+         "M'yi L'nin önüne koyar; oysa 100 milyon yıl sonra M'nin yakıtının %90'ı durmaktadır, en yavaş tüketen M'dir."],
+ 'coz': "Büyük kütleli yıldızların merkezi daha sıcaktır ve yakıtlarını daha hızlı tüketirler. Grafikte K'nin yakıtı 30 milyon yılda, L'ninki 100 milyon yılda biter; "
+        "M'nin yakıtının ise 100 milyon yıl sonra %90'ı kalmıştır. En hızlı tüketen en büyük kütleli olduğundan sıralama K - L - M'dir."})
 
 t(tip="veri yorumlama",kalip="görselli",z="orta",g="P03",
   k="Ders kitabının ek bölümünde, kütleleri farklı yıldızların ana evrede yaklaşık ne kadar kaldığı tabloyla verilmiştir.\n\n**Tablodaki verilere göre hangi yargıya ulaşılır?**",
@@ -275,24 +318,37 @@ t(tip="veri yorumlama",kalip="görselli",z="orta",g="P03",
        "Kütle 1'den 2'ye çıkınca süre 10 milyar yıldan 1,5 milyar yıla düşmüştür; artmamıştır."],
   coz="Tabloda kütle 1, 2, 5, 10 ve 20 olurken ana evrede kalma süresi sırasıyla 10 milyar, 1,5 milyar, 100 milyon, 30 milyon ve 10 milyon yıldır; kütle arttıkça süre kısalmaktadır. 'Kütle arttıkça süre uzar' çeldiricisi, büyük yıldızın daha çok yakıtı olduğu için daha uzun yaşayacağını sanan öğrenciyi yakalar.")
 
-t(tip="D-Y değerlendirme",kalip="görselli",z="zor",g="P06",
-  k="Ünite sonunda fen öğretmeni yıldızların yaşamıyla ilgili bir tanılayıcı dallanmış ağaç hazırladı. Öğrenci ilk ifadeden başlıyor; ifadeyi doğru bulursa D, yanlış bulursa Y okunu izliyor.\n\n**Tüm ifadeleri doğru değerlendiren bir öğrenci hangi çıkışa ulaşır?**",
-  s=["3","1","4","2"],
-  cel=[None,"Güneş'in süpernova olacağını düşünüp ikinci ifadeye D diyen ve nötron yıldızının küçük kütleli yıldızlardan oluştuğunu da kabul eden öğrenci 1. çıkışa ulaşır.",
-       "İkinci ifadeyi doğru biçimde Y ile geçen, ancak Güneş'in beyaz cüceye dönüşmeyeceğini düşünüp üçüncü ifadeye Y diyen öğrenci 4. çıkışa ulaşır.",
-       "Güneş'in süpernova olacağını düşünen, ancak nötron yıldızının küçük kütleli yıldızlardan oluşmadığını bilen öğrenci 2. çıkışa ulaşır."],
-  coz="'Bütün yıldızlar bulutsuda doğar.' doğrudur; D okuyla 'Güneş yaşamını süpernova patlamasıyla bitirir.' ifadesine geçilir. Bu yanlıştır; Güneş küçük kütleli bir yıldızdır. Y okuyla 'Güneş bir gün beyaz cüceye dönüşecektir.' ifadesine ulaşılır; bu doğrudur ve D okuyla 3. çıkışa varılır. '2' en güçlü çeldiricidir; Güneş'i büyük kütleli yıldız gibi düşünüp süpernova ifadesine D diyen öğrenciyi yakalar.")
+T.append(dict(tip="D-Y değerlendirme",kalip="görselli",z="zor",g="P06",kurgu="KG6",
+ k="Gökyüzü kampında elden ele dolaşan tanılayıcı ağaçta Nisa, ilk kutudan başlayıp ifadeyi doğru buldukça D, yanlış buldukça Y okunu izliyor ve 2. çıkışa ulaşıyor. Kamp rehberi, Nisa'nın yolundaki üç ifadeden yalnız birini yanlış değerlendirdiğini söylüyor.\n\n**Nisa hangi ifadeyi yanlış değerlendirmiştir?**",
+ s=["Güneş yaşamını süpernova patlamasıyla bitirir.",
+ "Bütün yıldızlar bulutsuda doğar.",
+ "Nötron yıldızı küçük kütleli yıldızlardan oluşur.",
+ "Güneş bir gün beyaz cüceye dönüşecektir."],
+ cel=[None,
+ "Nisa bu ifadeye D demiştir; yıldızlar bulutsularda doğduğu için değerlendirmesi doğrudur.",
+ "Nisa bu ifadeye Y demiştir; nötron yıldızı büyük kütleli yıldızlardan oluştuğu için değerlendirmesi doğrudur.",
+ "Bu ifade 2. çıkışa giden yolda yoktur; Nisa ikinci kutuda D okunu izlediği için bu kutuya uğramamıştır."],
+ coz="2. çıkıştan geriye gidilince yol bulunur: bulutsu ifadesi D, süpernova ifadesi D, nötron yıldızı ifadesi Y. Yıldızlar bulutsuda doğar, nötron yıldızı da küçük kütleli yıldızlardan oluşmaz; bu iki değerlendirme doğrudur. Güneş ise küçük kütleli bir yıldızdır, süpernova patlaması geçirmez. Nisa bu ifadeye D diyerek yoldan sapmıştır.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır."))
 
-t(tip="hata bulma",kalip="görselli",z="orta",g="P07",
-  k="Performans görevi için \"Güneş'in yaşam öyküsü\" afişi hazırlayan Kerem, Güneş'in geçireceği evreleri sırayla çizip oklarla birleştirdi.\n\n**Kerem'in afişindeki hata için aşağıdakilerden hangisi söylenebilir?**",
-  s=["Kırmızı devden sonra süpernova ve kara delik yerine gezegenimsi bulutsu ve beyaz cüce gelmelidir.",
-     "Güneş'ten sonra kırmızı dev yerine kırmızı süperdev gelmelidir.",
-     "Afişin başına kara delik konmalı, Güneş en sona alınmalıdır.",
-     "Afişte hata yoktur; Güneş yaşamını kara delik olarak bitirir."],
-  cel=[None,"Kırmızı süperdev büyük kütleli yıldızların evresidir; Güneş gibi küçük kütleli yıldız kırmızı deve dönüşür.",
-       "Kara delik bir son evredir; yaşam öyküsünün başında yer alamaz.",
-       "Kara delik, kütlesi çok büyük yıldızların son evresidir; Güneş'in kütlesi bunun için çok küçüktür."],
-  coz="Güneş küçük kütleli bir yıldızdır: kırmızı dev evresinden sonra dış katmanlarını uzaya atarak gezegenimsi bulutsu oluşturur, geriye beyaz cüce kalır. Süpernova ve kara delik ise büyük kütleli yıldızların yaşamında görülür. Afişte ilk iki evre doğrudur; 'kırmızı süperdev gelmelidir' çeldiricisi, iki yolun evrelerini karıştıran öğrenciyi yakalar.")
+T.append({'tip': 'hata bulma',
+ 'kalip': 'görselli',
+ 'z': 'orta',
+ 'g': 'P07',
+ 'k': 'Performans görevi için "Güneş\'in yaşam öyküsü" afişi hazırlayan Kerem, Güneş\'in geçireceği evreleri sırayla çizip oklarla birleştirdi.\n'
+      '\n'
+      "**Kerem'in afişindeki hata için aşağıdakilerden hangisi söylenebilir?**",
+ 's': ['Kırmızı devden sonra gezegenimsi bulutsu ve beyaz cüce gelmelidir.',
+       "Güneş'ten sonra kırmızı dev yerine kırmızı süperdev gelmelidir.",
+       'Afişin başına kara delik konmalı, Güneş en sona alınmalıdır.',
+       'Afişte hata yoktur; Güneş yaşamını kara delik olarak bitirir.'],
+ 'cel': [None,
+         'Kırmızı süperdev büyük kütleli yıldızların evresidir; Güneş gibi küçük kütleli yıldız kırmızı deve dönüşür.',
+         'Kara delik bir son evredir; yaşam öyküsünün başında yer alamaz.',
+         "Kara delik, kütlesi çok büyük yıldızların son evresidir; Güneş'in kütlesi bunun için çok küçüktür."],
+ 'coz': 'Güneş küçük kütleli bir yıldızdır: kırmızı dev evresinden sonra dış katmanlarını uzaya atarak gezegenimsi bulutsu oluşturur, geriye beyaz cüce kalır. Süpernova '
+        "ve kara delik ise büyük kütleli yıldızların yaşamında görülür. Afişte ilk iki evre doğrudur; 'kırmızı süperdev gelmelidir' çeldiricisi, iki yolun evrelerini "
+        'karıştıran öğrenciyi yakalar.'})
 
 t(tip="karşılaştırma",kalip="görselli",z="zor",g="P10",
   k="Elif, küçük ve büyük kütleli yıldızların yaşam süreçlerini karşılaştırmak için bir Venn şeması hazırladı.\n\n**Elif'in şemasında yanlış bölüme yazılmış kavram hangisidir?**",
@@ -382,16 +438,26 @@ t(tip="veriye dayalı akıl yürütme",kalip="görselli",z="zor",g="P19",
        "860 ışık yılı Rigel'in uzaklığıdır."],
   coz="Işık yılı, ışığın bir yılda aldığı yoldur. Betelgeuse yaklaşık 550 ışık yılı uzakta olduğuna göre ondan çıkan ışığın Dünya'ya ulaşması yaklaşık 550 yıl sürer. Bu nedenle bugün olan bir patlama ancak yaklaşık 550 yıl sonra görülür; tersine, bugün gördüğümüz Betelgeuse aslında yaklaşık 550 yıl önceki hâlidir. 'Hemen' çeldiricisi, ışığın yol almasının zaman gerektirdiğini düşünmeyen öğrenciyi yakalar.")
 
-t(tip="karşılaştırma",kalip="görselli",z="kolay",g="P20",
-  k="Bir müze panosunda bazı gök cisimlerinin yaklaşık çapları günlük yaşamdan benzetmelerle verilmiştir.\n\n**Panodaki bilgilere göre hangisi doğrudur?**",
-  s=["Güneş kırmızı dev evresine geçtiğinde çapı bugünkünün yaklaşık 100 katına çıkacaktır.",
-     "Beyaz cüce, nötron yıldızından daha küçüktür.",
-     "Nötron yıldızı yaklaşık Dünya büyüklüğündedir.",
-     "Güneş, beyaz cüceye dönüştüğünde çapı bugünkünden daha büyük olacaktır."],
-  cel=[None,"Panoya göre beyaz cücenin çapı yaklaşık 12 000 km, nötron yıldızınınki yaklaşık 20 km'dir.",
-       "Dünya büyüklüğünde olan beyaz cücedir; nötron yıldızı bir büyük şehir kadardır.",
-       "Beyaz cücenin çapı (12 000 km), bugünkü Güneş'in çapından (1,4 milyon km) çok küçüktür."],
-  coz="Panoda kırmızı dev evresindeki Güneş'in çapı yaklaşık 140 milyon km, bugünkü Güneş'in çapı yaklaşık 1,4 milyon km olarak verilmiş ve bu durum 'yaklaşık 100 katı' diye açıklanmıştır. Beyaz cüce yaklaşık Dünya, nötron yıldızı ise bir büyük şehir kadardır. 'Nötron yıldızı Dünya büyüklüğündedir' çeldiricisi, iki son evrenin büyüklüklerini karıştıran öğrenciyi yakalar.")
+T.append({'tip': 'ölçek kurma',
+ 'kalip': 'görselli',
+ 'z': 'kolay',
+ 'g': 'P20',
+ 'kurgu': 'KG12',
+ 'islev': 'Öğrenci gök cisimlerinin çaplarını yalnız görselden alır.',
+ 'k': "Müzedeki gök cisimleri panosunu gören Lara, okulunda aynı ölçekte bir sergi kurmak istiyor. Bugünkü Güneş'i 140 cm çapında bir pilates topuyla gösterecek; buna "
+      "göre modelinde 1 cm, gerçekte 10 000 km'ye karşılık geliyor.\n"
+      '\n'
+      "**Lara'nın bu ölçeğe uygun seçeceği cisim hangisidir?**",
+ 's': ['Beyaz cüce için 1,2 cm çapında bir bilye',
+       'Beyaz cüce için 12 cm çapında bir top',
+       'Nötron yıldızı için 2 cm çapında bir ceviz',
+       'Kırmızı dev için 14 m çapında bir çadır'],
+ 'cel': [None,
+         "12 000'i 10 000 yerine 1000'e böler; 12 000 : 10 000 = 1,2 cm'dir.",
+         "20 km'yi 10 000'e bölmek yerine küçültmeden aktarır; bu ölçekte nötron yıldızı 0,002 cm olur, gözle görülemez.",
+         "140 000 000 : 10 000 = 14 000 cm bulur ama bunu 14 m sanır; 14 000 cm, 140 m'dir."],
+ 'coz': "Panodaki her çap 10 000 km'ye bölünür. Beyaz cüce 12 000 : 10 000 = 1,2 cm olur ve bilyeyle gösterilebilir. Kırmızı dev evresindeki Güneş 140 000 000 : 10 000 "
+        '= 14 000 cm = 140 m, nötron yıldızı 20 : 10 000 = 0,002 cm çıkar; bu ikisi için önerilen cisimler ölçeğe uymaz.'})
 
 t(tip="veri yorumlama",kalip="görselli",z="kolay",g="P21",
   k="Bir planetaryum gösterisinde, Güneş'in yaşamı bir zaman çizelgesiyle anlatıldı. Kırmızı çizgi bugünü göstermektedir.\n\n**Zaman çizelgesine göre Güneş'in ana evresinin bitmesine yaklaşık ne kadar süre vardır?**",
@@ -437,7 +503,7 @@ t(tip="kavram ilişkilendirme",kalip="görselli",z="zor",g="P25",
   cel=[None,"Kırmızı devden sonra süpernova değil gezegenimsi bulutsu gelir; M ise büyük kütleli yıldızın kırmızı süperdev evresidir.",
        "K'ye giden ok 'kütlesi küçükse' biçimindedir; büyük kütleli yıldız haritanın alt kolunda zaten yazılıdır.",
        "L ve M ters yazılmıştır; kırmızı süperdev büyük kütleli yıldızın koluna aittir."],
-  coz="Önyıldızdan çıkan üst kol 'kütlesi küçükse' diye etiketlenmiştir; K küçük kütleli yıldızdır. Bu yolda kırmızı devden sonra gezegenimsi bulutsu (L) ve beyaz cüce gelir. Alt kolda büyük kütleli yıldız süpernovadan önce kırmızı süperdeve (M) dönüşür. Son seçenek en güçlü çeldiricidir; doğru kavramları bulup yanlış kollara yerleştiren öğrenciyi yakalar.")
+  coz="Önyıldızdan çıkan üst kol 'kütlesi küçükse' diye etiketlenmiştir; K küçük kütleli yıldızdır. Bu yolda kırmızı devden sonra gezegenimsi bulutsu (L) ve beyaz cüce gelir. Alt kolda büyük kütleli yıldız süpernovadan önce kırmızı süperdeve (M) dönüşür. D seçeneği en güçlü çeldiricidir; doğru kavramları bulup yanlış kollara yerleştiren öğrenciyi yakalar.")
 
 t(tip="neden-sonuç",kalip="görselli",z="zor",g="P26",
   k="Bilim insanları, vücudumuzdaki demirin ve Dünya'daki birçok ağır elementin çok önceden yaşamış yıldızlardan geldiğini söylüyor. Bir bilim dergisi bu düşünceyi bir döngü şemasıyla anlatıyor.\n\n**Döngü şemasına göre Güneş Sistemi'ndeki ağır elementlerin kaynağı hangisidir?**",
@@ -461,14 +527,22 @@ t(tip="karşılaştırma",kalip="görselli",z="kolay",g="P27",
        "Yıldızın rengi uzaklığını değil, yüzey sıcaklığını gösterir."],
   coz="Yıldızın rengi yüzey sıcaklığıyla ilişkilidir: kırmızımsı yıldızlar daha soğuk, mavimsi beyaz yıldızlar daha sıcaktır. Yıldız işaretli kırmızımsı yıldızın (Betelgeuse) yüzeyi, üçgen işaretli mavimsi beyaz yıldızınkinden (Rigel) daha soğuktur. 'Aynı takımyıldızda olduğu için eşittir' çeldiricisi, takımyıldızdaki yıldızları birbirine benzer sanan öğrenciyi yakalar.")
 
-t(tip="karşılaştırma",kalip="görselli",z="kolay",g="P28",
-  k="Bilim şenliğindeki bir posterde, nötron yıldızı aynı ölçekte bir büyük şehrin haritası üzerine yerleştirilmiş, köşede de aynı ölçekteki Güneş'in yalnız küçük bir kenarı gösterilmiştir.\n\n**Çizimdeki karşılaştırmaya göre nötron yıldızı için hangisi söylenebilir?**",
-  s=["Çapı yaklaşık bir büyük şehir kadardır; Güneş'ten çok çok küçüktür.","Çapı Güneş'inkine eşittir.",
-     "Çapı Güneş'inkinden çok büyüktür.","Çapı bir gezegen kadardır."],
-  cel=[None,"Çizimde Güneş'in yalnız küçük bir kenarı sığabilmiştir; Güneş nötron yıldızından çok büyüktür.",
-       "Nötron yıldızı şehrin haritasına sığmaktadır; Güneş ise görüntünün tamamından büyüktür.",
-       "Nötron yıldızı bir şehrin alanını kaplayacak büyüklüktedir; gezegenler çok daha büyüktür."],
-  coz="Çizimde nötron yıldızı tam olarak bir büyük şehrin haritasını kaplamaktadır; aynı ölçekteki Güneş ise o kadar büyüktür ki yalnız küçük bir kenarı görülebilir. Nötron yıldızı, büyük kütleli bir yıldızın çöken çekirdeğinden oluşur ve çok küçük bir hacimde çok büyük kütle taşır. 'Bir gezegen kadardır' çeldiricisi, nötron yıldızını Dünya büyüklüğündeki beyaz cüceyle karıştıran öğrenciyi yakalar.")
+T.append({'tip': 'karşılaştırma',
+ 'kalip': 'görselli',
+ 'z': 'kolay',
+ 'g': 'P28',
+ 'k': "Bilim şenliğindeki bir posterde, nötron yıldızı aynı ölçekte bir büyük şehrin haritası üzerine yerleştirilmiş, köşede de aynı ölçekteki Güneş'in yalnız küçük bir "
+      'kenarı gösterilmiştir.\n'
+      '\n'
+      '**Çizimdeki karşılaştırmaya göre nötron yıldızı için hangisi söylenebilir?**',
+ 's': ['Çapı yaklaşık bir büyük şehir kadardır.', "Çapı Güneş'inkine eşittir.", "Çapı Güneş'inkinden çok büyüktür.", 'Çapı bir gezegen kadardır.'],
+ 'cel': [None,
+         "Çizimde Güneş'in yalnız küçük bir kenarı sığabilmiştir; Güneş nötron yıldızından çok büyüktür.",
+         'Nötron yıldızı şehrin haritasına sığmaktadır; Güneş ise görüntünün tamamından büyüktür.',
+         'Nötron yıldızı bir şehrin alanını kaplayacak büyüklüktedir; gezegenler çok daha büyüktür.'],
+ 'coz': 'Çizimde nötron yıldızı tam olarak bir büyük şehrin haritasını kaplamaktadır; aynı ölçekteki Güneş ise o kadar büyüktür ki yalnız küçük bir kenarı görülebilir. '
+        "Nötron yıldızı, büyük kütleli bir yıldızın çöken çekirdeğinden oluşur ve çok küçük bir hacimde çok büyük kütle taşır. 'Bir gezegen kadardır' çeldiricisi, "
+        'nötron yıldızını Dünya büyüklüğündeki beyaz cüceyle karıştıran öğrenciyi yakalar.'})
 
 t(tip="gözlem yorumlama",kalip="görselli",z="zor",g="P30",
   k="James Webb Uzay Teleskobu'nun çektiği bir bulutsu görüntüsünde dört bölge işaretlenmiştir.\n\n**Görüntüde yeni yıldızların oluşmakta olduğu bölge hangi işaretle gösterilmiştir?**",
@@ -487,13 +561,23 @@ t(tip="model-benzetme",kalip="görselli",z="orta",g="P31",
        "Modelde sıcaklık artmaktadır; beyaz cücenin soğuması sıcaklığın azalmasıdır."],
   coz="Pompada hava sıkıştırıldıkça ısınmaktadır. Bulutsuda da gaz ve toz kütle çekimiyle büzülüp sıkıştıkça ısınır; önyıldızın merkezi yeterince ısınınca enerji üretimi başlar ve yıldız doğar. 'Beyaz cücenin soğuması' çeldiricisi, modelde sıcaklığın arttığını değil yalnız değiştiğini fark eden öğrenciyi yakalar.")
 
-t(tip="karşılaştırma",kalip="görselli",z="kolay",g="P32",
-  k="Gökyüzü fotoğrafından kesilen dört yıldızın renkleri, Defne'nin çalışma kâğıdında K, L, M ve N harfleriyle gösterilmiştir. K kırmızı, L sarı, M beyaz, N mavidir.\n\n**Çalışma kâğıdındaki yıldızlar yüzey sıcaklığı yüksekten düşüğe doğru sıralanırsa hangisi elde edilir?**",
-  s=["N - M - L - K","K - L - M - N","M - N - L - K","N - L - M - K"],
-  cel=[None,"Sıralama ters yapılmıştır; kırmızı en soğuk, mavi en sıcaktır.",
-       "Mavi yıldızlar beyaz yıldızlardan daha sıcaktır.",
-       "Beyaz yıldızlar sarı yıldızlardan daha sıcaktır."],
-  coz="Yıldızların yüzey sıcaklığı mavi → beyaz → sarı → kırmızı yönünde azalır. Buna göre sıralama N (mavi), M (beyaz), L (sarı), K (kırmızı) olur. 'K - L - M - N' çeldiricisi, kırmızıyı sıcak, maviyi soğuk renk olarak gören günlük yaşam yanılgısını yakalar.")
+T.append({'tip': 'sınıflandırma',
+ 'kalip': 'görselli',
+ 'z': 'kolay',
+ 'g': 'P72',
+ 'kurgu': 'KG8',
+ 'islev': 'Öğrenci gök cisimlerinin çap, renk ve çevre bilgisini yalnız görselden alır.',
+ 'k': 'Yıldızların yaşamını anlatan kısa bir film hazırlayan Defne, tek bir yıldızın farklı zamanlardaki hâllerini arka arkaya gösterecek. Elinde dört ayrı gök cismine '
+      'ait gözlem kayıtları var; bunlardan biri filmdeki yıldızın yaşamında hiçbir zaman görülmez.\n'
+      '\n'
+      "**Defne'nin filmine hangi kayıt <u>alınmamalıdır</u>?**",
+ 's': ['L', 'K', 'M', 'N'],
+ 'cel': [None,
+         'Sarı yıldızı ayırır; K, küçük kütleli bir yıldızın ana evredeki hâlidir ve M ile N bu yıldızın sonraki evreleridir.',
+         "Büyüklüğü nedeniyle M'yi ayırır; küçük kütleli bir yıldız da yakıtı azalınca yaklaşık yüz katına şişerek kırmızı dev olur.",
+         "Küçüklüğü nedeniyle N'yi ayırır; Dünya büyüklüğündeki bu cisim, gaz halkasının ortasında kalan beyaz cücedir."],
+ 'coz': 'K ana evredeki sarı yıldız, M şişmiş kırmızı dev, N ise dışa yayılan gaz halkasının (gezegenimsi bulutsu) ortasında kalan beyaz cücedir; üçü küçük kütleli tek '
+        'bir yıldızın ardışık hâlleri olabilir. L, 20 km çapıyla süpernovadan sonra kalan nötron yıldızıdır; süpernova yalnız büyük kütleli yıldızlarda görülür.'})
 
 t(tip="hipotez sınama",kalip="görselli",z="zor",g="P33",
   k="Ozan, \"Bir yıldız gökyüzünde ne kadar parlak görünüyorsa yüzey sıcaklığı o kadar yüksektir.\" hipotezini kurdu ve üç yıldızın bilgilerini tabloya aktardı.\n\n**Ozan'ın tablosundaki veriler hipotez için ne gösterir?**",
@@ -506,13 +590,23 @@ t(tip="hipotez sınama",kalip="görselli",z="zor",g="P33",
        "Tabloda renk sütunu bulunmaktadır."],
   coz="Tabloda en parlak görünen K'nin sıcaklığı 3 500 °C ile en düşük, en sönük görünen L'nin sıcaklığı 20 000 °C ile en yüksektir; veriler hipotezle çelişir. Yıldızın gökyüzünde ne kadar parlak göründüğü, uzaklığından da etkilenir: K 50, L 2 000 ışık yılı uzaktadır. 'Hipotezi destekler; en parlak en sıcaktır' çeldiricisi, tabloyu yalnız görünüş sütunuyla okuyan öğrenciyi yakalar.")
 
-t(tip="eksik evre bulma",kalip="görselli",z="kolay",g="P34",
-  k="Ilgın, küçük kütleli bir yıldızın doğumundan ölümüne kadar geçirdiği evreleri gösteren bir afiş hazırladı; ancak ilk evrenin adını yazmayı unuttu.\n\n**Ilgın'ın afişinde soru işaretli evrenin adı hangisidir?**",
-  s=["Bulutsu","Süpernova","Gezegenimsi bulutsu","Kırmızı süperdev"],
-  cel=[None,"Süpernova bir patlamadır ve büyük kütleli yıldızların yaşamının sonunda görülür; ilk evre olamaz.",
-       "Gezegenimsi bulutsu afişte zaten kırmızı devden sonra yer almaktadır; yaşamın sonuna doğru oluşur.",
-       "Kırmızı süperdev büyük kütleli yıldızların evresidir ve önyıldızdan önce gelemez."],
-  coz="Afişte soru işaretli evreden sonra önyıldız gelmektedir. Önyıldız, gaz ve toz bulutunun (bulutsu) büzülmesiyle oluşur; bu nedenle ilk evre bulutsudur. 'Gezegenimsi bulutsu' çeldiricisi, adındaki 'bulutsu' kelimesi nedeniyle iki kavramı karıştıran öğrenciyi yakalar.")
+T.append({'tip': 'eksik evre bulma',
+ 'kalip': 'görselli',
+ 'z': 'kolay',
+ 'g': 'P73',
+ 'kurgu': 'KG17',
+ 'islev': 'Öğrenci her aşamadaki çap ve enerji üretimi bilgisini yalnız görselden alır.',
+ 'k': 'Ilgın, tabletindeki bir uygulamada küçük kütleli bir yıldızın yaşamını hızlandırarak izledi. Uygulama her aşamada yıldızın çapını ve merkezinde enerji üretilip '
+      'üretilmediğini kaydetti; ikinci satırda ise evrenin adı görünmedi.\n'
+      '\n'
+      '**Uygulamada adı görünmeyen evre hangisidir?**',
+ 's': ['Önyıldız', 'Gezegenimsi bulutsu', 'Beyaz cüce', 'Kırmızı süperdev'],
+ 'cel': [None,
+         'Adındaki bulutsu sözcüğüne bakar; gezegenimsi bulutsuda gaz büzülmez, dışa yayılır ve kırmızı devden sonra oluşur.',
+         'Enerji üretiminin olmamasına bakar; beyaz cüce de enerji üretmez ama yaşamın sonunda kalır, ana evreden önce gelmez.',
+         'Çap değişimini yanlış yorumlar; süperdev küçülmez, şişer ve yalnız büyük kütleli yıldızlarda görülür.'],
+ 'coz': 'İkinci satırdaki yapı bulutsudan sonra, ana evreden önce gelir; çapı küçülmekte, merkezi ısınmakta ama henüz enerji üretilmemektedir. Bu, büzülen gaz ve tozdan '
+        'oluşan önyıldızdır. Merkez yeterince ısınınca enerji üretimi başlar ve üçüncü satırdaki ana evre yıldızı oluşur.'})
 
 # ---- görselsiz sorular
 t(tip="neden-sonuç",kalip="uzun şıklı",z="orta",
@@ -589,25 +683,40 @@ t(tip="varsayım",kalip="uzun şıklı",z="zor",
        "Süpernovada yıldızın dış katmanları büyük bir hızla uzaya saçılır; çevredeki cisimler etkilenir."],
   coz="Süpernova, büyük kütleli bir yıldızın dış katmanlarını çok büyük bir enerjiyle uzaya saçtığı patlamadır; çevredeki gezegenler bu madde ve ışınımdan etkilenir. Patlamadan sonra yıldızın çöken çekirdeği nötron yıldızına ya da kütle çok büyükse kara deliğe dönüşür. 'Patlama yalnız yıldızın içinde olur' çeldiricisi, süpernovanın etki alanını küçümseyen öğrenciyi yakalar.")
 
-t(tip="hata bulma",kalip="bağlam",z="kolay",
-  k="Performans görevi raporunda Emre şu cümleyi yazdı: \"Beyaz cüce, büyük kütleli yıldızların süpernova patlamasından sonra geride kalan çok küçük ve yoğun bir cisimdir.\"\n\n**Emre'nin cümlesindeki hata hangisidir?**",
-  s=["Beyaz cüce, büyük kütleli değil küçük kütleli yıldızlardan ve süpernova değil gezegenimsi bulutsu evresinden sonra kalır.",
-     "Beyaz cüce çok küçük değil, Güneş'ten daha büyük bir cisimdir.",
-     "Beyaz cüce yıldızların doğum evresidir.",
-     "Beyaz cüce yalnız Güneş'in yaşamında görülür; başka yıldızlarda görülmez."],
-  cel=[None,"Beyaz cüce yaklaşık Dünya büyüklüğündedir; Güneş'ten çok küçüktür.",
-       "Beyaz cüce bir son evredir; yıldız doğumu bulutsuda başlar.",
-       "Güneş gibi bütün küçük kütleli yıldızlar yaşamını beyaz cüce olarak bitirir."],
-  coz="Beyaz cüce, küçük kütleli bir yıldızın kırmızı dev evresinden sonra dış katmanlarını uzaya atmasıyla (gezegenimsi bulutsu) geride kalan küçük ve sıcak çekirdektir. Büyük kütleli yıldızların süpernovasından sonra kalan cisim ise nötron yıldızı ya da kara deliktir. Emre iki yolun son evrelerini karıştırmıştır. 'Yalnız Güneş'te görülür' çeldiricisi, Güneş'i tek küçük kütleli yıldız sanan öğrenciyi yakalar.")
+T.append({'tip': 'hata bulma',
+ 'kalip': 'bağlam',
+ 'z': 'kolay',
+ 'k': 'Performans görevi raporunda Emre şu cümleyi yazdı: "Beyaz cüce, büyük kütleli yıldızların süpernova patlamasından sonra geride kalan çok küçük ve yoğun bir '
+      'cisimdir."\n'
+      '\n'
+      "**Emre'nin cümlesindeki hata hangisidir?**",
+ 's': ['Beyaz cüce, süpernovadan değil gezegenimsi bulutsudan sonra kalır.',
+       "Beyaz cüce çok küçük değil, Güneş'ten daha büyük bir cisimdir.",
+       'Beyaz cüce son evre değil, yıldızların doğum evresidir.',
+       "Beyaz cüce yalnız Güneş'in yaşamında görülür; başka yıldızlarda görülmez."],
+ 'cel': [None,
+         "Beyaz cüce yaklaşık Dünya büyüklüğündedir; Güneş'ten çok küçüktür.",
+         'Beyaz cüce bir son evredir; yıldız doğumu bulutsuda başlar.',
+         'Güneş gibi bütün küçük kütleli yıldızlar yaşamını beyaz cüce olarak bitirir.'],
+ 'coz': 'Beyaz cüce, küçük kütleli bir yıldızın kırmızı dev evresinden sonra dış katmanlarını uzaya atmasıyla (gezegenimsi bulutsu) geride kalan küçük ve sıcak '
+        'çekirdektir. Büyük kütleli yıldızların süpernovasından sonra kalan cisim ise nötron yıldızı ya da kara deliktir. Emre iki yolun son evrelerini karıştırmıştır. '
+        "'Yalnız Güneş'te görülür' çeldiricisi, Güneş'i tek küçük kütleli yıldız sanan öğrenciyi yakalar."})
 
-t(tip="olumsuz kök",kalip="bağlam",z="kolay",
-  k="Bir sınav hazırlık kitapçığında Güneş'in özellikleri sıralanmıştır.\n\n**Kitapçıktaki bilgilerden hangisi Güneş için <u>söylenemez</u>?**",
-  s=["Yaşamının sonunda nötron yıldızına dönüşecektir.","Sarı renkli, küçük kütleli bir yıldızdır.",
-     "Bir gaz ve toz bulutunun büzülmesiyle oluşmuştur.","Bir gün kırmızı deve dönüşecektir."],
-  cel=[None,"Güneş sarı renkli ve küçük kütleli bir yıldızdır; bu bilgi doğrudur.",
-       "Bütün yıldızlar gibi Güneş de bir bulutsuda doğmuştur.",
-       "Güneş yakıtı azalınca kırmızı dev evresine geçecektir."],
-  coz="Güneş küçük kütleli, sarı renkli bir yıldızdır; bir bulutsunun büzülmesiyle oluşmuştur ve gelecekte kırmızı deve dönüşecektir. Nötron yıldızı ise büyük kütleli yıldızların süpernovasından sonra oluşur; Güneş yaşamını beyaz cüce olarak bitirecektir. 'Kırmızı deve dönüşecektir' çeldiricisi, kırmızı dev ile kırmızı süperdevi aynı kavram sanan öğrenciyi yakalar.")
+T.append({'tip': 'olumsuz kök',
+ 'kalip': 'bağlam',
+ 'z': 'kolay',
+ 'kurgu': 'KG9',
+ 'k': 'Gök bilim kampında bir ekip, uzaktaki bir yıldızın yaşamını nasıl bitireceğini tahmin edecek. Ekip, tahminine yardımcı olacak bilgileri ayırmak için dört '
+      'araştırma konusu belirledi.\n'
+      '\n'
+      '**Bu tahmin için hangi bilgi işe <u>yaramaz</u>?**',
+ 's': ["Yıldızın Dünya'ya olan uzaklığı", 'Yıldızın başlangıçtaki kütlesi', 'Yıldızın ana evrede kaldığı süre', 'Yıldızın kırmızı dev mi kırmızı süperdev mi olduğu'],
+ 'cel': [None,
+         'Kütlenin sonucu etkilemediğini sanır; yıldızın izleyeceği yolu belirleyen başlangıç kütlesidir.',
+         'Sürenin kütleyle ilişkisini görmez; ana evresi kısa süren yıldız büyük kütlelidir, bu da sonunu tahmin ettirir.',
+         'İki evreyi aynı sanır; kırmızı devden sonra beyaz cüce, kırmızı süperdevden sonra süpernova beklenir.'],
+ 'coz': 'Yıldızın yaşamının sonunu başlangıç kütlesi belirler. Ana evrede kalma süresi kütleyle ilişkili olduğu için, bugünkü evre de izlenen yolu gösterdiği için işe '
+        "yarar. Dünya'ya uzaklık ise yalnız ışığının bize ne kadar sürede ulaştığını gösterir; yıldızın nasıl öleceği hakkında bilgi vermez."})
 
 t(tip="olumsuz kök",kalip="uzun şıklı",z="zor",
   k="Okul bilim şenliğinde \"Süpernova\" istasyonunu hazırlayan grup, istasyon kartına bazı bilgiler yazdı.\n\n**Kartlardaki bilgilerden hangisi süpernova için <u>yanlıştır</u>?**",
@@ -629,13 +738,24 @@ t(tip="neden-sonuç",kalip="bağlam",z="kolay",
        "Sarı renk orta yüzey sıcaklığını gösterir; büyük görünmenin nedeni değildir."],
   coz="Güneş, Dünya'ya yaklaşık 8 ışık dakikası uzaklıktadır; en yakın diğer yıldız bile yaklaşık 4 ışık yılı uzaktadır. Bu büyük uzaklık farkı nedeniyle Güneş diğer yıldızlardan çok daha büyük ve parlak görünür. 'En büyük yıldız olması' çeldiricisi, görünen büyüklük ile gerçek büyüklüğü karıştıran öğrenciyi yakalar.")
 
-t(tip="sıralama-süreç",kalip="bağlam",z="zor",
-  k="Okul tiyatrosunda büyük kütleli bir yıldızın yaşamını canlandıran öğrenciler sırayla sahneye çıktı: Önce Seda (bulutsu), sonra Batu (önyıldız), sonra Lale (kırmızı süperdev), sonra Can (büyük kütleli yıldız), sonra Mira (süpernova) ve en son Alp (nötron yıldızı).\n\n**Öğretmen sıralamayı düzeltmek için hangi iki öğrencinin yer değiştirmesini istemelidir?**",
-  s=["Lale ile Can","Batu ile Lale","Mira ile Alp","Seda ile Batu"],
-  cel=[None,"Önyıldızdan (Batu) sonra büyük kütleli yıldız gelmelidir; Batu yerindedir.",
-       "Süpernova (Mira) nötron yıldızından (Alp) önce gelir; ikisi doğru sıradadır.",
-       "Bulutsu (Seda) önyıldızdan (Batu) önce gelir; ikisi doğru sıradadır."],
-  coz="Büyük kütleli yıldızın yaşamı bulutsu → önyıldız → büyük kütleli yıldız → kırmızı süperdev → süpernova → nötron yıldızı biçimindedir. Sahnede kırmızı süperdev (Lale), büyük kütleli yıldızdan (Can) önce çıkmıştır; bu iki öğrencinin yer değiştirmesi gerekir. 'Batu ile Lale' çeldiricisi, önyıldızın doğrudan süperdeve dönüştüğünü sanan öğrenciyi yakalar.")
+T.append({'tip': 'sıralama-süreç',
+ 'kalip': 'bağlam',
+ 'z': 'zor',
+ 'kurgu': 'KG17',
+ 'k': "Aynı bulutsudan aynı dönemde A ve B yıldızları doğuyor. A'nın kütlesi Güneş'inki kadardır ve ana evresi yaklaşık 10 milyar yıl sürer. B'nin kütlesi Güneş'inkinin "
+      '20 katıdır ve ana evresi yaklaşık 10 milyon yıl sürer. Bir astronom, yıldızların doğumundan 1 milyar yıl sonrasını canlandıracaktır.\n'
+      '\n'
+      '**Astronomun canlandırmasında iki yıldız hangi durumda olmalıdır?**',
+ 's': ["A ana evrededir; B'den geriye çok yoğun bir çekirdek kalmıştır.",
+       'A beyaz cüce olmuştur; B ana evrede ışık saçmaktadır.',
+       'A da B de ana evrededir; ikisi aynı bulutsuda doğmuştur.',
+       'A kırmızı dev olmuştur; B ise henüz önyıldız evresindedir.'],
+ 'cel': [None,
+         "Büyük kütleli yıldızın daha uzun yaşadığını sanır; B'nin ana evresi A'nınkinden yaklaşık bin kat kısadır.",
+         "Birlikte doğan yıldızların aynı evrede kalacağını düşünür; B'nin 10 milyon yıllık ana evresi çoktan bitmiştir.",
+         "Süreleri kullanmaz; A'nın ana evresinin yaklaşık onda biri geçmiştir, B ise yaşamını tamamlamıştır."],
+ 'coz': "1 milyar yıl, A'nın 10 milyar yıllık ana evresinden kısadır; A hâlâ ana evrededir. B'nin ana evresi 10 milyon yılda bitmiş, yıldız kırmızı süperdev olup "
+        'süpernovayla patlamıştır. Geriye çöken çekirdekten oluşan nötron yıldızı ya da kara delik kalmıştır.'})
 
 t(tip="karar",kalip="uzun şıklı",z="orta",
   k="Afiş hazırlayan bir grup, yıldızların yaşam süreçlerini tek bir bütün olarak göstermek istiyor.\n\n**Grubun afişinde yıldızların yaşamını en doğru biçimde gösteren düzen hangisidir?**",
@@ -674,16 +794,25 @@ t(tip="gözlem yorumlama",kalip="görselli",z="kolay",g="P08",
        "Kara delik ışık yaymaz; teleskop görüntüsünde siyah bir bölge ve çevresinde dönen gaz diski yoktur."],
   coz="Yıldızlar gaz ve toz bulutlarında (bulutsu) doğar. Selin'in gördüğü parlak bulut ve ortasındaki genç mavi yıldızlar, bu bölgenin bir yıldız doğum yeri olduğunu gösterir. Gezegenimsi bulutsu seçeneği en güçlü çeldiricidir; iki yapı da parlak gaz bulutu gibi görünür, ancak gezegenimsi bulutsu bir yıldızın yaşamının sonunda oluşur ve ortasında tek bir beyaz cüce bulunur.")
 
-t(tip="model-benzetme",kalip="görselli",z="orta",g="P09",
-  k="Fen dersinde Umut, büyük bir pamuk topunu terazide tarttı, ardından pamuğu avuçlarıyla sıkıştırarak bezelye büyüklüğünde sert bir topak hâline getirip yeniden tarttı. Terazi iki tartımda da aynı değeri gösterdi.\n\n**Umut'un modeli, nötron yıldızının hangi özelliğini anlamaya yardımcı olur?**",
-  s=["Çok büyük bir kütlenin çok küçük bir hacimde toplanmasıyla çok yoğun bir cisim oluşması",
-     "Yıldız çökerken kütlesinin büyük bölümünü kaybetmesi",
-     "Yıldızın çökerek bulutsuya dönüşmesi",
-     "Nötron yıldızının Dünya'dan daha büyük olması"],
-  cel=[None,"Modelde terazi iki tartımda aynı değeri göstermiştir; kütle değişmemiş, yalnız hacim küçülmüştür.",
-       "Modelde pamuk yoğunlaşıp küçülmüştür; bulutsu ise geniş ve seyrek bir gaz ve toz bulutudur.",
-       "Modelde topak çok küçülmüştür; nötron yıldızı da yaklaşık bir şehir büyüklüğündedir, Dünya'dan çok küçüktür."],
-  coz="Pamuk sıkıştırılınca kütlesi aynı kalmış, hacmi ise çok küçülmüştür; bu nedenle topak çok daha yoğundur. Büyük kütleli bir yıldızın çekirdeği de süpernovadan sonra çöker; Güneş'ten büyük olabilen bir kütle yaklaşık bir şehir büyüklüğüne sıkışır ve çok yoğun nötron yıldızı oluşur. 'Kütlesinin büyük bölümünü kaybetmesi' en güçlü çeldiricidir; terazinin aynı değeri gösterdiğini gözden kaçıran öğrenciyi yakalar.")
+T.append({'tip': 'model-benzetme',
+ 'kalip': 'görselli',
+ 'z': 'orta',
+ 'g': 'P09',
+ 'k': 'Fen dersinde Umut, büyük bir pamuk topunu terazide tarttı, ardından pamuğu avuçlarıyla sıkıştırarak bezelye büyüklüğünde sert bir topak hâline getirip yeniden '
+      'tarttı. Terazi iki tartımda da aynı değeri gösterdi.\n'
+      '\n'
+      "**Umut'un modeli, nötron yıldızının hangi özelliğini anlamaya yardımcı olur?**",
+ 's': ['Büyük bir kütlenin çok küçük bir hacimde toplanması',
+       'Yıldız çökerken kütlesinin büyük bölümünü kaybetmesi',
+       'Yıldızın çökerek bulutsuya dönüşmesi',
+       "Nötron yıldızının Dünya'dan daha büyük olması"],
+ 'cel': [None,
+         'Modelde terazi iki tartımda aynı değeri göstermiştir; kütle değişmemiş, yalnız hacim küçülmüştür.',
+         'Modelde pamuk yoğunlaşıp küçülmüştür; bulutsu ise geniş ve seyrek bir gaz ve toz bulutudur.',
+         "Modelde topak çok küçülmüştür; nötron yıldızı da yaklaşık bir şehir büyüklüğündedir, Dünya'dan çok küçüktür."],
+ 'coz': 'Pamuk sıkıştırılınca kütlesi aynı kalmış, hacmi ise çok küçülmüştür; bu nedenle topak çok daha yoğundur. Büyük kütleli bir yıldızın çekirdeği de süpernovadan '
+        "sonra çöker; Güneş'ten büyük olabilen bir kütle yaklaşık bir şehir büyüklüğüne sıkışır ve çok yoğun nötron yıldızı oluşur. 'Kütlesinin büyük bölümünü "
+        "kaybetmesi' en güçlü çeldiricidir; terazinin aynı değeri gösterdiğini gözden kaçıran öğrenciyi yakalar."})
 
 t(tip="D-Y değerlendirme",kalip="görselli",z="orta",g="P29",
   k="Fen öğretmeni dört öğrenciden, yıldızlarla ilgili dört ifadeyi doğru (D) ya da yanlış (Y) olarak işaretlemelerini istedi. Öğrencilerin işaretlemeleri tabloda verilmiştir.\n\n**Tablodaki öğrencilerden hangisi bütün ifadeleri doğru işaretlemiştir?**",
@@ -702,7 +831,7 @@ t(tip="kanıt değerlendirme",kalip="bağlam",z="kolay",
   cel=[None,"Bir yıldızın patlayıp patlamaması Dünya'ya uzaklığına değil, kütlesine bağlıdır.",
        "Sarı renk orta yüzey sıcaklığını gösterir; ayrıca sıcaklık süpernova olup olmamayı belirlemez.",
        "Bu bir bilimsel gerekçe değildir; habere kimin önce verdiğiyle ilgilidir."],
-  coz="Süpernova, kütlesi büyük yıldızların yaşamının sonunda görülür. Güneş küçük kütleli bir yıldızdır; yakıtı azalınca kırmızı deve dönüşecek, ardından gezegenimsi bulutsu oluşturup beyaz cüce olacaktır. Son seçenek en güçlü çeldiricidir; kaynağı sorgulamak doğru bir tutumdur, ancak bilginin neden yanlış olduğunu bilimsel olarak açıklamaz.")
+  coz="Süpernova, kütlesi büyük yıldızların yaşamının sonunda görülür. Güneş küçük kütleli bir yıldızdır; yakıtı azalınca kırmızı deve dönüşecek, ardından gezegenimsi bulutsu oluşturup beyaz cüce olacaktır. D seçeneği en güçlü çeldiricidir; kaynağı sorgulamak doğru bir tutumdur, ancak bilginin neden yanlış olduğunu bilimsel olarak açıklamaz.")
 
 t(tip="karşılaştırma",kalip="uzun şıklı",z="orta",
   k="Ünite sonu tekrarında öğretmen, beyaz cüce ile nötron yıldızını karşılaştıran bir cümle yazmalarını istedi.\n\n**Beyaz cüce ile nötron yıldızının ortak özelliğini doğru veren cümle hangisidir?**",
@@ -719,29 +848,45 @@ t(tip="karşılaştırma",kalip="uzun şıklı",z="orta",
 O=[]
 def o(**k): O.append(k)
 
-o(tip="kavram yapılandırma",z="orta",g="P36",
-  k="Ders kitabındaki yıldız yaşam şemasında bazı evrelerin adları silinmiş ve yerlerine harfler yazılmıştır.",
-  p=[("K, L ve M ile gösterilen evrelerin adlarını yazınız.",
-      "K: Önyıldız, L: Kırmızı dev, M: Gezegenimsi bulutsu.",3,
-      "Üç evreden ikisini doğru yazan öğrenciye 2 puan, birini doğru yazana 1 puan verilir."),
-     ("N ve P ile gösterilen evrelerin adlarını yazınız. Bu evreler hangi kütledeki yıldızların yaşamında görülür?",
-      "N: Kırmızı süperdev, P: Nötron yıldızı. İkisi de büyük kütleli yıldızların yaşamında görülür.",3,
-      "Adları doğru yazıp kütle bilgisini yazmayan öğrenciye 2 puan; yalnız bir adı ve kütle bilgisini doğru yazana 2 puan verilir."),
-     ("Şemadaki iki kolun neden ayrıldığını açıklayınız.",
-      "Yıldızın izleyeceği yol başlangıçtaki kütlesine bağlıdır. Önyıldızdan sonra kütlesi küçük olan yıldız üst kolu (kırmızı dev → gezegenimsi bulutsu → beyaz cüce), kütlesi büyük olan yıldız alt kolu (kırmızı süperdev → süpernova → nötron yıldızı ya da kara delik) izler.",4,
-      "Ayrılmanın kütleye bağlı olduğunu yazıp kolları açıklamayan öğrenciye 2 puan verilir.")])
+O.append({'tip': 'kavram yapılandırma',
+ 'z': 'orta',
+ 'g': 'P74',
+ 'kurgu': 'KG12',
+ 'islev': 'Öğrenci anahtardaki soruları ve çıkışları yalnız görselden alır.',
+ 'k': 'Bilim kampındaki bir grup, yıldızların yaşamının son dönemlerinde görülen gök cisimlerini tanımak için bir ayrım anahtarı hazırladı. Gök cismi en üstteki sorudan '
+      'başlatılıyor, cevaplara göre bir çıkışa ulaşıyor. Üç çıkışın adı henüz yazılmadı.',
+ 'p': [('1, 3 ve 4 numaralı çıkışlara gelmesi gereken gök cisimlerinin adlarını yazınız.',
+        '1: Kara delik, 3: Nötron yıldızı, 4: Beyaz cüce.',
+        3,
+        'Üç çıkıştan ikisini doğru yazan öğrenciye 2 puan, birini doğru yazan öğrenciye 1 puan verilir.'),
+       ('Bugünkü Güneş bu anahtarda ilerletilirse hangi çıkışa ulaşır? İzlenen yolu ve sonucun neden yanlış olduğunu açıklayınız.',
+        '4. çıkışa ulaşır: Güneş ışık yayar, çapı kendi bugünkü çapından büyük değildir, süpernovadan sonra kalmamıştır. Sonuç yanlıştır; Güneş bugün beyaz cüce değil, '
+        'ana evredeki bir yıldızdır.',
+        4,
+        "4. çıkışı bulup izlenen yolu yazmayan öğrenciye 1 puan; yolu doğru izleyip Güneş'in ana evrede olduğunu belirtmeyen öğrenciye 3 puan verilir."),
+       ('Bu yanlışlığı giderecek yeni bir soruyu, anahtarda ekleneceği yerle birlikte yazınız.',
+        'Örneğin "Merkezinde enerji üretimi sürüyor mu?" sorusu 4. çıkıştan önce eklenir; Evet ise ana evredeki yıldız, Hayır ise beyaz cüce çıkışına gidilir.',
+        3,
+        'Ana evredeki yıldızı beyaz cüceden ayıran bir soru yazıp yerini belirtmeyen öğrenciye 2 puan; yalnız renk ya da uzaklık soran öğrenciye 0 puan verilir.')]})
 
-o(tip="kavram yapılandırma",z="zor",g="P38",
-  k="Bir gözlemevi, kütleleri ve bugünkü evreleri farklı dört yıldızı izliyor. Bilgiler tabloda verilmiştir.",
-  p=[("X ve T yıldızları yaşamlarının sonunda hangi gök cismine dönüşür? Gerekçesiyle yazınız.",
-      "İkisi de beyaz cüceye dönüşür; çünkü ikisi de Güneş gibi küçük kütleli yıldızlardır (kütleleri 1 ve 0,9).",3,
-      "Doğru sonucu yazıp kütle gerekçesini belirtmeyen öğrenciye 2 puan verilir."),
-     ("T yıldızının bir sonraki evresi nedir? Bu evrede ne olur?",
-      "Gezegenimsi bulutsu; yıldız dış katmanlarını uzaya atar, ortada küçük ve sıcak bir çekirdek kalır.",3,
-      "Evrenin adını yazıp ne olduğunu açıklamayan öğrenciye 2 puan verilir."),
-     ("Y ve Z yıldızlarının ikisi de kırmızı süperdevdir. Bu iki yıldızın yaşamlarının sonunda oluşacak gök cisimleri farklı olabilir mi? Açıklayınız.",
-      "Olabilir. İkisi de süpernova olarak patlar; kütlesi daha küçük olan Y'nin çekirdeğinden nötron yıldızı, kütlesi çok büyük olan Z'nin çekirdeğinden kara delik oluşabilir.",4,
-      "'Olabilir' deyip yalnız süpernovayı yazan öğrenciye 2 puan; nötron yıldızı ve kara deliği yazıp hangi yıldızdan oluşacağını eşleştirmeyen öğrenciye 3 puan verilir.")])
+O.append({'tip': 'kavram yapılandırma',
+ 'z': 'zor',
+ 'g': 'P38',
+ 'k': 'Bir gözlemevi, kütleleri ve bugünkü evreleri farklı dört yıldızı izliyor. Bilgiler tabloda verilmiştir.',
+ 'p': [('X ve T yıldızları yaşamlarının sonunda hangi gök cismine dönüşür? Gerekçesiyle yazınız.',
+        'İkisi de beyaz cüceye dönüşür; çünkü ikisi de Güneş gibi küçük kütleli yıldızlardır (kütleleri 1 ve 0,9).',
+        3,
+        'Doğru sonucu yazıp kütle gerekçesini belirtmeyen öğrenciye 2 puan verilir.'),
+       ('T yıldızının bir sonraki evresini ve bu evrede ne olacağını yazınız.',
+        'Gezegenimsi bulutsu; yıldız dış katmanlarını uzaya atar, ortada küçük ve sıcak bir çekirdek kalır.',
+        3,
+        'Evrenin adını yazıp ne olduğunu açıklamayan öğrenciye 2 puan verilir.'),
+       ('Y ve Z yıldızlarının ikisi de kırmızı süperdevdir. Bu iki yıldızın yaşamlarının sonunda oluşacak gök cisimleri farklı olabilir mi? Açıklayınız.',
+        "Olabilir. İkisi de süpernova olarak patlar; kütlesi daha küçük olan Y'nin çekirdeğinden nötron yıldızı, kütlesi çok büyük olan Z'nin çekirdeğinden kara delik "
+        'oluşabilir.',
+        4,
+        "'Olabilir' deyip yalnız süpernovayı yazan öğrenciye 2 puan; nötron yıldızı ve kara deliği yazıp hangi yıldızdan oluşacağını eşleştirmeyen öğrenciye 3 puan "
+        'verilir.')]})
 
 o(tip="ürün tasarlama",z="orta",
   k="Fen öğretmeni öğrencilerden, Güneş'in doğumundan ölümüne kadar geçireceği evreleri anlatan bir afiş hazırlamalarını istiyor. Afiş, ders kitabını hiç okumamış bir kişinin de anlayabileceği biçimde olmalıdır.",
@@ -755,146 +900,238 @@ o(tip="ürün tasarlama",z="orta",
       "Örneğin: Güneş'in süpernova olarak patlamayacağını, beyaz cüce olacağını vurgularım; bilgileri güvenilir kaynaklardan (ders kitabı, bilim kurumu siteleri) alırım; evrelerin sürelerini 'yaklaşık' olarak belirtirim.",3,
       "Genel bir öneri ('düzgün yazarım') yazan öğrenciye puan verilmez; bilimsel doğrulukla ilgili bir öneriyi gerekçesiz yazana 2 puan verilir.")])
 
-o(tip="veri yorumlama",z="orta",g="P40",
-  k="Gözlem kulübünün el kitabında yıldızların renkleri ile yaklaşık yüzey sıcaklıkları bir grafikte gösterilmiştir.",
-  p=[("Grafiğe göre yıldızın yüzey sıcaklığı arttıkça rengi nasıl değişir?",
-      "Sıcaklık arttıkça renk kırmızıdan turuncuya, sarıya, sarımsı beyaza, beyaza ve maviye doğru değişir.",3,
-      "Değişimin yönünü (kırmızıdan maviye) doğru yazıp ara renkleri sıralamayan öğrenciye 2 puan verilir."),
-     ("Yüzey sıcaklığı yaklaşık 4 000 °C olan bir yıldızın rengi için tahmininizi grafiğe dayanarak yazınız.",
-      "Kırmızı (3 000 °C) ile turuncu (4 500 °C) arasında olduğu için kırmızımsı turuncu renkte olması beklenir.",3,
-      "Tahmini yalnız 'kırmızı' ya da yalnız 'turuncu' olarak yazıp gerekçelendiren öğrenciye 2 puan; gerekçesiz yazana 1 puan verilir."),
-     ("Güneş grafikte hangi renk grubundadır? Güneş'ten daha sıcak bir yıldızın rengi için bir örnek veriniz.",
-      "Güneş sarı renk grubundadır (yaklaşık 5 500 °C). Örneğin beyaz ya da mavi yıldızlar Güneş'ten sıcaktır.",3,
-      "Güneş'in rengini doğru yazıp örneği yanlış veren öğrenciye 1 puan verilir.")])
+O.append({'tip': 'veri yorumlama',
+ 'z': 'orta',
+ 'g': 'P40',
+ 'k': 'Gözlem kulübünün el kitabında yıldızların renkleri ile yaklaşık yüzey sıcaklıkları bir grafikte gösterilmiştir.',
+ 'p': [('Grafiğe göre yıldızın yüzey sıcaklığı arttıkça renginin nasıl değiştiğini yazınız.',
+        'Sıcaklık arttıkça renk kırmızıdan turuncuya, sarıya, sarımsı beyaza, beyaza ve maviye doğru değişir.',
+        3,
+        'Değişimin yönünü (kırmızıdan maviye) doğru yazıp ara renkleri sıralamayan öğrenciye 2 puan verilir.'),
+       ('Yüzey sıcaklığı yaklaşık 4 000 °C olan bir yıldızın rengi için tahmininizi grafiğe dayanarak yazınız.',
+        'Kırmızı (3 000 °C) ile turuncu (4 500 °C) arasında olduğu için kırmızımsı turuncu renkte olması beklenir.',
+        3,
+        "Tahmini yalnız 'kırmızı' ya da yalnız 'turuncu' olarak yazıp gerekçelendiren öğrenciye 2 puan; gerekçesiz yazana 1 puan verilir."),
+       ("Güneş grafikte hangi renk grubundadır? Güneş'ten daha sıcak bir yıldızın rengi için bir örnek veriniz.",
+        "Güneş sarı renk grubundadır (yaklaşık 5 500 °C). Örneğin beyaz ya da mavi yıldızlar Güneş'ten sıcaktır.",
+        3,
+        "Güneş'in rengini doğru yazıp örneği yanlış veren öğrenciye 1 puan verilir.")]})
 
-o(tip="gözlem yorumlama",z="orta",g="P35",
-  k="Hubble Uzay Teleskobu'nun çektiği bir görüntüde, iki yana doğru genişleyen parlak bir gaz kabuğu ve ortasında çok küçük, parlak bir yıldız görülüyor.",
-  p=[("Yıldız ve üçgenle gösterilen gök cisimlerinin adlarını yazınız.",
-      "Yıldız: Beyaz cüce. Üçgen: Gezegenimsi bulutsu.",2,
-      "Yalnız birini doğru yazan öğrenciye 1 puan verilir."),
-     ("Bu yapının hangi kütledeki bir yıldızın yaşamının hangi aşamasında oluştuğunu açıklayınız.",
-      "Küçük kütleli bir yıldızın yaşamının sonunda, kırmızı dev evresinden sonra oluşur: yıldız dış katmanlarını uzaya atar, geride sıcak çekirdek kalır.",4,
-      "Küçük kütleli yıldızı yazıp kırmızı dev evresiyle ilişkilendirmeyen öğrenciye 2 puan verilir."),
-     ("Güneş'in de bir gün buna benzer bir yapı oluşturacağı söylenir. Bu bilgi doğru mudur? Gerekçesiyle yazınız.",
-      "Doğrudur. Güneş küçük kütleli bir yıldızdır; kırmızı dev evresinden sonra dış katmanlarını atarak gezegenimsi bulutsu oluşturacak ve beyaz cüceye dönüşecektir.",4,
-      "'Doğru' deyip yalnız 'Güneş küçük kütlelidir' yazan öğrenciye 2 puan verilir.")])
+O.append({'tip': 'gözlem yorumlama',
+ 'z': 'orta',
+ 'g': 'P70',
+ 'kurgu': 'KG12',
+ 'islev': 'Öğrenci balon patlamadan önceki ve sonraki durumu yalnız görselden alır.',
+ 'k': "Zerrin, içine küçük bir bilye koyduğu kırmızı balonu şişirdi, sonra patlattı. Bu iki aşamayla Güneş'in çok uzak gelecekteki iki evresini ve aralarındaki değişimi "
+      'sınıfına anlatmak istiyor.',
+ 'p': [("Birinci aşamadaki şişmiş balon ile ikinci aşamada ortada kalan bilyenin Güneş'in hangi evrelerini temsil ettiğini yazınız.",
+        'Şişmiş kırmızı balon kırmızı devi, ortada kalan bilye beyaz cüceyi temsil eder.',
+        3,
+        'Yalnız bir evreyi doğru yazan öğrenciye 1 puan; evreleri doğru yazıp hangisinin balon, hangisinin bilye olduğunu belirtmeyen öğrenciye 2 puan verilir.'),
+       ('Arkadaşı Tuna, "Balon patladığına göre bu model süpernovayı gösterir." diyor. Tuna\'nın yorumunu Güneş\'in kütlesini kullanarak değerlendiriniz.',
+        'Tuna yanılır. Güneş küçük kütleli bir yıldızdır, süpernova geçirmez; dış katmanlarını uzaya atarak gezegenimsi bulutsu oluşturur. Balonun patlaması yalnız dış '
+        'katmanların merkezden ayrılmasını anlatır.',
+        4,
+        "Güneş'in süpernova geçirmeyeceğini yazıp kütle gerekçesini vermeyen öğrenciye 2 puan; kütleyi yazıp dış katmanların atılmasından söz etmeyen öğrenciye 3 puan "
+        'verilir.'),
+       ('Modelin gerçeği yansıtmayan bir yönünü ve nedenini yazınız.',
+        "Örneğin balon bir anda patlar; Güneş'in dış katmanlarını atması ise binlerce yıl sürer. Ya da bilye baştan beri aynı kalır; gerçekte çekirdek zamanla küçülüp "
+        'yoğunlaşır.',
+        3,
+        'Sınırlılığı yazıp gerçekte ne olduğunu belirtmeyen öğrenciye 1 puan verilir.')]})
 
-o(tip="deney tasarlama",z="zor",g="P37",
-  k="Yıldızların rengi ile yüzey sıcaklığı arasındaki ilişkiyi modellemek isteyen Melis, akkor telli eski bir ampulü ayarlı bir anahtara bağladı. Anahtarı çevirdikçe telin rengi değişiyor.",
-  p=[("Melis'in modelinde ampulün teli neyi temsil eder? Bağımsız ve bağımlı değişkenleri yazınız.",
-      "Tel, yıldızın yüzeyini temsil eder. Bağımsız değişken: telin sıcaklığı (anahtarın ayarı). Bağımlı değişken: telin rengi.",3,
-      "Temsili doğru yazıp değişkenlerden yalnız birini belirten öğrenciye 2 puan verilir."),
-     ("Melis'in deneyi nasıl yapması gerektiğini adım adım yazınız.",
-      "Oda karartılır. Anahtar en düşük ayardan başlayarak kademe kademe artırılır. Her kademede telin rengi not edilir ve kızılötesi termometreyle ampulün yüzey sıcaklığı ölçülür. Sonuçlar renk-sıcaklık tablosuna yazılır.",4,
-      "Kademe kademe artırma ve renk kaydını içeren ama sıcaklık ölçümünü belirtmeyen plana 3 puan; yalnız 'anahtarı çevirip bakar' yazana 1 puan verilir."),
-     ("Deneyin beklenen sonucunu yazınız ve bu sonucu yıldızlarla ilişkilendiriniz. Modelin bir sınırlılığını da belirtiniz.",
-      "Sıcaklık arttıkça tel kırmızıdan turuncuya, sarıya ve beyaza döner. Yıldızlarda da yüzey sıcaklığı arttıkça renk kırmızıdan maviye doğru değişir. Sınırlılık: Ampul teli mavi renge ulaşacak kadar ısıtılamaz; yıldızların sıcaklıkları çok daha yüksektir.",3,
-      "Sonucu ve ilişkilendirmeyi yazıp sınırlılığı yazmayan öğrenciye 2 puan verilir.")])
+O.append({'tip': 'deney tasarlama',
+ 'z': 'zor',
+ 'g': 'P37',
+ 'k': 'Yıldızların rengi ile yüzey sıcaklığı arasındaki ilişkiyi modellemek isteyen Melis, akkor telli eski bir ampulü ayarlı bir anahtara bağladı. Anahtarı çevirdikçe '
+      'telin rengi değişiyor.',
+ 'p': [("Melis'in modelinde ampulün teli neyi temsil eder? Bağımsız ve bağımlı değişkenleri yazınız.",
+        'Tel, yıldızın yüzeyini temsil eder. Bağımsız değişken: telin sıcaklığı (anahtarın ayarı). Bağımlı değişken: telin rengi.',
+        3,
+        'Temsili doğru yazıp değişkenlerden yalnız birini belirten öğrenciye 2 puan verilir.'),
+       ("Melis'in deneyi nasıl yapması gerektiğini adım adım yazınız.",
+        'Oda karartılır. Anahtar en düşük ayardan başlayarak kademe kademe artırılır. Her kademede telin rengi not edilir ve kızılötesi termometreyle ampulün yüzey '
+        'sıcaklığı ölçülür. Sonuçlar renk-sıcaklık tablosuna yazılır.',
+        4,
+        "Kademe kademe artırma ve renk kaydını içeren ama sıcaklık ölçümünü belirtmeyen plana 3 puan; yalnız 'anahtarı çevirip bakar' yazana 1 puan verilir."),
+       ('Deneyin beklenen sonucunu yıldızların rengiyle ilişkilendiriniz ve modelin bir sınırlılığını yazınız.',
+        'Sıcaklık arttıkça tel kırmızıdan turuncuya, sarıya ve beyaza döner. Yıldızlarda da yüzey sıcaklığı arttıkça renk kırmızıdan maviye doğru değişir. Sınırlılık: '
+        'Ampul teli mavi renge ulaşacak kadar ısıtılamaz; yıldızların sıcaklıkları çok daha yüksektir.',
+        3,
+        'Sonucu ve ilişkilendirmeyi yazıp sınırlılığı yazmayan öğrenciye 2 puan verilir.')]})
 
-o(tip="deney tasarlama",z="orta",g="P42",
-  k="Bulutsunun büzülürken ısınmasını modellemek isteyen bir grup, ucu kapalı bir bisiklet pompasını farklı sayıda pompaladı ve pompanın ucundaki sıcaklığı ölçtü.",
-  p=[("Tablodaki verilere göre pompalama sayısı ile sıcaklık arasında nasıl bir ilişki vardır?",
-      "Pompalama sayısı arttıkça sıcaklık artmıştır: 0 pompalamada 22 °C, 40 pompalamada 36 °C ölçülmüştür.",3,
-      "İlişkiyi doğru yazıp verilerden örnek vermeyen öğrenciye 2 puan verilir."),
-     ("Bu modelde pompanın içindeki havanın sıkıştırılması gerçekte neyi temsil eder?",
-      "Bulutsudaki gaz ve tozun kütle çekimiyle büzülüp sıkışmasını; sıkışan gazın ısınması önyıldızın merkezinin ısınmasını temsil eder.",3,
-      "Büzülmeyi yazıp ısınma ile ilişkilendirmeyen öğrenciye 2 puan verilir."),
-     ("Grup, sıcaklığın pompalama hızına bağlı olup olmadığını da araştırmak istiyor. Bu araştırma için bir deney planı yazınız.",
-      "Pompalama sayısı (ör. 30) sabit tutulur; bir denemede yavaş (ör. 1 dakikada), diğerinde hızlı (ör. 15 saniyede) pompalanır. Aynı termometreyle başlangıç ve son sıcaklıklar ölçülüp karşılaştırılır; denemeler arasında pompa oda sıcaklığına soğutulur.",4,
-      "Hızı değiştirip pompalama sayısının sabit tutulacağını belirtmeyen plana 2 puan; başlangıç sıcaklığının eşitlenmesini belirtmeyen ama diğer koşulları doğru veren plana 3 puan verilir.")])
+O.append({'tip': 'deney tasarlama',
+ 'z': 'orta',
+ 'g': 'P42',
+ 'k': 'Bulutsunun büzülürken ısınmasını modellemek isteyen bir grup, ucu kapalı bir bisiklet pompasını farklı sayıda pompaladı ve pompanın ucundaki sıcaklığı ölçtü.',
+ 'p': [('Tablodaki verilere göre pompalama sayısı ile sıcaklık arasındaki ilişkiyi yazınız.',
+        'Pompalama sayısı arttıkça sıcaklık artmıştır: 0 pompalamada 22 °C, 40 pompalamada 36 °C ölçülmüştür.',
+        3,
+        'İlişkiyi doğru yazıp verilerden örnek vermeyen öğrenciye 2 puan verilir.'),
+       ('Bu modelde pompanın içindeki havanın sıkıştırılmasının gerçekte neyi temsil ettiğini açıklayınız.',
+        'Bulutsudaki gaz ve tozun kütle çekimiyle büzülüp sıkışmasını; sıkışan gazın ısınması önyıldızın merkezinin ısınmasını temsil eder.',
+        3,
+        'Büzülmeyi yazıp ısınma ile ilişkilendirmeyen öğrenciye 2 puan verilir.'),
+       ('Grup, sıcaklığın pompalama hızına bağlı olup olmadığını da araştırmak istiyor. Bu araştırma için bir deney planı yazınız.',
+        'Pompalama sayısı (ör. 30) sabit tutulur; bir denemede yavaş (ör. 1 dakikada), diğerinde hızlı (ör. 15 saniyede) pompalanır. Aynı termometreyle başlangıç ve son '
+        'sıcaklıklar ölçülüp karşılaştırılır; denemeler arasında pompa oda sıcaklığına soğutulur.',
+        4,
+        'Hızı değiştirip pompalama sayısının sabit tutulacağını belirtmeyen plana 2 puan; başlangıç sıcaklığının eşitlenmesini belirtmeyen ama diğer koşulları doğru '
+        'veren plana 3 puan verilir.')]})
 
-o(tip="karşılaştırma",z="zor",g="P39",
-  k="Uzay temalı bir sergideki iki panelde, büyük kütleli yıldızların yaşamının sonunda oluşabilen iki gök cismi çizilmiştir. Panellerin altına aynı ölçekte Dünya da çizilmiştir.",
-  p=[("1 ve 2 numaralı panellerde gösterilen gök cisimlerinin adlarını yazınız.",
-      "1: Kara delik, 2: Nötron yıldızı.",2,
-      "Yalnız birini doğru yazan öğrenciye 1 puan verilir."),
-     ("İki gök cismini oluşum ve görünüş bakımından karşılaştırınız.",
-      "İkisi de büyük kütleli yıldızların süpernova patlamasından sonra çöken çekirdekten oluşur. Kara delik, kütlesi daha büyük yıldızlardan oluşur ve ışık bile kaçamadığı için siyah görünür; nötron yıldızı ise küçük, çok yoğun ve ışın yayan bir cisimdir.",4,
-      "Ortak oluşumu yazıp farkı yazmayan ya da yalnız farkı yazan öğrenciye 2 puan verilir."),
-     ("Panellerdeki Dünya çizimine göre nötron yıldızının büyüklüğü hakkında ne söylenebilir? Bu durum onun yoğunluğu hakkında neyi gösterir?",
-      "Nötron yıldızı Dünya'dan çok küçüktür (yaklaşık bir şehir büyüklüğünde). Buna karşın kütlesi Güneş'inkinden fazla olabildiği için çok yoğun bir cisimdir.",4,
-      "Büyüklüğü doğru yazıp yoğunlukla ilişkilendirmeyen öğrenciye 2 puan verilir.")])
+O.append({'tip': 'karşılaştırma',
+ 'z': 'zor',
+ 'g': 'P39',
+ 'k': 'Uzay temalı bir sergideki iki panelde, büyük kütleli yıldızların yaşamının sonunda oluşabilen iki gök cismi çizilmiştir. Panellerin altına karşılaştırma için '
+      'Dünya da çizilmiştir (büyüklükler tam ölçekli değildir).',
+ 'p': [('1 ve 2 numaralı panellerde gösterilen gök cisimlerinin adlarını yazınız.',
+        '1: Kara delik, 2: Nötron yıldızı.',
+        2,
+        'Yalnız birini doğru yazan öğrenciye 1 puan verilir.'),
+       ('İki gök cismini oluşum ve görünüş bakımından karşılaştırınız.',
+        'İkisi de büyük kütleli yıldızların süpernova patlamasından sonra çöken çekirdekten oluşur. Kara delik, kütlesi daha büyük yıldızlardan oluşur ve ışık bile '
+        'kaçamadığı için siyah görünür; nötron yıldızı ise küçük, çok yoğun ve ışın yayan bir cisimdir.',
+        4,
+        'Ortak oluşumu yazıp farkı yazmayan ya da yalnız farkı yazan öğrenciye 2 puan verilir.'),
+       ('Panellerdeki Dünya çizimini kullanarak nötron yıldızının büyüklüğünü yorumlayınız ve bu durumun yoğunluğu hakkında ne gösterdiğini yazınız.',
+        "Nötron yıldızı Dünya'dan çok küçüktür (yaklaşık bir şehir büyüklüğünde). Buna karşın kütlesi Güneş'inkinden fazla olabildiği için çok yoğun bir cisimdir.",
+        4,
+        'Büyüklüğü doğru yazıp yoğunlukla ilişkilendirmeyen öğrenciye 2 puan verilir.')]})
 
-o(tip="hata bulma",z="orta",g="P41",
-  k="Sınıf panosuna asılan bir afişte, yıldızların yaşamı yalnız resimler ve oklarla anlatılmıştır. Afişin üst sırası büyük kütleli, alt sırası küçük kütleli yıldızların yaşamını göstermektedir.",
-  p=[("Afişin üst sırasındaki resimleri sırasıyla adlandırınız.",
-      "Bulutsu → Önyıldız → Büyük kütleli (mavi) yıldız → Kırmızı süperdev → Süpernova → Nötron yıldızı.",4,
-      "Altı resimden dördünü ya da beşini doğru adlandıran öğrenciye 3 puan, ikisini ya da üçünü doğru adlandırana 2 puan verilir."),
-     ("Afişin alt sırası hangi evreden ayrılmaktadır? Bu ayrılmanın nedeni nedir?",
-      "Önyıldız evresinden ayrılmaktadır; çünkü yıldızın izleyeceği yol başlangıçtaki kütlesine bağlıdır.",3,
-      "Ayrıldığı evreyi doğru yazıp nedeni yazmayan öğrenciye 1 puan verilir."),
-     ("Afişte kara delik gösterilmemiştir. Afişi daha eksiksiz hâle getirmek için kara deliği nereye ve nasıl eklersiniz?",
-      "Süpernova resminden çıkan ikinci bir okla, nötron yıldızının yanına eklenir; okun yanına 'kütle çok büyükse' açıklaması konur.",3,
-      "Kara deliği süpernovadan sonra ekleyip kütle koşulunu belirtmeyen öğrenciye 2 puan verilir.")])
+O.append({'tip': 'hata bulma',
+ 'z': 'orta',
+ 'g': 'P41',
+ 'k': 'Sınıf panosuna asılan bir afişte, yıldızların yaşamı yalnız resimler ve oklarla anlatılmıştır. Afişin üst sırası büyük kütleli, alt sırası küçük kütleli '
+      'yıldızların yaşamını göstermektedir.',
+ 'p': [('Afişin üst sırasındaki resimleri sırasıyla adlandırınız.',
+        'Bulutsu → Önyıldız → Büyük kütleli (mavi) yıldız → Kırmızı süperdev → Süpernova → Nötron yıldızı.',
+        4,
+        'Altı resimden dördünü ya da beşini doğru adlandıran öğrenciye 3 puan, ikisini ya da üçünü doğru adlandırana 2 puan verilir.'),
+       ('Afişin alt sırasının hangi evreden ayrıldığını ve bunun nedenini yazınız.',
+        'Önyıldız evresinden ayrılmaktadır; çünkü yıldızın izleyeceği yol başlangıçtaki kütlesine bağlıdır.',
+        3,
+        'Ayrıldığı evreyi doğru yazıp nedeni yazmayan öğrenciye 1 puan verilir.'),
+       ('Afişte kara delik gösterilmemiştir. Afişi daha eksiksiz hâle getirmek için kara deliği nereye ve nasıl eklersiniz?',
+        "Süpernova resminden çıkan ikinci bir okla, nötron yıldızının yanına eklenir; okun yanına 'kütle çok büyükse' açıklaması konur.",
+        3,
+        'Kara deliği süpernovadan sonra ekleyip kütle koşulunu belirtmeyen öğrenciye 2 puan verilir.')]})
 
-o(tip="veri yorumlama",z="kolay",g="P44",
-  k="Bir planetaryum broşüründe, Güneş'in bugünkü hâli ile gelecekte geçireceği iki evredeki yaklaşık çapları ve yüzey renkleri verilmiştir.",
-  p=[("Tablodaki verilere göre Güneş'in çapı kırmızı dev evresinde ve beyaz cüce evresinde nasıl değişecektir?",
-      "Kırmızı dev evresinde bugünkünün yaklaşık 100 katına çıkacak, beyaz cüce evresinde ise bugünkünün yaklaşık 100'de 1'ine (0,01) inecektir.",3,
-      "Yalnız bir evredeki değişimi doğru yazan öğrenciye 1 puan; yönleri doğru ('büyür', 'küçülür') yazıp oranları vermeyen öğrenciye 2 puan verilir."),
-     ("Kırmızı dev evresinde Güneş'in yüzey renginin kırmızıya dönmesi yüzey sıcaklığı hakkında ne gösterir?",
-      "Yüzey sıcaklığının bugünkünden düşük olacağını gösterir; kırmızı yıldızların yüzey sıcaklığı sarı yıldızlarınkinden düşüktür.",3,
-      "'Değişir' deyip yönünü belirtmeyen öğrenciye puan verilmez; yönü doğru yazıp gerekçesiz bırakan öğrenciye 2 puan verilir."),
-     ("Kırmızı dev ile beyaz cüce evreleri arasında hangi evre yer alır? Bu evrede ne olur?",
-      "Gezegenimsi bulutsu; Güneş dış katmanlarını uzaya atar ve ortada beyaz cüce olacak çekirdek kalır.",3,
-      "Evrenin adını yazıp açıklamayan öğrenciye 2 puan verilir.")])
+O.append({'tip': 'veri yorumlama',
+ 'z': 'kolay',
+ 'g': 'P44',
+ 'k': "Bir planetaryum broşüründe, Güneş'in bugünkü hâli ile gelecekte geçireceği iki evredeki yaklaşık çapları ve yüzey renkleri verilmiştir.",
+ 'p': [("Tablodaki verilere göre Güneş'in çapının kırmızı dev ve beyaz cüce evrelerinde nasıl değişeceğini yazınız.",
+        "Kırmızı dev evresinde bugünkünün yaklaşık 100 katına çıkacak, beyaz cüce evresinde ise bugünkünün yaklaşık 100'de 1'ine (0,01) inecektir.",
+        3,
+        "Yalnız bir evredeki değişimi doğru yazan öğrenciye 1 puan; yönleri doğru ('büyür', 'küçülür') yazıp oranları vermeyen öğrenciye 2 puan verilir."),
+       ("Kırmızı dev evresinde Güneş'in yüzey renginin kırmızıya dönmesinin yüzey sıcaklığı hakkında ne gösterdiğini açıklayınız.",
+        'Yüzey sıcaklığının bugünkünden düşük olacağını gösterir; kırmızı yıldızların yüzey sıcaklığı sarı yıldızlarınkinden düşüktür.',
+        3,
+        "'Değişir' deyip yönünü belirtmeyen öğrenciye puan verilmez; yönü doğru yazıp gerekçesiz bırakan öğrenciye 2 puan verilir."),
+       ('Kırmızı dev ile beyaz cüce evreleri arasında yer alan evreyi ve bu evrede ne olduğunu yazınız.',
+        'Gezegenimsi bulutsu; Güneş dış katmanlarını uzaya atar ve ortada beyaz cüce olacak çekirdek kalır.',
+        3,
+        'Evrenin adını yazıp açıklamayan öğrenciye 2 puan verilir.')]})
 
-o(tip="ışık yılı yorumlama",z="zor",g="P46",
-  k="Kış aylarında güney gökyüzünde kolayca görülen Avcı takımyıldızında yer alan Betelgeuse, bir kırmızı süperdevdir. Takımyıldızın çizimi ve Betelgeuse'a ilişkin bilgiler verilmiştir.",
-  p=[("Betelgeuse'un kırmızı renkli olması yüzey sıcaklığı hakkında ne gösterir? Betelgeuse hangi kütledeki yıldızlar grubundadır?",
-      "Kırmızı renk, yüzey sıcaklığının düşük olduğunu gösterir. Betelgeuse kırmızı süperdev olduğu için büyük kütleli bir yıldızdır.",3,
-      "İki bilgiden yalnız birini doğru yazan öğrenciye 1 puan; sıcaklığı doğru yazıp kütleyi gerekçesiz yazana 2 puan verilir."),
-     ("Bu gece Betelgeuse'a baktığımızda gördüğümüz ışık yıldızdan ne zaman çıkmıştır? Açıklayınız.",
-      "Yaklaşık 550 yıl önce çıkmıştır. Işık yılı, ışığın bir yılda aldığı yoldur; 550 ışık yılı uzaklıktan gelen ışığın Dünya'ya ulaşması 550 yıl sürer.",4,
-      "'550 yıl önce' yazıp ışık yılı kavramıyla açıklamayan öğrenciye 2 puan verilir."),
-     ("Betelgeuse'un yaşamının sonunda hangi evrelerden geçmesi beklenir?",
-      "Süpernova olarak patlaması, ardından geride nötron yıldızı ya da kütlesine bağlı olarak kara delik kalması beklenir.",3,
-      "Süpernovayı yazıp sonraki evreyi yazmayan öğrenciye 2 puan verilir.")])
+O.append({'tip': 'ışık yılı yorumlama',
+ 'z': 'zor',
+ 'g': 'P75',
+ 'kurgu': 'KG1',
+ 'islev': 'Öğrenci süpernovaların görüldüğü yılları ve uzaklıklarını yalnız görselden alır.',
+ 'k': 'Bilim tarihi kitabında Dünya\'dan gözlenmiş üç süpernovanın kayıtlarını bulan Ayaz, bunları görüldükleri yıla göre sıraladı ve "İlk patlayan yıldız K\'dir." diye '
+      'not düştü.',
+ 'p': [('K süpernovasının 1054 yılında görülen ışığının yıldızdan yaklaşık kaç yıl önce yola çıktığını, ışık yılı kavramını kullanarak açıklayınız.',
+        "1054'ten yaklaşık 6 500 yıl önce yola çıkmıştır. Işık yılı, ışığın bir yılda aldığı yoldur; 6 500 ışık yılı uzaktan gelen ışık bu yolu 6 500 yılda alır.",
+        3,
+        '6 500 yılı yazıp ışık yılının uzaklık olduğunu belirtmeyen öğrenciye 2 puan verilir.'),
+       ("Ayaz'ın notunu tablodaki uzaklıkları kullanarak değerlendiriniz ve üç yıldızı gerçekte patladıkları sıraya koyunuz.",
+        'Not yanlıştır; önce görülmek önce patlamak anlamına gelmez. Işığı en uzun yoldan gelen M yaklaşık 12 milyon yıl, L yaklaşık 168 000 yıl, K yaklaşık 7 500 yıl '
+        'önce patlamıştır. Sıra: M, L, K.',
+        4,
+        'Notun yanlış olduğunu gerekçesiyle yazıp sıralamayı yapmayan öğrenciye 2 puan; yalnız doğru sırayı yazan öğrenciye 2 puan verilir.'),
+       ('Bu üç yıldızın patlamadan önceki kütlesiyle ilgili ortak bir çıkarımı, gerekçesiyle yazınız.',
+        'Üçü de büyük kütleliydi; kütlesi büyük yıldızlar yaşamlarının sonunda süpernova olarak patlar, Güneş gibi küçük kütleli yıldızlar bu yolu izlemez.',
+        3,
+        'Büyük kütleli olduklarını yazıp süpernovayla ilişkilendirmeyen öğrenciye 1 puan verilir.')]})
 
-o(tip="görüş değerlendirme",z="kolay",
-  k="Sınıftaki canlandırma çalışmasında iki öğrenci rollerini şöyle tanıttı:\nKerem (beyaz cüce): \"Ben büyük kütleli bir yıldızın süpernova patlamasından geriye kaldım.\"\nAyşe (önyıldız): \"Ben bir gaz ve toz bulutunun büzülmesiyle oluştum; merkezim ısındıkça yıldız olmaya yaklaşıyorum.\"",
-  p=[("Hangi öğrencinin tanıtımı bilimsel olarak doğrudur? Gerekçesiyle yazınız.",
-      "Ayşe'nin tanıtımı doğrudur; önyıldız bulutsunun büzülmesiyle oluşur ve merkezi ısındıkça enerji üretimine yaklaşır.",3,
-      "Ayşe'yi seçip gerekçe yazmayan öğrenciye 1 puan verilir."),
-     ("Kerem'in tanıtımını düzelterek yazınız.",
-      "\"Ben küçük kütleli bir yıldızın kırmızı dev evresinden sonra dış katmanlarını uzaya atmasıyla (gezegenimsi bulutsu) geriye kalan küçük ve sıcak çekirdeğim.\"",4,
-      "Küçük kütleli yıldızı yazıp gezegenimsi bulutsu evresini belirtmeyen öğrenciye 2 puan verilir."),
-     ("Kerem'in tanıtımındaki bilgi hangi gök cisimleri için doğru olurdu?",
-      "Nötron yıldızı ya da kara delik için doğru olurdu.",2,
-      "Yalnız birini yazan öğrenciye 1 puan verilir.")])
+O.append({'tip': 'görüş değerlendirme',
+ 'z': 'kolay',
+ 'kurgu': 'KG18',
+ 'k': 'Bir bilim dergisinin internet sayfasında "Yıldızlar ölünce ne olur?" yazısının altına iki okur yorum bıraktı.\n'
+      'Cemre: "Ölen yıldızın maddesi tamamen yok olur, uzayda ondan hiçbir şey kalmaz."\n'
+      'Poyraz: "Yıldızın maddesinin bir bölümü uzaya karışır ve yeni bir yıldızın yapısına katılabilir."',
+ 'p': [('Bilimsel bilgiyle uyumlu olan yorumu seçiniz ve gerekçenizi yazınız.',
+        "Poyraz'ın yorumu uyumludur. Yıldızın dış katmanları gezegenimsi bulutsu ya da süpernova ile uzaya yayılır; bu gaz ve toz yeni bulutsulara karışıp yeni "
+        'yıldızlara katılabilir.',
+        3,
+        "Poyraz'ı seçip maddenin uzaya nasıl yayıldığını yazmayan öğrenciye 1 puan verilir."),
+       ("Cemre'nin yorumunu çürüten iki örneği, biri küçük biri büyük kütleli yıldız için olmak üzere yazınız.",
+        'Küçük kütleli yıldızdan geriye beyaz cüce ve çevresinde yayılan gaz kabuğu kalır. Büyük kütleli yıldızdan geriye nötron yıldızı ya da kara delik ve süpernova '
+        'kalıntısı kalır.',
+        4,
+        'Yalnız bir kütle için doğru örnek yazan öğrenciye 2 puan; iki cismi yazıp hangi kütleye ait olduğunu belirtmeyen öğrenciye 2 puan verilir.'),
+       ("Cemre'nin yorumunu bilimsel bilgiye uygun tek bir cümleyle yeniden yazınız.",
+        'Örneğin: "Ölen yıldızın maddesinin bir bölümü uzaya yayılır, kalan bölümü küçük ve yoğun bir gök cismi oluşturur."',
+        2,
+        'Yalnız uzaya yayılan bölümü ya da yalnız geride kalan cismi yazan öğrenciye 1 puan verilir.')]})
 
-o(tip="kavram yapılandırma",z="orta",
-  k="Fen dersinde öğrencilerden, yıldızların yaşamıyla ilgili kavramları \"doğum\", \"yaşam\" ve \"ölüm\" başlıkları altında gruplandırmaları istendi. Kavramlar: bulutsu, önyıldız, kırmızı dev, kırmızı süperdev, beyaz cüce, nötron yıldızı, kara delik, süpernova, gezegenimsi bulutsu.",
-  p=[("\"Doğum\" başlığı altına yazılacak kavramlar hangileridir? Bu kavramlar hangi yıldızlar için geçerlidir?",
-      "Bulutsu ve önyıldız; bütün yıldızlar (küçük ve büyük kütleli) için geçerlidir.",3,
-      "Kavramları doğru yazıp hangi yıldızlar için geçerli olduğunu belirtmeyen öğrenciye 2 puan verilir."),
-     ("\"Ölüm\" başlığı altındaki kavramları, küçük kütleli ve büyük kütleli yıldızlar olarak ikiye ayırınız.",
-      "Küçük kütleli: gezegenimsi bulutsu, beyaz cüce. Büyük kütleli: süpernova, nötron yıldızı, kara delik.",4,
-      "Bir kavramı yanlış gruba koyan öğrenciye 3 puan, iki kavramı yanlış gruba koyana 2 puan verilir."),
-     ("Kırmızı dev ve kırmızı süperdev hangi başlığa yazılmalıdır? Nedenini açıklayınız.",
-      "\"Yaşam\" başlığına (ya da yaşamın son dönemine) yazılmalıdır; çünkü bu evreler yıldızın yakıtı azaldıktan sonra ama ölmeden önce geçirdiği şişme evreleridir.",3,
-      "Doğru başlığı yazıp gerekçe vermeyen öğrenciye 1 puan verilir; 'ölüm' başlığına yazıp yakıtın azaldığı geç evre olduğunu açıklayan öğrenciye 2 puan verilir.")])
+O.append({'tip': 'kavram yapılandırma',
+ 'z': 'orta',
+ 'kurgu': 'KG8',
+ 'k': 'Nil ile Eren "Yıldız Yolu" adlı kart oyununu oynuyor. Kazanmak için eldeki altı kartla bir yıldızın doğumundan ölümüne kadar eksiksiz bir yol kurmak gerekiyor; '
+      "her oyuncu bir kez kart değiştirebiliyor. Nil'in elindeki kartlar şunlar: beyaz cüce, kırmızı süperdev, bulutsu, küçük kütleli yıldız, gezegenimsi bulutsu, "
+      'önyıldız.',
+ 'p': [("Nil'in değiştirmesi gereken kartı ve yerine alması gereken kartı gerekçesiyle yazınız.",
+        'Kırmızı süperdev kartını verip kırmızı dev kartını almalıdır; elindeki yol küçük kütleli yıldıza aittir, kırmızı süperdev ise büyük kütleli yıldızlarda '
+        'görülür.',
+        3,
+        'Verilecek kartı doğru seçip yerine alınacak kartı yazmayan öğrenciye 1 puan; iki kartı doğru yazıp gerekçe vermeyen öğrenciye 2 puan verilir.'),
+       ("Kart değişiminden sonra Nil'in kuracağı yolu baştan sona sıralayınız.",
+        'Bulutsu, önyıldız, küçük kütleli yıldız, kırmızı dev, gezegenimsi bulutsu, beyaz cüce.',
+        3,
+        'Yalnız iki komşu kartın yerini karıştıran öğrenciye 2 puan; başlangıcı ve sonu doğru, ortası karışık olan sıraya 1 puan verilir.'),
+       ("Eren büyük kütleli bir yıldızın yolunu kuruyor. Nil'in ilk elindeki kartlardan Eren'in de kullanabileceklerini nedeniyle yazınız.",
+        'Bulutsu ve önyıldız, bütün yıldızların ortak başlangıcı olduğu için; kırmızı süperdev de büyük kütleli yıldızların evresi olduğu için kullanılabilir.',
+        4,
+        'Üç karttan ikisini nedeniyle yazan öğrenciye 3 puan, yalnız birini nedeniyle yazan öğrenciye 1 puan verilir.')]})
 
-o(tip="veriye dayalı tahmin",z="zor",g="P43",
-  k="Gök bilimciler, iki yıldız kümesinde ana evredeki yıldızları renklerine göre saydı. Her kümedeki yıldızlar aynı bulutsuda yaklaşık aynı zamanda doğmuştur. Ana evredeki mavi yıldızlar büyük kütleli, turuncu ve kırmızı yıldızlar ise küçük kütleli yıldızlardır.",
-  p=[("Sütun grafiğine göre iki küme arasındaki en belirgin fark nedir?",
-      "A kümesinde 12 mavi ve 20 beyaz yıldız vardır; B kümesinde mavi yıldız hiç yoktur, beyaz yıldız yalnız 2 tanedir.",3,
-      "Farkı 'B'de mavi yıldız yok' biçiminde yazıp sayılarla desteklemeyen öğrenciye 2 puan verilir."),
-     ("Hangi kümenin daha yaşlı olduğunu tahmin ediniz ve tahmininizi yıldızların kütlesi ile ana evre süresi arasındaki ilişkiye dayandırınız.",
-      "B kümesi daha yaşlıdır. Büyük kütleli mavi yıldızlar yakıtlarını hızla tükettiği için ana evrede kısa kalır. B kümesindeki mavi yıldızlar ana evreyi çoktan bitirmiş olmalıdır; A kümesinde ise hâlâ ana evrededirler.",4,
-      "B'yi seçip yalnız 'mavi yıldızı yok' diyen öğrenciye 2 puan; kütle ile yaşam süresi ilişkisini yazıp mavi yıldızların ana evreyi bitirdiği sonucunu açıkça bağlamayan öğrenciye 3 puan verilir."),
-     ("B kümesindeki mavi yıldızların bugün hangi evrelerde ya da hangi gök cismi olarak bulunabileceğini yazınız.",
-      "Kırmızı süperdev evresinde olabilirler ya da süpernova olarak patlamış ve geride nötron yıldızı veya kara delik bırakmış olabilirler.",3,
-      "Süpernovayı yazıp geride kalan gök cismini yazmayan öğrenciye 2 puan; yalnız 'öldüler' yazana puan verilmez.")])
+O.append({'tip': 'veriye dayalı tahmin',
+ 'z': 'zor',
+ 'g': 'P43',
+ 'k': 'Gök bilimciler, iki yıldız kümesinde ana evredeki yıldızları renklerine göre saydı. Her kümedeki yıldızlar aynı bulutsuda yaklaşık aynı zamanda doğmuştur. Ana '
+      'evredeki mavi yıldızlar büyük kütleli, turuncu ve kırmızı yıldızlar ise küçük kütleli yıldızlardır.',
+ 'p': [('Sütun grafiğine göre iki küme arasındaki en belirgin farkı yazınız.',
+        'A kümesinde 12 mavi ve 20 beyaz yıldız vardır; B kümesinde mavi yıldız hiç yoktur, beyaz yıldız yalnız 2 tanedir.',
+        3,
+        "Farkı 'B'de mavi yıldız yok' biçiminde yazıp sayılarla desteklemeyen öğrenciye 2 puan verilir."),
+       ('Hangi kümenin daha yaşlı olduğunu tahmin ediniz ve tahmininizi yıldızların kütlesi ile ana evre süresi arasındaki ilişkiye dayandırınız.',
+        'B kümesi daha yaşlıdır. Büyük kütleli mavi yıldızlar yakıtlarını hızla tükettiği için ana evrede kısa kalır. B kümesindeki mavi yıldızlar ana evreyi çoktan '
+        'bitirmiş olmalıdır; A kümesinde ise hâlâ ana evrededirler.',
+        4,
+        "B'yi seçip yalnız 'mavi yıldızı yok' diyen öğrenciye 2 puan; kütle ile yaşam süresi ilişkisini yazıp mavi yıldızların ana evreyi bitirdiği sonucunu açıkça "
+        'bağlamayan öğrenciye 3 puan verilir.'),
+       ('B kümesindeki mavi yıldızların bugün hangi evrelerde ya da hangi gök cismi olarak bulunabileceğini yazınız.',
+        'Kırmızı süperdev evresinde olabilirler ya da süpernova olarak patlamış ve geride nötron yıldızı veya kara delik bırakmış olabilirler.',
+        3,
+        "Süpernovayı yazıp geride kalan gök cismini yazmayan öğrenciye 2 puan; yalnız 'öldüler' yazana puan verilmez.")]})
 
-o(tip="gözlem yorumlama",z="orta",g="P45",
-  k="Bir gözlemevi, gökyüzünün aynı küçük bölgesini yıllarca fotoğrafladı. Birinci fotoğrafta sönük kırmızımsı bir yıldız, bir yıl sonraki fotoğrafta aynı yerde çevresindeki bütün yıldızlardan parlak bir ışık, yirmi yıl sonraki fotoğrafta ise aynı yerde dışa doğru yayılan düzensiz bir gaz bulutu ve ortasında çok küçük bir nokta görülüyor.",
-  p=[("Fotoğraflardaki değişime göre bu bölgede hangi olay gerçekleşmiştir? Gerekçesiyle yazınız.",
-      "Süpernova patlaması gerçekleşmiştir. Yıldız kısa sürede çevresindeki bütün yıldızlardan parlak hâle gelmiş, ardından dışa doğru yayılan gaz kalıntısı oluşmuştur.",3,
-      "Olayın adını doğru yazıp fotoğraflardaki kanıtı (ani parlama ya da dışa yayılan gaz) belirtmeyen öğrenciye 1 puan verilir."),
-     ("Birinci fotoğraftaki kırmızımsı yıldız patlamadan önce hangi evrede olabilir? Bu yıldızın kütlesi hakkında ne söylenebilir?",
-      "Kırmızı süperdev evresinde olabilir; süpernova olarak patladığına göre büyük kütleli bir yıldızdır.",3,
-      "Büyük kütleli olduğunu yazıp evreyi 'kırmızı dev' olarak yazan öğrenciye 2 puan verilir."),
-     ("Üçüncü fotoğraftaki küçük nokta ne olabilir? Güneş'in yaşamının sonunda böyle bir görüntünün oluşmayacağını açıklayınız.",
-      "Çöken çekirdekten oluşan nötron yıldızı olabilir. Güneş küçük kütleli olduğu için süpernova olarak patlamaz; dış katmanlarını yavaşça atarak gezegenimsi bulutsu oluşturur ve geride beyaz cüce kalır.",4,
-      "Noktayı doğru adlandırıp Güneş açıklamasını yapmayan öğrenciye 2 puan; Güneş açıklamasını yapıp noktayı 'beyaz cüce' olarak yazana 2 puan verilir.")])
+O.append({'tip': 'gözlem yorumlama',
+ 'z': 'orta',
+ 'g': 'P45',
+ 'k': 'Bir gözlemevi, gökyüzünün aynı küçük bölgesini yıllarca fotoğrafladı. Birinci fotoğrafta sönük kırmızımsı bir yıldız, bir yıl sonraki fotoğrafta aynı yerde '
+      'çevresindeki bütün yıldızlardan parlak bir ışık, yirmi yıl sonraki fotoğrafta ise aynı yerde dışa doğru yayılan düzensiz bir gaz bulutu ve ortasında çok küçük '
+      'bir nokta görülüyor.',
+ 'p': [('Fotoğraflardaki değişime göre bu bölgede hangi olay gerçekleşmiştir? Gerekçesiyle yazınız.',
+        'Süpernova patlaması gerçekleşmiştir. Yıldız kısa sürede çevresindeki bütün yıldızlardan parlak hâle gelmiş, ardından dışa doğru yayılan gaz kalıntısı '
+        'oluşmuştur.',
+        3,
+        'Olayın adını doğru yazıp fotoğraflardaki kanıtı (ani parlama ya da dışa yayılan gaz) belirtmeyen öğrenciye 1 puan verilir.'),
+       ('Birinci fotoğraftaki kırmızımsı yıldızın patlamadan önce bulunduğu evreyi ve kütlesiyle ilgili çıkarımınızı yazınız.',
+        'Kırmızı süperdev evresinde olabilir; süpernova olarak patladığına göre büyük kütleli bir yıldızdır.',
+        3,
+        "Büyük kütleli olduğunu yazıp evreyi 'kırmızı dev' olarak yazan öğrenciye 2 puan verilir."),
+       ("Üçüncü fotoğraftaki küçük nokta ne olabilir? Güneş'in yaşamının sonunda böyle bir görüntünün oluşmayacağını açıklayınız.",
+        'Çöken çekirdekten oluşan nötron yıldızı olabilir. Güneş küçük kütleli olduğu için süpernova olarak patlamaz; dış katmanlarını yavaşça atarak gezegenimsi '
+        'bulutsu oluşturur ve geride beyaz cüce kalır.',
+        4,
+        "Noktayı doğru adlandırıp Güneş açıklamasını yapmayan öğrenciye 2 puan; Güneş açıklamasını yapıp noktayı 'beyaz cüce' olarak yazana 2 puan verilir.")]})

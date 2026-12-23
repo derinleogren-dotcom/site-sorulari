@@ -10,43 +10,49 @@
   {
    "tur": "açık uçlu",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Mert, \"Dünya mutfakları\" sunumunda yemekleri panodaki gibi üç gruba ayırmıştır. Grupların adını panoya yazmamıştır.",
+   "kok": "Otogardaki kayıp eşya görevlisi, rafları yolculara anlatırken eşyaları gruplayacaktır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Mert'in kullandığı ölçütü ve grupların adlarını yazınız.",
-     "beklenen": "Ölçüt: yemeğin ana malzemesi · Gruplar: pirinçle yapılanlar, hamurla (unla) yapılanlar, patatesle yapılanlar",
-     "puan": 6
+     "kok": "<b>Listedeki eşyaları bir ölçüte göre iki gruba ayırıp gruplarınıza ad veriniz.</b>",
+     "beklenen": "Örnek: Giyilenler: atkı, eldiven, şapka. Elektrikli olanlar: telefon, kulaklık, saat. Bütün eşyaları kapsayan tutarlı başka gruplamalar da kabul edilir. Kısmi puan: Grupların adı 2 puan, eşyaların doğru yerleştirilmesi 4 puandır; bir eşya yanlışsa 1 puan düşülür.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Giyilenler: atkı, eldiven, şapka. Elektrikli olanlar: telefon, kulaklık, saat. Bütün eşyaları kapsayan tutarlı başka gruplamalar da kabul edilir.",
+      "kismi": "Grupların adı 2 puan, eşyaların doğru yerleştirilmesi 4 puandır; bir eşya yanlışsa 1 puan düşülür.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Aynı yemekleri sınıflandırmak için kullanılabilecek başka bir ölçüt yazınız.",
-     "beklenen": "Örnek: yemeğin ait olduğu ülke ya da kıta; sıcak ya da soğuk yenmesi",
-     "puan": 6
+     "kok": "<b>Bulunan güneş gözlüğünün gruplarınızdan hangisine gireceğini nedeniyle yazınız.</b>",
+     "beklenen": "Örnek: Giyilenler/takılanlar grubuna girer, çünkü üste takılarak kullanılır ve elektrikle çalışmaz. Kendi ölçütüne uygun her yerleştirme kabul edilir. Kısmi puan: Doğru grup 3 puan, ölçüte dayanan neden 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Giyilenler/takılanlar grubuna girer, çünkü üste takılarak kullanılır ve elektrikle çalışmaz. Kendi ölçütüne uygun her yerleştirme kabul edilir.",
+      "kismi": "Doğru grup 3 puan, ölçüte dayanan neden 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Ölçüt: yemeğin ana malzemesi · Gruplar: pirinçle yapılanlar, hamurla (unla) yapılanlar, patatesle yapılanlar; b) Örnek: yemeğin ait olduğu ülke ya da kıta; sıcak ya da soğuk yenmesi",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6 (ölçüt 3, gruplar 3); b 6 puan.",
-    "sifir": "Ölçüt bulunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Tablo: 1. grup: pilav, suşi, risotto; 2. grup: spagetti, mantı, erişte; 3. grup: kumpir, patates püresi, patates kızartması.",
+    "tur": "kunye",
     "durum": "cizildi",
-    "cizen": "matplotlib (kod)"
+    "cizen": "belge.py"
    },
    "kod": "T6_K13_OYSS_01",
    "ogrenme_ciktisi": "T.K.6.13. Konuşmasında sınıflandırma yapabilme",
    "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · konuşmada sınıflandırma",
    "no": 1,
-   "gorsel": "gorseller/T6_K13_OYSS_01.png"
+   "gorsel": "gorseller/T6_K13_OYSS_01_v2.png",
+   "baglam_alani": "kayıp eşya bölümü",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız bu belgededir; kökte yinelenmez.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -54,122 +60,140 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bu şema \"Enerji kaynakları\" konuşması için hazırlanmıştır. Şemadaki soru işaretli yerler henüz doldurulmamıştır.",
+   "kok": "Sahil temizliğine katılan gençler, topladıklarını kutulara ayırmıştır. Grup sözcüsü bu gruplamayı halka anlatacaktır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Şemadaki soru işaretli yerlere yazılabilecek birer öge yazınız.",
-     "beklenen": "Yenilenebilir: su (hidroelektrik), jeotermal, dalga · Yenilenemez: doğal gaz",
-     "puan": 6
+     "kok": "<b>Gençlerin topladıklarını hangi ölçüte göre ayırdığını yazıp iki kutudan birer örnek veriniz.</b>",
+     "beklenen": "Ölçüt: yapıldıkları malzeme. Örnek: Bir kutuda cam şişe ve kavanoz, birinde plastik şişe ve kapak, birinde metal kutu vardır. Kısmi puan: Ölçüt 3 puan, iki kutudan doğru örnek 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Ölçüt: yapıldıkları malzeme. Örnek: Bir kutuda cam şişe ve kavanoz, birinde plastik şişe ve kapak, birinde metal kutu vardır.",
+      "kismi": "Ölçüt 3 puan, iki kutudan doğru örnek 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Şemanın konuşmaya katkısını açıklayınız.",
-     "beklenen": "Bilgileri ana gruplar ve örnekler hâlinde düzenler; dinleyicinin anlamasını ve hatırlamasını kolaylaştırır.",
-     "puan": 6
+     "kok": "<b>Sözcünün bu gruplamayı anlatacağı bir sınıflandırma cümlesi yazınız.</b>",
+     "beklenen": "Örnek: “Topladığımız çöpleri malzemesine göre cam, plastik ve metal olarak üçe ayırdık.” Kısmi puan: Grupları sayıp ölçütü söylemeyen cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Topladığımız çöpleri malzemesine göre cam, plastik ve metal olarak üçe ayırdık.”",
+      "kismi": "Grupları sayıp ölçütü söylemeyen cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Yenilenebilir: su (hidroelektrik), jeotermal, dalga · Yenilenemez: doğal gaz; b) Bilgileri ana gruplar ve örnekler hâlinde düzenler; dinleyicinin anlamasını ve hatırlamasını kolaylaştırır.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6 (her öge 3); b 6 puan.",
-    "sifir": "Şema yorumlanamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Kavram şeması: merkez Enerji kaynakları; yenilenebilir: güneş, rüzgâr, ?; yenilenemez: kömür, petrol, ?.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "matplotlib (kod)"
+    "cizen": "Claude (kodla çizim) + belge.py"
    },
    "kod": "T6_K13_OYSS_02",
    "ogrenme_ciktisi": "T.K.6.13. Konuşmasında sınıflandırma yapabilme",
    "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · konuşmada sınıflandırma",
    "no": 2,
-   "gorsel": "gorseller/T6_K13_OYSS_02.png"
+   "gorsel": "gorseller/T6_K13_OYSS_02_v2.png",
+   "baglam_alani": "sahil temizliği",
+   "gorsel_islev": "Kutuların içindekiler ve ölçüt yalnız sahnede görülür.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kaya ve Lina, aynı dört yiyeceği (çilek, limon, domates, biber) ikişer gruba ayırmıştır. Gruplamaları tabloda verilmiştir; Lina'nın biberi yeşil biberdir.",
+   "kok": "Yemek yarışmasının sunucusu, yemekleri iki ayrı ölçüte göre gruplayarak tanıtmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Kaya ve Lina'nın kullandığı ölçütleri yazınız.",
-     "beklenen": "Kaya: meyve-sebze olma · Lina: kırmızı olan-olmayan (renk)",
-     "puan": 6
+     "kok": "<b>Birinci ve ikinci gruplamada kullanılan ölçütleri yazınız.</b>",
+     "beklenen": "Birinci gruplama: yemeğin sıcak ya da soğuk yenmesi. İkinci gruplama: içinde et bulunup bulunmaması. Kısmi puan: Her doğru ölçüt 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Birinci gruplama: yemeğin sıcak ya da soğuk yenmesi. İkinci gruplama: içinde et bulunup bulunmaması.",
+      "kismi": "Her doğru ölçüt 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Aynı yiyecekleri üçüncü bir ölçüte göre iki gruba ayırınız.",
-     "beklenen": "Örnek: Ekşi olan: limon · Ekşi olmayan: çilek, domates, biber",
-     "puan": 6
+     "kok": "<b>“Etli yaprak sarma sıcak yenir.” bilgisine göre bu yemeği iki gruplamada da yerine yerleştirip nedenini yazınız.</b>",
+     "beklenen": "Birinci gruplamada mercimek çorbası ve tavuk haşlamanın yanına, çünkü sıcak yenir. İkinci gruplamada tavuk haşlama ile tavuklu salatanın yanına, çünkü içinde et vardır. Kısmi puan: Her gruplamada doğru yer 2 puan, nedeni 1 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Birinci gruplamada mercimek çorbası ve tavuk haşlamanın yanına, çünkü sıcak yenir. İkinci gruplamada tavuk haşlama ile tavuklu salatanın yanına, çünkü içinde et vardır.",
+      "kismi": "Her gruplamada doğru yer 2 puan, nedeni 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Kaya: meyve-sebze olma · Lina: kırmızı olan-olmayan (renk); b) Örnek: Ekşi olan: limon · Ekşi olmayan: çilek, domates, biber",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6 (her ölçüt 3); b 6 puan.",
-    "sifir": "Ölçütler bulunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Tablo: Kaya: 1. grup çilek, limon; 2. grup domates, biber. Lina: 1. grup çilek, domates; 2. grup limon, biber.",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "matplotlib (kod)"
+    "cizen": "belge.py"
    },
    "kod": "T6_K13_OYSS_03",
    "ogrenme_ciktisi": "T.K.6.13. Konuşmasında sınıflandırma yapabilme",
    "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · konuşmada sınıflandırma",
    "no": 3,
-   "gorsel": "gorseller/T6_K13_OYSS_03.png"
+   "gorsel": "gorseller/T6_K13_OYSS_03_v2.png",
+   "baglam_alani": "köy yemekleri",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız bu belgededir; kökte yinelenmez.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "zor",
-   "uyaran": "grafik",
+   "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sınıfta yapılan 25 sunumda müzik aletleri sınıflandırılırken kullanılan ölçütler daire grafikte gösterilmiştir.",
+   "kok": "Yaman, dere kenarından topladığı taşları tanıtacağı konuşmanın metnini yazmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "En çok ve en az kullanılan ölçütleri sayılarıyla yazınız.",
-     "beklenen": "En çok: çalınış biçimi (12) · En az: boyut (2)",
-     "puan": 6
+     "kok": "<b>Metindeki sınıflandırma hatasını nedeniyle yazınız.</b>",
+     "beklenen": "İlk iki grup renge (beyazlar, siyahlar), üçüncü grup büyüklüğe göre kurulmuştur. Ölçüt değiştiği için büyük ve beyaz bir taş iki gruba birden girer. Kısmi puan: “Üçüncü grup yanlış.” deyip nedenini yazmayan cevap 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "İlk iki grup renge (beyazlar, siyahlar), üçüncü grup büyüklüğe göre kurulmuştur. Ölçüt değiştiği için büyük ve beyaz bir taş iki gruba birden girer.",
+      "kismi": "“Üçüncü grup yanlış.” deyip nedenini yazmayan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Yöre ölçütüyle müzik aletlerini sınıflandıran bir cümle kurunuz.",
-     "beklenen": "Örnek: Kemençe Karadeniz'in, zurna ve davul Anadolu düğünlerinin, ud ise Güneydoğu'nun aletleri arasında sayılır.",
-     "puan": 6
+     "kok": "<b>Metindeki 2, 3 ve 4. cümleleri tek ölçüt kullanarak yeniden yazınız.</b>",
+     "beklenen": "Örnek: “Taşlarımı rengine göre üçe ayırdım. Beyazları kıyıdan, siyahları suyun içinden topladım. Üçüncü grupta ise benekli taşlar var.” Yalnız büyüklüğe göre kurulan gruplar da kabul edilir. Kısmi puan: Ölçütün söylenmesi 2 puan, aynı ölçütle kurulan gruplar 4 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Taşlarımı rengine göre üçe ayırdım. Beyazları kıyıdan, siyahları suyun içinden topladım. Üçüncü grupta ise benekli taşlar var.” Yalnız büyüklüğe göre kurulan gruplar da kabul edilir.",
+      "kismi": "Ölçütün söylenmesi 2 puan, aynı ölçütle kurulan gruplar 4 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) En çok: çalınış biçimi (12) · En az: boyut (2); b) Örnek: Kemençe Karadeniz'in, zurna ve davul Anadolu düğünlerinin, ud ise Güneydoğu'nun aletleri arasında sayılır.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6 puan.",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Daire grafik: müzik aletlerini sınıflandırma ölçütü: çalınış biçimi 12, malzeme 6, yöre 5, boyut 2.",
+    "tur": "kitap",
     "durum": "cizildi",
-    "cizen": "matplotlib (kod)"
+    "cizen": "belge.py"
    },
    "kod": "T6_K13_OYSS_04",
    "ogrenme_ciktisi": "T.K.6.13. Konuşmasında sınıflandırma yapabilme",
    "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · konuşmada sınıflandırma",
    "no": 4,
-   "gorsel": "gorseller/T6_K13_OYSS_04.png"
+   "gorsel": "gorseller/T6_K13_OYSS_04_v2.png",
+   "baglam_alani": "taşlar konuşması",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız bu belgededir; kökte yinelenmez.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +201,23 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Farklı Dünyalar\" temasında dünyadaki geleneksel evleri (iglo, çadır, ahşap ev, kerpiç ev, taş ev, ağaç ev vb.) tanıtan bir konuşma metni yazınız. Metninizde bu evleri bir ölçüte göre (örneğin yapıldığı malzeme ya da bulunduğu iklim) en az üç gruba ayırınız; ölçütünüzü açıkça belirtiniz; her gruba en az bir örnek veriniz ve sınıflandırmanızdan bir sonuç çıkararak konuşmanızı bitiriniz. Yazınız en az 8 cümle olsun.",
+   "kok": "Bir gün boyunca evinizde ve sokağınızda duyduğunuz sesleri düşününüz. <b>Bu sesleri kendi seçeceğiniz tek bir ölçüte göre en az üç gruba ayırarak dinleyicilere tanıtan bir konuşma metni yazınız.</b> Ölçütünüzü konuşmanın başında açıkça söyleyiniz, her gruba en az iki örnek veriniz ve sınıflandırmanızdan çıkardığınız bir sonuçla bitiriniz.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Geleneksel evleri tek ölçüte göre en az üç gruba ayıran, örnekli ve sonuçlu en az 8 cümlelik konuşma metni.",
+   "beklenen": "Ölçütü açık (ör. sesin kaynağı: insan, hayvan, makine), en az üç grubu aynı ölçütle kurulmuş, her grupta en az iki örnek bulunan ve sonuçla biten konuşma metni. Örnek sonuç: “Sesleri ayırınca sokağımızda en çok makineleri duyduğumu fark ettim.” Puanlama: ölçüt ve tutarlılık 15, üç grup ve örnekleri 18, sonuç 8, konuşma dili ile yazım ve noktalama 12 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Ölçütün açıkça belirtilmesi 10; üç grup (her biri 5) 15; örnekler 10; tutarlılık (tek ölçüt) 5; sonuç 5; en az 8 cümle 3; yazım-noktalama 5.",
-    "sifir": "Metin yazılmamış."
+    "tam": "Dört ölçütün tamamı: 53 puan.",
+    "kismi": "Ölçüt söylenmemiş ama gruplar tutarlıysa ilk ölçütten 8 puan; her grup ve iki örneği 6 puan, tek örnekli grup 4 puan; sonuç yalnız “teşekkür ederim” ise 2 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 120,
    "kod": "T6_K13_OYSS_05",
    "ogrenme_ciktisi": "T.K.6.13. Konuşmasında sınıflandırma yapabilme",
    "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · konuşmada sınıflandırma",
-   "no": 5
+   "no": 5,
+   "baglam_alani": "sesleri sınıflandırma",
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

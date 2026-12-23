@@ -28,7 +28,7 @@
      "puanlama": {
       "tam": "1.1. TAM PUAN (8 PUAN)",
       "tam_cevap": "Aile S, okul B, futbol takımı B, hastane Y. Her doğru kod 2 puan.",
-      "kismi": "1.1. KISMİ PUAN (4 PUAN): Beklenen cevabın ana fikrini («Aile S, okul B, futbol takımı B, hastane Y») içerip öğelerin bir kısmını eksik bırakan cevaba 4 puan verilir.",
+      "kismi": "1.1. KISMİ PUAN: Her doğru kod 2 puan. Okulu bugün de işaretli olduğu için S kodlayan cevap diğer üç gruptan 6 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -42,7 +42,7 @@
      "puanlama": {
       "tam": "1.2. TAM PUAN (4 PUAN)",
       "tam_cevap": "Doktor, hemşire, sağlık çalışanı vb. (2); fen derslerine çalışmak, bilim ya da sağlık kulübüne katılmak, ilk yardım öğrenmek vb. (2).",
-      "kismi": "1.2. KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («Doktor, hemşire, sağlık çalışanı vb. (2)») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "kismi": "1.2. KISMİ PUAN: Rolü yazıp hazırlığı belirtmeyen ya da hazırlığı yazıp rolü belirtmeyen cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -52,8 +52,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Bazı gruplar sürer, bazıları biter, bazılarına yeni katılınır.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) Aile S, okul B, futbol takımı B, hastane Y. Her doğru kod 2 puan. b) Doktor, hemşire, sağlık çalışanı vb. (2); fen derslerine çalışmak, bilim ya da sağlık kulübüne katılmak, ilk yardım öğrenmek vb. (2).",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O2_01.svg",
@@ -69,7 +69,10 @@
    "no": 1,
    "ogrenme_ciktisi": "SB.6.1.1 Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme",
    "kaynak": "Program SB.6.1.1 · Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü yazıldı",
+   "yama": "f9ee4f3c"
   },
   {
    "tur": "açık uçlu",
@@ -91,7 +94,7 @@
      "puanlama": {
       "tam": "2.1. TAM PUAN (6 PUAN)",
       "tam_cevap": "1→2: bir çocuk katılır; eşler anne ve baba olur. 2→3: ikinci çocuk katılır; ilk çocuk abla/ağabey olur. Her geçiş 3 puan (katılan 1, yeni rol 2).",
-      "kismi": "2.1. KISMİ PUAN (3 PUAN): İşlemi doğru kurup («1→2 – bir çocuk katılır; eşler anne ve baba olur. 2→3 –…») hesaplama hatası yapan cevaba 3 puan verilir.",
+      "kismi": "2.1. KISMİ PUAN: Her geçiş 3 puan: aileye katılan kişi 1, kazanılan yeni rol 2. Yalnız “çocuk doğmuş” yazan geçiş 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -105,7 +108,7 @@
      "puanlama": {
       "tam": "2.2. TAM PUAN (3 PUAN)",
       "tam_cevap": "Dedenin katılmasıyla çekirdek aile geniş aileye dönüşmüştür. 3 puan.",
-      "kismi": "2.2. KISMİ PUAN (1 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 1 puan verilir (tam puan için «Dedenin katılmasıyla çekirdek aile geniş aileye dönüşmüştür. 3 puan»).",
+      "kismi": "2.2. KISMİ PUAN: “Aile kalabalıklaşmış” yazıp dedenin katıldığını ya da geniş aileyi belirtmeyen cevap 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -119,7 +122,7 @@
      "puanlama": {
       "tam": "2.3. TAM PUAN (3 PUAN)",
       "tam_cevap": "Eş, baba ve (dedenin oğluysa) oğul/evlat; dede annenin babasıysa damat da kabul. Her doğru rol 1 puan.",
-      "kismi": "2.3. KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Eş, baba ve (dedenin oğluysa) oğul/evlat; dede annenin…») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "kismi": "2.3. KISMİ PUAN: Eş, baba ve evlat rollerinden her biri 1 puan; yalnız “baba” yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -129,8 +132,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Aileye yeni üyelerin katılması diğer üyelere yeni roller kazandırır.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) 1→2: bir çocuk katılır; eşler anne ve baba olur. 2→3: ikinci çocuk katılır; ilk çocuk abla/ağabey olur. Her geçiş 3 puan (katılan 1, yeni rol 2). b) Dedenin katılmasıyla çekirdek aile geniş aileye dönüşmüştür. 3 puan. c) Eş, baba ve (dedenin oğluysa) oğul/evlat; dede annenin babasıysa damat da kabul. Her doğru rol 1 puan.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O2_02.svg",
@@ -146,7 +149,10 @@
    "no": 2,
    "ogrenme_ciktisi": "SB.6.1.1 Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme",
    "kaynak": "Program SB.6.1.1 · Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü yazıldı",
+   "yama": "f9ee4f3c"
   },
   {
    "tur": "açık uçlu",
@@ -168,7 +174,7 @@
      "puanlama": {
       "tam": "3.1. TAM PUAN (6 PUAN)",
       "tam_cevap": "Kursiyer → gönüllü eğitmen → gençlik meclisi temsilcisi. Her doğru rol 2 puan (sıra yanlışsa toplamdan 2 puan düşülür).",
-      "kismi": "3.1. KISMİ PUAN (2 PUAN): İstenen 3 öğeden her doğru öğe için 2 puan verilir (beklenen öğeler «Kursiyer → gönüllü eğitmen → gençlik meclisi temsilcisi. Her doğru rol 2 puan (sıra yanlışsa toplamdan 2 puan…»).",
+      "kismi": "3.1. KISMİ PUAN: Her doğru rol 2 puan; üç rolü doğru yazıp sırasını karıştıran cevap 4 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -182,7 +188,7 @@
      "puanlama": {
       "tam": "3.2. TAM PUAN (6 PUAN)",
       "tam_cevap": "Kursu bitirip 16 yaşını doldurunca eğitmen olunabilir (3); gönüllü eğitmenler arasından seçimle temsilci olunur (3).",
-      "kismi": "3.2. KISMİ PUAN (3 PUAN): Yargıyı/sonucu doğru verip («Kursu bitirip 16 yaşını doldurunca eğitmen olunabilir (3)») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 3 puan verilir.",
+      "kismi": "3.2. KISMİ PUAN: Eğitmenliğe geçişte yalnız yaşı ya da yalnız kursu bitirmeyi yazan açıklama 1 puan; temsilcilik için seçimi belirten cevap 3 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -192,8 +198,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Aynı grupta deneyim, yaş ve seçimle roller değişir.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) Kursiyer → gönüllü eğitmen → gençlik meclisi temsilcisi. Her doğru rol 2 puan (sıra yanlışsa toplamdan 2 puan düşülür). b) Kursu bitirip 16 yaşını doldurunca eğitmen olunabilir (3); gönüllü eğitmenler arasından seçimle temsilci olunur (3).",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O2_03.svg",
@@ -209,7 +215,10 @@
    "no": 3,
    "ogrenme_ciktisi": "SB.6.1.1 Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme",
    "kaynak": "Program SB.6.1.1 · Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü yazıldı",
+   "yama": "f9ee4f3c"
   },
   {
    "tur": "açık uçlu",
@@ -231,7 +240,7 @@
      "puanlama": {
       "tam": "4.1. TAM PUAN (6 PUAN)",
       "tam_cevap": "Teknoloji, 9 öğrenci (2). Yazılımcı, bilgisayar mühendisi, teknisyen, robotik uzmanı vb. (2 + 2).",
-      "kismi": "4.1. KISMİ PUAN (3 PUAN): İstenen 2 öğeden her doğru öğe için 3 puan verilir (beklenen öğeler «Teknoloji, 9 öğrenci (2). Yazılımcı, bilgisayar mühendisi, teknisyen, robotik uzmanı vb. (2 + 2)»).",
+      "kismi": "4.1. KISMİ PUAN: Teknolojiyi 9 öğrenciyle belirtmek 2 puan; sayı yazılmazsa 1 puan. Alana uygun her meslek 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -245,7 +254,7 @@
      "puanlama": {
       "tam": "4.2. TAM PUAN (6 PUAN)",
       "tam_cevap": "Seçim puanlanmaz. Alana uygun iki rol, örneğin sağlıkta doktor ve gönüllü ilk yardımcı (3 + 3).",
-      "kismi": "4.2. KISMİ PUAN (3 PUAN): İstenen 2 öğeden her doğru öğe için 3 puan verilir (beklenen öğeler «Seçim puanlanmaz. Alana uygun iki rol, örneğin sağlıkta doktor ve gönüllü ilk yardımcı (3 + 3)»).",
+      "kismi": "4.2. KISMİ PUAN: Alana uygun her rol 3 puan. Aynı rolün iki adını yazan cevap (“doktor, hekim”) 3 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -255,8 +264,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Kişi gelecekte dâhil olacağı meslek gruplarını ilgi alanlarına göre seçer.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) Teknoloji, 9 öğrenci (2). Yazılımcı, bilgisayar mühendisi, teknisyen, robotik uzmanı vb. (2 + 2). b) Seçim puanlanmaz. Alana uygun iki rol, örneğin sağlıkta doktor ve gönüllü ilk yardımcı (3 + 3).",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O2_04.svg",
@@ -272,7 +281,10 @@
    "no": 4,
    "ogrenme_ciktisi": "SB.6.1.1 Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme",
    "kaynak": "Program SB.6.1.1 · Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü yazıldı",
+   "yama": "f9ee4f3c"
   },
   {
    "tur": "açık uçlu",
@@ -294,7 +306,7 @@
      "puanlama": {
       "tam": "5.1. TAM PUAN (6 PUAN)",
       "tam_cevap": "Doğru değildir (2). Emeklilikle yalnızca iş yerindeki grup ve çalışan rolü sona erer; dede aile (baba, dede, eş), mahalle gibi gruplarda rollerini sürdürür (4).",
-      "kismi": "5.1. KISMİ PUAN (3 PUAN): Yargıyı/sonucu doğru verip («Doğru değildir (2)») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 3 puan verilir.",
+      "kismi": "5.1. KISMİ PUAN: “Doğru değildir” yargısı 2 puan; gerekçede yalnız işten ayrıldığını yazan cevap 1 puan daha, süren bir grubu (aile, mahalle) rolüyle yazan cevap 4 puan daha alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -308,7 +320,7 @@
      "puanlama": {
       "tam": "5.2. TAM PUAN (6 PUAN)",
       "tam_cevap": "Emekliler derneği – üye; gönüllü kuruluş – gönüllü; mahalle satranç grubu – oyuncu; cami/köy derneği vb. – üye; torunlarıyla geniş aile – dede. Her grup-rol çifti 3 puan.",
-      "kismi": "5.2. KISMİ PUAN (3 PUAN): İşlemi doğru kurup («Emekliler derneği – üye; gönüllü kuruluş – gönüllü; mahalle…») hesaplama hatası yapan cevaba 3 puan verilir.",
+      "kismi": "5.2. KISMİ PUAN: Grup ve rol birlikte 3 puan; rolü yazılmayan grup 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -318,8 +330,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Emeklilik bir rolün sona ermesidir; kişi yeni gruplara katılabilir.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) Doğru değildir (2). Emeklilikle yalnızca iş yerindeki grup ve çalışan rolü sona erer; dede aile (baba, dede, eş), mahalle gibi gruplarda rollerini sürdürür (4). b) Emekliler derneği – üye; gönüllü kuruluş – gönüllü; mahalle satranç grubu – oyuncu; cami/köy derneği vb. – üye; torunlarıyla geniş aile – dede. Her grup-rol çifti 3 puan.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O2_05.svg",
@@ -335,7 +347,10 @@
    "no": 5,
    "ogrenme_ciktisi": "SB.6.1.1 Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme",
    "kaynak": "Program SB.6.1.1 · Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü yazıldı",
+   "yama": "f9ee4f3c"
   },
   {
    "tur": "açık uçlu",
@@ -357,7 +372,7 @@
      "puanlama": {
       "tam": "6.1. TAM PUAN (6 PUAN)",
       "tam_cevap": "Kayak takımından ve mahalledeki futbol grubundan ayrılmıştır (3); yeni okula ve yelken kulübüne katılmıştır (3).",
-      "kismi": "6.1. KISMİ PUAN (3 PUAN): İstenen 2 öğeden her doğru öğe için 3 puan verilir (beklenen öğeler «Kayak takımından ve mahalledeki futbol grubundan ayrılmıştır (3); yeni okula ve yelken kulübüne katılmıştır…»).",
+      "kismi": "6.1. KISMİ PUAN: Ayrıldığı gruplardan birini 3, katıldığı gruplardan birini 3 puan sayınız; yalnız “gruplarını değiştirmiş” yazan cevap 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -371,7 +386,7 @@
      "puanlama": {
       "tam": "6.2. TAM PUAN (6 PUAN)",
       "tam_cevap": "Değişmeyen: aile (evlat) (3); okul değiştiği için \"okul\" kabul edilmez. Yeni: yeni mahalle (komşu), yeni arkadaş grubu, izci grubu vb. (3).",
-      "kismi": "6.2. KISMİ PUAN (3 PUAN): Beklenen cevabın ana fikrini («Değişmeyen») içerip öğelerin bir kısmını eksik bırakan cevaba 3 puan verilir.",
+      "kismi": "6.2. KISMİ PUAN: Aileyi yazıp rolünü (evlat) belirtmeyen cevap bu bölümden 2 puan; yeni grubu yazıp rolünü belirtmeyen cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -381,14 +396,17 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Göç, kişinin gruplarını ve rollerini değiştiren etkenlerdendir.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) Kayak takımından ve mahalledeki futbol grubundan ayrılmıştır (3); yeni okula ve yelken kulübüne katılmıştır (3). b) Değişmeyen: aile (evlat) (3); okul değiştiği için \"okul\" kabul edilmez. Yeni: yeni mahalle (komşu), yeni arkadaş grubu, izci grubu vb. (3).",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "no": 6,
    "ogrenme_ciktisi": "SB.6.1.1 Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme",
    "kaynak": "Program SB.6.1.1 · Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü yazıldı",
+   "yama": "f9ee4f3c"
   },
   {
    "tur": "açık uçlu",
@@ -410,7 +428,7 @@
      "puanlama": {
       "tam": "7.1. TAM PUAN (8 PUAN)",
       "tam_cevap": "Okul (lise/üniversite öğrencisi ya da mezun) ve basketbol takımı (kaptan, antrenör ya da takımdan ayrılma); taşınma varsayımıyla mahalle, yeni bir aile rolü (eş, amca/dayı) yazılırsa aile de kabul. İki dal × 4 puan (işaret 1, değişiklik 3); en fazla 8 puan.",
-      "kismi": "7.1. KISMİ PUAN (4 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 4 puan verilir.",
+      "kismi": "7.1. KISMİ PUAN: Her dalda işaret 1, değişiklik 3 puan. “Değişir” yazıp yeni rolü belirtmeyen dal 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -424,7 +442,7 @@
      "puanlama": {
       "tam": "7.2. TAM PUAN (6 PUAN)",
       "tam_cevap": "Evlat (3): doğuştan kazanılır ve hayat boyu sürer (3). Ağabey de kabul: kardeşi olduğu sürece bu rol sürer.",
-      "kismi": "7.2. KISMİ PUAN (3 PUAN): Yargıyı/sonucu doğru verip («Evlat (3)») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 3 puan verilir.",
+      "kismi": "7.2. KISMİ PUAN: Evlat ya da ağabey rolünü yazmak 3 puan; nedende yalnız “aileden olduğu için” yazan cevap toplam 4 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -434,8 +452,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Bazı roller zamanla değişir, aile rolleri sürer.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) Okul (lise/üniversite öğrencisi ya da mezun) ve basketbol takımı (kaptan, antrenör ya da takımdan ayrılma); taşınma varsayımıyla mahalle, yeni bir aile rolü (eş, amca/dayı) yazılırsa aile de kabul. İki dal × 4 puan (işaret 1, değişiklik 3); en fazla 8 puan. b) Evlat (3): doğuştan kazanılır ve hayat boyu sürer (3). Ağabey de kabul: kardeşi olduğu sürece bu rol sürer.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O2_07.svg",
@@ -451,7 +469,10 @@
    "no": 7,
    "ogrenme_ciktisi": "SB.6.1.1 Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme",
    "kaynak": "Program SB.6.1.1 · Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü yazıldı",
+   "yama": "f9ee4f3c"
   },
   {
    "tur": "açık uçlu",
@@ -473,7 +494,7 @@
      "puanlama": {
       "tam": "8.1. TAM PUAN (14 PUAN)",
       "tam_cevap": "Seçim puanlanmaz. Gerekçeler: kardeş doğunca aile içinde yeni rol (abla/ağabey) ve sorumluluklar gelir ama diğer gruplar sürer; liseye geçişte okul, sınıf, kulüpler ve arkadaş grubu değişebilir vb. (4 + 4). Sona eren rol (3) ve kazanılan rol (3) seçimle uyumlu olmalı.",
-      "kismi": "8.1. KISMİ PUAN (7 PUAN): Yargıyı/sonucu doğru verip («Seçim puanlanmaz») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 7 puan verilir.",
+      "kismi": "8.1. KISMİ PUAN: Her gerekçe 4 puandır; değişen grubu ya da rolü adıyla yazmayan gerekçe 2 puan alır. Sona eren rol 3, kazanılan rol 3 puan; seçilen değişiklikle ilgisi olmayan rol puan almaz.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -483,14 +504,17 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Farklı değişiklikler grupları farklı ölçüde etkiler.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) Seçim puanlanmaz. Gerekçeler: kardeş doğunca aile içinde yeni rol (abla/ağabey) ve sorumluluklar gelir ama diğer gruplar sürer; liseye geçişte okul, sınıf, kulüpler ve arkadaş grubu değişebilir vb. (4 + 4). Sona eren rol (3) ve kazanılan rol (3) seçimle uyumlu olmalı.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "no": 8,
    "ogrenme_ciktisi": "SB.6.1.1 Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme",
    "kaynak": "Program SB.6.1.1 · Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü yazıldı",
+   "yama": "f9ee4f3c"
   }
  ],
  "set_no": "O2"

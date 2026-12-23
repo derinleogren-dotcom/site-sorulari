@@ -4,15 +4,17 @@
  "kod": "SB.4.2.1",
  "no": "01",
  "kazanim": "Sözlü, yazılı, görsel kaynaklar ve nesnelerden yararlanarak aile tarihi çalışması yapar",
- "baslik": "Ailemin Tarihini Araştırıyorum",
+ "baslik": "Aile Müzesi Kuruyoruz",
+ "etk_sinifi": "E2",
  "sure": "2 ders saati",
- "bicim": "bireysel",
+ "bicim": "grup",
  "sayfalar": [
   [
    {
     "tip": "gorsel",
-    "ikon": "siniflandir",
-    "yonerge": "Aile tarihi kaynaklarını incele. Her birinin altına kaynak türünü yaz: Sözlü (S), Yazılı (Y), Görsel (G), Nesne (N).",
+    "ikon": "grup",
+    "yonerge": "Bu kartlar bir ailenin geçmişini anlatıyor. Kartları kes, bilgiyi bize nasıl verdiklerine göre dört gruba ayır.",
+    "rozet": "Kes ve grupla",
     "gorseller": [
      {
       "yol": "/mnt/project-files/gorseller/sosyal/4/SB.4.2.1/SB.4.2.1_V03.png",
@@ -20,10 +22,9 @@
        0.0,
        0.0,
        0.25,
-       0.5
+       0.4
       ],
-      "bos": true,
-      "cevap": "Y"
+      "etiket": "Dedenin mektubu"
      },
      {
       "yol": "/mnt/project-files/gorseller/sosyal/4/SB.4.2.1/SB.4.2.1_V03.png",
@@ -31,10 +32,9 @@
        0.25,
        0.0,
        0.5,
-       0.5
+       0.4
       ],
-      "bos": true,
-      "cevap": "G"
+      "etiket": "Eski fotoğraf"
      },
      {
       "yol": "/mnt/project-files/gorseller/sosyal/4/SB.4.2.1/SB.4.2.1_V03.png",
@@ -42,10 +42,9 @@
        0.5,
        0.0,
        0.75,
-       0.5
+       0.4
       ],
-      "bos": true,
-      "cevap": "N"
+      "etiket": "Radyo"
      },
      {
       "yol": "/mnt/project-files/gorseller/sosyal/4/SB.4.2.1/SB.4.2.1_V03.png",
@@ -53,10 +52,9 @@
        0.75,
        0.0,
        1.0,
-       0.5
+       0.4
       ],
-      "bos": true,
-      "cevap": "Y"
+      "etiket": "Eski kitap"
      },
      {
       "yol": "/mnt/project-files/gorseller/sosyal/4/SB.4.2.1/SB.4.2.1_V03.png",
@@ -64,10 +62,9 @@
        0.0,
        0.5,
        0.25,
-       1.0
+       0.9
       ],
-      "bos": true,
-      "cevap": "Y"
+      "etiket": "Eski gazete"
      },
      {
       "yol": "/mnt/project-files/gorseller/sosyal/4/SB.4.2.1/SB.4.2.1_V03.png",
@@ -75,10 +72,9 @@
        0.25,
        0.5,
        0.5,
-       1.0
+       0.9
       ],
-      "bos": true,
-      "cevap": "Y"
+      "etiket": "Nüfus cüzdanı"
      },
      {
       "yol": "/mnt/project-files/gorseller/sosyal/4/SB.4.2.1/SB.4.2.1_V03.png",
@@ -86,10 +82,9 @@
        0.5,
        0.5,
        0.75,
-       1.0
+       0.9
       ],
-      "bos": true,
-      "cevap": "N"
+      "etiket": "Çini tabak"
      },
      {
       "yol": "/mnt/project-files/gorseller/sosyal/4/SB.4.2.1/SB.4.2.1_V03.png",
@@ -97,133 +92,83 @@
        0.75,
        0.5,
        1.0,
-       1.0
+       0.9
       ],
-      "bos": true,
-      "cevap": "S"
+      "etiket": "Ninenin anlattıkları"
      }
     ],
     "gsutun": 25,
-    "gyuk": 18.6,
-    "cevap": "Mektup Y, eski fotoğraf G, radyo N, eski kitap Y, gazete Y, nüfus cüzdanı Y, çini tabak N, nine (anlatım) S"
+    "gyuk": 30,
+    "cevap": "Yazılı: mektup, kitap, gazete, nüfus cüzdanı · Görsel: fotoğraf · Nesne: radyo, çini tabak · Sözlü: ninenin anlattıkları"
    },
    {
-    "tip": "gorsel",
-    "genislik": "yarim",
-    "ikon": "gozle",
-    "yonerge": "Kerem dedesinden ne öğreniyor? Bu hangi tür kaynaktır?",
-    "gorsel": "/mnt/project-files/gorseller/sosyal/4/SB.4.2.1/SB.4.2.1_V01.png",
-    "gyuk": 22.3,
-    "satir": 2,
-    "cevap": "Dedesinin anlattığı aile anılarını not alıyor; sözlü kaynak."
-   },
-   {
-    "tip": "gorsel",
-    "genislik": "yarim",
-    "ikon": "konus",
-    "yonerge": "Ece ninesinin anlattıklarını kaydediyor. Ece’ye sorabileceği iki soru yaz.",
-    "gorsel": "/mnt/project-files/gorseller/sosyal/4/SB.4.2.1/SB.4.2.1_V14.png",
-    "gyuk": 22.3,
-    "satir": 2,
-    "cevap": "Örnek: “Çocukken hangi oyunları oynardın?” “Okuluna nasıl giderdin?”"
-   },
-   {
-    "tip": "gorsel",
+    "tip": "siniflandir",
     "ikon": "yaz",
-    "yonerge": "Kerem’in soy ağacında iki çerçeve boş. Kendi soy ağacını aşağıdaki çerçevelere yaz ya da çiz.",
-    "gorsel": "/mnt/project-files/gorseller/sosyal/4/SB.4.2.1/SB.4.2.1_V02.png",
-    "gyuk": 29.8,
-    "alt": [
+    "yonerge": "Gruplarını yapıştır. Her grubun üstüne kendi bulduğun adı yaz.",
+    "gruplar": [
      {
-      "tip": "tablo",
-      "baslik": [
-       "Dedelerim ve ninelerim",
-       "Annem ve babam",
-       "Ben ve kardeşlerim"
-      ],
-      "satir_yuk": 16,
-      "satirlar": [
-       [
-        {
-         "cevap": "Öğrenciye özgü"
-        },
-        {
-         "cevap": "Öğrenciye özgü"
-        },
-        {
-         "cevap": "Öğrenciye özgü"
-        }
-       ]
-      ]
+      "ad": "1. grup",
+      "cevap": "Yazılı"
+     },
+     {
+      "ad": "2. grup",
+      "cevap": "Görsel"
+     },
+     {
+      "ad": "3. grup",
+      "cevap": "Nesne"
+     },
+     {
+      "ad": "4. grup",
+      "cevap": "Sözlü"
      }
     ],
-    "cevap": "Soy ağacı üç kuşağı gösterir."
+    "yuk": 100,
+    "cevap": "Grupların sırası değişebilir. Beklenen adlar: okuduklarımız (yazılı), baktıklarımız (görsel), eşyalar (nesne), dinlediklerimiz (sözlü)."
    }
   ],
   [
    {
-    "tip": "eslestir",
-    "ikon": "eslestir",
-    "yonerge": "Kaynağı, ondan öğrenebileceğimiz bilgiyle eşleştir.",
-    "sol": [
-     "Dedemin anlattıkları",
-     "Eski aile fotoğrafı",
-     "Eski bir mektup",
-     "Ninemin çini tabağı"
-    ],
-    "sag": [
-     "O dönemin el sanatları ve ev eşyaları",
-     "Ailemin eskiden nasıl giyindiği",
-     "Dedemin çocukluk anıları",
-     "Aile bireylerinin birbirine yazdıkları, haberleşme"
-    ],
-    "cevap": "Anlatım: çocukluk anıları · Fotoğraf: giyim · Mektup: haberleşme · Çini tabak: el sanatları ve ev eşyaları"
+    "tip": "yazi",
+    "ikon": "dusun",
+    "yonerge": "Bir kaynağın hangi gruba gireceğine nasıl karar verdin? Kuralını yaz.",
+    "rozet": "Kuralım",
+    "satir": 2,
+    "cevap": "Örnek: “Bilgiyi okuyarak, resme bakarak, eşyayı inceleyerek ya da birini dinleyerek alıyorsam ona göre ayırırım.”"
    },
    {
     "tip": "gorsel",
-    "ikon": "dusun",
-    "yonerge": "Ailenin eski ve yeni evini karşılaştır. Ailenin yaşamında ne değişmiş olabilir?",
+    "ikon": "gozle",
+    "yonerge": "Kuralını iki yeni kaynakta sına. Hangi gruba girer, neden?",
     "gorseller": [
      {
-      "yol": "/mnt/project-files/gorseller/sosyal/4/SB.4.2.1/SB.4.2.1_V12.png",
-      "kirp": [
-       0.0,
-       0.0,
-       0.5,
-       1.0
-      ],
-      "etiket": "Eskiden"
+      "yol": "/mnt/project-files/gorseller/sosyal/4/SB.4.2.1/SB.4.2.1_V14.png",
+      "etiket": "Ece’nin ninesinden aldığı ses kaydı"
      },
      {
-      "yol": "/mnt/project-files/gorseller/sosyal/4/SB.4.2.1/SB.4.2.1_V12.png",
-      "kirp": [
-       0.5,
-       0.0,
-       1.0,
-       1.0
-      ],
-      "etiket": "Bugün"
+      "yol": "/mnt/project-files/gorseller/sosyal/4/SB.4.2.1/SB.4.2.1_V07.png",
+      "etiket": "Sandıktan çıkan vazo"
      }
     ],
     "gsutun": 50,
-    "gyuk": 24,
+    "gyuk": 44,
     "satir": 2,
-    "cevap": "Aile köyden şehre taşınmış; müstakil köy evinden apartmana geçmiş."
+    "cevap": "Ses kaydı: sözlü kaynak, çünkü ninenin anlattıklarını dinleriz. Vazo: nesne, çünkü eşyanın kendisini inceleriz."
    },
    {
     "tip": "tablo",
-    "ikon": "grup",
+    "ikon": "konus",
+    "yonerge": "Ailenden bir büyüğünle birlikte iki farklı gruptan kaynak bul. Müze etiketlerini yaz.",
     "rozet": "Ailemle",
-    "yonerge": "Ailenle aile tarihi araştırması yap. Her kaynak türünden bir örnek bul ve öğrendiğini yaz.",
     "baslik": [
-     "Kaynak türü",
-     "Kaynağım",
-     "Öğrendiğim"
+     "",
+     "              1. kaynağım              ",
+     "              2. kaynağım              "
     ],
-    "satir_yuk": 12,
+    "satir_yuk": 17,
     "satirlar": [
      [
-      "Sözlü",
+      "Adı ve grubu",
       {
        "cevap": ""
       },
@@ -232,7 +177,7 @@
       }
      ],
      [
-      "Yazılı",
+      "Kime ait, hangi yıllardan?",
       {
        "cevap": ""
       },
@@ -241,16 +186,7 @@
       }
      ],
      [
-      "Görsel",
-      {
-       "cevap": ""
-      },
-      {
-       "cevap": ""
-      }
-     ],
-     [
-      "Nesne",
+      "Ailem hakkında ne öğrendim?",
       {
        "cevap": ""
       },
@@ -259,31 +195,46 @@
       }
      ]
     ],
-    "cevap": "Öğrenciye özgü."
+    "cevap": "Öğrenciye özgü. İki kaynak farklı gruptan olmalı; örnek: dedenin saati (nesne), ninenin anlattığı göç anısı (sözlü)."
    }
   ]
  ],
  "oz_degerlendirme": [
-  "Aile tarihi için farklı kaynaklar kullanabiliyorum.",
-  "Kaynak türlerini ayırt edebiliyorum.",
-  "Ailemin geçmişini araştırıp sunabiliyorum."
+  "Aile geçmişi için farklı kaynaklar bulabiliyorum.",
+  "Bir kaynağın türünü nedeniyle söyleyebiliyorum.",
+  "Kaynaktan ailem hakkında bilgi çıkarabiliyorum."
  ],
  "ogretmen": {
-  "amac": "Öğrenci sözlü, yazılı, görsel kaynaklardan ve nesnelerden yararlanarak aile tarihini araştırır ve sunar.",
+  "amac": "Öğrenci sekiz kaynağı gruplayarak kaynak türlerini kendisi bulur; kuralını yeni örneklerde ve kendi aile araştırmasında kullanır.",
   "materyal": [
-   "Aile fotoğrafları ve eski nesneler (isteğe bağlı)",
-   "Karton"
+   "Makas, yapıştırıcı",
+   "Evden getirilebilecek dayanıklı bir nesne ya da fotoğraf kopyası (isteğe bağlı)"
   ],
   "uygulama": [
-   "Kaynak türlerini tahtaya yazıp örneklerle açıklayın.",
-   "5. görevde birden fazla mantıklı sıra olabilir; sunumun en sonda olması gerektiğini vurgulayın.",
-   "7. görevi bir hafta içinde tamamlatın; sınıfta “aile müzesi” rafı oluşturun.",
-   "Ailesi hakkında bilgi paylaşmak istemeyen öğrenciye yakın bir büyükle ya da mahallesiyle ilgili araştırma seçeneği sunun."
+   "Sayfaları tek yüze basın; kartlar kesilecek.",
+   "1 ve 2. görevlerde kaynak türlerinin adını söylemeyin. Grup adlarını öğrencilerden alın, sonunda sözlü, yazılı, görsel ve nesne terimlerine bağlayın.",
+   "3 ve 4. görevi aynı derste yapın; kuralı işlemeyen grup kuralını düzeltsin.",
+   "5. görev için bir hafta verin, etiketlerle sınıfta “aile müzesi” rafı kurun.",
+   "Ailesini anlatmak istemeyen öğrenci okul çalışanı ya da mahalleden bir büyükle çalışabilir."
+  ],
+  "yanilgilar": [
+   {
+    "yanilgi": "Eski olan her şey nesne kaynağıdır.",
+    "soru": "Mektuptan bilgiyi kâğıda bakarak mı, yazıyı okuyarak mı alıyorsun?"
+   },
+   {
+    "yanilgi": "Büyüklerin anlattıkları kaynak sayılmaz.",
+    "soru": "Dedenin okul yolunu başka nereden öğrenebilirdin?"
+   }
+  ],
+  "kabul": [
+   "Nüfus cüzdanını, üstündeki fotoğraf nedeniyle görsel gruba da koyan öğrencinin gerekçeli yanıtı.",
+   "Kitap ve gazeteyi içindeki resimler nedeniyle iki gruba yazan yanıt."
   ],
   "farklilastirma": {
-   "destek": "7. görevde iki kaynak türü yeterli.",
-   "zengin": "Öğrenci aile büyüğüyle yaptığı röportajı yazıya döksün."
+   "destek": "Önce mektup, radyo ve ninenin anlattıkları ile başlatın, kalan kartları sonra verin.",
+   "zengin": "Öğrenci aynı olay için iki kaynağı karşılaştırıp farklılıkları yazsın."
   },
-  "olcme": "Öğrenci kaynak türlerini ayırt edebiliyor mu? Farklı kaynaklardan bilgi toplayıp anlamlı bir aile tarihi sunabiliyor mu?"
+  "olcme": "Öğrenci grupları bilginin nasıl alındığına göre mi kuruyor? Kuralını yeni kaynaklarda kullanıyor mu? Kaynaktan aile hakkında bilgi çıkarıyor mu?"
  }
 }

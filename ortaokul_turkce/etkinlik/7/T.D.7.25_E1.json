@@ -1,0 +1,279 @@
+{
+ "no": "12",
+ "ad": "O Durakta Kimse İnmiyor mu?",
+ "sinif": 7,
+ "sure": "40 dk",
+ "bicim": "3-4 kişilik grup",
+ "renk": "turuncu",
+ "cikti": "T.D.7.25. Dinlediğini/izlediğini eleştirebilme",
+ "etiket": "ESınıf5a · ETip5a + ETip7a · T.D.7.25 (a, b, c) · Dinleme, kanıt kullanma · Grup",
+ "giris": "Bir mahallenin otobüs hattı değişecektir. Hat planlama görevlisi Selin Acar, mahalle toplantısında yeni yolu anlatır. Siz de toplantıdasınız ve konuşmayı bir özellik açısından sorgulayacaksınız: <b>Söylenenler sağlam bir dayanağa oturuyor mu?</b>",
+ "olcek": [
+  [
+   "Dinleyip saptama",
+   "Bir konunun sözü ve dayanağı var",
+   "İki üç konu tamam",
+   "Dört konunun sözü ve dayanağı doğru"
+  ],
+  [
+   "Yargıya ulaşma",
+   "Yargılar kanıtsız",
+   "Yargılar doğru, kanıtın bir bölümü eksik",
+   "Dört yargı da kaynakla kanıtlanmış"
+  ],
+  [
+   "Yanıltıcı sayımı açıklama",
+   "“Sayım yanlış” der",
+   "Gün farkını görür",
+   "Gün farkını ocağın kapalı olmasıyla açıklar"
+  ],
+  [
+   "Öneri ve sınırı",
+   "Öneri yok ya da konuyla ilgisiz",
+   "Öneri var, gerekçe ya da sınır eksik",
+   "Öneri gerekçeli, hangi bilgiyle değişeceği belli"
+  ]
+ ],
+ "dinleme": {
+  "baslik": "14 Numara Artık Daha Hızlı",
+  "metin": [
+   "İyi akşamlar değerli komşular. Ben hat planlama görevlisi Selin Acar. Size 14 numaralı otobüsün yeni yolunu anlatacağım.",
+   "Müjdeyi baştan vereyim: Yolumuz kısaldı! Geçen hafta eski yolu da yeni yolu da aynı saatte denedik, süre tuttuk. Eskiden mahalleden çarşıya otuz sekiz dakikada iniyordunuz, artık yirmi altı dakikada ineceksiniz. İkinci güzel haber öğrencilere: Sabah otobüsü yirmi dakikada bir geliyordu, yeni çizelgede on dakikada bir gelecek. Çizelgeyi kapıya astım, çıkarken bakabilirsiniz.",
+   "Peki, bu zamanı nereden kazandık? Sağlık ocağı durağını kaldırdık. Merak etmeyin, o durağı zaten kimse kullanmıyor. 8 Mart’ta saydık, bütün gün yalnız iki yolcu indi. <i>(gülerek)</i> İki kişi için koca otobüsü yokuşa mı çıkaralım?",
+   "Son olarak şunu söyleyeyim: Bu yolu herkes istiyor. Dün üç şoför arkadaşımla konuştum, üçü de çok beğendi. Yeni yolumuz hayırlı olsun!"
+  ]
+ },
+ "gorevler": [
+  {
+   "bilesen": "(a) Dinlediğini bir özellik açısından sorgular",
+   "yonerge": "Konuşmayı dinleyiniz. Konuşmacının her konuda ne söylediğini ve neye dayandığını yazınız.",
+   "tablo": {
+    "en": [
+     20,
+     40,
+     40
+    ],
+    "basliklar": [
+     "Konu",
+     "Ne söyledi?",
+     "Neye dayandı?"
+    ],
+    "satirlar": [
+     [
+      "Yolculuk süresi",
+      "",
+      ""
+     ],
+     [
+      "Sabah seferleri",
+      "",
+      ""
+     ],
+     [
+      "Sağlık ocağı durağı",
+      "",
+      ""
+     ],
+     [
+      "Halkın isteği",
+      "",
+      ""
+     ]
+    ],
+    "cevaplar": [
+     [
+      "",
+      "38 dakikadan 26 dakikaya indi.",
+      "İki yolu aynı saatte deneyip süre tuttular."
+     ],
+     [
+      "",
+      "20 dakika yerine 10 dakikada bir gelecek.",
+      "Kapıya asılan yeni çizelgeye"
+     ],
+     [
+      "",
+      "Kimse kullanmıyor, kaldırıldı.",
+      "8 Mart’taki sayıma: iki yolcu indi."
+     ],
+     [
+      "",
+      "Bu yolu herkes istiyor.",
+      "Üç şoför arkadaşının beğenmesine"
+     ]
+    ]
+   }
+  },
+  {
+   "bilesen": "(b) Akıl yürüterek yargıya ulaşır",
+   "yonerge": "Çıkışta bu dört kaynağı buldunuz. 1. kaynaktaki sayım yanlış yapılmamıştır. Yine de konuşmacıyı neden yanlış bir sonuca götürmüştür?",
+   "sutun": 2,
+   "uyaran": [
+    {
+     "tur": "tablo",
+     "baslik": "1. kaynak · 8 Mart Pazar sayımı",
+     "basliklar": [
+      "Durak",
+      "İnen yolcu"
+     ],
+     "satirlar": [
+      [
+       "Çarşı",
+       "196"
+      ],
+      [
+       "Lise",
+       "12"
+      ],
+      [
+       "Sağlık ocağı",
+       "2"
+      ]
+     ]
+    },
+    {
+     "tur": "tablo",
+     "baslik": "2. kaynak · 10 Mart Salı sayımı",
+     "basliklar": [
+      "Durak",
+      "İnen yolcu"
+     ],
+     "satirlar": [
+      [
+       "Çarşı",
+       "204"
+      ],
+      [
+       "Lise",
+       "168"
+      ],
+      [
+       "Sağlık ocağı",
+       "74"
+      ]
+     ]
+    },
+    {
+     "tur": "levha",
+     "renk": "yesil",
+     "satirlar": [
+      "<small>3. kaynak · Kapı levhası</small>",
+      "SAĞLIK OCAĞI",
+      "Hafta içi 08.00-17.00",
+      "Hafta sonu kapalı"
+     ]
+    },
+    {
+     "tur": "tablo",
+     "baslik": "4. kaynak · 14 numaralı hat",
+     "basliklar": [
+      "",
+      "Eski yol",
+      "Yeni yol"
+     ],
+     "satirlar": [
+      [
+       "Mahalle-çarşı",
+       "38 dk",
+       "26 dk"
+      ],
+      [
+       "Sabah seferi",
+       "20 dk’da bir",
+       "10 dk’da bir"
+      ]
+     ]
+    }
+   ],
+   "satir": 2,
+   "cevap": "Sağlık ocağı pazar günü kapalıdır, o gün durakta kimsenin inmemesi doğaldır. Salı günü 74 kişi inmiştir. Bir günün sayısı bütün haftayı anlatmaz."
+  },
+  {
+   "yonerge": "Kaynaklara göre hangi sözün dayanağı yeterli, hangisininki yetersizdir? Kanıtıyla yazınız.",
+   "tablo": {
+    "en": [
+     22,
+     22,
+     56
+    ],
+    "basliklar": [
+     "Konu",
+     "Yeterli / yetersiz",
+     "Kanıtımız"
+    ],
+    "satirlar": [
+     [
+      "Yolculuk süresi",
+      "",
+      ""
+     ],
+     [
+      "Sabah seferleri",
+      "",
+      ""
+     ],
+     [
+      "Sağlık ocağı durağı",
+      "",
+      ""
+     ],
+     [
+      "Halkın isteği",
+      "",
+      ""
+     ]
+    ],
+    "cevaplar": [
+     [
+      "",
+      "Yeterli",
+      "Süre tutulmuş; 4. kaynak da 38 ve 26 dakikayı gösteriyor."
+     ],
+     [
+      "",
+      "Yeterli",
+      "4. kaynaktaki çizelge aynı bilgiyi veriyor."
+     ],
+     [
+      "",
+      "Yetersiz",
+      "Salı günü 74 kişi inmiş; pazar günü ocak kapalı."
+     ],
+     [
+      "",
+      "Yetersiz",
+      "Üç şoför bütün mahalle değildir, yolculara sorulmamış."
+     ]
+    ]
+   }
+  },
+  {
+   "bilesen": "(c) Gerekçeli alternatif üretir",
+   "yonerge": "Yeni yol bu hâliyle başlasın mı? Kararınızı ve konuşmacıya sunacağınız öneriyi gerekçesiyle yazınız.",
+   "satir": 4,
+   "cevap": "Örnek: Bu hâliyle başlamasın. Otobüs hafta içi 08.00-17.00 arasında sağlık ocağına uğrasın, hafta sonu kısa yoldan gitsin. Böylece hafta içi inen 74 kişi yürümez, hafta sonu da kimse boşuna beklemez. <b>Ölçüt:</b> Öneri yetersiz bulunan bir dayanakla ilgili ve uygulanabilir olmalıdır."
+  },
+  {
+   "yonerge": "Önerinizi hangi yeni bilgi değiştirebilir? Bu bilgiyi kimden isterdiniz?",
+   "satir": 2,
+   "cevap": "Örnek: Sağlık ocağının taşınacağını öğrenirsek durağa gerek kalmaz; bunu ocağın yönetiminden sorarız. Yolcuların çoğunun kısa yolu istediğini gösteren bir anket de kararımızı etkiler."
+  }
+ ],
+ "ogretmen": {
+  "Uygulama": [
+   "2. görevdeki kaynaklar konuşma bitene kadar kapalı tutulur (kâğıt katlanır). İkinci okuyuşta 1. görevin boşlukları tamamlanır.",
+   "4. görevden sonra gruplar önerilerini konuşmacıya söyler gibi sunar: önce güçlü yan, sonra eksik, sonra öneri.",
+   "Mahalle, kişiler ve sayımlar kurmacadır. 8 Mart 2026 pazar, 10 Mart 2026 salıdır."
+  ],
+  "Kabul edilebilir yanıtlar": [
+   "“Yeni yol başlasın ama durak için küçük bir servis konsun.” gibi koşullu olumlu kararlar, gerekçesi varsa kabul edilir.",
+   "4. görevde halkın isteği için “yolculara anket yapılsın” önerisi de uygundur."
+  ],
+  "Olası yanılgılar": [
+   "“Sayı varsa kanıt sağlamdır.” 1. kaynaktaki 2 sayısı doğrudur ama yanlış gün sayılmıştır.",
+   "“Eleştirmek, her şeyi kötülemektir.” Konuşmanın süre ve sefer bilgileri yeterli bulunmuştur.",
+   "“Güler yüzlü konuşan doğru söyler.” Şakayla söylenen “iki kişi” sözü 2. kaynakla çürür."
+  ],
+  "Puanlama": "4 ölçüt × 3 düzey, en yüksek 12 puan. 100’lük not = toplam / 12 × 100."
+ }
+}

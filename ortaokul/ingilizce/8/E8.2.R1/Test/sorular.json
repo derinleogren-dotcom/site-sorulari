@@ -26,24 +26,24 @@
     "D"
    ],
    "cevap": "A",
-   "ilke": "'At weekends' cümlesi aranır.",
-   "veri": "Hafta sonu amcasıyla deniz kenarı.",
-   "sonuc": "A.",
+   "ilke": "Soru hafta sonunu soruyor; yalnız 'At weekends' ile başlayan cümle yanıtı verir.",
+   "veri": "'At weekends, I usually go to the seaside with my uncle.' Futbol pazartesi, çarşamba ve cuma.",
+   "sonuc": "Deniz kenarını gösteren A resmi doğrudur.",
    "celdiriciler": {
-    "B": "Futbol hafta içi antrenman.",
-    "C": "Metinde yok.",
-    "D": "Metinde yok."
+    "B": "Metinde en uzun anlatılan futbolu hafta sonuna taşır; antrenmanlar hafta içi.",
+    "C": "Hafta sonunu evde dinlenmekle eşler; metinde televizyon geçmiyor.",
+    "D": "Amcasıyla çıktığını bilir ama yeri deniz kenarı yerine market sanır."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/01.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T01.png",
    "cizim": {
     "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "4 panel: deniz, futbol, TV, market.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "Gemini/ChatGPT sahnesi + kodla yazı",
+    "tarif": "",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 2,
@@ -51,29 +51,32 @@
    "tip": "Metin · sıklık",
    "ogrenme_ciktisi": "E8.2.R1 Students will be able to understand short and simple texts about regular activities of teenagers.",
    "beceri": "sıklık bilgisi",
-   "zorluk": "kolay",
+   "zorluk": "orta",
    "uyaran": "metin",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Burak's pen pal reads his introduction again before writing back:\n\"Hi, I'm Burak. I'm fourteen and I live in Trabzon. I'm crazy about football. I train with my team three times a week, on Mondays, Wednesdays and Fridays. At weekends, I usually go to the seaside with my uncle.\"\n\n**According to Burak's introduction, how often does he train with his team?**",
+   "kok": "Derya writes about her mornings in the school magazine:\n\"I'm in a rowing team, and our training starts at six in the morning! The lake is twenty minutes from my house by bike. I never leave home without breakfast, and I need half an hour for it. Before breakfast, I get dressed. It takes me only ten minutes.\"\n\n**What is the latest time that Derya can get up for the training?**",
    "secenekler": [
-    "Every day.",
-    "Once a week.",
-    "Three times a week.",
-    "Only at weekends."
+    "5.40 a.m.",
+    "5.10 a.m.",
+    "5 a.m.",
+    "5.30 a.m."
    ],
    "cevap": "C",
-   "ilke": "Günler sayılır.",
-   "veri": "Pzt, Çarş, Cuma.",
-   "sonuc": "Haftada üç.",
+   "ilke": "Başlama saatinden geriye doğru bütün hazırlık süreleri çıkarılır.",
+   "veri": "Yol 20 dk + kahvaltı 30 dk + giyinme 10 dk = 60 dk. 6.00 − 1 saat = 5.00.",
+   "sonuc": "Derya en geç saat 5'te kalkmalıdır.",
    "celdiriciler": {
-    "A": "Yalnız üç gün.",
-    "B": "Üç gün.",
-    "D": "Hafta sonu balık."
+    "A": "Yalnız 20 dakikalık yolu çıkarır, kahvaltı ve giyinmeyi unutur.",
+    "B": "Yol ile kahvaltıyı hesaplar, giyinmek için gereken 10 dakikayı atlar.",
+    "D": "Yalnız yarım saatlik kahvaltıyı çıkarır, yol süresini katmaz."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "yenile",
+   "kurgu": "KG13",
+   "baglam_alani": "sabah kürek antrenmanı"
   },
   {
    "no": 3,
@@ -94,16 +97,16 @@
     "Friday"
    ],
    "cevap": "D",
-   "ilke": "Metin ile çizelge gün gün karşılaştırılır.",
-   "veri": "Planlayıcıda cuma gitar var; metinde yok.",
-   "sonuc": "Cuma.",
+   "ilke": "Metindeki her gün, planlayıcıdaki aynı günün simgesiyle karşılaştırılır.",
+   "veri": "Metin: salı ve perşembe gitar, cumartesi yüzme, pazar evde. Planlayıcıda cuma gününde de gitar var.",
+   "sonuc": "Metinde cuma etkinliği olmadığı için hatalı gün cumadır.",
    "celdiriciler": {
-    "A": "Gitar; doğru.",
-    "B": "Gitar; doğru.",
-    "C": "Yüzme; doğru."
+    "A": "Salı günkü gitar dersinin metinde geçtiğini fark etmez.",
+    "B": "'Twice a week' sözünü yalnız bir gün sanıp perşembeyi yanlış sayar.",
+    "C": "Mayo simgesini yüzmeyle eşleyemez; cumartesi doğrudur."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/03.png",
    "cizim": {
     "tur": "resim",
@@ -111,7 +114,8 @@
     "tarif": "Lale'nin haftalık planlayıcısı.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 4,
@@ -132,16 +136,17 @@
     "II and III"
    ],
    "cevap": "B",
-   "ilke": "Her öncül metinle karşılaştırılır.",
-   "veri": "Her perşembe; ayda bir paylaşım.",
-   "sonuc": "I ve III.",
+   "ilke": "Her öncül, metindeki sıklık ve yer bilgisiyle ayrı ayrı karşılaştırılır.",
+   "veri": "'Every Thursday' haftada birdir (I). Fotoğraflar ayda bir paylaşılıyor (II yanlış). Üyeler bahçede ağaç dikip çiçek suluyor (III).",
+   "sonuc": "I ve III doğrudur.",
    "celdiriciler": {
-    "A": "III de doğru.",
-    "C": "Ayda bir paylaşıyor.",
-    "D": "II yanlış."
+    "A": "Kulübün okulda buluştuğunu okur ama bahçede çalıştığını III ile eşlemez.",
+    "C": "Ayda bir paylaşılan fotoğrafları, kulübün haftalık buluşmasıyla karıştırır.",
+    "D": "'Every Thursday' ifadesinin haftada bir demek olduğunu görmez."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 5,
@@ -166,12 +171,12 @@
    "veri": "spor 14, müzik 7, kitap 7, resim 4.",
    "sonuc": "Kitap 7.",
    "celdiriciler": {
-    "A": "Müzik 7.",
-    "B": "Resim en az.",
-    "C": "Spor en çok."
+    "A": "Müzik sütununu (7) yanlış okur ya da başka sütunla karıştırır.",
+    "B": "'The least popular' ifadesini en sevilen diye anlar.",
+    "C": "Raporu okumaz; grafikte en uzun sütun spor sütunudur."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/05.png",
    "cizim": {
     "tur": "grafik",
@@ -179,7 +184,8 @@
     "tarif": "Başlıklı sütun grafiği: sports 14, music 7, reading 7, painting 4 (32 öğrenci).",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 6,
@@ -200,16 +206,16 @@
     "The picture at three"
    ],
    "cevap": "B",
-   "ilke": "Her saat-ikon çifti metinle eşlenir.",
-   "veri": "Saat 10'da bisiklet yerine kitap var.",
-   "sonuc": "Saat 10.",
+   "ilke": "Çizelgedeki her saat, metinde o saatte yapılan işle karşılaştırılır.",
+   "veri": "8 ekmek, 13 öğle yemeği, 15 satranç uyuyor. Saat 10'da metin bisiklet diyor, çizelge kitap gösteriyor.",
+   "sonuc": "Hatalı bölüm saat 10'daki resimdir.",
    "celdiriciler": {
-    "A": "8:00 ekmek; doğru.",
-    "C": "13:00 yemek; doğru.",
-    "D": "15:00 satranç; doğru."
+    "A": "Fırına ekmek almaya gitmesini ekmek resmiyle eşleyemez.",
+    "C": "Öğle yemeğini çorba resmiyle eşleyemeyip hatayı burada arar.",
+    "D": "Dedesiyle satrancın öğleden sonra üçte olduğunu kaçırır."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/06.png",
    "cizim": {
     "tur": "şema",
@@ -217,7 +223,8 @@
     "tarif": "Arda'nın cumartesi zaman şeridi: 8.00 ekmek, 10.00 kitap (yanlış), 13.00 çorba, 15.00 satranç.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 7,
@@ -233,21 +240,22 @@
    "kok": "A teen magazine has an article about summer holidays:\n\"Many teenagers in Türkiye spend their summer holidays in different ways. Some go to summer schools to learn new skills. Others help their families in the fields or in shops. Some of them travel with their parents, and some just relax and sleep a lot!\"\n\n**What is the article mainly about?**",
    "secenekler": [
     "How teenagers spend their summer holidays",
-    "Why summer schools are important",
-    "Teenagers who work in shops",
-    "The best places to travel"
+    "Why teenagers should go to summer schools",
+    "How teenagers help their families in shops",
+    "Where teenagers travel with their parents"
    ],
    "cevap": "A",
-   "ilke": "Ana fikir tüm örnekleri kapsar.",
-   "veri": "Dört farklı tatil biçimi.",
-   "sonuc": "Gençlerin yaz tatili.",
+   "ilke": "Ana fikir, metindeki bütün örnekleri kapsayan cümledir.",
+   "veri": "Yaz okulu, aileye yardım, gezi ve dinlenme dört ayrı örnektir.",
+   "sonuc": "Hepsi gençlerin yaz tatilini nasıl geçirdiğini anlatır.",
    "celdiriciler": {
-    "B": "Yalnız bir örnek.",
-    "C": "Yalnız bir örnek.",
-    "D": "Yerlerden söz edilmiyor."
+    "B": "İlk örneği (yaz okulu) metnin tamamı sanır.",
+    "C": "Örneklerden birini ana fikir yerine koyar.",
+    "D": "Gezi örneğini konu sanır; metinde yer adı da yoktur."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 8,
@@ -256,36 +264,39 @@
    "ogrenme_ciktisi": "E8.2.R1 Students will be able to understand short and simple texts about regular activities of teenagers.",
    "beceri": "profil eşleme",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Three students wrote profiles for the school website.\nAyşe: \"I go to the library every day after school. I'm a bookworm!\"\nEmre: \"I practise the guitar for an hour every evening.\"\nDefne: \"I go jogging every morning before school.\"\n\n**According to the profiles, who is in the picture?**",
+   "kok": "Class 8/D is buying a present for Ayşe. They want to give her something that she can use in her free time and hasn't got yet. They read her page in the class yearbook.\n\n**Which present is the best one for Ayşe?**",
    "secenekler": [
-    "Ayşe",
-    "Emre",
-    "Defne",
-    "Ayşe and Emre"
+    "a new helmet for her bike rides",
+    "big headphones for her songs",
+    "a compass and a map of the forest",
+    "a long board game for the family"
    ],
    "cevap": "C",
-   "ilke": "Görseldeki etkinlik profillerle eşlenir.",
-   "veri": "Sabah parkta koşan kız.",
-   "sonuc": "Defne.",
+   "ilke": "Hediye iki ölçüte uymalıdır: boş zamanında kullanacak ve elinde bulunmayacak.",
+   "veri": "Ormanda bisiklet sürüyor ve sık sık kayboluyor; üç kaskı var; müzik yerine kuş sesini tercih ediyor.",
+   "sonuc": "Pusula ile orman haritası ihtiyacına en uygun hediyedir.",
    "celdiriciler": {
-    "A": "Kütüphane değil, park; sabah koşu.",
-    "B": "Gitar yok.",
-    "D": "Tek kişi."
+    "A": "Bisiklet ilgisine uyar ama Ayşe'nin üç kaskı olduğunu atlar.",
+    "B": "'Music' sözcüğünü görür, kuş sesini tercih ettiğini kaçırır.",
+    "D": "Evde oturmayı sevmediğini ('can't sit still') gözden kaçırır."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/08.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T08.png",
    "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Sabah parkta koşan Defne; saat 7.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Ayşe'nin alışkanlıkları yalnız yıllık sayfasındadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "arkadaşa hediye seçimi",
+   "gorsel_islev": "Ayşe'nin alışkanlıkları yalnız yıllık sayfasındadır."
   },
   {
    "no": 9,
@@ -310,12 +321,12 @@
    "veri": "'We have an extra rehearsal for the play today.'",
    "sonuc": "Prova.",
    "celdiriciler": {
-    "A": "Maç değil prova.",
-    "C": "Sinema yok.",
-    "D": "Söylenmiyor."
+    "A": "'Extra' sözünü spor antrenmanıyla eşler; mesajda oyun provası var.",
+    "C": "Zeynep'in babasının eve bırakmasını birlikte gezme planı sanır.",
+    "D": "Eve arabayla dönülmesinden otobüsün kaçırıldığını çıkarır."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/09.png",
    "cizim": {
     "tur": "resim",
@@ -323,7 +334,8 @@
     "tarif": "Elif–anne mesajları.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 10,
@@ -336,24 +348,27 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Deniz writes about his cousin in an e-mail:\n\"My cousin Sinan is a real couch potato. He spends hours on the sofa watching series and eating crisps. He rarely goes out.\"\n\n**What does 'couch potato' mean in Deniz's e-mail?**",
+   "kok": "Deniz writes about a character in a teen novel:\n\"Tolga is a real snob. He looks at the label on your jacket before he says hello to you. He never sits with students who wear cheap trainers, and he tells everybody the price of his watch.\"\n\n**What does \"snob\" mean in Deniz's text?**",
    "secenekler": [
-    "A person who loves cooking potatoes",
-    "A person who does a lot of sport",
-    "A person who sells sofas",
-    "A person who is lazy and watches a lot of TV"
+    "someone who gives expensive presents to his friends",
+    "someone who doesn't like spending money on clothes",
+    "someone who makes and sells his own watches",
+    "someone who thinks rich people are better than others"
    ],
    "cevap": "D",
-   "ilke": "Bağlamdan anlam çıkarılır.",
-   "veri": "Kanepede saatlerce dizi, nadiren dışarı.",
-   "sonuc": "Tembel, TV düşkünü.",
+   "ilke": "Bilinmeyen sözcüğün anlamı, onu örnekleyen davranışların ortak yanından çıkarılır.",
+   "veri": "Etikete bakıp selam vermek, ucuz ayakkabı giyenle oturmamak, saatinin fiyatını söylemek.",
+   "sonuc": "Ortak yan: insanlara parasına göre değer vermek.",
    "celdiriciler": {
-    "A": "Gerçek anlam değil.",
-    "B": "Zıt.",
-    "C": "İlgisiz."
+    "A": "Fiyat ve markaları cömertlikle eşler; Tolga kimseye bir şey vermiyor.",
+    "B": "Fiyat söylemesini tutumlu olmasıyla açıklar; tersine pahalı şeylerle övünüyor.",
+    "C": "'Price of his watch' sözünü satıcılık sanır."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "yenile",
+   "kurgu": "KG14",
+   "baglam_alani": "kitap karakteri tanıtımı"
   },
   {
    "no": 11,
@@ -362,36 +377,37 @@
    "ogrenme_ciktisi": "E8.2.R1 Students will be able to understand short and simple texts about regular activities of teenagers.",
    "beceri": "metin-tablo eşleme",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "tablo",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kerem's teacher describes his week: \"Kerem never plays computer games on school days. He reads every evening. He rides his bike only at weekends, and he plays football with his friends.\" The table shows three boys' activities on weekdays (Mon–Fri).\n\n**Which row of the table belongs to Kerem?**",
+   "kok": "Kerem's teacher describes his week: \"Kerem never plays computer games on school days. He reads every evening. He rides his bike only at weekends, and he plays football with his friends at school every day.\" The table shows what four boys do on weekdays.\n\n**Which boy in the table is Kerem?**",
    "secenekler": [
-    "The first row",
-    "The second row",
-    "The third row",
-    "None of the rows"
+    "Boy 1",
+    "Boy 2",
+    "Boy 3",
+    "Boy 4"
    ],
    "cevap": "A",
-   "ilke": "Hafta içi: bilgisayar ✗, kitap ✓, bisiklet ✗, futbol ✓.",
-   "veri": "Kerem satırı bu bilgiyle aynı.",
-   "sonuc": "Kerem.",
+   "ilke": "Öğretmenin dört bilgisi aynı satırda doğrulanmalıdır; tablo yalnız hafta içini gösterir.",
+   "veri": "Bilgisayar ✗, okuma ✓, bisiklet ✗ (yalnız hafta sonu), futbol ✓.",
+   "sonuc": "Bu dört bilgi yalnız 1. satırda bulunur.",
    "celdiriciler": {
-    "B": "Bilgisayar ✓.",
-    "C": "Kitap ✗, bisiklet ✓.",
-    "D": "Birinci satır uyuyor."
+    "B": "Okuma ve futbola bakar, okul günlerinde bilgisayar oyunu oynadığını atlar.",
+    "C": "Bisiklete bindiğini okur, bunun yalnız hafta sonu olduğunu kaçırır.",
+    "D": "İlk üç sütunu doğrular, futbol sütununa bakmadan karar verir."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/11.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T11.png",
    "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "3 genç × 4 hafta içi etkinlik.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Dört çocuğun hafta içi etkinlikleri yalnız tablodadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar",
+   "gorsel_islev": "Dört çocuğun hafta içi etkinlikleri yalnız tablodadır."
   },
   {
    "no": 12,
@@ -399,37 +415,40 @@
    "tip": "Sahne · doğru bilgi",
    "ogrenme_ciktisi": "E8.2.R1 Students will be able to understand short and simple texts about regular activities of teenagers.",
    "beceri": "metin-görsel",
-   "zorluk": "kolay",
-   "uyaran": "resim",
+   "zorluk": "orta",
+   "uyaran": "tablo",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "A village school's newspaper writes about one of its students:\n\"Zehra lives in a village. Every morning she feeds the chickens before school. In the afternoons, she helps her grandma in the garden.\"\n\n**What is Zehra doing in the picture?**",
+   "kok": "A health magazine gives this advice to teenagers: \"Sleep for at least eight hours. Don't eat anything in the last hour before bed, and turn off your phone one hour before you go to bed.\" The table shows the evenings of four students.\n\n**Who follows all of the advice?**",
    "secenekler": [
-    "She is helping her grandma in the garden.",
-    "She is doing her homework.",
-    "She is feeding the chickens before school.",
-    "She is coming home from school."
+    "Arda",
+    "Lale",
+    "Nehir",
+    "Ozan"
    ],
    "cevap": "C",
-   "ilke": "Görseldeki eylem metinle eşlenir.",
-   "veri": "Kız tavukların yanında.",
-   "sonuc": "Okul öncesi tavuk besliyor.",
+   "ilke": "Üç öneri her satırda ayrı ayrı sınanır: en az 8 saat uyku, son 1 saatte yemek yok, telefon 1 saat önce kapalı.",
+   "veri": "Nehir 22.00–6.30 = 8,5 saat; son atıştırma 20.30; telefon 20.45.",
+   "sonuc": "Üç öneriye de uyan öğrenci Nehir'dir.",
    "celdiriciler": {
-    "A": "Nine yok; tavuklar var.",
-    "B": "Ödev değil.",
-    "D": "Saat 7; okul öncesi."
+    "A": "Atıştırma ve telefon saatlerine bakar, 7 saat uyuduğunu hesaplamaz.",
+    "B": "Uyku süresine bakar, telefonu yatmadan 10 dakika önce kapattığını atlar.",
+    "D": "Uyku ve telefona bakar, yatmadan 15 dakika önce yediğini görmez."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/12.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T12.png",
    "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Çiftlikte tavuk besleyen kız; saat 7.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Öğrencilerin saatleri yalnız tablodadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "uyku önerileri",
+   "gorsel_islev": "Öğrencilerin saatleri yalnız tablodadır."
   },
   {
    "no": 13,
@@ -444,22 +463,23 @@
    "kok_tipi": "olumsuz",
    "kok": "Pelin writes about her Sundays on her blog:\n\"Hi! I'm Pelin. I go to an art course every Sunday morning. I love drawing animals. I don't like getting up early, but on Sundays I do it happily! After the course, I usually have lunch with my friends.\"\n\n**Which of the following is NOT true about Pelin, according to her blog?**",
    "secenekler": [
-    "She hates going to the art course.",
-    "She goes to the course once a week.",
-    "She likes drawing animals.",
-    "She usually eats lunch with friends on Sundays."
+    "She is unhappy because she gets up early on Sundays.",
+    "She goes to the art course once a week.",
+    "She often eats with her friends after the course.",
+    "She enjoys drawing pictures of animals."
    ],
    "cevap": "A",
-   "ilke": "'happily' kursu sevdiğini gösterir.",
-   "veri": "Erken kalkmayı sevmiyor ama pazar mutlu.",
-   "sonuc": "Kurstan nefret etmiyor.",
+   "ilke": "Şıklar metindeki bilgiyi başka sözlerle verir; metinle çelişen şık aranır.",
+   "veri": "'I don't like getting up early, but on Sundays I do it happily!'",
+   "sonuc": "Pelin pazar günü mutlu kalkıyor; A yanlıştır.",
    "celdiriciler": {
-    "B": "Her pazar.",
-    "C": "Doğru.",
-    "D": "Doğru."
+    "B": "'Every Sunday morning' ifadesinin haftada bir demek olduğunu görmez.",
+    "C": "'Usually have lunch' ile 'often eats' eşleşmesini kaçırır.",
+    "D": "'I love drawing animals' cümlesinin başka sözlerle verildiğini fark etmez."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 14,
@@ -474,22 +494,23 @@
    "kok_tipi": "olumlu",
    "kok": "Their mother writes about the twins in a family blog:\n\"Can and his twin sister Cansu are very different. Can goes to bed at ten and gets up early to jog. Cansu stays up late to chat with her friends online, so she often misses breakfast. But they both love animals, and every evening they take their dog for a walk together.\"\n\n**Which of the following can we understand from the blog post?**",
    "secenekler": [
-    "Cansu is healthier than Can because she sleeps more.",
-    "Can and Cansu never do anything together.",
-    "Both twins get up early and have breakfast together.",
-    "The twins have different sleeping habits but share an evening activity."
+    "Cansu is healthier than her brother because she sleeps more than he does.",
+    "The twins are very different, so they never spend time together.",
+    "Both of the twins get up early and have breakfast together every day.",
+    "The twins sleep at different times, but they share an evening activity."
    ],
    "cevap": "D",
-   "ilke": "Farklar + ortak nokta birlikte.",
-   "veri": "Uyku düzeni farklı; köpek gezdirme ortak.",
-   "sonuc": "Doğru çıkarım.",
+   "ilke": "Çıkarım, metindeki farkı ve ortak noktayı birlikte kapsamalıdır.",
+   "veri": "Can onda yatıyor, Cansu geç yatıyor; her akşam köpeği birlikte gezdiriyorlar.",
+   "sonuc": "Uyku saatleri farklı, akşam etkinlikleri ortaktır.",
    "celdiriciler": {
-    "A": "Geç yatıyor; çıkarım desteklenmiyor.",
-    "B": "Akşam köpek gezdiriyorlar.",
-    "C": "Cansu kahvaltıyı kaçırıyor."
+    "A": "Geç yatmayı uzun uyumak sanır; metin sağlık karşılaştırması yapmıyor.",
+    "B": "'Very different' ifadesini hiç ortak yanları yok diye genelleştirir.",
+    "C": "Can'ın erken kalkmasını ikisine de yükler; Cansu kahvaltıyı kaçırıyor."
    },
    "uzun_sikli": true,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 15,
@@ -498,36 +519,39 @@
    "ogrenme_ciktisi": "E8.2.R1 Students will be able to understand short and simple texts about regular activities of teenagers.",
    "beceri": "programdan bilgi",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "grafik",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "The class president wrote a note about the weekly timetable: \"Our class has P.E. on Mondays and Fridays. We have music once a week, on Wednesdays. We have art on Tuesdays.\"\n\n**According to the note and the timetable, which day has music?**",
+   "kok": "Baran has a smart watch that counts his steps. He writes about his Tuesdays: \"I walk to school, and then I sit in lessons most of the day. The only time that I really run is my basketball training. After dinner, I walk my dog.\" The graph shows his steps at four different times of last Tuesday.\n\n**What was Baran doing between 8 and 9 p.m.?**",
    "secenekler": [
-    "Monday",
-    "Wednesday",
-    "Tuesday",
-    "Friday"
+    "walking to school",
+    "walking his dog",
+    "training with his team",
+    "sitting in a lesson"
    ],
    "cevap": "B",
-   "ilke": "Metin ve tablo birlikte okunur.",
-   "veri": "Çarşamba sütununda müzik simgesi.",
-   "sonuc": "Çarşamba.",
+   "ilke": "Grafikteki saat ve adım sayısı, metindeki etkinlik sırasıyla birleştirilir.",
+   "veri": "20–21 arası akşam yemeğinden sonradır; 2400 adım yürüyüşe uyar. En uzun sütun (5400) antrenmandır.",
+   "sonuc": "Baran köpeğini gezdiriyordu.",
    "celdiriciler": {
-    "A": "Beden eğitimi.",
-    "C": "Resim.",
-    "D": "Beden eğitimi."
+    "A": "8–9 a.m. ile 8–9 p.m. sütunlarını karıştırır.",
+    "C": "Bu sütunu en uzun sütun sanır; en çok adım 16–17 arasındadır.",
+    "D": "Adım sayısının az olmadığını ve okulun bittiğini atlar."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/15.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T15.png",
    "cizim": {
-    "tur": "resim",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Haftalık ders programı.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "grafik",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Adım sayıları ve saatler yalnız grafiktedir.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "akıllı saatin adım grafiği",
+   "gorsel_islev": "Adım sayıları ve saatler yalnız grafiktedir."
   },
   {
    "no": 16,
@@ -548,16 +572,17 @@
     "How to Make Plastic Bags"
    ],
    "cevap": "C",
-   "ilke": "Başlık ana fikri yansıtır.",
-   "veri": "Gençler her cumartesi plaj temizliyor.",
-   "sonuc": "Genç plaj temizleyicileri.",
+   "ilke": "Başlık bir ayrıntıyı değil haberin tamamını anlatmalıdır.",
+   "veri": "Gençler her cumartesi plajda şişe ve poşet topluyor, bunu iki yıldır yapıyor.",
+   "sonuc": "Haberi en iyi 'Young Beach Cleaners' özetler.",
    "celdiriciler": {
-    "A": "Ayrıntı.",
-    "B": "Yüzme yok.",
-    "D": "İlgisiz."
+    "A": "Son adımda geçen yeri haberin ana konusu sanır.",
+    "B": "'Beach' sözcüğünden yüzmeyi çıkarır; haberde yüzen kimse yok.",
+    "D": "'Plastic bags' sözünü toplamak yerine yapmak diye anlar."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar"
   },
   {
    "no": 17,
@@ -578,16 +603,16 @@
     "What time does Mert go to the shelter?"
    ],
    "cevap": "D",
-   "ilke": "Metinde saat bilgisi yok.",
-   "veri": "Sıklık, iş ve hayvan bilgisi var.",
-   "sonuc": "Saat sorusu yanıtlanamaz.",
+   "ilke": "Her soru için duyuruda bir yanıt aranır; yanıtı olmayan soru bulunur.",
+   "veri": "Sıklık: twice a week. İş: feed, clean, walk. Hayvanlar: cats and dogs. Saat bilgisi yok.",
+   "sonuc": "Mert'in saat kaçta gittiği duyurudan öğrenilemez.",
    "celdiriciler": {
-    "A": "Haftada iki.",
-    "B": "Besleme, temizlik, gezdirme.",
-    "C": "Kedi ve köpek."
+    "A": "'Twice a week' ifadesinin sıklık bildirdiğini fark etmez.",
+    "B": "Besleme, temizlik ve gezdirme bilgilerini iş saymaz.",
+    "C": "Kedi ve köpeklerin duyuruda geçtiğini kaçırır."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/17.png",
    "cizim": {
     "tur": "belge",
@@ -595,7 +620,8 @@
     "tarif": "Hayvan barınağı panosu: Mert haftada iki kez geliyor, besliyor, temizliyor, köpekleri gezdiriyor; saat bilgisi yok.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 18,
@@ -616,16 +642,16 @@
     "To describe a chess match"
    ],
    "cevap": "C",
-   "ilke": "Davet dili: 'Join… welcome… Bring…'.",
-   "veri": "Kulüp duyurusu.",
-   "sonuc": "Davet.",
+   "ilke": "Bir duyurunun amacı kullanılan fiillerden anlaşılır.",
+   "veri": "'Join our Chess Club', 'Beginners are welcome', 'Bring a friend' davet sözleridir.",
+   "sonuc": "Duyuru öğrencileri kulübe davet ediyor.",
    "celdiriciler": {
-    "A": "Kurallar yok.",
-    "B": "Şikâyet yok.",
-    "D": "Maç yok."
+    "A": "'Learn new moves' sözünü duyurunun kural öğrettiği biçiminde anlar.",
+    "B": "Duyuru türlerini ayırt etmez; metinde olumsuz bir söz yok.",
+    "D": "'Friendly games' ifadesini oynanmış bir maçın anlatımı sanır."
    },
    "uzun_sikli": false,
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/18.png",
    "cizim": {
     "tur": "belge",
@@ -633,7 +659,8 @@
     "tarif": "Satranç kulübü duyurusu: çarşamba 15.30, Oda 12, yeni başlayanlar davetli.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar"
   },
   {
    "no": 19,
@@ -642,36 +669,39 @@
    "ogrenme_ciktisi": "E8.2.R1 Students will be able to understand short and simple texts about regular activities of teenagers.",
    "beceri": "iki metni karşılaştırma",
    "zorluk": "zor",
-   "uyaran": "metin",
+   "uyaran": "belge",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Two students describe their weekdays in a class project.\nOzan: \"I get up at 6:30, go to school and come home at 4. Then I do my homework.\"\nIrmak: \"I get up at 7:30 because my school is near my house. I come home at 3:30 and go to my dance class.\"\n\n**Which of the following is correct according to the project?**",
+   "kok": "Two students write about their music practice for a class project.\n\n**Which of the following is correct according to the project?**",
    "secenekler": [
-    "Irmak gets up an hour later than Ozan.",
-    "Ozan comes home earlier than Irmak.",
-    "Both of them go to a dance class.",
-    "Ozan's school is near his house."
+    "They practise for the same total time every week.",
+    "Irmak practises for a longer time every week.",
+    "Ozan practises for a longer time every week.",
+    "They practise on the same number of days a week."
    ],
    "cevap": "A",
-   "ilke": "Saatler karşılaştırılır.",
-   "veri": "6:30 – 7:30.",
-   "sonuc": "Bir saat geç.",
+   "ilke": "Haftalık toplam, gün sayısı ile bir günlük sürenin çarpımıdır.",
+   "veri": "Irmak: 6 gün × 30 dakika = 3 saat. Ozan: 3 gün × 1 saat = 3 saat.",
+   "sonuc": "Haftalık toplam çalışma süreleri eşittir.",
    "celdiriciler": {
-    "B": "Ozan 4, Irmak 3:30.",
-    "C": "Yalnız Irmak.",
-    "D": "Irmak'ın okulu yakın."
+    "B": "Gün sayısının çok olmasını toplam sürenin de çok olması sanır.",
+    "C": "Bir saati yarım saatle karşılaştırır, gün sayısını hesaba katmaz.",
+    "D": "Toplam süreler eşit diye gün sayılarının da eşit olduğunu düşünür."
    },
    "uzun_sikli": false,
-   "surum": 2,
-   "gorsel": "gorseller/19.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_T19.png",
    "cizim": {
-    "tur": "metin",
-    "uretici": "vektör kit (Gemini parçası + kod)",
-    "tarif": "Ozan 6:30, Irmak 7:30 kalkış.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "İki öğrencinin çalışma düzeni yalnız kartlardadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG1",
+   "baglam_alani": "çalgı çalışma süresi",
+   "gorsel_islev": "İki öğrencinin çalışma düzeni yalnız kartlardadır."
   },
   {
    "no": 20,
@@ -701,7 +731,8 @@
     "D": "Eve dönüş en sonda."
    },
    "uzun_sikli": false,
-   "surum": 2
+   "surum": 2,
+   "duzeltme": "birak"
   }
  ]
 }

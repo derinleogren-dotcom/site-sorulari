@@ -6,122 +6,201 @@
  "bicim": "grup",
  "sure": "2 ders saati",
  "kazanim": "Geometrik cisim modellerini kullanarak yapılar sentezleyebilme",
- "baslik": "Bloklarla Yapı Ustası",
+ "baslik": "Köprü Ustaları",
  "sayfalar": [
   [
    {
     "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Kaleyi incele. Hangi cisimden kaç tane kullanılmış? Tabloya yaz.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/2/MAT.2.3.2/MAT.2.3.2_V01.png",
-    "gyuk": 50,
+    "ikon": "deney",
+    "yonerge": "Köprünün bir ayağı eksik. Cisimleri tek tek ayak yap, hangisi köprüyü taşıyor dene.",
+    "gorsel": "gorseller/matematik_ilk/2/MAT.2.3.2/MAT.2.3.2_V07.png",
+    "gyuk": 48,
     "alt": [
      {
       "tip": "tablo",
       "baslik": [
-       "Silindir",
-       "Koni",
-       "Küp",
-       "Üçgen prizma"
+       "Ayak yaptığım cisim",
+       "Köprü durdu mu?",
+       "              Neden?              "
       ],
       "satirlar": [
        [
+        "Silindir (dik)",
         {
-         "cevap": "2"
+         "cevap": "Evet"
         },
         {
-         "cevap": "2"
+         "cevap": "Altı ve üstü düz"
+        }
+       ],
+       [
+        "Koni",
+        {
+         "cevap": "Hayır"
         },
         {
-         "cevap": "2"
+         "cevap": "Ucu sivri"
+        }
+       ],
+       [
+        "Küre",
+        {
+         "cevap": "Hayır"
         },
         {
-         "cevap": "1"
+         "cevap": "Yuvarlanıyor, düz yüzü yok"
+        }
+       ],
+       [
+        "Prizma",
+        {
+         "cevap": "Evet"
+        },
+        {
+         "cevap": "Yüzleri düz"
         }
        ]
       ],
-      "satir_yuk": 10
+      "satir_yuk": 12
      }
-    ]
+    ],
+    "cevap": "Dik silindir ve prizma taşır (alt ve üst yüzleri düz). Koni taşımaz (sivri ucu üstte). Küre taşımaz (düz yüzü yok, yuvarlanır)."
    },
    {
-    "tip": "gorsel",
-    "ikon": "isaretle",
-    "yonerge": "Soldaki kutudaki parçalarla sağdaki yapı yapılmış. Hangi parça kullanılmamış? Daire içine al.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/2/MAT.2.3.2/MAT.2.3.2_V11.png",
-    "gyuk": 38,
-    "cevap": "Küre kullanılmamış."
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "dusun",
-    "yonerge": "Hangi kule devrilir? Nedenini yaz.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/2/MAT.2.3.2/MAT.2.3.2_V12.png",
-    "gyuk": 34,
-    "satir": 1,
-    "cevap": "2. kule; küp, koninin sivri ucu üstünde duramaz."
+    "tip": "cizim",
+    "ikon": "ciz",
+    "yonerge": "Altından oyuncak araba geçecek bir köprü planla. Planını çiz, cisimlerin adını yanlarına yaz.",
+    "yuk": 66,
+    "etiket": "Planımız",
+    "cevap": "Plan gruba göre değişir. Ayaklarda alt ve üst yüzü düz cisimler, üstte düz bir parça beklenir."
    }
   ],
   [
    {
-    "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Köprünün bir ayağı eksik. Hangi cisim gelmeli? Yaz.",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/2/MAT.2.3.2/MAT.2.3.2_V07.png",
-    "gyuk": 34,
-    "satir": 1,
-    "cevap": "Kare prizma"
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "dusun",
-    "yonerge": "İki yapıda aynı parçalar kullanılmış mı? Neler değişmiş?",
-    "gorsel": "/mnt/project-files/gorseller/matematik_ilk/2/MAT.2.3.2/MAT.2.3.2_V06.png",
-    "gyuk": 34,
-    "alt": [
-     {
-      "tip": "isaretle",
-      "secenekler": [
-       {
-        "metin": "Parçalar aynı, diziliş farklı.",
-        "dogru": true
-       },
-       {
-        "metin": "Parçalar farklı, diziliş aynı."
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "tip": "cizim",
+    "tip": "tablo",
     "ikon": "grup",
-    "rozet": "Grup",
-    "yonerge": "Grubunuzla bloklardan bir yapı kurun. Yapınızı çizin ve kullandığınız cisimleri yazın.",
-    "yuk": 46,
-    "etiket": "Yapımızın adı: ..............   Kullandığımız cisimler: .............."
+    "yonerge": "Planındaki köprüyü bloklarla kur. Köprünü sına, sonucu yaz.",
+    "baslik": [
+     "Köprümüz nasıl olmalı?",
+     "        1. deneme        ",
+     "        Düzeltince        "
+    ],
+    "satir_yuk": 19,
+    "satirlar": [
+     [
+      "Altından oyuncak araba geçiyor.",
+      {
+       "cevap": ""
+      },
+      {
+       "cevap": ""
+      }
+     ],
+     [
+      "Üstüne bir defter koyunca yıkılmıyor.",
+      {
+       "cevap": ""
+      },
+      {
+       "cevap": ""
+      }
+     ],
+     [
+      "En az üç farklı cisim kullandık.",
+      {
+       "cevap": ""
+      },
+      {
+       "cevap": ""
+      }
+     ]
+    ],
+    "cevap": "Gruba göre değişir. Yalnız “oldu” ya da “olmadı” yazılması yeterlidir."
+   },
+   {
+    "tip": "tablo",
+    "ikon": "yaz",
+    "yonerge": "Köpründe hangi cisimden kaç tane var? Say, yaz.",
+    "baslik": [
+     "Küp",
+     "Prizma",
+     "Silindir",
+     "Koni",
+     "Piramit",
+     "Küre"
+    ],
+    "satir_yuk": 17,
+    "satirlar": [
+     [
+      {
+       "cevap": ""
+      },
+      {
+       "cevap": ""
+      },
+      {
+       "cevap": ""
+      },
+      {
+       "cevap": ""
+      },
+      {
+       "cevap": ""
+      },
+      {
+       "cevap": ""
+      }
+     ]
+    ],
+    "cevap": "Kurulan köprüye göre değişir; sayılar yapıyla aynı olmalı."
+   },
+   {
+    "tip": "yazi",
+    "ikon": "konus",
+    "yonerge": "Köprünü sağlam yapmak için neyi değiştirdin ya da neyi özellikle seçtin? Nedenini yaz.",
+    "satir": 5,
+    "cevap": "Örnek: Ayaktaki koniyi silindirle değiştirdik; çünkü silindirin üstü düz, üst parça kaymadan duruyor."
    }
   ]
  ],
  "oz_degerlendirme": [
-  "Bir yapıdaki cisimleri söylerim.",
-  "Cisimlerle kendi yapımı kurarım.",
-  "Hangi cismin üstüne ne konursa durur, bilirim."
+  "Yapıdaki cisimlerin adını söylerim.",
+  "Cisimlerden planıma uygun bir yapı kurarım.",
+  "Yapımı sınar, gerekirse düzeltirim."
  ],
  "ogretmen": {
-  "amac": "Öğrenci geometrik cisim modellerini bir araya getirerek yapı kurar; yapıdaki cisimleri ve sayılarını belirler.",
+  "amac": "Öğrenci cisimlerin yüzlerini yapının dengesiyle ilişkilendirir; geometrik cisim modellerinden ölçütlere uyan bir köprü planlar, kurar, sınar ve düzeltir.",
   "materyal": [
-   "Geometrik cisim modelleri ya da tahta bloklar (her gruba bir set)"
+   "Her gruba tahta bloklar ya da kutu, rulo, kap gibi artık malzemeler",
+   "Köprü üstü için cetvel ya da kalın karton",
+   "Oyuncak araba, bir defter"
   ],
   "uygulama": [
-   "1. görevde cisimleri sayarken yapının bölümlerini parmakla gösterin.",
-   "3. görevden önce koninin ucuna küp koymayı deneyin.",
-   "6. görevde grup yapısını sınıfa tanıtsın; diğer gruplar cisimleri saysın."
+   "1. görevde ayaklar aynı boyda olsun; yoksa sonuç cisimden değil boydan etkilenir.",
+   "2. görevde plan bitmeden blok vermeyin.",
+   "3. görevde ilk deneme yıkılırsa planı düzelttirin; “Düzeltince” sütununu o zaman doldurtun.",
+   "4. görevde başka bir grup sayımı köprüye bakarak denetlesin.",
+   "5. görevde her grup değişikliğini nedeniyle anlatsın."
   ],
+  "kabul": [
+   "Koniyi ya da küreyi süs olarak en üste koyan yapı da kabul edilir.",
+   "Yan yatırılmış silindirin iki yanı desteklenerek kullanılması, öğrenci nedenini açıklarsa kabul edilir."
+  ],
+  "yanilgilar": [
+   {
+    "yanilgi": "Her cisim her yere konabilir.",
+    "soru": "Koninin sivri ucuna defteri koyarsan ne olur?"
+   },
+   {
+    "yanilgi": "Çok parça kullanırsak köprü daha sağlam olur.",
+    "soru": "İki parça çıkarınca hâlâ duruyor mu? Yükü hangi cisimler taşıyor?"
+   }
+  ],
+  "olcme": "3 düzey — Yeterli: Üç koşulu sağlar, cisimleri doğru adlandırır, değişikliğini yüzlerle açıklar. Gelişiyor: İki koşulu sağlar, açıklaması eksiktir. Desteklenmeli: Köprü durmaz ya da cisim adları karışır.",
   "farklilastirma": {
-   "destek": "Yapıyı önce 3 parçayla sınırlayın; öğrenci modeli kopyalayarak başlasın.",
-   "zengin": "Öğrenci yalnız 5 parça kullanarak en yüksek kuleyi tasarlasın ve nedenini açıklasın."
-  },
-  "olcme": "Öğrenci yapıdaki her parçanın adını doğru söylüyor mu? Dengeyi cisimlerin yüzeyleriyle ilişkilendiriyor mu?"
- }
+   "destek": "Hazır iki ayak ve bir üst parçayla başlatın; öğrenci yalnız ayakları değiştirip karşılaştırsın.",
+   "zengin": "Grup aynı cisimlerle bu kez en yüksek köprüyü kursun ve iki yapıyı karşılaştırsın."
+  }
+ },
+ "etk_sinifi": "E5"
 }

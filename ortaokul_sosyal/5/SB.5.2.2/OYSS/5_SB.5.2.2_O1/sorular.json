@@ -28,7 +28,7 @@
      "puanlama": {
       "tam": "1.1. TAM PUAN (6 PUAN)",
       "tam_cevap": "Konutlar (tek katlı taş evler → çok katlı apartmanlar), ulaşım aracı (kağnı → otobüs), toprak yol → asfalt yol, bahçeler ve tarlalar azalmış. Her doğru unsur 2 puan.",
-      "kismi": "1.1. KISMİ PUAN (2 PUAN): İstenen 3 öğeden her doğru öğe için 2 puan verilir (beklenen öğeler «Konutlar (tek katlı taş evler → çok katlı apartmanlar), ulaşım aracı (kağnı → otobüs), toprak yol → asfalt…»).",
+      "kismi": "1.1. KISMİ PUAN: Konut, ulaşım aracı, yol ve yeşil alandan doğru yazılan her unsur 2 puan; aynı unsur iki kez yazılırsa bir kez sayılır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -42,7 +42,7 @@
      "puanlama": {
       "tam": "1.2. TAM PUAN (4 PUAN)",
       "tam_cevap": "Nüfusun artması, köyden kente göç, sanayi ve iş imkânları, yol yapılması vb. Her doğru neden 2 puan.",
-      "kismi": "1.2. KISMİ PUAN (2 PUAN): İstenen 2 öğeden her doğru öğe için 2 puan verilir (beklenen öğeler «Nüfusun artması, köyden kente göç, sanayi ve iş imkânları, yol yapılması vb. Her doğru neden 2 puan»).",
+      "kismi": "1.2. KISMİ PUAN: Nüfus artışı, göç, iş imkânı gibi nedenlerden birini yazan cevap 2 puan; değişimin kendisini neden diye yazana puan verilmez.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -56,7 +56,7 @@
      "puanlama": {
       "tam": "1.3. TAM PUAN (2 PUAN)",
       "tam_cevap": "Yeşil alanların azalması, trafik ve gürültünün artması, kalabalık vb. Doğru sonuç 2 puan.",
-      "kismi": "1.3. KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Yeşil alanların azalması, trafik ve gürültünün artması, kalabalık vb») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "kismi": "1.3. KISMİ PUAN: “Kötü olmuştur” gibi ne olduğunu söylemeyen cevap 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -66,8 +66,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Beşerî çevredeki değişim; konut, ulaşım ve arazi kullanımında görülür.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) Konutlar (tek katlı taş evler → çok katlı apartmanlar), ulaşım aracı (kağnı → otobüs), toprak yol → asfalt yol, bahçeler ve tarlalar azalmış. Her doğru unsur 2 puan. b) Nüfusun artması, köyden kente göç, sanayi ve iş imkânları, yol yapılması vb. Her doğru neden 2 puan. c) Yeşil alanların azalması, trafik ve gürültünün artması, kalabalık vb. Doğru sonuç 2 puan.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O1_01.svg",
@@ -83,7 +83,10 @@
    "no": 1,
    "ogrenme_ciktisi": "SB.5.2.2 Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme",
    "kaynak": "Program SB.5.2.2 · Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "dbfe5164"
   },
   {
    "tur": "açık uçlu",
@@ -97,29 +100,29 @@
    "parts": [
     {
      "label": "a",
-     "kok": "İlçenin nüfusu 1980 ile 2025 arasında kaç bin kişi artmıştır? İşlemle gösteriniz.",
-     "beklenen": "11 − 3 = 8 bin kişi. İşlem 2, sonuç 2 puan.",
+     "kok": "1995 yılından önceki ve sonraki nüfus artışını karşılaştırınız. Grafikten yararlanarak hangi dönemde artışın daha çok olduğunu yazınız: 1980–1995 mi, 1995–2010 mu?",
+     "beklenen": "1995–2010 döneminde daha çoktur. 1980–1995: 5 − 3 = 2 bin kişi. 1995–2010: 8 − 5 = 3 bin kişi.",
      "puan": 4,
      "surec_bileseni": "c",
      "oy_no": "2.1.",
      "puanlama": {
       "tam": "2.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "11 − 3 = 8 bin kişi. İşlem 2, sonuç 2 puan.",
-      "kismi": "2.1. KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («11 − 3 = 8 bin kişi») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam_cevap": "1995–2010 döneminde daha çoktur. 1980–1995: 5 − 3 = 2 bin kişi. 1995–2010: 8 − 5 = 3 bin kişi.",
+      "kismi": "2.1. KISMİ PUAN: Dönemi doğru yazıp artışları göstermeyen cevap 2 puan; iki artışı bulup karşılaştırmayan cevap 3 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Nüfusun en az arttığı dönemi yazınız.",
-     "beklenen": "1980–1995 (2 bin kişi). Doğru cevap 2 puan.",
+     "kok": "2025 yılında ilçede kaç bin kişi yaşamaktadır? Grafikten okuyarak yazınız.",
+     "beklenen": "11 bin kişi.",
      "puan": 2,
      "surec_bileseni": "c",
      "oy_no": "2.2.",
      "puanlama": {
       "tam": "2.2. TAM PUAN (2 PUAN)",
-      "tam_cevap": "1980–1995 (2 bin kişi). Doğru cevap 2 puan.",
-      "kismi": "2.2. KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («1980–1995 (2 bin kişi)») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "11 bin kişi.",
+      "kismi": "2.2. KISMİ PUAN: 11 yazıp “bin” birimini yazmayan cevap 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -133,7 +136,7 @@
      "puanlama": {
       "tam": "2.3. TAM PUAN (4 PUAN)",
       "tam_cevap": "Fabrikalar açıldığı için iş imkânı oluşmuş, iş bulmak isteyenler ilçeye göç etmiş ve nüfus artmıştır. Neden ve sonuç doğru bağlanmışsa tam puan.",
-      "kismi": "2.3. KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Fabrikalar açıldığı için iş imkânı oluşmuş, iş bulmak…») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "kismi": "2.3. KISMİ PUAN: Fabrikaları neden olarak yazıp göç ya da iş imkânından söz etmeyen cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -147,7 +150,7 @@
      "puanlama": {
       "tam": "2.4. TAM PUAN (4 PUAN)",
       "tam_cevap": "Konut sayısı artar, yeni yollar ve okullar yapılır, tarım alanları azalır, trafik artar vb. Her doğru değişim 2 puan.",
-      "kismi": "2.4. KISMİ PUAN (2 PUAN): İstenen 2 öğeden her doğru öğe için 2 puan verilir (beklenen öğeler «Konut sayısı artar, yeni yollar ve okullar yapılır, tarım alanları azalır, trafik artar vb. Her doğru değişim…»).",
+      "kismi": "2.4. KISMİ PUAN: Konut, yol, okul, trafik ya da tarım alanlarıyla ilgili bir değişim yazan cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -157,8 +160,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Nüfus artışı, beşerî çevredeki birçok değişimin nedenidir.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) 1995–2010 döneminde daha çoktur. 1980–1995: 5 − 3 = 2 bin kişi. 1995–2010: 8 − 5 = 3 bin kişi. b) 11 bin kişi. c) Fabrikalar açıldığı için iş imkânı oluşmuş, iş bulmak isteyenler ilçeye göç etmiş ve nüfus artmıştır. Neden ve sonuç doğru bağlanmışsa tam puan. ç) Konut sayısı artar, yeni yollar ve okullar yapılır, tarım alanları azalır, trafik artar vb. Her doğru değişim 2 puan.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O1_02.svg",
@@ -174,7 +177,10 @@
    "no": 2,
    "ogrenme_ciktisi": "SB.5.2.2 Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme",
    "kaynak": "Program SB.5.2.2 · Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "dbfe5164"
   },
   {
    "tur": "açık uçlu",
@@ -196,7 +202,7 @@
      "puanlama": {
       "tam": "3.1. TAM PUAN (8 PUAN)",
       "tam_cevap": "İşçi: İş imkânı oluştu / göç arttı · Apartman: Konut ihtiyacı arttı · Otobüs: Ulaşım gelişti · Duman: Hava kirlendi. Her doğru kutu 2 puan.",
-      "kismi": "3.1. KISMİ PUAN (4 PUAN): Yargıyı/sonucu doğru verip («İşçi») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 4 puan verilir.",
+      "kismi": "3.1. KISMİ PUAN: Metne uygun doldurulan her kutu 2 puan; simgenin adını (işçi, otobüs) yazıp sonucu yazmayan kutu 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -210,7 +216,7 @@
      "puanlama": {
       "tam": "3.2. TAM PUAN (3 PUAN)",
       "tam_cevap": "Hava kirliliği. Hava doğal bir unsurdur ve dumanla kirlenmiştir. Gerekçeli cevap tam puan.",
-      "kismi": "3.2. KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Hava kirliliği») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "kismi": "3.2. KISMİ PUAN: Hava kirliliğini yazıp havanın doğal unsur olduğunu belirtmeyen cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -224,7 +230,7 @@
      "puanlama": {
       "tam": "3.3. TAM PUAN (3 PUAN)",
       "tam_cevap": "Bacalara filtre takılması, temiz enerji kullanılması, çevreye ağaç dikilmesi vb.",
-      "kismi": "3.3. KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Bacalara filtre takılması, temiz enerji kullanılması, çevreye ağaç…») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "kismi": "3.3. KISMİ PUAN: “Kirletmesinler” gibi ne yapılacağını söylemeyen öneri 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -234,8 +240,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Bir değişimin hem olumlu hem olumsuz sonuçları olabilir.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) İşçi: İş imkânı oluştu / göç arttı · Apartman: Konut ihtiyacı arttı · Otobüs: Ulaşım gelişti · Duman: Hava kirlendi. Her doğru kutu 2 puan. b) Hava kirliliği. Hava doğal bir unsurdur ve dumanla kirlenmiştir. Gerekçeli cevap tam puan. c) Bacalara filtre takılması, temiz enerji kullanılması, çevreye ağaç dikilmesi vb.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O1_03.svg",
@@ -251,7 +257,10 @@
    "no": 3,
    "ogrenme_ciktisi": "SB.5.2.2 Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme",
    "kaynak": "Program SB.5.2.2 · Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "dbfe5164"
   },
   {
    "tur": "açık uçlu",
@@ -273,7 +282,7 @@
      "puanlama": {
       "tam": "4.1. TAM PUAN (4 PUAN)",
       "tam_cevap": "Olumlu: Çiftçi (sütü fabrikaya satabilme, gelir) · Olumsuz: Dede (dumanın ağaçlara zarar vermesi). Her doğru cevap 2 puan.",
-      "kismi": "4.1. KISMİ PUAN (2 PUAN): İşlemi doğru kurup («Olumlu – Çiftçi (sütü fabrikaya satabilme, gelir) · Olumsuz…») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "kismi": "4.1. KISMİ PUAN: Çiftçiyi olumlu ya da Dede'yi olumsuz yazan cevap 2 puan; ikisini ters yazana puan verilmez.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -287,7 +296,7 @@
      "puanlama": {
       "tam": "4.2. TAM PUAN (4 PUAN)",
       "tam_cevap": "Doğal: hava, meyve ağaçları · Beşerî: hayvancılık / süt satışı, köylülerin geliri. Her doğru unsur 2 puan.",
-      "kismi": "4.2. KISMİ PUAN (2 PUAN): İşlemi doğru kurup («Doğal – hava, meyve ağaçları · Beşerî – hayvancılık / süt…») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "kismi": "4.2. KISMİ PUAN: Hava ya da ağaçları doğal unsur, süt satışı ya da geliri beşerî unsur yazan her doğru cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -301,7 +310,7 @@
      "puanlama": {
       "tam": "4.3. TAM PUAN (4 PUAN)",
       "tam_cevap": "Bacaya filtre takılması, fabrikanın temiz enerji kullanması, çevresine ağaç dikilmesi vb. Öneri 2, gerekçe 2 puan.",
-      "kismi": "4.3. KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Bacaya filtre takılması, fabrikanın temiz enerji…») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "kismi": "4.3. KISMİ PUAN: Filtre, temiz enerji ya da ağaç dikme önerip nedenini yazmayan cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -311,8 +320,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Beşerî faaliyetler doğal çevreyi değiştirir; değişimlerin sonuçları farklı açılardan değerlendirilir.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) Olumlu: Çiftçi (sütü fabrikaya satabilme, gelir) · Olumsuz: Dede (dumanın ağaçlara zarar vermesi). Her doğru cevap 2 puan. b) Doğal: hava, meyve ağaçları · Beşerî: hayvancılık / süt satışı, köylülerin geliri. Her doğru unsur 2 puan. c) Bacaya filtre takılması, fabrikanın temiz enerji kullanması, çevresine ağaç dikilmesi vb. Öneri 2, gerekçe 2 puan.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O1_04.svg",
@@ -328,7 +337,10 @@
    "no": 4,
    "ogrenme_ciktisi": "SB.5.2.2 Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme",
    "kaynak": "Program SB.5.2.2 · Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "dbfe5164"
   },
   {
    "tur": "açık uçlu",
@@ -350,7 +362,7 @@
      "puanlama": {
       "tam": "5.1. TAM PUAN (3 PUAN)",
       "tam_cevap": "Akarsu (dere) önünde baraj gölü oluşmuş, akarsuyun yatağı göl altında kalmıştır.",
-      "kismi": "5.1. KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Akarsu (dere) önünde baraj gölü oluşmuş, akarsuyun yatağı göl altında…») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "kismi": "5.1. KISMİ PUAN: “Su değişti” yazıp akarsuyun göle dönüştüğünü belirtmeyen cevap 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -364,7 +376,7 @@
      "puanlama": {
       "tam": "5.2. TAM PUAN (2 PUAN)",
       "tam_cevap": "Güneyinde.",
-      "kismi": "5.2. KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -378,21 +390,21 @@
      "puanlama": {
       "tam": "5.3. TAM PUAN (4 PUAN)",
       "tam_cevap": "Tarlaların sulanması, elektrik üretilmesi, içme suyu sağlanması, taşkınların önlenmesi vb. Her doğru yarar 2 puan.",
-      "kismi": "5.3. KISMİ PUAN (2 PUAN): İstenen 2 öğeden her doğru öğe için 2 puan verilir (beklenen öğeler «Tarlaların sulanması, elektrik üretilmesi, içme suyu sağlanması, taşkınların önlenmesi vb. Her doğru yarar 2…»).",
+      "kismi": "5.3. KISMİ PUAN: Sulama, elektrik, içme suyu ya da taşkının önlenmesinden birini yazan cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "ç",
      "kok": "Baraj gölünün altında kalan yerlerde yaşayanlar için İKİ olumsuz sonuç yazınız.",
-     "beklenen": "Evlerin ve tarlaların su altında kalması, insanların başka yere göç etmek zorunda kalması, ağaçların yok olması vb. Her doğru sonuç 2,5 puan.",
+     "beklenen": "Evlerin ve tarlaların su altında kalması, insanların başka yere taşınmak zorunda kalması, ağaçların yok olması gibi iki olumsuz sonuç. İlk sonuç 3, ikinci sonuç 2 puan.",
      "puan": 5,
      "surec_bileseni": "ç",
      "oy_no": "5.4.",
      "puanlama": {
       "tam": "5.4. TAM PUAN (5 PUAN)",
-      "tam_cevap": "Evlerin ve tarlaların su altında kalması, insanların başka yere göç etmek zorunda kalması, ağaçların yok olması vb. Her doğru sonuç 2,5 puan.",
-      "kismi": "5.4. KISMİ PUAN (2,5 PUAN): İstenen 2 öğeden her doğru öğe için 2,5 puan verilir (beklenen öğeler «Evlerin ve tarlaların su altında kalması, insanların başka yere göç etmek zorunda kalması, ağaçların yok…»).",
+      "tam_cevap": "Evlerin ve tarlaların su altında kalması, insanların başka yere taşınmak zorunda kalması, ağaçların yok olması gibi iki olumsuz sonuç. İlk sonuç 3, ikinci sonuç 2 puan.",
+      "kismi": "5.4. KISMİ PUAN: Evlerin, tarlaların ya da ağaçların durumuyla ilgili bir olumsuz sonuç yazan cevap 3 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -402,8 +414,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Baraj gibi büyük yapılar hem doğal hem beşerî çevreyi değiştirir.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) Akarsu (dere) önünde baraj gölü oluşmuş, akarsuyun yatağı göl altında kalmıştır. b) Güneyinde. c) Tarlaların sulanması, elektrik üretilmesi, içme suyu sağlanması, taşkınların önlenmesi vb. Her doğru yarar 2 puan. ç) Evlerin ve tarlaların su altında kalması, insanların başka yere taşınmak zorunda kalması, ağaçların yok olması gibi iki olumsuz sonuç. İlk sonuç 3, ikinci sonuç 2 puan.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O1_05.svg",
@@ -419,7 +431,10 @@
    "no": 5,
    "ogrenme_ciktisi": "SB.5.2.2 Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme",
    "kaynak": "Program SB.5.2.2 · Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "dbfe5164"
   },
   {
    "tur": "açık uçlu",
@@ -433,7 +448,7 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Arda'nın görüşü doğru mudur? Gerekçesiyle yazınız.",
+     "kok": "Arda'nın bu görüşünün doğru olup olmadığını gerekçesiyle yazınız.",
      "beklenen": "Doğru değildir. Deprem, sel, heyelan, kuraklık gibi doğal olaylar da çevreyi değiştirir. Gerekçeli cevap tam puan.",
      "puan": 6,
      "surec_bileseni": "a",
@@ -441,7 +456,7 @@
      "puanlama": {
       "tam": "6.1. TAM PUAN (6 PUAN)",
       "tam_cevap": "Doğru değildir. Deprem, sel, heyelan, kuraklık gibi doğal olaylar da çevreyi değiştirir. Gerekçeli cevap tam puan.",
-      "kismi": "6.1. KISMİ PUAN (3 PUAN): Yargıyı/sonucu doğru verip («Doğru değildir») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 3 puan verilir.",
+      "kismi": "6.1. KISMİ PUAN: “Doğru değildir” deyip doğal bir olaydan söz etmeyen cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -455,7 +470,7 @@
      "puanlama": {
       "tam": "6.2. TAM PUAN (4 PUAN)",
       "tam_cevap": "Deprem, sel, heyelan, çığ, kuraklık, orman yangınının yıldırımla çıkması vb. Her doğru olay 2 puan.",
-      "kismi": "6.2. KISMİ PUAN (2 PUAN): İstenen 2 öğeden her doğru öğe için 2 puan verilir (beklenen öğeler «Deprem, sel, heyelan, çığ, kuraklık, orman yangınının yıldırımla çıkması vb. Her doğru olay 2 puan»).",
+      "kismi": "6.2. KISMİ PUAN: Deprem, sel, heyelan gibi bir doğal olay yazan cevap 2 puan; orman yangınını insanın çıkardığı yangın olarak yazana puan verilmez.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -465,14 +480,17 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Çevredeki değişimin nedenleri doğal ve beşerî olabilir.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) Doğru değildir. Deprem, sel, heyelan, kuraklık gibi doğal olaylar da çevreyi değiştirir. Gerekçeli cevap tam puan. b) Deprem, sel, heyelan, çığ, kuraklık, orman yangınının yıldırımla çıkması vb. Her doğru olay 2 puan.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "no": 6,
    "ogrenme_ciktisi": "SB.5.2.2 Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme",
    "kaynak": "Program SB.5.2.2 · Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "dbfe5164"
   },
   {
    "tur": "açık uçlu",
@@ -494,7 +512,7 @@
      "puanlama": {
       "tam": "7.1. TAM PUAN (4 PUAN)",
       "tam_cevap": "1 beşerî, 2 beşerî, 3 doğal, 4 doğal. Her doğru 1 puan.",
-      "kismi": "7.1. KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («1 beşerî, 2 beşerî, 3 doğal, 4 doğal») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "kismi": "7.1. KISMİ PUAN: 1 ve 2'nin beşerî, 3 ve 4'ün doğal olduğunu yazan her satır 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -508,7 +526,7 @@
      "puanlama": {
       "tam": "7.2. TAM PUAN (8 PUAN)",
       "tam_cevap": "Örnek: 1 ulaşım kolaylaşır / ağaçlar kesilir · 2 iş imkânı artar / hava kirlenir · 3 tarlalar ve evler zarar görür · 4 yollar kapanır, evler yıkılır. Her doğru değişim 2 puan.",
-      "kismi": "7.2. KISMİ PUAN (4 PUAN): İşlemi doğru kurup («1 ulaşım kolaylaşır / ağaçlar kesilir · 2 iş imkânı artar /…») hesaplama hatası yapan cevaba 4 puan verilir.",
+      "kismi": "7.2. KISMİ PUAN: Kendi nedenine uyan her değişim 2 puan; nedeni tekrar eden (selde su gelir) cümle 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -518,8 +536,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Değişime neden olan unsurlar doğal ve beşerî olarak sınıflandırılabilir.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) 1 beşerî, 2 beşerî, 3 doğal, 4 doğal. Her doğru 1 puan. b) Örnek: 1 ulaşım kolaylaşır / ağaçlar kesilir · 2 iş imkânı artar / hava kirlenir · 3 tarlalar ve evler zarar görür · 4 yollar kapanır, evler yıkılır. Her doğru değişim 2 puan.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O1_07.svg",
@@ -535,7 +553,10 @@
    "no": 7,
    "ogrenme_ciktisi": "SB.5.2.2 Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme",
    "kaynak": "Program SB.5.2.2 · Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "dbfe5164"
   },
   {
    "tur": "açık uçlu",
@@ -557,7 +578,7 @@
      "puanlama": {
       "tam": "8.1. TAM PUAN (6 PUAN)",
       "tam_cevap": "Dumanlı fabrika yerine güneş panelleri kurulmuş, hava kirliliği azalmış; çevreye ağaçlar dikilmiştir. Her doğru kanıt 3 puan.",
-      "kismi": "8.1. KISMİ PUAN (3 PUAN): Yargıyı/sonucu doğru verip («Dumanlı fabrika yerine güneş panelleri kurulmuş, hava…») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 3 puan verilir.",
+      "kismi": "8.1. KISMİ PUAN: Dumanın azalması, güneş panelleri ya da ağaçlardan birini kanıt gösteren cevap 3 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -571,7 +592,7 @@
      "puanlama": {
       "tam": "8.2. TAM PUAN (3 PUAN)",
       "tam_cevap": "İnsanların temiz enerjiye yönelmesi / çevreyi koruma isteği / hava kirliliğini azaltma amacı.",
-      "kismi": "8.2. KISMİ PUAN (1 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış cevaba 1 puan verilir (tam puan için «İnsanların temiz enerjiye yönelmesi / çevreyi koruma isteği / hava…»).",
+      "kismi": "8.2. KISMİ PUAN: “Çevre için yapılmıştır” deyip hava kirliliğini ya da temiz enerjiyi anmayan cevap 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -585,7 +606,7 @@
      "puanlama": {
       "tam": "8.3. TAM PUAN (3 PUAN)",
       "tam_cevap": "Hava, bitki örtüsü (ağaçlar), toprak.",
-      "kismi": "8.3. KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Hava, bitki örtüsü (ağaçlar), toprak») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "kismi": "8.3. KISMİ PUAN: Doğal unsur yerine onu etkileyen yapıyı (güneş paneli) yazan cevap 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -595,8 +616,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "İnsanlar çevreyi olumlu yönde de değiştirebilir.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) Dumanlı fabrika yerine güneş panelleri kurulmuş, hava kirliliği azalmış; çevreye ağaçlar dikilmiştir. Her doğru kanıt 3 puan. b) İnsanların temiz enerjiye yönelmesi / çevreyi koruma isteği / hava kirliliğini azaltma amacı. c) Hava, bitki örtüsü (ağaçlar), toprak.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O1_08.svg",
@@ -612,7 +633,10 @@
    "no": 8,
    "ogrenme_ciktisi": "SB.5.2.2 Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme",
    "kaynak": "Program SB.5.2.2 · Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "dbfe5164"
   }
  ],
  "set_no": "O1"

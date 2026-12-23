@@ -1,0 +1,1 @@
+const Q=require('./p.js');const f=process.argv[2],s=process.argv[3];const L=require('./'+f+'.js');const S2={};for(const k in L)if(!s||s.split(',').some(x=>k.includes(x)))S2[k]=L[k];Q.baski(S2,'/tmp/w/ciz/k08/png');

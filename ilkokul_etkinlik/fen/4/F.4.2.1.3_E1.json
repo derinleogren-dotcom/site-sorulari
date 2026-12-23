@@ -7,230 +7,69 @@
  "baslik": "Taze mi, Bayat mı?",
  "sure": "2 ders saati",
  "bicim": "grup",
+ "etk_sinifi": "E5",
  "sayfalar": [
   [
    {
     "tip": "gorsel",
-    "ikon": "isaretle",
-    "yonerge": "Besinleri doğal ve işlenmiş olarak ayır. Kartların harflerini doğru kutuya yaz.",
-    "gyuk": 20,
-    "gsutun": 16.6,
+    "ikon": "gozle",
+    "yonerge": "Sınıfın pikniğe gidiyor. Yiyecekleri seçmeden önce iki araştırmanın sonucunu incele.",
+    "gyuk": 36,
+    "gsutun": 100,
     "gorseller": [
      {
-      "yol": "/mnt/project-files/gorseller/fen/4/F.4.2.1.3/F.4.2.1.3_V06.png",
-      "kirp": [
-       0,
-       0,
-       0.3333,
-       0.5
-      ],
-      "etiket": "A"
+      "yol": "/mnt/project-files/gorseller/fen/4/F.4.2.1.3/F.4.2.1.3_V02.png",
+      "etiket": "A. Aynı ekmek dilimi: 1, 3 ve 6. gün"
      },
      {
-      "yol": "/mnt/project-files/gorseller/fen/4/F.4.2.1.3/F.4.2.1.3_V06.png",
-      "kirp": [
-       0.3333,
-       0,
-       0.6667,
-       0.5
-      ],
-      "etiket": "B"
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/fen/4/F.4.2.1.3/F.4.2.1.3_V06.png",
-      "kirp": [
-       0.6667,
-       0,
-       1,
-       0.5
-      ],
-      "etiket": "C"
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/fen/4/F.4.2.1.3/F.4.2.1.3_V06.png",
-      "kirp": [
-       0,
-       0.5,
-       0.3333,
-       1
-      ],
-      "etiket": "D"
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/fen/4/F.4.2.1.3/F.4.2.1.3_V06.png",
-      "kirp": [
-       0.3333,
-       0.5,
-       0.6667,
-       1
-      ],
-      "etiket": "E"
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/fen/4/F.4.2.1.3/F.4.2.1.3_V06.png",
-      "kirp": [
-       0.6667,
-       0.5,
-       1,
-       1
-      ],
-      "etiket": "F"
+      "yol": "/mnt/project-files/gorseller/fen/4/F.4.2.1.3/F.4.2.1.3_V12.png",
+      "etiket": "B. Suya bırakılan üç yumurta. Yumurta bayatladıkça içindeki hava boşluğu büyür."
      }
     ],
-    "alt": [
-     {
-      "tip": "siniflandir",
-      "gruplar": [
-       {
-        "ad": "Doğal besin",
-        "cevap": "A, B, C"
-       },
-       {
-        "ad": "İşlenmiş (fabrikada değiştirilmiş) besin",
-        "cevap": "D, E, F"
-       }
-      ],
-      "yuk": 10
-     }
-    ],
-    "cevap": "Doğal: A elma, B portakal, C patates · İşlenmiş: D şeker, E gazoz, F cips"
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "deney",
-    "rozet": "Deney",
-    "yonerge": "Üç yumurta suya bırakıldı. Taze yumurta dibe yatar, bayat yumurta yüzer. Tabloyu doldur.",
-    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.2.1.3/F.4.2.1.3_V12.png",
-    "gyuk": 30,
     "alt": [
      {
       "tip": "tablo",
       "baslik": [
-       "",
-       "1. bardak",
-       "2. bardak",
-       "3. bardak"
+       "Araştırma",
+       "Ne değişmiş?",
+       "Hangisini yemem? Neden?"
       ],
-      "satir_yuk": 10,
+      "satir_yuk": 16,
       "satirlar": [
        [
-        "Yumurta nerede?",
+        "A",
         {
-         "cevap": "Dipte, yatık"
+         "cevap": "3. günde küf başlamış, 6. günde artmış."
         },
         {
-         "cevap": "Dipte, dik"
-        },
-        {
-         "cevap": "Yüzüyor"
+         "cevap": "Küflü ekmekleri yemem; küf hasta edebilir."
         }
        ],
        [
-        "Taze mi?",
+        "B",
         {
-         "cevap": "Taze"
+         "cevap": "Yumurtalardan biri yatık, biri dik, biri yüzüyor."
         },
         {
-         "cevap": "Birkaç günlük, hemen tüketilmeli"
-        },
-        {
-         "cevap": "Bayat, yenmemeli"
+         "cevap": "Yüzen yumurtayı yemem; hava boşluğu büyümüş, bayatlamış."
         }
        ]
       ]
      }
     ],
-    "cevap": "1. taze · 2. birkaç günlük · 3. bayat (yenmez)"
-   },
-   {
-    "tip": "gorsel",
-    "genislik": "yarim",
-    "ikon": "gozle",
-    "yonerge": "Ekmek dilimi 1., 3. ve 6. günlerde gözlendi. Ne değişti? 6. gündeki ekmek yenir mi?",
-    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.2.1.3/F.4.2.1.3_V02.png",
-    "gyuk": 20,
-    "satir": 3,
-    "cevap": "Küf lekeleri gittikçe arttı. Küflenmiş ekmek yenmez, sağlığa zararlıdır; atılmalıdır."
-   },
-   {
-    "tip": "gorsel",
-    "genislik": "yarim",
-    "ikon": "dusun",
-    "yonerge": "İkinci konserve kutusu şişmiş. Bu konserve tüketilir mi? Neden?",
-    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.2.1.3/F.4.2.1.3_V03.png",
-    "gyuk": 20,
-    "satir": 3,
-    "cevap": "Tüketilmez. Şişkin kutu, içindeki besinin bozulduğunu gösterir."
-   }
-  ],
-  [
-   {
-    "tip": "gorsel",
-    "ikon": "gozle",
-    "yonerge": "Bir sınıfta öğrencilere teneffüste ne yedikleri soruldu. Grafik sonuçları gösteriyor (elma, cips, gazoz, kek). Verilere göre tabloyu doldur.",
-    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.2.1.3/F.4.2.1.3_V07.png",
-    "gyuk": 34,
-    "alt": [
-     {
-      "tip": "tablo",
-      "baslik": [
-       "En çok seçilen",
-       "Doğal olanı seçen",
-       "İşlenmişleri seçen (toplam)",
-       "Sınıfa önerin"
-      ],
-      "satir_yuk": 13,
-      "satirlar": [
-       [
-        {
-         "cevap": "Elma (12)"
-        },
-        {
-         "cevap": "12 öğrenci"
-        },
-        {
-         "cevap": "8 + 6 + 9 = 23 öğrenci"
-        },
-        {
-         "cevap": "İşlenmiş yerine taze meyve seçilmeli."
-        }
-       ]
-      ]
-     }
-    ],
-    "cevap": "Elma 12; işlenmişleri seçen 23 öğrenci, doğal seçen 12. Taze ve doğal besinler artırılmalı."
-   },
-   {
-    "tip": "gorsel",
-    "genislik": "yarim",
-    "ikon": "yaz",
-    "yonerge": "Kerem paketli bir ürün alacak. Etikette nelere bakmalı?",
-    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.2.1.3/F.4.2.1.3_V08.png",
-    "gyuk": 28,
-    "satir": 3,
-    "cevap": "Son tüketim tarihine, içindekiler listesine (katkı maddesi, şeker), ambalajın sağlam olmasına."
-   },
-   {
-    "tip": "gorsel",
-    "genislik": "yarim",
-    "ikon": "dusun",
-    "yonerge": "Süt güneşte açık unutuldu. Kokuyor ve üstünde sinek var. Ne yapılmalı?",
-    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.2.1.3/F.4.2.1.3_V11.png",
-    "gyuk": 28,
-    "satir": 3,
-    "cevap": "İçilmemeli, bozulmuştur. Süt buzdolabında, kapağı kapalı saklanmalı."
+    "cevap": "A: Küflenen ekmek yenmez. B: Yatık duran en taze, yüzen en bayat yumurtadır."
    },
    {
     "tip": "tablo",
     "ikon": "grup",
+    "yonerge": "Etiket dedektifi ol! Evden getirdiğin iki boş ambalajı grubunla incele.",
     "rozet": "Grup",
-    "yonerge": "Etiket dedektifleri! Grubunuzla iki ambalajlı ürünün etiketini inceleyin. Bulduklarınızı yazıp sınıfta tartışın: Hangisini seçerdiniz?",
-    "satir_yuk": 10,
+    "satir_yuk": 15,
     "baslik": [
      "Ürün",
      "Son tüketim tarihi",
-     "İçinde katkı maddesi var mı?",
-     "Seçer miydik? Neden?"
+     "İçindekiler listesinde kaç madde var?",
+     "Doğal hâline ne eklenmiş?"
     ],
     "satirlar": [
      [
@@ -238,13 +77,13 @@
        "cevap": "Örn. meyve suyu"
       },
       {
-       "cevap": ""
+       "cevap": "ambalajdan"
       },
       {
-       "cevap": ""
+       "cevap": "5"
       },
       {
-       "cevap": ""
+       "cevap": "şeker, renk verici"
       }
      ],
      [
@@ -252,43 +91,157 @@
        "cevap": "Örn. yoğurt"
       },
       {
-       "cevap": ""
+       "cevap": "ambalajdan"
       },
       {
-       "cevap": ""
+       "cevap": "2"
       },
       {
-       "cevap": ""
+       "cevap": "yoğurt mayası"
       }
      ]
     ],
-    "cevap": "Ürünlere göre değişir. Tarihi geçmemiş, katkısı az, doğala yakın ürünler tercih edilir."
+    "cevap": "Ambalajlara göre değişir."
+   }
+  ],
+  [
+   {
+    "tip": "gorsel",
+    "ikon": "gozle",
+    "yonerge": "Grafikte bir sınıfın teneffüste yedikleri var: elma, cips, gazoz ve kek. Tabloyu doldur.",
+    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.2.1.3/F.4.2.1.3_V07.png",
+    "gyuk": 42,
+    "alt": [
+     {
+      "tip": "tablo",
+      "baslik": [
+       "Doğal besin seçen",
+       "İşlenmiş besin seçen",
+       "Aradaki fark"
+      ],
+      "satir_yuk": 12,
+      "satirlar": [
+       [
+        {
+         "cevap": "12 öğrenci (elma)"
+        },
+        {
+         "cevap": "8 + 6 + 9 = 23 öğrenci"
+        },
+        {
+         "cevap": "23 − 12 = 11 öğrenci"
+        }
+       ]
+      ]
+     }
+    ],
+    "cevap": "Doğal: 12 · İşlenmiş: 23 · Fark: 11"
+   },
+   {
+    "tip": "tablo",
+    "ikon": "grup",
+    "yonerge": "Piknik sepetine üç yiyecek seç. Her seçimini etkinlikteki bir kanıta dayandır.",
+    "rozet": "Grup",
+    "satir_yuk": 12,
+    "baslik": [
+     "Seçtiğimiz yiyecek",
+     "Taze olduğunu nasıl anlarız?",
+     "Kanıtımız"
+    ],
+    "satirlar": [
+     [
+      {
+       "cevap": "Örn. haşlanmış yumurta"
+      },
+      {
+       "cevap": "Suda dibe yatar."
+      },
+      {
+       "cevap": "B araştırması"
+      }
+     ],
+     [
+      {
+       "cevap": "Örn. ekmek"
+      },
+      {
+       "cevap": "Küf yok, kokusu güzel."
+      },
+      {
+       "cevap": "A araştırması"
+      }
+     ],
+     [
+      {
+       "cevap": "Örn. elma"
+      },
+      {
+       "cevap": "Diri, lekesiz."
+      },
+      {
+       "cevap": "Etiketinde eklenen madde yok, doğal"
+      }
+     ]
+    ],
+    "cevap": "Gruplara göre değişir; her seçimin bir kanıtı olmalıdır."
+   },
+   {
+    "tip": "yazi",
+    "ikon": "konus",
+    "yonerge": "Bir arkadaşın “Cips de olsun, bozulmaz ki!” diyor. Ona verilerini kullanarak yanıt ver.",
+    "satir": 3,
+    "cevap": "Örnek: Geç bozulması sağlıklı olduğunu göstermez. Cipse tuz ve yağ ekleniyor. Sınıfımızda işlenmiş besin yiyenler zaten 23 kişi; piknikte doğal yiyecek seçelim."
    }
   ]
  ],
  "oz_degerlendirme": [
-  "Bir besinin taze olup olmadığını anlayabiliyorum.",
-  "Doğal ve işlenmiş besinleri ayırt edebiliyorum.",
-  "Verilere dayanarak beslenme önerisi yapabiliyorum."
+  "Bir besinin taze olup olmadığını ipuçlarından anlayabiliyorum.",
+  "Etiketi okuyup doğal ve işlenmiş besini ayırt edebiliyorum.",
+  "Görüşümü araştırma verisiyle savunabiliyorum."
  ],
  "ogretmen": {
   "amac": "Öğrenci besinlerin tazeliğinin ve doğallığının sağlık için önemini deney, gözlem ve anket verilerine dayanarak tartışır.",
   "materyal": [
-   "Bir taze ve bir bayat yumurta, iki bardak su",
-   "Ambalajlı ürün etiketleri (meyve suyu, yoğurt, bisküvi)",
-   "Küflenmiş ekmek (kapalı poşette)"
+   "Boş ürün ambalajları (grup başına 2)",
+   "İsteğe bağlı: bir taze, bir bayat yumurta ve iki bardak su"
   ],
   "uygulama": [
-   "“Bir besinin bozulduğunu nasıl anlarız?” diye başlayın; renk, koku, görünüş ipuçlarını toplayın.",
-   "2. görevi gerçek yumurtalarla gösterin.",
-   "3. görevde küflü ekmeği poşetten çıkarmayın, koklatmayın.",
-   "5. görev veriye dayalı tartışma adımıdır: sayılarla gerekçe isteyin (“Çünkü 23 öğrenci...”).",
-   "8. görevde son tüketim tarihi ile üretim tarihini karıştırmamalarını sağlayın."
+   "Boş ambalajları bir gün önceden isteyin. “Bir besinin bozulduğunu nasıl anlarız?” diye başlayın.",
+   "1. görevde yumurta denemesini siz de gösterebilirsiniz; yumurtaya dokunan ellerini yıkasın. Küflü ekmek sınıfa getirilmez.",
+   "2. görevde üretim tarihi ile son tüketim tarihini karıştırmamalarını sağlayın.",
+   "3. görevde grafiği birlikte okuyun, hesabı öğrenci yapsın.",
+   "4. görevde her yiyecek için “Kanıtın hangisi?” diye sorun; gruplar sepetini tanıtsın.",
+   "5. görevi bireysel yazdırın. Yanıtta sayı ya da gözlem arayın."
   ],
   "farklilastirma": {
-   "destek": "Taze-bayat çift kartlarıyla (taze muz / kararmış muz) eşleştirme yaptırın.",
+   "destek": "Bir taze, bir kararmış muzu yan yana koyun; öğrenci farkları sözle anlatarak başlasın.",
    "zengin": "Öğrenci kendi sınıfında küçük bir anket yapıp sonucu resim grafiği ile göstersin."
   },
-  "olcme": "Öğrenci görüşünü veriye dayandırıyor mu? Bozulma belirtilerini (küf, şişme, koku, yüzme) tanıyor mu? Doğal-işlenmiş ayrımını doğru yapıyor mu?"
+  "olcme": "3 = Seçimlerini en az iki farklı veriyle savunur, karşı görüşe verili yanıt verir. 2 = Tek veri kullanır. 1 = Seçimini kişisel beğenisiyle açıklar.",
+  "yanilgilar": [
+   {
+    "yanilgi": "Küflü yeri kesilen ekmek yenebilir.",
+    "soru": "Gözle göremediğimiz küf ekmeğin içine ilerlemiş olabilir mi?"
+   },
+   {
+    "yanilgi": "Geç bozulan besin daha sağlıklıdır.",
+    "soru": "Bu besinin geç bozulması için içine ne eklenmiş?"
+   },
+   {
+    "yanilgi": "Ambalajlı her besin zararlıdır.",
+    "soru": "Yoğurdun etiketinde kaç madde yazıyor?"
+   }
+  ],
+  "kabul": [
+   "1. görevde ikinci yumurta için “birkaç günlük, bekletmeden yenmeli”.",
+   "4. görevde evde yapılmış kek ya da ayran gibi seçimler, kanıtla açıklanırsa."
+  ],
+  "cevaplar": [
+   "A: Küflenen ekmek yenmez. B: Yatık duran en taze, yüzen en bayat yumurtadır.",
+   "Ambalajlara göre değişir.",
+   "Doğal: 12 · İşlenmiş: 23 · Fark: 11",
+   "Gruplara göre değişir; her seçimin bir kanıtı olmalıdır.",
+   "Örnek: Geç bozulması sağlıklı olduğunu göstermez. Cipse tuz ve yağ ekleniyor. Sınıfımızda işlenmiş besin yiyenler zaten 23 kişi; piknikte doğal yiyecek seçelim."
+  ]
  }
 }

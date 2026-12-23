@@ -10,43 +10,48 @@
   {
    "tur": "açık uçlu",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "görsel",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sahibi askere giden bir atın hikâyesi dört karede, karışık sırayla verilmiştir.",
+   "kok": "Bir dergide ormanda geçen kısa bir öykü yayımlanmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Kareleri olayların oluş sırasına göre numaralarıyla yazınız.",
-     "beklenen": "2 - 4 - 3 - 1",
-     "puan": 6
+     "kok": "<b>Öyküdeki kişiyi, yaşadığı sorunu ve bulduğu çözümü yazınız.</b>",
+     "beklenen": "Kişi: Oduncu Şaban. Sorun: Sis yüzünden yolunu kaybetmesi. Çözüm: Köpeğinin havlamasını izleyerek köye ulaşması. Kısmi puan: Her doğru öge 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Kişi: Oduncu Şaban. Sorun: Sis yüzünden yolunu kaybetmesi. Çözüm: Köpeğinin havlamasını izleyerek köye ulaşması.",
+      "kismi": "Her doğru öge 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Karelerden yararlanarak hikâyeyi iki cümleyle özetleyiniz.",
-     "beklenen": "Örnek: Sahibi askere giden at, ayrılığa dayanamayıp karlı yollara düşer. Günlerce yürüyerek cepheye ulaşır.",
-     "puan": 6
+     "kok": "<b>Öyküyü en çok 15 sözcükle özetleyiniz.</b>",
+     "beklenen": "Örnek: “Siste yolunu kaybeden oduncu Şaban, köpeğinin sesini izleyerek köyüne döner.” (Sorunu ve çözümü içeren, 15 sözcüğü aşmayan başka özetler kabul edilir.) Kısmi puan: Yalnız sorunu ya da yalnız çözümü yazan veya 15 sözcüğü aşan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Siste yolunu kaybeden oduncu Şaban, köpeğinin sesini izleyerek köyüne döner.” (Sorunu ve çözümü içeren, 15 sözcüğü aşmayan başka özetler kabul edilir.)",
+      "kismi": "Yalnız sorunu ya da yalnız çözümü yazan veya 15 sözcüğü aşan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 2 - 4 - 3 - 1; b) Örnek: Sahibi askere giden at, ayrılığa dayanamayıp karlı yollara düşer. Günlerce yürüyerek cepheye ulaşır.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b'de her cümle 3 puan.",
-    "sifir": "Sıralama yapılamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Dört numaralı kare: 1'de at ve asker cephede; 2'de köyde bir kadın, askere giden oğluyla vedalaşıyor; 3'te at karlı yolda ilerliyor; 4'te at karanlık ahırda huzursuz.",
+    "tur": "kitap",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T6_O23_OYSS_01",
    "ogrenme_ciktisi": "T.O.6.23. Okuduğunu özetleyebilme",
    "hafta": "1-2. Tema Dilimizin Zenginliği / Bağımsızlık Yolu · 6-9. hafta · özetleme",
    "no": 1,
-   "gorsel": "gorseller/T6_O23_V01.png"
+   "gorsel": "gorseller/T6_O23_OYSS_01_v2.png",
+   "gorsel_islev": "Sorunun dayandığı bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -92,106 +97,124 @@
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "grafik",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "6-C sınıfındaki 32 öğrenciye \"Özet yazarken en çok hangi adımda zorlanıyorsunuz?\" diye sorulmuş, her öğrenci tek bir adım seçmiştir. Sonuçlar grafikte gösterilmiştir.",
+   "kok": "Efsun, göletle ilgili bir gazete haberini özetlemek için bilgileri tabloya yazmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Öğrencilerin en çok ve en az zorlandığı adımları öğrenci sayılarıyla yazınız.",
-     "beklenen": "En çok: Ana fikri bulmak (11) · En az: Olay sırasını kurmak (5)",
-     "puan": 6
+     "kok": "<b>Tablodaki bilgilerden özete alınmaması gereken ikisini belirleyip nedenini yazınız.</b>",
+     "beklenen": "Gazetecinin mavi bisikletle gelmesi ve göletin yanındaki bankın yeşil olması alınmaz; çünkü bunlar göletin neden kuruduğunu ve nasıl kurtarıldığını anlatmaz, ayrıntıdır. Kısmi puan: Her doğru bilgi 2 puan, neden 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Gazetecinin mavi bisikletle gelmesi ve göletin yanındaki bankın yeşil olması alınmaz; çünkü bunlar göletin neden kuruduğunu ve nasıl kurtarıldığını anlatmaz, ayrıntıdır.",
+      "kismi": "Her doğru bilgi 2 puan, neden 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "En çok zorlanılan adım için sınıfa uygulanabilir bir öneri yazınız.",
-     "beklenen": "Örnek: Metni okuduktan sonra \"Yazar bize en çok ne anlatmak istiyor?\" sorusunu sorup cevabı tek cümleyle yazın.",
-     "puan": 6
+     "kok": "<b>Kalan bilgileri kullanarak haberin iki cümlelik özetini yazınız.</b>",
+     "beklenen": "Örnek: “Suyu tarlalara çekilen gölet, geçen yaz kurudu. Çiftçiler damla sulamaya geçince gölet yeniden doldu.” Kısmi puan: Nedeni, çözümü ve sonucu içeren özet tam puan alır; bunların her biri 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Suyu tarlalara çekilen gölet, geçen yaz kurudu. Çiftçiler damla sulamaya geçince gölet yeniden doldu.”",
+      "kismi": "Nedeni, çözümü ve sonucu içeren özet tam puan alır; bunların her biri 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) En çok: Ana fikri bulmak (11) · En az: Olay sırasını kurmak (5); b) Örnek: Metni okuduktan sonra \"Yazar bize en çok ne anlatmak istiyor?\" sorusunu sorup cevabı tek cümleyle yazın.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her adım ve sayısı 3; b'de adımla ilgili uygulanabilir öneri 6, genel öneri 3 puan.",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Sütun grafik: özet yazarken en çok zorlanılan adım (32 öğrenci): Ana fikri bulmak 11, Ayrıntıyı ayıklamak 9, Kendi cümleleriyle yazmak 7, Olay sırasını kurmak 5.",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "belge.py"
    },
    "kod": "T6_O23_OYSS_03",
    "ogrenme_ciktisi": "T.O.6.23. Okuduğunu özetleyebilme",
    "hafta": "1-2. Tema Dilimizin Zenginliği / Bağımsızlık Yolu · 6-9. hafta · özetleme",
    "no": 3,
-   "gorsel": "gorseller/T6_O23_OYSS_03.png"
+   "gorsel": "gorseller/T6_O23_OYSS_03_v2.png",
+   "gorsel_islev": "Sorunun dayandığı bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "zor",
-   "uyaran": "resim",
+   "uyaran": "görsel",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ece, aşağıdaki metnin özetini yazmış ve not kartına geçirmiştir.\n\n\"(1) Kurtuluş Savaşı yıllarıydı. Anadolu'nun küçük bir köyünde yaşayan Hasan, cepheye gitmek için yola çıktı. (2) Hasan'ın beslediği Kır At, sahibinin gidişinden sonra ahırda huzursuzlandı, yemini yemedi. (3) Bir gece ipini koparıp karlı dağ yollarına düştü. (4) Günlerce kar ve soğukta yol aldı; yol kenarındaki çam ağaçları beyaza bürünmüştü. (5) Sonunda cepheye ulaştı ve cephane taşıyan kafileye katıldı. (6) Askerler, kimse getirmeden gelen bu sadık atı görünce çok sevindi.\"",
+   "kok": "Toprak’ın okuduğu metin ile yazdığı özet kartlardadır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Ece'nin özetinde yer almaması gereken iki bölümü yazınız ve neden özete alınmamaları gerektiğini açıklayınız.",
-     "beklenen": "\"Yol kenarındaki çam ağaçları beyaza bürünmüştür\": olayın akışını etkilemeyen bir betimlemedir. \"Bence bu at, dünyanın en akıllı hayvanıdır\": kişisel yorumdur; özete yorum katılmaz.",
-     "puan": 6
+     "kok": "<b>Toprak’ın özetindeki iki yanlışı, metinden kanıt göstererek açıklayınız.</b>",
+     "beklenen": "1. Fırının neden kapandığını yanlış yazmıştır; metinde ustanın hastalandığı söylenir. 2. “Çok üzücü bir öykü” diyerek yorum katmıştır; bu, metinde yoktur. Kısmi puan: Her yanlış ve kanıtı 2,5 puandır; kanıt göstermeden yanlışı yazan cevap o yanlıştan 1 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "1. Fırının neden kapandığını yanlış yazmıştır; metinde ustanın hastalandığı söylenir. 2. “Çok üzücü bir öykü” diyerek yorum katmıştır; bu, metinde yoktur.",
+      "kismi": "Her yanlış ve kanıtı 2,5 puandır; kanıt göstermeden yanlışı yazan cevap o yanlıştan 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Ece'nin özetini bu bölümlerden arındırarak yeniden yazınız.",
-     "beklenen": "Örnek: Kurtuluş Savaşı yıllarında sahibi Hasan cepheye gidince Kır At huzursuzlanır. Bir gece ipini koparıp karlı yollarda günlerce yürür, cepheye ulaşıp cephane kafilesine katılır ve askerleri sevindirir.",
-     "puan": 6
+     "kok": "<b>Metnin doğru özetini en çok iki cümleyle yazınız.</b>",
+     "beklenen": "Örnek: “Ustası hastalanınca mahallenin fırını kapanır. Komşular sırayla hamur yoğurup fırını usta iyileşene kadar açık tutar.” Kısmi puan: Neden, yapılan iş ve sonuç 2’şer puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Ustası hastalanınca mahallenin fırını kapanır. Komşular sırayla hamur yoğurup fırını usta iyileşene kadar açık tutar.”",
+      "kismi": "Neden, yapılan iş ve sonuç 2’şer puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) \"Yol kenarındaki çam ağaçları beyaza bürünmüştür\": olayın akışını etkilemeyen bir betimlemedir. \"Bence bu at, dünyanın en akıllı hayvanıdır\": kişisel yorumdur; özete yorum katılmaz.; b) Örnek: Kurtuluş Savaşı yıllarında sahibi Hasan cepheye gidince Kır At huzursuzlanır. Bir gece ipini koparıp karlı yollarda günlerce yürür, cepheye ulaşıp cephane kafilesine katılır ve askerleri sevindirir.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her bölüm ve gerekçesi 3; b'de iki hata da ayıklanmış, ana olaylar korunmuşsa 6, biri ayıklanmışsa 3 puan.",
-    "sifir": "Hatalar belirlenememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "kart",
-    "tarif": "Not kartı: Ece'nin Kır At özeti; içinde çam ağaçları betimlemesi ve \"Bence...\" yorumu var.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "kod": "T6_O23_OYSS_04",
    "ogrenme_ciktisi": "T.O.6.23. Okuduğunu özetleyebilme",
    "hafta": "1-2. Tema Dilimizin Zenginliği / Bağımsızlık Yolu · 6-9. hafta · özetleme",
    "no": 4,
-   "gorsel": "gorseller/T6_O23_OYSS_04.png"
+   "gorsel": "gorseller/T6_O23_OYSS_04_v2.png",
+   "gorsel_islev": "Sorunun dayandığı bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "zor",
-   "uyaran": "metin",
+   "uyaran": "görsel",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Son okuduğunuz bir hikâyeyi ya da yukarıdaki metni özetleyiniz. Özetiniz 5-7 cümle olsun; giriş, gelişme ve sonuç bölümlerini içersin. Kim, ne, nerede, ne zaman, nasıl ve neden sorularının cevaplarına yer veriniz. Kendi cümlelerinizi kullanınız, ayrıntılara ve kendi yorumlarınıza yer vermeyiniz.",
+   "kok": "“Fenerci Kız” adlı metni okuyunuz. <b>Metni kendi cümlelerinizle, 4–6 cümle olacak biçimde özetleyiniz; olayları oluş sırasına göre veriniz, ayrıntı ve yorum eklemeyiniz.</b>",
    "parts": [],
    "puan": 53,
-   "beklenen": "Ana olayları oluş sırasıyla veren, 5N1K bilgilerini içeren, kendi cümleleriyle yazılmış, ayrıntı ve yorumdan arınmış 5-7 cümlelik özet.",
+   "beklenen": "Örnek: “Fenerci baba, kızı Suna’yla bir adada yaşar. Baba bir gün ilaç almak için karaya gider ve fırtına yüzünden dönemez. Akşam olunca feneri Suna yakar ve bütün gece söndürmez. Bir balıkçı teknesi ışığı görüp kayalıklardan kurtulur. Sabah gelen balıkçılar arasında Suna’nın babası da vardır.” Puanlama: ana olaylar 20, oluş sırası 11, kendi cümleleri ile ayrıntısız anlatım 11, yazım ve noktalama 11 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Ana olayların seçimi 12; olayların doğru sırası 8; giriş-gelişme-sonuç 8; 5N1K bilgileri (her biri 2) 12; kendi cümleleriyle yazma 6; ayrıntı ve yorum olmaması 3; yazım-noktalama 4.",
-    "sifir": "Özet yazılmamış."
+    "tam": "Dört ölçütün tamamı: 53 puan.",
+    "kismi": "Her eksik ana olay için 4 puan düşülür; metinden iki cümleyi aynen alan ya da yorum ekleyen özet, kendi cümleleri ölçütünden 5 puan alır.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 110,
    "kod": "T6_O23_OYSS_05",
    "ogrenme_ciktisi": "T.O.6.23. Okuduğunu özetleyebilme",
    "hafta": "1-2. Tema Dilimizin Zenginliği / Bağımsızlık Yolu · 6-9. hafta · özetleme",
-   "no": 5
+   "no": 5,
+   "gorsel_islev": "Sorunun dayandığı bilgi yalnız görseldedir.",
+   "duzeltme": "yenile",
+   "gorsel": "gorseller/T6_O23_OYSS_05_v2.png",
+   "cizim": {
+    "tur": "kitap",
+    "durum": "cizildi",
+    "cizen": "belge.py"
+   }
   }
  ],
  "set_no": "01"

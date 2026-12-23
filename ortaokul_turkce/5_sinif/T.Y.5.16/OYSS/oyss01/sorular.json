@@ -10,84 +10,94 @@
   {
    "tur": "açık uçlu",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "kartlar",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Çevre Kulübü, okul bahçesi temizlik günü için kartta görülen duyuruyu astı.",
+   "kok": "Salyangoz yarışının kuralları, yarış alanındaki tahtaya asılacaktır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Duyurudaki iki yazım ve noktalama yanlışını bulup doğrusunu yazınız.",
-     "beklenen": "getirebilirmisiniz → getirebilir misiniz · bekliyoruz → bekliyoruz.",
-     "puan": 6
+     "kok": "<b>Kurallardaki üç yazım yanlışını bulup doğrularını yazınız.</b>",
+     "beklenen": "“varmı” → “var mı”; “Sende” → “Sen de”; “20 Cm” → “20 cm”. Kısmi puan: Doğru yazılan her düzeltme 2 puandır. Yanlışı bulup doğrusunu yazmayan cevap o yanlış için 1 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "“varmı” → “var mı”; “Sende” → “Sen de”; “20 Cm” → “20 cm”.",
+      "kismi": "Doğru yazılan her düzeltme 2 puandır. Yanlışı bulup doğrusunu yazmayan cevap o yanlış için 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "\"12 Nisan Pazartesi\" ifadesinde ay ve gün adının neden büyük harfle başladığını açıklayınız.",
-     "beklenen": "Belirli bir tarih bildirdiği için",
-     "puan": 4
+     "kok": "<b>1. kuralın sonundaki soru işaretinin neden kullanıldığını açıklayınız.</b>",
+     "beklenen": "Cümle okura salyangozu olup olmadığını sorduğu, yanıt beklediği için soru işareti kullanılmıştır. (“mı” soru ekinden söz eden cevap da kabul edilir.) Kısmi puan: “Cümle bittiği için” diyen cevap 1 puan alır; bu, bütün cümle sonu işaretleri için geçerlidir.",
+     "puan": 4,
+     "puanlama": {
+      "tam_cevap": "Cümle okura salyangozu olup olmadığını sorduğu, yanıt beklediği için soru işareti kullanılmıştır. (“mı” soru ekinden söz eden cevap da kabul edilir.)",
+      "kismi": "“Cümle bittiği için” diyen cevap 1 puan alır; bu, bütün cümle sonu işaretleri için geçerlidir.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 10,
-   "beklenen": "a) getirebilirmisiniz → getirebilir misiniz · bekliyoruz → bekliyoruz.; b) Belirli bir tarih bildirdiği için",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 10 puan.",
-    "kismi": "a'da her düzeltme 3; b 4 puan.",
-    "sifir": "Yanlışlar bulunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "kart",
-    "tarif": "Çevre Kulübü temizlik günü duyurusu kartı (getirebilirmisiniz, son cümlede nokta yok)",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "kod": "T5_Y16_OYSS_01",
    "ogrenme_ciktisi": "T.Y.5.16. Yazım ve noktalama işaretleriyle ilgili kuralları uygulayabilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · yazım ve noktalama",
    "no": 1,
-   "gorsel": "gorseller/T5_Y16_OYSS_01.png"
+   "gorsel": "gorseller/T5_Y16_OYSS_01_v2.png",
+   "gorsel_islev": "Çözümde kullanılacak metin yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "defter",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ayşe, tatildeyken Trabzon'daki babaannesine kartta görülen kartpostalı gönderdi.",
+   "kok": "Postacı, köyün çeşmesinin yanında bulduğu ıslanmış bir kartı kurutmuştur. Kartta noktalama işaretleri silinmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Kartpostaldaki üç yanlışı bulup doğrusunu yazınız.",
-     "beklenen": "Antalyada → Antalya'da · geçiriyoruz → geçiriyoruz. · özledim → özledim.",
-     "puan": 9
+     "kok": "<b>Karttaki metni, silinen beş işareti yerlerine koyarak yeniden yazınız.</b>",
+     "beklenen": "“Sevgili Ufuk, bize ne zaman geleceksin? Bahçede erik, kiraz ve dut var. Seni çok özledim!” (“Özledim” sözünden sonra nokta koyan cevap da kabul edilir.) Kısmi puan: Yerine doğru konan her işaret 2 puandır; toplam 10 puanı aşmaz.",
+     "puan": 10,
+     "puanlama": {
+      "tam_cevap": "“Sevgili Ufuk, bize ne zaman geleceksin? Bahçede erik, kiraz ve dut var. Seni çok özledim!” (“Özledim” sözünden sonra nokta koyan cevap da kabul edilir.)",
+      "kismi": "Yerine doğru konan her işaret 2 puandır; toplam 10 puanı aşmaz.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "\"Çınar Sok.\" yazısındaki noktanın görevini yazınız.",
-     "beklenen": "Kısaltmanın sonuna konan noktadır.",
-     "puan": 3
+     "kok": "<b>“Erik” sözcüğünden sonra koyduğunuz işaretin görevini yazınız.</b>",
+     "beklenen": "Virgül; art arda sıralanan meyve adlarını (eş görevli sözcükleri) birbirinden ayırır. Kısmi puan: Yalnız “virgül” yazan, görevini belirtmeyen cevap 1 puan alır.",
+     "puan": 2,
+     "puanlama": {
+      "tam_cevap": "Virgül; art arda sıralanan meyve adlarını (eş görevli sözcükleri) birbirinden ayırır.",
+      "kismi": "Yalnız “virgül” yazan, görevini belirtmeyen cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Antalyada → Antalya'da · geçiriyoruz → geçiriyoruz. · özledim → özledim.; b) Kısaltmanın sonuna konan noktadır.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her düzeltme 3; b 3 puan.",
-    "sifir": "Yanlışlar bulunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "kart",
-    "tarif": "Antalya'dan babaanneye kartpostal kartı (Antalyada, eksik noktalar, Sok. kısaltması)",
+    "tur": "defter",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "kod": "T5_Y16_OYSS_02",
    "ogrenme_ciktisi": "T.Y.5.16. Yazım ve noktalama işaretleriyle ilgili kuralları uygulayabilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · yazım ve noktalama",
    "no": 2,
-   "gorsel": "gorseller/T5_Y16_OYSS_02.png"
+   "gorsel": "gorseller/T5_Y16_OYSS_02_v2.png",
+   "gorsel_islev": "Çözümde kullanılacak metin yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -133,43 +143,48 @@
   {
    "tur": "açık uçlu",
    "zorluk": "zor",
-   "uyaran": "resim",
+   "uyaran": "kartlar",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Mahalledeki manavın vitrininde kartta görülen tabela ve fiyat kartları duruyor.",
+   "kok": "Teyzesinin terzi dükkânında çalışan Umay, vitrine asılacak yazıyı bir cümle değiştirerek iki biçimde hazırlamıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Tabeladaki yazım yanlışlarını düzelterek tabelayı yeniden yazınız.",
-     "beklenen": "Pazar kapalıdır. / Armut: 50 TL",
-     "puan": 6
+     "kok": "<b>İki yazıya göre dükkânın hangi günler kapalı olduğunu ayrı ayrı yazınız.</b>",
+     "beklenen": "1. yazıya göre yalnız 1 Haziran Pazartesi günü; 2. yazıya göre her hafta pazartesi günü kapalıdır. Kısmi puan: Yazılardan yalnız birinin anlamını doğru açıklayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "1. yazıya göre yalnız 1 Haziran Pazartesi günü; 2. yazıya göre her hafta pazartesi günü kapalıdır.",
+      "kismi": "Yazılardan yalnız birinin anlamını doğru açıklayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Manava \"Yarın Açığız\" yazılı bir tabela daha asılacak. Bu tabelayı belirli bir tarih bildirecek biçimde, gün ve ay adını kullanarak doğru yazınız.",
-     "beklenen": "Örnek: 14 Aralık Pazartesi günü açığız.",
-     "puan": 6
+     "kok": "<b>“Pazartesi” sözcüğünün birinci yazıda büyük, ikinci yazıda küçük harfle başlamasının nedenini açıklayınız.</b>",
+     "beklenen": "1. yazıda belirli bir tarih (1 Haziran) bildirildiği için büyük; 2. yazıda belli bir tarih değil her hafta yinelenen gün anlatıldığı için küçük harfle başlar. Kısmi puan: Yalnız birinin nedenini doğru açıklayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "1. yazıda belirli bir tarih (1 Haziran) bildirildiği için büyük; 2. yazıda belli bir tarih değil her hafta yinelenen gün anlatıldığı için küçük harfle başlar.",
+      "kismi": "Yalnız birinin nedenini doğru açıklayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Pazar kapalıdır. / Armut: 50 TL; b) Örnek: 14 Aralık Pazartesi günü açığız.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her düzeltme 3; b'de büyük harf 3, noktalama 3 puan.",
-    "sifir": "Düzeltme yapılamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "kart",
-    "tarif": "Manav tabelası ve fiyat kartları (Pazar Kapalıdır., Elma: 40 TL, Armut: 50 tl)",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "kod": "T5_Y16_OYSS_04",
    "ogrenme_ciktisi": "T.Y.5.16. Yazım ve noktalama işaretleriyle ilgili kuralları uygulayabilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · yazım ve noktalama",
    "no": 4,
-   "gorsel": "gorseller/T5_Y16_OYSS_04.png"
+   "gorsel": "gorseller/T5_Y16_OYSS_04_v2.png",
+   "gorsel_islev": "Çözümde kullanılacak metin yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +192,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okulunuzun kütüphanesinde yapılacak \"Kitap Şenliği\" için velilere bir davet mektubu yazınız. Mektubunuz en az 7 cümle olsun. Mektubunuzda şunlar bulunsun: tarih (gün ve ay adıyla), saat, okulunuzun tam adı, bir sokak adı, bir şehir adına gelen ek (Ankara'da gibi), bir soru cümlesi, bir ünlem cümlesi, iki noktadan sonra yapılan bir sıralama. Yazdıktan sonra yazım ve noktalama kurallarını denetleyip kullandığınız dört kuralı mektubun altına yazınız.",
+   "kok": "Bir kuzeninizi hafta sonu sizde kalmaya çağırdığınızı düşününüz. <b>Kuzeninize en az yedi cümlelik bir mektup yazınız.</b> Mektubunuzda bir hitap, gün ve ay adıyla bir tarih, ek almış bir şehir adı, bir soru, bir ünlem cümlesi ve iki noktadan sonra gelen bir sıralama bulunsun. Mektubun altına, uyguladığınız iki yazım kuralını yazınız.",
    "parts": [],
    "puan": 54,
-   "beklenen": "\"Sayın Velilerimiz,\" hitabıyla başlayan; 15 Ocak Cuma, Saat: 14.00, Atatürk İlkokulu, Gül Sokak, Ankara'da gibi doğru yazımlar, bir soru ve bir ünlem cümlesi, iki noktadan sonra etkinlik sıralaması içeren ve kullanılan dört kuralı açıklayan mektup.",
+   "beklenen": "Örnek başlangıç: “Sevgili Tuna, 6 Haziran Cumartesi günü seni Bolu'ya bekliyoruz. Yanında şunları getir: mayo, şapka ve terlik. …” İstenen altı ögeyi doğru yazım ve noktalamayla içeren, en az yedi cümlelik mektup ile iki doğru kural açıklaması (ör. “Şehir adına gelen eki kesmeyle ayırdım.”).",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 54 puan.",
-    "kismi": "Mektup düzeni (hitap, gövde, kapanış) 6; tarih ve saatin doğru yazımı 6; kurum ve sokak adının büyük harfle yazımı 6; özel ada gelen ekte kesme 5; soru ve ünlem cümlesi 8; iki nokta ile sıralama 5; dört kuralın doğru açıklanması 12; genel yazım-noktalama doğruluğu 6.",
-    "sifir": "Mektup yazılmamış."
+    "tam": "Ölçütlerin tamamı: 54 puan. Mektup düzeni ve en az yedi cümle 10; hitap ve virgülü 6; tarih 6; şehir adı ve kesme 6; soru ve ünlem cümlesi 8; iki nokta ile sıralama 6; iki kural 12.",
+    "kismi": "Ögeyi yazıp işaretini ya da büyük harfini yanlış kullanan cevap o ögenin yarı puanını alır; her doğru kural 6 puandır; yedi cümleden az mektup düzen ölçütünden en çok 5 puan alır.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 140,
    "kod": "T5_Y16_OYSS_05",
    "ogrenme_ciktisi": "T.Y.5.16. Yazım ve noktalama işaretleriyle ilgili kuralları uygulayabilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · yazım ve noktalama",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

@@ -9,119 +9,132 @@
    {
     "tip": "gorsel",
     "ikon": "yaz",
-    "yonerge": "Resimlere bak. Adlarını altlarına yaz.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/1/T.K.1.2/T.K.1.2_V04.png",
-    "gyuk": 36,
-    "cevap": "uçurtma, pasta, kedi, bisiklet"
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Ece kediye ne verdi? Cümleyi tamamla.<br>Ece kediye ___ verdi.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/1/T.D.1.2/T.D.1.2_V07.png",
-    "gyuk": 40,
-    "genislik": "yarim",
-    "satir": 1,
-    "cevap": "süt"
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Resimde ne oluyor? Bir cümle yaz.",
+    "yonerge": "Resimde ne oluyor? Önce arkadaşına anlat, sonra bir cümle yaz.",
     "gorsel": "/mnt/project-files/gorseller/turkce/1/T.D.1.2/T.D.1.2_V02.png",
-    "gyuk": 40,
-    "genislik": "yarim",
-    "satir": 1,
-    "cevap": "Ör. Kerem çöpü çöp kutusuna attı."
+    "gyuk": 60,
+    "cevap": "Ör. Kerem çöpü kutuya attı.",
+    "satir": 1
    },
    {
-    "tip": "eslestir",
-    "ikon": "eslestir",
-    "yonerge": "Kim ne yapar? Eşleştir.",
-    "sol": [
-     "Arı",
-     "Tavuk",
-     "İnek"
+    "tip": "tablo",
+    "ikon": "dusun",
+    "yonerge": "Ela’nın notları karışmış. Doğru sıraya koy, yaz.",
+    "baslik": [
+     "Karışık",
+     "Cümlem"
     ],
-    "sag": [
-     "süt verir.",
-     "bal yapar.",
-     "yumurta verir."
+    "satirlar": [
+     [
+      "yedi · Ela · elma",
+      {
+       "cevap": "Ela elma yedi."
+      }
+     ],
+     [
+      "içti · süt · Kedi",
+      {
+       "cevap": "Kedi süt içti."
+      }
+     ]
     ],
-    "cevap": "Arı → bal yapar. · Tavuk → yumurta verir. · İnek → süt verir."
+    "satir_yuk": 16
    },
    {
-    "tip": "yazi",
-    "ikon": "yaz",
-    "yonerge": "Eşleştirdiklerinden birini cümle olarak yaz.",
-    "satir": 1,
-    "cevap": "Ör. Arı bal yapar."
+    "tip": "gorsel",
+    "ikon": "dusun",
+    "yonerge": "Sınıf kitabımız için bir konu seç, daire içine al. Neden onu seçtin? Söyle.",
+    "gorsel": "/mnt/project-files/gorseller/turkce/1/T.K.1.2/T.K.1.2_V04.png",
+    "gyuk": 44,
+    "cevap": "Öğrenciye özgü: uçurtma, pasta, kedi ya da bisiklet."
    }
   ],
   [
    {
-    "tip": "yazi",
-    "ikon": "yaz",
-    "yonerge": "Sözcükleri sıraya koy. Cümleyi yaz.",
-    "satir": 1,
-    "balon": "elma · Ela · yedi",
-    "cevap": "Ela elma yedi."
-   },
-   {
     "tip": "cizim",
     "ikon": "ciz",
-    "yonerge": "Bugün ne yaptın? Çiz. Altına bir cümle yaz.",
-    "yuk": 40,
-    "etiket": "Bugün",
-    "cevap": "Öğrenciye özgü resim ve cümle (büyük harfle başlar, nokta ile biter).",
+    "yonerge": "Kitap sayfam: Seçtiğin konunun resmini çiz. Altına iki cümle yaz.",
+    "yuk": 92,
+    "cevap": "Öğrenciye özgü. Ör. Kedim çok tatlı. Süt içer.",
+    "etiket": "Sınıf kitabı",
     "alt": [
      {
       "tip": "yazi",
-      "satir": 1
+      "satir": 2
      }
-    ]
+    ],
+    "rozet": "Ürün"
+   },
+   {
+    "tip": "isaretle",
+    "ikon": "isaretle",
+    "yonerge": "Sayfanı arkadaşına oku. Birlikte bakın, tamam olanlara ✓ koyun.",
+    "secenekler": [
+     {
+      "metin": "Cümlelerim resmi anlatıyor."
+     },
+     {
+      "metin": "Cümlem büyük harfle başlıyor."
+     },
+     {
+      "metin": "Cümlemin sonunda nokta var."
+     }
+    ],
+    "rozet": "İkili",
+    "cevap": "Öğrenciye özgü; eksik olan düzeltilir."
    },
    {
     "tip": "adimlar",
     "ikon": "grup",
-    "yonerge": "Sınıf kitabımız",
+    "yonerge": "Kitabı birleştirin",
     "adimlar": [
-     "Herkes bir hayvan çizsin.",
-     "Resmin altına hayvanın adını ve ne yaptığını yazsın.",
-     "Sayfaları birleştirip “Hayvanlar Kitabı” yapın.",
-     "Kitabı sırayla evlere götürün."
+     "Sayfaları kesin, üst üste koyun. Bir kapak yapın.",
+     "Kitabı sırayla evinize götürün, ailenize okuyun."
     ],
-    "rozet": "Grup",
-    "cevap": "Gözlem: resme uygun sözcük ve kısa cümle yazar."
+    "cevap": "Ürün: sınıf kitabı",
+    "rozet": "Grup"
    }
   ]
  ],
  "oz_degerlendirme": [
-  "Resimlerin adlarını yazabiliyorum.",
-  "Resme uygun bir cümle yazabiliyorum.",
-  "Sözcüklerden cümle kurabiliyorum."
+  "Resme uygun cümle yazabiliyorum.",
+  "Sözcüklerden cümle kurabiliyorum.",
+  "Yazımı arkadaşımla gözden geçiriyorum."
  ],
  "ogretmen": {
-  "amac": "Öğrenci resim ve yaşantılarından yola çıkarak sözcük ve kısa cümleler yazar.",
+  "amac": "Öğrenci resimden ve seçtiği konudan yola çıkarak cümle yazar; sınıf kitabı için bir sayfa hazırlar ve ölçütlere göre gözden geçirir.",
   "materyal": [
    "Kurşun kalem, boya kalemleri",
-   "Sınıf kitabı için A4 kâğıt, zımba"
+   "Kapak için karton, zımba (öğretmen kullanır)"
   ],
   "uygulama": [
-   "Yönergeleri siz okuyun; öğrenci resme bakarak cevaplar.",
-   "Bu etkinlik dönemin son haftalarına (14-18. haftalar) uygundur; s, b, p, ç sesleri öğrenilmiş olmalı.",
-   "1. görevdeki resimler: uçurtma, pasta, kedi, bisiklet. Sözcükleri önce hecelerine ayırarak söyleyin.",
-   "3. görevde öğrenci kendi cümlesini kurar; tek doğru yoktur. Cümlenin resme uygunluğuna bakın.",
-   "4. görevde cümleleri siz okuyun, öğrenci çizgiyle eşleştirsin.",
-   "6. görevde balondaki sözcükleri kartlara yazıp sıralatabilirsiniz."
+   "Yönergeleri siz okuyun; öğrenci resme bakarak ve konuşarak yanıtlar.",
+   "Harf öğretimi bittikten sonra (18. haftadan sonra) uygulayın.",
+   "1. görevde tek doğru cümle yoktur; cümlenin resme uygunluğuna bakın.",
+   "2. görevde sözcükleri kartlara yazıp önce elle dizdirebilirsiniz.",
+   "3. görev resimleri: uçurtma, pasta, kedi, bisiklet. İsteyen başka konu da seçebilir.",
+   "4. görevde önce cümleyi sözlü kurdurun, sonra yazdırın. 5. görevde ölçütleri birlikte okuyun; düzeltmeden sonra kitabı siz zımbalayın."
+  ],
+  "yanilgilar": [
+   {
+    "yanilgi": "Cümle yerine yalnız resmin adını yazar.",
+    "soru": "Kedi ne yapıyor? Bunu da ekleyince ne olur?"
+   },
+   {
+    "yanilgi": "Sözcükleri bitişik yazar.",
+    "soru": "Sözcüklerin arasına parmağın sığıyor mu?"
+   }
+  ],
+  "kabul": [
+   "2. görevde “Ela yedi elma.” sözlü olarak kabul edilir; hangisinin daha doğal olduğunu sorun."
   ],
   "farklilastirma": {
-   "destek": "1. görevde sözcüğün ilk hecesini yazıp gerisini tamamlatın. Cümle yazma yerine sözlü cümleyi siz yazın, o kopyalasın.",
-   "zengin": "7. görevde iki üç cümleyle gününü anlatsın."
+   "destek": "Cümleyi söylesin, siz yazın; altına bakarak yazsın. Bir cümle yeterlidir.",
+   "zengin": "Sayfasına üçüncü bir cümle ve bir başlık eklesin."
   },
-  "olcme": "Yazdığı sözcük resimle uyumlu mu? Cümlesi anlamlı mı? Sözcükleri doğru sıraya koyuyor mu?"
+  "olcme": "**3 · Yeterli:** iki cümle konuyla ilgili ve okunaklıdır. **2 · Gelişiyor:** bir cümle yazar ya da ikincide sözcük eksiktir. **1 · Desteklenmeli:** sözcük yazar, cümleyi sözlü kurar."
  },
  "ders_kod": "turkce",
  "sure": "2 ders saati",
- "bicim": "bireysel"
+ "bicim": "bireysel",
+ "etk_sinifi": "E5"
 }

@@ -13,40 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Öğretmen, okuma gününde dört öğrencinin sesli okumasını gözlemleyip tabloya not etmiştir.",
+   "kok": "Bir yaşlı bakımevinde gönüllü okuma yapan Serkan'a iki kısa metin verilmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Okuma biçimi metin türüne uygun olmayan iki öğrenciyi yazıp her birinin hatasını açıklayınız.",
-     "beklenen": "Mert: şiir ritimle ve dize sonlarında durarak okunmalıdır. Tolga: bilimsel metin terimlere dikkat ederek yavaş okunmalıdır.",
-     "puan": 6
+     "kok": "<b>Her metnin nasıl bir ton ve hızla okunması gerektiğini, metinden birer dayanak göstererek yazınız.</b>",
+     "beklenen": "1. metin yavaş, açık ve sıralı okunur; \"önce, sonra\" ve ölçüler bir tarif olduğunu gösterir. 2. metin içten ve sıcak okunur; \"Canım ablam\" ve \"burnumda tütüyor\" sözleri bir mektup olduğunu gösterir. Kısmi puan: Her metin için okuyuş 2, dayanak 1 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "1. metin yavaş, açık ve sıralı okunur; \"önce, sonra\" ve ölçüler bir tarif olduğunu gösterir. 2. metin içten ve sıcak okunur; \"Canım ablam\" ve \"burnumda tütüyor\" sözleri bir mektup olduğunu gösterir.",
+      "kismi": "Her metin için okuyuş 2, dayanak 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu iki öğrenciye okumalarını geliştirmeleri için birer öneri yazınız.",
-     "beklenen": "Ör. Mert dize sonlarına durak işareti koyarak çalışabilir; Tolga terimlerin altını çizip anlamlarını not alarak okuyabilir.",
-     "puan": 6
+     "kok": "<b>Serkan'ın 2. metni 1. metin gibi okuması hâlinde dinleyicinin neyi kaçıracağını açıklayınız.</b>",
+     "beklenen": "Yazanın ablasına duyduğu özlemi ve yakınlığı kaçırır. Yalnız yol ve hava bilgisini duyar; sözlerin arkasındaki duygu kendisine ulaşmaz. Kısmi puan: \"Güzel olmaz.\" gibi genel bir yargı 1 puan, kaybolan duyguyu adıyla söyleyen cevap 4 puan, metinden kanıt gösteren cevap 6 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Yazanın ablasına duyduğu özlemi ve yakınlığı kaçırır. Yalnız yol ve hava bilgisini duyar; sözlerin arkasındaki duygu kendisine ulaşmaz.",
+      "kismi": "\"Güzel olmaz.\" gibi genel bir yargı 1 puan, kaybolan duyguyu adıyla söyleyen cevap 4 puan, metinden kanıt gösteren cevap 6 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Mert: şiir ritimle ve dize sonlarında durarak okunmalıdır. Tolga: bilimsel metin terimlere dikkat ederek yavaş okunmalıdır.; b) Ör. Mert dize sonlarına durak işareti koyarak çalışabilir; Tolga terimlerin altını çizip anlamlarını not alarak okuyabilir.",
-   "puanlama_anahtari": {
-    "tam": "Tüm bölümler doğru ve gerekçeli: 12 puan.",
-    "kismi": "a) 6 puan; b) 6 puan; eksik ya da gerekçesiz yanıtlara bölüm puanının yarısı verilir.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Tablo: dört öğrencinin okuduğu metin türü ve okuma biçimi (Ayşe haber, Mert şiir, Ece masal, Tolga bilimsel metin).",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "kod (PIL/matplotlib)"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_2_OYSS_01",
    "ogrenme_ciktisi": "T.8.3.2. Metni türün özelliklerine uygun biçimde okur.",
    "hafta": "1. Tema · türe uygun okuma",
    "no": 1,
-   "gorsel": "gorseller/T8_3_2_OYSS_01.png"
+   "gorsel": "gorseller/T8_3_2_OYSS_01_v2.png",
+   "gorsel_islev": "Metinler yalnız kartlardadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -54,40 +59,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Cem ve İpek, okul tiyatrosunda iki farklı karakteri canlandıracaktır. Metinden bir bölüm verilmiştir.",
+   "kok": "“Dönen Tekne” adlı oyundan bir bölüm verilmiştir. Bölümdeki okuma açıklamalarından ikisi silinmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Cem'in iki repliğinin ses tonu bakımından nasıl farklı okunması gerektiğini metinden kanıtla açıklayınız.",
-     "beklenen": "İlk replik neşeli, yüksek ve coşkulu okunmalı (zıplayarak, ünlem); ikincisi alçak ve teselli eden bir tonla okunmalı (\"sesini alçaltır\").",
-     "puan": 6
+     "kok": "<b>Boş parantezlere, sözün anlamına uygun birer okuma açıklaması yazınız ve seçiminizi metinle gerekçelendiriniz.</b>",
+     "beklenen": "Birinci boşluk: \"kaygıyla, denize bakarak\" (fırtına çıkmış, tekne dönmemiştir). İkinci boşluk: \"sevinçle, bağırarak\" (feneri görmüştür, cümle ünlemle biter). Anlamca uygun başka açıklamalar kabul edilir. Kısmi puan: Her uygun açıklama 2, metne dayanan gerekçe 1 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Birinci boşluk: \"kaygıyla, denize bakarak\" (fırtına çıkmış, tekne dönmemiştir). İkinci boşluk: \"sevinçle, bağırarak\" (feneri görmüştür, cümle ünlemle biter). Anlamca uygun başka açıklamalar kabul edilir.",
+      "kismi": "Her uygun açıklama 2, metne dayanan gerekçe 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Metindeki parantez içi açıklamaların provada okuyucuya ne işe yaradığını açıklayınız.",
-     "beklenen": "Okunmaz; karakterin hareketini, duygusunu ve sahnenin durumunu (ışık) gösterir, okuyucunun tonunu ayarlamasını sağlar.",
-     "puan": 6
+     "kok": "<b>Hamit'in sözünün Zehra'nınkilerden farklı okunması gerektiğini, onun olay karşısındaki tutumundan yararlanarak açıklayınız.</b>",
+     "beklenen": "Hamit kaygılı görünmez; \"O denizi bilir.\" diyerek Zehra'yı yatıştırmaya çalışır. Bu nedenle sözü sakin, güven veren bir sesle okunmalı; Zehra'nınki önce telaşlı, sonra sevinçli olmalıdır. Kısmi puan: Yalnız \"sakin okunur\" diyen cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Hamit kaygılı görünmez; \"O denizi bilir.\" diyerek Zehra'yı yatıştırmaya çalışır. Bu nedenle sözü sakin, güven veren bir sesle okunmalı; Zehra'nınki önce telaşlı, sonra sevinçli olmalıdır.",
+      "kismi": "Yalnız \"sakin okunur\" diyen cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) İlk replik neşeli, yüksek ve coşkulu okunmalı (zıplayarak, ünlem); ikincisi alçak ve teselli eden bir tonla okunmalı (\"sesini alçaltır\").; b) Okunmaz; karakterin hareketini, duygusunu ve sahnenin durumunu (ışık) gösterir, okuyucunun tonunu ayarlamasını sağlar.",
-   "puanlama_anahtari": {
-    "tam": "Tüm bölümler doğru ve gerekçeli: 12 puan.",
-    "kismi": "a) 6 puan; b) 6 puan; eksik ya da gerekçesiz yanıtlara bölüm puanının yarısı verilir.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Kart: okul tiyatrosu metninden bir bölüm; gülen maskeli Cem ve ağlayan maskeli İpek'in replikleri, sahne açıklamaları.",
+    "tur": "kitap",
     "durum": "cizildi",
-    "cizen": "kod (PIL/matplotlib)"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_2_OYSS_02",
    "ogrenme_ciktisi": "T.8.3.2. Metni türün özelliklerine uygun biçimde okur.",
    "hafta": "1. Tema · türe uygun okuma",
    "no": 2,
-   "gorsel": "gorseller/T8_3_2_OYSS_02.png"
+   "gorsel": "gorseller/T8_3_2_OYSS_02_v2.png",
+   "gorsel_islev": "Oyun metni yalnız kitap sayfasındadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,40 +105,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kütüphane panosuna 1 ve 2 numaralı iki metin asılmıştır.",
+   "kok": "Fotoğraftaki gönüllü, hastanede yatan çocuklara “Ejderha kanadını çırpınca kalenin bütün mumları söndü; karanlıkta yalnız iki göz parlıyordu…” cümlesinin geçtiği masalı okumaktadır.",
    "parts": [
     {
      "label": "a",
-     "kok": "İki metnin türünü yazınız ve her biri için türünü gösteren bir ipucunu metinden alarak yazınız.",
-     "beklenen": "1: Masal (\"Evvel zaman içinde...\" tekerlemesi); 2: Haber (tarih, yer, sayısal bilgi: \"dün\", \"1200 öğrenci\")",
-     "puan": 6
+     "kok": "<b>Gönüllünün okuyuşunun masal türüne uygun olmadığını düşündüren iki ayrıntıyı fotoğraftan yazınız.</b>",
+     "beklenen": "Gönüllünün yüzü ifadesizdir ve gözünü kâğıttan ayırmaz; çocuklardan biri esnemekte, öteki pencereden dışarı bakmaktadır. (İkisi yeterlidir.) Kısmi puan: Her doğru ayrıntı 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Gönüllünün yüzü ifadesizdir ve gözünü kâğıttan ayırmaz; çocuklardan biri esnemekte, öteki pencereden dışarı bakmaktadır. (İkisi yeterlidir.)",
+      "kismi": "Her doğru ayrıntı 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu iki metnin sesli okunuşundaki iki farkı açıklayınız.",
-     "beklenen": "Masal anlatıcı tonuyla, kahramanlara farklı ses vererek ve merak uyandırarak okunur; haber tarafsız, açık ve düz bir tonla, yorum katmadan okunur.",
-     "puan": 6
+     "kok": "<b>Gönüllünün bu cümleyi masala uygun okuyabilmesi için hız, ses ve duraklama bakımından ne yapması gerektiğini cümledeki sözlere dayanarak açıklayınız.</b>",
+     "beklenen": "\"Kanadını çırpınca\" bölümünü canlı ve hızlı okur, \"söndü\" sözünden sonra durup sesini alçaltır, \"karanlıkta yalnız iki göz\" bölümünü yavaş ve gizemli okur; üç noktada sesini uzatıp merak uyandırır. Kısmi puan: Hız, ses ve duraklama için yapılan her uygun açıklama 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "\"Kanadını çırpınca\" bölümünü canlı ve hızlı okur, \"söndü\" sözünden sonra durup sesini alçaltır, \"karanlıkta yalnız iki göz\" bölümünü yavaş ve gizemli okur; üç noktada sesini uzatıp merak uyandırır.",
+      "kismi": "Hız, ses ve duraklama için yapılan her uygun açıklama 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 1: Masal (\"Evvel zaman içinde...\" tekerlemesi); 2: Haber (tarih, yer, sayısal bilgi: \"dün\", \"1200 öğrenci\"); b) Masal anlatıcı tonuyla, kahramanlara farklı ses vererek ve merak uyandırarak okunur; haber tarafsız, açık ve düz bir tonla, yorum katmadan okunur.",
-   "puanlama_anahtari": {
-    "tam": "Tüm bölümler doğru ve gerekçeli: 12 puan.",
-    "kismi": "a) 6 puan; b) 6 puan; eksik ya da gerekçesiz yanıtlara bölüm puanının yarısı verilir.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "İki kart: 1) tekerlemeyle başlayan masal girişi, 2) bir haberin ilk paragrafı.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "kod (PIL/matplotlib)"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T8_3_2_OYSS_03",
    "ogrenme_ciktisi": "T.8.3.2. Metni türün özelliklerine uygun biçimde okur.",
    "hafta": "1. Tema · türe uygun okuma",
    "no": 3,
-   "gorsel": "gorseller/T8_3_2_OYSS_03.png"
+   "gorsel": "gorseller/T8_3_2_OYSS_03_v2.png",
+   "gorsel_islev": "Okuyuşun etkisi yalnız fotoğraftaki yüzlerden anlaşılır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +151,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Aynı haber metnini üç öğrenci sesli okumuş; okuma hızları ölçülmüş, dinleyicilere de haberi ne kadar anladıklarını ölçen bir test uygulanmıştır.",
+   "kok": "Dört farklı türden metin iki gruba dinletilmiştir. Birinci gruba bütün metinler düz bir tonla, ikinci gruba her metin türüne uygun biçimde okunmuş; ardından anlama testi yapılmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Haberi en başarılı okuyan öğrenciyi tablodaki iki veriyle gerekçelendirerek yazınız.",
-     "beklenen": "B: Orta hızda (130) okuduğu için dinleyiciler en yüksek anlama puanını (90) almıştır.",
-     "puan": 6
+     "kok": "<b>Türüne uygun okunmasının en çok yarar sağladığı metin türünü ve bu türdeki puan farkını yazınız.</b>",
+     "beklenen": "Tiyatro; 88 − 30 = 58 puan. Kısmi puan: Türü doğru yazıp farkı bulamayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Tiyatro; 88 − 30 = 58 puan.",
+      "kismi": "Türü doğru yazıp farkı bulamayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "A ve C okuyucularına birer öneri yazınız.",
-     "beklenen": "A: Çok hızlı okuduğu için yavaşlamalı, sözcükleri net söylemeli. C: Çok yavaş okuduğu için akıcılığı artırmalı; dinleyicinin dikkati dağılmamalı.",
-     "puan": 6
+     "kok": "<b>Haberde iki okuyuş arasındaki farkın çok küçük çıkmasının nedenini, haber türünün özelliğiyle açıklayınız.</b>",
+     "beklenen": "Haber zaten yansız, açık ve duygudan uzak bir tonla okunur. Düz okuyuş bu türün gerektirdiği okuyuşa yakın olduğu için 82 ile 84 arasında yalnız 2 puanlık fark çıkmıştır. Kısmi puan: Haberin yansız okunduğunu söyleyip grafikteki sonuca bağlamayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Haber zaten yansız, açık ve duygudan uzak bir tonla okunur. Düz okuyuş bu türün gerektirdiği okuyuşa yakın olduğu için 82 ile 84 arasında yalnız 2 puanlık fark çıkmıştır.",
+      "kismi": "Haberin yansız okunduğunu söyleyip grafikteki sonuca bağlamayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) B: Orta hızda (130) okuduğu için dinleyiciler en yüksek anlama puanını (90) almıştır.; b) A: Çok hızlı okuduğu için yavaşlamalı, sözcükleri net söylemeli. C: Çok yavaş okuduğu için akıcılığı artırmalı; dinleyicinin dikkati dağılmamalı.",
-   "puanlama_anahtari": {
-    "tam": "Tüm bölümler doğru ve gerekçeli: 12 puan.",
-    "kismi": "a) 6 puan; b) 6 puan; eksik ya da gerekçesiz yanıtlara bölüm puanının yarısı verilir.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Tablo: aynı haberi okuyan üç öğrencinin okuma hızı (sözcük/dk) ve dinleyicilerin anlama puanı (A 190/45, B 130/90, C 80/60).",
+    "tur": "grafik",
     "durum": "cizildi",
-    "cizen": "kod (PIL/matplotlib)"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_2_OYSS_04",
    "ogrenme_ciktisi": "T.8.3.2. Metni türün özelliklerine uygun biçimde okur.",
    "hafta": "1. Tema · türe uygun okuma",
    "no": 4,
-   "gorsel": "gorseller/T8_3_2_OYSS_04.png"
+   "gorsel": "gorseller/T8_3_2_OYSS_04_v2.png",
+   "gorsel_islev": "Puanlar yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +197,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okulunuzda düzenlenecek bir okuma gününde bir şiir, bir haber ve bir masal okunacaktır. Bu üç metni okuyacak arkadaşlarınız için bir okuma rehberi yazınız. Rehberinizde her türün ses tonu, hızı, vurgusu ve duraklamaları için ne yapılması gerektiğini açıklayınız ve her tür için kısa bir örnek cümle veriniz.",
+   "kok": "Görme engelliler için hazırlanan bir sesli derginin yayın kuruluna seçildiniz. Dergide bir haber, bir mektup ve bir tiyatro bölümü seslendirilecektir. <b>Seslendirecek kişiler için her türün ses tonunu, hızını, vurgusunu ve duraklamalarını açıklayan bir okuma rehberi yazınız.</b> Her tür için kendi yazdığınız bir örnek cümle verip bu cümlenin nasıl okunacağını belirtiniz.",
    "parts": [],
-   "puan": 53,
-   "beklenen": "Şiir, haber ve masal için türe uygun okuma rehberi.",
+   "puan": 52,
+   "beklenen": "Haber: yansız, açık, önemli bilgiyi vurgulayan okuyuş. Mektup: seslenişe uygun, içten ve sıcak okuyuş. Tiyatro: kişinin duygusuna göre değişen ses, söylenmeyen parantez açıklamaları, karşılıklı konuşma hızı. Her tür için türün özelliğini taşıyan özgün bir örnek cümle. Puanlama: üç türün okuma ölçütleri 30, örnek cümleler 12, yazım ve anlatım 10 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Üç tür için doğru okuma ölçütleri (30); örnek cümleler (12); yazım (11).",
-    "sifir": "Metin yok."
+    "tam": "Üç türün okuma ölçütleri, örnek cümleler, yazım ve anlatım: 52 puan.",
+    "kismi": "Her türün ölçütleri 10, örnek cümlesi 4 puandır; ton, hız, vurgu ve duraklamadan yalnız ikisine değinilen türe 5 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 140,
    "kod": "T8_3_2_OYSS_05",
    "ogrenme_ciktisi": "T.8.3.2. Metni türün özelliklerine uygun biçimde okur.",
    "hafta": "1. Tema · türe uygun okuma",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

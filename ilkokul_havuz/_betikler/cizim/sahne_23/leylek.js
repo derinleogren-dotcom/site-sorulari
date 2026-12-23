@@ -1,0 +1,1 @@
+module.exports=x=>{const{e,S,ES,O,ln}=x;const src=require('fs').readFileSync(__dirname+'/b5.js','utf8').match(/const leylek=(\(m\)=>[^\n]*);\n/)[1];e.leylek=new Function('ln','S','ES','O','return '+src)(ln,S,ES,O)};

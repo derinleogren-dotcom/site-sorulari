@@ -40,7 +40,8 @@
        0.25,
        0.5
       ],
-      "bos": true
+      "bos": true,
+      "cevap": "D"
      },
      {
       "yol": "/mnt/project-files/gorseller/hayat_bilgisi/2/HB.2.2.3/HB.2.2.3_V01.png",
@@ -50,7 +51,8 @@
        0.5,
        0.5
       ],
-      "bos": true
+      "bos": true,
+      "cevap": "A"
      },
      {
       "yol": "/mnt/project-files/gorseller/hayat_bilgisi/2/HB.2.2.3/HB.2.2.3_V01.png",
@@ -60,7 +62,8 @@
        0.75,
        0.5
       ],
-      "bos": true
+      "bos": true,
+      "cevap": "F"
      },
      {
       "yol": "/mnt/project-files/gorseller/hayat_bilgisi/2/HB.2.2.3/HB.2.2.3_V01.png",
@@ -70,7 +73,8 @@
        1.0,
        0.5
       ],
-      "bos": true
+      "bos": true,
+      "cevap": "B"
      },
      {
       "yol": "/mnt/project-files/gorseller/hayat_bilgisi/2/HB.2.2.3/HB.2.2.3_V01.png",
@@ -80,7 +84,8 @@
        0.25,
        1.0
       ],
-      "bos": true
+      "bos": true,
+      "cevap": "C"
      },
      {
       "yol": "/mnt/project-files/gorseller/hayat_bilgisi/2/HB.2.2.3/HB.2.2.3_V01.png",
@@ -90,17 +95,19 @@
        0.5,
        1.0
       ],
-      "bos": true
+      "bos": true,
+      "cevap": "H"
      },
      {
-      "yol": "/mnt/project-files/gorseller/hayat_bilgisi/2/HB.2.2.3/HB.2.2.3_V01.png",
+      "yol": "gorseller/hayat_bilgisi/2/HB.2.2.3/HB.2.2.3_O01_y.png",
       "kirp": [
-       0.5,
-       0.5,
-       0.75,
-       1.0
+       0.67,
+       0.022,
+       0.983,
+       0.41
       ],
-      "bos": true
+      "bos": true,
+      "cevap": "E"
      },
      {
       "yol": "/mnt/project-files/gorseller/hayat_bilgisi/2/HB.2.2.3/HB.2.2.3_V01.png",
@@ -110,7 +117,8 @@
        1.0,
        1.0
       ],
-      "bos": true
+      "bos": true,
+      "cevap": "G"
      }
     ]
    },
@@ -188,7 +196,7 @@
     "tip": "gorsel",
     "genislik": "yarim",
     "ikon": "ciz",
-    "yonerge": "Ayşe’nin yanındaki direkte levha eksik. Gelmesi gereken levhayı kutuya çiz.",
+    "yonerge": "Ayşe’nin yanındaki levha boş kalmış. Oraya gelmesi gereken levhayı kutuya doğru şekliyle çiz.",
     "gorsel": "/mnt/project-files/gorseller/hayat_bilgisi/2/HB.2.2.3/HB.2.2.3_V04.png",
     "gyuk": 32,
     "alt": [
@@ -203,28 +211,12 @@
    {
     "tip": "gorsel",
     "genislik": "yarim",
-    "ikon": "isaretle",
-    "yonerge": "Kerem bu levhayı gördü. Doğru davranışı ✓ ile işaretle.",
+    "ikon": "konus",
+    "yonerge": "Kerem bu yola bisikletiyle girmek istiyor. Ona ne söylersin? Nedenini de yaz.",
     "gorsel": "/mnt/project-files/gorseller/hayat_bilgisi/2/HB.2.2.3/HB.2.2.3_V05.png",
     "gyuk": 32,
-    "alt": [
-     {
-      "tip": "isaretle",
-      "secenekler": [
-       {
-        "metin": "Bisikletine binip bu yola girer."
-       },
-       {
-        "metin": "Bu yola bisikletle girmez, başka yol seçer.",
-        "dogru": true
-       },
-       {
-        "metin": "Hızlanıp çabucak geçer."
-       }
-      ]
-     }
-    ],
-    "cevap": "Bu yola bisikletle girmez, başka yol seçer."
+    "cevap": "Örnek: “Bu yola bisikletle giremezsin. Levhada kırmızı daire içinde bisiklet var. Başka yoldan gidelim.”",
+    "satir": 3
    },
    {
     "tip": "gorsel",
@@ -258,15 +250,34 @@
   ],
   "uygulama": [
    "Derse okulun önündeki levhaları sorarak başlayın.",
-   "1. görevde harfleri birlikte okuyun; öğrenciler levhayı resimden tanısın.",
-   "2. görevde renk ve şekil benzerliğini fark ettirin: kırmızı üçgenler “dikkat et”, kırmızı daireler “yapma”, mavi levhalar “bilgi veriyor”. Bu bir genelleme olarak sunulur, ezber istenmez.",
-   "3. ve 5. görevlerde öğrencilerin kendi davranışlarını anlatmalarını isteyin.",
+   "1. görevde harfleri birlikte okuyun. İlk yardım levhasındaki kırmızı aya dikkat çekin.",
+   "2. görevde renk ve şekil benzerliğini öğrencilere buldurun: kırmızı üçgenler “dikkat et”, kırmızı daireler “yapma”, mavi levhalar “bilgi” anlatır. Ezber istenmez.",
+   "4. görevde boş levhanın yuvarlak, yaya geçidi levhasının kare olduğunu buldurun. 3 ve 5. görevlerde davranışın nedenini sorun.",
    "7. görevi eve gönderin; ertesi gün çizimleri panoya asın."
   ],
   "farklilastirma": {
    "destek": "1. görevde levha sayısını 4’e indirin (yaya geçidi, okul geçidi, girilmez, ilk yardım). Yazma yerine sözlü yanıt kabul edin.",
    "zengin": "Öğrenci okul için yeni bir uyarı levhası tasarlasın ve anlamını sınıfa anlatsın."
   },
-  "olcme": "Öğrenci levhayı anlamıyla eşleştirebiliyor mu? Levhaya uygun davranışı seçerken gerekçe söyleyebiliyor mu? “Girilmez” ile “yaya giremez” levhalarını karıştırıyor mu?"
- }
+  "olcme": "Öğrenci levhayı anlamıyla eşleştiriyor mu? Uygun davranışın nedenini söylüyor mu?",
+  "kabul": [
+   "5. görev: “Bisikletten inip elinde götürebilirsin.” yanıtı",
+   "6. görev: “Durmaya hazır olmalı, çocukları beklemeli.” yanıtı"
+  ],
+  "yanilgilar": [
+   {
+    "yanilgi": "Üzerinde bisiklet olan her levha “bisiklet yolu” demektir.",
+    "soru": "İki bisikletli levhanın rengi ve kenarı aynı mı?"
+   },
+   {
+    "yanilgi": "Okul geçidi levhası yalnız öğrenciler içindir.",
+    "soru": "Bu levhayı gören sürücü ne yapmalı?"
+   },
+   {
+    "yanilgi": "“Girilmez” ile “yaya giremez” aynı anlama gelir.",
+    "soru": "Hangisinin üzerinde yürüyen insan var? Bu neyi anlatır?"
+   }
+  ]
+ },
+ "etk_sinifi": "E3"
 }

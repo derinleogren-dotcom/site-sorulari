@@ -203,13 +203,14 @@ q("varsayim","bağlam","orta",
 "Yağ tabakası ve yoğun kürk, ısının vücuttan dışarı çıkmasını engelleyen özelliklerdir. Soğuk kutup ortamında yaşamsal olan bu özellikler, sıcak çölde vücut ısısının atılmasını zorlaştırarak ayının aşırı ısınmasına yol açardı. Adaptasyonlar canlının yaşadığı ortama uyumdur; başka bir ortamda yarar sağlamayabilir. B seçeneği, canlının ihtiyacına göre kısa sürede kalıtsal özellik kazanacağı yanılgısını taşır.")
 # 5
 GEM["P05"]=("""One panel: a school lawn seen from slightly above at an angle. On the green grass, many small wooden toothpicks of three colours are scattered: bright green toothpicks that are hard to see among the grass blades, brown toothpicks that are moderately visible, and bright red toothpicks that stand out clearly. In the background, three students (two girls and one boy, normal proportions, plain school clothes, seen from the side) bend over the grass picking up toothpicks one by one with their fingers, each holding a small paper cup. A teacher with a stopwatch stands at the edge. No text, no numbers on the stopwatch.""",[])
-q("model_benzetme","görselli","kolay",
-"Fen öğretmeni Selma Hanım, okul bahçesinde bir etkinlik düzenliyor. Çimenliğe her renkten eşit sayıda kürdan saçıyor; üç öğrenci bir dakika boyunca gözüne çarpan kürdanları tek tek topluyor.\n\n**Bu etkinlikte kürdanları toplayan öğrenciler doğadaki hangi canlıları temsil etmektedir?**",
-["Avını gözüyle arayan yırtıcı kuşları","Çimenlikte yaşayan böcekleri","Böceklerin yaşadığı çim bitkilerini","Böceklerin yavrularını"],
-[None,"Çimenlikteki böcekleri kürdanlar temsil eder; kürdanların rengi böceklerin rengine karşılık gelir.",
- "Çim, böceklerin üzerinde yaşadığı ortamı (zemini) temsil eder.",
- "Etkinlikte üreme ve yavru temsil edilmemiştir; toplanmayan kürdanlar hayatta kalan böceklere karşılık gelir."],
-"Etkinlikte kürdanlar farklı renkteki böcekleri, çimenlik ise böceklerin yaşadığı ortamı temsil eder. Öğrenciler kürdanları gözleriyle arayıp topladıkları için avını görerek yakalayan yırtıcı kuşların yerini alır. Fotoğrafta yeşil kürdanların çimlerin arasında zor görüldüğü, kırmızıların ise hemen göze çarptığı fark edilir; bu da ortama uyan rengin avlanmadan korunmayı kolaylaştırdığını modellemektedir.","P05")
+q("varsayim","görselli","kolay",
+"Fen öğretmeni Selma Hanım, yaz başında yemyeşil çimenliğe üç renk kürdandan ellişer tane saçıyor; üç öğrenci bir dakika boyunca gözüne çarpan kürdanları topluyor. Selma Hanım, aynı etkinliği çimlerin kuruyup kahverengiye döndüğü ağustos ayında aynı renklerle yineleyecektir.\n\n**Ağustostaki etkinlikte görseldeki kürdanlardan hangisinin en az toplanması beklenir?**",
+["Zeminin yeni rengine uyan kahverengi kürdanların","Yaz başında çimlerde zor görülen yeşil kürdanların","Yaz başında da ağustosta da göze çarpan kırmızı kürdanların","Sayıları eşit olduğu için üç renk de aynı sayıda toplanır."],
+[None,"Yeşil renk ilk etkinlikte zemine uyuyordu; çimler kahverengiye dönünce yeşil kürdanlar göze çarpar.",
+ "Kırmızı kürdanlar kahverengi zeminde de kolay fark edilir; bu yüzden az değil çok toplanır.",
+ "Başlangıçtaki sayılar eşit olsa da zemine uymayan renkler daha kolay görüldüğü için daha çok toplanır."],
+"Görselde çimler yeşil olduğu için en zor fark edilen kürdanlar yeşillerdir. Çimler kuruyunca zemin kahverengi olur; bu kez kahverengi kürdanlar zemine karışır ve en az toplanır, yeşiller ise göze çarpar. Buna göre bir rengin sağladığı yarar rengin kendisine değil, yaşanan ortama uygunluğuna bağlıdır. B seçeneği, ilk ortamdaki üstünlüğün her ortamda süreceği yanılgısıdır.","P05",
+kurgu="KG5",islev="Öğrenci kürdan renklerinin zemine uyumu bilgisini yalnız görselden alır.")
 # 6
 CIZ["P06"]=tab(["Kürdan rengi","Çimenliğe bırakılan","Bir dakikada toplanan","Çimenlikte kalan"],[["Yeşil","50","12","38"],["Kahverengi","50","31","19"],["Kırmızı","50","47","3"]],w=[11,11,11,11])
 q("deney_yorumlama","tablolu","orta",
@@ -295,15 +296,25 @@ q("karar_tasarim","tablolu","orta",
  "N'nin özelliklerinden hiçbiri bu tarlanın koşullarına uygun değildir."],
 "Tarlanın üç koşulu vardır: toprak tuzlu, yağış az, yeraltı suyu derinde. Bu nedenle tuza dayanıklılığı yüksek, su ihtiyacı az ve kökleri derine inen bir çeşit gerekir. Tabloda bu üç özelliği birlikte taşıyan tek çeşit L'dir. K ve M, üç koşuldan ikisine uyduğu için en güçlü çeldiricilerdir; birer özellikleri tarlanın koşullarına uymaz.","P13")
 # 14
-CIZ["P14"]=agac(["Adaptasyonlar kalıtsaldır.","Varyasyon, aynı türün bireyleri arasındaki farklılıklardır.","Bronzlaşma bir adaptasyondur.",
-                 "Doğal seçilimde ortama uyan bireyler daha çok ürer.","Canlılar ihtiyaç duyunca adaptasyon geliştirir.","Kaktüsün dikenleri su kaybını artırır.","Penguenin yağ tabakası ısı kaybını azaltır."])
-q("tanilayici_agac","görselli","zor",
-"Fen öğretmeni Orhan Bey, adaptasyon konusunu bitirdikten sonra sınıfa bir tanılayıcı dallanmış ağaç veriyor. Öğrenciler ilk ifadeden başlayıp her ifadeyi doğru (D) ya da yanlış (Y) olarak değerlendirerek bir çıkışa ulaşacaktır.\n\n**İfadeleri doğru değerlendiren bir öğrenci hangi çıkışa ulaşır?**",
-["1","2","3","7"],
-[None,"Doğal seçilimle ilgili ifade yanlış sayılmıştır; ortama uyan bireyler hayatta kalıp daha çok ürer.",
- "Varyasyon ifadesi yanlış sayılmıştır; varyasyon aynı türün bireyleri arasındaki farklılıklardır.",
- "İlk ifade yanlış sayılmıştır; adaptasyonlar kalıtsal özelliklerdir."],
-"\"Adaptasyonlar kalıtsaldır.\" ifadesi doğrudur (D) ve öğrenci varyasyon ifadesine gider; bu da doğrudur (D). Ardından \"Doğal seçilimde ortama uyan bireyler daha çok ürer.\" ifadesine ulaşır; bu da doğrudur (D) ve öğrenci 1. çıkışa varır. 3. çıkışı seçen öğrenci varyasyonu yanlış değerlendirip ardından \"Canlılar ihtiyaç duyunca adaptasyon geliştirir.\" yanılgısını doğru saymıştır.","P14")
+CIZ["P14"]=agac(["Adaptasyonlar kalıtsaldır.",
+ "Varyasyon, aynı türün bireyleri arasındaki farklılıklardır.",
+ "Bronzlaşma bir adaptasyondur.",
+ "     ?     ",
+ "Canlılar ihtiyaç duyunca adaptasyon geliştirir.",
+ "Kaktüsün dikenleri su kaybını artırır.",
+ "Penguenin yağ tabakası ısı kaybını azaltır."])
+T.append(dict(tip="tanilayici_agac",kalip="görselli",z="zor",g="P14",kurgu="KG9",
+ k="Hayvanat bahçesinin eğitim birimi, ziyaretçiler için hazırladığı ağacın son basamağındaki bir kutuyu yenilemek üzere boşaltmış. Yanıt levhasında hatasız yolun 2. çıkışta bittiği yazılı ve levha değiştirilmeyecek.\n\n**Levhanın doğru kalması için boş kutuya hangisi yazılmalıdır?**",
+ s=["Develer hörgüçlerinde su depolar.",
+ "Çöl tilkisinin büyük kulakları ısı kaybını artırır.",
+ "Benzer ortamlardaki farklı türler benzer adaptasyonlar gösterebilir.",
+ "Varyasyon, türün değişen çevrede yaşama şansını artırır."],
+ cel=[None,
+ "Büyük kulaklar vücut ısısının dışarı verilmesini kolaylaştırır; ifade doğru olduğu için yol 1. çıkışta biter.",
+ "Kutup tilkisi ile kutup ayısının beyaz kürkü buna örnektir; doğru ifade ziyaretçiyi 1. çıkışa götürür.",
+ "Farklı özellikteki bireylerden bazıları yeni koşullara uyabilir; ifade doğrudur ve 2. çıkışa götürmez."],
+ coz="2. çıkışın yolu D, D, Y'dir. Adaptasyonlar kalıtsaldır ve varyasyon aynı türün bireyleri arasındaki farklılıktır; ilk iki karar doğrudur. Boş kutuda Y denmesi için yanlış bir ifade gerekir. Develerin hörgücünde su değil yağ depolanır; yanlış olan ifade budur. Öteki üç ifade doğru olduğundan yolu 1. çıkışa götürür.",
+ islev="Öğrenci boş kutunun yerini, öteki ifadeleri ve çıkışları yalnız görselden alır."))
 # 15
 CIZ["P15"]=dy_tablo(["Adaptasyon, canlının yaşadığı ortamda hayatta kalma ve üreme şansını artıran kalıtsal özelliktir.","Kutup ayısının beyaz kürkü, karda avına fark edilmeden yaklaşmasını kolaylaştırır.",
                      "Bir türün bütün bireyleri birbirinin tıpatıp aynısıdır.","Spor yaparak gelişen kaslar bir adaptasyondur.","Çöl tilkisinin büyük kulakları vücut ısısının atılmasına yardım eder."])
@@ -318,7 +329,7 @@ q("dy_dizisi","tablolu","orta",
 GEM["P16"]=("""One panel, side view on a classroom table: two identical clear glass bowls filled with ice cubes and cold water. A student's two hands (only forearms and hands visible, normal skin, sleeves rolled up) are each inside a transparent zip-lock plastic bag and dipped into the bowls at the same depth. The LEFT bag is a double bag whose space between the two layers is filled with a thick, even layer (about 2 cm) of white solid vegetable shortening (fat) surrounding the hand. The RIGHT bag is an identical double bag with nothing between the layers, the hand only inside thin plastic. A stopwatch lies on the table between the bowls. No text, no numbers.""",["Sol el","Sağ el"])
 q("deney_tasarimi","görselli","orta",
 "Kutup hayvanlarındaki yağ tabakasının işlevini anlamak isteyen Burcu, iki elini de çift katlı birer plastik poşete sokuyor. Sol eldeki poşetin katları arasını katı bitkisel yağla dolduruyor, sağ eldekini boş bırakıyor. Sonra iki elini aynı anda buzlu suya daldırıp hangi elin önce üşüdüğünü not ediyor.\n\n**Burcu'nun sağ elinde de çift katlı poşet kullanmasının amacı hangisidir?**",
-["İki el arasında yalnız yağ tabakasının farklı olmasını sağlamak","Sağ elin suyla temas etmesini sağlamak",
+["İki el arasındaki tek farkın yağ tabakası olmasını sağlamak","Sağ elin buzlu suyla doğrudan temas etmesini sağlamak",
  "Deneyin bağımlı değişkenini oluşturmak","Sol eldeki yağın suya karışmasını önlemek"],
 [None,"Sağ el de poşet içindedir; poşetin amacı eli suya değdirmek değil, iki eli aynı koşulda tutmaktır.",
  "Bağımlı değişken ellerin üşüme süresidir; poşet kullanmak bir kontrol koşuludur.",
@@ -359,7 +370,7 @@ q("varsayim","görselli","zor",
 CIZ["P20"]=cizgi2([0,2,4,6,8,10,12],[[1000,300,40,0,0,0,0],[5,5,6,8,60,400,900]],["Antibiyotiğe duyarlı bakteriler","Antibiyotiğe dirençli bakteriler"],"Gün","Bakteri sayısı (bin)",ylim=(-30,1450),gen=(5.6,3.1),leg="upper center")
 q("veri_yorumlama","grafikli","zor",
 "Bir hastanın vücudundaki bakteri topluluğunda antibiyotiğe duyarlı ve dirençli bakteriler bulunmaktadır. Hasta ilk altı gün antibiyotik kullanıyor; doktorun önerisine uymayıp ilacı erken bırakıyor. Laboratuvar sonuçları grafikte temsilî verilerle gösterilmiştir.\n\n**Grafiğe göre 6. günden sonra bakteri topluluğunda görülen değişim nasıl açıklanır?**",
-["Antibiyotik duyarlı bakterileri yok etmiş; hayatta kalan dirençli bakteriler çoğalarak topluluğun tamamını oluşturmuştur.",
+["Antibiyotik duyarlı bakterileri yok etmiş, hayatta kalan dirençli bakteriler çoğalmıştır.",
  "Duyarlı bakteriler antibiyotiğe alışarak dirençli bakterilere dönüşmüştür.",
  "Antibiyotik, dirençli bakterilerin sayısını doğrudan artırmıştır.",
  "İlaç bırakılınca duyarlı bakteriler yeniden çoğalmaya başlamıştır."],
@@ -469,12 +480,12 @@ q("neden_sonuc","grafikli","zor",
 "Grafikte insanın vücut sıcaklığı gün boyunca 37 °C'de sabit kalırken devenin sıcaklığı sabah 34,5 °C'den öğleden sonra 40,5 °C'ye çıkmış, gece yeniden düşmüştür. İnsan sıcaklığını sabit tutmak için terler ve su kaybeder. Deve ise gündüz ısıyı terlemeden vücudunda biriktirir, serin gecede bu ısıyı atar; böylece su kaybını azaltır. Bu, susuz çöl ortamına uyumu sağlayan kalıtsal bir özelliktir.","P29")
 # 30
 q("deney_tasarimi","bağlam","kolay",
-"Fen kulübü, kuş gagalarının beslenmeye uyumunu modellemek için bir etkinlik yapıyor. Her öğrenci gaga yerine pense, cımbız, kaşık ya da mandal kullanarak bir dakika içinde masadaki tohum, lastik solucan ve su dolu kaplardaki boncuklardan toplayabildiği kadarını topluyor.\n\n**Bu etkinlikte ölçülen bağımlı değişken hangisidir?**",
-["Bir dakikada toplanan yiyecek sayısı","Gaga yerine kullanılan araç","Etkinliğin süresi","Masadaki yiyecek türleri"],
-[None,"Kullanılan araç, değiştirilen bağımsız değişkendir.",
- "Süre her öğrenci için bir dakikadır; sabit tutulan kontrol değişkenidir.",
- "Yiyecek türleri, her araçla aynı biçimde sunulan koşullardır; ölçülen sonuç değildir."],
-"Bağımlı değişken, deneyin sonunda ölçülen değişkendir. Bu etkinlikte farklı araçlar (gaga modelleri) kullanılmış ve her araçla bir dakikada toplanan yiyecek sayısı ölçülmüştür. Aracın türü bağımsız değişken, süre ve yiyeceklerin sunuluş biçimi kontrol değişkenleridir. Sonuçlar, her gaga biçiminin belirli bir besin türüne daha uygun olduğunu gösterir.")
+"Bazı kelebeklerin kanatlarında iri göze benzeyen lekeler vardır. Araştırmacı Pelin Hanım, bu lekelerin böcekçil kuşları ürküterek kelebeği koruduğunu düşünüyor. Aynı türden kelebeklerin yarısının lekelerini zararsız bir boyayla kapatıyor, öteki yarısına aynı boyayı lekelerin yanına sürüyor ve kelebekleri kuşların bulunduğu geniş bir kafese bırakıyor.\n\n**Pelin Hanım'ın düşüncesini sınamak için iki grupta neyi ölçüp karşılaştırması gerekir?**",
+["Kuşlara yakalanan kelebek sayısını","Kelebeklerin kanat genişliğini","Kelebeklerin emdiği nektar miktarını","Kafesteki kuşların tür sayısını"],
+[None,"Kanat genişliği boyamayla değişmez; lekelerin kuşları ürkütüp ürkütmediği hakkında bilgi vermez.",
+ "Nektar miktarı beslenmeyle ilgilidir; araştırılan konu kuşlardan korunmadır.",
+ "Kuş türü sayısı iki grup için de aynıdır; gruplar arasında bir farkı göstermez."],
+"Sınanan düşünce, göz lekelerinin kelebeği kuşlardan koruduğudur. Lekeler gerçekten koruyorsa lekesi kapatılan kelebeklerin daha çoğu yakalanmalıdır; bu yüzden iki grupta yakalanan kelebek sayısı karşılaştırılır. İkinci gruba da boya sürülmesi, sonucun boyanın kendisinden değil lekelerin kapatılmasından kaynaklandığını görmeyi sağlar. Öteki ölçümler korunmayla ilgili değildir.",kurgu="KG9")
 # 31
 GEM["P31"]=("""Two panels side by side, each a close-up side view of one bird's lower leg and foot, textbook illustration. Panel 1: a duck's orange foot pushing backwards through water under the surface, the three front toes joined by a broad, spread-out web of skin forming a paddle; small bubbles behind it. Panel 2: a chicken's yellow foot standing on dry farmyard soil, the toes long, thin and completely separate with no webbing, with sturdy claws, scratching a small groove in the soil where a seed and a small worm are exposed. Feet drawn at similar size. No text, no numbers.""",["1","2"])
 q("karsilastirma","görselli","kolay",
@@ -525,12 +536,13 @@ q("neden_sonuc","görselli","orta",
 # 35
 GEM["P35"]=("""One panel, top view of a rectangular transparent plastic box (choice chamber) on a lab table, divided by a low partition with a gap into two equal halves. Left half: dry white sand, the box lid above this half is clear so the area is brightly lit. Right half: dark brown damp soil with a few wet leaves, the lid above this half is covered with black cardboard so the area is shaded. Inside the box are 20 woodlice (pill bugs): 18 of them are gathered in the right, damp, dark half and only 2 are on the left, dry, bright half. A small desk lamp shines on the box from above. No text, no numbers.""",["Kuru ve aydınlık bölme","Nemli ve karanlık bölme"])
 q("deney_yorumlama","görselli","kolay",
-"Biyoloji öğretmeni Yeşim Hanım, bahçeden topladığı 20 tespih böceğini iki bölmeli bir kutunun ortasına bırakıyor. On dakika sonra böceklerin dağılımı görseldeki gibi oluyor.\n\n**Gözlem sonucu tespih böceklerinin hangi ortama uyumlu olduğunu gösterir?**",
-["Nemli ve karanlık ortam","Kuru ve aydınlık ortam","Kuru ve karanlık ortam","Nemli ve aydınlık ortam"],
-[None,"Kuru ve aydınlık bölmede yalnız 2 böcek kalmıştır.",
- "Deneyde kuru ve karanlık bir bölme yoktur; kuru bölme aydınlıktır.",
- "Deneyde nemli ve aydınlık bir bölme yoktur; nemli bölme karanlıktır."],
-"Fotoğrafta 20 tespih böceğinden 18'inin nemli toprak bulunan ve üstü kapatılmış karanlık bölmede toplandığı, kuru ve aydınlık bölmede yalnız 2 böcek kaldığı görülmektedir. Tespih böcekleri su kaybına karşı duyarlıdır ve nemli, karanlık yerlerde (taş ve yaprak altlarında) yaşar; bu ortamı tercih etmeleri bir davranışsal uyumdur. Bu deneyde nem ve ışık birlikte değiştiği için hangisinin daha etkili olduğu ayrıca araştırılmalıdır.","P35")
+"Biyoloji öğretmeni Yeşim Hanım, bahçeden topladığı 20 tespih böceğini iki bölmeli bir kutunun ortasına bırakıyor. On dakika sonraki dağılıma bakan Umut, \"Böcekler bu bölmeye yalnız nem için gitti.\" diyor. Öğretmen, bu düzeneğin Umut'un sözünü kanıtlamaya yetmediğini belirtiyor.\n\n**Umut'un sözünü sınamak için düzenekte hangi değişiklik yapılmalıdır?**",
+["İki bölmenin de üstü siyah kartonla örtülmelidir.","İki bölmeye de aynı nemli toprak konmalıdır.","Kutuya bırakılan böcek sayısı 40'a çıkarılmalıdır.","Karton, kuru kumlu bölmenin üstüne taşınmalıdır."],
+[None,"İki bölme de nemli olursa nemin etkisi incelenemez; bu değişiklik ışığın etkisini sınar.",
+ "Böcek sayısının artması sonucu güvenilir kılar ama iki bölme arasındaki ışık farkını gidermez.",
+ "Bu durumda nemli bölme aydınlık, kuru bölme karanlık olur; nem ve ışık yine birlikte değişir."],
+"Görselde böceklerin toplandığı bölme hem nemli hem karanlık, öteki bölme hem kuru hem aydınlıktır; iki etken birlikte değiştiği için tercihin nedeni bilinemez. Yalnız nemin etkisini görmek için ışık iki bölmede de aynı olmalıdır. İki bölme de örtülürse geriye tek fark olarak nem kalır. B seçeneği nemi eşitlediği için nemi değil ışığı sınar.","P35",
+kurgu="KG11",islev="Öğrenci iki bölmenin nem ve ışık bakımından farkı bilgisini yalnız görselden alır.")
 # 36
 q("hata_bulma","bağlam","zor",
 "Ödev hazırlayan Serkan şunu yazıyor: \"Bukalemun ortamın rengine göre renk değiştirir. Ortama göre değişen her özellik modifikasyondur. Bu nedenle bukalemunun renk değiştirmesi bir adaptasyon değildir.\"\n\n**Serkan'ın akıl yürütmesindeki hata hangisidir?**",
@@ -563,17 +575,21 @@ q("surec_siralama","görselli","orta",
  "Seçilim, alçak dallardaki yaprakların tükenmesiyle başlar; ayrıca oranın artması (3) aktarımdan (1) sonra gelir."],
 "Doğal seçilim, toplulukta kalıtsal farklılıkların bulunmasıyla başlar (2). Ortam değişip alçak dallardaki yapraklar tükenince (4) uzun boyunlu bireyler yüksek dallara ulaşarak daha çok hayatta kalır (5). Hayatta kalanlar üreyip özelliklerini yavrularına aktarır (1) ve kuşaklar boyunca toplulukta uzun boyunlu bireylerin oranı artar (3). Bu açıklamada bireylerin boyunlarını \"uzatması\" yer almaz.","P38")
 # 39
-CIZ["P39"]=cizgi2([30,40,50,60,70],[[45,58,70,84,98]],[""],"Yaşadığı bölgenin enlemi (°K)","Ortalama vücut kütlesi (kg)",ylim=(0,110),gen=(5.2,3))
+def _p39(ax):
+    ad=["K","L","M","N"]; a=[5,10,10,15]; b=[20,30,45,80]
+    ax.bar(ad,a,.55,color="#90caf9",ec="#333",label="Yumurta dönemi"); ax.bar(ad,b,.55,bottom=a,color="#a5d6a7",ec="#333",label="Larva (iribaş) dönemi")
+    for i,(p,r) in enumerate(zip(a,b)):
+        ax.text(i,p/2,str(p),ha="center",va="center",fontsize=7 if p<8 else 9); ax.text(i,p+r/2,str(r),ha="center",va="center",fontsize=9)
+    ax.set_ylim(0,110); ax.set_ylabel("Süre (gün)"); ax.set_xlabel("Kurbağa türü"); ax.legend(fontsize=9,loc="upper left"); ax.spines[["top","right"]].set_visible(False)
+CIZ["P39"]=(_p39,(5.2,3.8))
 q("veri_yorumlama","grafikli","orta",
-"Bir yaban hayatı araştırmacısı, aynı geyik türünün güneyden kuzeye doğru farklı enlemlerde yaşayan topluluklarındaki yetişkin bireylerin ortalama kütlesini ölçüyor. Kuzeye gidildikçe ortalama hava sıcaklığı düşmektedir.\n\n**Grafikteki verilere dayanarak yapılabilecek en uygun yorum hangisidir?**",
-["Soğuk bölgelerde yaşayan toplulukların daha iri olması, bu bireylerin vücut ısısını daha iyi korumasına yardımcı olabilir.",
- "Sıcak bölgelerde yaşayan toplulukların daha iri olması, vücut ısısını atmalarını kolaylaştırır.",
- "Vücut kütlesi ile yaşanan bölgenin enlemi arasında bir ilişki yoktur.",
- "Güneydeki geyikler kuzeye taşınırsa birkaç hafta içinde iriyarı olurlar ve bunu yavrularına aktarırlar."],
-[None,"Grafikte en iri bireyler en kuzeydeki, yani en soğuk bölgelerdedir; ilişki ters kurulmuştur.",
- "Enlem arttıkça ortalama kütle 45 kg'dan 98 kg'a düzenli olarak artmaktadır.",
- "Topluluklar arasındaki kalıtsal farklar birkaç haftada oluşmaz; bireyin kazandığı özellik yavruya geçmez."],
-"Grafikte enlem 30°'den 70°'ye, yani sıcak bölgelerden soğuk bölgelere doğru gidildikçe geyiklerin ortalama kütlesi 45 kg'dan 98 kg'a çıkmaktadır. İri bir vücut, kütlesine göre daha küçük bir yüzeyden ısı kaybettiği için soğukta vücut ısısını daha iyi korur. Bu yüzden soğuk bölgelerdeki toplulukların daha iri olması bir uyum olarak yorumlanabilir. D seçeneği, bireylerin yeni ortamda kalıtsal özellik kazandığı yanılgısına dayanır.","P39")
+"Kurak bir bölgedeki küçük göletler yağmurla dolar ve kısa sürede kurur. Göletler yağışlı yıllarda 60 gün, kurak yıllarda 35 gün su tutar. Kurbağa yavruları, suda geçen yumurta ve larva dönemlerini tamamlayınca karada yaşayabilir. Araştırmacı Burçin Hanım, dört türün bu dönemlerini ölçüyor.\n\n**Kurak yıllarda da göletlerde soyunu sürdürebilecek türler hangileridir?**",
+["Yalnız K","K ve L","K, L ve M","Yalnız N"],
+[None,"L'nin yalnız larva süresi (30 gün) dikkate alınmıştır; yumurta dönemiyle birlikte 40 gün eder ve gölet daha önce kurur.",
+ "Bu türler yağışlı yılın 60 günlük süresine uyar; soruda kurak yıldaki 35 gün sorulmuştur.",
+ "En uzun gelişen türün en dayanıklı olduğu sanılmıştır; N'nin 95 günlük gelişimi gölet kurumadan bitmez."],
+"Suda geçen toplam süre iki dönemin toplamıdır: K 5 + 20 = 25, L 10 + 30 = 40, M 10 + 45 = 55, N 15 + 80 = 95 gün. Kurak yılda gölet 35 gün su tuttuğundan yalnız K gelişimini tamamlayabilir. Hızlı gelişme, çabuk kuruyan göletlere bir uyumdur. B seçeneğine ulaşan öğrenci yumurta dönemini hesaba katmamıştır.","P39",
+kurgu="KG15",islev="Öğrenci türlerin yumurta ve larva sürelerini yalnız görselden alır.")
 # 40
 CIZ["P40"]=tab(["No","Canlı","Özellik"],[["1","Ördek","Perdeli ayaklar"],["2","Balık","Solungaçlar"],["3","Kaktüs","Diken biçiminde yapraklar"],
    ["4","Yunus","Akış biçimli vücut"],["5","Deve","Geniş ve yastıklı ayak tabanı"],["6","Nilüfer","Su üstünde yüzen geniş yapraklar"]],w=[4,10,28])
@@ -648,13 +664,14 @@ q("karsilastirma","tablolu","zor",
 "Mağarada ışık olmadığı için balıklar avlarını görerek bulamaz. Tabloda mağara topluluğunda basınç ve titreşim algılayan duyu hücrelerinin çok sayıda olduğu görülmektedir; bu hücreler suda hareket eden küçük canlıları sezmeyi sağlayarak karanlıkta besin bulmayı kolaylaştırır. Yağ depolama da bir uyumdur ama besin bulmaya değil, besinin az olduğu dönemlere dayanmaya yöneliktir.","P46")
 # 47
 GEM["P47"]=("""A school wall poster drawn as a flat illustration: a large rectangular board with a sandy-yellow desert background (sand dunes, a few cacti, a bright sun). Pinned on the board are four separate rectangular photo cards in one row, each showing one animal: card 1 a dromedary camel standing on sand; card 2 a fennec fox with huge ears sitting on sand; card 3 a polar bear standing on snow and ice (white background inside the card); card 4 a desert horned lizard on a sandy rock. Leave a blank band above the cards where a title would be. No text, no numbers, no letters on the poster.""",["1","2","3","4"])
-q("hata_bulma","görselli","kolay",
-"Sınıf panosunda \"Çölde yaşayan canlılar\" konulu bir afiş hazırlanmış ve dört canlının fotoğrafı afişe asılmıştır. Afişi inceleyen öğretmen, fotoğraflardan birinin yanlış seçildiğini söylüyor.\n\n**Afişteki hangi fotoğraf çıkarılmalıdır?**",
-["3","1","2","4"],
-[None,"Deve; hörgücünde yağ depolaması, geniş tabanları ve kapanabilen burun delikleriyle çöle uyumludur.",
- "Çöl tilkisi; büyük kulakları ve açık renkli kürküyle çöle uyumludur.",
- "Kum renginde ve pullu derili kertenkele çöl ortamına uyumludur."],
-"Afişteki 1. fotoğrafta deve, 2. fotoğrafta büyük kulaklı çöl tilkisi, 4. fotoğrafta kum renginde bir çöl kertenkelesi vardır; bunların hepsi sıcak ve kurak çöl ortamına uyumlu özellikler taşır. 3. fotoğraftaki kutup ayısı ise kalın kürkü, yağ tabakası ve küçük kulaklarıyla soğuk kutup ortamına uyumludur; çöl ortamında bu özellikler aşırı ısınmasına yol açar.","P47")
+q("karar_tasarim","görselli","kolay",
+"\"Çölde yaşayan canlılar\" konulu afişe dört hayvan fotoğrafı asılmıştır. Afişi hazırlayan Ceylin, fotoğraflardan birinin konuya uymadığını fark ediyor ve onu çıkarıp yerine çöl koşullarına uyumlu başka bir canlı koymak istiyor.\n\n**Ceylin hangi değişikliği yapmalıdır?**",
+["3. fotoğraf yerine, suyunu yediği tohumlardan sağlayan ve çok az idrar çıkaran bir kemirgen","3. fotoğraf yerine, derisi hep nemli kalması gereken ve derisiyle solunum yapan bir kurbağa","1. fotoğraf yerine, suyunu yediği tohumlardan sağlayan ve çok az idrar çıkaran bir kemirgen","2. fotoğraf yerine, derisinin altında kalın bir yağ tabakası bulunan ve buzda dinlenen bir fok"],
+[None,"Çıkarılan fotoğraf doğrudur; ancak nemli derisinden su kaybeden bir kurbağa kurak çölde yaşamakta zorlanır.",
+ "Eklenen canlı çöle uygundur ama 1. fotoğraftaki deve de çöle uyumludur; kutup ayısı afişte kalmış olur.",
+ "Büyük kulaklı çöl tilkisi çöle uyumludur; kalın yağ tabakalı fok ise soğuk ortama uyumlu bir canlıdır."],
+"Afişte deve, büyük kulaklı çöl tilkisi ve kum renkli kertenkele çöle uyumludur. 3. fotoğraftaki kutup ayısı kalın kürkü ve yağ tabakasıyla soğuk ortama uyumlu olduğu için çıkarılmalıdır. Yerine su kaybını azaltan bir canlı gelmelidir; suyunu tohumdan sağlayan ve az idrar çıkaran kemirgen buna uygundur. B seçeneğinde yeni canlı kurak ortama uymaz.","P47",
+kurgu="KG8",islev="Öğrenci afişteki canlıların hangileri olduğu bilgisini yalnız görselden alır.")
 # 48
 CIZ["P48"]=cizgi2([0,4,8,12,16,20],[[10,22,41,60,74,82]],[""],"Lav akıntısından sonra geçen yıl","Koyu renkli farelerin oranı (%)",ylim=(0,100),gen=(5.2,3))
 q("varsayim","grafikli","zor",
@@ -669,7 +686,7 @@ q("varsayim","grafikli","zor",
 GEM["P49"]=("""One panel, top view of a school lab table. On the left side, four tools in a row: a pair of pliers, a pair of tweezers, a metal tablespoon, and a wooden clothes peg. On the right side, four small food stations: a pile of hard sunflower seeds in their shells, a few rubber gummy worms partially buried in a tray of sand, a narrow tall glass test tube with small beads at the bottom, and a shallow bowl of water with tiny floating beads on the surface. A paper cup ("stomach") in front of the tools. No people, no text, no numbers.""",[])
 q("model_benzetme","görselli","kolay",
 "Fen öğretmeni İlker Bey, gaga biçimlerinin beslenmeye uyumunu modellemek için masaya dört araç ve dört besin istasyonu yerleştiriyor. Öğrenciler her aracı bir kuş gagası gibi kullanacaktır.\n\n**Masadaki araçlardan cımbız, hangi kuşun gagasını modellemek için en uygundur?**",
-["Ağaç kabuğu çatlaklarından ve dar deliklerden böcek çıkaran ince gagalı kuş","Sert tohumları kıran kısa ve kalın gagalı kuş",
+["Dar deliklerden böcek çıkaran ince gagalı kuş","Sert tohumları kıran kısa ve kalın gagalı kuş",
  "Su yüzeyini süzerek beslenen yassı gagalı kuş","Avının etini koparan kancalı gagalı kuş"],
 [None,"Sert tohumları kırmak güçlü bir sıkıştırma gerektirir; bu gagayı pense daha iyi modeller.",
  "Suyu süzerek beslenmeyi geniş ve çukur kaşık daha iyi modeller.",
@@ -721,9 +738,9 @@ o("karsilastirma","kolay",
 "Bir doğa müzesinin rehberi, farklı ortamlarda yaşayan dört canlının birer özelliğini ziyaretçi kartına yazmıştır.",
 [("Tablodaki canlılardan ikisini seçerek her birinin özelliğinin, yaşadığı ortamda canlıya nasıl bir yarar sağladığını açıklayınız.","Örnek: Kutup ayısının yağ tabakası soğukta ısı kaybını azaltır. Çöl tilkisinin büyük kulakları vücut ısısının atılmasını kolaylaştırır. Ördeğin perdeli ayakları suda kürek gibi iterek yüzmeyi sağlar. Yarasa, ses yansımasıyla karanlıkta yön bulur ve avını yakalar.",2,
   "Yalnız bir canlının özelliğini doğru açıklayan cevap 1 puan."),
- ("Kutup ayısı ile çöl tilkisinin ortamları yer değiştirseydi tablodaki özellikleri onları nasıl etkilerdi?","Kutup ayısı çölde yağ tabakası yüzünden ısısını atamaz ve aşırı ısınır. Çöl tilkisi kutupta büyük kulaklarından çok ısı kaybeder ve üşür. Özellikler yeni ortamda yarar yerine zarar verir.",3,
+ ("Kutup ayısı ile çöl tilkisinin ortamları yer değiştirseydi tablodaki özelliklerinin onları nasıl etkileyeceğini nedenleriyle yazınız.","Kutup ayısı çölde yağ tabakası yüzünden ısısını atamaz ve aşırı ısınır. Çöl tilkisi kutupta büyük kulaklarından çok ısı kaybeder ve üşür. Özellikler yeni ortamda yarar yerine zarar verir.",3,
   "İki canlı için de sonucu yazıp nedenini yalnız birinde açıklayan cevap 2 puan; yalnız bir canlı için doğru açıklama yapan cevap 1 puan."),
- ("Tablodaki özelliklerin adaptasyon sayılabilmesi için hangi koşulu taşıması gerekir?","Kalıtsal olmaları, yani yavrulara aktarılmaları gerekir; canlının sonradan kazandığı özellikler adaptasyon sayılmaz.",2,
+ ("Tablodaki özelliklerin adaptasyon sayılabilmesi için taşıması gereken koşulu yazınız.","Kalıtsal olmaları, yani yavrulara aktarılmaları gerekir; canlının sonradan kazandığı özellikler adaptasyon sayılmaz.",2,
   "\"Yararlı olmalı\" deyip kalıtsallıktan söz etmeyen cevap 1 puan.")],"P53")
 # O4
 CIZ["P54"]=diyalog([("Sude","Mağara balıklarının ataları karanlıkta gözlerini kullanmadığı için gözleri körelmiş ve bu körelmiş gözler yavrularına geçmiş."),
@@ -742,7 +759,7 @@ CIZ["P55"]=akis(["Kumul adasında kertenkelelerin bir kısmı açık, bir kısm�
                  "Açık renkli kertenkeleler daha çok hayatta kalıp ürer","Birçok kuşak sonra topluluktaki kertenkelelerin büyük çoğunluğu açık renklidir"],w=50)
 o("surec_siralama","orta",
 "Bir ekoloji kitabında, beyaz kumullarla kaplı bir adada kertenkele topluluğunun kuşaklar içinde nasıl değiştiği akış şemasıyla özetlenmiştir.",
-[("Şemanın ilk adımı hangi kavramı örneklemektedir? Bu adım olmasaydı süreç nasıl etkilenirdi?","Varyasyonu örnekler. Toplulukta renk farklılığı olmasaydı seçilim yapılacak farklı bireyler bulunmaz, topluluğun rengi değişmezdi.",2,
+[("Şemanın ilk adımının örneklediği kavramı ve bu adım olmasaydı sürecin nasıl etkileneceğini yazınız.","Varyasyonu örnekler. Toplulukta renk farklılığı olmasaydı seçilim yapılacak farklı bireyler bulunmaz, topluluğun rengi değişmezdi.",2,
   "\"Varyasyon\" deyip bu adımın yokluğunda sürecin nasıl etkileneceğini açıklamayan cevap 1 puan."),
  ("Şemadaki sürecin doğal seçilim olarak adlandırılmasının nedenini açıklayınız.","Ortam koşulları (yırtıcı kuşlar ve açık renkli kum) ortama uyan açık renkli bireylerin daha çok hayatta kalıp üremesini sağlamış, onların kalıtsal özellikleri yavrulara aktarılarak toplulukta yaygınlaşmıştır.",3,
   "Hayatta kalma ve üremeyi açıklayıp özelliğin kalıtsal aktarımını belirtmeyen cevap 2 puan; yalnız \"açık renkliler kaldı\" diyen cevap 1 puan."),
@@ -750,7 +767,7 @@ o("surec_siralama","orta",
   "\"Beklenmezdi\" deyip seçici etkenin ortadan kalkmasıyla ilişkilendirmeyen cevap 1 puan.")],"P55")
 # O6 — deney tasarlatan
 o("deney_tasarimi","zor",
-"Toprak solucanlarının toprağın içinde yaşaması, ışıktan ve kurulukten kaçınmalarıyla ilişkilendirilir. Bir öğrenci, solucanların ışıktan kaçıp kaçmadığını sınamak istiyor. Elinde bir ayakkabı kutusu, siyah karton, nemli toprak, el feneri ve 10 solucan vardır.",
+"Toprak solucanlarının toprağın içinde yaşaması, ışıktan ve kuruluktan kaçınmalarıyla ilişkilendirilir. Bir öğrenci, solucanların ışıktan kaçıp kaçmadığını sınamak istiyor. Elinde bir ayakkabı kutusu, siyah karton, nemli toprak, el feneri ve 10 solucan vardır.",
 [("Bu deney için bir hipotez yazınız.","Solucanlar kutunun aydınlık yarısı yerine karanlık yarısında toplanır.",2,
   "Işık ile solucanların davranışı arasında ilişki kurup yönünü belirtmeyen hipotez 1 puan."),
  ("Deneyi nasıl kuracağınızı ve hangi değişkeni sabit tutacağınızı açıklayınız.","Kutunun tabanına her yere aynı nemde, aynı kalınlıkta toprak serilir. Kutunun yarısının üstü siyah kartonla kapatılır, diğer yarısına el feneriyle ışık verilir. Solucanlar ortaya bırakılır; 10 dakika sonra iki bölmedeki solucanlar sayılır. Toprağın nemi ve sıcaklığı iki bölmede aynı tutulur.",3,
@@ -764,8 +781,8 @@ o("neden_sonuc","kolay",
 [("Baykuşun büyük ve öne bakan gözlerinin gece avlanmasına katkısını açıklayınız.","Büyük gözler az ışıkta daha çok ışık toplayarak karanlıkta görmeyi kolaylaştırır; öne bakan gözler avın uzaklığını doğru tahmin etmeyi sağlar.",2,
   "Gözlerin karanlıkta görmeyi kolaylaştırdığını yazıp nedenini (çok ışık toplama) açıklamayan cevap 1 puan."),
  ("Büyütülen tüydeki tarak gibi saçaklı kenarın işlevi ne olabilir? Fotoğraftaki durumla ilişkilendiriniz.","Saçaklı kenar uçarken oluşan sesi azaltır; baykuş fareye sessizce yaklaştığı için fare onu duymadan yakalanır.",3,
-  "Sesi azalttığını yazıp av ile ilişkilendirmeyen cevap 2 puan; yalnız \"uçmayı kolaylaştırır\" diyen cevap 0 puan, \"sessiz uçar\" diyip işlevi açıklamayan cevap 1 puan."),
- ("Baykuşun bu özelliklerinin adaptasyon olduğunu nasıl söyleyebiliriz?","Bu özellikler baykuşun yaşadığı ortamda (gece) avlanıp hayatta kalmasını kolaylaştırır ve kalıtsaldır; yavru baykuşlarda da görülür.",2,
+  "Sesi azalttığını yazıp av ile ilişkilendirmeyen cevap 2 puan; yalnız \"uçmayı kolaylaştırır\" diyen cevap 0 puan, \"sessiz uçar\" deyip işlevi açıklamayan cevap 1 puan."),
+ ("Baykuşun bu özelliklerinin adaptasyon sayılmasının iki nedenini yazınız.","Bu özellikler baykuşun yaşadığı ortamda (gece) avlanıp hayatta kalmasını kolaylaştırır ve kalıtsaldır; yavru baykuşlarda da görülür.",2,
   "Hayatta kalmaya yararını ya da kalıtsallığı belirten, ikisini birlikte belirtmeyen cevap 1 puan.")],"P57")
 # O8
 CIZ["P58"]=cubuk2(["İmparator\n(-20 °C)","Kral\n(3 °C)","Afrika\n(18 °C)","Galapagos\n(23 °C)"],[[30,13,3,2.5]],[""],"Ortalama kütle (kg)",ylim=(0,35),gen=(5.4,3),xl="Penguen türü (yaşadığı bölgenin yıllık ortalama sıcaklığı)")
@@ -784,9 +801,9 @@ o("karar_tasarim","orta",
 "Erzurum'un yüksek bir yaylasında kışlar çok soğuk ve uzun, yazlar ise kısa ve kuraktır. Bir hayvancılık kooperatifi, bu yayla için koyun ırkı seçecektir. Uzmanların hazırladığı tabloda dört ırkın özellikleri verilmiştir.",
 [("Yayla koşullarına en uygun ırk hangisidir? Tablodaki en az iki özellikle gerekçelendiriniz.","M ırkı; kalın yapağısı ve yüksek soğuk dayanıklılığı uzun ve soğuk kışa, az su ihtiyacı kurak yaza uygundur.",3,
   "M'yi seçip yalnız bir özellikle gerekçelendiren cevap 2 puan; K'yi seçip soğuğa dayanıklılığını gerekçe gösteren cevap 1 puan."),
- ("L ırkı süt verimi yüksek olduğu hâlde bu yayla için neden uygun değildir?","İnce yapağısı ve düşük soğuk dayanıklılığı nedeniyle uzun ve soğuk kışa uyumlu değildir; hayvanlar hastalanabilir ya da ölebilir.",2,
+ ("L ırkı süt verimi yüksek olduğu hâlde bu yayla için neden uygun olmadığını açıklayınız.","İnce yapağısı ve düşük soğuk dayanıklılığı nedeniyle uzun ve soğuk kışa uyumlu değildir; hayvanlar hastalanabilir ya da ölebilir.",2,
   "Soğuğa dayanıksızlığı yazıp ince yapağıyla ilişkilendirmeyen cevap 1 puan."),
- ("Irkların bu özelliklerinin yavrularda da görülmesi seçim için neden önemlidir?","Özellikler kalıtsal olduğu için seçilen ırkın yavruları da yaylanın koşullarına uyumlu olur; kooperatif her yıl yeni hayvan almak zorunda kalmaz.",2,
+ ("Irkların bu özelliklerinin yavrularda da görülmesi seçim için neden önemli olduğunu açıklayınız.","Özellikler kalıtsal olduğu için seçilen ırkın yavruları da yaylanın koşullarına uyumlu olur; kooperatif her yıl yeni hayvan almak zorunda kalmaz.",2,
   "Kalıtsallığı belirtip seçimin uzun vadeli yararıyla ilişkilendirmeyen cevap 1 puan.")],"P59")
 # O10
 CIZ["P60"]=kartlar([("1","Adaptasyonlar, canlının yaşadığı ortamda hayatta kalma ve üreme şansını artıran kalıtsal özelliklerdir."),
@@ -816,7 +833,7 @@ o("hipotez_sinama","zor",
 GEM["P62"]=("""One panel, top view of a large rectangular piece of fabric laid flat on a classroom floor. The fabric has a busy pattern of small grey and black irregular stripes and blotches (like tree bark, no letters or symbols). On it are scattered 60 small paper circles of three kinds in equal numbers: plain white circles (very easy to see), plain red circles (very easy to see), and circles printed with the same grey-black striped pattern as the fabric (very hard to see). Two student hands reach in from the edge picking up circles. No text, no numbers.""",[])
 o("model_benzetme","orta",
 "Bir öğretmen, ağaç kabuğuna benzeyen desenli bir kumaşın üzerine üç türde kâğıt daire saçıyor: beyaz, kırmızı ve kumaşla aynı desende olanlar. Öğrenciler sırayla 15 saniye boyunca gördükleri daireleri topluyor.",
-[("Bu modelde kumaş, kâğıt daireler ve öğrenciler doğadaki neleri temsil eder?","Kumaş ağaç kabuğunu (yaşam ortamını), kâğıt daireler farklı renkteki güveleri (avları), öğrenciler ise avlarını görerek bulan kuşları (yırtıcıları) temsil eder.",3,
+[("Bu modelde kumaş, kâğıt daireler ve öğrencilerin doğada neyi temsil ettiğini yazınız.","Kumaş ağaç kabuğunu (yaşam ortamını), kâğıt daireler farklı renkteki güveleri (avları), öğrenciler ise avlarını görerek bulan kuşları (yırtıcıları) temsil eder.",3,
   "Üç öğeden ikisini doğru eşleştiren cevap 2 puan; yalnız birini doğru eşleştiren cevap 1 puan."),
  ("Etkinliğin sonunda kumaşta en çok hangi dairelerin kalması beklenir? Nedeniyle yazınız.","Kumaşla aynı desendeki daireler; zemine uydukları için zor fark edilir ve daha az toplanırlar.",2,
   "Doğru daireleri belirtip zemine uyumla gerekçelendirmeyen cevap 1 puan."),
@@ -840,7 +857,7 @@ o("karsilastirma","orta",
   "Dört taşıma yolundan üçünü yapıyla ilişkilendiren cevap 2 puan; yalnız ikisini doğru yazan cevap 1 puan."),
  ("1 ve 3 numaralı tohumların yapılarını karşılaştırınız; ortak işlevleri nedir?","İkisi de hafif ve rüzgârın taşıyabileceği geniş yüzeylere (tüy, kanat) sahiptir; düşüşü yavaşlatarak rüzgârla uzaklara gitmelerini sağlar.",2,
   "Ortak işlevi (rüzgârla taşınma) yazıp yapısal benzerliği belirtmeyen cevap 1 puan."),
- ("4 numaralı meyvenin yapısı, bu bitkinin hangi ortamda yaygın olarak bulunmasını açıklar?","Deniz kıyılarında ve adalarda yaygın olmasını açıklar; meyvesi denizde yüzerek başka kıyılara ulaşıp orada çimlenebilir.",2,
+ ("4 numaralı meyvenin yapısı, bu bitkinin hangi ortamda yaygın olabileceğini gösterir? Nedeniyle yazınız.","Deniz kıyılarında ve adalarda yaygın olmasını açıklar; meyvesi denizde yüzerek başka kıyılara ulaşıp orada çimlenebilir.",2,
   "\"Kıyı\" ya da \"su kenarı\" deyip yüzerek taşınmayla ilişkilendirmeyen cevap 1 puan.")],"P64")
 # O15 — deney tasarlatan
 GEM["P65"]=("""One panel: laboratory materials laid out neatly on a white table, seen from slightly above. From left to right: two identical small empty metal tin cans; a roll of aluminium foil; a pair of scissors; a roll of adhesive tape; two identical glass laboratory thermometers; a kettle; a measuring jug; a stopwatch with blank display. Nothing else on the table. No people, no text, no numbers, no labels readable.""",[])
@@ -850,5 +867,5 @@ o("deney_tasarimi","orta",
   "Değişkenlerden yalnız birini doğru yazan cevap 1 puan."),
  ("Görseldeki malzemeleri kullanarak deneyin adımlarını yazınız.","1) Folyodan iki büyük ve iki küçük kulak kesilir. 2) Büyük kulaklar bir kutuya, küçükler öteki kutuya bantla yapıştırılır. 3) İki kutuya aynı sıcaklıkta ve eşit miktarda sıcak su konur. 4) Termometreler yerleştirilir, aynı ortamda 20 dakika beklenir. 5) Son sıcaklıklar karşılaştırılır.",3,
   "Kulak büyüklüğünü değiştirip sıcaklığı ölçmeyi içeren ama su miktarı ve başlangıç sıcaklığının eşit olacağını belirtmeyen cevap 2 puan; yalnız \"kulak takıp ölçerim\" diyen cevap 1 puan."),
- ("Büyük kulaklı kutudaki su daha çok soğursa bu sonuç çöl tilkisi için neyi destekler?","Büyük kulakların ısıyı dışarı atmayı kolaylaştırdığı düşüncesini destekler; büyük kulaklar sıcak çölde tilkinin serinlemesine yardım eder.",2,
+ ("Büyük kulaklı kutudaki su daha çok soğursa bu sonucun çöl tilkisi hakkında hangi düşünceyi desteklediğini açıklayınız.","Büyük kulakların ısıyı dışarı atmayı kolaylaştırdığı düşüncesini destekler; büyük kulaklar sıcak çölde tilkinin serinlemesine yardım eder.",2,
   "Sonucu yazıp çöl ortamıyla ilişkilendirmeyen cevap 1 puan.")],"P65")

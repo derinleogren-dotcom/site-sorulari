@@ -1,0 +1,122 @@
+# İngilizce 6 · ENG.6.1_Dinleme
+def R(h, cd, ilke, veri, sonuc, **k): return dict(karar="onar", celdiriciler=dict(zip([x for x in "ABCD" if x != h], cd)), ilke=ilke, veri=veri, sonuc=sonuc, **k)
+def RS(s, ilke, veri, sonuc, **k): return dict(karar="onar", **s, ilke=ilke, veri=veri, sonuc=sonuc, **k)
+def N(kg, alan, neden, kok, s, ilke, veri, sonuc, **k):
+    assert "g" in k or "gorsel" in k, kok[:40]
+    k.setdefault("uyaran", "metin")
+    return dict(karar="yenile", kurgu=kg, baglam_alani=alan, neden=neden, kok=kok, **s, ilke=ilke, veri=veri, sonuc=sonuc, **k)
+def P(kg, *parts, **k): return dict(karar="onar", kurgu=kg, parts=list(parts), **k)
+def ON(kg, alan, neden, kok, *parts, **k):
+    assert "g" in k or "gorsel" in k, kok[:40]
+    return dict(karar="yenile", kurgu=kg, baglam_alani=alan, neden=neden, kok=kok, parts=list(parts), **k)
+BT = []; BO = []
+T = {
+1: N("KG15", "kayıp eşya masası anonsu", "Selamlaşma ve zil saatiyle ilgili sahne; 4 ve 9 ile aynı saat bilgisi, şıkları bariz",
+  "Zeynep can't find her red bag. In her last lesson, she listens to an announcement: <i>\"Good afternoon, students. We have two red bags at the lost property desk. One of them has a green pencil case in it, and the other has an English dictionary. If one of these bags is yours, come to Room 4 after the last lesson. Please bring your student card.\"</i> The list shows the things in Zeynep's bag.\n\n**What should Zeynep do?**",
+  sec("B", "Go to Room 4 after the last lesson with her student card.", [
+    ("Go to Room 4 at lunch break with her pencil case.", "Yeri doğru duyar, 'after the last lesson' ifadesini ve kart isteğini kaçırır."),
+    ("Look for her bag at home because it isn't in Room 4.", "Yalnız sözlüklü çantayı duyar; listedeki yeşil kalemliği anonsla eşlemez."),
+    ("Take the bag with the English dictionary in Room 4.", "Rengi aynı olan öteki çantayı seçer; listede sözlük yoktur.")]),
+  "Anonstaki ayrıntı listedeki eşyayla eşlenir, sonra yer ve zaman bilgisi birleştirilir.", "Liste: green pencil case. Anons: yeşil kalemlikli kırmızı çanta; Room 4, son dersten sonra, öğrenci kartıyla.", "Çanta Zeynep'indir; son dersten sonra kartıyla 4 numaralı odaya gitmelidir.",
+  uyaran="belge", gorsel_islev="Zeynep'in çantasındaki eşyalar yalnız listededir.",
+  g=lambda y: F.belge(y, "In my red bag", "–  a green pencil case\n–  my lunch box\n–  two notebooks", ust="Zeynep Kaya, 6B", boy=44)),
+2: N("KG9", "halk oyunları çalışması", "O1, 7 ve 12 ile aynı süpürme ve sulama görevleri", metin=None,
+  kok="Defne is a new dancer in the folk dance group. Her teacher leaves a voice message: <i>\"Hi Defne! Welcome to our group. We practise in the sports hall every Tuesday after school. Wear comfortable shoes and bring some water. Our next show is on 19 May. See you!\"</i> Defne wants to call her mum, but she needs one more piece of information.\n\n**Which question does Defne still need to ask her teacher?**",
+  s=sec("A", "What time does the practice finish?", [
+    ("Which day is the practice?", "'Every Tuesday' bilgisini kaçırır; gün mesajda söylenmiştir."),
+    ("What do I bring to the practice?", "'Bring some water' cümlesini duymaz; getirilecek şey bellidir."),
+    ("Where is the practice?", "'In the sports hall' ifadesini atlar; yer mesajda vardır.")]),
+  ilke="Sorulması gereken soru, mesajda karşılığı bulunmayan bilgiyi ister.", veri="Mesajda gün, yer, ayakkabı, su ve gösteri tarihi var; çalışmanın kaçta bittiği yok.", sonuc="Defne bitiş saatini sormalıdır.", gorsel=None),
+3: R("B", ["I. cümleyi doğru bulur, Zeynep'in tek tikini denetlemez; II de doğrudur.", "Emre'nin satırında sulama sütununun çarpılı olduğunu görmez.", "'Both' sözcüğünü yalnız Defne'nin tikine bakarak doğru sayar."],
+  "Her cümle, öğrencinin satırı ile görevin sütunu kesiştirilerek denetlenir.", "Ali: süpürme ve kitap; Zeynep: yalnız sulama; Emre: çöp ve kitap; Defne: süpürme ve sulama.", "I ve II doğru; Emre çiçek sulamadığı için III yanlıştır."),
+4: R("D", ["Konuşmada duyduğu ilk saati yazar; 8.30 zilin çaldığı saattir.", "Akrebin 7'ye yakın olduğunu görür, 6'yı gösteren yelkovanı okumaz.", "Konuşmadaki 'half past twelve' ifadesini alır; o saat öğle yemeğinindir."],
+  "Konuşmada eksik olan bilgi, şeritte aynı etkinliğin üstündeki saatten okunur.", "Şerit: 7.30 servis, 8.30 zil, 12.30 yemek, 3.00 kitap, 4.00 futbol.", "Emre servise yedi buçukta (half past seven) biner."),
+5: R("D", ["'At school with teachers' ifadesini görünce öğretmenlerin gününü düşünür; o gün ülkenin bayramı değildir.", "Süslemeyi yılbaşına bağlar; okul bahçesinde bayraklı tören yılbaşında yapılmaz.", "Aileye gönderilen mesajı annelere özel sanır; konuşma ülkeyle ilgilidir."],
+  "Özel gün, konuşmadaki ayırt edici ipuçlarıyla bulunur.", "'a very special day for our country', 'red and white', 'flags everywhere', okulda şarkılar.", "Bu ipuçları 29 Ekim Cumhuriyet Bayramı'nı gösterir.",
+  istem="A schoolyard on a sunny autumn morning. A 12-year-old girl with red braided hair in a white shirt holds a phone at arm's length and records a short video of herself, smiling. Behind her, about ten students in red and white clothes stand in two lines and sing; one male teacher stands next to them. Small Turkish flags hang on strings between two trees, and one large Turkish flag is on the school building. Correct Turkish flag: red with a white crescent and a five-pointed star. No balloons, no cake, no presents, no writing."),
+6: R("C", ["Annenin saat beşteki sorusunu akşam planı sorusu sanır; soru 'Where' ile başlar.", "Mesajı hal hatır sorma sanıp ezber kalıpla cevap verir.", "'It's late' ifadesine bakıp saat söyler; annesi yer sormaktadır."],
+  "Boş mesaj, hem kendinden önceki soruya hem sonraki tepkiye uymalıdır.", "1. mesaj: 'Where are you, Elif?' 3. mesaj: 'OK! Come home at five, please.'", "Elif bulunduğu yeri söyler: kütüphanededir."),
+7: RS(sec("D", "Picture A", [("Picture B", "Teneffüste kitap okuduğunu varsayar; Can kütüphaneden söz etmez."), ("Picture C", "'Play football at break time' ifadesini Can'ın işi sanır, 'but I don't' bölümünü kaçırır."), ("Pictures A and C", "Sulama görevini duyar, futbolu da Can'ın yaptığını sanır.")]),
+  "'But I don't' ifadesi arkadaşların yaptığı iş ile konuşmacının işini ayırır.", "Can: sulama kabı, çiçekler. Futbol oynayanlar sınıf arkadaşlarıdır.", "Can'ı çiçek sularken gösteren resim A'dır."),
+8: R("A", ["Saati okumaz; 12.30 öğle arasıdır ve cümle konuşmaya uygundur.", "'I'm so hungry' ile yemek isteği arasında bağ kurmaz; cümle doğrudur.", "'Thirty minutes for lunch' bilgisini kaçırır; cümle konuşmayla aynıdır."],
+  "Doğru olmayan cümle, konuşma ya da resimdeki saatle çelişen cümledir.", "Saat 12.30; 'We have thirty minutes for lunch.' Yer: kantin.", "Öğle arasında oldukları için 'before school starts' yanlıştır."),
+9: N("KG7", "yeni ders saatleri", "1 ve 20 ile aynı 'servis 7.30' sahnesi",
+  "The head teacher speaks to the students on Friday: <i>\"From Monday, we have a new school day. The first lesson starts at the same time as now. Lunch starts half an hour later, and school finishes half an hour later, too.\"</i> The first line of the table shows the times now.\n\n**Which plan shows the new school day?**",
+  sec("C", "Plan III", [
+    ("Plan I", "Öğle ve çıkış saatlerini kaydırır, ilk dersin de geciktiğini sanır."),
+    ("Plan II", "Öğle yemeğini yarım saat ileri alır, çıkış saatindeki değişikliği kaçırır."),
+    ("Plan IV", "'Later' sözcüğünü 'earlier' gibi anlar; öğle yemeğini yarım saat öne çeker.")]),
+  "Şimdiki saatler tablodan, değişiklikler konuşmadan alınır; değişen ve aynı kalan ayrılır.", "İlk ders 8.30 aynı; öğle 12.00 → 12.30; çıkış 3.30 → 4.00.", "Üç bilgiyi birlikte taşıyan plan III'tür.",
+  uyaran="tablo", gorsel_islev="Şimdiki saatler ve dört plan yalnız tablodadır.",
+  g=lambda y: K8.tablo(y, "School Day", ["", "First lesson", "Lunch", "School finishes"], [["NOW", "8.30", "12.00", "3.30"], ["Plan I", "9.00", "12.30", "4.00"], ["Plan II", "8.30", "12.30", "3.30"], ["Plan III", "8.30", "12.30", "4.00"], ["Plan IV", "8.30", "11.30", "4.00"]], ilk_gen=0.2, renk="mavi", vurgu=None, H=860)),
+10: N("KG5", "19 Mayıs oyunları", "Öğretmenler Günü'nde hediye sahnesi havuzda sık geçiyor; hediye resimde havada duruyor",
+  "On 18 May, the P.E. teacher makes an announcement: <i>\"Tomorrow is Youth and Sports Day! Our games start at ten o'clock in the schoolyard. If it rains, we play in the sports hall, and the games start one hour later.\"</i> In the evening, Emre checks the weather for the next day.\n\n**Where and when do the games start on 19 May?**",
+  sec("B", "in the sports hall at eleven o'clock", [
+    ("in the schoolyard at ten o'clock", "Yalnız ilk planı duyar, hava durumundaki yağmuru hesaba katmaz."),
+    ("in the sports hall at ten o'clock", "Yerin değiştiğini anlar, 'one hour later' bilgisini kaçırır."),
+    ("in the schoolyard at eleven o'clock", "Saatin değiştiğini anlar, yağmurda dışarıda oynanmayacağını atlar.")]),
+  "'If it rains' koşulu hava durumuyla sınanır; koşul gerçekleşirse ikinci plan uygulanır.", "Hava durumu: 19 Mayıs sabahı yağmur. Duyuru: yağmurda spor salonu, bir saat sonra (10 + 1).", "Oyunlar spor salonunda saat on birde başlar.",
+  uyaran="tablo", gorsel_islev="19 Mayıs sabahının hava durumu yalnız tablodadır.",
+  g=lambda y: K8.tablo(y, "WEATHER · 19 May", ["Time", "Weather"], [["9 a.m. – 12 p.m.", "rain"], ["12 p.m. – 3 p.m.", "cloudy"], ["3 p.m. – 6 p.m.", "sunny"]], renk="yesil", H=640)),
+11: R("C", ["İki adayın yerini değiştirir; 7 oy alan Ali ikincidir.", "En kısa sütunu kazanan sanır; Can yalnız 5 oy almıştır.", "Sütunların boy farkını görmez; Elif 12, Ali 7 oy almıştır."],
+  "Duyurudaki sayılar grafikteki sütun değerleriyle eşleştirilir.", "Grafik: Ali 7, Elif 12, Can 5. Duyuru: kazanan 10'dan fazla, ikinci 7 oy.", "Başkan Elif, ikinci Ali'dir."),
+12: N("KG18", "okul güvenlik görevlisi söyleşisi", "O1 ve 2 ile aynı dört görevin resimle eşlenmesi",
+  "Emre interviews Mr Kaya, the school guard, for the school podcast. Mr Kaya talks about his day. After the interview, Emre writes: \"Mr Kaya cares about our safety.\"\n\n**Which of Mr Kaya's sentences supports Emre's idea best?**",
+  sec("C", "\"I check the names of all the visitors at the gate.\"", [
+    ("\"I greet the students cheerfully every morning.\"", "Güler yüzlü davranışı güvenlik önlemi sanır; cümle nezaketi anlatır."),
+    ("\"I help the students with the flags on national days.\"", "'Help' sözcüğünü görünce destek cümlesi sayar; konu bayrak hazırlığıdır."),
+    ("\"I drink tea with the teachers in the lunch break.\"", "Konuşmada geçen her bilgiyi kanıt sayar; mola güvenlikle ilgili değildir.")]),
+  "Bir düşünceyi destekleyen cümle, düşüncedeki anahtar kavramla (safety) doğrudan ilgili olmalıdır.", "Ziyaretçilerin adını denetlemek okula kimin girdiğini bilmeyi sağlar.", "Güvenliğe verilen önemi gösteren kanıt C'dir.", gorsel=None),
+13: R("B", ["'No' cevabını izin reddi sanır; konu kitap değil kantin olmuştur.", "Zeynep'in başka bir görevini anlatır; Ali'nin ricasına karşılık vermez.", "Rica cümlesini saat sorusu gibi yanıtlar."],
+  "Ricaya verilen yanıt, isteği kabul ya da reddeder ve gerekli bilgiyi ekler.", "Ali: 'Can I borrow this book, please?' Zeynep kütüphane görevlisidir.", "'Sure' ile kabul edip iade gününü söyleyen cümle uygundur."),
+14: R("C", ["Bayrak tarihini doğrular, takvimdeki hediyeye bakmaz; III de doğrudur.", "Gitarın bulunduğu satırı ekim sanır; konser kasım satırındadır.", "II'deki ay bilgisini konuşmayla karşılaştırmadan doğru kabul eder."],
+  "Her cümlenin ay ve gün bilgisi hem konuşmayla hem takvimle denetlenir.", "Ekim: 10 satranç, 29 bayrak. Kasım: 15 gitar, 24 hediye.", "I ve III doğru; konser kasımda olduğu için II yanlıştır."),
+15: N("KG3", "bayram için aile araması", "4, 9 ve 20 ile aynı 'servis ve saat 7' bilgisi; resimde akşam metnine gündüz penceresi",
+  "Ali comes home from school and listens to a voice message from his grandmother: <i>\"Hello, my dear! We miss you all. Eid al-Fitr starts on Friday, and we are making your favourite dessert. Your bed is ready, too. Grandpa asks me every day, 'When is Ali coming?'\"</i>\n\n**What does Ali's grandmother want?**",
+  sec("A", "She wants Ali to visit them for the holiday.", [
+    ("She wants Ali to make a dessert for the family.", "'Making your favourite dessert' ifadesini duyar; tatlıyı yapan büyükannesidir."),
+    ("She wants Ali to call his grandfather every day.", "'Grandpa asks me every day' cümlesini Ali'nin yapacağı iş sanır."),
+    ("She wants Ali to send them a holiday card.", "Bayram sözcüğünden kart gönderme alışkanlığını çıkarır; mesajda kart geçmez.")]),
+  "Söylenmeyen istek, konuşmadaki birkaç ipucu birleştirilerek çıkarılır.", "'We miss you', 'Your bed is ready', 'When is Ali coming?'", "Büyükannesi Ali'nin bayramda yanlarına gelmesini istiyor.", gorsel=None),
+16: R("D", ["6A ile 6B'nin görevlerini değiştirir; ağaçları sulayan 6A'dır.", "Kütüphane görevini ilk duyduğu sınıfa yazar; o iş 6B'nindir.", "Çöp toplama işinin cuma yapıldığını atlayıp başka sınıfa ve her güne yayar."],
+  "Duyuruda sınıf, gün ve görev üçü birlikte izlenir; biri yanlışsa cümle yanlıştır.", "6A: pazartesi ve çarşamba sulama, cuma çöp toplama. 6B: salı ve perşembe kütüphane.", "Üç bilgisi de duyuruya uyan cümle D'dir."),
+17: RS(sec("B", "Keeping the school clean is everybody's job.", [("Students in the eco-team learn more than others.", "Kerem'in ekibe katılma isteğini başarı karşılaştırması sanır."), ("Teachers should clean the school after lessons.", "'We can all help' ifadesini kaçırıp işi yalnız öğretmenlere verir."), ("Joining the eco-team is difficult for students.", "'I want to be a member' cümlesini zorluk anlatımı olarak yorumlar.")]),
+  "Görüşü en iyi veren cümle, konuşmacının hem isteğini hem gerekçesini kapsar.", "Balon: 'I think a clean school is important. We can all help!'", "Kerem'e göre okulu temiz tutmak herkesin işidir."),
+18: R("A", ["Can'ın ilk cümlesini kaçırır; Zeynep'in başkan olduğu konuşmada söylenir.", "İki 'board monitor' satırından yanlış olanı ayıramaz; Defne'nin rolü doğrudur.", "Can'ın kendisinden 'I' diye söz ettiğini fark etmez; bitki görevlisi odur."],
+  "Konuşmadaki ad ve rol çiftleri tablonun satırlarıyla tek tek karşılaştırılır.", "Can: 'Emre is the recycling monitor.' Tabloda Emre'nin karşısında 'board monitor' yazıyor.", "Yanlış satır Emre'nin satırıdır."),
+19: N("KG8", "okul radyosu yayın akışı", "Bağlam dışı sözcüğü ('homework') bulduran, dinlemeye hazırlık ölçmeyen soru",
+  "Before she listens to the school radio, Zeynep reads the programme. She has a History project about an important day for our country, and she wants to take notes for it.\n\n**Which programme should Zeynep listen to?**",
+  sec("C", "Did You Know?", [
+    ("Meet Our Leaders", "'Leaders' sözcüğünü tarihteki önderler sanır; konuklar sınıf başkanlarıdır."),
+    ("Team Spirit", "Takım ruhunu millî birlikle ilişkilendirir; program voleybol takımıyla ilgilidir."),
+    ("Open Mic", "Bayram şarkıları çalınacağını varsayar; program öğrencilerin kendi şarkılarıdır.")]),
+  "Dinlemeye hazırlanırken amaç ile programın içeriği eşleştirilir.", "Amaç: ülkemiz için önemli bir gün. 'Did You Know?' → facts about 30 August Victory Day.", "Projeye bilgi verecek program Did You Know?'dur.",
+  uyaran="tablo", gorsel_islev="Programların konusu yalnız yayın akışındadır.",
+  g=lambda y: K8.tablo(y, "SCHOOL RADIO · Monday", ["Time", "Programme", "What is it about?"], [["10.00", "Meet Our Leaders", "talks with class presidents"], ["10.15", "Did You Know?", "facts about 30 August Victory Day"], ["10.30", "Team Spirit", "news from the volleyball team"], ["10.45", "Open Mic", "songs by 6C students"]], ilk_gen=0.14, renk="turuncu", H=820)),
+20: RS(sec("D", "She is happy, but she is also a little nervous.", [("She is angry because the job is very boring.", "'Big responsibility' ifadesini sıkıcı bir iş diye yorumlar."), ("She is sad because she isn't the president.", "'I'm the class president now' cümlesini kaçırır; Zeynep seçilmiştir."), ("She is relaxed because she has no duties.", "Saydığı görevleri okumaz; öğretmene yardım ve arkadaşlarını dinleme işi vardır.")]),
+  "Konuşmacının duygusu, birbirini tamamlayan iki sıfatla birlikte yorumlanır.", "'I'm really happy but I'm a bit nervous, too … It's a big responsibility.'", "Zeynep mutlu ve heyecanlıdır, sorumluluk yüzünden biraz da endişelidir."),
+}
+O = {
+1: P("KG7",
+  ("Write the names under pictures I–IV.", "I Zeynep, II Elif, III Emre, IV Can.", 4, (2, "İki ya da üç adı doğru yere yazan cevap 2 puan alır.")),
+  ("Write one sentence about Zeynep's task.", "Zeynep gives out the books.", 2, (1, "Görevi doğru yazıp fiilde -s kullanmayan cevap 1 puan alır.")),
+  ("Next week Can and Emre change their tasks. Write Emre's new task.", "Emre sweeps the floor.", 2, (1, "\"Sweep the floor\" yazıp özneyi ve -s ekini kullanmayan cevap 1 puan alır."))),
+2: P("KG15",
+  ("Write the missing time and the missing activity in Emre's planner.", "8.30 – The bell rings. 3.00 – He reads a book.", 4, (2, "Boşluklardan yalnız birini doğru dolduran cevap 2 puan alır.")),
+  ("Calculate how long it is from the bell to lunch. Write the time in hours.", "Four hours (from 8.30 to 12.30).", 2, (1, "İki saati doğru yazıp farkı yanlış bulan cevap 1 puan alır.")),
+  ("Write two sentences about your school day. Use times.", "I get up at seven. My school starts at half past eight.", 4, (2, "Saat kullanan bir doğru cümle yazan cevap 2 puan alır."))),
+3: P("KG15",
+  ("Write the event on 29 October and the event on 24 November.", "29 October: Republic Day. 24 November: Teachers' Day.", 2, (1, "İki özel günden yalnız birini doğru yazan cevap 1 puan alır.")),
+  ("Explain why Elif is busy on 15 November.", "Because she plays the piano in a concert (on that day).", 2, (1, "Yalnız \"piano\" ya da \"concert\" yazan cevap 1 puan alır.")),
+  ("Elif's pen friend doesn't know Teachers' Day. Write two sentences and tell him what students do on this day.", "Students give cards or flowers to their teachers. They say \"Happy Teachers' Day!\"", 4, (2, "Güne uygun bir etkinlik yazan cevap 2 puan alır."))),
+4: ON("KG18", "halk oyunları ekip başı", "T20 ile aynı sesli mesaj (Zeynep sınıf başkanı)",
+  "Kerem is the leader of the folk dance group. He talks on the school podcast: <i>\"There are twelve dancers in our group. We practise on Mondays and Thursdays. I always come early and check the music. The new dancers are sometimes shy, so I show them the steps slowly. Next month, we are dancing in the 23 April festival.\"</i>",
+  ("Write two things Kerem does for his group.", "He comes early and checks the music. He shows the steps slowly to the new dancers.", 4, (2, "Kerem'in yaptığı işlerden yalnız birini yazan cevap 2 puan alır.")),
+  ("A listener says, \"Kerem is a caring leader.\" Decide if this is right. Use a sentence from the podcast.", "Yes, it is right. The new dancers are shy, and he shows them the steps slowly.", 3, (1, "\"Yes, it is right\" yazıp podcastten kanıt göstermeyen cevap 1 puan alır.")),
+  ("Write one question you want to ask Kerem.", "Do you get nervous before a show? (Konuyla ilgili, podcastte cevabı olmayan her soru kabul edilir.)", 2, (1, "Cevabı podcastte zaten verilmiş bir soru yazan cevap 1 puan alır.")),
+  uyaran="metin", gorsel=None),
+5: P("KG9",
+  ("Write three words you expect to hear in the listening.", "teacher, students, lesson, board, clock (herhangi üçü)", 3, (1, "Resme uygun bir ya da iki sözcük yazan cevap 1 puan alır.")),
+  ("Choose one of your words and explain why you expect to hear it. Use the picture.", "I expect \"board\" because the teacher is standing next to the board.", 3, (1, "Sözcüğü seçip resimden gerekçe göstermeyen cevap 1 puan alır.")),
+  ("Write one question you want the listening to answer.", "What time does the first lesson start?", 2, (1, "Konuyla ilgili ama soru yapısı eksik cümle 1 puan alır."))),
+}

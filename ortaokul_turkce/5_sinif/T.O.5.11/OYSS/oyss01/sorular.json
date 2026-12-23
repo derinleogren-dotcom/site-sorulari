@@ -13,40 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ece, sınıftaki hayvan kartlarını iki farklı ölçütle sınıflandıracak.",
+   "kok": "Bir denizcilik müzesinin sitesinde, vitrindeki eşyalar tanıtılmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Kartları \"evcil-yabani\" ölçütüne göre iki gruba ayırarak yazınız.",
-     "beklenen": "Evcil: inek, koyun, tavuk, kedi · Yabani: ceylan, kurt, leylek, serçe",
-     "puan": 6
+     "kok": "<b>Tanıtımdaki altı eşyayı, denizcinin ne işine yaradığına göre iki gruba ayırarak yazınız.</b>",
+     "beklenen": "Yön ve yer bulmaya yarayanlar: pusula, harita, dürbün. Tekneyi yürütmeye ya da durdurmaya yarayanlar: yelken, kürek, çapa. Kısmi puan: Doğru yerleştirilen her eşya 1 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Yön ve yer bulmaya yarayanlar: pusula, harita, dürbün. Tekneyi yürütmeye ya da durdurmaya yarayanlar: yelken, kürek, çapa.",
+      "kismi": "Doğru yerleştirilen her eşya 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Kartları ayırabileceğiniz başka bir ölçüt yazınız ve bu ölçüte göre oluşan grupların adlarını veriniz.",
-     "beklenen": "Örnek: Kanatlı olup olmama · Kanatlılar (tavuk, leylek, serçe) / Kanatsızlar (diğerleri)",
-     "puan": 6
+     "kok": "<b>Her gruba uygun bir ad veriniz ve teknedeki “rüzgârgülü”nün hangi gruba gireceğini gerekçesiyle yazınız.</b>",
+     "beklenen": "Örnek adlar: “Yön bulma araçları” ve “Tekneyi hareket ettirme ve durdurma araçları”. Rüzgârgülü rüzgârın yönünü gösterdiği için birinci gruba girer. Kısmi puan: Her uygun ad 2 puan, rüzgârgülünün gerekçeli yeri 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek adlar: “Yön bulma araçları” ve “Tekneyi hareket ettirme ve durdurma araçları”. Rüzgârgülü rüzgârın yönünü gösterdiği için birinci gruba girer.",
+      "kismi": "Her uygun ad 2 puan, rüzgârgülünün gerekçeli yeri 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Evcil: inek, koyun, tavuk, kedi · Yabani: ceylan, kurt, leylek, serçe; b) Örnek: Kanatlı olup olmama · Kanatlılar (tavuk, leylek, serçe) / Kanatsızlar (diğerleri)",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her grup 3; b'de ölçüt 3, grup adları 3 puan.",
-    "sifir": "Ölçüte göre gruplama yapılamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sekiz kart: inek, koyun, tavuk, kedi, ceylan, kurt, leylek, serçe.",
+    "tur": "web",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T5_O11_OYSS_01",
    "ogrenme_ciktisi": "T.O.5.11. Metindeki unsurları sınıflandırabilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · metindeki unsurları sınıflandırma",
    "no": 1,
-   "gorsel": "gorseller/T5_O11_V02.png"
+   "gorsel": "gorseller/T5_O11_OYSS_01_v2.png",
+   "gorsel_islev": "Eşyalar ve ne işe yaradıkları yalnız tanıtımdadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -54,40 +59,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Fen bilimleri laboratuvarındaki ölçme araçları neyi ölçtüklerine göre gruplanacaktır.",
+   "kok": "Veteriner Pelin Hanım, bekleme odasındaki hayvanları anlatan bir yazı yazacaktır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Kütle ölçen ve zaman ölçen araçları ayrı ayrı yazınız.",
-     "beklenen": "Kütle: dijital baskül, eşit kollu terazi · Zaman: kronometre, duvar saati",
-     "puan": 6
+     "kok": "<b>Resimdeki beş hayvanı, belirlediğiniz bir ölçüte göre iki gruba ayırınız ve ölçütünüzü yazınız.</b>",
+     "beklenen": "Örnek ölçüt: tüylü ya da kürklü olup olmama. Kürklü ve tüylü: kedi, köpek, papağan. Olmayan: kaplumbağa, balık. Beş hayvanın da yerleştiği başka ölçütler kabul edilir (bacak sayısı, suda yaşama gibi). Kısmi puan: Ölçüt 2 puan, beş hayvanın doğru yerleştirilmesi 4 puandır; her yanlış hayvan için 1 puan düşülür.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek ölçüt: tüylü ya da kürklü olup olmama. Kürklü ve tüylü: kedi, köpek, papağan. Olmayan: kaplumbağa, balık. Beş hayvanın da yerleştiği başka ölçütler kabul edilir (bacak sayısı, suda yaşama gibi).",
+      "kismi": "Ölçüt 2 puan, beş hayvanın doğru yerleştirilmesi 4 puandır; her yanlış hayvan için 1 puan düşülür.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu iki gruba girmeyen bir aracı yazınız ve onun için uygun bir grup adı veriniz.",
-     "beklenen": "Örnek: Termometre · sıcaklık ölçen araçlar (ya da cetvel/açıölçer · uzunluk-açı; dereceli silindir · hacim)",
-     "puan": 6
+     "kok": "<b>Aynı hayvanları farklı bir ölçütle yeniden gruplayınız ve hangi hayvanın yer değiştirdiğini yazınız.</b>",
+     "beklenen": "Örnek ölçüt: dört ayaklı olup olmama. Dört ayaklı: kedi, köpek, kaplumbağa. Olmayan: papağan, balık. Kaplumbağa ile papağan yer değiştirmiştir. Kısmi puan: Yeni ölçüte göre doğru gruplama 4 puan, yer değiştiren hayvan 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek ölçüt: dört ayaklı olup olmama. Dört ayaklı: kedi, köpek, kaplumbağa. Olmayan: papağan, balık. Kaplumbağa ile papağan yer değiştirmiştir.",
+      "kismi": "Yeni ölçüte göre doğru gruplama 4 puan, yer değiştiren hayvan 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Kütle: dijital baskül, eşit kollu terazi · Zaman: kronometre, duvar saati; b) Örnek: Termometre · sıcaklık ölçen araçlar (ya da cetvel/açıölçer · uzunluk-açı; dereceli silindir · hacim)",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her grup 3; b'de araç 2, grup adı 4 puan.",
-    "sifir": "Gruplama yapılamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sekiz kart: cetvel, termometre, dijital baskül, kronometre, eşit kollu terazi, duvar saati, dereceli silindir, açıölçer.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "Claude (kodla çizim) + belge.py"
    },
    "kod": "T5_O11_OYSS_02",
    "ogrenme_ciktisi": "T.O.5.11. Metindeki unsurları sınıflandırabilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · metindeki unsurları sınıflandırma",
    "no": 2,
-   "gorsel": "gorseller/T5_O11_V04.png"
+   "gorsel": "gorseller/T5_O11_OYSS_02_v2.png",
+   "gorsel_islev": "Gruplanacak hayvanlar yalnız resimdedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,40 +105,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sınıf başkanı Eda, sınıfta toplanan atıkları okulun geri dönüşüm noktasına götürecek.",
+   "kok": "Metin, müzik metninde geçen çalgıları nasıl çalındıklarına göre gruplamış ama bir hata yapmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Panodaki bilgilere göre toplanan dört atığın hangi kutuya atılacağını yazınız.",
-     "beklenen": "Eski defter: mavi · Reçel kavanozu: yeşil · Yoğurt kabı: sarı · Gazoz kutusu: sarı",
-     "puan": 8
+     "kok": "<b>Metin'in hatasını bulunuz ve doğrusunu nedeniyle yazınız.</b>",
+     "beklenen": "Keman yanlış gruptadır. Keman, vurularak değil, yay sürülerek telleri titreştirilen bir çalgıdır; telli çalgılar grubuna yazılmalıdır. Kısmi puan: Yanlış çalgıyı bulup nedenini yazmayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Keman yanlış gruptadır. Keman, vurularak değil, yay sürülerek telleri titreştirilen bir çalgıdır; telli çalgılar grubuna yazılmalıdır.",
+      "kismi": "Yanlış çalgıyı bulup nedenini yazmayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Kutuların ayrılmasında kullanılan sınıflandırma ölçütünü yazınız.",
-     "beklenen": "Atığın yapıldığı madde (kâğıt-karton, plastik-metal, cam)",
-     "puan": 4
+     "kok": "<b>Metne “flüt” ve “zurna” eklenirse tabloda hangi değişikliğin yapılması gerektiğini açıklayınız.</b>",
+     "beklenen": "İkisi de üflenerek çalınır; tabloda bu ölçüte uyan grup yoktur. “Üflemeli çalgılar” adlı yeni bir grup açılmalıdır. Kısmi puan: Yeni grup açılacağını söyleyip nedenini ya da adını yazmayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "İkisi de üflenerek çalınır; tabloda bu ölçüte uyan grup yoktur. “Üflemeli çalgılar” adlı yeni bir grup açılmalıdır.",
+      "kismi": "Yeni grup açılacağını söyleyip nedenini ya da adını yazmayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Eski defter: mavi · Reçel kavanozu: yeşil · Yoğurt kabı: sarı · Gazoz kutusu: sarı; b) Atığın yapıldığı madde (kâğıt-karton, plastik-metal, cam)",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her doğru atık 2; b 4 puan.",
-    "sifir": "Atıklar doğru kutuyla eşleştirilememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "kart",
-    "tarif": "Geri dönüşüm panosu ve sınıfta toplanan atıklar kartı",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "kod": "T5_O11_OYSS_03",
    "ogrenme_ciktisi": "T.O.5.11. Metindeki unsurları sınıflandırabilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · metindeki unsurları sınıflandırma",
    "no": 3,
-   "gorsel": "gorseller/T5_O11_OYSS_03.png"
+   "gorsel": "gorseller/T5_O11_OYSS_03_v2.png",
+   "gorsel_islev": "Çalgıların grupları yalnız tablodadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +151,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "5-B sınıfı, sınıf oyun kütüphanesindeki oyunları türlerine göre sınıflandırıp saydı.",
+   "kok": "Bir okuma şenliğinde öğrencilerin ödünç aldığı kitaplar türlerine göre sayılmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Grafikteki oyunları \"sınıfta oynanan\" ve \"bahçede oynanan\" diye iki gruba ayırınız; her gruptaki oyun sayısını yazınız.",
-     "beklenen": "Sınıfta: kutu, kart, zekâ oyunu = 5 + 8 + 6 = 19 · Bahçede: bahçe oyunu = 3",
-     "puan": 6
+     "kok": "<b>Kitapları “gerçek bilgi verenler” ve “hayal ürünü olanlar” diye iki gruba ayırınız; her gruptaki kitap sayısını hesaplayınız.</b>",
+     "beklenen": "Gerçek bilgi verenler: ansiklopedi (6) ve gezi kitabı (10); toplam 16. Hayal ürünü olanlar: masal (14) ve bilim kurgu (12); toplam 26. Kısmi puan: Doğru gruplama 3 puan, her doğru toplam 1,5 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Gerçek bilgi verenler: ansiklopedi (6) ve gezi kitabı (10); toplam 16. Hayal ürünü olanlar: masal (14) ve bilim kurgu (12); toplam 26.",
+      "kismi": "Doğru gruplama 3 puan, her doğru toplam 1,5 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Sınıfa yeni alınacak 4 oyun için bir öneride bulununuz ve önerinizi grafikten yararlanarak açıklayınız.",
-     "beklenen": "Örnek: Bahçe oyunu alınmalı; en az oyun bu türdedir (3).",
-     "puan": 6
+     "kok": "<b>Şenlik için alınacak on yeni kitabın hangi gruptan seçilmesini önereceğinizi grafikteki sayıları kullanarak açıklayınız.</b>",
+     "beklenen": "Örnek: Gerçek bilgi veren kitaplardan alınmalıdır; bu grupta yalnız 16 kitap ödünç alınmıştır, seçenek artarsa ilgi de artabilir. Ya da hayal ürünü kitaplardan alınmalıdır; 26 kitapla daha çok istenmektedir. Kısmi puan: Öneriyi yazıp sayı kullanmayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Gerçek bilgi veren kitaplardan alınmalıdır; bu grupta yalnız 16 kitap ödünç alınmıştır, seçenek artarsa ilgi de artabilir. Ya da hayal ürünü kitaplardan alınmalıdır; 26 kitapla daha çok istenmektedir.",
+      "kismi": "Öneriyi yazıp sayı kullanmayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Sınıfta: kutu, kart, zekâ oyunu = 5 + 8 + 6 = 19 · Bahçede: bahçe oyunu = 3; b) Örnek: Bahçe oyunu alınmalı; en az oyun bu türdedir (3).",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da gruplama 3, toplam 3; b'de öneri 3, grafiğe dayalı gerekçe 3 puan.",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: 5-B sınıfının oyunları (kutu 5, kart 8, zekâ 6, bahçe 3)",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "belge.py"
    },
    "kod": "T5_O11_OYSS_04",
    "ogrenme_ciktisi": "T.O.5.11. Metindeki unsurları sınıflandırabilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · metindeki unsurları sınıflandırma",
    "no": 4,
-   "gorsel": "gorseller/T5_O11_OYSS_04.png"
+   "gorsel": "gorseller/T5_O11_OYSS_04_v2.png",
+   "gorsel_islev": "Kitap sayıları yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +197,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Aşağıdaki metni okuyunuz.\n\n\"Bayram sabahı mahallemiz bambaşkaydı. Fırından mis gibi simit ve poğaça kokuları geliyordu. Çocuklar parkta saklambaç, seksek ve ip atlama oynuyordu. Büyükler kahvaltı için çay, peynir ve zeytin hazırlamıştı. Kemal Amca'nın radyosundan neşeli bir türkü yükseliyor, uzaktan davul ve zurna sesleri duyuluyordu.\"\n\nMetindeki unsurları sınıflandırınız. Önce bir ölçüte karar veriniz; metindeki unsurları bu ölçüte göre en az üç gruba ayırınız; her gruba uygun bir ad veriniz. Son olarak sınıflandırmanızın metni anlamanıza nasıl yardım ettiğini iki cümleyle açıklayınız.",
+   "kok": "“Harman yerinde sabah” metni şöyledir: “Dedem tırmığı omzuna aldı. Uzaktan bir traktör homurtusu geliyordu. Serçeler samanların arasında tane arıyordu. Ninem, sepetten peynir, domates ve tandır ekmeği çıkardı. Öğlene doğru ağustos böcekleri ötmeye başladı; amcam kürekle buğdayı çuvallara doldurdu.”\n\n<b>Metindeki unsurları kendi belirlediğiniz bir ölçüte göre en az üç gruba ayırınız, her gruba ad veriniz. Sonra gruplardan birini anlatan bir paragraf yazınız.</b>",
    "parts": [],
    "puan": 52,
-   "beklenen": "Örnek: Ölçüt: unsurun türü · Yiyecekler (simit, poğaça, çay, peynir, zeytin) · Oyunlar (saklambaç, seksek, ip atlama) · Sesler/müzik (türkü, davul, zurna). Açıklama: Gruplar, metinde bayramın tat, oyun ve ses yönlerinden anlatıldığını gösterir.",
+   "beklenen": "Örnek ölçüt: unsurun türü. Kişiler: dede, nine, amca. Hayvanlar: serçeler, ağustos böcekleri. Araçlar: tırmık, traktör, sepet, kürek, çuval. Yiyecekler: peynir, domates, tandır ekmeği. Duyulan–görülen gibi başka tutarlı ölçütler kabul edilir. Paragraf, seçilen gruptaki unsurları kullanmalıdır. Puanlama: ölçüt 8, gruplar 18, grup adları 9, paragraf 12, yazım 5 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 52 puan.",
-    "kismi": "Ölçütün açıkça belirtilmesi 8; en az üç grup 12; unsurların doğru gruba yerleştirilmesi 12; grup adları 10; açıklama (iki cümle) 6; yazım-noktalama 4.",
-    "sifir": "Sınıflandırma yapılmamış."
+    "tam": "Beş ölçütün tamamı: 52 puan.",
+    "kismi": "Her tutarlı grup 6 puandır; içinde ölçüte uymayan unsur bulunan grup 3 puan alır. Paragraf seçilen gruptaki unsurların yalnız birinden söz ediyorsa 5 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 110,
    "kod": "T5_O11_OYSS_05",
    "ogrenme_ciktisi": "T.O.5.11. Metindeki unsurları sınıflandırabilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · metindeki unsurları sınıflandırma",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

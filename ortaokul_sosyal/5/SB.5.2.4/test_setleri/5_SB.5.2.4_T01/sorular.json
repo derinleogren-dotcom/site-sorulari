@@ -15,7 +15,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + yön",
-   "kok": "Sosyal bilgiler dersinde öğretmen, Türkiye'yi ve kara sınırı komşularını gösteren renkli bir haritayı tahtaya astı.\n\nHaritaya göre Türkiye'nin kuzeydoğusunda yer alan ve Karadeniz'e kıyısı olan kara komşumuz hangisidir?",
+   "kok": "Sosyal bilgiler dersinde öğretmen, Türkiye'yi ve kara sınırı komşularını gösteren renkli bir haritayı tahtaya astı.\n\n<b>Haritaya göre Türkiye'nin kuzeydoğusunda yer alan ve Karadeniz'e kıyısı olan kara komşumuz hangisidir?</b>",
    "secenekler": [
     "Bulgaristan",
     "Gürcistan",
@@ -51,7 +51,9 @@
    "no": 1,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG1",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "kolay",
@@ -59,44 +61,74 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "görselli + kaynak seçimi",
-   "kok": "Zeynep ve Emre, okul kütüphanesinde Türkiye'nin kara sınırı komşularını araştırıyor. Emre'nin masasında bir küre var.\n\nEmre, aşağıdaki bilgilerden hangisini bulmak için küreden yararlanabilir?",
+   "kalip": "tablolu + bağlam",
+   "kok": "Zeynep, Tiflis adlı kentin adını duymuştur. Kentin hangi ülkede olduğunu bilmemektedir. Elindeki atlasın içindekiler sayfası tabloda verilmiştir.\n\n<b>Zeynep, Tiflis'in yerini en kısa yoldan bulmak için önce atlasın hangi sayfasını açmalıdır?</b>",
    "secenekler": [
-    "Gürcistan'ın Türkiye'ye göre hangi yönde olduğu",
-    "Bulgaristan'da hangi dilin konuşulduğu",
-    "İran'ın başkentinde kaç kişinin yaşadığı",
-    "Irak'ta en çok hangi ürünlerin yetiştirildiği"
+    "40. sayfa",
+    "10. sayfa",
+    "12. sayfa",
+    "8. sayfa"
    ],
    "cevap": "A",
-   "ilke": "Küre ve haritalar ülkelerin yerini, yönünü ve komşuluklarını gösterir.",
+   "ilke": "Dizin, atlastaki yer adlarını alfabe sırasıyla verir ve her adın hangi sayfada olduğunu gösterir.",
    "veri": "",
-   "sonuc": "Küre üzerinde ülkelerin yerleri ve birbirlerine göre konumları görülür. Dil, nüfus ve tarım ürünleri ise ansiklopedi veya güvenilir internet sitelerinden öğrenilir. Cevap A.",
+   "sonuc": "Zeynep ülkeyi bilmediği için doğru haritayı seçemez. Yer adları dizini 40. sayfadadır. Zeynep dizinde T harfine bakar, Tiflis'in sayfasını öğrenir. Cevap A.",
    "celdiriciler": {
-    "B": "Dil bilgisi kürede yer almaz.",
-    "C": "Nüfus bilgisi kürede yer almaz.",
-    "D": "Tarım ürünleri kürede gösterilmez."
+    "B": "Kentin Avrupa haritasında olduğunu baştan varsayar.",
+    "C": "Asya haritasında kenti tek tek aramanın uzun süreceğini düşünmez.",
+    "D": "Kentin ülkesini bilmeden ülke bayraklarının işe yarayacağını sanır."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3k",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
    "surec_bileseni": "a",
    "beceri": "KB2.4 çözümleme",
    "tur": "T02",
-   "gorsel": "gorseller/T01_02.svg",
+   "gorsel": "gorseller/T01_02_g2.svg",
    "ek_uyaran": [
     "gorsel"
    ],
    "cizim": {
-    "tur": "sahne",
-    "tarif": "Kütüphanede araştırma (V04)",
-    "kaynak": "vektör ders kitabı görseli + metin katmanı",
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Atlasın içindekiler sayfası",
+     "basliklar": [
+      "Bölüm",
+      "Sayfa"
+     ],
+     "satirlar": [
+      [
+       "Ülkelerin bayrakları",
+       "8"
+      ],
+      [
+       "Avrupa haritası",
+       "10"
+      ],
+      [
+       "Asya haritası",
+       "12"
+      ],
+      [
+       "Yer adları dizini",
+       "40"
+      ]
+     ]
+    },
+    "cizen": "kod",
     "sizdirma": "yok"
    },
    "no": 2,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG9",
+   "baglam_alani": "kütüphane",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "harita kaynağı seçme aynı kazanımda üç kez soruluyordu",
+   "yama": "330192ab"
   },
   {
    "zorluk": "orta",
@@ -105,7 +137,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + bağlam",
-   "kok": "Kütüphane panosunda, bilgi toplamak için kullanılabilecek bazı kaynaklar numaralı resimlerle tanıtılıyor.\n\nSelin, Türkiye ile İran arasındaki bir sınır kapısında geçen hafta yaşanan yoğunlukla ilgili haberleri okumak istemektedir. Panodaki kaynaklardan hangileri Selin için en uygundur?",
+   "kok": "Kütüphane panosunda, bilgi toplamak için kullanılabilecek bazı kaynaklar numaralı resimlerle tanıtılıyor.\n\n<b>Selin, Türkiye ile İran arasındaki bir sınır kapısında geçen hafta yaşanan yoğunlukla ilgili haberleri okumak istemektedir. Panodaki kaynaklardan hangileri Selin için en uygundur?</b>",
    "secenekler": [
     "1 ve 6",
     "2 ve 5",
@@ -141,7 +173,9 @@
    "no": 3,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG8",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "orta",
@@ -150,7 +184,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + eşleştirme",
-   "kok": "Bir etkinlik kâğıdının üst kısmında Türkiye'nin dört kara sınırı komşusunun şekilleri numaralandırılmış. Alttaki haritada ise bu ülkelerin yerleri harflerle gösterilmiş.\n\nNumaralı şekiller ile haritadaki harflerin eşleştirilmesi aşağıdakilerin hangisinde doğru verilmiştir?",
+   "kok": "Bir etkinlik kâğıdının üst kısmında Türkiye'nin dört kara sınırı komşusunun şekilleri numaralandırılmış. Alttaki haritada ise bu ülkelerin yerleri harflerle gösterilmiş.\n\n<b>Numaralı şekiller ile haritadaki harflerin eşleştirilmesi aşağıdakilerin hangisinde doğru verilmiştir?</b>",
    "secenekler": [
     "1-L, 2-M, 3-N, 4-K",
     "1-N, 2-K, 3-L, 4-M",
@@ -186,7 +220,9 @@
    "no": 4,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG7",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "kolay",
@@ -194,31 +230,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "görselli + sıralama",
-   "kok": "Bir öğrenci, komşu ülkeler hakkında bilgi toplarken izlediği adımları simgelerle sırasıyla çizdi.\n\nÇizimde onay işaretiyle gösterilen 3. adımda yapılan iş aşağıdakilerden hangisidir?",
+   "kalip": "görselli + sınıflama",
+   "kok": "Öğretmen, “Bir ülkenin bayrağı ve millî marşı, o ülkenin bağımsızlık sembolüdür.” dedi. Elif, Bulgaristan dosyası için dört resim buldu.\n\n<b>Elif, “Bağımsızlık sembolleri” sayfasına hangi resimleri koymalıdır?</b>",
    "secenekler": [
-    "Bulduğu bilgiyi başka bir kaynakla karşılaştırmak",
-    "Hangi kaynaklara bakacağına karar vermek",
-    "Bilgileri defterine tablo hâlinde yazmak",
-    "Kütüphanede ülkelerle ilgili kitapları aramak"
+    "1 ve 3",
+    "2 ve 3",
+    "1 ve 4",
+    "2 ve 4"
    ],
    "cevap": "A",
-   "ilke": "Bilgi toplama; kaynak belirleme, bilgiyi bulma, doğrulama ve kaydetme adımlarıyla yapılır.",
+   "ilke": "Bayrak ve millî marş bir ülkenin bağımsızlığını temsil eder.",
    "veri": "",
-   "sonuc": "1. adımda kitaplar (kaynak belirleme), 2. adımda büyüteç (bilgiyi bulma), 3. adımda onay işareti (doğrulama), 4. adımda defter (kaydetme) vardır. Doğrulama, bilgiyi başka kaynakla karşılaştırmaktır. Cevap A.",
+   "sonuc": "1. resimde Bulgaristan'ın bayrağı, 3. resimde millî marşı söyleyen koro vardır. Bunlar bağımsızlık sembolüdür. Deniz kıyısı (2) ve dağlar (4) ülkenin doğal özelliklerini gösterir. Cevap A.",
    "celdiriciler": {
-    "B": "Bu iş 1. adımdır.",
-    "C": "Bu iş 4. adımdır.",
-    "D": "Bu iş 2. adımdır."
+    "B": "Deniz kıyısını bir bağımsızlık sembolü olarak görür.",
+    "C": "Dağların ülkeyi tanıttığı için bağımsızlık sembolü olduğunu sanır.",
+    "D": "Doğal güzellikleri ülkenin sembolleriyle karıştırır."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3i",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
    "surec_bileseni": "c",
    "beceri": "KB2.4 çözümleme",
    "tur": "T02",
-   "gorsel": "gorseller/T01_05.svg",
+   "gorsel": "gorseller/SB.5.2.4_T01_05_v2.jpg",
    "ek_uyaran": [
     "gorsel"
    ],
@@ -231,7 +267,18 @@
    "no": 5,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG12",
+   "baglam_alani": "bağımsızlık sembolleri",
+   "gorsel_etiketleri": [
+    "1 = birinci kart (bayrak)",
+    "2 = ikinci kart (deniz kıyısı)",
+    "3 = üçüncü kart (koro)",
+    "4 = dördüncü kart (dağlar)"
+   ],
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "bilgi toplama aşamalarını tanıma beş kez soruluyordu",
+   "yama": "330192ab"
   },
   {
    "zorluk": "orta",
@@ -239,44 +286,74 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "görselli + harita okuma",
-   "kok": "Atlas çalışmasında öğretmen, Türkiye'nin sınır illerinden bazılarını haritada numaralandırdı.\n\nBir öğrenci, aynı anda üç farklı devlete kara sınırı olan ilimizi araştırmaktadır. Öğrencinin araştırdığı il, haritada kaç numarayla gösterilmiştir?",
+   "kalip": "tablolu + çıkarım",
+   "kok": "Kaan, sınır illerimizden dördünü tabloya kaydetti.\n\n<b>Tabloya göre hangi iki ilimiz aynı komşu ülkeyle sınırdır?</b>",
    "secenekler": [
-    "1",
-    "2",
-    "3",
-    "4"
+    "Artvin ve Iğdır",
+    "Edirne ve Artvin",
+    "Edirne ve Hakkâri",
+    "Iğdır ve Hakkâri"
    ],
-   "cevap": "C",
-   "ilke": "Bazı sınır illerimiz birden fazla komşu devlete sınırdır.",
+   "cevap": "D",
+   "ilke": "Tabloya düzenli yazılan bilgiler satır satır karşılaştırılabilir.",
    "veri": "",
-   "sonuc": "3 numaralı il Iğdır'dır. Iğdır; Ermenistan, Azerbaycan'a bağlı Nahçıvan ve İran ile sınırdır. Edirne (1) iki devlete, Artvin (2) bir devlete, Hakkari (4) iki devlete sınırdır. Cevap C.",
+   "sonuc": "Iğdır'ın satırında Ermenistan, Azerbaycan ve İran; Hakkâri'nin satırında İran ve Irak vardır. İki satırda da bulunan ülke İran'dır. Cevap D.",
    "celdiriciler": {
-    "A": "Edirne yalnızca Yunanistan ve Bulgaristan ile sınırdır.",
-    "B": "Artvin yalnızca Gürcistan ile sınırdır.",
-    "D": "Hakkari yalnızca İran ve Irak ile sınırdır."
+    "A": "İkisinin de doğuda olmasına bakar, komşu ülkelerini karşılaştırmaz.",
+    "B": "İkisinin de ülkemizin kuzeyinde olmasını aynı komşuya sahip olmak sanır.",
+    "C": "İkisinin de iki komşusu olmasını aynı komşu sanır."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip4b",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
    "surec_bileseni": "b",
    "beceri": "KB2.4 çözümleme",
    "tur": "T02",
-   "gorsel": "gorseller/T01_06.svg",
+   "gorsel": "gorseller/T01_06_g2.svg",
    "ek_uyaran": [
     "gorsel"
    ],
    "cizim": {
-    "tur": "harita",
-    "tarif": "Sınır illeri (V15)",
-    "kaynak": "vektör ders kitabı görseli + metin katmanı",
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Sınır illerimizden bazıları",
+     "basliklar": [
+      "İl",
+      "Sınırı olduğu ülkeler"
+     ],
+     "satirlar": [
+      [
+       "Edirne",
+       "Yunanistan, Bulgaristan"
+      ],
+      [
+       "Artvin",
+       "Gürcistan"
+      ],
+      [
+       "Iğdır",
+       "Ermenistan, Azerbaycan (Nahçıvan), İran"
+      ],
+      [
+       "Hakkâri",
+       "İran, Irak"
+      ]
+     ]
+    },
+    "cizen": "kod",
     "sizdirma": "yok"
    },
    "no": 6,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG3",
+   "baglam_alani": "sınır illeri",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "aynı il haritası üç soruda kullanılıyordu",
+   "yama": "330192ab"
   },
   {
    "zorluk": "zor",
@@ -285,7 +362,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + düzeltme + sütunlu",
-   "kok": "Arda, üç komşu ülke hakkında defterine notlar aldı. Notlarını bir atlasla karşılaştırınca bir bilginin yanlış olduğunu fark etti.\n\nYanlış bilginin hangi ülkeyle ilgili olduğu ve bu bilginin doğrusu aşağıdakilerin hangisinde birlikte verilmiştir?",
+   "kok": "Arda, üç komşu ülke hakkında defterine notlar aldı. Notlarını bir atlasla karşılaştırınca bir bilginin yanlış olduğunu fark etti.\n\n<b>Yanlış bilginin hangi ülkeyle ilgili olduğu ve bu bilginin doğrusu aşağıdakilerin hangisinde birlikte verilmiştir?</b>",
    "secenekler": [
     [
      "Yunanistan",
@@ -337,7 +414,9 @@
    "no": 7,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG4",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "kolay",
@@ -346,7 +425,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "tablolu + bağlam",
-   "kok": "Duru, komşu ülkelerin güncel nüfusunu araştırıyor. Bulduğu kaynakları bir tabloya yazdı.\n\nDuru'nun araştırması için en güvenilir kaynak aşağıdakilerden hangisidir?",
+   "kok": "Duru, komşu ülkelerin güncel nüfusunu araştırıyor. Bulduğu kaynakları bir tabloya yazdı.\n\n<b>Duru'nun araştırması için en güvenilir kaynak aşağıdakilerden hangisidir?</b>",
    "secenekler": [
     "Sosyal medya paylaşımı",
     "Eski ansiklopedi",
@@ -382,7 +461,9 @@
    "no": 8,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG8",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "zor",
@@ -391,7 +472,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "grafikli + çözüm",
-   "kok": "5-A sınıfındaki öğrenciler, komşu ülkeler hakkında bilgi toplarken hangi kaynağı kullandıklarını söyledi. Her öğrenci yalnızca bir kaynak kullandı. Sınıf başkanı sonuçları bir grafikte gösterdi.\n\nGrafiğe göre aşağıdakilerden hangisi söylenebilir?",
+   "kok": "5-A sınıfındaki öğrenciler, komşu ülkeler hakkında bilgi toplarken hangi kaynağı kullandıklarını söyledi. Her öğrenci yalnızca bir kaynak kullandı. Sınıf başkanı sonuçları bir grafikte gösterdi.\n\n<b>Grafiğe göre aşağıdakilerden hangisi söylenebilir?</b>",
    "secenekler": [
     "Basılı kaynak (ansiklopedi ve atlas) kullanan öğrenci sayısı, aile büyüklerinden bilgi alanların iki katıdır.",
     "İnternet sitesi kullanan öğrenci sayısı, diğer kaynakları kullananların toplamından fazladır.",
@@ -427,7 +508,9 @@
    "no": 9,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG1",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "orta",
@@ -436,7 +519,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "öncüllü + bağlam",
-   "kok": "Duru, Bulgaristan'ın başkentinin Sofya olduğunu bir internet sitesinde okumuştur. Duru bu bilgiyi doğrulamak için aşağıdakileri düşünmüştür:\n\nI. Bir atlasta Bulgaristan'ın başkentine bakmak\nII. Aynı internet sitesini bir kez daha okumak\nIII. Okul kütüphanesindeki ansiklopedide Bulgaristan maddesini incelemek\n\nDuru'nun bu düşüncelerinden hangileri bilgiyi doğrulamaya yöneliktir?",
+   "kok": "Duru, Bulgaristan'ın başkentinin Sofya olduğunu bir internet sitesinde okumuştur. Duru bu bilgiyi doğrulamak için aşağıdakileri düşünmüştür:\n\nI. Bir atlasta Bulgaristan'ın başkentine bakmak\nII. Aynı internet sitesini bir kez daha okumak\nIII. Okul kütüphanesindeki ansiklopedide Bulgaristan maddesini incelemek\n\n<b>Duru'nun bu düşüncelerinden hangileri bilgiyi doğrulamaya yöneliktir?</b>",
    "secenekler": [
     "Yalnız I",
     "Yalnız II",
@@ -461,7 +544,9 @@
    "tur": "T01",
    "no": 10,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
-   "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak"
+   "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
+   "kurgu": "KG11",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "orta",
@@ -470,7 +555,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "uzun şıklı + bağlam",
-   "kok": "Bir öğrenci grubu, komşu ülkeler hakkında topladıkları bilgileri kaydetmek istemektedir.\n\nAşağıdakilerden hangisi bilgilerin kaydedilmesine örnektir?",
+   "kok": "Bir öğrenci grubu, komşu ülkeler hakkında topladıkları bilgileri kaydetmek istemektedir.\n\n<b>Aşağıdakilerden hangisi bilgilerin kaydedilmesine örnektir?</b>",
    "secenekler": [
     "Komşu ülkeleri araştırmak için hangi kitaplara ve internet sitelerine bakılacağını öğretmene sorup öğrenmek",
     "Ülkelerin başkent ve dillerini bir tabloya yazıp altına kaynaklarının adını not etmek",
@@ -495,7 +580,9 @@
    "tur": "Sözel",
    "no": 11,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
-   "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak"
+   "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
+   "kurgu": "KG12",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "kolay",
@@ -504,23 +591,23 @@
    "baglam": true,
    "kok_tipi": "olumsuz",
    "kalip": "olumsuz + bağlam",
-   "kok": "Ceren, komşu ülkeler hakkında bir araştırma ödevi hazırlamaktadır.\n\nCeren'in bilgileri kaydederken aşağıdakilerden hangisini yapması YANLIŞ olur?",
+   "kok": "Ceren, komşu ülkeler hakkında bir araştırma ödevi hazırlamaktadır.\n\n<b>Ceren'in bilgileri kaydederken hangisini yapması <u>yanlış</u> olur?</b>",
    "secenekler": [
     "Bilgileri ülke ülke ayrı başlıklar altında yazmak",
-    "Her bilginin hangi kaynaktan alındığını not etmek",
-    "Kısa ve anlaşılır cümlelerle yazmak",
-    "Bir internet sitesindeki yazıyı kaynağını belirtmeden aynen kopyalamak"
+    "Okuduklarını kendi cümleleriyle kısaca özetlemek",
+    "Bir sitedeki yazıyı kaynak göstermeden kopyalamak",
+    "Her bilginin hangi kaynaktan alındığını not etmek"
    ],
-   "cevap": "D",
+   "cevap": "C",
    "ilke": "Başkasına ait bilgiler kaynağı belirtilerek kullanılır.",
    "veri": "",
-   "sonuc": "Bir yazıyı kaynağını belirtmeden kopyalamak, emeğe saygısızlıktır ve doğru değildir. Diğer davranışlar kaydetmeyi düzenli ve güvenilir kılar. Cevap D.",
+   "sonuc": "Bir yazıyı kaynağını belirtmeden kopyalamak, emeğe saygısızlıktır ve doğru değildir. Diğer davranışlar kaydetmeyi düzenli ve güvenilir kılar. Cevap C.",
    "celdiriciler": {
-    "A": "Bilgileri düzenli yazmak doğrudur.",
-    "B": "Kaynağı not etmek doğrudur.",
-    "C": "Anlaşılır yazmak doğrudur."
+    "A": "Başlıklara ayırmanın aranan bilgiyi bulmayı kolaylaştırdığını düşünmez.",
+    "B": "Özetlemeyi bilgiyi değiştirmek sanır.",
+    "D": "Kaynak yazmayı gereksiz bir iş sanır."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3g",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -529,7 +616,11 @@
    "tur": "Sözel",
    "no": 12,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
-   "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak"
+   "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
+   "kurgu": "KG8",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "olumsuz kök büyük harfle vurgulanmıştı",
+   "yama": "330192ab"
   },
   {
    "zorluk": "orta",
@@ -538,7 +629,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + eşleştirme + sütunlu",
-   "kok": "Elif, Can ve Defne, komşu ülkeler hakkında bilgi toplarken neler yaptıklarını sınıfta anlatıyor.\n\nÖğrencilerin yaptıkları işler ile bilgi toplama aşamalarının eşleştirilmesi aşağıdakilerin hangisinde doğru verilmiştir?",
+   "kok": "Elif, Can ve Defne, komşu ülkeler hakkında bilgi toplarken neler yaptıklarını sınıfta anlatıyor.\n\n<b>Öğrencilerin yaptıkları işler ile bilgi toplama aşamalarının eşleştirilmesi aşağıdakilerin hangisinde doğru verilmiştir?</b>",
    "secenekler": [
     [
      "Doğrulama",
@@ -595,7 +686,9 @@
    "no": 13,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
    "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG12",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "orta",
@@ -604,7 +697,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "bağlam + sonuç çıkarma",
-   "kok": "Kaan, \"Azerbaycan ile kara sınırımız var mı?\" sorusunu araştırmıştır. Bir kaynakta \"yok\", başka bir kaynakta \"var\" yazdığını görmüştür. Bunun üzerine bir atlas incelemiş ve Türkiye'nin Azerbaycan'a bağlı Nahçıvan ile kısa bir kara sınırı olduğunu öğrenmiştir.\n\nKaan'ın yaşadığı bu durumdan çıkarılabilecek en doğru sonuç aşağıdakilerden hangisidir?",
+   "kok": "Kaan, \"Azerbaycan ile kara sınırımız var mı?\" sorusunu araştırmıştır. Bir kaynakta \"yok\", başka bir kaynakta \"var\" yazdığını görmüştür. Bunun üzerine bir atlas incelemiş ve Türkiye'nin Azerbaycan'a bağlı Nahçıvan ile kısa bir kara sınırı olduğunu öğrenmiştir.\n\n<b>Kaan'ın yaşadığı bu durumdan çıkarılabilecek en doğru sonuç aşağıdakilerden hangisidir?</b>",
    "secenekler": [
     "Atlaslar her zaman yalnızca eski bilgileri içerir.",
     "Bir bilgi tek kaynaktan alınmamalı, farklı kaynaklarla karşılaştırılmalıdır.",
@@ -629,7 +722,9 @@
    "tur": "Sözel",
    "no": 14,
    "ogrenme_ciktisi": "SB.5.2.4 Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
-   "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak"
+   "kaynak": "Program SB.5.2.4 · Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme — dayanak",
+   "kurgu": "KG14",
+   "duzeltme": "birak"
   }
  ],
  "set_no": "T01"

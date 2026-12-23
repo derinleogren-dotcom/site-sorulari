@@ -24,12 +24,14 @@
     {
      "label": "a",
      "kok": "Write message (1). Apologize and explain why you are late.",
-     "beklenen": "I'm sorry, I'm late because I missed the bus.",
+     "beklenen": "I'm sorry I'm late. I missed the bus, so I'm walking to school.",
      "puan": 3,
+     "oy_no": "1.1.",
      "puanlama": {
-      "tam": "Özür + 'because' ile anlamlı gerekçe: 3 puan.",
-      "kismi": "Özür ya da gerekçeden biri: 1 puan; ikisi var, yapı hatalı: 2 puan.",
-      "sifir": "Özür ve gerekçe yok: 0 puan."
+      "tam": "1.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "I'm sorry I'm late. I missed the bus, so I'm walking to school.",
+      "kismi": "1.1. KISMİ PUAN (2 PUAN)\nÖzür dileyip nedeni tek sözcükle (\"bus\") yazan cevap 2, yalnız \"Sorry\" yazan cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
@@ -37,17 +39,32 @@
      "kok": "Write message (2). Tell the teacher when you will arrive.",
      "beklenen": "I'll be there in ten minutes.",
      "puan": 2,
+     "oy_no": "1.2.",
      "puanlama": {
-      "tam": "Zaman bildiren doğru cümle: 2 puan.",
-      "kismi": "Zaman var, cümle eksik (ten minutes): 1 puan.",
-      "sifir": "Zaman bilgisi yok: 0 puan."
+      "tam": "1.2. TAM PUAN (2 PUAN)",
+      "tam_cevap": "I'll be there in ten minutes.",
+      "kismi": "1.2. KISMİ PUAN (1 PUAN)\nYalnız süreyi (\"ten minutes\") yazan cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "c",
+     "kok": "The teacher says, \"You have missed the first activity.\" Write a question to learn what you missed.",
+     "beklenen": "What did you do in the first activity? / Can you tell me about the first activity?",
+     "puan": 2,
+     "oy_no": "1.3.",
+     "puanlama": {
+      "tam": "1.3. TAM PUAN (2 PUAN)",
+      "tam_cevap": "What did you do in the first activity? / Can you tell me about the first activity?",
+      "kismi": "1.3. KISMİ PUAN (1 PUAN)\nAnlaşılan ama soru yapısı hatalı cevap (\"What you did?\") 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "puan": 5,
+   "puan": 7,
    "ilke": "Özür + gerekçe + bilgi verme.",
    "sonuc": "Bkz. alt maddelerin beklenen yanıtları ve puanlama.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/01.png",
    "cizim": {
     "tur": "resim",
@@ -55,7 +72,9 @@
     "tarif": "Elif ile öğretmenin mesaj ekranı; Elif'in iki mesajı boş.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar",
+   "kurgu": "KG17"
   },
   {
    "no": 2,
@@ -65,47 +84,67 @@
    "ogrenme_ciktisi": "E8.1.SP1 Students will be able to structure a talk to make simple inquiries, give explanations and reasons.",
    "beceri": "grafikten gerekçe yazma",
    "zorluk": "orta",
-   "uyaran": "grafik",
+   "uyaran": "tablo",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Elif's class answered a survey: \"Why do you sometimes say no to invitations?\" Elif made a graph of the answers.",
+   "kok": "Class 8/B is choosing a place for the class trip on Friday, and each student gives a short talk. Before your talk, you look at this information. The weather report says that it will rain all day on Friday.",
    "parts": [
     {
      "label": "a",
-     "kok": "What is the most common reason? How many students gave it?",
-     "beklenen": "Homework. 9 students.",
-     "puan": 2,
+     "kok": "Choose the better place for Friday and give TWO reasons. Use the information in the table.",
+     "beklenen": "The Science Centre is better because it is indoors and it will rain on Friday. Also, it's only 40 minutes by bus.",
+     "puan": 4,
+     "oy_no": "2.1.",
      "puanlama": {
-      "tam": "Doğru neden + doğru sayı: 2 puan.",
-      "kismi": "Yalnız biri doğru: 1 puan.",
-      "sifir": "İkisi de yanlış: 0 puan."
+      "tam": "2.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "The Science Centre is better because it is indoors and it will rain on Friday. Also, it's only 40 minutes by bus.",
+      "kismi": "2.1. KISMİ PUAN (2 PUAN)\nYeri seçip tablodan yalnız bir gerekçe yazan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Write a sentence with 'because' about the reason that 3 students gave.",
-     "beklenen": "Three students say no because they visit their families.",
+     "kok": "Ali says, \"The castle is better because it's free.\" Write your answer to Ali. Explain your idea.",
+     "beklenen": "You're right, it's free, but we'll get wet there. / Yes, but it takes four hours there and back.",
      "puan": 3,
+     "oy_no": "2.2.",
      "puanlama": {
-      "tam": "Grafiğe uygun, 'because' ile doğru cümle: 3 puan.",
-      "kismi": "Doğru bilgi, 'because' yok ya da yapı hatalı: 2 puan; yalnız neden adı: 1 puan.",
-      "sifir": "Grafikle çelişen: 0 puan."
+      "tam": "2.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "You're right, it's free, but we'll get wet there. / Yes, but it takes four hours there and back.",
+      "kismi": "2.2. KISMİ PUAN (1 PUAN)\nYalnız \"I don't agree\" yazıp açıklama yapmayan cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "c",
+     "kok": "Write ONE question to ask the Science Centre before the trip. The answer mustn't be in the table.",
+     "beklenen": "Can we eat our lunch there? / What time does it open?",
+     "puan": 2,
+     "oy_no": "2.3.",
+     "puanlama": {
+      "tam": "2.3. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Can we eat our lunch there? / What time does it open?",
+      "kismi": "2.3. KISMİ PUAN (1 PUAN)\nYanıtı tabloda bulunan bir soru (ücret, süre) yazan cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "puan": 5,
+   "puan": 9,
    "ilke": "Grafikteki çubuk = neden; 'because' ile açıklama.",
    "sonuc": "Bkz. alt maddelerin beklenen yanıtları ve puanlama.",
-   "surum": 2,
-   "gorsel": "gorseller/02.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_O02.png",
    "cizim": {
-    "tur": "grafik",
-    "uretici": "kod (_onarim/kart8.py, 2. aşama)",
-    "tarif": "Başlıklı sütun grafiği: homework 9, family 3, sports 5, illness 2.",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "İki yerin süresi, ücreti ve özelliği yalnız tablodadır.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "sınıf gezisi için yer savunma",
+   "gorsel_islev": "İki yerin süresi, ücreti ve özelliği yalnız tablodadır."
   },
   {
    "no": 3,
@@ -123,31 +162,50 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Answer the question. Give TWO reasons. Use 'because' and 'also'.",
-     "beklenen": "Because I had a bad cold. Also, my parents were away, so I looked after my little brother.",
+     "kok": "Answer your friend's question. Give TWO reasons. Use \"because\" and \"also\".",
+     "beklenen": "I didn't come because I had a bad cold. Also, I had to look after my little brother.",
      "puan": 4,
+     "oy_no": "3.1.",
      "puanlama": {
-      "tam": "İki gerekçe + because + also, anlaşılır: 4 puan.",
-      "kismi": "İki gerekçe, bağlaç eksik: 3 puan; tek gerekçe: 2 puan; tek sözcük: 1 puan.",
-      "sifir": "Gerekçe yok: 0 puan."
+      "tam": "3.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "I didn't come because I had a bad cold. Also, I had to look after my little brother.",
+      "kismi": "3.1. KISMİ PUAN (2 PUAN)\nYalnız bir gerekçe yazan ya da iki gerekçeyi bağlaçsız sıralayan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
      "kok": "Write a question to learn what you missed on the trip.",
-     "beklenen": "What did you do on the trip? / Where did you go?",
+     "beklenen": "What did you do on the trip? / Which places did you see?",
      "puan": 2,
+     "oy_no": "3.2.",
      "puanlama": {
-      "tam": "Geçmiş zamanda doğru bilgi sorusu: 2 puan.",
-      "kismi": "Anlaşılır, yapı hatalı: 1 puan.",
-      "sifir": "Soru yok: 0 puan."
+      "tam": "3.2. TAM PUAN (2 PUAN)",
+      "tam_cevap": "What did you do on the trip? / Which places did you see?",
+      "kismi": "3.2. KISMİ PUAN (1 PUAN)\nAnlaşılan ama yapısı hatalı soru 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "c",
+     "kok": "Your friend says, \"The museum was so boring.\" Write a question to learn the reason.",
+     "beklenen": "Why was it boring? / Why didn't you like it?",
+     "puan": 2,
+     "oy_no": "3.3.",
+     "puanlama": {
+      "tam": "3.3. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Why was it boring? / Why didn't you like it?",
+      "kismi": "3.3. KISMİ PUAN (1 PUAN)\nYalnız \"Why?\" yazan cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "puan": 6,
+   "puan": 8,
    "ilke": "Gerekçeleri sıralama + bilgi sorusu kurma.",
    "sonuc": "Bkz. alt maddelerin beklenen yanıtları ve puanlama.",
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar",
+   "kurgu": "KG17"
   },
   {
    "no": 4,
@@ -165,42 +223,48 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Write question (1). Ask about the day of the club.",
+     "kok": "Write question (1). Look at Defne's answer first.",
      "beklenen": "Which day is the chess club? / When does the club meet?",
      "puan": 2,
+     "oy_no": "4.1.",
      "puanlama": {
-      "tam": "Gün/zaman soran doğru soru: 2 puan.",
-      "kismi": "Anlaşılır, yapı hatalı: 1 puan.",
-      "sifir": "İlgisiz: 0 puan."
+      "tam": "4.1. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Which day is the chess club? / When does the club meet?",
+      "kismi": "4.1. KISMİ PUAN (1 PUAN)\nYer ya da saat soran, Defne'nin gün yanıtına uymayan soru 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Write question (2). Ask about something you need to bring.",
+     "kok": "Write question (2). Look at Defne's answer first.",
      "beklenen": "Do I need to bring a chess board?",
      "puan": 2,
+     "oy_no": "4.2.",
      "puanlama": {
-      "tam": "Getirilecek eşyayı soran doğru soru: 2 puan.",
-      "kismi": "Anlaşılır, yapı hatalı: 1 puan.",
-      "sifir": "İlgisiz: 0 puan."
+      "tam": "4.2. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Do I need to bring a chess board?",
+      "kismi": "4.2. KISMİ PUAN (1 PUAN)\n\"Chess board?\" gibi cümle kurulmamış soru 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Defne asks: \"Why do you want to join?\" Write Can's answer with a reason.",
-     "beklenen": "Because I love chess and I want to get better at it.",
+     "kok": "Write Can's answer (3). Give TWO reasons.",
+     "beklenen": "Because I love chess and I want to be in the school team.",
      "puan": 3,
+     "oy_no": "4.3.",
      "puanlama": {
-      "tam": "'Because' + anlamlı iki parçalı gerekçe: 3 puan.",
-      "kismi": "Tek gerekçe: 2 puan; tek sözcük: 1 puan.",
-      "sifir": "Gerekçe yok: 0 puan."
+      "tam": "4.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Because I love chess and I want to be in the school team.",
+      "kismi": "4.3. KISMİ PUAN (2 PUAN)\nYalnız bir gerekçe yazan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 7,
    "ilke": "Basit bilgi soruları + gerekçe.",
    "sonuc": "Bkz. alt maddelerin beklenen yanıtları ve puanlama.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/04.png",
    "cizim": {
     "tur": "resim",
@@ -208,7 +272,9 @@
     "tarif": "Can–Defne sohbeti; Can'ın üç boşluğu.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar",
+   "kurgu": "KG6"
   },
   {
    "no": 5,
@@ -229,28 +295,47 @@
      "kok": "Complete the note with ONE or TWO sentences. Apologize and give a reason.",
      "beklenen": "I'm sorry. I had to go to the hospital with my dad.",
      "puan": 3,
+     "oy_no": "5.1.",
      "puanlama": {
-      "tam": "Özür + anlamlı gerekçe: 3 puan.",
-      "kismi": "Yalnız özür ya da yalnız gerekçe: 1-2 puan.",
-      "sifir": "İkisi de yok: 0 puan."
+      "tam": "5.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "I'm sorry. I had to go to the hospital with my dad.",
+      "kismi": "5.1. KISMİ PUAN (2 PUAN)\nYalnız gerekçe yazan cevap 2, yalnız özür dileyen cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Mr. Demir wants to learn more. Write ONE question he can ask Emre.",
-     "beklenen": "Is your dad OK now? / What happened?",
+     "kok": "Mr. Demir reads your sentences and wants to learn more. Write ONE question that he can ask Emre.",
+     "beklenen": "Is your dad OK now? / Can you come on Thursday?",
      "puan": 2,
+     "oy_no": "5.2.",
      "puanlama": {
-      "tam": "Duruma uygun doğru soru: 2 puan.",
-      "kismi": "Anlaşılır, yapı hatalı: 1 puan.",
-      "sifir": "İlgisiz: 0 puan."
+      "tam": "5.2. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Is your dad OK now? / Can you come on Thursday?",
+      "kismi": "5.2. KISMİ PUAN (1 PUAN)\nEmre'nin gerekçesiyle ilgisiz ama doğru bir soru yazan cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "c",
+     "kok": "Another player missed the training and wrote only, \"I couldn't come. I was busy.\" Explain why Emre's note is better.",
+     "beklenen": "Emre says sorry and gives a real reason, but the other player doesn't explain anything.",
+     "puan": 3,
+     "oy_no": "5.3.",
+     "puanlama": {
+      "tam": "5.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Emre says sorry and gives a real reason, but the other player doesn't explain anything.",
+      "kismi": "5.3. KISMİ PUAN (2 PUAN)\nYalnız özür ya da yalnız gerekçe farkını yazan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "puan": 5,
+   "puan": 8,
    "ilke": "Yazılı açıklama: özür + gerekçe; karşı tarafın bilgi sorusu.",
    "sonuc": "Bkz. alt maddelerin beklenen yanıtları ve puanlama.",
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar",
+   "kurgu": "KG17"
   }
  ]
 }

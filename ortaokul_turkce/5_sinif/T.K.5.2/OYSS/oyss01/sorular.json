@@ -51,43 +51,48 @@
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "defter",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Zeynep, okul kütüphanesinde ilkokul öğrencilerine masal anlatıyor.",
+   "kok": "Rüştü, “Eski sandıkları neden saklarız?” konulu konuşmasını önce kardeşine dinletmiş ve ondan üç not almıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Zeynep'in dinleyicilerine göre seçtiği tekniği ve nedenini yazınız.",
-     "beklenen": "Resimli kitap; dinleyiciler küçük yaştadır, resimlerle daha kolay anlar ve ilgilenir.",
-     "puan": 6
+     "kok": "<b>Rüştü'nün 1. ve 2. notlardaki sorunları gidermek için kullanabileceği birer tekniği yazınız.</b>",
+     "beklenen": "1. not: Bir soru, kısa bir anı ya da sandıktan çıkan bir eşyayla başlamak. 2. not: Sandığın ya da içindekilerin gerçeğini veya fotoğrafını göstermek. Kısmi puan: Her nota uygun teknik 3 puandır; “daha iyi anlatmak” gibi genel öneriler 1 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "1. not: Bir soru, kısa bir anı ya da sandıktan çıkan bir eşyayla başlamak. 2. not: Sandığın ya da içindekilerin gerçeğini veya fotoğrafını göstermek.",
+      "kismi": "Her nota uygun teknik 3 puandır; “daha iyi anlatmak” gibi genel öneriler 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Zeynep'in anlatımına ekleyebileceği iki teknik öneriniz.",
-     "beklenen": "Ses tonunu kahramanlara göre değiştirmek; dinleyicilere sorular sormak; jest ve mimik kullanmak (herhangi ikisi)",
-     "puan": 6
+     "kok": "<b>3. nottaki sorunu gidermek için Rüştü'nün konuşmasında yapacağı değişikliği açıklayınız.</b>",
+     "beklenen": "Konuşmanın kısalması ya da bölünmesi gerekir: Bilgilerin en önemlilerini seçmek, araya dinleyicilere soru koymak, sayıları azaltmak. Kısmi puan: Yalnız “kısaltmalıdır” diyen, nasıl yapacağını söylemeyen cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Konuşmanın kısalması ya da bölünmesi gerekir: Bilgilerin en önemlilerini seçmek, araya dinleyicilere soru koymak, sayıları azaltmak.",
+      "kismi": "Yalnız “kısaltmalıdır” diyen, nasıl yapacağını söylemeyen cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Resimli kitap; dinleyiciler küçük yaştadır, resimlerle daha kolay anlar ve ilgilenir.; b) Ses tonunu kahramanlara göre değiştirmek; dinleyicilere sorular sormak; jest ve mimik kullanmak (herhangi ikisi)",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da teknik 3, neden 3; b'de her teknik 3 puan.",
-    "sifir": "Teknik belirlenememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Kütüphanede Zeynep, halının etrafındaki küçük öğrencilere büyük resimli kitap gösterip masal anlatıyor.",
+    "tur": "defter",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T5_K2_OYSS_02",
    "ogrenme_ciktisi": "T.K.5.2. Konuşmada yöntem ve teknik seçimlerini yönetebilme",
    "hafta": "2. Tema Atatürk'ü Tanımak · 7-8. hafta · konuşmada yöntem ve teknik seçme",
    "no": 2,
-   "gorsel": "gorseller/T5_K2_V05.png"
+   "gorsel": "gorseller/T5_K2_OYSS_02_v2.png",
+   "gorsel_islev": "Çözümde kullanılacak metin yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,81 +100,91 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Grafikte, 26 kişilik 5-A sınıfındaki öğrencilerin sunumlarında en çok kullandığı teknik gösterilmiştir. Her öğrenci bir teknik seçmiştir.",
+   "kok": "Bir konuşma kulübü, aynı konuyu dört farklı teknikle anlatmış; küçükler ile yetişkinlerin hangi anlatımı daha çok beğendiğini saymıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "En çok ve en az kullanılan tekniği sayılarıyla yazınız.",
-     "beklenen": "En çok: görsel destek (8) · En az: hikâyeleştirme (5)",
-     "puan": 6
+     "kok": "<b>Küçüklerin ve yetişkinlerin en çok beğendiği teknikleri, sayılarıyla yazınız.</b>",
+     "beklenen": "Küçükler en çok kuklayı (12 kişi), yetişkinler en çok soru-cevabı (10 kişi) beğenmiştir. Kısmi puan: Her doğru teknik 2, her doğru sayı 1 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Küçükler en çok kuklayı (12 kişi), yetişkinler en çok soru-cevabı (10 kişi) beğenmiştir.",
+      "kismi": "Her doğru teknik 2, her doğru sayı 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Görsel desteğin bu kadar çok tercih edilmesinin olası bir nedenini yazınız.",
-     "beklenen": "Bilgiyi göstermek anlamayı kolaylaştırır ve dinleyicinin dikkatini çeker.",
-     "puan": 6
+     "kok": "<b>Hem küçüklerin hem yetişkinlerin bulunduğu bir köy meydanında hangi tekniği seçeceğinizi grafikteki sayılarla açıklayınız.</b>",
+     "beklenen": "Fotoğraf: Küçüklerden 8, yetişkinlerden 7 kişi beğenmiştir; toplam 15 kişiyle iki grupta da ilgi görür. (Kukla 12+2=14, soru-cevap 3+10=13, metin okuma 1+5=6.) Seçimi sayılarla tutarlı biçimde gerekçelendiren başka cevaplar da kabul edilir. Kısmi puan: Tekniği seçip sayı kullanmadan gerekçe yazan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Fotoğraf: Küçüklerden 8, yetişkinlerden 7 kişi beğenmiştir; toplam 15 kişiyle iki grupta da ilgi görür. (Kukla 12+2=14, soru-cevap 3+10=13, metin okuma 1+5=6.) Seçimi sayılarla tutarlı biçimde gerekçelendiren başka cevaplar da kabul edilir.",
+      "kismi": "Tekniği seçip sayı kullanmadan gerekçe yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) En çok: görsel destek (8) · En az: hikâyeleştirme (5); b) Bilgiyi göstermek anlamayı kolaylaştırır ve dinleyicinin dikkatini çeker.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her teknik ve sayı 3 puan; b'de uygun neden 6 puan.",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Daire grafik: 5-A sınıfının sunumlarında en çok kullandığı teknik: görsel destek 8, soru-cevap 7, canlandırma 6, hikâyeleştirme 5.",
     "durum": "cizildi",
-    "cizen": "matplotlib (B)"
+    "cizen": "belge.py"
    },
    "kod": "T5_K2_OYSS_03",
    "ogrenme_ciktisi": "T.K.5.2. Konuşmada yöntem ve teknik seçimlerini yönetebilme",
    "hafta": "2. Tema Atatürk'ü Tanımak · 7-8. hafta · konuşmada yöntem ve teknik seçme",
    "no": 3,
-   "gorsel": "gorseller/T5_K2_OYSS_03.png"
+   "gorsel": "gorseller/T5_K2_OYSS_03_v2.png",
+   "gorsel_islev": "Sayısal veriler yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "zor",
-   "uyaran": "şema",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Lara'nın 3 dakikalık (180 saniyelik) konuşması için yaptığı plan aşağıdaki şeritte gösterilmiştir. Kırmızı ok, sürenin dolacağı anı gösterir.",
+   "kok": "Salyangoz bakıcısı Yeliz, aynı konuyu iki ayrı yerde anlatacaktır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Lara'nın planındaki sorunu ve bu planla konuşursa ne olacağını şeride dayanarak yazınız.",
-     "beklenen": "Girişe 120 saniye ayırmış, planı toplam 270 saniyeye çıkmıştır; süre dolduğunda ikinci noktayı ve sonucu anlatamaz.",
-     "puan": 5
+     "kok": "<b>Birinci konuşma için uygun bir teknik seçip nedenini karttaki iki bilgiyle açıklayınız.</b>",
+     "beklenen": "Örnek: Canlı salyangozu gösterip çocuklara sorular sormak; çünkü dinleyenler 6 yaşındadır ve salyangoz yanına getirilebilir. Kısmi puan: Tekniği yazıp yalnız bir bilgiyle açıklayan cevap 3 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Örnek: Canlı salyangozu gösterip çocuklara sorular sormak; çünkü dinleyenler 6 yaşındadır ve salyangoz yanına getirilebilir.",
+      "kismi": "Tekniği yazıp yalnız bir bilgiyle açıklayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Süre biterken konuşmasını henüz bitirememiş bir konuşmacının ne yapması gerektiğini yazınız.",
-     "beklenen": "Kalan noktaları kısaca özetleyip bir sonuç cümlesiyle bitirmek.",
-     "puan": 6
+     "kok": "<b>Yeliz'in ikinci konuşmada salyangozu nasıl anlatması gerektiğini bir örnek cümleyle gösteriniz.</b>",
+     "beklenen": "Radyoda görüntü olmadığı için sözle betimlemelidir. Örnek: “Kabuğu, içe doğru kıvrılan kahverengi bir merdivene benziyor.” Kısmi puan: Betimleme yapması gerektiğini söyleyip örnek cümle yazmayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Radyoda görüntü olmadığı için sözle betimlemelidir. Örnek: “Kabuğu, içe doğru kıvrılan kahverengi bir merdivene benziyor.”",
+      "kismi": "Betimleme yapması gerektiğini söyleyip örnek cümle yazmayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Girişe 120 saniye ayırmış, planı toplam 270 saniyeye çıkmıştır; süre dolduğunda ikinci noktayı ve sonucu anlatamaz.; b) Kalan noktaları kısaca özetleyip bir sonuç cümlesiyle bitirmek.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a'da sorun 3, sonuç 2 puan; b'de uygun öneri 6 puan.",
-    "sifir": "Şerit okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "şema",
-    "tarif": "Zaman şeridi: Lara'nın konuşma planı: giriş 120 sn, birinci nokta 60 sn, ikinci nokta 60 sn, sonuç 30 sn; 180. saniyede süre doldu oku.",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "matplotlib (B)"
+    "cizen": "belge.py"
    },
    "kod": "T5_K2_OYSS_04",
    "ogrenme_ciktisi": "T.K.5.2. Konuşmada yöntem ve teknik seçimlerini yönetebilme",
    "hafta": "2. Tema Atatürk'ü Tanımak · 7-8. hafta · konuşmada yöntem ve teknik seçme",
    "no": 4,
-   "gorsel": "gorseller/T5_K2_OYSS_04.png"
+   "gorsel": "gorseller/T5_K2_OYSS_04_v2.png",
+   "gorsel_islev": "Karşılaştırılacak bilgiler yalnız tablodadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +192,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okulunuzda \"Atatürk'ün çocukluğu\" konulu bir etkinlikte konuşma yapacağınızı düşününüz. Dinleyicileriniz 3. sınıf öğrencileri, süreniz 4 dakikadır. Bu konuşmada kullanacağınız yöntem ve teknikleri anlatan en az 8 cümlelik bir yazı yazınız. Yazınızda konuşmanın sözlü üretim mi sözlü etkileşim mi olacağını, seçtiğiniz en az iki tekniği ve neden seçtiğinizi, süreyi nasıl kullanacağınızı belirtiniz. Seçtiğiniz bir teknik işe yaramazsa ne yapacağınızı da yazınız. Yazınıza bir başlık koyunuz.",
+   "kok": "Mahallenizdeki boş bir dükkânın çocuk kitaplığına dönüştürülmesini istiyorsunuz. Bu isteğinizi mahalle toplantısında yetişkinlere beş dakikada anlatacaksınız. <b>Konuşmanızı nasıl yapacağınızı anlatan, en az sekiz cümlelik bir plan yazısı yazınız.</b> Yazınızda söze nasıl başlayacağınızı, seçtiğiniz iki tekniği ve nedenlerini, sürenizi bölümlere nasıl ayıracağınızı ve gelebilecek bir itiraza ne yanıt vereceğinizi belirtiniz.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Konuşmayı sözlü üretim (ya da sonunda soru-cevapla etkileşim) olarak belirleyen; küçük dinleyicilere uygun resim, hikâyeleştirme, canlandırma gibi en az iki tekniği gerekçeleriyle seçen; 4 dakikayı bölümlere ayıran; teknik işe yaramazsa değiştireceğini belirten, başlıklı, en az 8 cümlelik yazı.",
+   "beklenen": "Örnek içerik: Dinleyenlere “Çocuğunuz en son nerede kitap okudu?” sorusuyla başlama; boş dükkânın fotoğrafını gösterme (yer gözde canlansın), yaşanmış bir örnek anlatma (yetişkinler ikna olsun); 1 dakika giriş, 3 dakika gelişme, 1 dakika bitiriş; “Masraflı olur.” itirazına “Raflar ve kitaplar bağışla toplanabilir.” yanıtı.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Başlık 3; yöntem belirleme 6; iki teknik 10 ve gerekçeleri 10; dinleyiciye uygunluk 6; süre planı 6; teknik değiştirme planı 4; en az 8 cümle 4; yazım-noktalama 4.",
-    "sifir": "Yazı yazılmamış."
+    "tam": "Ölçütlerin tamamı: 53 puan. Söze başlama yolu 8; iki teknik ve nedenleri 18; süre planı 9; itiraza yanıt 10; yazım, noktalama ve en az sekiz cümle 8.",
+    "kismi": "Nedeni yazılmayan her teknik 5 puan alır; bölümlerin toplamı beş dakikayı tutmayan süre planı 4, itirazı yazıp yanıtlamayan cevap 4 puan alır.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 130,
    "kod": "T5_K2_OYSS_05",
    "ogrenme_ciktisi": "T.K.5.2. Konuşmada yöntem ve teknik seçimlerini yönetebilme",
    "hafta": "2. Tema Atatürk'ü Tanımak · 7-8. hafta · konuşmada yöntem ve teknik seçme",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

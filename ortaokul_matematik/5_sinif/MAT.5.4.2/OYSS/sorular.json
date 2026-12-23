@@ -10,1705 +10,2247 @@
   {
    "no": 1,
    "tur": "açık uçlu",
-   "puan": 7,
-   "zorluk": "orta",
+   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
+   "surum": 4,
+   "duzeltme": "yenile",
    "oyss_kalip": "K10",
+   "kurgu": "KG15",
+   "zorluk": "orta",
+   "uyaran": "model",
    "baglam": true,
+   "baglam_alani": "okuma köşesi",
    "kok_tipi": "olumlu",
-   "kok": "Kütüphanede Elif ve Can, okuma salonunun zeminine bakmaktadır. Dikdörtgen biçimindeki salonun kenarları 9 m ve 6 m'dir. Zemin, her biri 1 m² olan kare karolarla döşenecektir.",
-   "gorsel": "gorseller/M542_G40.png",
-   "uyaran": "şema",
+   "kok": "Kütüphanenin okuma köşesi 1 m²'lik karolarla döşenecektir. Krokide köşenin kenarları ve kapı önüne konacak paspas görülmektedir.",
+   "ilke": "Eş satırlardan oluşan dikdörtgende birim kare sayısı, satır sayısı ile bir satırdaki kare sayısının çarpımıdır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/001_plan.svg",
+   "cizim": {
+    "tur": "model",
+    "tarif": "gorseller/001_plan.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Salonun zemini için kaç karo gerekir?",
-     "beklenen": "Bir satırda 9, 6 satır: 9 × 6 = 54 karo.",
+     "kok": "**Köşenin tamamı için gereken karo sayısını hesaplayınız.**",
+     "beklenen": "6 · 9 = 54 karo",
      "puan": 2,
+     "oy_no": "1.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Bir satırda 9, 6 satır – 9 × 6 = 54 karo») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "1.1. TAM PUAN (2 PUAN)",
+      "tam_cevap": "6 · 9 = 54 karo",
+      "kismi": "KISMİ PUAN (1 PUAN): 6 ve 9'u doğru okuyup çarpma işlemini yanlış sonuçlandıran cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Karolar 10'luk kutularla satılmaktadır. En az kaç kutu alınmalıdır? Kaç karo artar?",
-     "beklenen": "5 kutu 50 karo yetmez; 6 kutu: 60 karo, 60 − 54 = 6 karo artar.",
+     "kok": "**Karolar 10'luk kutularla satıldığına göre alınacak en az kutu sayısını bulunuz.**",
+     "beklenen": "5 kutu 50 karo eder, yetmez; 6 kutu gerekir.",
      "puan": 3,
+     "oy_no": "1.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («5 kutu 50 karo yetmez; 6 kutu – 60 karo, 60 − 54 = 6 karo…») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "1.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "5 kutu 50 karo eder, yetmez; 6 kutu gerekir.",
+      "kismi": "KISMİ PUAN (1 PUAN): 54 ÷ 10 işlemini yapıp 5 kutu yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Salonun bir köşesine kenarları 3 m ve 2 m olan dikdörtgen bir halı serilecektir. Halının örtmediği zeminin alanı kaç metrekaredir?",
-     "beklenen": "Halı 3 × 2 = 6 m²; 54 − 6 = 48 m².",
-     "puan": 2,
+     "kok": "**Paspasın altındaki karolar döşenmezse artacak karo sayısını, alınan 6 kutuya göre hesaplayınız.**",
+     "beklenen": "Paspas 2 · 3 = 6 karo örter; 54 − 6 = 48 karo gerekir, 60 − 48 = 12 karo artar.",
+     "puan": 4,
+     "oy_no": "1.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Halı 3 × 2 = 6 m²; 54 − 6 = 48 m²») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "1.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Paspas 2 · 3 = 6 karo örter; 54 − 6 = 48 karo gerekir, 60 − 48 = 12 karo artar.",
+      "kismi": "KISMİ PUAN (2 PUAN): 48 karo gerektiğini bulup artanı hesaplamayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) Bir satırda 9, 6 satır: 9 × 6 = 54 karo.; b) 5 kutu 50 karo yetmez; 6 kutu: 60 karo, 60 − 54 = 6 karo artar.; c) Halı 3 × 2 = 6 m²; 54 − 6 = 48 m².",
-   "ilke": "Satır × sütun, çok adımlı bağlam.",
-   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
-   "surum": 1
+   "puan": 9,
+   "beklenen": "a) 6 · 9 = 54 karo; b) 5 kutu 50 karo eder, yetmez; 6 kutu gerekir.; c) Paspas 2 · 3 = 6 karo örter; 54 − 6 = 48 karo gerekir, 60 − 48 = 12 karo artar."
   },
   {
    "no": 2,
    "tur": "açık uçlu",
-   "puan": 6,
-   "zorluk": "kolay",
+   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
+   "surum": 4,
+   "duzeltme": "onar",
    "oyss_kalip": "K2",
-   "baglam": true,
+   "kurgu": "KG4",
+   "zorluk": "kolay",
+   "uyaran": "görsel",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki dikdörtgenin yalnızca ilk satırı ve ilk sütunu eş birim karelerle döşenmiştir. Bora, dikdörtgenin alanını \"8 + 3 = 11 birim kare\" olarak bulmuştur.",
-   "gorsel": "gorseller/O002.png",
-   "uyaran": "şema",
+   "kok": "Bora, ilk satırı ve ilk sütunu döşeli dikdörtgenin alanını \"8 + 3 = 11 birim kare\" bulmuştur.",
+   "ilke": "Alan, dikdörtgeni boşluksuz ve üst üste gelmeden kaplayan birim karelerin sayısıdır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Bora'nın hatasını açıklayınız.",
-     "beklenen": "Yalnız görünen kareleri (ilk satır 8, ilk sütunda kalan 3) toplamıştır; dikdörtgenin tamamı döşenmemiştir.",
-     "puan": 2,
+     "kok": "**Bora'nın 11 sayısıyla neyi bulduğunu açıklayınız.**",
+     "beklenen": "İlk satırdaki 8 kare ile ilk sütunda alta kalan 3 kareyi, yani yalnız döşeli kareleri saymıştır.",
+     "puan": 4,
+     "oy_no": "2.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Yalnız görünen kareleri (ilk satır 8, ilk sütunda kalan 3)…») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "2.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "İlk satırdaki 8 kare ile ilk sütunda alta kalan 3 kareyi, yani yalnız döşeli kareleri saymıştır.",
+      "kismi": "KISMİ PUAN (2 PUAN): \"Döşeli kareler\" deyip 8 ve 3'ün nereden geldiğini yazmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Dikdörtgenin alanını doğru biçimde bulunuz.",
-     "beklenen": "8 sütun, 4 satır: 8 × 4 = 32 birim kare.",
-     "puan": 2,
+     "kok": "**Dikdörtgenin alanını bulunuz.**",
+     "beklenen": "4 satır, 8 sütun: 4 · 8 = 32 birim kare",
+     "puan": 3,
+     "oy_no": "2.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («8 sütun, 4 satır – 8 × 4 = 32 birim kare») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "2.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "4 satır, 8 sütun: 4 · 8 = 32 birim kare",
+      "kismi": "KISMİ PUAN (1 PUAN): 3 · 8 = 24 yazıp ilk satırı unutan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Dikdörtgenin tamamını döşemek için kaç birim kare daha gerektiğini bulunuz.",
-     "beklenen": "32 − 11 = 21 birim kare.",
+     "kok": "**Dikdörtgeni tamamlamak için gereken kare sayısını hesaplayınız.**",
+     "beklenen": "32 − 11 = 21 kare",
      "puan": 2,
+     "oy_no": "2.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («32 − 11 = 21 birim kare») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "2.3. TAM PUAN (2 PUAN)",
+      "tam_cevap": "32 − 11 = 21 kare",
+      "kismi": "KISMİ PUAN (1 PUAN): Alandan 11'i çıkarması gerektiğini yazıp sonucu yanlış bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) Yalnız görünen kareleri (ilk satır 8, ilk sütunda kalan 3) toplamıştır; dikdörtgenin tamamı döşenmemiştir.; b) 8 sütun, 4 satır: 8 × 4 = 32 birim kare.; c) 32 − 11 = 21 birim kare.",
-   "ilke": "Satır × sütun.",
-   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
-   "surum": 1
+   "puan": 9,
+   "beklenen": "a) İlk satırdaki 8 kare ile ilk sütunda alta kalan 3 kareyi, yani yalnız döşeli kareleri saymıştır.; b) 4 satır, 8 sütun: 4 · 8 = 32 birim kare; c) 32 − 11 = 21 kare",
+   "gorsel": "gorseller/O002.png",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
   },
   {
    "no": 3,
    "tur": "açık uçlu",
-   "puan": 7,
-   "zorluk": "orta",
+   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
+   "surum": 4,
+   "duzeltme": "onar",
    "oyss_kalip": "K1",
-   "baglam": true,
+   "kurgu": "KG4",
+   "zorluk": "kolay",
+   "uyaran": "görsel",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Tabloda bir öğrencinin eş birim karelerle kapladığı dört dikdörtgen için yazdığı değerler verilmiştir. Bazı satırlarda birim kare sayısı hatalıdır.",
-   "gorsel": "gorseller/O003.png",
-   "uyaran": "tablo",
+   "kok": "Bir öğrenci dört dikdörtgenin birim kare sayılarını tabloya yazmış, bazılarını yanlış hesaplamıştır.",
+   "ilke": "Eş satırlardan oluşan dikdörtgende birim kare sayısı, satır sayısı ile bir satırdaki kare sayısının çarpımıdır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Hatalı satırları belirleyiniz.",
-     "beklenen": "2. ve 4. satırlar.",
-     "puan": 2,
+     "kok": "**Yanlış hesaplanan satırları belirleyerek düzeltiniz.**",
+     "beklenen": "2. satır 5 · 7 = 35, 4. satır 8 · 6 = 48 olmalıdır.",
+     "puan": 4,
+     "oy_no": "3.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («2. ve 4. satırlar») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "3.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "2. satır 5 · 7 = 35, 4. satır 8 · 6 = 48 olmalıdır.",
+      "kismi": "KISMİ PUAN (2 PUAN): Yanlış satırlardan yalnız birini düzelten cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Hatalı satırlardaki birim kare sayılarını düzeltiniz.",
-     "beklenen": "2. satır: 5 × 7 = 35; 4. satır: 8 × 6 = 48.",
-     "puan": 2,
+     "kok": "**Düzeltilmiş tabloya göre 4. dikdörtgenin alanının 1. dikdörtgeninkinin kaç katı olduğunu bulunuz.**",
+     "beklenen": "48 ÷ 24 = 2 katı",
+     "puan": 3,
+     "oy_no": "3.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («2. satır – 5 × 7 = 35; 4. satır – 8 × 6 = 48») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "3.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "48 ÷ 24 = 2 katı",
+      "kismi": "KISMİ PUAN (1 PUAN): 48 ile 24'ü karşılaştırıp farkı (24) yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Düzeltilmiş tabloya göre alanı en büyük olan dikdörtgen hangisidir? Alanı en küçük olandan kaç birim kare fazladır?",
-     "beklenen": "4. satır, 48; en küçük 1. satır, 24; 48 − 24 = 24 birim kare fazla.",
+     "kok": "**3. dikdörtgene, alanı 36 birim kare olması için kaç satır ekleneceğini açıklayınız.**",
+     "beklenen": "1 satır; bir satır 9 karedir, 27 + 9 = 36.",
      "puan": 3,
+     "oy_no": "3.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («4. satır, 48; en küçük 1. satır, 24; 48 − 24 = 24 birim…») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "3.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "1 satır; bir satır 9 karedir, 27 + 9 = 36.",
+      "kismi": "KISMİ PUAN (1 PUAN): 9 kare gerektiğini yazıp satıra çevirmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 2. ve 4. satırlar.; b) 2. satır: 5 × 7 = 35; 4. satır: 8 × 6 = 48.; c) 4. satır, 48; en küçük 1. satır, 24; 48 − 24 = 24 birim kare fazla.",
-   "ilke": "Birim kare sayısı = satır × sütun.",
-   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) 2. satır 5 · 7 = 35, 4. satır 8 · 6 = 48 olmalıdır.; b) 48 ÷ 24 = 2 katı; c) 1 satır; bir satır 9 karedir, 27 + 9 = 36.",
+   "gorsel": "gorseller/O003.png",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
   },
   {
    "no": 4,
    "tur": "açık uçlu",
-   "puan": 7,
-   "zorluk": "orta",
+   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
+   "surum": 4,
+   "duzeltme": "yenile",
    "oyss_kalip": "K4",
+   "kurgu": "KG2",
+   "zorluk": "orta",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "kart dizme yarışı",
    "kok_tipi": "olumlu",
-   "kok": "Şekilde Ece'nin 24 eş kare kartla oluşturduğu üç farklı dizilim vardır. Kerem, \"III. dizilim en uzun olduğu için alanı en büyük olandır.\" demiştir.",
-   "gorsel": "gorseller/M542_G37.png",
-   "uyaran": "şema",
+   "kok": "Ece ile Kerem 36 eş kartla dizilişler yapıyor. Kerem, \"4 satırlı dizilişim, Ece'nin 3 satırlı dizilişinden daha çok yer kaplar.\" diyor.",
+   "ilke": "Alan, dikdörtgeni boşluksuz ve üst üste gelmeden kaplayan birim karelerin sayısıdır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Her dizilimin satır ve sütun sayısını yazınız.",
-     "beklenen": "I: 3 satır, 8 sütun; II: 4 satır, 6 sütun; III: 2 satır, 12 sütun.",
-     "puan": 2,
+     "kok": "**Ece'nin ve Kerem'in dizilişlerindeki sütun sayılarını bulunuz.**",
+     "beklenen": "Ece 36 ÷ 3 = 12, Kerem 36 ÷ 4 = 9 sütun",
+     "puan": 3,
+     "oy_no": "4.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («I») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "4.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Ece 36 ÷ 3 = 12, Kerem 36 ÷ 4 = 9 sütun",
+      "kismi": "KISMİ PUAN (1 PUAN): Sütun sayılarından yalnız birini doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Her dizilimin alanını birim kare cinsinden bulunuz.",
-     "beklenen": "3 × 8 = 4 × 6 = 2 × 12 = 24 birim kare.",
-     "puan": 2,
+     "kok": "**Kerem'in sözünün doğru olup olmadığını gerekçesiyle değerlendiriniz.**",
+     "beklenen": "Doğru değildir; iki dizilişte de 36 eş kart boşluksuz dizilmiştir, alanlar eşittir.",
+     "puan": 4,
+     "oy_no": "4.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («3 × 8 = 4 × 6 = 2 × 12 = 24 birim kare») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "4.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Doğru değildir; iki dizilişte de 36 eş kart boşluksuz dizilmiştir, alanlar eşittir.",
+      "kismi": "KISMİ PUAN (2 PUAN): \"Alanlar eşit\" deyip kart sayısını gerekçe göstermeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Kerem'in görüşüne katılıyor musunuz? Görüşünüzü gerekçesiyle yazınız.",
-     "beklenen": "Hayır; üçü de aynı 24 kartla yapılmıştır, alanları eşittir. Biçim değişse de alan değişmez.",
-     "puan": 3,
+     "kok": "**Aynı kartlarla satır ve sütun sayısı eşit olan dizilişi yazınız.**",
+     "beklenen": "6 satır, 6 sütun",
+     "puan": 2,
+     "oy_no": "4.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Hayır») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "4.3. TAM PUAN (2 PUAN)",
+      "tam_cevap": "6 satır, 6 sütun",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) I: 3 satır, 8 sütun; II: 4 satır, 6 sütun; III: 2 satır, 12 sütun.; b) 3 × 8 = 4 × 6 = 2 × 12 = 24 birim kare.; c) Hayır; üçü de aynı 24 kartla yapılmıştır, alanları eşittir. Biçim değişse de alan değişmez.",
-   "ilke": "Aynı alan, farklı biçim.",
-   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
-   "surum": 1
+   "puan": 9,
+   "beklenen": "a) Ece 36 ÷ 3 = 12, Kerem 36 ÷ 4 = 9 sütun; b) Doğru değildir; iki dizilişte de 36 eş kart boşluksuz dizilmiştir, alanlar eşittir.; c) 6 satır, 6 sütun"
   },
   {
    "no": 5,
    "tur": "açık uçlu",
-   "puan": 7,
+   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
+   "surum": 4,
+   "duzeltme": "onar",
+   "oyss_kalip": "K14",
+   "kurgu": "KG2",
    "zorluk": "zor",
-   "oyss_kalip": "K6",
+   "uyaran": "görsel",
    "baglam": true,
+   "baglam_alani": "yapboz tasarımı",
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki kareli kâğıtta her kare 1 birim karedir. Bu kâğıdı kullanarak aşağıdaki soruları yanıtlayınız.",
-   "gorsel": "gorseller/O005.png",
-   "uyaran": "şema",
+   "kok": "Bir yapboz tasarımcısı, kareli kâğıda 5 satır ve 8 sütunluk bir dikdörtgen çizip tam karelerden geçen tek bir düz çizgiyle iki dikdörtgene ayıracaktır.",
+   "ilke": "Eş satırlardan oluşan dikdörtgende birim kare sayısı, satır sayısı ile bir satırdaki kare sayısının çarpımıdır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Kareli kâğıda alanı 12 birim kare olan üç farklı dikdörtgen çiziniz.",
-     "beklenen": "Örneğin 12 × 1, 6 × 2, 4 × 3 (çizim kâğıda sığmalı).",
-     "puan": 3,
+     "kok": "**Parçalardan birinin alanı 16 birim kare olacak biçimde çizimi yapınız.**",
+     "beklenen": "Dikey çizgi: 5 satırlı parçaların alanı 5'in katıdır, 16 olmaz. Yatay çizgi: 8 · 2 = 16; 2. satırın altından çizilir.",
+     "puan": 4,
+     "oy_no": "5.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İstenen 3 öğeden her doğru öğe için 1 puan verilir (beklenen öğeler «12 × 1, 6 × 2, 4 × 3 (çizim kâğıda sığmalı)»).",
+      "tam": "5.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Dikey çizgi: 5 satırlı parçaların alanı 5'in katıdır, 16 olmaz. Yatay çizgi: 8 · 2 = 16; 2. satırın altından çizilir.",
+      "kismi": "KISMİ PUAN (2 PUAN): 16'yı 8 · 2 yazıp çizgiyi yanlış yerden geçiren cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Çizdiğiniz her dikdörtgenin alanını satır × sütun biçiminde yazınız.",
-     "beklenen": "1 × 12 = 12, 2 × 6 = 12, 3 × 4 = 12.",
+     "kok": "**Öteki parçanın alanını bulunuz.**",
+     "beklenen": "40 − 16 = 24 birim kare (3 · 8)",
      "puan": 2,
+     "oy_no": "5.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam": "5.2. TAM PUAN (2 PUAN)",
+      "tam_cevap": "40 − 16 = 24 birim kare (3 · 8)",
+      "kismi": "KISMİ PUAN (1 PUAN): Bütün alanı 40 bulup çıkarmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Kenarları birim kare kenarının katı olan ve alanı 12 birim kare olan bir kare çizilebilir mi? Açıklayınız.",
-     "beklenen": "Hayır; aynı sayının kendisiyle çarpımı 12 olmaz (3 × 3 = 9, 4 × 4 = 16).",
-     "puan": 2,
+     "kok": "**Parçaların alanlarının eşit olduğu bir bölme çiziniz.**",
+     "beklenen": "Dikey çizgi, 4. sütunun sağından: 5 · 4 = 20 ve 5 · 4 = 20",
+     "puan": 3,
+     "oy_no": "5.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Hayır») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "5.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Dikey çizgi, 4. sütunun sağından: 5 · 4 = 20 ve 5 · 4 = 20",
+      "kismi": "KISMİ PUAN (1 PUAN): Her parçanın 20 olması gerektiğini bulup çizemeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) Örneğin 12 × 1, 6 × 2, 4 × 3 (çizim kâğıda sığmalı).; b) 1 × 12 = 12, 2 × 6 = 12, 3 × 4 = 12.; c) Hayır; aynı sayının kendisiyle çarpımı 12 olmaz (3 × 3 = 9, 4 × 4 = 16).",
-   "ilke": "Kareli kâğıdı araç olarak kullanma.",
-   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
-   "surum": 1
+   "puan": 9,
+   "beklenen": "a) Dikey çizgi: 5 satırlı parçaların alanı 5'in katıdır, 16 olmaz. Yatay çizgi: 8 · 2 = 16; 2. satırın altından çizilir.; b) 40 − 16 = 24 birim kare (3 · 8); c) Dikey çizgi, 4. sütunun sağından: 5 · 4 = 20 ve 5 · 4 = 20",
+   "gorsel": "gorseller/O005.png",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
   },
   {
    "no": 6,
    "tur": "açık uçlu",
-   "puan": 7,
-   "zorluk": "kolay",
-   "oyss_kalip": "K7",
-   "baglam": true,
+   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
+   "surum": 4,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K6",
+   "kurgu": "KG13",
+   "zorluk": "orta",
+   "uyaran": "model",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Eş birim karelerle, alanı 36 birim kare olan dikdörtgenler oluşturulacaktır.",
-   "uyaran": "yok",
+   "kok": "Kareli kâğıdın sol üst köşesi işaretlidir; dikdörtgenler bu köşeden başlanarak çizilecektir. Her kare 1 birim karedir ve kâğıdın dışına çıkılmayacaktır.",
+   "ilke": "Eş satırlardan oluşan dikdörtgende birim kare sayısı, satır sayısı ile bir satırdaki kare sayısının çarpımıdır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/006_kareli.svg",
+   "cizim": {
+    "tur": "model",
+    "tarif": "gorseller/006_kareli.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Bu koşula uyan üç dikdörtgenin satır ve sütun sayısını yazınız.",
-     "beklenen": "Örneğin 4 × 9, 3 × 12, 6 × 6.",
-     "puan": 2,
+     "kok": "**Alanı 12 birim kare olan üç farklı dikdörtgen çiziniz.**",
+     "beklenen": "Örnek: 2 · 6, 3 · 4, 1 · 12 (döndürülmüşü aynı sayılır)",
+     "puan": 3,
+     "oy_no": "6.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («4 × 9, 3 × 12, 6 × 6») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "6.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Örnek: 2 · 6, 3 · 4, 1 · 12 (döndürülmüşü aynı sayılır)",
+      "kismi": "KISMİ PUAN (1 PUAN): Alanı 12 olan en az bir dikdörtgen çizen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Satır sayısı sütun sayısından az olan bütün dikdörtgenleri yazınız.",
-     "beklenen": "1 × 36, 2 × 18, 3 × 12, 4 × 9.",
-     "puan": 3,
+     "kok": "**Çizdiğiniz dikdörtgenlerin kare sayılarının neden eşit olduğunu bir çarpma işlemiyle gösteriniz.**",
+     "beklenen": "2 · 6 = 3 · 4 = 1 · 12 = 12",
+     "puan": 2,
+     "oy_no": "6.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («1 × 36, 2 × 18, 3 × 12, 4 × 9») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "6.2. TAM PUAN (2 PUAN)",
+      "tam_cevap": "2 · 6 = 3 · 4 = 1 · 12 = 12",
+      "kismi": "KISMİ PUAN (1 PUAN): Çarpmalardan yalnız birini yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Bulduğunuz dikdörtgenlerden hangisi aynı zamanda karedir?",
-     "beklenen": "6 satır, 6 sütun.",
-     "puan": 2,
+     "kok": "**Alanı 13 birim kare olan dikdörtgenin bu kâğıda sığıp sığmayacağını açıklayınız.**",
+     "beklenen": "Sığar; yalnız 1 satır, 13 sütun olabilir ve kâğıtta 14 sütun vardır.",
+     "puan": 4,
+     "oy_no": "6.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («6 satır, 6 sütun») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "6.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Sığar; yalnız 1 satır, 13 sütun olabilir ve kâğıtta 14 sütun vardır.",
+      "kismi": "KISMİ PUAN (2 PUAN): 13'ün yalnız 1 · 13 yazıldığını bulup kâğıtla karşılaştırmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) Örneğin 4 × 9, 3 × 12, 6 × 6.; b) 1 × 36, 2 × 18, 3 × 12, 4 × 9.; c) 6 satır, 6 sütun.",
-   "ilke": "Sistematik liste.",
-   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
-   "surum": 1
+   "puan": 9,
+   "beklenen": "a) Örnek: 2 · 6, 3 · 4, 1 · 12 (döndürülmüşü aynı sayılır); b) 2 · 6 = 3 · 4 = 1 · 12 = 12; c) Sığar; yalnız 1 satır, 13 sütun olabilir ve kâğıtta 14 sütun vardır."
   },
   {
    "no": 7,
    "tur": "açık uçlu",
-   "puan": 7,
-   "zorluk": "orta",
-   "oyss_kalip": "K8",
+   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
+   "surum": 4,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K7",
+   "kurgu": "KG13",
+   "zorluk": "zor",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "çini atölyesi",
    "kok_tipi": "olumlu",
-   "kok": "Bir okulda, dikdörtgen biçimindeki bir oyun alanının zemini 1 m²lik kare karolarla döşenecektir. Okul aşağıdaki yönergeyi hazırlamıştır.",
-   "belge": {
-    "baslik": "Oyun alanı yönergesi",
-    "satirlar": [
-     "1. Alan dikdörtgen biçiminde olmalı ve 1 m²lik kare karolarla döşenmelidir.",
-     "2. Kenar uzunlukları metre cinsinden doğal sayı olmalıdır.",
-     "3. Kullanılan karo sayısı 40'tan fazla, 50'den az olmalıdır.",
-     "4. Kısa kenar en az 5 m olmalıdır."
-    ]
-   },
-   "uyaran": "belge",
+   "kok": "Kare çiniler satan bir atölye, tek renkli çinileri dikdörtgen panolar hâlinde paketliyor. Bir pakette 48 çini vardır ve her pano en az 3, en çok 10 satır olacaktır.",
+   "ilke": "Eş satırlardan oluşan dikdörtgende birim kare sayısı, satır sayısı ile bir satırdaki kare sayısının çarpımıdır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Kenarları 6 m ve 7 m olan bir oyun alanı yönergeye uygun mudur? Açıklayınız.",
-     "beklenen": "6 × 7 = 42 karo (40 ile 50 arasında) ✓; kısa kenar 6 ≥ 5 ✓; uygundur.",
-     "puan": 2,
+     "kok": "**Atölyenin yapabileceği bütün panoların satır ve sütun sayılarını listeleyiniz.**",
+     "beklenen": "3 · 16, 4 · 12, 6 · 8, 8 · 6",
+     "puan": 4,
+     "oy_no": "7.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («6 × 7 = 42 karo (40 ile 50 arasında) ✓») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "7.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "3 · 16, 4 · 12, 6 · 8, 8 · 6",
+      "kismi": "KISMİ PUAN (2 PUAN): Dört panodan ikisini doğru yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Kenarları 4 m ve 11 m olan bir oyun alanı yönergeye uygun mudur? Açıklayınız.",
-     "beklenen": "4 × 11 = 44 ✓; ama kısa kenar 4 < 5 ✗; uygun değildir.",
-     "puan": 2,
+     "kok": "**5 satırlı bir panonun neden listede olmadığını açıklayınız.**",
+     "beklenen": "48, 5'e tam bölünmez; 3 çini artar.",
+     "puan": 3,
+     "oy_no": "7.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («4 × 11 = 44 ✓») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "7.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "48, 5'e tam bölünmez; 3 çini artar.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Olmaz\" yazıp bölme yapmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Yönergeye uygun başka bir oyun alanının kenarlarını ve gereken karo sayısını yazınız.",
-     "beklenen": "Örneğin 5 m ve 9 m: 45 karo; 6 m ve 8 m: 48 karo.",
-     "puan": 3,
+     "kok": "**Pakete 2 çini eklenirse 5 satırlı panonun kaç sütunlu olacağını bulunuz.**",
+     "beklenen": "50 ÷ 5 = 10 sütun",
+     "puan": 2,
+     "oy_no": "7.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («5 m ve 9 m») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "7.3. TAM PUAN (2 PUAN)",
+      "tam_cevap": "50 ÷ 5 = 10 sütun",
+      "kismi": "KISMİ PUAN (1 PUAN): 50 çiniyi bulup bölmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 6 × 7 = 42 karo (40 ile 50 arasında) ✓; kısa kenar 6 ≥ 5 ✓; uygundur.; b) 4 × 11 = 44 ✓; ama kısa kenar 4 < 5 ✗; uygun değildir.; c) Örneğin 5 m ve 9 m: 45 karo; 6 m ve 8 m: 48 karo.",
-   "ilke": "Kurallara göre denetleme.",
-   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
-   "surum": 1
+   "puan": 9,
+   "beklenen": "a) 3 · 16, 4 · 12, 6 · 8, 8 · 6; b) 48, 5'e tam bölünmez; 3 çini artar.; c) 50 ÷ 5 = 10 sütun"
   },
   {
    "no": 8,
    "tur": "açık uçlu",
-   "puan": 7,
-   "zorluk": "zor",
+   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
+   "surum": 4,
+   "duzeltme": "onar",
    "oyss_kalip": "K9",
-   "baglam": true,
+   "kurgu": "KG14",
+   "zorluk": "orta",
+   "uyaran": "görsel",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Şekilde, birim karelerle oluşturulan bir dikdörtgen örüntüsünün ilk üç adımı verilmiştir.",
-   "gorsel": "gorseller/M542_G33.png",
-   "uyaran": "şema",
+   "kok": "Birim karelerle çizilen örüntünün ilk üç adımı verilmiştir. Her adımda satır ve sütun sayısı 1 artmaktadır.",
+   "ilke": "Eş satırlardan oluşan dikdörtgende birim kare sayısı, satır sayısı ile bir satırdaki kare sayısının çarpımıdır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Örüntünün 4. ve 5. adımlarındaki dikdörtgenlerin alanlarını bulunuz.",
-     "beklenen": "4. adım 5 × 4 = 20; 5. adım 6 × 5 = 30 birim kare.",
-     "puan": 2,
+     "kok": "**4. ve 5. adımdaki dikdörtgenlerin alanlarını bulunuz.**",
+     "beklenen": "4. adım 4 · 5 = 20, 5. adım 5 · 6 = 30 birim kare",
+     "puan": 3,
+     "oy_no": "8.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («4. adım 5 × 4 = 20; 5. adım 6 × 5 = 30 birim kare») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "8.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "4. adım 4 · 5 = 20, 5. adım 5 · 6 = 30 birim kare",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız bir adımın alanını doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Herhangi bir adımdaki dikdörtgenin satır ve sütun sayısının adım numarasıyla ilişkisini yazınız.",
-     "beklenen": "Satır sayısı adım numarasına eşittir; sütun sayısı adım numarasından 1 fazladır.",
-     "puan": 3,
+     "kok": "**Adım numarası ile satır ve sütun sayısı arasındaki kuralı yazınız.**",
+     "beklenen": "Satır sayısı adım numarası, sütun sayısı adım numarasının 1 fazlasıdır.",
+     "puan": 4,
+     "oy_no": "8.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Satır sayısı adım numarasına eşittir») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "8.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Satır sayısı adım numarası, sütun sayısı adım numarasının 1 fazlasıdır.",
+      "kismi": "KISMİ PUAN (2 PUAN): Satır ya da sütun kuralından yalnız birini yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "10. adımdaki dikdörtgenin alanını bulunuz.",
-     "beklenen": "11 × 10 = 110 birim kare.",
-     "puan": 2,
+     "kok": "**Alanı 110 birim kare olan adımı bulunuz.**",
+     "beklenen": "10 · 11 = 110; 10. adım",
+     "puan": 3,
+     "oy_no": "8.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («11 × 10 = 110 birim kare») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "8.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "10 · 11 = 110; 10. adım",
+      "kismi": "KISMİ PUAN (1 PUAN): 110'u ardışık iki sayının çarpımı olarak arayıp yanlış adımı yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 4. adım 5 × 4 = 20; 5. adım 6 × 5 = 30 birim kare.; b) Satır sayısı adım numarasına eşittir; sütun sayısı adım numarasından 1 fazladır.; c) 11 × 10 = 110 birim kare.",
-   "ilke": "Örüntü kuralı ve alan.",
-   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) 4. adım 4 · 5 = 20, 5. adım 5 · 6 = 30 birim kare; b) Satır sayısı adım numarası, sütun sayısı adım numarasının 1 fazlasıdır.; c) 10 · 11 = 110; 10. adım",
+   "gorsel": "gorseller/M542_G33.png",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
   },
   {
    "no": 9,
    "tur": "açık uçlu",
-   "puan": 7,
-   "zorluk": "orta",
+   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
+   "surum": 4,
+   "duzeltme": "onar",
    "oyss_kalip": "K13",
-   "baglam": true,
+   "kurgu": "KG10",
+   "zorluk": "zor",
+   "uyaran": "görsel",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki I ve II dikdörtgenleri eş büyüklüktedir; I küçük, II büyük birim karelerle kaplanmıştır. Defne, \"I'de daha çok birim kare olduğu için I'in alanı daha büyüktür.\" demiştir.",
-   "gorsel": "gorseller/M542_G24.png",
-   "uyaran": "şema",
+   "kok": "I ve II dikdörtgenleri aynı büyüklüktedir. Defne, \"I'de daha çok kare var, demek ki I'in alanı daha büyüktür.\" diyor.",
+   "ilke": "Alan, dikdörtgeni boşluksuz ve üst üste gelmeden kaplayan birim karelerin sayısıdır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "I ve II'yi kaplayan birim kare sayılarını bulunuz.",
-     "beklenen": "I: 10 × 6 = 60; II: 5 × 3 = 15.",
+     "kok": "**I ve II'deki birim kare sayılarını bulunuz.**",
+     "beklenen": "I: 6 · 10 = 60, II: 3 · 5 = 15",
      "puan": 2,
+     "oy_no": "9.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («I – 10 × 6 = 60; II – 5 × 3 = 15») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "9.1. TAM PUAN (2 PUAN)",
+      "tam_cevap": "I: 6 · 10 = 60, II: 3 · 5 = 15",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız bir dikdörtgenin sayısını doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Bir büyük birim kareyi kaç küçük birim kare kaplar? Nasıl bulduğunuzu yazınız.",
-     "beklenen": "2 × 2 = 4 küçük kare; ya da 60 ÷ 15 = 4.",
-     "puan": 2,
+     "kok": "**Bir büyük karenin yerine kaç küçük kare geldiğini hesaplayınız.**",
+     "beklenen": "60 ÷ 15 = 4 (bir kenara 2, 2 · 2)",
+     "puan": 3,
+     "oy_no": "9.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («2 × 2 = 4 küçük kare») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "9.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "60 ÷ 15 = 4 (bir kenara 2, 2 · 2)",
+      "kismi": "KISMİ PUAN (1 PUAN): 60 ve 15'i karşılaştırıp farkı alan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Defne'nin görüşünü değerlendiriniz.",
-     "beklenen": "Defne haksızdır; farklı birimlerle ölçülen sayılar karşılaştırılamaz. II'yi küçük birimle ölçünce de 15 × 4 = 60 olur; alanlar eşittir.",
-     "puan": 3,
+     "kok": "**Defne'nin görüşünü bu sonucu kullanarak değerlendiriniz.**",
+     "beklenen": "Yanlıştır; I'in 4 karesi II'nin 1 karesi kadardır. 60 küçük kare ile 15 büyük kare aynı yüzeyi kaplar.",
+     "puan": 4,
+     "oy_no": "9.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Defne haksızdır; farklı birimlerle ölçülen sayılar…») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "9.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Yanlıştır; I'in 4 karesi II'nin 1 karesi kadardır. 60 küçük kare ile 15 büyük kare aynı yüzeyi kaplar.",
+      "kismi": "KISMİ PUAN (2 PUAN): \"Dikdörtgenler eş\" deyip birim büyüklüğünden söz etmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) I: 10 × 6 = 60; II: 5 × 3 = 15.; b) 2 × 2 = 4 küçük kare; ya da 60 ÷ 15 = 4.; c) Defne haksızdır; farklı birimlerle ölçülen sayılar karşılaştırılamaz. II'yi küçük birimle ölçünce de 15 × 4 = 60 olur; alanlar eşittir.",
-   "ilke": "Alan karşılaştırması aynı birimle yapılır.",
-   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
-   "surum": 1
+   "puan": 9,
+   "beklenen": "a) I: 6 · 10 = 60, II: 3 · 5 = 15; b) 60 ÷ 15 = 4 (bir kenara 2, 2 · 2); c) Yanlıştır; I'in 4 karesi II'nin 1 karesi kadardır. 60 küçük kare ile 15 büyük kare aynı yüzeyi kaplar.",
+   "gorsel": "gorseller/M542_G24.png",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
   },
   {
    "no": 10,
    "tur": "açık uçlu",
-   "puan": 7,
-   "zorluk": "orta",
+   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
+   "surum": 4,
+   "duzeltme": "onar",
    "oyss_kalip": "K14",
+   "kurgu": "KG6",
+   "zorluk": "kolay",
+   "uyaran": "görsel",
    "baglam": true,
+   "baglam_alani": "oda çizimi",
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki kareli kâğıtta her kare 1 birim karedir.",
-   "gorsel": "gorseller/O010.png",
-   "uyaran": "şema",
+   "kok": "Bir mimar, kareli kâğıda (her kare 1 m²) alanı 20 m² ve 4 satırlı bir oda çizecek, sonra odayı sağa doğru büyütecektir.",
+   "ilke": "Eş satırlardan oluşan dikdörtgende birim kare sayısı, satır sayısı ile bir satırdaki kare sayısının çarpımıdır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Kareli kâğıda alanı 20 birim kare olan ve 4 satırdan oluşan bir dikdörtgen çiziniz. Bu dikdörtgen kaç sütundan oluşur?",
-     "beklenen": "4 satır, 5 sütun (4 × 5 = 20).",
-     "puan": 2,
+     "kok": "**Odanın sütun sayısını bularak odayı çiziniz.**",
+     "beklenen": "20 ÷ 4 = 5 sütun; 4 · 5'lik dikdörtgen",
+     "puan": 3,
+     "oy_no": "10.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam": "10.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "20 ÷ 4 = 5 sütun; 4 · 5'lik dikdörtgen",
+      "kismi": "KISMİ PUAN (1 PUAN): Sütun sayısını bulup çizmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Çizdiğiniz dikdörtgenin sağına aynı uzunlukta 2 sütun ekleyiniz. Yeni dikdörtgenin alanını bulunuz.",
-     "beklenen": "4 × 7 = 28 birim kare.",
-     "puan": 2,
+     "kok": "**Sağa 2 sütun eklenince odanın yeni alanını hesaplayınız.**",
+     "beklenen": "4 · 7 = 28 m²",
+     "puan": 3,
+     "oy_no": "10.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam": "10.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "4 · 7 = 28 m²",
+      "kismi": "KISMİ PUAN (1 PUAN): 2 sütunun 8 m² eklediğini yazıp toplamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "İlk çizdiğiniz dikdörtgenin alanını 2 katına çıkarmak için satır sayısını değiştirmeden kaç sütun eklemek gerekir?",
-     "beklenen": "40 ÷ 4 = 10 sütun olmalı; 10 − 5 = 5 sütun eklenmelidir.",
+     "kok": "**Odanın alanının 2 katına çıkması için kaç sütun eklenmesi gerektiğini açıklayınız.**",
+     "beklenen": "5 sütun; 20 m² daha gerekir ve bir sütun 4 m²'dir.",
      "puan": 3,
+     "oy_no": "10.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam": "10.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "5 sütun; 20 m² daha gerekir ve bir sütun 4 m²'dir.",
+      "kismi": "KISMİ PUAN (1 PUAN): 40 m² gerektiğini bulup sütuna çevirmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 4 satır, 5 sütun (4 × 5 = 20).; b) 4 × 7 = 28 birim kare.; c) 40 ÷ 4 = 10 sütun olmalı; 10 − 5 = 5 sütun eklenmelidir.",
-   "ilke": "Model çizerek satır × sütun.",
-   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
-   "surum": 1
+   "puan": 9,
+   "beklenen": "a) 20 ÷ 4 = 5 sütun; 4 · 5'lik dikdörtgen; b) 4 · 7 = 28 m²; c) 5 sütun; 20 m² daha gerekir ve bir sütun 4 m²'dir.",
+   "gorsel": "gorseller/O010.png",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
   },
   {
    "no": 11,
    "tur": "açık uçlu",
-   "puan": 7,
-   "zorluk": "orta",
-   "oyss_kalip": "K15",
+   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
+   "surum": 4,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K8",
+   "kurgu": "KG8",
+   "zorluk": "zor",
+   "uyaran": "belge",
    "baglam": true,
+   "baglam_alani": "oyun alanı",
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki oda planında zemin eş kare karolarla döşenmiştir; zemine dikdörtgen biçiminde bir halı serilmiştir.",
-   "gorsel": "gorseller/M542_G10.png",
-   "uyaran": "şema",
+   "kok": "Okul yönetimi, oyun alanı zemini için aşağıdaki kuralları yayımlıyor. Zemin 1 m²'lik karolarla döşenecektir.",
+   "ilke": "Eş satırlardan oluşan dikdörtgende birim kare sayısı, satır sayısı ile bir satırdaki kare sayısının çarpımıdır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/011_belge.svg",
+   "cizim": {
+    "tur": "belge",
+    "tarif": "gorseller/011_belge.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Halının örttüğü karoların satır ve sütun sayısını yazarak halının alanını bulunuz.",
-     "beklenen": "4 satır, 6 sütun: 24 karo.",
-     "puan": 2,
+     "kok": "**6 satır, 7 sütunluk alanın kurallara uyup uymadığını belirleyiniz.**",
+     "beklenen": "Uyar; 42 m² ≥ 40 m² ve kısa yanda 6 ≥ 5 karo vardır.",
+     "puan": 3,
+     "oy_no": "11.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («4 satır, 6 sütun – 24 karo») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "11.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Uyar; 42 m² ≥ 40 m² ve kısa yanda 6 ≥ 5 karo vardır.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız alan kuralını denetleyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Odanın zemininde toplam kaç karo vardır?",
-     "beklenen": "12 × 8 = 96 karo.",
-     "puan": 2,
+     "kok": "**4 satır, 11 sütunluk alanın uymadığı kuralı açıklayınız.**",
+     "beklenen": "Alan 44 m² uyar; ancak 4 satır, 5 satırdan azdır.",
+     "puan": 3,
+     "oy_no": "11.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («12 × 8 = 96 karo») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "11.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Alan 44 m² uyar; ancak 4 satır, 5 satırdan azdır.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Uymaz\" deyip satır sayısını belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Bu halıdan kaç tane, üst üste gelmeden ve taşmadan zemine yan yana serilebilir? Planda yerlerini işaretleyerek gösteriniz.",
-     "beklenen": "4 tane; zemin 2 sütun × 2 satır hâlinde 6 × 4'lük dört bölüme ayrılır (4 × 24 = 96).",
-     "puan": 3,
+     "kok": "**Kurallara uyan ve en az karo isteyen bir alan tasarlayınız.**",
+     "beklenen": "5 satır, 8 sütun: 40 karo",
+     "puan": 4,
+     "oy_no": "11.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («4 tane») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "11.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "5 satır, 8 sütun: 40 karo",
+      "kismi": "KISMİ PUAN (2 PUAN): Kurallara uyan ama 40'tan çok karo isteyen bir alan yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 4 satır, 6 sütun: 24 karo.; b) 12 × 8 = 96 karo.; c) 4 tane; zemin 2 sütun × 2 satır hâlinde 6 × 4'lük dört bölüme ayrılır (4 × 24 = 96).",
-   "ilke": "İşaretleyerek alan karşılaştırma.",
-   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) Uyar; 42 m² ≥ 40 m² ve kısa yanda 6 ≥ 5 karo vardır.; b) Alan 44 m² uyar; ancak 4 satır, 5 satırdan azdır.; c) 5 satır, 8 sütun: 40 karo"
   },
   {
    "no": 12,
    "tur": "açık uçlu",
-   "puan": 7,
+   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
+   "surum": 5,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K15",
+   "kurgu": "KG16",
    "zorluk": "orta",
-   "oyss_kalip": "K16",
+   "uyaran": "model",
    "baglam": true,
+   "baglam_alani": "oda planı",
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki bahçe, her biri 1 m² olan kare parsellere ayrılmıştır. Bahçenin alanını bulmak için gereken adımlar karışık sırayla verilmiştir:\nA) Bulunan sayıyı m² birimiyle yaz.\nB) Bir satırdaki parselleri say.\nC) Satır sayısını say.\nD) Bulduğun iki sayıyı çarp.",
-   "gorsel": "gorseller/M542_G31.png",
-   "uyaran": "şema",
+   "kok": "Oda planında zemin eş karolarla döşelidir ve üç eşya karolara tam oturmaktadır.",
+   "ilke": "Alan, dikdörtgeni boşluksuz ve üst üste gelmeden kaplayan birim karelerin sayısıdır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/012_kareli.svg",
+   "cizim": {
+    "tur": "model",
+    "tarif": "gorseller/012_kareli.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Adımları doğru sıraya koyunuz. İki sayma adımı yer değiştirebiliyorsa bunu belirtiniz.",
-     "beklenen": "B, C, D, A ya da C, B, D, A (B ile C yer değiştirebilir).",
-     "puan": 2,
+     "kok": "**Yatağın, dolabın ve masanın örttüğü karo sayılarını bulunuz.**",
+     "beklenen": "Yatak 4 · 3 = 12, dolap 1 · 5 = 5, masa 2 · 2 = 4",
+     "puan": 3,
+     "oy_no": "12.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («B, C, D, A ya da C, B, D, A (B ile C yer değiştirebilir)») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "12.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Yatak 4 · 3 = 12, dolap 1 · 5 = 5, masa 2 · 2 = 4",
+      "kismi": "KISMİ PUAN (1 PUAN): Üç eşyadan en az birini doğru hesaplayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Adımları uygulayarak bahçenin alanını bulunuz.",
-     "beklenen": "Bir satırda 10, 5 satır: 10 × 5 = 50 m².",
-     "puan": 2,
+     "kok": "**Açıkta kalan karo sayısını hesaplayınız.**",
+     "beklenen": "7 · 10 = 70; 70 − 21 = 49",
+     "puan": 3,
+     "oy_no": "12.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Bir satırda 10, 5 satır – 10 × 5 = 50 m²») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "12.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "7 · 10 = 70; 70 − 21 = 49",
+      "kismi": "KISMİ PUAN (1 PUAN): Zemini 70 karo bulup eşyaları düşmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Aynı adımları kullanarak bahçenin ekilmemiş kısmının alanını bulunuz.",
-     "beklenen": "Bir satırda 4, 5 satır: 4 × 5 = 20 m².",
-     "puan": 3,
+     "kok": "**Odaya 6 satır, 6 sütunluk bir halının eşyaların yeri değiştirilmeden serilip serilemeyeceğini açıklayınız.**",
+     "beklenen": "Serilemez; açıkta 49 karo olsa da eşyalar arasında 6 · 6'lık boş dikdörtgen yoktur.",
+     "puan": 4,
+     "oy_no": "12.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Bir satırda 4, 5 satır – 4 × 5 = 20 m²») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "12.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Serilemez; açıkta 49 karo olsa da eşyalar arasında 6 · 6'lık boş dikdörtgen yoktur.",
+      "kismi": "KISMİ PUAN (2 PUAN): 36 ile 49'u karşılaştırıp boş yerin biçimini düşünmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) B, C, D, A ya da C, B, D, A (B ile C yer değiştirebilir).; b) Bir satırda 10, 5 satır: 10 × 5 = 50 m².; c) Bir satırda 4, 5 satır: 4 × 5 = 20 m².",
-   "ilke": "Alan bulma algoritması.",
-   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
-   "surum": 2
+   "puan": 10,
+   "beklenen": "a) Yatak 4 · 3 = 12, dolap 1 · 5 = 5, masa 2 · 2 = 4; b) 7 · 10 = 70; 70 − 21 = 49; c) Serilemez; açıkta 49 karo olsa da eşyalar arasında 6 · 6'lık boş dikdörtgen yoktur."
   },
   {
    "no": 13,
    "tur": "açık uçlu",
-   "puan": 7,
-   "zorluk": "zor",
-   "oyss_kalip": "K10",
+   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
+   "surum": 4,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K16",
+   "kurgu": "KG17",
+   "zorluk": "kolay",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "parselli bahçe",
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki mozaik pano eş kare karolardan oluşmaktadır. Karolar pembe, mavi, yeşil ve sarı renklidir.",
-   "gorsel": "gorseller/M542_G23.png",
-   "uyaran": "şema",
+   "kok": "Bir bahçıvan, eş kare parsellerin sayısını bulmak için dört adım yazmış ama kâğıdı yırtılınca adımlar karışmıştır: A) Satır sayısını say. B) Sonucu birim kare olarak yaz. C) Bir satırdaki parselleri say. D) İki sayıyı çarp.",
+   "ilke": "Eş satırlardan oluşan dikdörtgende birim kare sayısı, satır sayısı ile bir satırdaki kare sayısının çarpımıdır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Panoda toplam kaç karo vardır? Nasıl bulduğunuzu yazınız.",
-     "beklenen": "9 sütun, 5 satır: 9 × 5 = 45.",
-     "puan": 2,
+     "kok": "**Adımları uygun sıraya koyunuz.**",
+     "beklenen": "A, C, D, B (A ile C yer değiştirebilir)",
+     "puan": 3,
+     "oy_no": "13.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («9 sütun, 5 satır») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "13.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "A, C, D, B (A ile C yer değiştirebilir)",
+      "kismi": "KISMİ PUAN (1 PUAN): Çarpma ve yazma adımlarını doğru sıraya koyup sayma adımlarını sona yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Pembe karolar 13 tanedir. Pembe olmayan kaç karo vardır?",
-     "beklenen": "45 − 13 = 32.",
-     "puan": 2,
+     "kok": "**Adımları 5 satır ve 12 sütunluk bahçeye uygulayınız.**",
+     "beklenen": "5 · 12 = 60 birim kare",
+     "puan": 3,
+     "oy_no": "13.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («45 − 13 = 32») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "13.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "5 · 12 = 60 birim kare",
+      "kismi": "KISMİ PUAN (1 PUAN): İşlemi kurup birimi ya da sonucu yanlış yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Panonun altına aynı desenle satırlar eklenerek pano 9 sütun ve 7 satır yapılacaktır. Kaç karo daha gerekir?",
-     "beklenen": "9 × 7 = 63; 63 − 45 = 18 karo (ya da 2 × 9 = 18).",
-     "puan": 3,
+     "kok": "**Satırlardaki parsel sayıları farklı olsaydı D adımının neden kullanılamayacağını açıklayınız.**",
+     "beklenen": "Çarpma, her satırda eşit sayıda parsel varsa kullanılır; farklıysa satırlar tek tek toplanır.",
+     "puan": 4,
+     "oy_no": "13.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («9 × 7 = 63; 63 − 45 = 18 karo (ya da 2 × 9 = 18)») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "13.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Çarpma, her satırda eşit sayıda parsel varsa kullanılır; farklıysa satırlar tek tek toplanır.",
+      "kismi": "KISMİ PUAN (2 PUAN): \"Satırlar eşit değil\" deyip toplama yolunu yazmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 9 sütun, 5 satır: 9 × 5 = 45.; b) 45 − 13 = 32.; c) 9 × 7 = 63; 63 − 45 = 18 karo (ya da 2 × 9 = 18).",
-   "ilke": "Satır × sütun, çok adımlı.",
-   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) A, C, D, B (A ile C yer değiştirebilir); b) 5 · 12 = 60 birim kare; c) Çarpma, her satırda eşit sayıda parsel varsa kullanılır; farklıysa satırlar tek tek toplanır."
   },
   {
    "no": 14,
    "tur": "açık uçlu",
-   "puan": 7,
-   "zorluk": "orta",
+   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
+   "surum": 4,
+   "duzeltme": "onar",
    "oyss_kalip": "K2",
-   "baglam": true,
+   "kurgu": "KG12",
+   "zorluk": "orta",
+   "uyaran": "görsel",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki I ve II dikdörtgenleri eş büyüklüktedir; I küçük, II büyük birim karelerle kaplanmıştır. Emre, \"I'in alanı 32, II'nin alanı 8 olduğundan I'in alanı daha büyüktür.\" demiştir.",
-   "gorsel": "gorseller/M542_G03.png",
-   "uyaran": "şema",
+   "kok": "Emre, eş büyüklükteki I ve II dikdörtgenleri için \"I'in alanı 32, II'nin alanı 8; I, II'nin 4 katıdır.\" yazıyor.",
+   "ilke": "Alan, dikdörtgeni boşluksuz ve üst üste gelmeden kaplayan birim karelerin sayısıdır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Emre'nin hatasını açıklayınız.",
-     "beklenen": "Farklı büyüklükteki birimlerle bulunan sayıları karşılaştırmıştır; dikdörtgenler eştir.",
-     "puan": 2,
+     "kok": "**Emre'nin birimler konusunda gözden kaçırdığı şeyi açıklayınız.**",
+     "beklenen": "32 küçük, 8 ise büyük birim karenin sayısıdır; birimler farklı olduğundan sayılar doğrudan karşılaştırılamaz.",
+     "puan": 4,
+     "oy_no": "14.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Farklı büyüklükteki birimlerle bulunan sayıları…») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "14.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "32 küçük, 8 ise büyük birim karenin sayısıdır; birimler farklı olduğundan sayılar doğrudan karşılaştırılamaz.",
+      "kismi": "KISMİ PUAN (2 PUAN): \"Dikdörtgenler eş\" yazıp birimlerin farkını belirtmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Bir büyük birim kareyi kaç küçük birim kare kaplar?",
-     "beklenen": "2 × 2 = 4 küçük kare.",
-     "puan": 2,
+     "kok": "**II'nin alanını küçük birim kare cinsinden bulunuz.**",
+     "beklenen": "Bir büyük kare 4 küçük karedir: 8 · 4 = 32",
+     "puan": 3,
+     "oy_no": "14.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («2 × 2 = 4 küçük kare») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "14.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Bir büyük kare 4 küçük karedir: 8 · 4 = 32",
+      "kismi": "KISMİ PUAN (1 PUAN): Bir büyük karenin 4 küçük kare olduğunu bulup çarpmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "II. dikdörtgenin alanını küçük birim kare cinsinden bulunuz ve sonucu yorumlayınız.",
-     "beklenen": "8 × 4 = 32 küçük kare; I ile aynıdır, alanlar eşittir.",
+     "kok": "**Emre'nin cümlesini doğru biçimde yeniden yazınız.**",
+     "beklenen": "I ve II'nin alanları eşittir; II'nin bir karesi I'in 4 karesi kadardır.",
      "puan": 3,
+     "oy_no": "14.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («8 × 4 = 32 küçük kare») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "14.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "I ve II'nin alanları eşittir; II'nin bir karesi I'in 4 karesi kadardır.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız \"alanlar eşit\" yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) Farklı büyüklükteki birimlerle bulunan sayıları karşılaştırmıştır; dikdörtgenler eştir.; b) 2 × 2 = 4 küçük kare.; c) 8 × 4 = 32 küçük kare; I ile aynıdır, alanlar eşittir.",
-   "ilke": "Birim seçimi.",
-   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) 32 küçük, 8 ise büyük birim karenin sayısıdır; birimler farklı olduğundan sayılar doğrudan karşılaştırılamaz.; b) Bir büyük kare 4 küçük karedir: 8 · 4 = 32; c) I ve II'nin alanları eşittir; II'nin bir karesi I'in 4 karesi kadardır.",
+   "gorsel": "gorseller/M542_G03.png",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
   },
   {
    "no": 15,
    "tur": "açık uçlu",
-   "puan": 7,
-   "zorluk": "zor",
+   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
+   "surum": 5,
+   "duzeltme": "onar",
    "oyss_kalip": "K1",
+   "kurgu": "KG4",
+   "zorluk": "zor",
+   "uyaran": "görsel",
    "baglam": true,
+   "baglam_alani": "dört zemin",
    "kok_tipi": "olumlu",
-   "kok": "Tabloda dört zeminin döşeniş bilgileri verilmiştir. Her zemin eş kare karolarla döşenmektedir ve bazı karolar henüz yerleştirilmemiştir. Tablodaki bazı değerler hatalıdır.",
-   "gorsel": "gorseller/O015.png",
-   "uyaran": "tablo",
+   "kok": "Dört zeminin döşeme kayıtları tablodadır. Her zeminde satır · sütun, döşenmiş ve eksik karoların toplamına eşit olmalıdır.",
+   "ilke": "Eş satırlardan oluşan dikdörtgende birim kare sayısı, satır sayısı ile bir satırdaki kare sayısının çarpımıdır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Döşenmiş ve eksik karoların toplamını satır × sütun ile karşılaştırarak hatalı satırları belirleyiniz.",
-     "beklenen": "B (8 × 4 = 32, ama 30 + 4 = 34) ve D (9 × 4 = 36, ama 30 + 8 = 38).",
-     "puan": 3,
+     "kok": "**Kayıtları denetleyerek hatalı zeminleri bulunuz.**",
+     "beklenen": "B: 8 · 4 = 32, 30 + 4 = 34; D: 9 · 4 = 36, 30 + 8 = 38. B ve D hatalıdır.",
+     "puan": 4,
+     "oy_no": "15.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («B (8 × 4 = 32, ama 30 + 4 = 34) ve D (9 × 4 = 36, ama 30 +…») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "15.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "B: 8 · 4 = 32, 30 + 4 = 34; D: 9 · 4 = 36, 30 + 8 = 38. B ve D hatalıdır.",
+      "kismi": "KISMİ PUAN (2 PUAN): Hatalı zeminlerden yalnız birini işlemiyle gösteren cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Döşenmiş karo sayıları doğru ise B ve D satırlarındaki eksik karo sayılarını düzeltiniz.",
-     "beklenen": "B: 32 − 30 = 2; D: 36 − 30 = 6.",
-     "puan": 2,
+     "kok": "**Döşenmiş karo sayıları doğruysa B ve D'nin eksik karolarını düzeltiniz.**",
+     "beklenen": "B: 32 − 30 = 2, D: 36 − 30 = 6",
+     "puan": 3,
+     "oy_no": "15.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («B – 32 − 30 = 2; D – 36 − 30 = 6») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "15.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "B: 32 − 30 = 2, D: 36 − 30 = 6",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız bir zeminin eksik karosunu doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Düzeltilmiş tabloya göre en az karo eksiği olan zemin hangisidir?",
-     "beklenen": "B (2 karo).",
+     "kok": "**Zeminleri tamamlamak için alınacak karo sayısını hesaplayınız.**",
+     "beklenen": "4 + 2 + 6 + 6 = 18 karo",
      "puan": 2,
+     "oy_no": "15.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam": "15.3. TAM PUAN (2 PUAN)",
+      "tam_cevap": "4 + 2 + 6 + 6 = 18 karo",
+      "kismi": "KISMİ PUAN (1 PUAN): Düzeltilmemiş değerlerle toplayan (22) cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) B (8 × 4 = 32, ama 30 + 4 = 34) ve D (9 × 4 = 36, ama 30 + 8 = 38).; b) B: 32 − 30 = 2; D: 36 − 30 = 6.; c) B (2 karo).",
-   "ilke": "Toplam = satır × sütun = döşenmiş + eksik.",
-   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
-   "surum": 2
+   "puan": 9,
+   "beklenen": "a) B: 8 · 4 = 32, 30 + 4 = 34; D: 9 · 4 = 36, 30 + 8 = 38. B ve D hatalıdır.; b) B: 32 − 30 = 2, D: 36 − 30 = 6; c) 4 + 2 + 6 + 6 = 18 karo",
+   "gorsel": "gorseller/O015.png",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
   },
   {
    "no": 16,
    "tur": "açık uçlu",
-   "puan": 7,
-   "zorluk": "zor",
+   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
+   "surum": 4,
+   "duzeltme": "onar",
    "oyss_kalip": "K4",
+   "kurgu": "KG1",
+   "zorluk": "orta",
+   "uyaran": "görsel",
    "baglam": true,
+   "baglam_alani": "masa kaplama",
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki I, II ve III dikdörtgenleri eş büyüklüktedir ve her biri farklı bir birimle kaplanmıştır. Aynı büyüklükteki bir masanın üstü, bu birimlerden biriyle kaplanacaktır.",
-   "gorsel": "gorseller/M542_G19.png",
-   "uyaran": "şema",
+   "kok": "Eş büyüklükteki üç masa üstü I'de küçük kare, II'de büyük kare, III'te üçgen parçalarla kaplanmıştır.",
+   "ilke": "Alan, dikdörtgeni boşluksuz ve üst üste gelmeden kaplayan birim karelerin sayısıdır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "I, II ve III'te kaçar birim kullanıldığını bulunuz.",
-     "beklenen": "I: 6 × 4 = 24; II: 3 × 2 = 6; III: 6 kare × 2 = 12 üçgen.",
-     "puan": 2,
+     "kok": "**Her masada kullanılan parça sayısını bulunuz.**",
+     "beklenen": "I: 4 · 6 = 24, II: 2 · 3 = 6, III: 12",
+     "puan": 3,
+     "oy_no": "16.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («I – 6 × 4 = 24; II – 3 × 2 = 6; III – 6 kare × 2 = 12 üçgen») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "16.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "I: 4 · 6 = 24, II: 2 · 3 = 6, III: 12",
+      "kismi": "KISMİ PUAN (1 PUAN): Üç masadan en az birinin parça sayısını doğru yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Masanın en az sayıda parçayla kaplanması isteniyorsa hangi birim seçilmelidir? Gerekçesiyle yazınız.",
-     "beklenen": "II'deki büyük kare; birim büyüdükçe gereken parça sayısı azalır (6 parça).",
-     "puan": 2,
+     "kok": "**Bir üçgen parçanın kaç küçük kareye eşit alan kapladığını hesaplayınız.**",
+     "beklenen": "24 ÷ 12 = 2 küçük kare",
+     "puan": 3,
+     "oy_no": "16.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («II'deki büyük kare») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "16.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "24 ÷ 12 = 2 küçük kare",
+      "kismi": "KISMİ PUAN (1 PUAN): Aynı alanı 24 küçük kare ve 12 üçgenin kapladığını yazıp bölmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "III'teki bir üçgen birim, I'deki kaç küçük kareye eşittir? Açıklayınız.",
-     "beklenen": "Büyük kare 4 küçük kareye eşittir, üçgen büyük karenin yarısıdır: 2 küçük kare.",
+     "kok": "**En az parçayla kaplama isteyen birine hangi parçayı önereceğinizi gerekçesiyle yazınız.**",
+     "beklenen": "Büyük kare; birim büyüdükçe gereken parça sayısı azalır, yalnız 6 parça gerekir.",
      "puan": 3,
+     "oy_no": "16.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Büyük kare 4 küçük kareye eşittir, üçgen büyük karenin…») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "16.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Büyük kare; birim büyüdükçe gereken parça sayısı azalır, yalnız 6 parça gerekir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Büyük kareyi yazıp nedenini belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) I: 6 × 4 = 24; II: 3 × 2 = 6; III: 6 kare × 2 = 12 üçgen.; b) II'deki büyük kare; birim büyüdükçe gereken parça sayısı azalır (6 parça).; c) Büyük kare 4 küçük kareye eşittir, üçgen büyük karenin yarısıdır: 2 küçük kare.",
-   "ilke": "Birim seçimi ve gerekçe.",
-   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
-   "surum": 1
+   "puan": 9,
+   "beklenen": "a) I: 4 · 6 = 24, II: 2 · 3 = 6, III: 12; b) 24 ÷ 12 = 2 küçük kare; c) Büyük kare; birim büyüdükçe gereken parça sayısı azalır, yalnız 6 parça gerekir.",
+   "gorsel": "gorseller/M542_G19.png",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
   },
   {
    "no": 17,
    "tur": "açık uçlu",
-   "puan": 6,
-   "zorluk": "kolay",
-   "oyss_kalip": "K6",
+   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
+   "surum": 4,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K10",
+   "kurgu": "KG15",
+   "zorluk": "zor",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "meydan",
    "kok_tipi": "olumlu",
-   "kok": "Şekilde alanı 1 cm² olan bir birim kare ile kenar uzunlukları verilen bir dikdörtgen vardır. Bir cetvel ve 1 cm²lik kare kâğıtlar kullanılarak aşağıdaki sorular yanıtlanacaktır.",
-   "gorsel": "gorseller/M542_G18.png",
-   "uyaran": "şema",
+   "kok": "Bir belediye, meydanın 1 m²'lik taşlarla kaplanmasını üç ekibe paylaştırıyor. Ekiplerin döşediği taş sayıları grafiktedir; meydan 12 sütundur ve tamamen kaplanmıştır.",
+   "ilke": "Eş satırlardan oluşan dikdörtgende birim kare sayısı, satır sayısı ile bir satırdaki kare sayısının çarpımıdır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/017_sutun.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/017_sutun.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Dikdörtgenin bir satırına 1 cm²lik kâğıtlardan kaç tane sığar? Kaç satır oluşur?",
-     "beklenen": "Bir satıra 7, 4 satır.",
+     "kok": "**Meydanın alanını bulunuz.**",
+     "beklenen": "48 + 36 + 60 = 144 m²",
      "puan": 2,
+     "oy_no": "17.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Bir satıra 7, 4 satır») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "17.1. TAM PUAN (2 PUAN)",
+      "tam_cevap": "48 + 36 + 60 = 144 m²",
+      "kismi": "KISMİ PUAN (1 PUAN): Üç sayıyı doğru okuyup toplamada hata yapan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Dikdörtgenin alanını bulunuz.",
-     "beklenen": "7 × 4 = 28 cm².",
+     "kok": "**Meydanın satır sayısını hesaplayınız.**",
+     "beklenen": "144 ÷ 12 = 12 satır",
      "puan": 2,
+     "oy_no": "17.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («7 × 4 = 28 cm²») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "17.2. TAM PUAN (2 PUAN)",
+      "tam_cevap": "144 ÷ 12 = 12 satır",
+      "kismi": "KISMİ PUAN (1 PUAN): 144'ü 12'ye böleceğini yazıp sonucu yanlış bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Dikdörtgen uzun kenarlarına paralel bir çizgiyle iki eş dikdörtgene ayrılırsa her birinin kenarları ve alanı ne olur?",
-     "beklenen": "7 cm ve 2 cm; 7 × 2 = 14 cm².",
-     "puan": 2,
+     "kok": "**Her ekip tam satırlar döşediyse ekiplerin satır sayılarını karşılaştırınız.**",
+     "beklenen": "A 4, B 3, C 5 satır; en çok C, en az B döşemiştir.",
+     "puan": 3,
+     "oy_no": "17.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İstenen 2 öğeden her doğru öğe için 1 puan verilir (beklenen öğeler «7 cm ve 2 cm; 7 × 2 = 14 cm²»).",
+      "tam": "17.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "A 4, B 3, C 5 satır; en çok C, en az B döşemiştir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız bir ekibin satır sayısını bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) Bir satıra 7, 4 satır.; b) 7 × 4 = 28 cm².; c) 7 cm ve 2 cm; 7 × 2 = 14 cm².",
-   "ilke": "Araçla ölçüp alan bulma.",
-   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
-   "surum": 1
+   "puan": 7,
+   "beklenen": "a) 48 + 36 + 60 = 144 m²; b) 144 ÷ 12 = 12 satır; c) A 4, B 3, C 5 satır; en çok C, en az B döşemiştir."
   },
   {
    "no": 18,
    "tur": "açık uçlu",
-   "puan": 7,
-   "zorluk": "zor",
+   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
+   "surum": 4,
+   "duzeltme": "onar",
    "oyss_kalip": "K7",
-   "baglam": true,
+   "kurgu": "KG13",
+   "zorluk": "orta",
+   "uyaran": "görsel",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki kareli kâğıtta her kare 1 birim karedir. Kâğıt 10 sütun ve 8 satır kareden oluşmaktadır. Kâğıda, kenarları kare çizgileri üzerinde olan ve alanı 24 birim kare olan dikdörtgenler çizilecektir.",
-   "gorsel": "gorseller/O018.png",
-   "uyaran": "şema",
+   "kok": "Kareli kâğıtta her kare 1 birim karedir; kâğıt 8 satır, 10 sütundur.",
+   "ilke": "Eş satırlardan oluşan dikdörtgende birim kare sayısı, satır sayısı ile bir satırdaki kare sayısının çarpımıdır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Kâğıda sığan, alanı 24 birim kare olan bütün dikdörtgenlerin sütun ve satır sayılarını yazınız.",
-     "beklenen": "3 sütun × 8 satır, 4 × 6, 6 × 4, 8 × 3.",
-     "puan": 3,
+     "kok": "**Kâğıda sığan ve alanı 24 birim kare olan dikdörtgenleri satır ve sütun sayılarıyla yazınız.**",
+     "beklenen": "3 · 8, 4 · 6, 6 · 4, 8 · 3 (döndürülmüşler aynı sayılırsa 3-8 ve 4-6)",
+     "puan": 4,
+     "oy_no": "18.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («3 sütun × 8 satır, 4 × 6, 6 × 4, 8 × 3») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "18.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "3 · 8, 4 · 6, 6 · 4, 8 · 3 (döndürülmüşler aynı sayılırsa 3-8 ve 4-6)",
+      "kismi": "KISMİ PUAN (2 PUAN): Uygun dikdörtgenlerden yalnız birini yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "12 sütun ve 2 satırlık dikdörtgen neden çizilemez? 2 sütun ve 12 satırlık dikdörtgen çizilebilir mi?",
-     "beklenen": "Kâğıtta 10 sütun vardır, 12 sütun sığmaz; kâğıtta 8 satır vardır, 12 satır da sığmaz.",
-     "puan": 2,
+     "kok": "**2 satır, 12 sütunluk dikdörtgenin neden çizilemediğini açıklayınız.**",
+     "beklenen": "Kâğıtta 10 sütun vardır; 12 sütun sığmaz.",
+     "puan": 3,
+     "oy_no": "18.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Kâğıtta 10 sütun vardır, 12 sütun sığmaz») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "18.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Kâğıtta 10 sütun vardır; 12 sütun sığmaz.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Sığmaz\" yazıp 10 ile 12'yi karşılaştırmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Bulduğunuz dikdörtgenlerden biçimi kareye en çok benzeyen hangisidir? Neden?",
-     "beklenen": "4 × 6 (ya da 6 × 4); satır ve sütun sayıları arasındaki fark en azdır.",
+     "kok": "**Kâğıda sığan en geniş alanlı kareyi bulunuz.**",
+     "beklenen": "8 · 8 = 64 birim kare",
      "puan": 2,
+     "oy_no": "18.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («4 × 6 (ya da 6 × 4)») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "18.3. TAM PUAN (2 PUAN)",
+      "tam_cevap": "8 · 8 = 64 birim kare",
+      "kismi": "KISMİ PUAN (1 PUAN): Kenarı 8 bulup alanı hesaplamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 3 sütun × 8 satır, 4 × 6, 6 × 4, 8 × 3.; b) Kâğıtta 10 sütun vardır, 12 sütun sığmaz; kâğıtta 8 satır vardır, 12 satır da sığmaz.; c) 4 × 6 (ya da 6 × 4); satır ve sütun sayıları arasındaki fark en azdır.",
-   "ilke": "Sınırlı ortamda sistematik üretim.",
-   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
-   "surum": 1
+   "puan": 9,
+   "beklenen": "a) 3 · 8, 4 · 6, 6 · 4, 8 · 3 (döndürülmüşler aynı sayılırsa 3-8 ve 4-6); b) Kâğıtta 10 sütun vardır; 12 sütun sığmaz.; c) 8 · 8 = 64 birim kare",
+   "gorsel": "gorseller/O018.png",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
   },
   {
    "no": 19,
    "tur": "açık uçlu",
-   "puan": 7,
-   "zorluk": "orta",
+   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
+   "surum": 4,
+   "duzeltme": "onar",
    "oyss_kalip": "K8",
+   "kurgu": "KG8",
+   "zorluk": "orta",
+   "uyaran": "görsel",
    "baglam": true,
+   "baglam_alani": "pul kulübü",
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki pul tabakasındaki pullar eş büyüklüktedir; tabakanın bir köşesinden bazı pullar koparılmıştır. Bir pul kulübü, tabakalar için aşağıdaki kuralları belirlemiştir.",
-   "gorsel": "gorseller/M542_G35.png",
-   "belge": {
-    "baslik": "Pul kulübü kuralları",
-    "satirlar": [
-     "1. Tabaka dikdörtgen biçiminde olmalıdır.",
-     "2. Tabakada en az 3 satır olmalıdır.",
-     "3. Bir tabakada en çok 30 pul bulunmalıdır."
-    ]
-   },
-   "uyaran": "şema",
+   "kok": "Bir pul kulübü, takasa getirilen dikdörtgen tabakaların en az 25 pul içermesini ve hiçbir satırında eksik olmamasını şart koşuyor. Çizimdeki tabakanın bir köşesinden pullar koparılmıştır.",
+   "ilke": "Eş satırlardan oluşan dikdörtgende birim kare sayısı, satır sayısı ile bir satırdaki kare sayısının çarpımıdır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Şekildeki tabaka, pullar koparılmadan önce kurallara uygun muydu? Açıklayınız.",
-     "beklenen": "7 × 4 = 28 pul; dikdörtgen, 4 satır (≥ 3), 28 ≤ 30: uygundu.",
-     "puan": 2,
+     "kok": "**Koparılmadan önceki pul sayısını bularak tabakanın şartlara uyup uymadığını belirleyiniz.**",
+     "beklenen": "4 · 7 = 28 pul; 28 ≥ 25 olduğundan uyar.",
+     "puan": 3,
+     "oy_no": "19.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («7 × 4 = 28 pul») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "19.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "4 · 7 = 28 pul; 28 ≥ 25 olduğundan uyar.",
+      "kismi": "KISMİ PUAN (1 PUAN): 28'i bulup şartla karşılaştırmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Pullar koparıldıktan sonra tabaka kurallara uygun mudur? Açıklayınız.",
-     "beklenen": "Hayır; köşesi eksik olduğu için artık dikdörtgen biçiminde değildir (24 pul kalmıştır).",
-     "puan": 2,
+     "kok": "**Şimdiki tabakanın neden kabul edilmeyeceğini iki şartı da kullanarak açıklayınız.**",
+     "beklenen": "24 pul kalmıştır, 25'ten azdır; ayrıca iki satırda eksik vardır.",
+     "puan": 4,
+     "oy_no": "19.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Hayır») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "19.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "24 pul kalmıştır, 25'ten azdır; ayrıca iki satırda eksik vardır.",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız bir şartı kullanan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Kurallara uygun ve tam 30 pul içeren iki farklı tabakanın satır ve sütun sayısını yazınız.",
-     "beklenen": "Örneğin 3 satır × 10 sütun, 5 satır × 6 sütun (6 satır × 5 sütun da olur).",
-     "puan": 3,
+     "kok": "**Eksik satırlar tamamen çıkarılırsa kalan pul sayısını bulunuz.**",
+     "beklenen": "2 satır kalır: 2 · 7 = 14 pul",
+     "puan": 2,
+     "oy_no": "19.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («3 satır × 10 sütun, 5 satır × 6 sütun (6 satır × 5 sütun da…») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "19.3. TAM PUAN (2 PUAN)",
+      "tam_cevap": "2 satır kalır: 2 · 7 = 14 pul",
+      "kismi": "KISMİ PUAN (1 PUAN): Kalan satırları sayıp pul sayısını bulmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 7 × 4 = 28 pul; dikdörtgen, 4 satır (≥ 3), 28 ≤ 30: uygundu.; b) Hayır; köşesi eksik olduğu için artık dikdörtgen biçiminde değildir (24 pul kalmıştır).; c) Örneğin 3 satır × 10 sütun, 5 satır × 6 sütun (6 satır × 5 sütun da olur).",
-   "ilke": "Kurallara göre denetleme.",
-   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
-   "surum": 1
+   "puan": 9,
+   "beklenen": "a) 4 · 7 = 28 pul; 28 ≥ 25 olduğundan uyar.; b) 24 pul kalmıştır, 25'ten azdır; ayrıca iki satırda eksik vardır.; c) 2 satır kalır: 2 · 7 = 14 pul",
+   "gorsel": "gorseller/M542_G35.png",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
   },
   {
    "no": 20,
    "tur": "açık uçlu",
-   "puan": 7,
-   "zorluk": "kolay",
+   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
+   "surum": 4,
+   "duzeltme": "onar",
    "oyss_kalip": "K9",
-   "baglam": true,
+   "kurgu": "KG14",
+   "zorluk": "kolay",
+   "uyaran": "görsel",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki dikdörtgenin ilk satırına ve ilk sütununa numaralandırılmış birim kareler yerleştirilmiştir. Deniz şu kuralı yazmıştır: \"Dikdörtgenin alanını bulmak için ilk satırdaki son numara ile ilk sütundaki son numara çarpılır.\"",
-   "gorsel": "gorseller/M542_G20.png",
-   "uyaran": "şema",
+   "kok": "Deniz'in kuralı: \"İlk satırdaki son numara ile ilk sütundaki son numarayı çarp.\" Çizimde ilk satır ve ilk sütundaki birim kareler numaralandırılmıştır.",
+   "ilke": "Eş satırlardan oluşan dikdörtgende birim kare sayısı, satır sayısı ile bir satırdaki kare sayısının çarpımıdır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Deniz'in kuralını uygulayarak dikdörtgenin alanını bulunuz.",
-     "beklenen": "8 × 5 = 40 birim kare.",
+     "kok": "**Kuralı uygulayarak dikdörtgenin alanını bulunuz.**",
+     "beklenen": "8 · 5 = 40 birim kare",
      "puan": 2,
+     "oy_no": "20.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («8 × 5 = 40 birim kare») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "20.1. TAM PUAN (2 PUAN)",
+      "tam_cevap": "8 · 5 = 40 birim kare",
+      "kismi": "KISMİ PUAN (1 PUAN): 8 ve 5'i yazıp toplayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Bu kuralın neden doğru sonuç verdiğini açıklayınız.",
-     "beklenen": "İlk satırdaki son numara bir satırdaki kare sayısını, ilk sütundaki son numara satır sayısını gösterir; her satırda eşit sayıda kare vardır.",
-     "puan": 3,
+     "kok": "**Köşedeki 1 numaralı karenin iki sayımda da kullanılmasının neden sorun olmadığını açıklayınız.**",
+     "beklenen": "Kareler toplanmaz; son numaralar satırdaki kare sayısını ve satır sayısını verir, köşe ikisinde de bulunur.",
+     "puan": 4,
+     "oy_no": "20.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («İlk satırdaki son numara bir satırdaki kare sayısını, ilk…») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "20.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Kareler toplanmaz; son numaralar satırdaki kare sayısını ve satır sayısını verir, köşe ikisinde de bulunur.",
+      "kismi": "KISMİ PUAN (2 PUAN): Numaraların satır ve sütun sayısını verdiğini yazıp köşeyi açıklamayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "İlk satırdaki son numara 12, ilk sütundaki son numara 7 olan bir dikdörtgenin alanını bulunuz.",
-     "beklenen": "12 × 7 = 84 birim kare.",
+     "kok": "**Son numaraları 12 ve 7 olan dikdörtgenin alanını hesaplayınız.**",
+     "beklenen": "12 · 7 = 84 birim kare",
      "puan": 2,
+     "oy_no": "20.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («12 × 7 = 84 birim kare») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "20.3. TAM PUAN (2 PUAN)",
+      "tam_cevap": "12 · 7 = 84 birim kare",
+      "kismi": "KISMİ PUAN (1 PUAN): Çarpmayı kurup sonucu yanlış bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 8 × 5 = 40 birim kare.; b) İlk satırdaki son numara bir satırdaki kare sayısını, ilk sütundaki son numara satır sayısını gösterir; her satırda eşit sayıda kare vardır.; c) 12 × 7 = 84 birim kare.",
-   "ilke": "Kuralı uygulama ve gerekçelendirme.",
-   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
-   "surum": 1
+   "puan": 8,
+   "beklenen": "a) 8 · 5 = 40 birim kare; b) Kareler toplanmaz; son numaralar satırdaki kare sayısını ve satır sayısını verir, köşe ikisinde de bulunur.; c) 12 · 7 = 84 birim kare",
+   "gorsel": "gorseller/M542_G20.png",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
   },
   {
    "no": 21,
    "tur": "açık uçlu",
-   "puan": 7,
-   "zorluk": "orta",
+   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
+   "surum": 4,
+   "duzeltme": "onar",
    "oyss_kalip": "K13",
+   "kurgu": "KG9",
+   "zorluk": "orta",
+   "uyaran": "görsel",
    "baglam": true,
+   "baglam_alani": "mürekkep lekesi",
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki zemin eş kare karolarla döşenmiştir; zeminin bir kısmına mürekkep dökülmüştür. Kerem, \"Lekenin altındaki karoları göremediğimiz için zemindeki toplam karo sayısını bulamayız.\" demiştir.",
-   "gorsel": "gorseller/M542_G22.png",
-   "uyaran": "şema",
+   "kok": "Eş karolu zemine mürekkep dökülmüştür. Kerem, \"Lekenin altını göremediğimiz için toplam karo sayısı bulunamaz.\" diyor.",
+   "ilke": "Eş satırlardan oluşan dikdörtgende birim kare sayısı, satır sayısı ile bir satırdaki kare sayısının çarpımıdır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Zemindeki satır ve sütun sayılarını yazınız.",
-     "beklenen": "6 satır, 10 sütun.",
-     "puan": 2,
+     "kok": "**Kerem'in görüşünün doğru olup olmadığını zeminden okuduğunuz iki sayıyla değerlendiriniz.**",
+     "beklenen": "Doğru değildir; kenarlardan 6 satır ve 10 sütun okunur, 6 · 10 = 60 karo vardır.",
+     "puan": 4,
+     "oy_no": "21.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («6 satır, 10 sütun») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "21.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Doğru değildir; kenarlardan 6 satır ve 10 sütun okunur, 6 · 10 = 60 karo vardır.",
+      "kismi": "KISMİ PUAN (2 PUAN): Satır ve sütun sayılarını okuyup görüşü değerlendirmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Zemindeki toplam karo sayısını bulunuz.",
-     "beklenen": "10 × 6 = 60.",
-     "puan": 2,
+     "kok": "**Lekenin hangi durumda bu yöntemi gerçekten engelleyeceğini açıklayınız.**",
+     "beklenen": "Bir satırın ya da bir sütunun tamamı sayılamazsa; örneğin leke sağ kenar ile bütün satır sonlarını kapatsaydı.",
+     "puan": 4,
+     "oy_no": "21.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («10 × 6 = 60») hesaplama hatası yapan cevaba 1 puan verilir.",
-      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
-     }
-    },
-    {
-     "label": "c",
-     "kok": "Kerem'in görüşünü değerlendiriniz.",
-     "beklenen": "Kerem haksızdır; kenarlardaki karolardan satır ve sütun sayısı bulunur, satır × sütun ile karoların hepsi sayılmadan toplam bulunur.",
-     "puan": 3,
-     "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Kerem haksızdır») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "21.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Bir satırın ya da bir sütunun tamamı sayılamazsa; örneğin leke sağ kenar ile bütün satır sonlarını kapatsaydı.",
+      "kismi": "KISMİ PUAN (2 PUAN): \"Leke büyük olsaydı\" deyip satır ya da sütunun sayılamamasından söz etmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 6 satır, 10 sütun.; b) 10 × 6 = 60.; c) Kerem haksızdır; kenarlardaki karolardan satır ve sütun sayısı bulunur, satır × sütun ile karoların hepsi sayılmadan toplam bulunur.",
-   "ilke": "Satır × sütun ile görünmeyeni hesaplama.",
-   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
-   "surum": 1
+   "puan": 8,
+   "beklenen": "a) Doğru değildir; kenarlardan 6 satır ve 10 sütun okunur, 6 · 10 = 60 karo vardır.; b) Bir satırın ya da bir sütunun tamamı sayılamazsa; örneğin leke sağ kenar ile bütün satır sonlarını kapatsaydı.",
+   "gorsel": "gorseller/M542_G22.png",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
   },
   {
    "no": 22,
    "tur": "açık uçlu",
-   "puan": 6,
-   "zorluk": "kolay",
+   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
+   "surum": 4,
+   "duzeltme": "onar",
    "oyss_kalip": "K14",
+   "kurgu": "KG2",
+   "zorluk": "orta",
+   "uyaran": "görsel",
    "baglam": true,
+   "baglam_alani": "kasa altlığı",
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki kareli kâğıtta her kare 1 birim karedir.",
-   "gorsel": "gorseller/O022.png",
-   "uyaran": "şema",
+   "kok": "Marketteki kasa altlığı kareli kâğıda çizilecektir (her kare 1 dm²). Altlık 3 satır, 7 sütundur; içinde 2 satır, 3 sütunluk bir kesik bulunacaktır.",
+   "ilke": "Alan, dikdörtgeni boşluksuz ve üst üste gelmeden kaplayan birim karelerin sayısıdır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Kareli kâğıda 3 satır ve 7 sütundan oluşan bir dikdörtgen çiziniz. Alanını bulunuz.",
-     "beklenen": "3 × 7 = 21 birim kare.",
-     "puan": 2,
+     "kok": "**Altlığı ve kesiği çiziniz.**",
+     "beklenen": "3 · 7'lik dikdörtgen ve içinde 2 · 3'lük dikdörtgen",
+     "puan": 3,
+     "oy_no": "22.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam": "22.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "3 · 7'lik dikdörtgen ve içinde 2 · 3'lük dikdörtgen",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız dış dikdörtgeni doğru çizen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Çizdiğiniz dikdörtgenin içine 2 satır ve 3 sütundan oluşan bir halı modeli çiziniz. Halının alanını bulunuz.",
-     "beklenen": "2 × 3 = 6 birim kare.",
-     "puan": 2,
+     "kok": "**Kesikten sonra kalan alanı hesaplayınız.**",
+     "beklenen": "21 − 6 = 15 dm²",
+     "puan": 3,
+     "oy_no": "22.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam": "22.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "21 − 6 = 15 dm²",
+      "kismi": "KISMİ PUAN (1 PUAN): 21 ve 6'yı bulup çıkarmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Dikdörtgenin halıyla örtülmeyen kısmının alanını bulunuz.",
-     "beklenen": "21 − 6 = 15 birim kare.",
-     "puan": 2,
+     "kok": "**Kesiğin yeri değiştirilince kalan alanın değişip değişmeyeceğini açıklayınız.**",
+     "beklenen": "Değişmez; çıkarılan kare sayısı her yerde 6'dır.",
+     "puan": 3,
+     "oy_no": "22.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («21 − 6 = 15 birim kare») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "22.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Değişmez; çıkarılan kare sayısı her yerde 6'dır.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Değişmez\" yazıp gerekçe göstermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 3 × 7 = 21 birim kare.; b) 2 × 3 = 6 birim kare.; c) 21 − 6 = 15 birim kare.",
-   "ilke": "Model çizerek alan.",
-   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
-   "surum": 1
+   "puan": 9,
+   "beklenen": "a) 3 · 7'lik dikdörtgen ve içinde 2 · 3'lük dikdörtgen; b) 21 − 6 = 15 dm²; c) Değişmez; çıkarılan kare sayısı her yerde 6'dır.",
+   "gorsel": "gorseller/O022.png",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
   },
   {
    "no": 23,
    "tur": "açık uçlu",
-   "puan": 7,
-   "zorluk": "orta",
-   "oyss_kalip": "K15",
+   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
+   "surum": 4,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K6",
+   "kurgu": "KG15",
+   "zorluk": "zor",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "kitap ayracı",
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki tasarım yazılımının ekranında bir dikdörtgen eş birim karelere bölünmüş ve bazı birim kareler boyanmıştır.",
-   "gorsel": "gorseller/M542_G09.png",
-   "uyaran": "şema",
+   "kok": "Fatma, 1 cm²'lik kâğıtlarla kenarları 9 cm ve 5 cm olan bir ayraç kaplıyor. Kâğıtlar 8'li şeritler hâlindedir; şeritler kesilebilir.",
+   "ilke": "Eş satırlardan oluşan dikdörtgende birim kare sayısı, satır sayısı ile bir satırdaki kare sayısının çarpımıdır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Boyalı birim kareleri işaretleyerek sayınız. Kaç tanedir?",
-     "beklenen": "İlk 3 sütun (15) ve ilk satırın kalan 5 karesi: 20.",
+     "kok": "**Ayraç için gereken kare kâğıt sayısını bulunuz.**",
+     "beklenen": "5 · 9 = 45",
      "puan": 2,
+     "oy_no": "23.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam": "23.1. TAM PUAN (2 PUAN)",
+      "tam_cevap": "5 · 9 = 45",
+      "kismi": "KISMİ PUAN (1 PUAN): 5 · 9 işlemini kurup sonucu yanlış bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Boyasız birim kare sayısını bulunuz.",
-     "beklenen": "8 × 5 = 40; 40 − 20 = 20.",
-     "puan": 2,
+     "kok": "**Alınması gereken en az şerit sayısını hesaplayınız.**",
+     "beklenen": "45 ÷ 8 = 5, 5 artar; 6 şerit",
+     "puan": 3,
+     "oy_no": "23.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam": "23.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "45 ÷ 8 = 5, 5 artar; 6 şerit",
+      "kismi": "KISMİ PUAN (1 PUAN): Bölmeyi yapıp 5 şerit yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Boyasız bölüm bir dikdörtgen midir? Satır ve sütun sayısını yazarak alanını çarpma ile doğrulayınız.",
-     "beklenen": "Evet; 4 satır, 5 sütun: 5 × 4 = 20.",
+     "kok": "**Artan kâğıtlarla kaplanabilecek dikdörtgenlerin kenarlarını yazınız.**",
+     "beklenen": "48 − 45 = 3 kâğıt artar; yalnız 1 cm'ye 3 cm'lik dikdörtgen kaplanır.",
      "puan": 3,
+     "oy_no": "23.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam": "23.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "48 − 45 = 3 kâğıt artar; yalnız 1 cm'ye 3 cm'lik dikdörtgen kaplanır.",
+      "kismi": "KISMİ PUAN (1 PUAN): Artan kâğıdı 3 bulup dikdörtgeni yazmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) İlk 3 sütun (15) ve ilk satırın kalan 5 karesi: 20.; b) 8 × 5 = 40; 40 − 20 = 20.; c) Evet; 4 satır, 5 sütun: 5 × 4 = 20.",
-   "ilke": "İşaretleyerek sayma ve doğrulama.",
-   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
-   "surum": 1
+   "puan": 8,
+   "beklenen": "a) 5 · 9 = 45; b) 45 ÷ 8 = 5, 5 artar; 6 şerit; c) 48 − 45 = 3 kâğıt artar; yalnız 1 cm'ye 3 cm'lik dikdörtgen kaplanır."
   },
   {
    "no": 24,
    "tur": "açık uçlu",
-   "puan": 7,
-   "zorluk": "orta",
+   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
+   "surum": 5,
+   "duzeltme": "onar",
    "oyss_kalip": "K16",
-   "baglam": true,
+   "kurgu": "KG4",
+   "zorluk": "orta",
+   "uyaran": "görsel",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki dikdörtgenin yalnızca ilk satırı ve ilk sütunu eş birim karelerle döşenmiştir. Dikdörtgenin tamamını döşemek için kaç birim kare daha gerektiğini bulma adımları karışık verilmiştir:\nA) İlk sütundaki birim kareleri say.\nB) İlk satırdaki birim kareleri say.\nC) Bu iki sayıyı çarparak alanı bul.\nD) Alandan, şu anda görülen birim kare sayısını çıkar.",
-   "gorsel": "gorseller/M542_G02.png",
-   "uyaran": "şema",
+   "kok": "İlk satırı ve ilk sütunu döşeli dikdörtgenin tamamlanması için gereken kare sayısını arayan bir öğrenci, son adımda \"21 − 10 = 11\" yazmıştır.",
+   "ilke": "Eş satırlardan oluşan dikdörtgende birim kare sayısı, satır sayısı ile bir satırdaki kare sayısının çarpımıdır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Adımları doğru sıraya koyunuz. İki sayma adımı yer değiştirebiliyorsa bunu belirtiniz.",
-     "beklenen": "B, A, C, D ya da A, B, C, D (A ile B yer değiştirebilir).",
-     "puan": 2,
+     "kok": "**Öğrencinin 10 sayısını nasıl bulduğunu açıklayınız.**",
+     "beklenen": "Üst satırdaki 7 ile sol sütundaki 3 kareyi toplamış, köşedeki kareyi iki kez saymıştır.",
+     "puan": 4,
+     "oy_no": "24.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («B, A, C, D ya da A, B, C, D (A ile B yer değiştirebilir)») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "24.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Üst satırdaki 7 ile sol sütundaki 3 kareyi toplamış, köşedeki kareyi iki kez saymıştır.",
+      "kismi": "KISMİ PUAN (2 PUAN): 7 + 3 = 10 yazıp köşedeki ortak kareyi belirtmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Adımları uygulayarak dikdörtgenin alanını ve gereken birim kare sayısını bulunuz.",
-     "beklenen": "7 × 3 = 21; görünen 7 + 2 = 9; 21 − 9 = 12.",
+     "kok": "**Gereken kare sayısını doğru biçimde hesaplayınız.**",
+     "beklenen": "Döşeli 9 kare; 21 − 9 = 12",
      "puan": 3,
+     "oy_no": "24.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («7 × 3 = 21; görünen 7 + 2 = 9; 21 − 9 = 12») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "24.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Döşeli 9 kare; 21 − 9 = 12",
+      "kismi": "KISMİ PUAN (1 PUAN): Döşeli kareleri 9 bulup çıkarmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Bir öğrenci D adımında 21 − 10 = 11 bulmuştur. Hatasını açıklayınız.",
-     "beklenen": "Köşedeki kareyi hem satırda hem sütunda saymıştır; görünen kare 9'dur.",
-     "puan": 2,
+     "kok": "**Boş kalan bölümün satır ve sütun sayısını yazarak sonucunuzu denetleyiniz.**",
+     "beklenen": "2 satır, 6 sütun: 2 · 6 = 12",
+     "puan": 3,
+     "oy_no": "24.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Köşedeki kareyi hem satırda hem sütunda saymıştır») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "24.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "2 satır, 6 sütun: 2 · 6 = 12",
+      "kismi": "KISMİ PUAN (1 PUAN): 2 satırı ya da 6 sütunu doğru yazıp çarpmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) B, A, C, D ya da A, B, C, D (A ile B yer değiştirebilir).; b) 7 × 3 = 21; görünen 7 + 2 = 9; 21 − 9 = 12.; c) Köşedeki kareyi hem satırda hem sütunda saymıştır; görünen kare 9'dur.",
-   "ilke": "Adımları sıralama ve uygulama.",
-   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
-   "surum": 2
+   "puan": 10,
+   "beklenen": "a) Üst satırdaki 7 ile sol sütundaki 3 kareyi toplamış, köşedeki kareyi iki kez saymıştır.; b) Döşeli 9 kare; 21 − 9 = 12; c) 2 satır, 6 sütun: 2 · 6 = 12",
+   "gorsel": "gorseller/M542_G02.png",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
   },
   {
    "no": 25,
    "tur": "açık uçlu",
-   "puan": 7,
+   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
+   "surum": 4,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K15",
+   "kurgu": "KG16",
    "zorluk": "zor",
-   "oyss_kalip": "K10",
-   "baglam": true,
+   "uyaran": "model",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki duvara eş kare fayanslar döşenmektedir. Duvarın üst yarısı döşenmiş, alt yarısı kesikli çizgiyle gösterilmiştir.",
-   "gorsel": "gorseller/M542_G27.png",
-   "uyaran": "şema",
+   "kok": "Kareli kâğıda bir \"T\" harfi çizilmiştir. Her kare 1 birim karedir.",
+   "ilke": "Alan, dikdörtgeni boşluksuz ve üst üste gelmeden kaplayan birim karelerin sayısıdır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/025_izgara.svg",
+   "cizim": {
+    "tur": "model",
+    "tarif": "gorseller/025_izgara.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Duvarın döşenmemiş kısmı için kaç fayans gerekir?",
-     "beklenen": "9 sütun, 3 satır: 27 fayans.",
-     "puan": 2,
+     "kok": "**Harfin alanını, onu iki dikdörtgene ayırarak bulunuz.**",
+     "beklenen": "Üst parça 2 · 7 = 14, gövde 4 · 3 = 12; toplam 26 birim kare",
+     "puan": 4,
+     "oy_no": "25.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («9 sütun, 3 satır – 27 fayans») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "25.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Üst parça 2 · 7 = 14, gövde 4 · 3 = 12; toplam 26 birim kare",
+      "kismi": "KISMİ PUAN (2 PUAN): Parçalardan yalnız birinin alanını doğru bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Fayanslar 6'lık paketlerle satılmaktadır. Kalan kısım için en az kaç paket alınmalıdır? Kaç fayans artar?",
-     "beklenen": "4 paket 24 yetmez; 5 paket 30 fayans, 3 artar.",
-     "puan": 3,
+     "kok": "**Aynı alanı, bütün dikdörtgenden boşlukları çıkararak bulunuz.**",
+     "beklenen": "6 · 7 = 42; boşluklar 2 · (4 · 2) = 16; 42 − 16 = 26",
+     "puan": 4,
+     "oy_no": "25.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («4 paket 24 yetmez; 5 paket 30 fayans, 3 artar») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "25.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "6 · 7 = 42; boşluklar 2 · (4 · 2) = 16; 42 − 16 = 26",
+      "kismi": "KISMİ PUAN (2 PUAN): 42'yi bulup boşluklardan yalnız birini çıkaran cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Usta her gün 2 satır döşüyorsa kalan kısmı en az kaç günde bitirir?",
-     "beklenen": "3 satır: 1. gün 2 satır, 2. gün 1 satır; 2 gün.",
+     "kok": "**İki yöntemin neden aynı sonucu verdiğini açıklayınız.**",
+     "beklenen": "İki yöntemde de harfi kaplayan aynı kareler, eksiksiz ve bir kez sayılır.",
      "puan": 2,
+     "oy_no": "25.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («3 satır – 1. gün 2 satır, 2. gün 1 satır; 2 gün») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "25.3. TAM PUAN (2 PUAN)",
+      "tam_cevap": "İki yöntemde de harfi kaplayan aynı kareler, eksiksiz ve bir kez sayılır.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Aynı şekil\" yazıp karelerin sayılmasına değinmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 9 sütun, 3 satır: 27 fayans.; b) 4 paket 24 yetmez; 5 paket 30 fayans, 3 artar.; c) 3 satır: 1. gün 2 satır, 2. gün 1 satır; 2 gün.",
-   "ilke": "Çok adımlı alan problemi.",
-   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) Üst parça 2 · 7 = 14, gövde 4 · 3 = 12; toplam 26 birim kare; b) 6 · 7 = 42; boşluklar 2 · (4 · 2) = 16; 42 − 16 = 26; c) İki yöntemde de harfi kaplayan aynı kareler, eksiksiz ve bir kez sayılır."
   },
   {
    "no": 26,
    "tur": "açık uçlu",
-   "puan": 6,
-   "zorluk": "kolay",
-   "oyss_kalip": "K2",
+   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
+   "surum": 4,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K10",
+   "kurgu": "KG15",
+   "zorluk": "orta",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "fayans işi",
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki I. defterdeki öğrenci, dikdörtgenin yalnızca ilk satırındaki kareleri numaralandırmış ve \"Alan 5 birim karedir.\" yazmıştır.",
-   "gorsel": "gorseller/M542_G36.png",
-   "uyaran": "şema",
+   "kok": "Bir evin duvarı 12 satır, 15 sütun fayansla kaplanacaktır. Usta ilk gün 4 satır, ikinci gün kalan satırların yarısını döşüyor.",
+   "ilke": "Eş satırlardan oluşan dikdörtgende birim kare sayısı, satır sayısı ile bir satırdaki kare sayısının çarpımıdır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Öğrencinin hatasını açıklayınız.",
-     "beklenen": "Yalnız bir satırı saymıştır; dikdörtgende 4 satır vardır.",
-     "puan": 2,
+     "kok": "**İki gün sonunda döşenen fayans sayısını hesaplayınız.**",
+     "beklenen": "4 + 4 = 8 satır; 8 · 15 = 120 fayans",
+     "puan": 4,
+     "oy_no": "26.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Yalnız bir satırı saymıştır») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "26.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "4 + 4 = 8 satır; 8 · 15 = 120 fayans",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız bir günde döşenen 60 fayansı bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Dikdörtgenin alanını doğru biçimde bulunuz.",
-     "beklenen": "5 × 4 = 20 birim kare.",
-     "puan": 2,
+     "kok": "**Kalan fayansların sayısını bulunuz.**",
+     "beklenen": "4 satır; 4 · 15 = 60 (180 − 120)",
+     "puan": 3,
+     "oy_no": "26.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («5 × 4 = 20 birim kare») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "26.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "4 satır; 4 · 15 = 60 (180 − 120)",
+      "kismi": "KISMİ PUAN (1 PUAN): Toplam fayansı 180 bulup çıkarmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "II. defterdeki yöntemin tek tek saymaya göre bir üstünlüğünü yazınız.",
-     "beklenen": "Kareleri tek tek saymadan, satır ve sütun sayısıyla daha hızlı sonuç verir.",
+     "kok": "**Kalan fayanslar için 25'li kutulardan en az kaç kutu gerekeceğini bulunuz.**",
+     "beklenen": "2 kutu 50, yetmez; 3 kutu",
      "puan": 2,
+     "oy_no": "26.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Kareleri tek tek saymadan, satır ve sütun sayısıyla daha hızlı sonuç…») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "26.3. TAM PUAN (2 PUAN)",
+      "tam_cevap": "2 kutu 50, yetmez; 3 kutu",
+      "kismi": "KISMİ PUAN (1 PUAN): 60 ÷ 25 işlemini yapıp 2 kutu yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) Yalnız bir satırı saymıştır; dikdörtgende 4 satır vardır.; b) 5 × 4 = 20 birim kare.; c) Kareleri tek tek saymadan, satır ve sütun sayısıyla daha hızlı sonuç verir.",
-   "ilke": "Öğrenci hatası.",
-   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
-   "surum": 1
+   "puan": 9,
+   "beklenen": "a) 4 + 4 = 8 satır; 8 · 15 = 120 fayans; b) 4 satır; 4 · 15 = 60 (180 − 120); c) 2 kutu 50, yetmez; 3 kutu"
   },
   {
    "no": 27,
    "tur": "açık uçlu",
-   "puan": 7,
-   "zorluk": "orta",
-   "oyss_kalip": "K1",
-   "baglam": true,
+   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
+   "surum": 4,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K2",
+   "kurgu": "KG4",
+   "zorluk": "kolay",
+   "uyaran": "model",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Grafikte, kareli kâğıda çizilen beş dikdörtgenin alanları birim kare cinsinden gösterilmiştir. Bir öğrenci grafikten okuduğu değerleri şu tabloya yazmıştır: I → 15, II → 16, III → 14, IV → 18, V → 18.",
-   "gorsel": "gorseller/M542_G13.png",
-   "uyaran": "grafik",
+   "kok": "Bir öğrenci dikdörtgenin yalnız ilk satırındaki kareleri numaralandırıp \"Alan 5 birim kare\" yazmıştır. Arkadaşı ise satırları sayıp 4 ile 5'i çarpmıştır.",
+   "ilke": "Eş satırlardan oluşan dikdörtgende birim kare sayısı, satır sayısı ile bir satırdaki kare sayısının çarpımıdır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/027_dosem.svg",
+   "cizim": {
+    "tur": "model",
+    "tarif": "gorseller/027_dosem.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Öğrencinin tablosundaki hatalı değerleri belirleyiniz.",
-     "beklenen": "III (14 değil 12) ve IV (18 değil 16).",
-     "puan": 2,
+     "kok": "**İlk öğrencinin unuttuğu şeyi açıklayınız.**",
+     "beklenen": "Yalnız bir satırı saymış, öteki 3 satırdaki kareleri hesaba katmamıştır.",
+     "puan": 3,
+     "oy_no": "27.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («III (14 değil 12) ve IV (18 değil 16)») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "27.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Yalnız bir satırı saymış, öteki 3 satırdaki kareleri hesaba katmamıştır.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Eksik saymış\" yazıp satırlardan söz etmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Hatalı değerleri düzeltiniz.",
-     "beklenen": "III → 12, IV → 16.",
+     "kok": "**Dikdörtgenin alanını bulunuz.**",
+     "beklenen": "4 · 5 = 20 birim kare",
      "puan": 2,
+     "oy_no": "27.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («III → 12, IV → 16») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "27.2. TAM PUAN (2 PUAN)",
+      "tam_cevap": "4 · 5 = 20 birim kare",
+      "kismi": "KISMİ PUAN (1 PUAN): 4 ve 5'i okuyup çarpmayı yanlış yapan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Düzeltilmiş değerlere göre en büyük ve en küçük alan arasındaki farkı bulunuz. Alanı eşit olan dikdörtgenler hangileridir?",
-     "beklenen": "18 − 12 = 6; II ve IV (16).",
+     "kok": "**Arkadaşının yolunun 30 satırlık bir dikdörtgende neden daha kullanışlı olduğunu açıklayınız.**",
+     "beklenen": "Bütün kareleri tek tek saymak yerine satır sayısı ile bir satırdaki kare sayısını çarpmak yeter; hata azalır.",
      "puan": 3,
+     "oy_no": "27.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («18 − 12 = 6; II ve IV (16)») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "27.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Bütün kareleri tek tek saymak yerine satır sayısı ile bir satırdaki kare sayısını çarpmak yeter; hata azalır.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Daha hızlı\" yazıp çarpmaya değinmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) III (14 değil 12) ve IV (18 değil 16).; b) III → 12, IV → 16.; c) 18 − 12 = 6; II ve IV (16).",
-   "ilke": "Grafik okuma ve hatalı tablo.",
-   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
-   "surum": 1
+   "puan": 8,
+   "beklenen": "a) Yalnız bir satırı saymış, öteki 3 satırdaki kareleri hesaba katmamıştır.; b) 4 · 5 = 20 birim kare; c) Bütün kareleri tek tek saymak yerine satır sayısı ile bir satırdaki kare sayısını çarpmak yeter; hata azalır."
   },
   {
    "no": 28,
    "tur": "açık uçlu",
-   "puan": 7,
-   "zorluk": "zor",
-   "oyss_kalip": "K4",
+   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
+   "surum": 4,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K1",
+   "kurgu": "KG9",
+   "zorluk": "orta",
+   "uyaran": "model",
    "baglam": true,
+   "baglam_alani": "kermes",
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki odanın zemini eş kare karolarla döşenmiştir ve zemine 5 karoya 3 karoluk bir halı serilmiştir. Oda sahibi, halıyı 4 karoya 4 karoluk kare bir halıyla değiştirmeyi düşünmektedir.",
-   "gorsel": "gorseller/M542_G38.png",
-   "uyaran": "şema",
+   "kok": "Bir kermeste masalara kare kurabiyeler boşluksuz dizilmiştir. Satış başladıktan sonra tepsideki durum çizimdedir; beyaz yerler satılan kurabiyelerdir.",
+   "ilke": "Eş satırlardan oluşan dikdörtgende birim kare sayısı, satır sayısı ile bir satırdaki kare sayısının çarpımıdır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/028_izgara.svg",
+   "cizim": {
+    "tur": "model",
+    "tarif": "gorseller/028_izgara.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "İki halının her birinin kaç karoyu örttüğünü bulunuz.",
-     "beklenen": "5 × 3 = 15; 4 × 4 = 16.",
+     "kok": "**Satıştan önceki kurabiye sayısını bulunuz.**",
+     "beklenen": "5 · 9 = 45",
      "puan": 2,
+     "oy_no": "28.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İstenen 2 öğeden her doğru öğe için 1 puan verilir (beklenen öğeler «5 × 3 = 15; 4 × 4 = 16»).",
+      "tam": "28.1. TAM PUAN (2 PUAN)",
+      "tam_cevap": "5 · 9 = 45",
+      "kismi": "KISMİ PUAN (1 PUAN): 5 ve 9'u doğru okuyup çarpmada hata yapan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Zeminin daha büyük kısmını örtmek isteyen oda sahibi hangi halıyı seçmelidir? Gerekçesiyle yazınız.",
-     "beklenen": "Kare halı; 16 > 15, bir karo daha fazla örter.",
-     "puan": 2,
+     "kok": "**Satılan kurabiye sayısını beyaz bölümleri dikdörtgenlere ayırarak hesaplayınız.**",
+     "beklenen": "2 · 4 = 8 ve 3 · 2 = 6; toplam 14 kurabiye",
+     "puan": 4,
+     "oy_no": "28.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Kare halı») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "28.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "2 · 4 = 8 ve 3 · 2 = 6; toplam 14 kurabiye",
+      "kismi": "KISMİ PUAN (2 PUAN): Beyaz dikdörtgenlerden yalnız birini doğru hesaplayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Kare halı serildiğinde açıkta kaç karo kalır?",
-     "beklenen": "10 × 6 = 60; 60 − 16 = 44.",
-     "puan": 3,
+     "kok": "**Kalan kurabiyelerin boşluksuz, 1'den çok satırlı bir dikdörtgen hâlinde dizilip dizilemeyeceğini inceleyiniz.**",
+     "beklenen": "45 − 14 = 31; 31 yalnız 1 · 31 yazılabilir, dizilemez.",
+     "puan": 4,
+     "oy_no": "28.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («10 × 6 = 60; 60 − 16 = 44») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "28.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "45 − 14 = 31; 31 yalnız 1 · 31 yazılabilir, dizilemez.",
+      "kismi": "KISMİ PUAN (2 PUAN): Kalanı 31 bulup çarpanlarını araştırmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 5 × 3 = 15; 4 × 4 = 16.; b) Kare halı; 16 > 15, bir karo daha fazla örter.; c) 10 × 6 = 60; 60 − 16 = 44.",
-   "ilke": "Seçim ve gerekçe.",
-   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) 5 · 9 = 45; b) 2 · 4 = 8 ve 3 · 2 = 6; toplam 14 kurabiye; c) 45 − 14 = 31; 31 yalnız 1 · 31 yazılabilir, dizilemez."
   },
   {
    "no": 29,
    "tur": "açık uçlu",
-   "puan": 6,
-   "zorluk": "kolay",
-   "oyss_kalip": "K6",
+   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
+   "surum": 4,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K4",
+   "kurgu": "KG10",
+   "zorluk": "zor",
+   "uyaran": "model",
    "baglam": true,
+   "baglam_alani": "damga baskısı",
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki I ve II dikdörtgenlerinin kenarları birim uzunluklara ayrılmıştır. Bir cetvel kullanarak kenarlardaki işaretleri birleştirebilirsiniz.",
-   "gorsel": "gorseller/M542_G25.png",
-   "uyaran": "şema",
+   "kok": "Tarık'ın kare damgası 4 küçük kare, Nil'in damgası 9 küçük kare büyüklüğündedir. İkisi de 12 satır, 12 sütunluk küçük karelerden oluşan eş kâğıtları damgalarıyla boşluksuz kaplayacaktır.",
+   "ilke": "Alan, dikdörtgeni boşluksuz ve üst üste gelmeden kaplayan birim karelerin sayısıdır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/029_kareli.svg",
+   "cizim": {
+    "tur": "model",
+    "tarif": "gorseller/029_kareli.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "I. dikdörtgenin içine cetvelle çizgiler çizerek birim kareleri oluşturunuz. Kaç birim kare oluşur?",
-     "beklenen": "6 sütun, 4 satır: 24.",
-     "puan": 2,
+     "kok": "**Her birinin kâğıdı kaplamak için kaç damga basacağını bulunuz.**",
+     "beklenen": "144 küçük kare vardır: Tarık 144 ÷ 4 = 36, Nil 144 ÷ 9 = 16",
+     "puan": 4,
+     "oy_no": "29.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam": "29.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "144 küçük kare vardır: Tarık 144 ÷ 4 = 36, Nil 144 ÷ 9 = 16",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız bir damga sayısını doğru bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Aynı yöntemle II. dikdörtgenin alanını bulunuz.",
-     "beklenen": "9 × 2 = 18.",
-     "puan": 2,
+     "kok": "**Damga sayılarının farklı, kaplanan alanların eşit olmasının nedenini açıklayınız.**",
+     "beklenen": "İki kâğıt eştir; birim büyüdükçe aynı yüzey için daha az birim gerekir.",
+     "puan": 3,
+     "oy_no": "29.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («9 × 2 = 18») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "29.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "İki kâğıt eştir; birim büyüdükçe aynı yüzey için daha az birim gerekir.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Kâğıtlar eş\" deyip birim büyüklüğünden söz etmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "İki dikdörtgenin alanları farkını ve toplamını bulunuz.",
-     "beklenen": "24 − 18 = 6; 24 + 18 = 42.",
-     "puan": 2,
+     "kok": "**Nil'in damgasının 10 sütunluk bir kâğıdı kesilmeden kaplayıp kaplayamayacağını açıklayınız.**",
+     "beklenen": "Kaplayamaz; damganın kenarı 3 küçük karedir, 10 sayısı 3'e tam bölünmez.",
+     "puan": 3,
+     "oy_no": "29.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («24 − 18 = 6; 24 + 18 = 42») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "29.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Kaplayamaz; damganın kenarı 3 küçük karedir, 10 sayısı 3'e tam bölünmez.",
+      "kismi": "KISMİ PUAN (1 PUAN): Damganın kenarını 3 bulup sütunla karşılaştırmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 6 sütun, 4 satır: 24.; b) 9 × 2 = 18.; c) 24 − 18 = 6; 24 + 18 = 42.",
-   "ilke": "Cetvelle birim kare oluşturma.",
-   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) 144 küçük kare vardır: Tarık 144 ÷ 4 = 36, Nil 144 ÷ 9 = 16; b) İki kâğıt eştir; birim büyüdükçe aynı yüzey için daha az birim gerekir.; c) Kaplayamaz; damganın kenarı 3 küçük karedir, 10 sayısı 3'e tam bölünmez."
   },
   {
    "no": 30,
    "tur": "açık uçlu",
-   "puan": 7,
-   "zorluk": "orta",
+   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
+   "surum": 4,
+   "duzeltme": "yenile",
    "oyss_kalip": "K7",
+   "kurgu": "KG13",
+   "zorluk": "kolay",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "fotoğraf duvarı",
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki kareli kâğıtta her kare 1 birim karedir. Kâğıda dört dikdörtgen çizilmiştir.",
-   "gorsel": "gorseller/M542_G21.png",
-   "uyaran": "şema",
+   "kok": "Selin, 20 kare fotoğrafını odasının duvarına boşluksuz bir dikdörtgen olarak yapıştırmak istiyor. Duvarda yan yana en çok 8 fotoğrafa yer vardır.",
+   "ilke": "Eş satırlardan oluşan dikdörtgende birim kare sayısı, satır sayısı ile bir satırdaki kare sayısının çarpımıdır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "I. dikdörtgenin alanını bulunuz.",
-     "beklenen": "6 × 2 = 12 birim kare.",
-     "puan": 2,
+     "kok": "**Yapılabilecek bütün dizilişleri satır ve sütun sayılarıyla yazınız.**",
+     "beklenen": "5 satır 4 sütun, 4 satır 5 sütun, 10 satır 2 sütun, 20 satır 1 sütun",
+     "puan": 4,
+     "oy_no": "30.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («6 × 2 = 12 birim kare») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "30.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "5 satır 4 sütun, 4 satır 5 sütun, 10 satır 2 sütun, 20 satır 1 sütun",
+      "kismi": "KISMİ PUAN (2 PUAN): Uygun dizilişlerden ikisini yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Alanı I'in alanına eşit olan bütün dikdörtgenlerin sütun ve satır sayılarını yazınız.",
-     "beklenen": "1 × 12, 2 × 6, 3 × 4, 4 × 3, 6 × 2, 12 × 1.",
+     "kok": "**2 satırlı dizilişin neden yapılamadığını açıklayınız.**",
+     "beklenen": "2 satır için 10 sütun gerekir; 10, 8'den fazladır.",
      "puan": 3,
+     "oy_no": "30.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («1 × 12, 2 × 6, 3 × 4, 4 × 3, 6 × 2, 12 × 1») hesaplama hatası yapan cevaba 1 puan verilir.",
-      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
-     }
-    },
-    {
-     "label": "c",
-     "kok": "Alanı IV'ün alanına eşit olan, kare olmayan bir dikdörtgen var mıdır? Yazınız.",
-     "beklenen": "IV 5 × 5 = 25; 1 × 25 (25 × 1) dikdörtgeni.",
-     "puan": 2,
-     "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («IV 5 × 5 = 25; 1 × 25 (25 × 1) dikdörtgeni») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "30.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "2 satır için 10 sütun gerekir; 10, 8'den fazladır.",
+      "kismi": "KISMİ PUAN (1 PUAN): 10 sütun gerektiğini bulup duvarla karşılaştırmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 6 × 2 = 12 birim kare.; b) 1 × 12, 2 × 6, 3 × 4, 4 × 3, 6 × 2, 12 × 1.; c) IV 5 × 5 = 25; 1 × 25 (25 × 1) dikdörtgeni.",
-   "ilke": "Aynı alanlı dikdörtgen üretme.",
-   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
-   "surum": 1
+   "puan": 7,
+   "beklenen": "a) 5 satır 4 sütun, 4 satır 5 sütun, 10 satır 2 sütun, 20 satır 1 sütun; b) 2 satır için 10 sütun gerekir; 10, 8'den fazladır."
   },
   {
    "no": 31,
    "tur": "açık uçlu",
-   "puan": 7,
-   "zorluk": "zor",
+   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
+   "surum": 4,
+   "duzeltme": "yenile",
    "oyss_kalip": "K8",
+   "kurgu": "KG8",
+   "zorluk": "kolay",
+   "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "mozaik yarışması",
    "kok_tipi": "olumlu",
-   "kok": "Sınıfta Emre ve Defne, sınıf panosu için mantar parçaları sipariş edecektir. Parçalar kare biçimindedir ve eş büyüklüktedir. Sipariş formu aşağıdaki gibidir.",
-   "gorsel": "gorseller/M542_G39.png",
-   "belge": {
-    "baslik": "Pano sipariş formu",
-    "satirlar": [
-     "1. Pano dikdörtgen biçiminde ve 5 satır olacaktır.",
-     "2. En az 30, en çok 40 parça kullanılacaktır.",
-     "3. Her satırda eşit sayıda parça olacaktır."
-    ]
+   "kok": "Belediye, mozaik yarışması için gönderilen eserleri tablodaki gibi kaydetmiştir. Yarışmaya yalnız alanı 60 ile 90 birim kare arasında olan eserler alınacaktır.",
+   "ilke": "Eş satırlardan oluşan dikdörtgende birim kare sayısı, satır sayısı ile bir satırdaki kare sayısının çarpımıdır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/031_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/031_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
    },
-   "uyaran": "şema",
    "parts": [
     {
      "label": "a",
-     "kok": "Pano 5 satır olacağına göre kaç sütunlu olabilir? Her biri için kaç parça gerekir?",
-     "beklenen": "6 sütun: 30; 7 sütun: 35; 8 sütun: 40.",
-     "puan": 3,
+     "kok": "**Eserlerin alanlarını hesaplayınız.**",
+     "beklenen": "Lale 6 · 9 = 54, Güneş 7 · 11 = 77, Balık 8 · 12 = 96, Kuş 5 · 14 = 70",
+     "puan": 4,
+     "oy_no": "31.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («6 sütun – 30; 7 sütun – 35; 8 sütun – 40») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "31.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Lale 6 · 9 = 54, Güneş 7 · 11 = 77, Balık 8 · 12 = 96, Kuş 5 · 14 = 70",
+      "kismi": "KISMİ PUAN (2 PUAN): Dört alandan ikisini doğru bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "7 sütunlu pano seçilirse kaç parça gerekir?",
-     "beklenen": "5 × 7 = 35 parça.",
+     "kok": "**Yarışmaya alınacak eserleri belirleyiniz.**",
+     "beklenen": "Güneş ve Kuş",
      "puan": 2,
+     "oy_no": "31.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («5 × 7 = 35 parça») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "31.2. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Güneş ve Kuş",
+      "kismi": "KISMİ PUAN (1 PUAN): Uygun eserlerden yalnız birini yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Parçalar 4'lü paketlerle satılmaktadır. 7 sütunlu pano için en az kaç paket alınmalıdır? Kaç parça artar?",
-     "beklenen": "8 paket 32 yetmez; 9 paket 36 parça, 1 artar.",
-     "puan": 2,
+     "kok": "**Alınmayan eserlerden birinin yarışmaya uyması için bir değişiklik öneriniz.**",
+     "beklenen": "Örnek: Lale'ye 1 satır eklenirse 7 · 9 = 63 olur; Balık'tan 1 satır çıkarılırsa 7 · 12 = 84 olur.",
+     "puan": 3,
+     "oy_no": "31.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («8 paket 32 yetmez; 9 paket 36 parça, 1 artar») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "31.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Örnek: Lale'ye 1 satır eklenirse 7 · 9 = 63 olur; Balık'tan 1 satır çıkarılırsa 7 · 12 = 84 olur.",
+      "kismi": "KISMİ PUAN (1 PUAN): Değişikliği yazıp yeni alanı hesaplamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 6 sütun: 30; 7 sütun: 35; 8 sütun: 40.; b) 5 × 7 = 35 parça.; c) 8 paket 32 yetmez; 9 paket 36 parça, 1 artar.",
-   "ilke": "Belgeye göre karar.",
-   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
-   "surum": 1
+   "puan": 9,
+   "beklenen": "a) Lale 6 · 9 = 54, Güneş 7 · 11 = 77, Balık 8 · 12 = 96, Kuş 5 · 14 = 70; b) Güneş ve Kuş; c) Örnek: Lale'ye 1 satır eklenirse 7 · 9 = 63 olur; Balık'tan 1 satır çıkarılırsa 7 · 12 = 84 olur."
   },
   {
    "no": 32,
    "tur": "açık uçlu",
-   "puan": 7,
-   "zorluk": "orta",
-   "oyss_kalip": "K9",
-   "baglam": true,
+   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
+   "surum": 4,
+   "duzeltme": "onar",
+   "oyss_kalip": "K15",
+   "kurgu": "KG6",
+   "zorluk": "kolay",
+   "uyaran": "görsel",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Tabloda, 3 satırdan oluşan ve eş birim karelerle kaplanan dikdörtgenlerin sütun sayıları ile alanları verilmiştir.",
-   "gorsel": "gorseller/O032.png",
-   "uyaran": "tablo",
+   "kok": "Aynı satır sayısı korunarak genişletilen dikdörtgenin sütun sayısı ve alanı tabloya yazılmaktadır.",
+   "ilke": "Eş satırlardan oluşan dikdörtgende birim kare sayısı, satır sayısı ile bir satırdaki kare sayısının çarpımıdır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Tablodaki soru işaretli alanları bulunuz.",
-     "beklenen": "3 sütun: 9; 4 sütun: 12; 15 sütun: 45.",
+     "kok": "**Dikdörtgenin satır sayısını tablodan bulunuz.**",
+     "beklenen": "1 sütunun alanı 3 olduğundan 3 satır vardır.",
      "puan": 2,
+     "oy_no": "32.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («3 sütun – 9; 4 sütun – 12; 15 sütun – 45») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "32.1. TAM PUAN (2 PUAN)",
+      "tam_cevap": "1 sütunun alanı 3 olduğundan 3 satır vardır.",
+      "kismi": "KISMİ PUAN (1 PUAN): Alanın üçer arttığını yazıp satır sayısına bağlamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Sütun sayısı ile alan arasındaki kuralı yazınız.",
-     "beklenen": "Alan = 3 × sütun sayısı (her sütun 3 birim kare ekler).",
+     "kok": "**Soru işaretli üç alanı hesaplayınız.**",
+     "beklenen": "9, 12 ve 45 birim kare",
      "puan": 3,
+     "oy_no": "32.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Alan = 3 × sütun sayısı (her sütun 3 birim kare ekler)») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "32.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "9, 12 ve 45 birim kare",
+      "kismi": "KISMİ PUAN (1 PUAN): Alanlardan en az birini doğru hesaplayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Alanı 60 birim kare olan dikdörtgen kaç sütunludur?",
-     "beklenen": "60 ÷ 3 = 20 sütun.",
-     "puan": 2,
+     "kok": "**Alanı 50 birim kare olan bir sütunun tabloda yer alıp alamayacağını açıklayınız.**",
+     "beklenen": "Alamaz; alanlar 3'ün katıdır, 50 ise 3'e tam bölünmez.",
+     "puan": 4,
+     "oy_no": "32.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («60 ÷ 3 = 20 sütun») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "32.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Alamaz; alanlar 3'ün katıdır, 50 ise 3'e tam bölünmez.",
+      "kismi": "KISMİ PUAN (2 PUAN): 16 sütunun 48, 17 sütunun 51 ettiğini yazıp sonuca varmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 3 sütun: 9; 4 sütun: 12; 15 sütun: 45.; b) Alan = 3 × sütun sayısı (her sütun 3 birim kare ekler).; c) 60 ÷ 3 = 20 sütun.",
-   "ilke": "Kural bulma.",
-   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
-   "surum": 1
+   "puan": 9,
+   "beklenen": "a) 1 sütunun alanı 3 olduğundan 3 satır vardır.; b) 9, 12 ve 45 birim kare; c) Alamaz; alanlar 3'ün katıdır, 50 ise 3'e tam bölünmez.",
+   "gorsel": "gorseller/O032.png",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
   },
   {
    "no": 33,
    "tur": "açık uçlu",
-   "puan": 7,
+   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
+   "surum": 4,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K9",
+   "kurgu": "KG14",
    "zorluk": "orta",
-   "oyss_kalip": "K13",
+   "uyaran": "model",
    "baglam": true,
+   "baglam_alani": "kapak dizisi",
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki kareli kâğıtta her kare 1 birim karedir. Kâğıda yan yana iki dikdörtgen çizilmiştir. Ece ve Bora, iki dikdörtgenin birlikte oluşturduğu şeklin alanını bulmak istemektedir.\nEce: \"Önce iki dikdörtgenin alanını ayrı ayrı bulup toplamalıyız.\"\nBora: \"Şekli 11 sütun ve 4 satırlık tek bir dikdörtgen gibi düşünebiliriz.\"",
-   "gorsel": "gorseller/M542_G29.png",
-   "uyaran": "şema",
+   "kok": "Kibrit kutularının kapaklarıyla yapılan dizinin her adımında bir satır eklenmektedir. Bir satırda 6 kapak vardır ve 1. adımda 2 satır bulunur.",
+   "ilke": "Eş satırlardan oluşan dikdörtgende birim kare sayısı, satır sayısı ile bir satırdaki kare sayısının çarpımıdır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/033_kareli.svg",
+   "cizim": {
+    "tur": "model",
+    "tarif": "gorseller/033_kareli.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Ece'nin yöntemiyle alanı bulunuz.",
-     "beklenen": "5 × 4 = 20; 6 × 4 = 24; 20 + 24 = 44.",
-     "puan": 2,
+     "kok": "**İlk üç adımdaki kapak sayılarını yazınız.**",
+     "beklenen": "12, 18, 24",
+     "puan": 3,
+     "oy_no": "33.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («5 × 4 = 20; 6 × 4 = 24; 20 + 24 = 44») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "33.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "12, 18, 24",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız 1. adımı doğru yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Bora'nın yöntemiyle alanı bulunuz.",
-     "beklenen": "11 × 4 = 44.",
-     "puan": 2,
+     "kok": "**Kapak sayısının her adımda neden aynı miktarda arttığını açıklayınız.**",
+     "beklenen": "Her adımda 6 kapaklı bir satır eklenir; artış hep 6'dır.",
+     "puan": 3,
+     "oy_no": "33.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («11 × 4 = 44») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "33.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Her adımda 6 kapaklı bir satır eklenir; artış hep 6'dır.",
+      "kismi": "KISMİ PUAN (1 PUAN): Artışı 6 bulup satırla ilişkilendirmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "İki yöntemin de doğru olmasının nedenini açıklayınız.",
-     "beklenen": "İki dikdörtgenin satır sayısı aynıdır ve yan yanadır; birleşince 11 sütunlu tek dikdörtgen olur. 5 × 4 + 6 × 4 = 11 × 4.",
-     "puan": 3,
+     "kok": "**66 kapaklı adımın kaçıncı adım olduğunu bulunuz.**",
+     "beklenen": "66 ÷ 6 = 11 satır; satır sayısı adımdan 1 fazla olduğundan 10. adım",
+     "puan": 4,
+     "oy_no": "33.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («İki dikdörtgenin satır sayısı aynıdır ve yan yanadır») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "33.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "66 ÷ 6 = 11 satır; satır sayısı adımdan 1 fazla olduğundan 10. adım",
+      "kismi": "KISMİ PUAN (2 PUAN): 11 satır bulup adımı 11 yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 5 × 4 = 20; 6 × 4 = 24; 20 + 24 = 44.; b) 11 × 4 = 44.; c) İki dikdörtgenin satır sayısı aynıdır ve yan yanadır; birleşince 11 sütunlu tek dikdörtgen olur. 5 × 4 + 6 × 4 = 11 × 4.",
-   "ilke": "İki stratejiyi destekleme.",
-   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
-   "surum": 1
+   "puan": 10,
+   "beklenen": "a) 12, 18, 24; b) Her adımda 6 kapaklı bir satır eklenir; artış hep 6'dır.; c) 66 ÷ 6 = 11 satır; satır sayısı adımdan 1 fazla olduğundan 10. adım"
   },
   {
    "no": 34,
    "tur": "açık uçlu",
-   "puan": 6,
+   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
+   "surum": 4,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K13",
+   "kurgu": "KG18",
    "zorluk": "kolay",
-   "oyss_kalip": "K14",
-   "baglam": true,
+   "uyaran": "model",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki rafta eş büyüklükteki kutular her sırada eşit sayıda olacak biçimde dizilmiştir.",
-   "gorsel": "gorseller/M542_G32.png",
-   "uyaran": "şema",
+   "kok": "Ozan, \"Bu iki dikdörtgenden uzun olanın alanı daha büyüktür.\" diyor. Her kare 1 birim karedir.",
+   "ilke": "Alan, dikdörtgeni boşluksuz ve üst üste gelmeden kaplayan birim karelerin sayısıdır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/034_kareli.svg",
+   "cizim": {
+    "tur": "model",
+    "tarif": "gorseller/034_kareli.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Raftaki düzeni, her kutu bir kare olacak biçimde kareli kâğıda model olarak çiziniz. Modelde kaç satır ve kaç sütun vardır?",
-     "beklenen": "4 satır, 8 sütun.",
+     "kok": "**Dikdörtgenlerin alanlarını bulunuz.**",
+     "beklenen": "Mavi 2 · 9 = 18, turuncu 4 · 5 = 20 birim kare",
      "puan": 2,
+     "oy_no": "34.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam": "34.1. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Mavi 2 · 9 = 18, turuncu 4 · 5 = 20 birim kare",
+      "kismi": "KISMİ PUAN (1 PUAN): Alanlardan yalnız birini doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Rafta kaç kutu vardır?",
-     "beklenen": "8 × 4 = 32.",
-     "puan": 2,
+     "kok": "**Ozan'ın görüşünü bu alanlarla değerlendiriniz.**",
+     "beklenen": "Yanlıştır; mavi daha uzundur ama alanı turuncudan 2 birim kare küçüktür.",
+     "puan": 3,
+     "oy_no": "34.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («8 × 4 = 32») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "34.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Yanlıştır; mavi daha uzundur ama alanı turuncudan 2 birim kare küçüktür.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Yanlış\" yazıp alanları karşılaştırmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "40 kutu, 4 sıraya eşit sayıda dizilecek olsaydı modelde bir satırda kaç kare olurdu?",
-     "beklenen": "40 ÷ 4 = 10.",
-     "puan": 2,
+     "kok": "**Uzun kenarı 6 kare olan ve alanı turuncudan büyük olan bir dikdörtgen çiziniz.**",
+     "beklenen": "Örnek: 4 · 6 = 24 (en az 4 satır gerekir)",
+     "puan": 3,
+     "oy_no": "34.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («40 ÷ 4 = 10») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "34.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Örnek: 4 · 6 = 24 (en az 4 satır gerekir)",
+      "kismi": "KISMİ PUAN (1 PUAN): Uzun kenarı 6 çizip alanı 20'den küçük bırakan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 4 satır, 8 sütun.; b) 8 × 4 = 32.; c) 40 ÷ 4 = 10.",
-   "ilke": "Bağlamı modelle gösterme.",
-   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
-   "surum": 1
+   "puan": 8,
+   "beklenen": "a) Mavi 2 · 9 = 18, turuncu 4 · 5 = 20 birim kare; b) Yanlıştır; mavi daha uzundur ama alanı turuncudan 2 birim kare küçüktür.; c) Örnek: 4 · 6 = 24 (en az 4 satır gerekir)"
   },
   {
    "no": 35,
    "tur": "açık uçlu",
-   "puan": 7,
-   "zorluk": "orta",
-   "oyss_kalip": "K10",
-   "baglam": true,
+   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
+   "surum": 4,
+   "duzeltme": "yenile",
+   "oyss_kalip": "K16",
+   "kurgu": "KG17",
+   "zorluk": "zor",
+   "uyaran": "model",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Salonda Ali ve Zeynep, salonun zeminini temizlemektedir. Dikdörtgen biçimindeki salonun kenarları 8 m ve 5 m'dir ve zemin her biri 1 m² olan kare karolarla döşenmiştir.",
-   "gorsel": "gorseller/M542_G15.png",
-   "uyaran": "şema",
+   "kok": "Akış şeması, dikdörtgene ayrılmış bir yüzeyin alanını bulmak için hazırlanmıştır.",
+   "ilke": "Eş satırlardan oluşan dikdörtgende birim kare sayısı, satır sayısı ile bir satırdaki kare sayısının çarpımıdır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/035_akis.svg",
+   "cizim": {
+    "tur": "model",
+    "tarif": "gorseller/035_akis.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Salonda kaç karo vardır?",
-     "beklenen": "8 × 5 = 40 karo.",
+     "kok": "**Şemayı 7 satır ve 9 sütunluk bir yüzeye uygulayınız.**",
+     "beklenen": "Satırlar eşittir; 7 · 9 = 63 birim kare",
      "puan": 2,
+     "oy_no": "35.1.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («8 × 5 = 40 karo») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "35.1. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Satırlar eşittir; 7 · 9 = 63 birim kare",
+      "kismi": "KISMİ PUAN (1 PUAN): Çarpmayı kurup sonucu yanlış bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Zemine kenarları 4 m ve 2 m olan bir halı serilmiştir. Halının örtmediği kaç karo vardır?",
-     "beklenen": "4 × 2 = 8; 40 − 8 = 32.",
-     "puan": 2,
+     "kok": "**Satırlarında sırayla 4, 6, 6 kare bulunan şekle uygulayınız.**",
+     "beklenen": "Satırlar eşit değildir; toplanır: 4 + 6 + 6 = 16",
+     "puan": 3,
+     "oy_no": "35.2.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («4 × 2 = 8; 40 − 8 = 32») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "35.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Satırlar eşit değildir; toplanır: 4 + 6 + 6 = 16",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Hayır\" yoluna gidip toplamayı yanlış yapan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Ali bir karoyu 2 dakikada silmektedir. Açıktaki karoların hepsini kaç dakikada siler?",
-     "beklenen": "32 × 2 = 64 dakika.",
-     "puan": 3,
+     "kok": "**\"Evet\" yolunun neden toplama ile aynı sonucu verdiğini bir örnekle açıklayınız.**",
+     "beklenen": "Eşit satırlarda çarpma tekrarlı toplamadır; örneğin 5 + 5 + 5 = 3 · 5 = 15.",
+     "puan": 4,
+     "oy_no": "35.3.",
      "puanlama": {
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («32 × 2 = 64 dakika») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "35.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Eşit satırlarda çarpma tekrarlı toplamadır; örneğin 5 + 5 + 5 = 3 · 5 = 15.",
+      "kismi": "KISMİ PUAN (2 PUAN): Örnek verip tekrarlı toplamayı belirtmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "beklenen": "a) 8 × 5 = 40 karo.; b) 4 × 2 = 8; 40 − 8 = 32.; c) 32 × 2 = 64 dakika.",
-   "ilke": "Çok adımlı bağlam.",
-   "ogrenme_ciktisi": "MAT.5.4.2 Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
-   "surum": 1
+   "puan": 9,
+   "beklenen": "a) Satırlar eşittir; 7 · 9 = 63 birim kare; b) Satırlar eşit değildir; toplanır: 4 + 6 + 6 = 16; c) Eşit satırlarda çarpma tekrarlı toplamadır; örneğin 5 + 5 + 5 = 3 · 5 = 15."
   }
  ]
 }

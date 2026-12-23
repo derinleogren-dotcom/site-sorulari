@@ -16,15 +16,40 @@
    "uyaran": "şema",
    "kok_tipi": "olumlu",
    "cizim": {
-    "tur": "olay kartları",
-    "tarif": "Beş olay kartı (I–V).",
-    "etiketler": [],
-    "veri": {},
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi",
-    "cizen": "Claude (gkit vektör)"
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "basliklar": [
+      "No",
+      "Gelişme"
+     ],
+     "satirlar": [
+      [
+       "I",
+       "Islahat Fermanı'nın ilanı"
+      ],
+      [
+       "II",
+       "I. Meşrutiyet'in ilanı"
+      ],
+      [
+       "III",
+       "Tanzimat Fermanı'nın ilanı"
+      ],
+      [
+       "IV",
+       "II. Meşrutiyet'in ilanı"
+      ],
+      [
+       "V",
+       "Yeni Osmanlılar Cemiyeti'nin kuruluşu"
+      ]
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
-   "kok": "Mustafa Kemal, gençlik yıllarında Osmanlı Devleti'nde yönetimi yenilemek için yapılan çalışmaların tarihini okuyarak öğrenmiştir. Bu çalışmalara ait beş gelişme, bir tarih atölyesinde numaralı kartlara yazılıp masaya karışık olarak bırakılmıştır.\n\n<b>Atölyedeki öğrenciler kartları en eskiden en yeniye doğru dizerse hangi sıra ortaya çıkar?</b>",
+   "kok": "Mustafa Kemal, gençlik yıllarında Osmanlı Devleti'nde yönetimi yenilemek için yapılan çalışmaların tarihini okuyarak öğrenmiştir. Bu çalışmalara ait beş gelişme tabloda karışık olarak verilmiştir.\n\n<b>Gelişmeler en eskiden en yeniye doğru dizilirse hangi sıra ortaya çıkar?</b>",
    "secenekler": [
     "III - I - V - II - IV",
     "I - III - V - II - IV",
@@ -34,22 +59,26 @@
    "cevap": "A",
    "ilke": "Tanzimat 1839, Islahat 1856, Yeni Osmanlılar 1865, I. Meşrutiyet 1876, II. Meşrutiyet 1908.",
    "veri": "III (1839) → I (1856) → V (1865) → II (1876) → IV (1908).",
-   "sonuc": "Cevap III - I - V - II - IV.",
+   "sonuc": "III - I - V - II - IV. Cevap A.",
    "celdiriciler": {
-    "B": "Tanzimat ile Islahat ters.",
-    "C": "Islahat ile Yeni Osmanlılar ters.",
-    "D": "I. Meşrutiyet, Yeni Osmanlılardan sonradır."
+    "B": "İki fermanın sırasını karıştırır; Tanzimat 1839'da, Islahat 1856'da ilan edilmiştir.",
+    "C": "Yeni Osmanlıların Tanzimat'a tepki olarak hemen kurulduğunu sanır; cemiyet Islahat'tan sonradır.",
+    "D": "Cemiyetin meşrutiyetten sonra kurulduğunu düşünür; oysa meşrutiyetin ilanı için çalışmıştır."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 1,
-   "gorsel": "gorseller/1.svg",
+   "gorsel": "gorseller/T07_01_g2.svg",
    "mantik": "K7",
    "ogrenme_ciktisi": "İTA.8.1.3 Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar.",
    "kaynak": "Program İTA.8.1.3 · Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar. — dayanak",
    "dil_surum": 2,
-   "gorsel_bekleyen": "ITA813_T07_01"
+   "kurgu": "KG12",
+   "gorsel_islev": "Numaraların hangi gelişmeye ait olduğu yalnız tablodadır.",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "benzer kart görselinin yerine tablo",
+   "yama": "10e199e3"
   },
   {
    "kalip": "görselli",
@@ -66,74 +95,95 @@
     "durum": "cizildi",
     "cizen": "Claude (vektorkit)"
    },
-   "kok": "Bir tarihçinin kitabında şu satırlar yer almaktadır: \"Mustafa Kemal ve bazı arkadaşları, Harp Akademisinde okurken İstanbul'da kiraladıkları bir evde gizlice toplanarak ülkenin sorunlarını ve bu sorunlara çözüm yollarını tartıştılar. Toplantılar haber alınınca Mustafa Kemal bir süre tutuklandı.\" Kitaptaki resimde bu tür bir toplantı canlandırılmıştır.\n\n<b>Tarihçinin anlattıkları, genç Mustafa Kemal'in hangi yönüne kanıt olarak gösterilebilir?</b>",
+   "kok": "Bir tarihçinin kitabında şu bilgi yer almaktadır: “Mustafa Kemal, 1905'te Harp Akademisini bitirdikten sonra atanmayı beklerken arkadaşlarıyla İstanbul'da bir ev kiraladı. Burada yasak yayınları okuyor, ülkenin sorunlarını konuşuyorlardı. Toplantılar haber alınınca bir süre tutuklandı.” Resimde bu toplantılardan biri canlandırılmıştır.\n\n<b>Tarihçinin anlattıkları, aşağıdaki yargılardan hangisine kanıt olur?</b>",
    "secenekler": [
-    "Yalnızca askerî derslerle ilgilenip ülke meselelerine ilgisiz kaldığını",
-    "Ülkesinin sorunlarına duyarlı olup bu sorunlara çözüm arayan bir siyasi bilince sahip olduğunu",
-    "Yönetimin bütün uygulamalarını her koşulda desteklediğini",
-    "Okul yıllarında arkadaşlarıyla hiçbir ortak çalışma yapmadığını"
+    "Yönetime karşı görüşlerini gazetede yayımlayarak halka duyurmuştur.",
+    "Ülke sorunlarına çözüm arayan siyasi bir bilince sahiptir.",
+    "Askerlik mesleğini bırakıp siyasetle uğraşmaya karar vermiştir.",
+    "Tutuklanınca arkadaşlarından ve düşüncelerinden uzaklaşmıştır."
    ],
    "cevap": "B",
-   "ilke": "Ülke sorunlarını tartışmak, siyasi bilincin göstergesidir.",
-   "veri": "Gizli toplantı + sorunlar + çözüm yolları → siyasi bilinç.",
-   "sonuc": "Cevap: siyasi bilinç.",
+   "ilke": "Kanıt, yargıyı metinde açıkça anlatılan davranışla destekler.",
+   "veri": "Mustafa Kemal ve arkadaşları tehlikeyi göze alarak ülke sorunlarını konuşmuşlardır; bu davranış siyasi bilinci gösterir.",
+   "sonuc": "Ülke sorunlarına çözüm arayan siyasi bir bilince sahiptir. Cevap B.",
    "celdiriciler": {
-    "A": "Ülke sorunlarını tartışmıştır.",
-    "C": "Yönetimi eleştirdiği için tutuklanmıştır.",
-    "D": "Arkadaşlarıyla birlikte toplanmıştır."
+    "A": "Yayın sözcüğünden gazete çıkardığını düşünür; metinde yasak yayınlar gizlice okunmaktadır.",
+    "C": "Siyasi konuşmaları meslek değişikliği sanır; metin atanmayı beklediğini söyler.",
+    "D": "Cezanın düşünceyi değiştirdiğini varsayar; metinde böyle bir sonuç yoktur."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 2,
-   "gorsel": "gorseller/2.png",
+   "gorsel": "gorseller/ITA813_T07_02.jpg",
    "mantik": "K2",
    "ogrenme_ciktisi": "İTA.8.1.3 Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar.",
    "kaynak": "Program İTA.8.1.3 · Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar. — dayanak",
    "dil_surum": 3,
-   "gorsel_bekleyen": "ITA813_T07_02"
+   "kurgu": "KG18",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "toplantıların zamanı yanlıştı, çeldiriciler saçmaydı",
+   "yama": "10e199e3"
   },
   {
-   "kalip": "görselli",
+   "kalip": "tablolu",
    "beceri": "kavram bilgisi",
    "zorluk": "kolay",
    "uyaran": "şema",
    "kok_tipi": "olumlu",
    "cizim": {
-    "tur": "kavram haritası",
-    "tarif": "Merkez ve üç dal; biri '?'.",
-    "etiketler": [],
-    "veri": {},
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi",
-    "cizen": "Claude (gkit vektör)"
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "basliklar": [
+      "Millî kültür",
+      "Medeniyet"
+     ],
+     "satirlar": [
+      [
+       "Dil, destan, halk müziği",
+       "Bilim, teknik, makineler"
+      ],
+      [
+       "Her millete özgüdür.",
+       "Milletlerin ortak ürünüdür."
+      ]
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
-   "kok": "Mustafa Kemal'in Selanik yıllarında tanıdığı Ziya Gökalp, Türk milletinin yükselmesi için üç ilke ileri sürmüştür. Bu ilkeleri gösteren kavram haritasında dallardan biri “?” ile boş bırakılmıştır.\n\n<b>Gökalp'in üç ilkesinden hangisi haritada eksik kalmıştır?</b>",
+   "kok": "Ziya Gökalp'e göre çağdaşlaşırken medeniyetin ortak ürünlerinden yararlanılmalı, millî kültür ise korunup geliştirilmelidir. Tabloda bu iki alana örnekler verilmiştir.\n\n<b>Günümüzdeki hangi çalışma Gökalp'in bu düşüncesini bütünüyle yansıtır?</b>",
    "secenekler": [
-    "Muasırlaşmak (çağdaşlaşmak)",
-    "Osmanlılaşmak",
-    "Doğu'ya kapanmak",
-    "Padişahlığı güçlendirmek"
+    "Yazılım bilgisinden yararlanıp Türk destanlarını anlatan bir oyun hazırlamak",
+    "Türk destanlarını eskiden olduğu gibi yalnız sözlü anlatımla yeni kuşaklara aktarmak",
+    "Başka bir ülkenin masallarını o ülkenin diliyle anlatan oyun yazmak",
+    "Yurt dışında geliştirilen bir oyunu hiç değiştirmeden okullarda kullanmak"
    ],
    "cevap": "A",
-   "ilke": "Ziya Gökalp'in üç ilkesi Türkleşmek, İslamlaşmak, Muasırlaşmaktır.",
-   "veri": "Eksik ilke: Muasırlaşmak.",
-   "sonuc": "Cevap Muasırlaşmak.",
+   "ilke": "Gökalp'te çağdaşlaşma, ortak bilim ve tekniği alıp millî kültürü onunla geliştirmektir.",
+   "veri": "Yazılım tablonun medeniyet sütununa, Türk destanları millî kültür sütununa girer; iki alan yalnız bir çalışmada birleşmiştir.",
+   "sonuc": "Yazılım bilgisinden yararlanıp Türk destanlarını anlatan bir oyun hazırlamak. Cevap A.",
    "celdiriciler": {
-    "B": "Osmanlıcılık ayrı bir akımdır.",
-    "C": "Gökalp çağdaşlaşmayı savunmuştur.",
-    "D": "Gökalp'in ilkelerinden değildir."
+    "B": "Kültürü korumayı yeterli görür; medeniyet ürünlerinden yararlanma eksiktir.",
+    "C": "Yabancı ögeyi çağdaşlaşma sayar; kültür alanında millî olan yer almamıştır.",
+    "D": "Teknolojiyi kullanmayı çağdaşlaşmanın tamamı sayar; millî kültür ögesi yoktur."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 3,
    "no": 3,
-   "gorsel": "gorseller/3.svg",
+   "gorsel": "gorseller/T07_03_g2.svg",
    "mantik": "K8",
    "ogrenme_ciktisi": "İTA.8.1.3 Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar.",
    "kaynak": "Program İTA.8.1.3 · Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar. — dayanak",
    "dil_surum": 2,
-   "gorsel_bekleyen": "ITA813_T07_03"
+   "kurgu": "KG14",
+   "baglam_alani": "gençlik projeleri",
+   "gorsel_islev": "Kültür ile medeniyetin örnekleri yalnız tabloda verilmiştir.",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "doğru şık belirgin en uzundu; uzunluklar dengelendi",
+   "yama": "bf7f1422"
   },
   {
    "kalip": "öncüllü",
@@ -141,30 +191,34 @@
    "zorluk": "orta",
    "uyaran": "metin",
    "kok_tipi": "öncüllü",
-   "kok": "Felsefe kulübünde okunan bir metin şöyledir: \"Fransız düşünür Montesquieu, Kanunların Ruhu adlı eserinde yasama, yürütme ve yargı güçlerinin tek bir kişide ya da kurumda toplanmasının özgürlükleri tehlikeye atacağını savundu. Ona göre bu güçler birbirinden ayrılmalı ve birbirini denetlemeliydi.\" Kulüp öğretmeni, Mustafa Kemal'in de gençlik yıllarında bu eseri okuduğunu eklemiştir.\n\n**Kulüpte okunan metinden**\nI. Montesquieu, bütün yetkilerin tek bir yöneticide toplandığı mutlak yönetime karşıdır.\nII. Montesquieu, güçlerin tek elde toplanmasını özgürlüğün güvencesi olarak görmüştür.\nIII. Montesquieu'nün düşünceleri Osmanlı aydınlarınca hiç bilinmiyordu.\n\n<b>yorumlarından hangileri çıkarılabilir?</b>",
+   "kok": "Felsefe kulübünde okunan bir metin şöyledir: “Fransız düşünür Montesquieu, Kanunların Ruhu adlı eserinde yasama, yürütme ve yargı güçlerinin tek bir kişide ya da kurumda toplanmasının özgürlükleri tehlikeye atacağını savundu. Ona göre bu güçler birbirinden ayrılmalı ve birbirini denetlemeliydi.” Kulüp öğretmeni, Mustafa Kemal'in de gençlik yıllarında bu düşünürü okuduğunu eklemiştir.\n\n<b>Bu metinden</b>\nI. Montesquieu, bütün yetkilerin tek yöneticide toplandığı mutlak yönetime karşıdır.\nII. Güçlerin birbirini denetlemesi, özgürlüklerin korunmasına katkı sağlar.\nIII. Montesquieu, yasama gücünün öteki iki güçten üstün olmasını istemiştir.\n<b>yorumlarından hangileri çıkarılabilir?</b>",
    "secenekler": [
     "Yalnız I",
-    "Yalnız II",
-    "I ve III",
+    "Yalnız III",
+    "I ve II",
     "II ve III"
    ],
-   "cevap": "A",
-   "ilke": "Güçlerin ayrılması mutlak yönetime karşı çıkmaktır.",
-   "veri": "I ✓; II metnin tersi; III Mustafa Kemal okumuştur.",
-   "sonuc": "Cevap Yalnız I.",
+   "cevap": "C",
+   "ilke": "Güçler ayrılığı, yetkinin tek elde toplanmasını önleyerek özgürlükleri korumayı amaçlar.",
+   "veri": "I ve II metindeki “tehlikeye atar” ve “denetlemeliydi” sözlerinden çıkar. III: metinde bir gücün üstün tutulduğu söylenmez.",
+   "sonuc": "I ve II. Cevap C.",
    "celdiriciler": {
-    "B": "Metnin tersidir.",
-    "C": "Mustafa Kemal'in okuması III'ü çürütür.",
-    "D": "İkisi de yanlış."
+    "A": "Mutlak yönetim karşıtlığını görür, denetim ile özgürlük arasındaki bağı kaçırır.",
+    "B": "Kanun yapmayı en önemli güç sayar; metinde üstünlük değil, ayrılık vardır.",
+    "D": "Denetlemeyi bir gücün ötekilere üstünlüğü sanır, mutlak yönetim yorumunu atlar."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 4,
    "mantik": "K1",
    "ogrenme_ciktisi": "İTA.8.1.3 Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar.",
    "kaynak": "Program İTA.8.1.3 · Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG3",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "öncüller metnin açık tersiydi",
+   "yama": "10e199e3"
   },
   {
    "kalip": "grafikli",
@@ -185,27 +239,31 @@
    "secenekler": [
     "Vatan ve Hürriyet Cemiyeti kurulduğunda Mustafa Kemal, Harp Akademisinde öğrenciydi.",
     "II. Meşrutiyet ilan edildiğinde Mustafa Kemal, Selanik'te görev yapmaktaydı.",
-    "Fransız İhtilali başladığında Mustafa Kemal, Manastır'da öğrenciydi.",
-    "Mustafa Kemal'in Harbiyedeki öğrenimi beş yıl sürmüştür."
+    "31 Mart Olayı çıktığında Mustafa Kemal, Şam'daki görevini sürdürüyordu.",
+    "Mustafa Kemal'in Harbiyedeki öğrenimi, Manastır'daki öğreniminden uzun sürmüştür."
    ],
    "cevap": "B",
    "ilke": "II. Meşrutiyet 1908'de ilan edilmiştir; grafikte 1907-1909 Selanik'tir.",
-   "veri": "1908 → Selanik.",
-   "sonuc": "Cevap: Selanik'te görev yapmaktaydı.",
+   "veri": "II. Meşrutiyet 1908'de ilan edilmiştir. Grafikte 1907-1909 arasındaki çubuk Selanik'i gösterir.",
+   "sonuc": "II. Meşrutiyet ilan edildiğinde Mustafa Kemal, Selanik'te görev yapmaktaydı. Cevap B.",
    "celdiriciler": {
-    "A": "Cemiyet 1906'da kuruldu; o yıl Şam'dadır.",
-    "C": "Fransız İhtilali 1789'dadır.",
-    "D": "Grafikte üç yıldır."
+    "A": "Cemiyetin öğrencilikte kurulduğunu sanır; 1906'da Mustafa Kemal Şam'da görevlidir.",
+    "C": "Olayın tarihini 1906 dolaylarında sanır; 1909'da Mustafa Kemal Selanik'tedir.",
+    "D": "Çubukların uzunluğunu karşılaştırmadan karar verir; Harbiye daha uzun değildir."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 5,
    "gorsel": "gorseller/5.png",
    "mantik": "S1",
    "ogrenme_ciktisi": "İTA.8.1.3 Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar.",
    "kaynak": "Program İTA.8.1.3 · Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG15",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldirici saçmaydı",
+   "yama": "10e199e3"
   },
   {
    "kalip": "görselli",
@@ -214,40 +272,58 @@
    "uyaran": "şema",
    "kok_tipi": "olumlu",
    "cizim": {
-    "tur": "öğrenci kartları",
-    "tarif": "Üç öğrenci yorumu.",
-    "etiketler": [],
-    "veri": {},
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi",
-    "cizen": "Claude (gkit vektör)"
+    "tur": "serit",
+    "veri": {
+     "tur": "serit",
+     "duraklar": [
+      [
+       "1860",
+       "İlk özel Türkçe gazete çıktı."
+      ],
+      [
+       "1865",
+       "Yeni Osmanlılar Cemiyeti kuruldu."
+      ],
+      [
+       "1876",
+       "Kanun-i Esasi ilan edildi."
+      ]
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
-   "kok": "Mustafa Kemal'in gençlik yıllarından önce yaşanan ve onun fikir hayatını hazırlayan gelişmeleri tartışan Elif, Can ve Defne'nin yorumları sınıf panosuna asılan kartlarda verilmiştir.\n\n<b>Kartlardaki yorumlardan hangilerinde tarihî bir yanlışlık <u>bulunmamaktadır</u>?</b>",
+   "kok": "Bir basın tarihi sergisinde, Mustafa Kemal'in doğumundan önceki üç gelişme zaman şeridine yerleştirilmiştir. Rehber, “Bu üç durak birbirini hazırladı.” demiştir.\n\n<b>Rehberin sözünü en iyi açıklayan neden-sonuç ilişkisi hangisidir?</b>",
    "secenekler": [
-    "Yalnız Elif",
-    "Elif ve Defne",
-    "Can ve Defne",
-    "Elif, Can ve Defne"
+    "Anayasa ilan edilince aydınlar gazete çıkarma hakkını ilk kez elde etmiştir.",
+    "Gazeteler fikirleri yaymış, bir araya gelen aydınlar anayasaya zemin hazırlamıştır.",
+    "Cemiyet, anayasa düşüncesinin yayılmasını önlemek için gazeteleri kullanmıştır.",
+    "Gazeteler padişahın yetkilerini genişletmiş, bu yetkiler anayasayla kesinleşmiştir."
    ],
    "cevap": "B",
-   "ilke": "Tercüman-ı Ahval ilk özel Türkçe gazetedir; Kanun-i Esasi ilk anayasadır; Yeni Osmanlılar padişahın yetkilerini sınırlamak istemiştir.",
-   "veri": "Elif ✓, Can ✗, Defne ✓.",
-   "sonuc": "Cevap Elif ve Defne.",
+   "ilke": "Yeni bir düşünce önce yayılır, savunanlar örgütlenir, sonra yönetimde karşılığını bulur.",
+   "veri": "Şeritte gazete (1860), meşrutiyet isteyen aydınların cemiyeti (1865) ve anayasa (1876) bu sırayla yer alır.",
+   "sonuc": "Gazetelerle yayılan fikirler aydınları birleştirmiş, onların çabası anayasaya zemin hazırlamıştır. Cevap B.",
    "celdiriciler": {
-    "A": "Defne'nin yorumu da doğrudur.",
-    "C": "Can'ın yorumu yanlıştır.",
-    "D": "Can'ın yorumu yanlıştır."
+    "A": "Sırayı tersine çevirir; ilk özel gazete anayasadan on altı yıl öncedir.",
+    "C": "Cemiyetin padişahı desteklediğini sanır; Yeni Osmanlılar meşrutiyeti savunmuştur.",
+    "D": "Kanun-i Esasi'deki padişah yetkilerini gazetelerin amacı sayar; aydınlar sınırlama istemiştir."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 3,
    "no": 6,
-   "gorsel": "gorseller/6.svg",
+   "gorsel": "gorseller/T07_06_g2.svg",
    "mantik": "K13",
    "ogrenme_ciktisi": "İTA.8.1.3 Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar.",
    "kaynak": "Program İTA.8.1.3 · Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar. — dayanak",
    "dil_surum": 3,
-   "gorsel_bekleyen": "ITA813_T07_06"
+   "kurgu": "KG17",
+   "baglam_alani": "basın tarihi",
+   "gorsel_islev": "Gelişmelerin sırası ve yılları yalnız şeritte verilmiştir.",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "doğru şık belirgin en uzundu; uzunluklar dengelendi",
+   "yama": "bf7f1422"
   },
   {
    "kalip": "bağlam",
@@ -257,28 +333,32 @@
    "kok_tipi": "olumlu",
    "kok": "1876'da hazırlanan Kanun-i Esasi ile meclis açılmış, ancak padişah meclisi açma ve kapatma gibi geniş yetkilerini korumuştu. II. Abdülhamit, Osmanlı-Rus Savaşı'nı gerekçe göstererek 1878'de meclisi kapattı ve otuz yıl boyunca açmadı. Mustafa Kemal, gençlik yıllarında bu gelişmeleri okuyarak meşrutiyetin neden kalıcı olamadığını sorgulamıştır.\n\n<b>Mustafa Kemal'in sorgulamasına cevap olabilecek en doğru sonuç aşağıdakilerden hangisidir?</b>",
    "secenekler": [
-    "Anayasası olan devletlerde meclis hiçbir zaman kapatılamaz.",
-    "Meclis, devlet yönetiminde gereksiz bir kurumdur.",
-    "Padişahın yetkileri artırıldıkça meşrutiyet güçlenir.",
+    "Bir anayasanın bulunması, meclisin sürekli açık kalması için tek başına yeterlidir.",
+    "Meclisin kapanmasının asıl nedeni, halkın seçtiği üyelerin görevden çekilmesidir.",
+    "Meclisin açılıp kapanması padişaha bırakılırsa meşrutiyet daha kalıcı olur.",
     "Egemenlik millete ait olmadıkça halkın yönetime katılması güvence altına alınamaz."
    ],
    "cevap": "D",
    "ilke": "Yetkinin padişahta kalması meclisi onun iradesine bağımlı kılmıştır; kalıcı katılım için egemenliğin millete geçmesi gerekir.",
    "veri": "Padişah meclisi kapatabildi → güvence yok.",
-   "sonuc": "Cevap: egemenlik millete ait olmalıdır.",
+   "sonuc": "Egemenlik millete ait olmadıkça halkın yönetime katılması güvence altına alınamaz. Cevap D.",
    "celdiriciler": {
-    "A": "Kanun-i Esasi'ye rağmen meclis kapatılmıştır.",
-    "B": "Metin meclisin önemini gösterir.",
-    "C": "Tersine, yetkiler meşrutiyeti zayıflatmıştır."
+    "A": "Anayasayı kesin güvence sanır; Kanun-i Esasi varken meclis otuz yıl kapalı kalmıştır.",
+    "B": "Kapanmayı meclisin kendi kararına bağlar; metinde meclisi padişah kapatmıştır.",
+    "C": "Güçlü yöneticinin düzeni koruyacağını düşünür; bu yetki meclisin kapanmasına yol açmıştır."
    },
    "baglam": true,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 7,
    "mantik": "Tip3c",
    "ogrenme_ciktisi": "İTA.8.1.3 Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar.",
    "kaynak": "Program İTA.8.1.3 · Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG3",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldiriciler saçmaydı",
+   "yama": "10e199e3"
   },
   {
    "kalip": "görselli",
@@ -305,7 +385,7 @@
    "cevap": "C",
    "ilke": "Rousseau egemenliğin halka ait olduğunu savunmuş, mutlak monarşiye karşı çıkmıştır; Voltaire düşünce özgürlüğünü savunmuştur; Mustafa Kemal Fransızca bildiği için bu eserleri okumuştur.",
    "veri": "Y → D → D.",
-   "sonuc": "Cevap 5. çıkış.",
+   "sonuc": "Cevap 5. çıkış. Cevap C.",
    "celdiriciler": {
     "A": "Y1 doğru, Y3 yanlış sanılmış.",
     "B": "Y1 doğru, Y2 yanlış sanılmış.",
@@ -319,49 +399,69 @@
    "mantik": "K12",
    "ogrenme_ciktisi": "İTA.8.1.3 Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar.",
    "kaynak": "Program İTA.8.1.3 · Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG4",
+   "duzeltme": "birak"
   },
   {
-   "kalip": "görselli",
+   "kalip": "tablolu",
    "beceri": "hata bulma",
    "zorluk": "kolay",
    "uyaran": "şema",
    "kok_tipi": "olumlu",
    "cizim": {
-    "tur": "numaralı not kartı",
-    "tarif": "1–4 not.",
-    "etiketler": [],
-    "veri": {},
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi",
-    "cizen": "Claude (gkit vektör)"
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "basliklar": [
+      "İhtilalden önce",
+      "İhtilalden sonra"
+     ],
+     "satirlar": [
+      [
+       "Soyluların ayrıcalıkları vardı.",
+       "Doğuştan gelen ayrıcalıklar kaldırıldı."
+      ],
+      [
+       "Yüksek görevler soylulara verilirdi.",
+       "Görevler bütün yurttaşlara açıldı."
+      ]
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
-   "kok": "Emre, Mustafa Kemal'in fikir hayatını etkileyen Fransız İhtilali hakkında numaralı notlar almıştır. Öğretmeni, notlardan birinde ihtilalin yaydığı fikirlerin yanlış aktarıldığını belirtmiştir.\n\n<b>Öğretmenin işaret ettiği hatalı not hangisidir?</b>",
+   "kok": "Mustafa Kemal'in gençliğinde okuyarak öğrendiği Fransız İhtilali, Fransa'daki toplum düzenini tablodaki gibi değiştirmiştir.\n\n<b>Tablodaki değişimin dayandığı düşünce, Cumhuriyet dönemindeki hangi uygulamada da görülür?</b>",
    "secenekler": [
-    "1",
-    "2",
-    "3",
-    "4"
+    "Hafta tatilinin cumadan pazara alınması",
+    "İş Bankasının kurulmasına öncülük edilmesi",
+    "Ağa ve paşa gibi unvanların kaldırılması",
+    "Uluslararası takvim ve saatin kabul edilmesi"
    ],
    "cevap": "C",
-   "ilke": "Fransız İhtilali milliyetçilik, özgürlük, eşitlik ve adalet fikirlerini yaymıştır.",
-   "veri": "3 yanlış.",
-   "sonuc": "Cevap 3.",
+   "ilke": "Kanun önünde eşitlik, kişilere doğuştan ya da unvandan gelen üstünlük tanınmamasıdır.",
+   "veri": "Tabloda soyluların ayrıcalıkları kalkmıştır. 1934'te ayrıcalık bildiren unvanların kaldırılması da yurttaşları eşit sayma düşüncesine dayanır.",
+   "sonuc": "Ağa ve paşa gibi unvanların kaldırılması. Cevap C.",
    "celdiriciler": {
-    "A": "Doğru bilgi.",
-    "B": "Doğru bilgi.",
-    "D": "Doğru bilgi."
+    "A": "Her değişikliği ihtilalin etkisi sayar; bu düzenleme çalışma hayatıyla ilgilidir.",
+    "B": "Yurttaşlara yeni olanak sağlanmasını eşitlik sanır; bankanın amacı ekonomiyi geliştirmektir.",
+    "D": "Fransa'yla benzerliği Batı'ya uyum olarak görür; tablodaki konu ayrıcalıklardır."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 9,
-   "gorsel": "gorseller/9.svg",
+   "gorsel": "gorseller/T07_09_g2.svg",
    "mantik": "K10",
    "ogrenme_ciktisi": "İTA.8.1.3 Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar.",
    "kaynak": "Program İTA.8.1.3 · Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar. — dayanak",
    "dil_surum": 2,
-   "gorsel_bekleyen": "ITA813_T07_09"
+   "kurgu": "KG14",
+   "baglam_alani": "eşitlik",
+   "gorsel_islev": "Değişimin eşitlikle ilgili olduğu yalnız tablodan anlaşılır.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "hatalı not kalıbı fazlaydı",
+   "yama": "10e199e3"
   },
   {
    "kalip": "uzun şıklı",
@@ -379,7 +479,7 @@
    "cevap": "D",
    "ilke": "Mehmet Emin Yurdakul sade Türkçe ve hece ölçüsüyle millî şiirler yazmıştır.",
    "veri": "Ağır Arapça-Farsça → onun özelliği değil.",
-   "sonuc": "Cevap: ağır Arapça ve Farsça.",
+   "sonuc": "Cevap: ağır Arapça ve Farsça. Cevap D.",
    "celdiriciler": {
     "A": "Sade dil onun özelliğidir.",
     "B": "Hece ölçüsü onun özelliğidir.",
@@ -392,7 +492,9 @@
    "mantik": "K4",
    "ogrenme_ciktisi": "İTA.8.1.3 Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar.",
    "kaynak": "Program İTA.8.1.3 · Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG10",
+   "duzeltme": "birak"
   },
   {
    "kalip": "bağlam",
@@ -410,7 +512,7 @@
    "cevap": "C",
    "ilke": "“Bence” ve “en yaşanılır” ifadeleri kişisel değerlendirmedir.",
    "veri": "III yorum; diğerleri kanıtlanabilir bilgi.",
-   "sonuc": "Cevap III.",
+   "sonuc": "Cevap III. Cevap C.",
    "celdiriciler": {
     "A": "Doğum yeri ve yılı belgelenebilir.",
     "B": "Liman şehri olduğu belgelenebilir.",
@@ -423,7 +525,9 @@
    "mantik": "H1",
    "ogrenme_ciktisi": "İTA.8.1.3 Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar.",
    "kaynak": "Program İTA.8.1.3 · Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG4",
+   "duzeltme": "birak"
   },
   {
    "kalip": "uzun şıklı",
@@ -431,72 +535,102 @@
    "zorluk": "kolay",
    "uyaran": "metin",
    "kok_tipi": "olumlu",
-   "kok": "Şinasi, 1860'ta Tercüman-ı Ahval gazetesini çıkararak halkı ülke sorunları hakkında bilgilendirmeyi ve yeni fikirleri geniş kitlelere ulaştırmayı amaçladı. Gazeteler daha sonra Mustafa Kemal'in de yararlandığı önemli fikir kaynakları arasına girdi.\n\n<b>Günümüzdeki aşağıdaki çalışmalardan hangisi, Şinasi'nin gazete çıkarırken güttüğü amaçla örtüşür?</b>",
+   "kok": "Agâh Efendi ile Şinasi, 1860'ta Tercüman-ı Ahval gazetesini çıkararak halkı ülke sorunları hakkında bilgilendirmeyi ve yeni fikirleri geniş kitlelere ulaştırmayı amaçladı. Gazeteler daha sonra Mustafa Kemal'in de yararlandığı önemli fikir kaynakları arasına girdi.\n\n<b>Günümüzdeki aşağıdaki çalışmalardan hangisi, bu gazetenin çıkarılma amacıyla örtüşür?</b>",
    "secenekler": [
-    "Bir kulübün, toplantılarında aldığı kararları üyelerinden ve kamuoyundan özenle gizlemesi",
-    "Bir öğrencinin, tuttuğu günlüğü yalnızca kendisi okumak için kilitli bir çekmecede saklaması",
-    "Bir şirketin, yeni ürünlerinin fiyatlarını yalnızca kendi yöneticilerine bildirip kimseyle paylaşmaması",
+    "Bir marketin, satışlarını artırmak için indirimli ürünlerini tanıtan broşürleri bütün mahallelere dağıtması",
+    "Bir bilim insanının, deprem araştırmasının sonuçlarını yalnız meslektaşlarının katıldığı toplantıda sunması",
+    "Bir okulun, öğrencilerinin sınav sonuçlarını velilere kısa mesajla tek tek bildirmesi",
     "Bir belediyenin, deprem bilincini artırmak için hazırladığı bilgilendirici bültenleri bütün mahallelere dağıtması"
    ],
    "cevap": "D",
    "ilke": "Bilgiyi geniş kitlelere ulaştırarak toplumu bilinçlendirmek.",
-   "veri": "Gazete → halkı bilgilendirme = bülten dağıtma.",
-   "sonuc": "Cevap: belediye bülteni.",
+   "veri": "Gazete hem halkı bilgilendirir hem geniş kitleye ulaşır. Bültende de iki koşul birlikte vardır: toplumsal konu ve bütün mahalleler.",
+   "sonuc": "Bir belediyenin, deprem bilincini artırmak için hazırladığı bilgilendirici bültenleri bütün mahallelere dağıtması. Cevap D.",
    "celdiriciler": {
-    "A": "Bilgi gizleniyor.",
-    "B": "Bilgi paylaşılmıyor.",
-    "C": "Bilgi dar çevrede kalıyor."
+    "A": "Geniş kitleye ulaşmayı yeterli bulur; amaç bilinçlendirme değil, satıştır.",
+    "B": "Bilgi paylaşımını görür; bilgi halka değil, dar bir uzman çevresine ulaşmıştır.",
+    "C": "Bilgilendirmeye bakar; kişiye özel bilgi toplumu ilgilendiren bir konu değildir."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 2,
    "no": 12,
    "mantik": "Tip3k",
    "ogrenme_ciktisi": "İTA.8.1.3 Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar.",
    "kaynak": "Program İTA.8.1.3 · Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG14",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "gazeteyi Agâh Efendi çıkarmıştır; çeldiriciler saçmaydı",
+   "yama": "10e199e3"
   },
   {
-   "kalip": "görselli",
+   "kalip": "tablolu",
    "beceri": "karşılaştırma",
    "zorluk": "zor",
    "uyaran": "şema",
    "kok_tipi": "olumlu",
    "cizim": {
-    "tur": "Venn şeması",
-    "tarif": "İki küme, ortak alan '?'.",
-    "etiketler": [],
-    "veri": {},
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi",
-    "cizen": "Claude (gkit vektör)"
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "basliklar": [
+      "",
+      "Tanzimat Fermanı (1839)",
+      "Kanun-i Esasi (1876)"
+     ],
+     "satirlar": [
+      [
+       "Can ve mal güvenliği",
+       "Var",
+       "Var"
+      ],
+      [
+       "Halkın seçtiği meclis",
+       "Yok",
+       "Var"
+      ],
+      [
+       "Padişahın yönetimdeki yeri",
+       "Başta",
+       "Başta"
+      ]
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
-   "kok": "Mustafa Kemal'in doğumundan önce Osmanlı Devleti'nde ilan edilen iki belgeyi karşılaştıran bir şemada, her belgeye ait bilgiler ayrı kümelere yazılmış, iki belgenin ortak özelliği ise “?” ile boş bırakılmıştır.\n\n<b>İki belgenin ortak noktası olarak “?” ile gösterilen yere hangi ifade yazılabilir?</b>",
+   "kok": "Tabloda, Mustafa Kemal'in doğumundan önce ilan edilen iki belge karşılaştırılmıştır.\n\n<b>Tablodaki bilgilere göre 1839'dan 1876'ya yönetim anlayışında nasıl bir değişme olmuştur?</b>",
    "secenekler": [
-    "Padişahın yetkilerinin kanunlarla sınırlandırılması yönünde atılmış bir adım olması",
-    "Halkın seçtiği temsilcilerden oluşan bir meclisin açılmasını sağlaması",
-    "Saltanatın kaldırılarak yeni bir devlet kurulmasını sağlaması",
-    "Mustafa Kemal'in bizzat hazırlanmasında görev aldığı belgeler olması"
+    "Padişahlık kaldırılmış, yönetim halkın seçtiği meclise geçmiştir.",
+    "Can ve mal güvenliği ilk kez anayasa ile birlikte tanınmıştır.",
+    "Halkın meclis yoluyla yönetime katılması 1839'da başlamış, 1876'da sona ermiştir.",
+    "Halk, temsilcileri aracılığıyla yönetime katılmaya başlamıştır."
    ],
-   "cevap": "A",
-   "ilke": "İki belgede de padişah, yetkilerinin kanunla sınırlanmasını kabul etmiştir.",
-   "veri": "Ortak: kanun üstünlüğü.",
-   "sonuc": "Cevap: padişahın yetkilerinin sınırlanması.",
+   "cevap": "D",
+   "ilke": "Karşılaştırma tablosunda değişimi, iki sütunda farklı olan satır gösterir.",
+   "veri": "Birinci ve üçüncü satır aynı kalmıştır. Değişen satır “halkın seçtiği meclis”tir; bu, yönetime katılmanın başladığını gösterir.",
+   "sonuc": "Haklar korunurken halk, temsilcileri aracılığıyla yönetime katılmaya başlamıştır. Cevap D.",
    "celdiriciler": {
-    "B": "Yalnızca Kanun-i Esasi'ye aittir.",
-    "C": "Saltanat 1922'de kaldırılmıştır.",
-    "D": "İkisi de Mustafa Kemal doğmadan önce ilan edilmiştir."
+    "A": "Meclisin açılmasını padişahlığın bitmesi sayar; üçüncü satırda padişah iki dönemde de baştadır.",
+    "B": "Hakların anayasayla başladığını varsayar; birinci satırda 1839 için de “var” yazar.",
+    "C": "İkinci satırdaki sütunları ters okur; meclis 1839'da yok, 1876'da vardır."
    },
    "baglam": false,
    "uyaranlar": [],
-   "surum": 1,
+   "surum": 3,
    "no": 13,
-   "gorsel": "gorseller/13.svg",
+   "gorsel": "gorseller/T07_13_g2.svg",
    "mantik": "K5",
    "ogrenme_ciktisi": "İTA.8.1.3 Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar.",
    "kaynak": "Program İTA.8.1.3 · Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar. — dayanak",
    "dil_surum": 2,
-   "gorsel_bekleyen": "ITA813_T07_13"
+   "kurgu": "KG2",
+   "baglam_alani": "iki belgenin karşılaştırılması",
+   "gorsel_islev": "Değişen ve değişmeyen yönler yalnız tablonun satırlarından okunur.",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "doğru şık belirgin en uzundu; uzunluklar dengelendi",
+   "yama": "bf7f1422"
   },
   {
    "kalip": "görselli",
@@ -523,7 +657,7 @@
    "cevap": "B",
    "ilke": "Meşrutiyet seçilmiş meclis; anayasa en üstün kanun; millî egemenlik yetkinin millete ait olması; milliyetçilik kendi devletini kurma isteği.",
    "veri": "I-c, II-d, III-a, IV-b.",
-   "sonuc": "Cevap I-c, II-d, III-a, IV-b.",
+   "sonuc": "Cevap I-c, II-d, III-a, IV-b. Cevap B.",
    "celdiriciler": {
     "A": "Meşrutiyet ile anayasa karıştırılmış.",
     "C": "Millî egemenlik ile milliyetçilik karıştırılmış.",
@@ -537,7 +671,9 @@
    "mantik": "K6",
    "ogrenme_ciktisi": "İTA.8.1.3 Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar.",
    "kaynak": "Program İTA.8.1.3 · Gençlik döneminde Mustafa Kemal'in fikir hayatını etkileyen önemli kişileri ve olayları kavrar. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG12",
+   "duzeltme": "birak"
   }
  ]
 }

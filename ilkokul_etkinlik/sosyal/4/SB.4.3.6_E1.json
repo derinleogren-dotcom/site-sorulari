@@ -4,15 +4,17 @@
  "kod": "SB.4.3.6",
  "no": "01",
  "kazanim": "Afet öncesi, sırası ve sonrasına yönelik gerekli hazırlıkları yapar",
- "baslik": "Afetlere Hazırım",
+ "baslik": "Ailemin Afet Planı",
+ "etk_sinifi": "E5",
  "sure": "2 ders saati",
- "bicim": "bireysel",
+ "bicim": "grup",
  "sayfalar": [
   [
    {
     "tip": "gorsel",
-    "ikon": "isaretle",
-    "yonerge": "Afet ve acil durum çantasına konması gerekenlerin altına ✓, gereksizlerin altına ✗ koy.",
+    "ikon": "dusun",
+    "yonerge": "Çantaya bu sekiz şeyden yalnız altısı sığıyor. Bırakacağın iki şeyi ve eklemek istediğin iki şeyi yaz.",
+    "rozet": "Karar",
     "gorseller": [
      {
       "yol": "/mnt/project-files/gorseller/sosyal/4/SB.4.3.6/SB.4.3.6_V01.png",
@@ -20,10 +22,9 @@
        0.0,
        0.0,
        0.25,
-       0.5
+       0.4
       ],
-      "bos": true,
-      "cevap": "✓"
+      "etiket": "Su"
      },
      {
       "yol": "/mnt/project-files/gorseller/sosyal/4/SB.4.3.6/SB.4.3.6_V01.png",
@@ -31,10 +32,9 @@
        0.25,
        0.0,
        0.5,
-       0.5
+       0.4
       ],
-      "bos": true,
-      "cevap": "✓"
+      "etiket": "El feneri"
      },
      {
       "yol": "/mnt/project-files/gorseller/sosyal/4/SB.4.3.6/SB.4.3.6_V01.png",
@@ -42,10 +42,9 @@
        0.5,
        0.0,
        0.75,
-       0.5
+       0.4
       ],
-      "bos": true,
-      "cevap": "✓"
+      "etiket": "Düdük"
      },
      {
       "yol": "/mnt/project-files/gorseller/sosyal/4/SB.4.3.6/SB.4.3.6_V01.png",
@@ -53,10 +52,9 @@
        0.75,
        0.0,
        1.0,
-       0.5
+       0.4
       ],
-      "bos": true,
-      "cevap": "✓"
+      "etiket": "İlk yardım"
      },
      {
       "yol": "/mnt/project-files/gorseller/sosyal/4/SB.4.3.6/SB.4.3.6_V01.png",
@@ -64,10 +62,9 @@
        0.0,
        0.5,
        0.25,
-       1.0
+       0.9
       ],
-      "bos": true,
-      "cevap": "✓"
+      "etiket": "Konserve"
      },
      {
       "yol": "/mnt/project-files/gorseller/sosyal/4/SB.4.3.6/SB.4.3.6_V01.png",
@@ -75,10 +72,9 @@
        0.25,
        0.5,
        0.5,
-       1.0
+       0.9
       ],
-      "bos": true,
-      "cevap": "✓"
+      "etiket": "Pil"
      },
      {
       "yol": "/mnt/project-files/gorseller/sosyal/4/SB.4.3.6/SB.4.3.6_V01.png",
@@ -86,10 +82,9 @@
        0.5,
        0.5,
        0.75,
-       1.0
+       0.9
       ],
-      "bos": true,
-      "cevap": "✗"
+      "etiket": "Top"
      },
      {
       "yol": "/mnt/project-files/gorseller/sosyal/4/SB.4.3.6/SB.4.3.6_V01.png",
@@ -97,171 +92,194 @@
        0.75,
        0.5,
        1.0,
-       1.0
+       0.9
       ],
-      "bos": true,
-      "cevap": "✗"
+      "etiket": "Oyuncak araba"
      }
     ],
     "gsutun": 25,
-    "gyuk": 18,
-    "cevap": "Su, el feneri, düdük, ilk yardım kutusu, konserve, pil ✓ · Top, oyuncak araba ✗"
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "siniflandir",
-    "yonerge": "Resimler deprem öncesini, sırasını ve sonrasını gösteriyor. Altlarına ÖNCE, SIRASINDA ya da SONRA yaz.",
-    "gorseller": [
+    "gyuk": 25,
+    "alt": [
      {
-      "yol": "/mnt/project-files/gorseller/sosyal/4/SB.4.3.6/SB.4.3.6_V07.png",
-      "kirp": [
-       0.0,
-       0.0,
-       0.3333,
-       1.0
+      "tip": "tablo",
+      "baslik": [
+       "",
+       "                                 Adı                                 ",
+       "                              Neden?                              "
       ],
-      "bos": true,
-      "cevap": "SIRASINDA"
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/sosyal/4/SB.4.3.6/SB.4.3.6_V07.png",
-      "kirp": [
-       0.3333,
-       0.0,
-       0.6667,
-       1.0
-      ],
-      "bos": true,
-      "cevap": "ÖNCE"
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/sosyal/4/SB.4.3.6/SB.4.3.6_V07.png",
-      "kirp": [
-       0.6667,
-       0.0,
-       1.0,
-       1.0
-      ],
-      "bos": true,
-      "cevap": "SONRA"
+      "satir_yuk": 15,
+      "satirlar": [
+       [
+        "Bırakıyorum",
+        {
+         "cevap": "Top, oyuncak araba"
+        },
+        {
+         "cevap": "Yaşamak ve haber vermek için gerekmez"
+        }
+       ],
+       [
+        "Ekliyorum",
+        {
+         "cevap": "İlaç, belge kopyası, battaniye"
+        },
+        {
+         "cevap": "Sağlık, kimlik ve ısınma için gerekli"
+        }
+       ]
+      ]
      }
     ],
-    "gsutun": 33,
-    "gyuk": 20,
-    "bos_en": 28,
-    "cevap": "Masa altı: sırasında · Çanta hazırlama: önce · Toplanma alanı: sonra"
+    "cevap": "Bırakılan: top ve oyuncak araba. Eklenebilecek: battaniye, belge kopyası, ilaç, radyo, para, maske."
    },
    {
     "tip": "gorsel",
     "ikon": "gozle",
-    "yonerge": "Salon krokisinde 4 yer işaretli. Deprem anında hangisi en güvenli, hangisi en tehlikeli? Neden?",
+    "yonerge": "Salonun krokisine bak. Deprem anında tehlikeli iki halkaya T, daha güvenli iki halkaya G yaz.",
     "gorsel": "/mnt/project-files/gorseller/sosyal/4/SB.4.3.6/SB.4.3.6_V08.png",
-    "gyuk": 34,
+    "gyuk": 62,
     "satir": 2,
-    "cevap": "En güvenli: sağlam masanın yanı (çök-kapan-tutun). En tehlikeli: pencere önü ve dolap önü (cam kırılabilir, dolap devrilebilir)."
+    "cevap": "T: pencerenin yanı (cam kırılabilir) ve dolabın önü (devrilebilir). G: sağlam masa (altına girilir) ve koltuğun yanı. Çizgilere neden yazılır."
    }
   ],
   [
    {
-    "tip": "gorsel",
-    "genislik": "yarim",
-    "ikon": "isaretle",
-    "yonerge": "Binadan çıkarken neden asansör değil merdiven kullanılır?",
-    "gorsel": "/mnt/project-files/gorseller/sosyal/4/SB.4.3.6/SB.4.3.6_V11.png",
-    "gyuk": 24,
-    "satir": 3,
-    "cevap": "Elektrik kesilebilir, asansör arızalanıp içinde kalabiliriz."
-   },
-   {
-    "tip": "gorsel",
-    "genislik": "yarim",
-    "ikon": "gozle",
-    "yonerge": "Sınıfın evinde deprem çantası olan ve olmayan öğrenci sayısını yaz. Sınıfa bir öneride bulun.",
-    "gorsel": "/mnt/project-files/gorseller/sosyal/4/SB.4.3.6/SB.4.3.6_V10.png",
-    "gyuk": 24,
-    "satir": 2,
-    "cevap": "Olan 18, olmayan 9. Öneri: Çantası olmayan 9 aile de çanta hazırlamalı."
-   },
-   {
-    "tip": "dy",
-    "ikon": "isaretle",
-    "yonerge": "Doğruysa D, yanlışsa Y.",
-    "ifadeler": [
+    "tip": "adimlar",
+    "ikon": "deney",
+    "yonerge": "Sınıfında çök-kapan-tutun tatbikatı yap. Süreni iki kez ölç.",
+    "rozet": "Tatbikat",
+    "adimlar": [
+     "Öğretmen “Deprem!” deyince sıranın yanında çök.",
+     "Başını ve enseni kapat, sıranın ayağına tutun.",
+     "“Sarsıntı bitti.” sözünü bekle; asansöre değil merdivene yönel."
+    ],
+    "alt": [
      {
-      "ifade": "Sel sırasında su basmış yoldan geçmeye çalışırız.",
-      "cevap": "Y"
-     },
-     {
-      "ifade": "Afet sonrasında yetkililerin uyarılarını dinleriz.",
-      "cevap": "D"
-     },
-     {
-      "ifade": "Deprem çantasındaki yiyeceklerin son kullanma tarihini kontrol ederiz.",
-      "cevap": "D"
+      "tip": "tablo",
+      "baslik": [
+       "        1. deneme (saniye)        ",
+       "        2. deneme (saniye)        ",
+       "    Neyi daha iyi yaptım?    "
+      ],
+      "satir_yuk": 14,
+      "satirlar": [
+       [
+        {
+         "cevap": "Ör. 9"
+        },
+        {
+         "cevap": "Ör. 5"
+        },
+        {
+         "cevap": "Eşyamı almadan hemen çöktüm"
+        }
+       ]
+      ]
      }
-    ]
+    ],
+    "cevap": "Süreler sınıfa özgüdür. Amaç yarışmak değil, doğru hareketi çabuk yapmaktır."
    },
    {
     "tip": "tablo",
-    "ikon": "grup",
-    "rozet": "Ailemle",
-    "yonerge": "Ailenle afet planı yap.",
+    "ikon": "konus",
+    "yonerge": "Ailenle afet planınızı yaz. Buzdolabına as.",
+    "rozet": "Ürün",
     "baslik": [
-     "Plan",
-     "Bizim ailemiz"
+     "",
+     "                                    Bizim planımız                                    "
     ],
-    "satir_yuk": 10,
+    "satir_yuk": 16,
     "satirlar": [
      [
-      "En yakın toplanma alanımız",
+      "Afetten **önce**: sabitleyeceğimiz eşya",
       {
-       "cevap": ""
+       "cevap": "Kitaplık, dolap"
       }
      ],
      [
-      "Buluşma noktamız",
+      "Afet **sırasında**: evdeki güvenli yerimiz",
       {
-       "cevap": ""
+       "cevap": "Yemek masasının altı"
       }
      ],
      [
-      "Şehir dışındaki irtibat kişimiz",
+      "Afetten **sonra**: toplanma alanımız",
       {
-       "cevap": ""
+       "cevap": "Mahalle parkı"
       }
      ],
      [
-      "Deprem çantamızı kim kontrol edecek?",
+      "Şehir dışında arayacağımız kişi",
       {
-       "cevap": ""
+       "cevap": "Teyzem"
+      }
+     ],
+     [
+      "Çantayı 6 ayda bir denetleyecek kişi",
+      {
+       "cevap": "Babam ve ben"
       }
      ]
     ],
-    "cevap": "Aileye özgü (e-Devlet / AFAD uygulamasından toplanma alanı öğrenilebilir)."
+    "cevap": "Aileye özgü. Toplanma alanı e-Devlet ya da AFAD uygulamasından öğrenilir."
+   },
+   {
+    "tip": "metin",
+    "ikon": "dusun",
+    "yonerge": "Komşun bu mesajı yazmış. Yanlışı bul, onu uyaran bir yanıt yaz.",
+    "metin": "“Sel suyu yolu kapladı ama derin görünmüyor. Arabayla hızlıca geçeriz.”",
+    "alt": [
+     {
+      "tip": "yazi",
+      "satir": 2,
+      "cevap": ""
+     }
+    ],
+    "cevap": "Örnek: “Geçmeyin! Su göründüğünden derin ve güçlü olabilir, arabayı sürükler. Yüksek bir yere çıkın, 112’yi arayın.”"
    }
   ]
  ],
  "oz_degerlendirme": [
-  "Afet öncesinde yapılacak hazırlıkları biliyorum.",
-  "Afet sırasında güvenli davranışları uygulayabiliyorum.",
-  "Afet sonrasında ne yapacağımı biliyorum."
+  "Afet çantasını nedenleriyle hazırlayabiliyorum.",
+  "Deprem anında ne yapacağımı uygulayarak gösterebiliyorum.",
+  "Ailemle bir afet planı yapabiliyorum."
  ],
  "ogretmen": {
-  "amac": "Öğrenci deprem, sel, yangın gibi afetlerin öncesi, sırası ve sonrası için gerekli hazırlıkları ve davranışları belirleyip uygular.",
+  "amac": "Öğrenci afet öncesi, sırası ve sonrası için kararlar verir, tatbikat yapar ve ailesiyle uygulanabilir bir plan hazırlar.",
   "materyal": [
-   "Deprem çantası örneği",
-   "AFAD eğitim materyalleri"
+   "Süreölçer",
+   "Örnek afet ve acil durum çantası (varsa)"
   ],
   "uygulama": [
-   "Korkutucu değil, hazırlık odaklı bir dil kullanın.",
-   "2. görevden sonra okulda “çök-kapan-tutun” tatbikatı yapın.",
-   "4. görevde kendi sınıfınızın güvenli ve tehlikeli yerlerini de belirleyin.",
-   "7. görevi ailelerle doldurtun; toplanma alanı AFAD ya da e-Devlet üzerinden öğrenilebilir."
+   "Korkutucu değil, hazırlık odaklı bir dil kullanın. Afet yaşamış öğrenciyi anlatmaya zorlamayın.",
+   "1. görevde oyuncağın küçük kardeş için moral verebileceğini söyleyen öğrenciyi dinleyin.",
+   "2. görevde halkaları kapı, pencere ve dolaba göre yorumlatın.",
+   "3. görevde sıraların arasını önceden boşaltın; koşma ve itişme olmasın.",
+   "4. görev bir haftada tamamlanır; öğrenci açık adres ve telefon yazmadan planı sınıfta anlatır.",
+   "5. görevde 112’yi yalnız gerçek acil durumda arayacaklarını hatırlatın."
+  ],
+  "yanilgilar": [
+   {
+    "yanilgi": "Depremde hemen dışarı koşmak gerekir.",
+    "soru": "Sarsıntı sürerken merdivende olmak neden tehlikeli?"
+   },
+   {
+    "yanilgi": "Sığ görünen sel suyundan geçilebilir.",
+    "soru": "Suyun altındaki çukuru görebiliyor musun?"
+   },
+   {
+    "yanilgi": "Çanta bir kez hazırlanır, yeter.",
+    "soru": "Çantadaki su ve konservenin son kullanma tarihi ne olacak?"
+   }
+  ],
+  "kabul": [
+   "2. görevde koltuğun yanı için “masa kadar güvenli değil” açıklaması.",
+   "Küçük kardeşi için bir oyuncağı bırakmayıp gerekçesini yazan öğrenci."
   ],
   "farklilastirma": {
-   "destek": "2. görevde sözcükleri renkli kartlarla verin.",
-   "zengin": "Öğrenci sel ya da yangın için bir “öncesi-sırası-sonrası” afişi hazırlasın."
+   "destek": "4. görevde ilk üç satırı doldursun.",
+   "zengin": "Öğrenci yangın ya da sel için aynı üç aşamalı planı hazırlasın."
   },
-  "olcme": "Öğrenci afet aşamalarına göre doğru davranışları sıralayabiliyor mu? Evi için gerçekçi bir afet planı yapabiliyor mu?"
+  "olcme": "Tam: planın beş satırı dolu ve uygulanabilir, tatbikatta üç adım doğru. Kısmen: planda bir iki satır eksik. Geliştirmeli: önce, sırasında ve sonra aşamaları karışıyor."
  }
 }

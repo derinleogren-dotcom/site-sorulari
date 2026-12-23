@@ -11,134 +11,145 @@
   [
    {
     "tip": "gorsel",
-    "yonerge": "Sınıfta tartışma yapılıyor. Kuralı bozan kim? Ne yapmalı?",
+    "yonerge": "Muhtarlıkta beş kişi toplandı ama iki kişi aynı anda konuştu. Birbirlerini dinleselerdi konuşma nasıl olurdu? Sözlerini yaz.",
+    "ikon": "gozle",
     "gorsel": "/mnt/project-files/gorseller/turkce/3/T.K.3.3/T.K.3.3_V02.png",
-    "gyuk": 28,
-    "satir": 2,
-    "cevap": "İki öğrenci aynı anda konuşuyor. Sırayla söz alıp birbirini dinlemeliler.",
-    "ikon": "gozle"
-   },
-   {
-    "tip": "eslestir",
-    "yonerge": "Tartışma ifadelerini görevleriyle eşleştir.",
-    "sol": [
-     "“Bence…”",
-     "“Katılıyorum çünkü…”",
-     "“Farklı düşünüyorum…”",
-     "“Bunu biraz açar mısın?”"
-    ],
-    "sag": [
-     "Karşı görüş bildirmek",
-     "Görüş bildirmek",
-     "Açıklama istemek",
-     "Desteklemek"
-    ],
-    "cevap": "Bence → görüş · Katılıyorum → desteklemek · Farklı → karşı görüş · Açar mısın → açıklama",
-    "ikon": "eslestir"
+    "gyuk": 50,
+    "cevap": "Söz sırasına uyan, birbirine cevap veren iki söz beklenir.",
+    "alt": [
+     {
+      "tip": "siniflandir",
+      "gruplar": [
+       {
+        "ad": "Önce konuşan",
+        "cevap": "Bence parka yeni ağaç dikelim."
+       },
+       {
+        "ad": "Onu dinleyip cevap veren",
+        "cevap": "Sizi dinledim, katılıyorum. Bir de bank koyalım."
+       }
+      ],
+      "yuk": 28.0
+     }
+    ]
    },
    {
     "tip": "gorsel",
-    "yonerge": "Kim söz almak için doğru davranıyor? Yaz.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/3/T.K.3.3/T.K.3.3_V07.png",
-    "gyuk": 22,
-    "satir": 1,
-    "cevap": "Parmak kaldırıp bekleyen öğrenciler; öğretmen Ayşe'ye söz veriyor.",
-    "ikon": "gozle"
+    "yonerge": "Mahalledeki boş alana üçünden biri yapılacak: okuma köşesi, top sahası ya da arı dostu çiçek bahçesi. Hangisini savunursun? İki gerekçe yaz.",
+    "ikon": "dusun",
+    "gorsel": "/mnt/project-files/gorseller/turkce/3/T.K.3.2/T.K.3.2_V04.png",
+    "gyuk": 36,
+    "satir": 4,
+    "cevap": "Öğrenciye özgü. Örnek: Çiçek bahçesi olsun; arılara yiyecek olur, yaşlılar da oturup dinlenir."
    }
   ],
   [
    {
-    "tip": "tablo",
-    "baslik": [
-     "",
-     "Evet diyenler",
-     "Hayır diyenler"
-    ],
-    "satirlar": [
-     [
-      "Gerekçe 1",
-      {
-       "cevap": ""
-      },
-      {
-       "cevap": ""
-      }
-     ],
-     [
-      "Gerekçe 2",
-      {
-       "cevap": ""
-      },
-      {
-       "cevap": ""
-      }
-     ]
-    ],
-    "satir_yuk": 11,
-    "yonerge": "Tartışma konusu: “Teneffüste top oynanmalı mı?” Görüşleri yaz.",
-    "cevap": "Örnek: Evet: hareket, eğlence · Hayır: kazalar, camların kırılması.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/4/T.4.3.16/T.4.3.16_V12.png",
-    "gyuk": 20,
-    "ikon": "dusun"
-   },
-   {
-    "tip": "isaretle",
-    "yonerge": "Tartışmada nasıl davrandım?",
-    "secenekler": [
-     {
-      "metin": "Sıramı bekledim.",
-      "dogru": false
-     },
-     {
-      "metin": "Görüşümü gerekçeyle söyledim.",
-      "dogru": false
-     },
-     {
-      "metin": "Farklı görüşlere saygı gösterdim.",
-      "dogru": false
-     }
+    "tip": "adimlar",
+    "yonerge": "Dörtlü grubunla “konuşma çubuğu” tartışması yap.",
+    "ikon": "grup",
+    "adimlar": [
+     "Bir kalem konuşma çubuğu olsun. Yalnız çubuğu tutan konuşur.",
+     "Çubuğu alınca önce senden öncekinin görüşünü bir cümleyle söyle, sonra kendininkini ekle.",
+     "Duyduğun görüşleri not al."
     ],
     "cevap": "Öğrenciye özgü.",
-    "ikon": "isaretle"
-   },
-   {
-    "tip": "adimlar",
-    "yonerge": "Sınıf tartışması yapın.",
-    "adimlar": [
-     "Bir başkan seçin; söz o versin.",
-     "Her öğrenci bir kez görüşünü söylesin.",
-     "Sonunda ortak bir öneri yazın."
-    ],
+    "rozet": "Grup",
     "alt": [
      {
-      "tip": "yazi",
-      "satir": 1
+      "tip": "tablo",
+      "baslik": [
+       "     Arkadaşımın adı     ",
+       "               Görüşü               ",
+       "                                 Gerekçesi                                 "
+      ],
+      "satirlar": [
+       [
+        {
+         "cevap": "Defne"
+        },
+        {
+         "cevap": "Top sahası"
+        },
+        {
+         "cevap": "Çocuklar yolda oynamasın."
+        }
+       ],
+       [
+        {
+         "cevap": "Umut"
+        },
+        {
+         "cevap": "Okuma köşesi"
+        },
+        {
+         "cevap": "Her yaştan insan kullanır."
+        }
+       ],
+       [
+        {
+         "cevap": "Zehra"
+        },
+        {
+         "cevap": "Çiçek bahçesi"
+        },
+        {
+         "cevap": "Mahalle güzelleşir."
+        }
+       ]
+      ],
+      "satir_yuk": 20.0
      }
-    ],
-    "cevap": "Ortak öneri (ör. Belirli bir alanda, kurallarla top oynansın).",
-    "ikon": "grup",
-    "rozet": "Grup"
+    ]
+   },
+   {
+    "tip": "yazi",
+    "yonerge": "Grubunun ortak kararını muhtara iletilecek bir öneri olarak yaz. Farklı düşünen arkadaşın için ne yapabilirsiniz, onu da ekle.",
+    "ikon": "yaz",
+    "satir": 6,
+    "cevap": "Örnek: Küçük bir top sahası yapılmasını öneriyoruz. Kenarına da çiçek dikelim ki arılar için de yer olsun."
+   },
+   {
+    "tip": "yazi",
+    "yonerge": "Tartışırken fikrini değiştiren ya da güçlendiren söz hangisiydi?",
+    "ikon": "dusun",
+    "satir": 3,
+    "cevap": "Öğrenciye özgü."
    }
   ]
  ],
  "oz_degerlendirme": [
   "Tartışmalara görüşümle katılıyorum.",
   "Söz almak için sıramı bekliyorum.",
-  "Farklı görüşlere saygı gösteriyorum."
+  "Farklı görüşleri dinleyip saygı gösteriyorum."
  ],
  "ogretmen": {
-  "amac": "Öğrenci sınıf içindeki tartışma ve konuşmalara kurallara uyarak katılır.",
+  "amac": "Öğrenci bir mahalle sorununu tartışırken söz sırasına uyar, arkadaşının görüşünü dinleyip gerekçeli görüşünü ekler, ortak karara katılır.",
   "materyal": [
-   "Etkinlik sayfası"
+   "Etkinlik sayfası",
+   "Konuşma çubuğu için kalem"
   ],
   "uygulama": [
-   "Tartışma kurallarını tahtaya yazın.",
-   "5. görevde başkanlığı sırayla verin."
+   "1. görevde iki eş, düzeltilmiş konuşmayı sesli canlandırsın.",
+   "2. görevde herkes önce tek başına yazsın; tartışma sonra başlasın.",
+   "3. görevde çubuğun herkese en az iki kez gelmesini sağlayın.",
+   "4. görevde oylama yerine önce uzlaşma aratın. 5. görev bireyseldir."
+  ],
+  "yanilgilar": [
+   {
+    "yanilgi": "Tartışmayı kavga ya da yarış sanır.",
+    "soru": "Tartışmanın sonunda ne elde etmek istiyoruz?"
+   },
+   {
+    "yanilgi": "Sırasını beklerken arkadaşını dinlemez.",
+    "soru": "Senden önce konuşan ne dedi?"
+   }
   ],
   "farklilastirma": {
-   "destek": "Hazır ifade kartlarını kullansın.",
-   "zengin": "Tartışmanın özetini yazsın."
+   "destek": "“Senin görüşün …, benim görüşüm …” kalıbını kullansın.",
+   "zengin": "Tartışmanın kısa tutanağını yazıp sınıfa okusun."
   },
-  "olcme": "Söz alma ve saygı kurallarına uyuyor mu?"
- }
+  "olcme": "**3** Söz sırasına uyar, önceki görüşe değinir, gerekçe verir. **2** Sıraya uyar, görüşü var ama gerekçesi ya da bağlantısı eksik. **1** Söz keser ya da görüş bildirmez."
+ },
+ "etk_sinifi": "E5"
 }

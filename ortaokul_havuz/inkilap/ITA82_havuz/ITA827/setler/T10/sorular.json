@@ -21,7 +21,7 @@
    "kok_tipi": "olumlu",
    "baglam": false,
    "kok": "Bir tarihî film için TBMM'nin Eylül 1920'de kurduğu mahkemelerden birinin duruşma salonu hazırlanıyor. Yönetmen, hâkim kürsüsüne oturacak kişileri doğru seçmek istiyor.\n\n<b>Yönetmenin kürsüye oturtması gereken kişiler hangi grubun içinden seçilmelidir?</b>",
-   "gorsel": "gorseller/1.svg",
+   "gorsel": "gorseller/ITA827_T10_01.jpg",
    "cizim": {
     "tur": "ust",
     "tarif": "",
@@ -31,24 +31,25 @@
     "durum": "cizildi"
    },
    "secenekler": [
-    "TBMM üyeleri",
-    "Padişahın atadığı kadılar",
     "İtilaf devletlerinin subayları",
+    "Padişahın atadığı kadılar",
+    "TBMM üyeleri",
     "Mebusan Meclisi üyeleri"
    ],
-   "cevap": "A",
+   "cevap": "C",
    "ilke": "İstiklal Mahkemelerinin üyeleri TBMM üyeleri arasından seçilmiştir; bu durum TBMM'nin yargı yetkisini de kullandığını gösterir.",
    "veri": "TBMM üyeleri.",
-   "sonuc": "Cevap A.",
+   "sonuc": "TBMM üyeleri. Cevap C.",
    "celdiriciler": {
+    "A": "Karıştırılan kurum: İtilaf devletleri Millî Mücadele'ye karşıdır.",
     "B": "Karıştırılan kurum: Padişahın bu mahkemelerle ilgisi yoktur.",
-    "C": "Karıştırılan kurum: İtilaf devletleri Millî Mücadele'ye karşıdır.",
     "D": "Karıştırılan kurum: Mebusan Meclisi İstanbul'daki meclistir ve 1920'de dağılmıştır."
    },
    "surum": 1,
    "kaynak": "Program İTA.8.2.7 · Büyük Millet Meclisine karşı ayaklanmalar ile ayaklanmaların bastırılması için alınan tedbirleri analiz eder. — dayanak",
    "dil_surum": 3,
-   "gorsel_bekleyen": "ITA827_T10_01"
+   "kurgu": "KG8",
+   "duzeltme": "birak"
   },
   {
    "no": 2,
@@ -71,20 +72,24 @@
    "cevap": "B",
    "ilke": "Çerkez Ethem, kuvvetlerinin düzenli orduya katılmasını istemediği için ayaklanmış; yenilince Yunanlılara sığınmıştır. Ayaklanmanın bastırılması düzensiz kuvvetler döneminin sona ermesini hızlandırmıştır.",
    "veri": "I ve II.",
-   "sonuc": "Cevap B.",
+   "sonuc": "I ve II. Cevap B.",
    "celdiriciler": {
-    "A": "Eksik değerlendirme: I de doğrudur.",
-    "C": "Kavram yanılgısı: Ethem İstanbul'un kışkırtmasıyla ayaklanmamıştır.",
-    "D": "Kavram yanılgısı: III yanlıştır."
+    "A": "Ethem'in sonunu bilir ama yenilgisinin gönüllü birlikler dönemini kapattığını görmez.",
+    "C": "Bütün ayaklanmaları İstanbul'a bağlar, Ethem'in Yunan ordusuna sığındığını da atlar.",
+    "D": "İlk iki bilgiyi bilir, Ethem'in de Anzavur gibi kışkırtıldığını sanır."
    },
-   "surum": 1,
+   "surum": 2,
    "kaynak": "Program İTA.8.2.7 · Büyük Millet Meclisine karşı ayaklanmalar ile ayaklanmaların bastırılması için alınan tedbirleri analiz eder. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG17",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "gerekçeler geliştirildi",
+   "yama": "6d492ce9"
   },
   {
    "no": 3,
    "ogrenme_ciktisi": "İTA.8.2.7 Büyük Millet Meclisine karşı ayaklanmalar ile ayaklanmaların bastırılması için alınan tedbirleri analiz eder.",
-   "kalip": "görselli",
+   "kalip": "tablolu",
    "mantik": "K3",
    "beceri": "harita okuma",
    "zorluk": "kolay",
@@ -92,35 +97,67 @@
    "uyaranlar": [],
    "kok_tipi": "olumsuz",
    "baglam": false,
-   "kok": "Bir tarih atlasında İstanbul (1), Hendek (2), Bolu (3) ve Ankara (4) numaralarla gösterilmiştir. Kesik ok, 1920 baharında bir yerden diğerine gönderilen kuvveti göstermektedir.\n\n<b>Haritayı yorumlayan bir öğrencinin aşağıdaki ifadelerinden hangisi tarihî gerçeklerle <u>bağdaşmaz</u>?</b>",
-   "gorsel": "gorseller/3.svg",
+   "kok": "Bir öğrenci, 1920'de kurulan bir kuvvet için kimlik kartı hazırlamıştır.\n\n<b>Kimlik kartındaki bilgilere göre aşağıdakilerden hangisi <u>söylenemez</u>?</b>",
+   "gorsel": "gorseller/T10_03_g2.svg",
    "cizim": {
-    "tur": "ust",
-    "tarif": "",
-    "taban": "ITA827_V20",
-    "cizen": "Claude (vektör, taban PNG bağlantılı)",
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi"
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Kimlik kartı",
+     "basliklar": [
+      "Bilgi",
+      "Açıklama"
+     ],
+     "satirlar": [
+      [
+       "Adı",
+       "Kuvâ-yı İnzibatiye"
+      ],
+      [
+       "Kuran",
+       "İstanbul hükûmeti"
+      ],
+      [
+       "Kuruluşu",
+       "18 Nisan 1920"
+      ],
+      [
+       "Hedefi",
+       "Kuvâ-yı Millîye"
+      ],
+      [
+       "Dağılışı",
+       "Haziran 1920"
+      ]
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
    "secenekler": [
-    "1 numaralı yerdeki hükûmet bölgeye kuvvet göndermiştir.",
-    "2 ve 3 numaralı yerlerde ayaklanmalar çıkmıştır.",
-    "4 numaralı yerde TBMM bulunmaktadır.",
-    "Ok, TBMM'nin ayaklanmacılara gönderdiği yardımı göstermektedir."
+    "Kuruluş kararı Ankara'da alınmıştır.",
+    "Kuruluşu, TBMM'nin açılışından öncedir.",
+    "Üç aydan kısa süre varlık göstermiştir.",
+    "Millî kuvvetlere karşı kurulmuştur."
    ],
-   "cevap": "D",
-   "ilke": "Ok İstanbul'dan (1) çıkmaktadır ve İstanbul hükûmetinin gönderdiği Kuvâ-yı İnzibatiye'yi gösterir; TBMM ayaklanmacılara yardım etmemiş, ayaklanmaları bastırmıştır.",
-   "veri": "Ok İstanbul'dan çıkıyor.",
-   "sonuc": "Cevap D.",
+   "cevap": "A",
+   "ilke": "Kuvâ-yı İnzibatiye, İstanbul hükûmetinin Kuvâ-yı Millîye'yi dağıtmak için kurduğu ordudur.",
+   "veri": "Kartta kuran olarak İstanbul hükûmeti yazılıdır.",
+   "sonuc": "Kuruluş kararının Ankara'da alındığı söylenemez. Cevap A.",
    "celdiriciler": {
-    "A": "Söylenebilir: İstanbul hükûmeti Kuvâ-yı İnzibatiye'yi bölgeye göndermiştir.",
-    "B": "Söylenebilir: Hendek ve Bolu'da ayaklanmalar çıkmıştır.",
-    "C": "Söylenebilir: TBMM Ankara'dadır."
+    "B": "TBMM'nin açılış tarihini 23 Nisan olarak hatırlamaz; kuvvet 18 Nisan'da kurulmuştur.",
+    "C": "Kuruluş ile dağılış arasındaki süreyi hesaplamaz; yaklaşık iki aydır.",
+    "D": "Adındaki “Kuvâ-yı” sözcüğünden Kuvâ-yı Millîye ile aynı tarafta sanır."
    },
-   "surum": 1,
+   "surum": 2,
    "kaynak": "Program İTA.8.2.7 · Büyük Millet Meclisine karşı ayaklanmalar ile ayaklanmaların bastırılması için alınan tedbirleri analiz eder. — dayanak",
    "dil_surum": 2,
-   "gorsel_bekleyen": "ITA827_T10_03"
+   "kurgu": "KG4",
+   "baglam_alani": "kimlik kartı",
+   "gorsel_islev": "Öğrenci kuranı ve tarihleri yalnız kimlik kartından alır.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "harita başka sorularla benzerdi",
+   "yama": "6d492ce9"
   },
   {
    "no": 4,
@@ -133,34 +170,57 @@
    "uyaranlar": [],
    "kok_tipi": "olumlu",
    "baglam": false,
-   "kok": "Bir tarihçi, 1920 yılında ayaklanmalarla mücadelede kullanılan 8000 askerin kuvvetlere göre dağılımını bir daire grafiğinde göstermiştir (temsilî).\n\n<b>Tarihçinin grafiğine göre düzenli birliklerde kaç asker bulunmaktadır?</b>",
-   "gorsel": "gorseller/4.svg",
+   "kok": "Bir sınıf, 1920'yi konu alan bir masa oyunu tasarlamıştır. Oyunda her tedbir kartı, oynandıktan birkaç tur sonra etkisini gösterir. Deniz, “Köylerde ‘Millî kuvvetler dağıldı.’ söylentisi yayılıyor.” yazan durum kartını çekmiştir.\n\n<b>Deniz bu soruna en uygun tedbir kartını oynarsa etkisini kaç tur sonra görür?</b>",
+   "gorsel": "gorseller/T10_04_g2.svg",
    "cizim": {
-    "tur": "pasta",
-    "tarif": "",
-    "taban": null,
-    "cizen": "Claude (vektör)",
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi"
+    "tur": "sutun",
+    "veri": {
+     "tur": "sutun",
+     "baslik": "Kartların etki süresi",
+     "x": [
+      "Ankara fetvası",
+      "Anadolu Ajansı",
+      "İstiklal Mahkemesi",
+      "Kuvâ-yı Seyyare"
+     ],
+     "seriler": {
+      "Süre": [
+       1,
+       2,
+       3,
+       4
+      ]
+     },
+     "birim": "tur"
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
    "secenekler": [
-    "1600",
-    "2400",
-    "2800",
-    "3600"
+    "1 tur",
+    "2 tur",
+    "3 tur",
+    "4 tur"
    ],
-   "cevap": "C",
-   "ilke": "1920'de ayaklanmalarla mücadelede en büyük payı Kuvâ-yı Seyyare almış, düzenli birlikler giderek önem kazanmıştır.",
-   "veri": "8000 × 35 ÷ 100 = 2800.",
-   "sonuc": "Cevap C.",
+   "cevap": "B",
+   "ilke": "Anadolu Ajansı, yanlış haberlerin etkisini kırmak ve halka doğru haber ulaştırmak için kurulmuştur.",
+   "veri": "Durum kartındaki sorun yanlış haberdir; Anadolu Ajansı kartının süresi 2 turdur.",
+   "sonuc": "Deniz etkisini 2 tur sonra görür. Cevap B.",
    "celdiriciler": {
-    "A": "Hesap hatası: Yerel millî kuvvetlerin payı alınmış.",
-    "B": "Hesap hatası: Yüzde 30 alınmış.",
-    "D": "Hesap hatası: Kuvâ-yı Seyyare'nin payı alınmış."
+    "A": "Söylentiyi dinî kışkırtma sayıp Ankara fetvası kartını seçer; sorun yanlış haberdir.",
+    "C": "Söylentiyi yayanların yargılanmasını düşünür; mahkeme kartı asker kaçaklarıyla ilgilidir.",
+    "D": "Her soruna silahlı kuvvet gönderileceğini düşünür; haber silahla düzeltilmez."
    },
-   "surum": 1,
+   "surum": 2,
    "kaynak": "Program İTA.8.2.7 · Büyük Millet Meclisine karşı ayaklanmalar ile ayaklanmaların bastırılması için alınan tedbirleri analiz eder. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG14",
+   "baglam_alani": "masa oyunu",
+   "gorsel_islev": "Öğrenci kartların kaç turda etkili olduğunu yalnız grafikten alır.",
+   "sira_sabit": true,
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "uydurma asker sayısıyla yüzde hesaplatıyordu",
+   "yama": "6d492ce9"
   },
   {
    "no": 5,
@@ -173,34 +233,66 @@
    "uyaranlar": [],
    "kok_tipi": "olumlu",
    "baglam": true,
-   "kok": "Bir araştırma ödevindeki tabloda dört ayaklanmada etkili olan etkenler “Var” ya da “Yok” olarak işaretlenmiştir.\n\n<b>Tablodaki satırlar karşılaştırıldığında ayaklanmaların nedenleri hakkında hangi sonuca varılır?</b>",
-   "gorsel": "gorseller/5.svg",
+   "kok": "Bir araştırma ödevindeki tabloda üç ayaklanmada ileri sürülen gerekçe ve ayaklanmanın cepheye etkisi verilmiştir.\n\n<b>Tablodaki iki sütun birlikte değerlendirildiğinde hangi sonuca varılır?</b>",
+   "gorsel": "gorseller/T10_05_g2.svg",
    "cizim": {
-    "tur": "tablo_svg",
-    "tarif": "",
-    "taban": null,
-    "cizen": "Claude (vektör)",
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi"
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Üç ayaklanma",
+     "basliklar": [
+      "Ayaklanma",
+      "İleri sürülen gerekçe",
+      "Cepheye etkisi"
+     ],
+     "satirlar": [
+      [
+       "Anzavur",
+       "Halife ve padişaha bağlılık",
+       "Ege'deki kuvvetlerin bir bölümü ayrıldı"
+      ],
+      [
+       "Çapanoğulları",
+       "Halife ve padişaha bağlılık",
+       "Batıdaki atlı birlik Yozgat'a gitti"
+      ],
+      [
+       "Çerkez Ethem",
+       "Birliğinin başında kalmak",
+       "Ordu iki yönde savaştı"
+      ]
+     ],
+     "genislik": [
+      2,
+      3,
+      3
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
    "secenekler": [
-    "Bütün ayaklanmaları İstanbul hükûmeti kışkırtmıştır.",
-    "Hiçbir ayaklanmada yabancı devletlerin etkisi görülmemiştir.",
-    "Bazı ayaklanmalarda birden fazla etken rol oynamıştır.",
-    "Ayrılıkçı istekler bütün ayaklanmalarda etkili olmuştur."
+    "Ayaklanmalar, cephedeki kuvvetlerin iç bölgelerden daha çok asker ve destek almasını sağlamıştır.",
+    "Aynı gerekçeyle çıkan ayaklanmalar, aynı bölgede ve aynı ayda görülmüştür.",
+    "Ayaklananların hepsi, halife ve padişaha bağlılığını gerekçe göstermiştir.",
+    "Farklı gerekçelerle çıkan ayaklanmalar, cephedeki savunmayı aynı biçimde zayıflatmıştır."
    ],
-   "cevap": "C",
-   "ilke": "Tabloda Pontus satırında hem yabancı kışkırtma hem ayrılıkçı istek “Var” olarak gösterilmiştir; yani bazı ayaklanmalarda birden fazla etken rol oynamıştır.",
-   "veri": "Pontus → iki etken.",
-   "sonuc": "Cevap C.",
+   "cevap": "D",
+   "ilke": "Ayaklanmaların nedenleri farklı olsa da TBMM kuvvetlerini cepheden uzaklaştırarak işgalcilerin işini kolaylaştırmıştır.",
+   "veri": "Gerekçe sütununda iki ayrı gerekçe, etki sütununda her satırda savunmanın zayıflaması vardır.",
+   "sonuc": "Gerekçeler değişse de sonuç ortaktır. Cevap D.",
    "celdiriciler": {
-    "A": "Tablo okuma hatası: Koçgiri ve Pontus'ta İstanbul'un kışkırtması “Yok” olarak gösterilmiştir.",
-    "B": "Tablo okuma hatası: Koçgiri ve Pontus'ta yabancı kışkırtma “Var” olarak gösterilmiştir.",
-    "D": "Tablo okuma hatası: Ayrılıkçı istek yalnızca Pontus'ta “Var” olarak gösterilmiştir."
+    "A": "Kuvvetlerin yer değiştirmesini ters yönde okur; kuvvetler cepheden iç bölgelere gitmiştir.",
+    "B": "İlk iki satırdaki gerekçeyi görür, yer ve zaman bilgisi olmadığını atlar.",
+    "C": "İlk iki satırı bütün tabloya yayar; Ethem'in gerekçesi farklıdır."
    },
-   "surum": 1,
+   "surum": 3,
    "kaynak": "Program İTA.8.2.7 · Büyük Millet Meclisine karşı ayaklanmalar ile ayaklanmaların bastırılması için alınan tedbirleri analiz eder. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG3",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "doğru şık en uzundu",
+   "yama": "61e08bc0"
   },
   {
    "no": 6,
@@ -232,7 +324,7 @@
    "cevap": "A",
    "ilke": "Anadolu Ajansı 6 Nisan 1920'de kurulmuş, Hıyanet-i Vataniye Kanunu 29 Nisan 1920'de kabul edilmiş, İstiklal Mahkemeleri Eylül 1920'de kurulmuştur.",
    "veri": "I-b, II-c, III-a.",
-   "sonuc": "Cevap A.",
+   "sonuc": "I-b, II-c, III-a. Cevap A.",
    "celdiriciler": {
     "B": "Kronoloji: Ajans Eylül'de değil 6 Nisan 1920'de kurulmuştur.",
     "C": "Kronoloji: Ajans 29 Nisan'da değil 6 Nisan'da kurulmuştur.",
@@ -240,7 +332,9 @@
    },
    "surum": 1,
    "kaynak": "Program İTA.8.2.7 · Büyük Millet Meclisine karşı ayaklanmalar ile ayaklanmaların bastırılması için alınan tedbirleri analiz eder. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG7",
+   "duzeltme": "birak"
   },
   {
    "no": 7,
@@ -272,15 +366,19 @@
    "cevap": "B",
    "ilke": "Boş kutu Ağustos 1920 ile Ocak 1921 arasındadır; seçeneklerden yalnızca Eylül 1920'de kurulan İstiklal Mahkemeleri bu aralığa uyar.",
    "veri": "Eylül 1920 → İstiklal Mahkemeleri.",
-   "sonuc": "Cevap B.",
+   "sonuc": "İstiklal Mahkemeleri kuruldu. Cevap B.",
    "celdiriciler": {
-    "A": "Kronoloji: Ajans Nisan 1920'de, şeridin başındaki gelişmelerden önce kurulmuştur.",
-    "C": "Kronoloji: TBMM 23 Nisan 1920'de açılmıştır.",
-    "D": "Kronoloji: Sakarya Savaşı Eylül 1921'dedir, şeridin sonundan sonradır."
+    "A": "Ajansı ayaklanmalardan sonra kurulmuş sanır; ajans Nisan 1920'de, şeridin başlangıcından öncedir.",
+    "C": "Meclisin yaz sonunda açıldığını düşünür; TBMM 23 Nisan 1920'de açılmıştır.",
+    "D": "Zaferi tedbir sayar, tarihini de karıştırır; Sakarya Savaşı Eylül 1921'de kazanılmıştır."
    },
-   "surum": 1,
+   "surum": 2,
    "kaynak": "Program İTA.8.2.7 · Büyük Millet Meclisine karşı ayaklanmalar ile ayaklanmaların bastırılması için alınan tedbirleri analiz eder. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG17",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "gerekçeler geliştirildi",
+   "yama": "6d492ce9"
   },
   {
    "no": 8,
@@ -293,8 +391,8 @@
    "uyaranlar": [],
    "kok_tipi": "olumlu",
    "baglam": false,
-   "kok": "Bir öğrenci, Hıyanet-i Vataniye Kanunu'nun çıkarılmasına yol açan nedenleri anlatan müze duvarını inceliyor; resimlerden birinin levhası boş.\n\n<b>Kanunun çıkarılmasından önce var olan ve boş levhaya yazılabilecek neden hangisidir?</b>",
-   "gorsel": "gorseller/8.svg",
+   "kok": "Bir müze duvarındaki resimlerden çıkan oklar, 1920'de kabul edilen Hıyanet-i Vataniye Kanunu'na uzanmaktadır. Dördüncü resimde boş bir hâkim kürsüsü ve sayfaları yazılmamış bir kanun defteri görülmektedir.\n\n<b>Kanun, dördüncü resimdeki eksikliği nasıl gidermiştir?</b>",
+   "gorsel": "gorseller/ITA827_T10_08.jpg",
    "cizim": {
     "tur": "ust",
     "tarif": "",
@@ -304,29 +402,34 @@
     "durum": "cizildi"
    },
    "secenekler": [
-    "Sevr Antlaşması'nın imzalanması",
-    "Düzenli ordunun kurulması",
-    "I. İnönü zaferinin kazanılması",
-    "Meclise karşı çıkanları cezalandıracak bir yasanın olmaması"
+    "Meclise karşı gelmeyi suç sayıp cezasını belirleyerek",
+    "Hâkimlerin İstanbul'dan atanmasını sağlayarak",
+    "Ayaklananlar için genel af çıkararak",
+    "Ayaklanma çıkan bölgelere düzenli birlikler göndererek"
    ],
-   "cevap": "D",
-   "ilke": "Meclisin meşruluğunun tanınmaması, İstanbul'un propagandası, ayaklanmaların artması ve meclise karşı çıkanları cezalandıracak bir yasanın olmaması, 29 Nisan 1920'de Hıyanet-i Vataniye Kanunu'nun çıkarılmasına yol açmıştır.",
-   "veri": "Yasa eksikliği.",
-   "sonuc": "Cevap D.",
+   "cevap": "A",
+   "ilke": "Hıyanet-i Vataniye Kanunu'ndan önce TBMM'ye karşı gelmeyi suç sayan bir kanun yoktu.",
+   "veri": "Kürsü ve kanun defteri boştur: Uygulanacak kural bulunmamaktadır.",
+   "sonuc": "Kanun, suçu ve cezayı tanımlayarak bu boşluğu doldurmuştur. Cevap A.",
    "celdiriciler": {
-    "A": "Kronoloji: Sevr Ağustos 1920'dedir, kanundan sonradır.",
-    "B": "Kronoloji: Düzenli ordu 1920 sonunda kurulmuştur.",
-    "C": "Kronoloji: I. İnönü 1921'dedir."
+    "B": "Boş kürsüyü hâkim eksikliği sanır; kanun İstanbul'a yetki vermemiştir.",
+    "C": "Barışı sağlamanın yolunu af olarak düşünür; kanun ceza öngörmüştür.",
+    "D": "Hukuki tedbiri askerî tedbirle karıştırır; resimde ordu değil, kanun defteri vardır."
    },
-   "surum": 1,
+   "surum": 3,
    "kaynak": "Program İTA.8.2.7 · Büyük Millet Meclisine karşı ayaklanmalar ile ayaklanmaların bastırılması için alınan tedbirleri analiz eder. — dayanak",
    "dil_surum": 3,
-   "gorsel_bekleyen": "ITA827_T10_08"
+   "kurgu": "KG5",
+   "baglam_alani": "müze duvarı",
+   "gorsel_islev": "Öğrenci diğer nedenleri ve kanun eksikliğini yalnız görselden alır.",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "doğru şık en uzundu",
+   "yama": "61e08bc0"
   },
   {
    "no": 9,
    "ogrenme_ciktisi": "İTA.8.2.7 Büyük Millet Meclisine karşı ayaklanmalar ile ayaklanmaların bastırılması için alınan tedbirleri analiz eder.",
-   "kalip": "görselli",
+   "kalip": "zaman şeridi",
    "mantik": "K9",
    "beceri": "harita okuma",
    "zorluk": "zor",
@@ -334,35 +437,59 @@
    "uyaranlar": [],
    "kok_tipi": "olumlu",
    "baglam": false,
-   "kok": "Ankara (1), Yozgat (2), Zile (3) ve Konya (4) bir haritada numaralarla işaretlenmiş, Ankara'ya uzaklıklar da gösterilmiştir. Haritayı inceleyen Batu şu yargılara ulaşıyor:\n\nI. 2 numaralı yerde Çapanoğulları ayaklanmıştır.\nII. 4 numaralı yerde Delibaş Mehmet ayaklanmıştır.\nIII. 3 numaralı yerdeki ayaklanmayı Pontus Rumları çıkarmıştır.\nIV. Bu yerlerdeki ayaklanmalar 1 numaralı yerdeki meclisi doğrudan tehdit etmiştir.\n\n<b>Batu'nun yargılarının doğru (D) ya da yanlış (Y) olarak değerlendirilmesi aşağıdakilerin hangisinde verilmiştir?</b>",
-   "gorsel": "gorseller/9.svg",
+   "kok": "Batu, 1920'deki ayaklanmaların başlangıcını zaman şeridine yerleştirmiştir. Arkadaşı, “İstiklal Mahkemeleri kurulunca TBMM'ye karşı yeni ayaklanma çıkmadı.” demiştir.\n\n<b>Batu, arkadaşının düşüncesinin yanlış olduğunu hangi iki ayaklanmayı göstererek kanıtlayabilir?</b>",
+   "gorsel": "gorseller/T10_09_g2.svg",
    "cizim": {
-    "tur": "ust",
-    "tarif": "",
-    "taban": "ITA827_V21",
-    "cizen": "Claude (vektör, taban PNG bağlantılı)",
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi"
+    "tur": "serit",
+    "veri": {
+     "tur": "serit",
+     "baslik": "Ayaklanmaların başlangıcı (1920)",
+     "duraklar": [
+      [
+       "Nisan",
+       "Bolu"
+      ],
+      [
+       "Haziran",
+       "Yozgat"
+      ],
+      [
+       "Ekim",
+       "Konya"
+      ],
+      [
+       "Aralık",
+       "Kütahya"
+      ]
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
    },
    "secenekler": [
-    "D - D - Y - D",
-    "D - Y - Y - D",
-    "D - D - D - Y",
-    "Y - D - Y - D"
+    "Yozgat ve Konya",
+    "Bolu ve Yozgat",
+    "Konya ve Kütahya",
+    "Bolu ve Kütahya"
    ],
-   "cevap": "A",
-   "ilke": "Yozgat'ta Çapanoğulları (D), Konya'da Delibaş Mehmet (D) ayaklanmıştır. Zile'deki ayaklanma İstanbul'un kışkırtmasıyla çıkmıştır, Pontus Rumlarıyla ilgisi yoktur (Y). Ankara'ya yakın bu ayaklanmalar meclisi doğrudan tehdit etmiştir (D).",
-   "veri": "D, D, Y, D.",
-   "sonuc": "Cevap A.",
+   "cevap": "C",
+   "ilke": "İstiklal Mahkemeleri, 11 Eylül 1920'de kabul edilen Firariler Hakkında Kanun'la kurulmuştur.",
+   "veri": "Eylül'den sonra başlayanlar: Konya (Ekim) ve Kütahya (Aralık).",
+   "sonuc": "Bu iki ayaklanma, mahkemeler kurulduktan sonra da ayaklanma çıktığını gösterir. Cevap C.",
    "celdiriciler": {
-    "B": "Bilgi eksikliği: Delibaş Mehmet Konya'da ayaklanmıştır.",
-    "C": "Kavram yanılgısı: Zile'deki ayaklanma Pontus Rumlarına ait değildir; ayaklanmalar Ankara'yı tehdit etmiştir.",
-    "D": "Bilgi eksikliği: Yozgat'ta Çapanoğulları ayaklanmıştır."
+    "A": "Mahkemelerin kuruluşunu Haziran'dan önceye koyar; mahkemeler Eylül'de kurulmuştur.",
+    "B": "Mahkemelerin 1920 baharında kurulduğunu sanır; bu ayaklanmalar mahkemelerden öncedir.",
+    "D": "İlk ve son ayaklanmayı seçer, mahkemelerin kuruluş tarihiyle karşılaştırmaz."
    },
-   "surum": 1,
+   "surum": 2,
    "kaynak": "Program İTA.8.2.7 · Büyük Millet Meclisine karşı ayaklanmalar ile ayaklanmaların bastırılması için alınan tedbirleri analiz eder. — dayanak",
    "dil_surum": 3,
-   "gorsel_bekleyen": "ITA827_T10_09"
+   "kurgu": "KG10",
+   "baglam_alani": "tartışma notu",
+   "gorsel_islev": "Öğrenci ayaklanmaların tarihlerini yalnız şeritten alır.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "D/Y dizisi kalıbı tekrarlanıyordu, harita başka sorularla benzerdi",
+   "yama": "6d492ce9"
   },
   {
    "no": 10,
@@ -377,28 +504,32 @@
    "baglam": true,
    "kok": "Can, “Ayaklanmaların bastırılmasında halkın desteği de etkili olmuştur.” hipotezini bir proje ödevinde savunacaktır.\n\n<b>Can'ın hipotezini destekleyecek en uygun kanıt aşağıdakilerden hangisidir?</b>",
    "secenekler": [
-    "İstanbul hükûmetinin Kuvâ-yı İnzibatiye'yi kurması",
+    "İstanbul hükûmetinin ayaklanmaları desteklemek için Kuvâ-yı İnzibatiye'yi kurması",
     "Şeyhülislamın Kuvâ-yı Millîye aleyhine fetva vermesi",
-    "Bazı bölgelerde halkın ayaklanmacılara katılmayıp millî kuvvetlere yardım etmesi",
+    "Bazı yerlerde halkın ayaklanmacılara karşı millî kuvvetlere yardım etmesi",
     "Divan-ı Harp'in Mustafa Kemal hakkında idam kararı vermesi"
    ],
    "cevap": "C",
    "ilke": "Halkın ayaklanmacılara katılmayıp millî kuvvetlere yardım etmesi, ayaklanmaların bastırılmasında halk desteğinin etkili olduğunu gösteren bir kanıttır.",
    "veri": "Halk yardımı → kanıt.",
-   "sonuc": "Cevap C.",
+   "sonuc": "Bazı yerlerde halkın ayaklanmacılara karşı millî kuvvetlere yardım etmesi. Cevap C.",
    "celdiriciler": {
     "A": "İlgisiz kanıt: Bu gelişme halkın desteğini değil, İstanbul'un girişimini gösterir.",
     "B": "İlgisiz kanıt: Fetva halkın desteğini göstermez, kışkırtma amaçlıdır.",
     "D": "İlgisiz kanıt: İdam kararı İstanbul'un tutumunu gösterir."
    },
-   "surum": 1,
+   "surum": 2,
    "kaynak": "Program İTA.8.2.7 · Büyük Millet Meclisine karşı ayaklanmalar ile ayaklanmaların bastırılması için alınan tedbirleri analiz eder. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG18",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "doğru şık en uzundu",
+   "yama": "61e08bc0"
   },
   {
    "no": 11,
    "ogrenme_ciktisi": "İTA.8.2.7 Büyük Millet Meclisine karşı ayaklanmalar ile ayaklanmaların bastırılması için alınan tedbirleri analiz eder.",
-   "kalip": "görselli",
+   "kalip": "bağlam",
    "mantik": "K12",
    "beceri": "değerlendirme",
    "zorluk": "zor",
@@ -406,34 +537,30 @@
    "uyaranlar": [],
    "kok_tipi": "olumlu",
    "baglam": false,
-   "kok": "Koçgiri ayaklanmasıyla ilgili doğru-yanlış etkinliğinde İpek, Y1'den başlamakta; yargıyı doğru bulursa “D”, yanlış bulursa “Y” okunu izlemektedir.\n\n<b>Yargıların hepsini doğru değerlendiren İpek'in ulaştığı çıkış hangisidir?</b>",
-   "gorsel": "gorseller/11.svg",
-   "cizim": {
-    "tur": "agac",
-    "tarif": "",
-    "taban": null,
-    "cizen": "Claude (vektör)",
-    "sizdirma": "Görselde cevap yazılı değil.",
-    "durum": "cizildi"
-   },
+   "kok": "Aralık 1920'de Orta Anadolu'da iç güvenliği sağlamak üzere Merkez Ordusu kurulmuştur. Mart 1921'de Zara çevresinde Koçgiri ayaklanması başladığında, Yunan ordusu da aynı ay II. İnönü'de saldırıya geçmiştir. TBMM, ayaklanmaya karşı Merkez Ordusu'nu görevlendirmiştir.\n\n<b>Bu görevlendirme, 1920 yazında yaşanan hangi sorunun yinelenmesini önlemeye yöneliktir?</b>",
    "secenekler": [
-    "2",
-    "4",
-    "6",
-    "8"
+    "Cephedeki birliklerin iç bölgelere kaydırılmasının",
+    "Asker kaçaklarının davalarının uzun sürmesinin",
+    "İstanbul fetvasının camilerde okunmasının",
+    "İstanbul'un kurduğu Kuvâ-yı İnzibatiye'nin Ankara'ya yürümesinin"
    ],
-   "cevap": "B",
-   "ilke": "Koçgiri ayaklanması Sivas çevresinde çıkmıştır (D). Karadeniz kıyısında değil, Sivas'ın Zara ilçesi çevresinde çıkmıştır (Y). Kuvâ-yı İnzibatiye değil, TBMM'nin düzenli birlikleri bastırmıştır (Y).",
-   "veri": "D → Y → Y = 4.",
-   "sonuc": "Cevap B.",
+   "cevap": "A",
+   "ilke": "1920 yazında cephedeki bazı kuvvetler ayaklanmalara gönderilmiş, bu durum Yunan ilerleyişini kolaylaştırmıştı.",
+   "veri": "Ayaklanma ile II. İnönü aynı aya denk gelmiş, içeride ayrı bir ordu görevlendirilmiştir.",
+   "sonuc": "İç güvenlik için ayrı ordu bulunması, cephedeki birliklerin yerinde kalmasını sağlar. Cevap A.",
    "celdiriciler": {
-    "A": "Kavram yanılgısı: Koçgiri ayaklanması Karadeniz kıyısında değil, Sivas-Zara çevresinde çıkmıştır.",
-    "C": "Kavram yanılgısı: Koçgiri ayaklanmasını Kuvâ-yı İnzibatiye bastırmamıştır.",
-    "D": "Kavram yanılgısı: Koçgiri ayaklanması Sivas çevresinde çıkmıştır."
+    "B": "Bütün iç güvenlik sorunlarını firarilikle açıklar; bu soruna İstiklal Mahkemeleri bakmıştır.",
+    "C": "1920'deki dinî kışkırtmaya verilen karşılığı hatırlar; bu, bir ordunun görevi değildir.",
+    "D": "1920 baharındaki tehlikeyi 1921'e taşır; bu kuvvet Haziran 1920'de dağılmıştır."
    },
-   "surum": 1,
+   "surum": 3,
    "kaynak": "Program İTA.8.2.7 · Büyük Millet Meclisine karşı ayaklanmalar ile ayaklanmaların bastırılması için alınan tedbirleri analiz eder. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG12",
+   "baglam_alani": "ordu yönetimi",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "doğru şık en uzundu",
+   "yama": "61e08bc0"
   },
   {
    "no": 12,
@@ -447,7 +574,7 @@
    "kok_tipi": "kaynak",
    "baglam": false,
    "kok": "Ankara'daki telgrafhanede 1920'de alınan bir telgrafın (temsilî) kâğıdı bir müzede sergileniyor.\n\n<b>Telgraftaki bilgiler, isyanın bastırılmasında hangi etkenin rol oynadığını gösterir?</b>",
-   "gorsel": "gorseller/12.svg",
+   "gorsel": "gorseller/ITA827_T10_12.jpg",
    "cizim": {
     "tur": "ust",
     "tarif": "",
@@ -457,24 +584,27 @@
     "durum": "cizildi"
    },
    "secenekler": [
-    "İsyan İstanbul hükûmetinin yardımıyla bastırılmıştır.",
+    "İsyan, İstanbul hükûmetinin gönderdiği birliklerin yardımıyla bastırılmıştır.",
     "Halk isyancıları desteklemeye devam etmiştir.",
     "İsyancıların tamamı yakalanarak yargılanmıştır.",
-    "Halkın meclise destek vermesi isyanın bastırılmasında etkili olmuştur."
+    "Halkın meclisi desteklemesi isyanın bastırılmasında etkili olmuştur."
    ],
    "cevap": "D",
    "ilke": "Telgrafta halkın meclisin yanında olduğu ve isyancıların teslim olduğu belirtilmektedir; buna göre halk desteği isyanın bastırılmasında etkili olmuştur.",
    "veri": "Halk desteği.",
-   "sonuc": "Cevap D.",
+   "sonuc": "Halkın meclisi desteklemesi isyanın bastırılmasında etkili olmuştur. Cevap D.",
    "celdiriciler": {
     "A": "Metinde dayanağı yok: Telgrafta İstanbul hükûmetinden söz edilmemektedir.",
     "B": "Metinle çelişir: Halk meclisin yanında yer almıştır.",
     "C": "Metinle çelişir: İsyancıların bir kısmı teslim olmuştur, tamamının yakalandığı söylenmemektedir."
    },
-   "surum": 1,
+   "surum": 2,
    "kaynak": "Program İTA.8.2.7 · Büyük Millet Meclisine karşı ayaklanmalar ile ayaklanmaların bastırılması için alınan tedbirleri analiz eder. — dayanak",
    "dil_surum": 3,
-   "gorsel_bekleyen": "ITA827_T10_12"
+   "kurgu": "KG18",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "doğru şık en uzundu",
+   "yama": "61e08bc0"
   }
  ],
  "acik_uclu": [
@@ -482,39 +612,64 @@
    "no": "Y1",
    "tur": "açık uçlu",
    "ogrenme_ciktisi": "İTA.8.2.7 Büyük Millet Meclisine karşı ayaklanmalar ile ayaklanmaların bastırılması için alınan tedbirleri analiz eder.",
-   "kok": "Bir araştırmacının grafiği, 1920 yılının bazı aylarında Anadolu Ajansı'nın bir günde gönderdiği haber sayısını göstermektedir (temsilî).",
+   "kok": "30 kişilik bir sınıfta önce okulla ilgili uydurma bir söylenti yayılmış, ardından kaynağı belli bir haber okunmuştur. Söylentiye inananların sayısı iki aşamada da ölçülmüştür.",
    "parts": [
     {
      "label": "a)",
-     "kok": "Grafiğe göre Nisan'dan Ekim'e günlük haber sayısının ne kadar arttığını yazınız.",
+     "kok": "Grafiğe göre kaynağı belli haberin okunması, söylentiye inananların sayısını nasıl etkilemiştir? Kısaca yazınız.",
      "puan": 5,
-     "beklenen": "50.",
+     "beklenen": "Azaltmıştır; inananlar 21 kişiden 6 kişiye düşmüştür.",
      "oy_no": "Y1.1.",
      "puanlama": {
       "tam": "Y1.1. TAM PUAN (5 PUAN)",
-      "tam_cevap": "50.",
-      "kismi": "Y1.1. KISMİ PUAN (2 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış (ör. kavramı tam adlandırmayan) cevaplar.",
+      "tam_cevap": "Azaltmıştır; inananlar 21 kişiden 6 kişiye düşmüştür.",
+      "kismi": "Y1.1. KISMİ PUAN: Yalnız iki sayıyı yazıp doğru haberin etkisini belirtmeyen cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b)",
-     "kok": "Ajansın gönderdiği haber sayısındaki artışın ayaklanmalarla mücadeleye katkısını açıklayınız.",
+     "kok": "Sınıftaki bu sonuçtan yararlanarak Anadolu Ajansı'nın ayaklanmalarla mücadeleye katkısını açıklayınız.",
      "puan": 10,
      "beklenen": "Daha çok doğru haber daha çok yere ulaşmış, İstanbul'un yanlış haberleri ve kışkırtmaları etkisini yitirmiş, halkın TBMM'ye güveni artmıştır.",
      "oy_no": "Y1.2.",
      "puanlama": {
       "tam": "Y1.2. TAM PUAN (10 PUAN)",
       "tam_cevap": "Daha çok doğru haber daha çok yere ulaşmış, İstanbul'un yanlış haberleri ve kışkırtmaları etkisini yitirmiş, halkın TBMM'ye güveni artmıştır.",
-      "kismi": "Y1.2. KISMİ PUAN (5 PUAN): Doğru tespiti yapıp gerekçesini/açıklamasını vermeyen ya da açıklaması eksik kalan cevaplar.",
+      "kismi": "Y1.2. KISMİ PUAN: Yalnız ajansın doğru haber yaydığını yazan cevap 5 puan; sınıftaki deneyle ajansın görevi arasında bağ kurmayan cevap 6 puanı geçemez.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "gorsel": "gorseller/Y1.svg",
+   "gorsel": "gorseller/T10_Y1_g2.svg",
    "taban": null,
    "kaynak": "Program İTA.8.2.7 · Büyük Millet Meclisine karşı ayaklanmalar ile ayaklanmaların bastırılması için alınan tedbirleri analiz eder. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "sonuc": "a) Azaltmıştır; inananlar 21 kişiden 6 kişiye düşmüştür. b) Daha çok doğru haber daha çok yere ulaşmış, İstanbul'un yanlış haberleri ve kışkırtmaları etkisini yitirmiş, halkın TBMM'ye güveni artmıştır.",
+   "cizim": {
+    "tur": "sutun",
+    "veri": {
+     "tur": "sutun",
+     "baslik": "Söylentiye inanan öğrenciler",
+     "x": [
+      "Söylentiden sonra",
+      "Haberden sonra"
+     ],
+     "seriler": {
+      "Öğrenci": [
+       21,
+       6
+      ]
+     },
+     "birim": "kişi"
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
+   },
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "uydurma haber sayıları kaldırıldı",
+   "surum": 2,
+   "yama": "6d492ce9"
   },
   {
    "no": "Y2",
@@ -531,7 +686,7 @@
      "puanlama": {
       "tam": "Y2.1. TAM PUAN (5 PUAN)",
       "tam_cevap": "29 Nisan 1920.",
-      "kismi": "Y2.1. KISMİ PUAN (2 PUAN): Doğru yönde olup eksik ya da genel ifadeyle yazılmış (ör. kavramı tam adlandırmayan) cevaplar.",
+      "kismi": "Y2.1. KISMİ PUAN: Ay ve yılı doğru yazıp günü yanlış ya da eksik yazan cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -544,51 +699,92 @@
      "puanlama": {
       "tam": "Y2.2. TAM PUAN (10 PUAN)",
       "tam_cevap": "Kanun meclise karşı çıkmayı suç saymıştı; İstiklal Mahkemeleri ise bu suçları ve firarileri hızlı ve kesin kararlarla yargılayarak kanunun caydırıcılığını artırmıştır.",
-      "kismi": "Y2.2. KISMİ PUAN (5 PUAN): Doğru tespiti yapıp gerekçesini/açıklamasını vermeyen ya da açıklaması eksik kalan cevaplar.",
+      "kismi": "Y2.2. KISMİ PUAN: Yalnız davaların hızlandığını ya da yalnız kararların kesin olduğunu yazan cevap 5 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "kaynak": "Program İTA.8.2.7 · Büyük Millet Meclisine karşı ayaklanmalar ile ayaklanmaların bastırılması için alınan tedbirleri analiz eder. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "sonuc": "a) 29 Nisan 1920. b) Kanun meclise karşı çıkmayı suç saymıştı; İstiklal Mahkemeleri ise bu suçları ve firarileri hızlı ve kesin kararlarla yargılayarak kanunun caydırıcılığını artırmıştır.",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan genel kalıptı",
+   "surum": 2,
+   "yama": "6d492ce9"
   },
   {
    "no": "Y3",
    "tur": "açık uçlu",
    "ogrenme_ciktisi": "İTA.8.2.7 Büyük Millet Meclisine karşı ayaklanmalar ile ayaklanmaların bastırılması için alınan tedbirleri analiz eder.",
-   "kok": "Bir ders kitabındaki tabloda TBMM'ye karşı çıkan ayaklanmalar ve nedenleri sıralanmış, hücrelerden biri boş bırakılmıştır.",
+   "kok": "Bir tiyatro oyununda, TBMM'ye karşı ayaklanan üç kişi birer cümle söylemektedir (sözler temsilîdir).",
    "parts": [
     {
      "label": "a)",
-     "kok": "Tablodaki boş hücreye yazılması gereken nedeni yazınız.",
+     "kok": "Üçüncü sözün hangi ayaklanmanın liderine ait olabileceğini yazınız.",
      "puan": 5,
-     "beklenen": "Kuvvetlerinin düzenli orduya katılmasını istememesi.",
+     "beklenen": "Çerkez Ethem; kabul: Demirci Mehmet Efe.",
      "oy_no": "Y3.1.",
      "puanlama": {
       "tam": "Y3.1. TAM PUAN (5 PUAN)",
-      "tam_cevap": "Kuvvetlerinin düzenli orduya katılmasını istememesi.",
-      "kismi": "Y3.1. KISMİ PUAN (2 PUAN): Doğru tespiti yapıp gerekçesini/açıklamasını vermeyen ya da açıklaması eksik kalan cevaplar.",
+      "tam_cevap": "Çerkez Ethem; kabul: Demirci Mehmet Efe.",
+      "kismi": "Y3.1. KISMİ PUAN: “Bir Kuvâ-yı Millîye lideri” yazıp ad vermeyen cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b)",
-     "kok": "Çerkez Ethem ayaklanmasının nedenini diğer ayaklanmaların nedenleriyle karşılaştırınız.",
+     "kok": "Üç sözdeki ayaklanma nedenlerini karşılaştırınız.",
      "puan": 10,
-     "beklenen": "Diğer ayaklanmalar İstanbul hükûmetinin ya da yabancı devletlerin kışkırtmasıyla, Pontus ise ayrılıkçı isteklerle çıkmıştır; Çerkez Ethem ise Millî Mücadele içinden çıkmış bir lider olarak kendi gücünü korumak için ayaklanmıştır.",
+     "beklenen": "Birinci sözde halifeye bağlılık üzerinden yapılan İstanbul kışkırtması, ikincisinde ayrı devlet kurma isteği, üçüncüsünde ise Millî Mücadele içinden gelen bir liderin gücünü bırakmak istememesi vardır.",
      "oy_no": "Y3.2.",
      "puanlama": {
       "tam": "Y3.2. TAM PUAN (10 PUAN)",
-      "tam_cevap": "Diğer ayaklanmalar İstanbul hükûmetinin ya da yabancı devletlerin kışkırtmasıyla, Pontus ise ayrılıkçı isteklerle çıkmıştır; Çerkez Ethem ise Millî Mücadele içinden çıkmış bir lider olarak kendi gücünü korumak için ayaklanmıştır.",
-      "kismi": "Y3.2. KISMİ PUAN (5 PUAN): Doğru tespiti yapıp gerekçesini/açıklamasını vermeyen ya da açıklaması eksik kalan cevaplar.",
+      "tam_cevap": "Birinci sözde halifeye bağlılık üzerinden yapılan İstanbul kışkırtması, ikincisinde ayrı devlet kurma isteği, üçüncüsünde ise Millî Mücadele içinden gelen bir liderin gücünü bırakmak istememesi vardır.",
+      "kismi": "Y3.2. KISMİ PUAN: Yalnız bir sözdeki nedeni açıklayan cevap 3 puan; üç nedeni yazıp karşılaştırma yapmayan cevap 6 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "gorsel": "gorseller/Y3.svg",
+   "gorsel": "gorseller/T10_Y3_g2.svg",
    "taban": null,
    "kaynak": "Program İTA.8.2.7 · Büyük Millet Meclisine karşı ayaklanmalar ile ayaklanmaların bastırılması için alınan tedbirleri analiz eder. — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "sonuc": "a) Çerkez Ethem; kabul: Demirci Mehmet Efe. b) Birinci sözde halifeye bağlılık üzerinden yapılan İstanbul kışkırtması, ikincisinde ayrı devlet kurma isteği, üçüncüsünde ise Millî Mücadele içinden gelen bir liderin gücünü bırakmak istememesi vardır.",
+   "cizim": {
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Oyundaki sözler (temsilî)",
+     "basliklar": [
+      "Kişi",
+      "Sözü"
+     ],
+     "satirlar": [
+      [
+       "1",
+       "“Halifenin emrine uymayan meclisi tanımam.”"
+      ],
+      [
+       "2",
+       "“Karadeniz kıyısında kendi devletimizi kuracağız.”"
+      ],
+      [
+       "3",
+       "“Bu birliği ben kurdum, başkasından emir almam.”"
+      ]
+     ],
+     "genislik": [
+      1,
+      5
+     ]
+    },
+    "cizen": "kod",
+    "sizdirma": "yok"
+   },
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "boş hücre doldurma kaldırıldı, tartışmalı kışkırtma bilgisi çıkarıldı",
+   "surum": 2,
+   "yama": "6d492ce9"
   }
  ]
 }

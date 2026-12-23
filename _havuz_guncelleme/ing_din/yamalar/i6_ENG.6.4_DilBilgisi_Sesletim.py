@@ -1,0 +1,107 @@
+# İngilizce 6 · ENG.6.4_DilBilgisi_Sesletim
+def R(c, ilke, veri, sonuc, **k): return dict(karar="onar", **(c if "secenekler" in c else {"celdiriciler": c}), ilke=ilke, veri=veri, sonuc=sonuc, **k)
+def N(kg, alan, neden, kok, s, ilke, veri, sonuc, **k):
+    if "g" not in k and not k.pop("kal", 0): k["gorsel"] = None
+    return dict(karar="yenile", kurgu=kg, baglam_alani=alan, neden=neden, kok=kok, **s, ilke=ilke, veri=veri, sonuc=sonuc, **k)
+def P(kg, parts, **k): return dict(karar="onar", kurgu=kg, parts=parts, **k)
+def Y(kg, alan, neden, kok, parts, **k):
+    if "g" not in k and not k.pop("kal", 0): k["gorsel"] = None
+    return dict(karar="yenile", kurgu=kg, baglam_alani=alan, neden=neden, kok=kok, parts=parts, **k)
+BT = []
+BO = []
+T = {
+1: R({"A": "'My mother' tekil öznesini görmez, fiile '-s' eklemez.", "B": "'Working' yazar ama önüne 'is' koymaz.", "D": "'Is' ile yalın fiili birlikte kullanır; bu iki yapı karışmaz."},
+  "Geniş zamanda he / she / it öznesiyle fiile '-s' eklenir.", "Özne 'My mother' (she); kartta 'Workplace: City Hospital' yazıyor.", "Cümle 'My mother works in a hospital.' olur.", kurgu="KG15"),
+2: R({"A": "Formdaki iş yeri bilgisine bakar; Kerem yer değil meslek söylüyor.", "C": "'Starts work' satırındaki saate takılır; cevapta zaman yoktur.", "D": "Kişi sorulduğunu sanır; kişi zaten 'your father' diye belirtilmiş."},
+  "'What does he do?' bir kişinin mesleğini sorar.", "Kerem'in cevabı 'He's a farmer.' bir meslek bildirir.", "Boşluğa 'What' gelir.", kurgu="KG6"),
+3: R({"B": "'My uncle' tekil öznesiyle 'don't' kullanır.", "C": "'Doesn't' zaten '-s' taşır; fiile ikinci kez '-s' ekler.", "D": "Olumsuzu yardımcı fiil kullanmadan yalnız 'not' ile kurar."},
+  "Geniş zamanın olumsuzunda he / she için 'doesn't + yalın fiil' kullanılır.", "Ahmet amca balonda 'I never work in an office!' diyor.", "Cümle 'He doesn't work in an office.' olur.", kurgu="KG15"),
+4: R({"A": "Cumartesi sütunundaki 'always' bilgisini pazara taşır.", "C": "'Sometimes' (bazen) sözcüğünü 'never' (hiç) ile karıştırır.", "D": "Bay Kaya'nın cumartesi bilgisini Bayan Kaya'nın pazarına yazar."},
+  "Tablodaki sıklık sözcüğü, kişinin satırı ile günün sütununun kesiştiği yerden okunur.", "Mr Kaya: Saturday always, Sunday never. Mrs Kaya: Saturday sometimes, Sunday never.", "Tabloya uyan cümle 'Mr Kaya never works on Sundays.' cümlesidir.", kurgu="KG7"),
+5: N("KG8", "fabrikada tanışma", "8, 11 ve 20 ile aynı 'Do / Does' boşluğu; programdaki dönüşlü adıl hiç yoktu",
+  "Ece's aunt is a reporter. In this photo, she is at a car factory. She is saying to the workers, \"Good morning! I'm Elif Ak from City News.\" Ece writes under the photo:\n\n\"My aunt is introducing ______ to the workers.\"\n\n**Which word completes Ece's sentence?**",
+  sec("D", "herself", [("her", "'Her' yazınca hala başka bir kadını tanıtmış olur; o kendini tanıtıyor."), ("she", "Fiilden sonra özne biçimini kullanır."), ("themselves", "'Workers' sözcüğüne bakıp çoğul biçimi seçer; tanıtılan işçiler değildir.")]),
+  "İşi yapan ile işten etkilenen aynı kişiyse dönüşlü adıl kullanılır: she → herself.", "Hala kendi adını söylüyor: 'I'm Elif Ak'.", "Kendini tanıttığı için boşluğa 'herself' gelir.",
+  uyaran="metin"),
+6: R({"A": "'He don't like' cümlesindeki uyumsuzluğu görmez, ötekileri yanlış sayar.", "B": "'Doesn't' yerine 'don't' kullanılmasını hata saymaz.", "D": "'She works at night' cümlesindeki '-s' ekini yanlış sanır."},
+  "He / she öznesinde olumlu cümle '-s', olumsuz 'doesn't', soru 'Does' ile kurulur.", "I: She works → doğru. II: He don't → 'He doesn't' olmalı. III: Does he drive → doğru.", "Doğru cümleler I ve III'tür.", kurgu="KG4"),
+7: R({"B": "'Does' yardımcı fiilini öznenin önüne almaz.", "C": "Soruya soru sözcüğü yerine 'Does' ile başlar.", "D": "Özneyi fiilin arkasına, cümlenin sonuna koyar."},
+  "Soru sırası: soru sözcüğü + does + özne + yalın fiil.", "Kartlar: where, does, your, mother, work.", "Doğru soru 'Where does your mother work?' sorusudur.", kurgu="KG17"),
+8: R({"B": "'Dr Aydın' tekil olduğu hâlde iki fiili de eksiz bırakır.", "C": "İlk fiile eki koyar, ikinci fiilin de aynı özneye ait olduğunu unutur.", "D": "'-ing' biçimini 'is' kullanmadan yazar."},
+  "Aynı öznenin yaptığı iki fiil de geniş zaman eki alır: starts, finishes.", "Plan: 8 a.m. start work, 5 p.m. finish work; özne tekil.", "Boşluklara 'starts work / finishes work' gelir.", kurgu="KG7"),
+9: N("KG3", "yeni eve taşınma takvimi", "Resimdeki kişinin mesleğini söyleme işi; öteki üç şık resimle ilgisizdi",
+  "It is Monday today. Emre's family has got a busy week, and his mum writes the plans on the kitchen calendar.\n\n**Which sentence is correct according to the calendar?**",
+  sec("D", "They are moving to the new flat on Friday.", [("They are moving to the new flat on Thursday.", "Bir önceki satırı okur; perşembe perdelerin takılacağı gündür."), ("Emre's dad is buying a new cooker on Friday.", "'Cooker' işini cuma satırına kaydırır; bu iş çarşambadadır."), ("Emre's mum is painting the walls on Wednesday.", "Boyayı yapan kişiyi ve günü karıştırır; salı günü usta boyuyor.")]),
+  "Planlanmış gelecek işler 'am / is / are + -ing' ve gün adıyla anlatılır.", "Tue: painter; Wed: Dad – cooker; Thu: curtains; Fri: moving day.", "Takvime uyan cümle D'dir.",
+  uyaran="tablo", gorsel_islev="Haftanın planı yalnız takvimdedir.",
+  g=lambda y: F.tablo(y, "This Week", ["Day", "Plan"], [["Tuesday", "the painter – walls"], ["Wednesday", "Dad – buy a new cooker"], ["Thursday", "Mum – new curtains"], ["Friday", "MOVING DAY!"]], boy=38, renk="#2F7FB5")),
+10: R(sec("C", "Most parents never work at weekends.", [("Most parents always work at weekends.", "'Always' ile 'never' anlamlarını karıştırır; always 4 kişidir."), ("More parents answered 'always' than 'sometimes'.", "'More … than' yönünü ters kurar; sometimes 6, always 4'tür."), ("Six parents never work at weekends.", "'Sometimes' sütununun sayısını 'never' için okur.")]),
+  "Sıklık sözcükleri sütunlarla, 'most' en uzun sütunla eşlenir.", "never 14, sometimes 6, always 4 ebeveyn.", "En uzun sütun 'never' olduğu için C doğrudur.", kurgu="KG7"),
+11: N("KG17", "toplantı çıkışında buluşma", "2, 5, 8 ve 20 ile aynı 'Do / Does' boşluğu; programdaki 'when / while' hiç yoktu",
+  "Can goes to his mum's office after school. His mum is a lawyer, and she has got a meeting. Can sends her a message:\n\n\"I'll sit in the garden ______ you are in the meeting. Call me ______ you finish.\"\n\n**Which words complete Can's message?**",
+  sec("D", "while – when", [("while – which", "'Which' sözcüğünü bağlaç sanır; bu sözcük seçim sorusu sorar."), ("which – when", "İkinci boşluğu doğru bulur, süreyi anlatan sözcüğü bilmez."), ("when – while", "İki bağlacın yerini değiştirir; bitirme bir anda olur, 'while' süren iş ister.")]),
+  "'While' aynı süre boyunca devam eden iki işi, 'when' bir işin olduğu anı gösterir.", "Toplantı sürerken bahçede oturacak → while; toplantı bitince aranacak → when.", "Boşluklara sırayla 'while' ve 'when' gelir.",
+  uyaran="metin"),
+12: N("KG14", "evden çalışan tasarımcı anne", "Sıklık zarfının yeri 4 ve 10'da da ölçülüyor; programdaki soru eki (question tag) hiç yoktu",
+  "Defne sees some examples in her notebook:\n\n<i>He is working today, <b>isn't he?</b></i>\n<i>They are moving on Friday, <b>aren't they?</b></i>\n\nThen she phones her friend and writes her own question: \"Your mum is a designer. She is drawing at home today, ______?\"\n\n**Which words complete Defne's question?**",
+  sec("C", "isn't she", [("doesn't she", "Fiilin 'is drawing' olduğunu görmez, geniş zaman yardımcısı kullanır."), ("is she", "Olumlu cümlenin sonuna olumsuz ek geldiğini fark etmez."), ("isn't it", "Türkçedeki 'değil mi' gibi tek biçim olduğunu sanıp 'it' yazar.")]),
+  "Örneklerde cümlenin yardımcı fiili olumsuz yapılıp özneye uyan adılla yineleniyor.", "He is → isn't he; They are → aren't they. 'She is drawing' → isn't she.", "Boşluğa 'isn't she' gelir.",
+  uyaran="metin"),
+13: R(sec("A", "watches", [("works", "Sondaki '-s' ekini ayrı bir hece gibi okur; 'works' tek hecedir."), ("drives", "Yazıda '-es' görünce hece sayar; 'drives' tek hece okunur."), ("helps", "İki sessiz harfin art arda gelmesini yeni hece sanır.")]),
+  "'-ch, -sh, -s, -x' ile biten fiillere eklenen '-es' ayrı bir hece olarak okunur.", "watch (1 hece) → watch-es (2 hece); works, drives ve helps tek hece kalır.", "Fazladan hece kazanan fiil 'watches'tır.", kurgu="KG14",
+  kok="Defne's grandpa is retired, and she writes about his day:\n\n\"He works in the garden. He drives to the market, and he helps my grandma. He watches TV in the evening.\"\n\nWhen we add \"-s\" or \"-es\", some verbs get <b>one more syllable</b>.\n\n**Which verb in Defne's text has got one more syllable than before?**"),
+14: N("KG14", "meslek sözcüklerinde okunmayan harf", "13 ve 19 ile aynı '-s' eki sesletimi üç kez soruluyordu",
+  "Ms Kaya says, \"We write the letter <b>b</b> in the words <i>climb</i> and <i>lamb</i>, but we don't say it. It is silent.\" The students look for another example in their list of jobs and things at home.\n\n**In which word is the letter \"b\" silent?**",
+  sec("B", "plumber", [("builder", "Sözcüğün başındaki b harfini okumaz; 'builder' b sesiyle başlar."), ("cupboard", "Bu sözcükte okunmayan harf b değil p harfidir."), ("rubbish", "Çift yazılan b harfinin hiç okunmadığını sanır.")]),
+  "Örneklerde b harfi m harfinden hemen sonra geliyor (climb, lamb) ve okunmuyor.", "'Plumber' sözcüğünde de 'mb' var; b okunmaz.", "B harfinin sessiz olduğu sözcük 'plumber'dır.",
+  uyaran="metin"),
+15: R(sec("D", "It goes up.", [("It goes down.", "Soru sözcüğüyle başlayan soruların ezgisini evet–hayır sorusuna uygular."), ("It stays the same.", "Soruyu düz cümle gibi okur; dinleyen sorulduğunu anlamaz."), ("It goes up, then down.", "Liste sayarken duyulan ezgiyi soruya taşır.")]),
+  "Cevabı 'yes / no' olan sorularda ses genellikle sonda yükselir.", "Balondaki soru 'Does your mum work at this hospital?' 'Does' ile başlıyor.", "Defne'nin sesi sorunun sonunda yükselir.", kurgu="KG14"),
+16: N("KG2", "aynı ses, farklı yazılış", "Sözlük resminde fonetik simge vardı; program simgelerin öğretilmeyeceğini söylüyor",
+  "Kerem and his sister play a sound game with job words. They put the words with the same <b>\"a\"</b> sound in one box.\n\n**Which word goes in the first box?**",
+  sec("B", "baker", [("manager", "'A' harfine bakar; 'manager' sözcüğündeki ilk a 'cat' gibi okunur."), ("farmer", "'Farmer' sözcüğündeki a uzun okunur, 'car' kutusuna aittir."), ("lawyer", "'Aw' yazılışını 'ay' ile karıştırır; bu ses 'door' sözcüğündekine yakındır.")]),
+  "Aynı ses farklı harflerle yazılabilir; sözcükler yüksek sesle okunarak karşılaştırılır.", "day, painter, waiter sözcüklerinde ses 'ey' gibidir; 'baker' da böyle okunur.", "İlk kutuya 'baker' konur.",
+  uyaran="tablo", gorsel_islev="Ses kutularının örnek sözcükleri yalnız tablodadır.",
+  g=lambda y: F.tablo(y, "Sound Boxes · Letter A", ["like \"day\"", "like \"cat\"", "like \"car\""], [["painter", "actor", "artist"], ["waiter", "taxi driver", "guard"], ["______", "", ""]], boy=40, ilk_gen=500)),
+17: N("KG2", "kitap yazan profesör teyze", "3 ile aynı olumlu–olumsuz geniş zaman işi",
+  "Ayşe is talking about her aunt's job in the English club:\n\n\"My aunt is a professor. She usually ______ in a laboratory, but this month she ______ a book at home.\"\n\n**Which words complete Ayşe's text?**",
+  sec("B", "works – is writing", [("is working – writes", "Alışkanlık ile geçici işin zamanlarını yer değiştirir."), ("works – writes", "'This month' ifadesinin geçici bir işi gösterdiğini atlar."), ("is working – is writing", "'Usually' sözcüğünün geniş zaman istediğini atlar.")]),
+  "Her zamanki işler geniş zamanla, geçici işler 'is + -ing' ile anlatılır.", "'usually' → works; 'but this month' → is writing.", "Boşluklara 'works' ve 'is writing' gelir.",
+  uyaran="metin"),
+18: R({"B": "Yer soran soruya meslek söyleyerek cevap verir.", "C": "Meslek soran soruya iş yerini söyleyerek cevap verir.", "D": "Bilgi tabloya uyar ama 'aunt' tekil olduğu için 'does' gerekir."},
+  "'Where' iş yerini, 'What … do' mesleği sorar; tekil öznede 'does' kullanılır.", "Tablo: Ali's aunt – baker – bakery.", "Yer sorusuna yer cevabı veren doğru çift A'dır.", kurgu="KG15"),
+19: N("KG14", "c harfinin iki sesi", "13 ile aynı '-s' eki sesletimi; fonetik simgeyle çözülüyordu",
+  "Yusuf writes two rules in his notebook:\n\n<i>The letter <b>c</b> sounds like \"k\" in <b>c</b>ooker and <b>c</b>lock.</i>\n<i>The letter <b>c</b> sounds like \"s\" before e, i and y: <b>c</b>ity, i<b>c</b>e.</i>\n\n**In which word does the letter \"c\" sound like \"s\"?**",
+  sec("C", "office", [("carpet", "'Ca' harflerini Türkçedeki c sesiyle okur; c'den sonra a gelince ses 'k' olur."), ("company", "'Co' başlangıcını kuralla karşılaştırmaz; c'den sonra o gelince ses 'k' olur."), ("curtain", "'Cu' başlangıcını kuralla karşılaştırmaz; c'den sonra u gelince ses 'k' olur.")]),
+  "C harfi e, i, y önünde 's', öteki harflerin önünde genellikle 'k' okunur.", "carpet (ca), company (co), curtain (cu) → k; office (ce) → s.", "C harfinin 's' okunduğu sözcük 'office'tir.",
+  uyaran="metin"),
+20: N("KG15", "pilot babanın uçuşu", "2 ve 8 ile aynı geniş zaman boşluğu; programdaki 'tarifeli gelecek' kullanımı yoktu",
+  "Zeynep's dad is a pilot. He is flying to London tomorrow. Zeynep looks at the airport screen and answers her grandma's question: \"What time does your dad's plane take off?\"\n\n**What should Zeynep say?**",
+  sec("D", "It takes off at 9.15 tomorrow morning.", [("It takes off at 11.20 tomorrow morning.", "Kalkış ile varış saatini karıştırır; 11.20 'arrives' sütunundadır."), ("It took off at 9.15 yesterday morning.", "Saati doğru okur ama uçuşu olmuş bitmiş gibi anlatır."), ("It takes off at 9.50 tomorrow morning.", "Bir alt satırı okur; 9.50 Berlin uçağının saatidir.")]),
+  "Uçak, tren gibi tarifeli işler gelecekte olsa da geniş zamanla söylenir.", "London satırı: Takes off 9.15, Arrives 11.20.", "Doğru cevap D'dir.",
+  uyaran="tablo", gorsel_islev="Uçuş saatleri yalnız ekrandadır.",
+  g=lambda y: F.tablo(y, "AIRPORT · Tomorrow", ["Flight to", "Takes off", "Arrives"], [["Berlin", "9.50", "12.05"], ["London", "9.15", "11.20"], ["Rome", "10.30", "12.10"]], boy=40, renk="#34507A")),
+}
+O = {
+1: P("KG7", [
+  ("Write two sentences about Mr Demir's routine. Use the times in the table.", "He starts work at seven. He has lunch at twelve.", 4, (2, "Doğru saat ve fiille kurulan her cümle 2 puandır; '-s' eki unutulan cümle 1 puan alır.")),
+  ("Write a question to ask where he works.", "Where does he work?", 2, (1, "\"Where\" yazıp \"does\" kullanmayan (\"Where he works?\") cevap 1 puan alır.")),
+  ("This Friday is different: Mr Demir is going to the dentist at 11 a.m. Write his plan for Friday. Use \"is + -ing\" and compare it with his usual day.", "He usually works until four, but this Friday he is going to the dentist at 11 a.m.", 4, (2, "Cuma planını yazıp her günkü işiyle karşılaştırmayan cevap 2 puan alır."))]),
+2: P("KG2", [
+  ("Write the man's job and what he is doing now.", "He is a scientist. He is looking at something on the table. / He is working in the laboratory.", 3, (1, "Yalnız mesleği ya da yalnız yaptığı işi yazan cevap 1 puan alır.")),
+  ("Write two sentences about his everyday job. Use the present simple.", "He does experiments every day. He writes reports.", 4, (2, "Mesleğe uygun ve doğru kurulan her cümle 2 puandır.")),
+  ("Explain why you used different verb forms in (a) and (b).", "In (a) he is doing it now, but in (b) he does it every day.", 3, (1, "Yalnız bir zamanın nedenini açıklayan cevap 1 puan alır."))]),
+3: Y("KG14", "ses avı oyunu", "Fonetik simgeyle '-s' eki ayırma; T13 ile aynı, program simge öğretimini istemiyor",
+  "In a sound game, Ms Kaya gives the class six words from the unit: <b>cooker – pencil – curtain – city – carpet – office</b>. The students read them aloud and listen to the letter \"c\".",
+  [("Write the words in two groups: \"c\" sounds like \"k\" and \"c\" sounds like \"s\".", "k: cooker, curtain, carpet. s: pencil, city, office.", 6, (3, "Doğru gruba yazılan her sözcük 1 puandır; üç sözcüğü doğru yerleştiren cevap 3 puan alır.")),
+   ("Look at the letter after \"c\" in each group. Write the rule for the \"s\" sound.", "C sounds like \"s\" before e and i (and y).", 3, (1, "Yalnız bir harfi (\"before i\") yazan cevap 1 puan alır.")),
+   ("Use your rule. Write how we say the \"c\" in \"company\" and in \"centre\".", "company: k; centre: s", 2, (1, "İki sözcükten yalnız birini doğru yazan cevap 1 puan alır."))]),
+4: P("KG4", [
+  ("Rewrite the first sentence correctly: \"My dad don't work on Fridays.\"", "My dad doesn't work on Fridays.", 2, (1, "\"Doesn't works\" yazan cevap 1 puan alır.")),
+  ("Rewrite the second sentence correctly: \"Where your mum works?\"", "Where does your mum work?", 2, (1, "\"Does\" ekleyip fiildeki '-s' ekini bırakan cevap 1 puan alır.")),
+  ("Can asks his sister, \"Why is there no -s after 'does'?\" Write her answer.", "Because \"does\" already has the -s. The verb after it doesn't change.", 3, (1, "\"It's a rule\" gibi nedeni açıklamayan cevap 1 puan alır."))]),
+5: P("KG3", [
+  ("Write one sentence with \"always\" and one sentence with \"never\" about Mrs Arslan.", "She always works on Mondays. She never works on Sundays.", 4, (2, "Çizelgeye uygun ve doğru kurulan her cümle 2 puandır.")),
+  ("Her son says, \"My mum always works on Wednesdays.\" Decide if he is right. Use the chart to explain.", "He isn't right. She doesn't work on Wednesday in Week 2, so she sometimes / usually works on Wednesdays.", 4, (2, "\"He isn't right\" yazıp 2. haftayı göstermeyen cevap 2 puan alır."))]),
+}
+T[3]["istem"] = "A busy restaurant kitchen. One man aged about 40 with a moustache, in a white chef's jacket and a white apron, stands behind a steel counter and cuts vegetables on a wooden chopping board. A plate of salad and a pot stand flat on the counter. Hanging pans and a big cooker behind him. No customers, no desk, no computer, nothing floating in the air."

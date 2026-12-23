@@ -10,43 +10,48 @@
   {
    "tur": "açık uçlu",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Elif, \"Geri dönüşüm evimizde başlar.\" düşüncesini sınıf arkadaşlarına anlatıyor.",
+   "kok": "Bir pazarcı, karpuz satarken müşterilere sesleniyor. Sözleri kartlara yazılmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Elif'in kullandığı düşünceyi geliştirme yolunu adlandırıp gerekçesini yazınız.",
-     "beklenen": "Örnekleme; düşüncesini somut nesnelerle örneklendirmiştir.",
-     "puan": 6
+     "kok": "<b>Pazarcının 1. ve 2. sözünde kullandığı düşünceyi geliştirme yollarını yazınız.</b>",
+     "beklenen": "1. söz: benzetme (karpuz bala benzetilir). 2. söz: karşılaştırma (iki karpuzun sesi karşılaştırılır). Kısmi puan: Her doğru yol 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "1. söz: benzetme (karpuz bala benzetilir). 2. söz: karşılaştırma (iki karpuzun sesi karşılaştırılır).",
+      "kismi": "Her doğru yol 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Elif'in bu yolla kurabileceği bir cümle yazınız.",
-     "beklenen": "Örnek: Gazeteler, konserve kutuları ve plastik şişeler gibi atıklar geri dönüştürülebilir.",
-     "puan": 6
+     "kok": "<b>Pazarcının “Karpuzum tazedir.” düşüncesini sayısal veriyle destekleyen bir cümle yazınız.</b>",
+     "beklenen": "Örnek: “Bu karpuzlar tarladan 3 saat önce geldi.” Cümlede tazelikle ilgili bir sayı bulunmalıdır. Kısmi puan: Sayı içeren ama tazelikle ilgisi olmayan cümle (ör. “Kilosu 20 lira.”) 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Bu karpuzlar tarladan 3 saat önce geldi.” Cümlede tazelikle ilgili bir sayı bulunmalıdır.",
+      "kismi": "Sayı içeren ama tazelikle ilgisi olmayan cümle (ör. “Kilosu 20 lira.”) 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Örnekleme; düşüncesini somut nesnelerle örneklendirmiştir.; b) Örnek: Gazeteler, konserve kutuları ve plastik şişeler gibi atıklar geri dönüştürülebilir.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da ad 3, gerekçe 3; b 6 puan.",
-    "sifir": "Yol belirlenememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sınıfta Elif masadaki üç nesneyi (gazete, konserve kutusu, plastik su matarası) gösteriyor.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T5_K16_OYSS_01",
    "ogrenme_ciktisi": "T.K.5.16. Düşünceyi geliştirme yollarını kullanarak konuşmasını yapılandırabilme",
    "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · düşünceyi geliştirme yolları",
    "no": 1,
-   "gorsel": "gorseller/T5_K16_V02.png"
+   "gorsel": "gorseller/T5_K16_OYSS_01_v2.png",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,81 +100,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Grafikte, 26 kişilik 5-C sınıfındaki öğrencilerin konuşmalarında en çok kullandığı düşünceyi geliştirme yolu gösterilmiştir. Her öğrenci tek yol seçmiştir.",
+   "kok": "Bir kulüp başkanı, “Okulumuzda yağmur suyu toplayalım.” düşüncesini anlatırken bu grafikten yararlanacaktır.",
    "parts": [
     {
      "label": "a",
-     "kok": "En çok ve en az kullanılan yolları sayılarıyla yazınız.",
-     "beklenen": "En çok: örnekleme (8) · En az: tanık gösterme (2)",
-     "puan": 6
+     "kok": "<b>Grafikteki iki sayıyı kullanarak başkanın düşüncesini destekleyen bir cümle yazınız.</b>",
+     "beklenen": "Örnek: “Nisanda çatımıza 60 kova yağmur düşüyor, bahçemiz için 40 kova yetiyor.” İki sayı doğru aktarılmalı, toplanan suyun işe yarayacağı belirtilmelidir. Kısmi puan: Sayıları doğru verip düşünceye bağlamayan cümle 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Nisanda çatımıza 60 kova yağmur düşüyor, bahçemiz için 40 kova yetiyor.” İki sayı doğru aktarılmalı, toplanan suyun işe yarayacağı belirtilmelidir.",
+      "kismi": "Sayıları doğru verip düşünceye bağlamayan cümle 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Tanık göstermeyi kullanmak isteyen bir arkadaşınıza iki öneri yazınız.",
-     "beklenen": "Sözün sahibini belirtmek; sözü değiştirmeden aktarmak; sözün düşünceyi nasıl desteklediğini açıklamak; güvenilir bir kaynak seçmek (herhangi ikisi)",
-     "puan": 6
+     "kok": "<b>Bir dinleyicinin “Yazın bu iş yürümez.” itirazının grafiğe göre doğru olup olmadığını açıklayınız.</b>",
+     "beklenen": "Kısmen ya da bütünüyle doğrudur: Temmuzda 10 kova düşerken 70 kova gerekir; yağmur suyu yazın yetmez. Baharda biriken suyun saklanabileceğini söyleyen cevap da kabul edilir. Kısmi puan: Sayı göstermeden yalnız “doğrudur” ya da “yanlıştır” yazan cevap 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Kısmen ya da bütünüyle doğrudur: Temmuzda 10 kova düşerken 70 kova gerekir; yağmur suyu yazın yetmez. Baharda biriken suyun saklanabileceğini söyleyen cevap da kabul edilir.",
+      "kismi": "Sayı göstermeden yalnız “doğrudur” ya da “yanlıştır” yazan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) En çok: örnekleme (8) · En az: tanık gösterme (2); b) Sözün sahibini belirtmek; sözü değiştirmeden aktarmak; sözün düşünceyi nasıl desteklediğini açıklamak; güvenilir bir kaynak seçmek (herhangi ikisi)",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her yol ve sayı 3 puan; b'de her öneri 3 puan.",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Daire grafik: 5-C sınıfının en çok kullandığı yol: örnekleme 8, karşılaştırma 7, tanımlama 6, sayısal veri 3, tanık gösterme 2.",
     "durum": "cizildi",
-    "cizen": "matplotlib (B)"
+    "cizen": "belge.py"
    },
    "kod": "T5_K16_OYSS_03",
    "ogrenme_ciktisi": "T.K.5.16. Düşünceyi geliştirme yollarını kullanarak konuşmasını yapılandırabilme",
    "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · düşünceyi geliştirme yolları",
    "no": 3,
-   "gorsel": "gorseller/T5_K16_OYSS_03.png"
-  },
-  {
-   "tur": "açık uçlu",
-   "zorluk": "zor",
-   "uyaran": "resim",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Nisan, \"Gökkuşağı\" konulu konuşmasına aşağıdaki sözlük kartını okuyarak başlıyor.",
-   "parts": [
-    {
-     "label": "a",
-     "kok": "Nisan'ın konuşmasına bu kartla başlarken kullandığı düşünceyi geliştirme yolunu adlandırıp gökkuşağını kendi cümlenizle bu yolla anlatınız.",
-     "beklenen": "Tanımlama · Gökkuşağı, yağmurdan sonra güneş ışığının su damlalarında ayrışmasıyla gökyüzünde görülen renkli bir yaydır.",
-     "puan": 5
-    },
-    {
-     "label": "b",
-     "kok": "Nisan'ın konuşmasını sürdürürken gökkuşağıyla ilgili örnekleme yapan bir cümle yazınız.",
-     "beklenen": "Örnek: Gökkuşağını yalnızca yağmurdan sonra değil; şelalelerin yanında, fıskiyelerin ve bahçe hortumunun su serpintisinde de görebiliriz.",
-     "puan": 6
-    }
-   ],
-   "puan": 11,
-   "beklenen": "a) Tanımlama · Gökkuşağı, yağmurdan sonra güneş ışığının su damlalarında ayrışmasıyla gökyüzünde görülen renkli bir yaydır.; b) Örnek: Gökkuşağını yalnızca yağmurdan sonra değil; şelalelerin yanında, fıskiyelerin ve bahçe hortumunun su serpintisinde de görebiliriz.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a'da yol 2, tanım cümlesi 3 puan; b'de uygun örnek 6 puan.",
-    "sifir": "Yol belirlenememiş."
-   },
-   "surum": 1,
-   "cizim": {
-    "tur": "resim",
-    "tarif": "Sözlük kartı: gökkuşağı (isim): yağmurdan sonra güneşin karşı tarafında görülen, ışığın su damlalarında ayrışmasıyla oluşan renkli yay.",
-    "durum": "cizildi",
-    "cizen": "kompoze kart (B)"
-   },
-   "kod": "T5_K16_OYSS_04",
-   "ogrenme_ciktisi": "T.K.5.16. Düşünceyi geliştirme yollarını kullanarak konuşmasını yapılandırabilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · düşünceyi geliştirme yolları",
-   "no": 4,
-   "gorsel": "gorseller/T5_K16_OYSS_04.png"
+   "gorsel": "gorseller/T5_K16_OYSS_03_v2.png",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +146,68 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Arkadaşlık, hayatımızı güzelleştirir.\" düşüncesini sınıfta savunacağınız kısa bir konuşma yapacağınızı düşününüz. Konuşmanızın metnini en az 8 cümleyle yazınız. Konuşmanıza arkadaşlığın tanımıyla başlayınız. Düşüncenizi desteklemek için en az bir örnek, bir karşılaştırma ve bir tanık gösterme (bir büyüğünüzün ya da bir yazarın sözü) kullanınız. Konuşmanızı giriş, gelişme ve sonuç düzeninde yapılandırınız ve sonuçta düşüncenizi yeniden vurgulayınız.",
+   "kok": "Berfin, konuşma provasını yapmış; onu dinleyen arkadaşları görüşlerini yazmıştır.",
+   "parts": [
+    {
+     "label": "a",
+     "kok": "<b>Yorumlara göre Berfin’in konuşmasında eksik olan iki düşünceyi geliştirme yolunu yazınız.</b>",
+     "beklenen": "Örneklendirme (Tarık somut bir olay istiyor) ve tanımlama (Zişan sözcüğün ne demek olduğunu soruyor). Kısmi puan: İki yoldan birini doğru yazan cevap 3 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Örneklendirme (Tarık somut bir olay istiyor) ve tanımlama (Zişan sözcüğün ne demek olduğunu soruyor).",
+      "kismi": "İki yoldan birini doğru yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "b",
+     "kok": "<b>Zişan’ın ve Tarık’ın isteklerini karşılayan birer cümle yazınız.</b>",
+     "beklenen": "Örnek: “İmece, bir işi karşılık beklemeden hep birlikte yapmaktır.” “Geçen yaz komşular bir günde Hasan amcanın çatısını onardı.” Kısmi puan: Tanım cümlesi 3 puan, örnek cümlesi 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “İmece, bir işi karşılık beklemeden hep birlikte yapmaktır.” “Geçen yaz komşular bir günde Hasan amcanın çatısını onardı.”",
+      "kismi": "Tanım cümlesi 3 puan, örnek cümlesi 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    }
+   ],
+   "puan": 11,
+   "surum": 2,
+   "cizim": {
+    "tur": "yorum",
+    "durum": "cizildi",
+    "cizen": "belge.py"
+   },
+   "kod": "T5_K16_OYSS_04",
+   "ogrenme_ciktisi": "T.K.5.16. Düşünceyi geliştirme yollarını kullanarak konuşmasını yapılandırabilme",
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · düşünceyi geliştirme yolları",
+   "no": 4,
+   "gorsel": "gorseller/T5_K16_OYSS_04_v2.png",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
+  },
+  {
+   "tur": "açık uçlu",
+   "zorluk": "zor",
+   "uyaran": "metin",
+   "baglam": true,
+   "kok_tipi": "olumlu",
+   "kok": "Kasabanızdaki eski saat kulesi yıkılıp yerine otopark yapılacaktır. Siz de bir toplantıda kulenin kalmasını savunacaksınız.\n\n<b>En az 8 cümlelik konuşma metninizi yazınız. Metninizde bir karşılaştırma, bir sayısal veri, bir örnek ve kuleyi bilen birinin sözüne yer veriniz.</b> Sayıları ve kişileri kendiniz kurgulayabilirsiniz.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Arkadaşlığın tanımıyla başlayan; örnek, karşılaştırma ve sahibi belirtilmiş bir alıntı içeren; giriş-gelişme-sonuç düzeninde ilerleyip düşünceyi yeniden vurgulayan en az 8 cümlelik konuşma metni.",
+   "beklenen": "Baştan sona kulenin korunmasını savunan metin; kule ile otoparkı ya da eskiyle bugünü karşılaştıran cümle; düşünceyle ilgili bir sayı (yaş, ziyaretçi, boy); somut bir örnek olay; adı ve konuyla ilgisi belli birinin tırnak içindeki sözü; dinleyene seslenen giriş ve bitiriş. Puanlama: dört yolun her biri 9 puan (36), düşünceye bağlılık 9, yazım ve noktalama 8 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Tanımla giriş 8; örnek 8; karşılaştırma 8; tanık gösterme (söz sahibiyle) 8; giriş-gelişme-sonuç düzeni 8; sonuçta düşüncenin vurgulanması 5; en az 8 cümle 4; yazım-noktalama 4.",
-    "sifir": "Yazı yazılmamış."
+    "tam": "Dört yol, düşünceye bağlılık ve yazımın tamamı: 53 puan.",
+    "kismi": "Yol kullanılmış ama kulenin korunmasıyla ilgisi kurulmamışsa o yoldan 4 puan; sözün sahibi belirtilmemişse tanık göstermeden 5 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 130,
    "kod": "T5_K16_OYSS_05",
    "ogrenme_ciktisi": "T.K.5.16. Düşünceyi geliştirme yollarını kullanarak konuşmasını yapılandırabilme",
    "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · düşünceyi geliştirme yolları",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

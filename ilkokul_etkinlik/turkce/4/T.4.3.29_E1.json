@@ -4,142 +4,173 @@
  "kod": "T.4.3.29",
  "no": "39",
  "kazanim": "Görsellerle okuduğu metnin içeriğini ilişkilendirir",
- "baslik": "Görsel ve Metin",
- "sure": "2 ders saati",
+ "etk_sinifi": "E3",
+ "baslik": "Resmi Eksik Kitap",
+ "sure": "1 ders saati",
  "bicim": "grup",
  "sayfalar": [
   [
    {
-    "tip": "metin",
-    "yonerge": "Metni oku. Sonra görsellere bak.",
-    "metin": "Buğday tarlada yetişir. Çiftçi yazın buğdayı biçer. Buğday un fabrikasında öğütülür. Fırıncı bu undan ekmek yapar ve ekmek sofralarımıza gelir.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/2/T.K.2.2/T.K.2.2_V01.png",
-    "gyuk": 22,
-    "ikon": "oku",
-    "cevap": "Metni okur; bilgiler sonraki görevlerde kullanılır."
-   },
-   {
-    "tip": "tablo",
-    "baslik": [
-     "Cümle",
-     "Resim"
-    ],
-    "satirlar": [
-     [
-      "Buğday tarlada yetişir.",
-      {
-       "cevap": "1"
-      }
-     ],
-     [
-      "Un fabrikasında öğütülür.",
-      {
-       "cevap": "2"
-      }
-     ],
-     [
-      "Fırıncı ekmek yapar.",
-      {
-       "cevap": "3"
-      }
-     ],
-     [
-      "Ekmek sofraya gelir.",
-      {
-       "cevap": "4"
-      }
-     ]
-    ],
-    "satir_yuk": 8,
-    "yonerge": "Her cümle hangi resimde anlatılıyor? Resim numarasını yaz.",
-    "ikon": "eslestir"
-   },
-   {
-    "tip": "isaretle",
-    "yonerge": "Görseller metni okumamıza nasıl yardım eder?",
-    "secenekler": [
+    "tip": "gorsel",
+    "yonerge": "Bir kitabın resimleri karıştı! Metni oku, her cümlenin resmini bulup numarasını kutuya yaz.",
+    "cevap": "Soldan sağa: 4 (fırın), 1 (tarla), 5 (sofra), 3 (un fabrikası). Resmi olmayan: 2. cümle.",
+    "ikon": "gozle",
+    "gorseller": [
      {
-      "metin": "Anlatılanı gözümüzde canlandırır.",
-      "dogru": true
+      "yol": "gorseller/turkce/2/T.K.2.2/T.K.2.2_V01.png",
+      "etiket": "",
+      "bos": true,
+      "cevap": "4",
+      "kirp": [
+       0.513,
+       0.075,
+       0.732,
+       0.72
+      ]
      },
      {
-      "metin": "Olay sırasını anlamamızı kolaylaştırır.",
-      "dogru": true
+      "yol": "gorseller/turkce/2/T.K.2.2/T.K.2.2_V01.png",
+      "etiket": "",
+      "bos": true,
+      "cevap": "1",
+      "kirp": [
+       0.023,
+       0.075,
+       0.242,
+       0.72
+      ]
      },
      {
-      "metin": "Metni okumamıza gerek bırakmaz.",
-      "dogru": false
+      "yol": "gorseller/turkce/2/T.K.2.2/T.K.2.2_V01.png",
+      "etiket": "",
+      "bos": true,
+      "cevap": "5",
+      "kirp": [
+       0.758,
+       0.075,
+       0.977,
+       0.72
+      ]
+     },
+     {
+      "yol": "gorseller/turkce/2/T.K.2.2/T.K.2.2_V01.png",
+      "etiket": "",
+      "bos": true,
+      "cevap": "3",
+      "kirp": [
+       0.268,
+       0.075,
+       0.487,
+       0.72
+      ]
      }
     ],
-    "ikon": "isaretle"
+    "gyuk": 34,
+    "gsutun": 25,
+    "bos_en": 16,
+    "alt": [
+     {
+      "tip": "metin",
+      "metin": "<b>1.</b> Buğday tarlada büyür, başakları sararır.<br><b>2.</b> Çiftçi biçerdöverle buğdayı biçer, kamyona yükler.<br><b>3.</b> Buğday un fabrikasında öğütülür.<br><b>4.</b> Fırıncı hamuru kürekle sıcak fırına sürer.<br><b>5.</b> Ekmek soframıza gelir."
+     }
+    ]
+   },
+   {
+    "tip": "cizim",
+    "yonerge": "Resmi kayıp olan cümleyi bul, resmini sen çiz. Metinde olmayan hangi ayrıntıları ekledin? Yaz.",
+    "yuk": 58,
+    "cevap": "2. cümle: biçerdöver, buğday tarlası, kamyon ve çiftçi çizilir. Eklenen ayrıntı örneği: güneş, kuşlar.",
+    "ikon": "ciz",
+    "etiket": "..... numaralı cümlenin resmi",
+    "alt": [
+     {
+      "tip": "yazi",
+      "satir": 2
+     }
+    ]
    }
   ],
   [
    {
     "tip": "gorsel",
-    "yonerge": "Bilgi kartında resim var ama yazılar eksik. Resme uygun iki bilgi yaz.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/3/T.O.3.2/T.O.3.2_V06.png",
-    "gyuk": 22,
-    "satir": 2,
-    "cevap": "Örnek: Leylekler çatılara yuva yapar. Göl kenarında beslenir.",
-    "ikon": "gozle"
-   },
-   {
-    "tip": "dy",
-    "yonerge": "Metinle görsel uyumlu mu?",
-    "ifadeler": [
+    "yonerge": "Bu resmin altına yanlış bir yazı konmuş. Resme uymayan üç bilgiyi bul, yazıyı düzelt.",
+    "cevap": "Yanlışlar: nine → dede, kar altında → açık havada, oturuyor → fidana eğilmiş. Örnek: Kerem ile dedesi parkta. Kerem yeni dikilen fidana eğilmiş, dedesi onu izliyor.",
+    "ikon": "gozle",
+    "gorsel": "gorseller/turkce/4/T.4.3.16/T.4.3.16_V01.png",
+    "gyuk": 46,
+    "alt": [
      {
-      "ifade": "“Kar yağıyor.” — resimde sahilde güneş var.",
-      "cevap": "Y"
+      "tip": "metin",
+      "metin": "“Kerem ile ninesi karlı bir günde parktalar. Kerem bankta oturuyor. Yanlarında küçük bir ağaç var.”"
      },
      {
-      "ifade": "“Kerem fidan dikiyor.” — resimde Kerem ve dede toprağı kazıyor.",
-      "cevap": "D"
+      "tip": "yazi",
+      "satir": 4
      }
-    ],
-    "duzeltme": "1. Resim metinle uyumsuz.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/4/T.4.3.16/T.4.3.16_V01.png",
-    "gyuk": 16,
-    "ikon": "isaretle"
+    ]
    },
    {
     "tip": "adimlar",
-    "yonerge": "Grubunuzla bir paragraf seçip ona uygun bir resim çizin; diğer gruplar resimden metni tahmin etsin.",
+    "yonerge": "Resimden metne oyununu oyna.",
     "adimlar": [
-     "Paragrafı okuyun.",
-     "Resmi çizin.",
-     "Tahmin ettirin."
+     "Bir kitaptan kısa bir paragraf seç, yalnız resmini çiz.",
+     "Grubundaki arkadaşların resme bakıp paragrafı tahmin etsin.",
+     "Paragrafı oku. Resminde eksik kalan bilgiyi aşağıya yaz."
     ],
+    "cevap": "Gözlem: Resim paragrafın ana bilgisini gösterir.",
+    "ikon": "grup",
+    "rozet": "Grup",
     "alt": [
      {
       "tip": "cizim",
-      "yuk": 26
+      "yuk": 42
+     },
+     {
+      "tip": "yazi",
+      "satir": 1
      }
-    ],
-    "cevap": "Öğrenciye özgü.",
-    "ikon": "grup",
-    "rozet": "Grup"
+    ]
    }
   ]
  ],
  "oz_degerlendirme": [
-  "Görsellerle metnin içeriğini ilişkilendirebiliyorum.",
-  "Görselin metne uygun olup olmadığını anlayabiliyorum.",
-  "Metne uygun görsel hazırlayabiliyorum."
+  "Cümleleri ve resimleri eşleştirebiliyorum.",
+  "Resim ile yazı arasındaki uyumsuzluğu bulabiliyorum.",
+  "Metne uygun resim çizebiliyorum."
  ],
  "ogretmen": {
-  "amac": "Öğrenci görsellerle okuduğu metnin içeriğini ilişkilendirir.",
+  "amac": "Öğrenci görsellerle metni ilişkilendirir, uyumsuzlukları düzeltir ve metne uygun görsel hazırlar.",
   "materyal": [
    "Etkinlik sayfası",
-   "Boya kalemleri"
+   "Boya kalemleri",
+   "Resimli kitaplar"
   ],
   "uygulama": [
-   "Görsellerdeki ayrıntıları konuşturun."
+   "1. görevde önce metni okutun, sonra resimlere baktırın.",
+   "2. görevde resmi olmayan cümleyi öğrenci bulsun; ipucu vermeyin.",
+   "3. görevde düzeltmenin kanıtını resimde göstertin.",
+   "4. görevde her öğrenci farklı bir paragraf seçsin."
   ],
   "farklilastirma": {
-   "destek": "Resimleri sırayla göstererek eşleştirin.",
-   "zengin": "Kısa bir bilgi metni için infografik hazırlasın."
+   "destek": "3. görevde yanlışların altını çizsin, doğrusunu sözlü söylesin.",
+   "zengin": "1. görevdeki metne altıncı bir cümle ve resmini eklesin."
   },
-  "olcme": "Görsel-metin ilişkisini doğru kuruyor mu?"
+  "olcme": "Resmi metindeki ayrıntılarla bağdaştırıyor mu?",
+  "yanilgilar": [
+   {
+    "yanilgi": "Resme bakıp metni okumadan karar verir.",
+    "soru": "Bu resimde olmayan ama metinde yazan ne var?"
+   },
+   {
+    "yanilgi": "Resimdeki her ayrıntının metinde yazması gerektiğini düşünür.",
+    "soru": "Bankın rengi yazmıyor; resim yine de metne uyuyor mu?"
+   }
+  ],
+  "cevaplar": [
+   "Soldan sağa: 4 (fırın), 1 (tarla), 5 (sofra), 3 (un fabrikası). Resmi olmayan: 2. cümle.",
+   "2. cümle: biçerdöver, buğday tarlası, kamyon ve çiftçi çizilir. Eklenen ayrıntı örneği: güneş, kuşlar.",
+   "Yanlışlar: nine → dede, kar altında → açık havada, oturuyor → fidana eğilmiş. Örnek: Kerem ile dedesi parkta. Kerem yeni dikilen fidana eğilmiş, dedesi onu izliyor.",
+   "Gözlem: Resim paragrafın ana bilgisini gösterir."
+  ]
  }
 }

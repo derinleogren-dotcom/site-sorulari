@@ -13,40 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okul gazetesinde yayımlanan bir haber aşağıda verilmiştir.",
+   "kok": "Bir köy, eski ilkokulunu müzeye dönüştürmüş ve kapısına bu afişi asmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Habere göre \"kim, nerede, ne zaman\" sorularını yanıtlayınız.",
-     "beklenen": "Okulun satranç takımı; Kültür Merkezinde; 18 Kasım Cumartesi",
-     "puan": 6
+     "kok": "<b>Afişe göre müzenin ne olduğunu, nerede ve ne zaman gezilebileceğini yazınız.</b>",
+     "beklenen": "Ne: köyün eski eşyalarının sergilendiği müze. Nerede: eski ilkokul binasında. Ne zaman: hafta sonları 10.00–15.00 arası. Kısmi puan: Her doğru bilgi 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Ne: köyün eski eşyalarının sergilendiği müze. Nerede: eski ilkokul binasında. Ne zaman: hafta sonları 10.00–15.00 arası.",
+      "kismi": "Her doğru bilgi 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Takım kaptanının ve çalıştırıcının ne yaptığını yazınız.",
-     "beklenen": "Zehra son turda rakibini 40 hamlede yendi; Ömer Bey maçlar arasında rakiplerin açılışlarını anlattı",
-     "puan": 6
+     "kok": "<b>“Bir eşyan varsa öyküsüyle getir.” cümlesindeki isteği, afişteki öteki bilgilerle birlikte açıklayınız.</b>",
+     "beklenen": "Müze yalnız eşyayı değil eşyanın kime ait olduğunu, ne işe yaradığını da istemektedir. Çünkü afişte her eşyanın yanında öyküsünün yazılı olduğu belirtilmiştir. Kısmi puan: İsteği doğru açıklayıp afişteki bilgiyle bağ kurmayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Müze yalnız eşyayı değil eşyanın kime ait olduğunu, ne işe yaradığını da istemektedir. Çünkü afişte her eşyanın yanında öyküsünün yazılı olduğu belirtilmiştir.",
+      "kismi": "İsteği doğru açıklayıp afişteki bilgiyle bağ kurmayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Okulun satranç takımı; Kültür Merkezinde; 18 Kasım Cumartesi; b) Zehra son turda rakibini 40 hamlede yendi; Ömer Bey maçlar arasında rakiplerin açılışlarını anlattı",
-   "puanlama_anahtari": {
-    "tam": "a'da üç soru, b'de iki kişinin eylemi doğru: 12 puan.",
-    "kismi": "a'da her doğru yanıt 2 puan; b'de her doğru eylem 3 puan.",
-    "sifir": "Haberle ilgisiz cevap."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "kart",
-    "tarif": "Okul gazetesi haberi: satranç takımı il birincisi; yer, tarih, kişiler.",
+    "tur": "afis",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "kod": "T7_O5_OYSS_01",
    "ogrenme_ciktisi": "T.O.7.5. Metnin yüzey anlamını belirleyebilme",
    "hafta": "1. Tema · 1-6. hafta · yüzey anlam (5N1K)",
    "no": 1,
-   "gorsel": "gorseller/T7_O5_OYSS_01.png"
+   "gorsel": "gorseller/T7_O5_OYSS_01_v2.png",
+   "gorsel_islev": "Cevap için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -54,40 +59,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir öykünün ilk sayfası aşağıda verilmiştir. Yazar olayları oluş sırasına göre anlatmamıştır.",
+   "kok": "“Kör Kuyu” öyküsünün yazarı olayları oluş sırasına göre anlatmamıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Olayları oluş sırasına göre dört madde hâlinde yazınız.",
-     "beklenen": "Sabah tenteye sığınır → öğlen Melek Hanım süt koyar → dükkâna girip vitrinin önünde uyur → akşam kutusuna kıvrılır",
-     "puan": 6
+     "kok": "<b>Öyküdeki dört olayı oluş sırasına göre yazınız.</b>",
+     "beklenen": "Babası kuyuyu kapattı. – Keçi kuyuya düştü. – Halil ip aradı. – Halil keçiyi çıkardı. Kısmi puan: Yalnız ilk ve son olayı doğru yerleştiren cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Babası kuyuyu kapattı. – Keçi kuyuya düştü. – Halil ip aradı. – Halil keçiyi çıkardı.",
+      "kismi": "Yalnız ilk ve son olayı doğru yerleştiren cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Olayları iki cümleyle özetleyiniz.",
-     "beklenen": "Metne sadık, olay sırasını koruyan iki cümle",
-     "puan": 6
+     "kok": "<b>Keçinin kuyuya düşebilmesinin nedenini, öyküdeki bilgilerle açıklayınız.</b>",
+     "beklenen": "Kuyunun ağzı yıllar önce tahtayla kapatılmıştı; tahtalar zamanla çürümüştü. Keçi üstüne basınca tahta kırılmıştır. Kısmi puan: Yalnız “Tahta kırıldı.” yazıp çürümeyi belirtmeyen cevap 4 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Kuyunun ağzı yıllar önce tahtayla kapatılmıştı; tahtalar zamanla çürümüştü. Keçi üstüne basınca tahta kırılmıştır.",
+      "kismi": "Yalnız “Tahta kırıldı.” yazıp çürümeyi belirtmeyen cevap 4 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Sabah tenteye sığınır → öğlen Melek Hanım süt koyar → dükkâna girip vitrinin önünde uyur → akşam kutusuna kıvrılır; b) Metne sadık, olay sırasını koruyan iki cümle",
-   "puanlama_anahtari": {
-    "tam": "a'da dört olay doğru sırada, b'de sadık iki cümle: 12 puan.",
-    "kismi": "a'da her doğru yerdeki olay 1,5 puan; b'de sıra bozuk özet 3.",
-    "sifir": "Sıralama yapılmamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "kart",
-    "tarif": "Öykü sayfası: sokak kedisi Tarçın'ın bir günü, geriye dönüşlü anlatım.",
+    "tur": "kitap",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "kod": "T7_O5_OYSS_02",
    "ogrenme_ciktisi": "T.O.7.5. Metnin yüzey anlamını belirleyebilme",
    "hafta": "1. Tema · 1-6. hafta · yüzey anlam (5N1K)",
    "no": 2,
-   "gorsel": "gorseller/T7_O5_OYSS_02.png"
+   "gorsel": "gorseller/T7_O5_OYSS_02_v2.png",
+   "gorsel_islev": "Cevap için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,40 +105,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Aziz Sancar, 1946'da Mardin'in Savur ilçesinde doğdu. İstanbul Tıp Fakültesini bitirdi, bir süre Savur'da doktorluk yaptı. Ardından ABD'ye gidip doktora yaptı ve DNA onarımı üzerine çalıştı. 2015'te Stockholm'de Nobel Kimya Ödülü'nü aldı.",
+   "kok": "Bir gezi dergisinin “Fotoğraftan Öyküye” köşesinde bu fotoğraf, şu cümleyle birlikte yayımlanmıştır: “Yolcu, dağ evine vardığında beklediği hiçbir şeyi bulamadı; ama ihtiyacı olan her şey kapının önündeydi.”",
    "parts": [
     {
      "label": "a",
-     "kok": "Zaman çizelgesindeki her yer adının altına metne göre o yerde yaşanan olayı yazınız.",
-     "beklenen": "Savur: doğum · İstanbul: tıp fakültesi · Savur: doktorluk · ABD: doktora, DNA onarımı çalışmaları · Stockholm: Nobel Kimya Ödülü",
-     "puan": 6
+     "kok": "<b>“İhtiyacı olan her şey” sözüyle anlatılanları, fotoğraftaki üç nesneyle yazınız.</b>",
+     "beklenen": "Kesilmiş odunlar, dumanı tüten çorba ya da çaydanlık, kalın battaniye, yanan fener. (Üçü yeterlidir.) Kısmi puan: Her doğru nesne 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Kesilmiş odunlar, dumanı tüten çorba ya da çaydanlık, kalın battaniye, yanan fener. (Üçü yeterlidir.)",
+      "kismi": "Her doğru nesne 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Metinde yılı verilen iki olayı yazınız.",
-     "beklenen": "1946 doğum; 2015 Nobel Kimya Ödülü",
-     "puan": 6
+     "kok": "<b>Fotoğrafa göre evden kısa süre önce birinin ayrıldığını gösteren iki ipucunu açıklayınız.</b>",
+     "beklenen": "Çaydanlığın dumanı hâlâ tütmektedir, demek ki az önce konmuştur. Karda kapıdan uzaklaşan ayak izleri vardır ve kar henüz örtmemiştir. Kısmi puan: Her ipucu 2 puan, neyi gösterdiğinin açıklanması 1 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Çaydanlığın dumanı hâlâ tütmektedir, demek ki az önce konmuştur. Karda kapıdan uzaklaşan ayak izleri vardır ve kar henüz örtmemiştir.",
+      "kismi": "Her ipucu 2 puan, neyi gösterdiğinin açıklanması 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Savur: doğum · İstanbul: tıp fakültesi · Savur: doktorluk · ABD: doktora, DNA onarımı çalışmaları · Stockholm: Nobel Kimya Ödülü; b) 1946 doğum; 2015 Nobel Kimya Ödülü",
-   "puanlama_anahtari": {
-    "tam": "a'da beş olay, b'de iki olay ve yıl doğru: 12 puan.",
-    "kismi": "a'da her doğru olay 1 puan (en çok 5) + sıralama 1; b'de her olay 3 puan.",
-    "sifir": "Çizelge doldurulmamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Beş duraklı zaman çizelgesi: yalnızca yer adları (Savur, İstanbul, Savur, ABD, Stockholm) ve iki yıl verilmiş.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T7_O5_OYSS_03",
    "ogrenme_ciktisi": "T.O.7.5. Metnin yüzey anlamını belirleyebilme",
    "hafta": "1. Tema · 1-6. hafta · yüzey anlam (5N1K)",
    "no": 3,
-   "gorsel": "gorseller/T7_O5_OYSS_03.png"
+   "gorsel": "gorseller/T7_O5_OYSS_03_v2.png",
+   "gorsel_islev": "Nesneler ve ipuçları yalnız fotoğraftadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +151,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okul kütüphanesi, ekimde ödünç verilen kitapları türlerine göre grafiğe dökmüştür.",
+   "kok": "Bir otobüs firması, bir haftada unutulan eşyaları tabloyla duyurmuştur.",
    "parts": [
     {
      "label": "a",
-     "kok": "Ekimde toplam kaç kitap ödünç alındığını ve en çok ile en az alınan türü yazınız.",
-     "beklenen": "120; macera; gezi",
-     "puan": 5
+     "kok": "<b>Bir hafta içinde sahibine verilmeyen eşya sayısını türlerine göre bulup toplamını yazınız.</b>",
+     "beklenen": "Şemsiye 14 − 5 = 9, telefon 6 − 6 = 0, kitap 8 − 2 = 6. Toplam 15 eşya sahibine verilmemiştir. Kısmi puan: İki türün sonucunu doğru bulan cevap 3 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Şemsiye 14 − 5 = 9, telefon 6 − 6 = 0, kitap 8 − 2 = 6. Toplam 15 eşya sahibine verilmemiştir.",
+      "kismi": "İki türün sonucunu doğru bulan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Grafikteki bilgilerden yola çıkarak kütüphane panosu için bir duyuru cümlesi yazınız.",
-     "beklenen": "Grafikle uyumlu duyuru (ör. gezi kitaplarını tanıtan bir çağrı)",
-     "puan": 6
+     "kok": "<b>Tablodaki bilgilere dayanarak otobüslere asılacak iki cümlelik bir duyuru yazınız.</b>",
+     "beklenen": "Örnek: “Geçen hafta otobüslerimizde 14 şemsiye unutuldu, yalnız 5'i sahibine ulaştı. İnmeden önce koltuğunuza bir kez daha bakınız.” Kısmi puan: Tablodan doğru bilgi içermeyen uyarı cümlesi 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Geçen hafta otobüslerimizde 14 şemsiye unutuldu, yalnız 5'i sahibine ulaştı. İnmeden önce koltuğunuza bir kez daha bakınız.”",
+      "kismi": "Tablodan doğru bilgi içermeyen uyarı cümlesi 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) 120; macera; gezi; b) Grafikle uyumlu duyuru (ör. gezi kitaplarını tanıtan bir çağrı)",
-   "puanlama_anahtari": {
-    "tam": "a'da toplam ve iki tür, b'de grafikle uyumlu duyuru: 11 puan.",
-    "kismi": "a'da her doğru bilgi 2 puan (en çok 5); b'de grafiğe dayanmayan duyuru 3.",
-    "sifir": "Grafik okunmamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Sütun grafik: ekimde ödünç alınan kitaplar (macera 38, bilim kurgu 30, tarih 22, şiir 18, gezi 12).",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "belge.py"
    },
    "kod": "T7_O5_OYSS_04",
    "ogrenme_ciktisi": "T.O.7.5. Metnin yüzey anlamını belirleyebilme",
    "hafta": "1. Tema · 1-6. hafta · yüzey anlam (5N1K)",
    "no": 4,
-   "gorsel": "gorseller/T7_O5_OYSS_04.png"
+   "gorsel": "gorseller/T7_O5_OYSS_04_v2.png",
+   "gorsel_islev": "Cevap için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +197,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okulunuzda ya da mahallenizde geçen gerçek bir olayı haber metni olarak yazınız. Haberinizde \"kim, ne, nerede, ne zaman, nasıl, neden\" sorularının hepsinin yanıtı açıkça yer alsın. Haberinize uygun bir başlık koyunuz ve haberin sonunda bu altı sorunun yanıtını metninizden alıntılayarak madde madde gösteriniz. Haberiniz en az 8 cümle olsun.",
+   "kok": "Mahallenizdeki fırının yüzüncü yaşı kutlanacaktır. <b>Bu kutlamayı okurlara duyuran, kurmaca ayrıntılarla zenginleştirilmiş bir haber metni yazınız; haberinizde kim, ne, nerede, ne zaman, nasıl, neden sorularının yanıtları açıkça bulunsun.</b> Haberinize başlık koyunuz ve en az sekiz cümle kullanınız. Metnin altına altı sorunun her birini, yanıtının geçtiği cümlenin sıra numarasıyla eşleştirerek yazınız.",
    "parts": [],
    "puan": 53,
-   "beklenen": "5N1K sorularının hepsini yanıtlayan, başlıklı, en az 8 cümlelik haber ve madde madde gösterim.",
+   "beklenen": "Olayı özetleyen bir başlık; en önemli bilgiyi veren giriş; altı sorunun açık yanıtı; olayların anlaşılır sırası; altı soruluk doğru eşleştirme. Kişisel övgü yerine bilgi veren haber dili beklenir. Puanlama: başlık 5, altı sorunun yanıtı 24 (her biri 4), eşleştirme 12 (her biri 2), haber dili ve sıra 6, yazım ve noktalama 6 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Altı sorunun metinde açıkça yanıtlanması (her biri 4) 24; başlık 5; madde madde gösterim 8; tutarlılık 5; en az 8 cümle 3; yazım-noktalama 8.",
-    "sifir": "Haber yazılmamış."
+    "tam": "Beş ölçütün tamamı: 53 puan.",
+    "kismi": "Yanıtı belirsiz kalan soru için (ör. “geçenlerde”) 2 puan verilir; sekiz cümleden kısa haberde haber dili ve sıra ölçütünden 3 puan alınır.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 120,
    "kod": "T7_O5_OYSS_05",
    "ogrenme_ciktisi": "T.O.7.5. Metnin yüzey anlamını belirleyebilme",
    "hafta": "1. Tema · 1-6. hafta · yüzey anlam (5N1K)",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

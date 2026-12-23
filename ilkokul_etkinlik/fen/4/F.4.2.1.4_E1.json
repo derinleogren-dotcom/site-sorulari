@@ -7,54 +7,23 @@
  "baslik": "Dengeli Tabak, Sağlıklı Ben",
  "sure": "1 ders saati",
  "bicim": "grup",
+ "etk_sinifi": "E3",
  "sayfalar": [
   [
    {
     "tip": "gorsel",
-    "genislik": "yarim",
-    "ikon": "ciz",
-    "yonerge": "Bu tabakta bir bölme boş kalmış. Dengeli olması için boş bölmeye ne gelmeli? Kutuya çiz ve adını yaz.",
-    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.2.1.4/F.4.2.1.4_V01.png",
-    "gyuk": 34,
-    "alt": [
-     {
-      "tip": "cizim",
-      "yuk": 28,
-      "cevap": "Meyve (ör. elma, portakal)"
-     }
-    ],
-    "cevap": "Meyve"
-   },
-   {
-    "tip": "gorsel",
-    "genislik": "yarim",
-    "ikon": "yaz",
-    "yonerge": "Bir günde 8 bardak su içmeliyiz. Ece kaç bardak içmiş? Kaç bardak daha içmeli?",
-    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.2.1.4/F.4.2.1.4_V10.png",
-    "gyuk": 20,
-    "satir": 1,
-    "alt": [
-     {
-      "tip": "metin",
-      "metin": "İçtiği: ____ bardak<br>Daha içmeli: ____ bardak"
-     }
-    ],
-    "cevap": "İçtiği 5 bardak, 3 bardak daha içmeli."
-   },
-   {
-    "tip": "gorsel",
     "ikon": "gozle",
-    "yonerge": "Dört tabağı incele. Hangisi dengeli? Diğer tabaklarda eksik ya da fazla olan nedir? Tabloyu doldur.",
-    "gyuk": 24,
+    "yonerge": "Lokantadan dört tabak geldi. Her tabağı dengeli yapmak için ne eklersin, ne çıkarırsın?",
+    "gyuk": 32,
     "gsutun": 25,
     "gorseller": [
      {
       "yol": "/mnt/project-files/gorseller/fen/4/F.4.2.1.4/F.4.2.1.4_V07.png",
       "kirp": [
-       0,
-       0,
+       0.0,
+       0.0,
        0.25,
-       1
+       1.0
       ],
       "etiket": "A"
      },
@@ -62,9 +31,9 @@
       "yol": "/mnt/project-files/gorseller/fen/4/F.4.2.1.4/F.4.2.1.4_V07.png",
       "kirp": [
        0.25,
-       0,
+       0.0,
        0.5,
-       1
+       1.0
       ],
       "etiket": "B"
      },
@@ -72,9 +41,9 @@
       "yol": "/mnt/project-files/gorseller/fen/4/F.4.2.1.4/F.4.2.1.4_V07.png",
       "kirp": [
        0.5,
-       0,
+       0.0,
        0.75,
-       1
+       1.0
       ],
       "etiket": "C"
      },
@@ -82,9 +51,9 @@
       "yol": "/mnt/project-files/gorseller/fen/4/F.4.2.1.4/F.4.2.1.4_V07.png",
       "kirp": [
        0.75,
-       0,
-       1,
-       1
+       0.0,
+       1.0,
+       1.0
       ],
       "etiket": "D"
      }
@@ -94,175 +63,221 @@
       "tip": "tablo",
       "baslik": [
        "Tabak",
-       "Dengeli mi?",
-       "Eksik ya da fazla olan"
+       "Eklerim",
+       "Çıkarırım ya da azaltırım",
+       "Nedeni"
       ],
-      "satir_yuk": 9,
+      "satir_yuk": 14,
       "satirlar": [
        [
         "A",
         {
-         "cevap": "Hayır"
+         "cevap": "Et ya da baklagil, sebze"
         },
         {
-         "cevap": "Yalnız tahıl/patates var; protein, sebze-meyve eksik"
+         "cevap": "Ekmek, patates"
+        },
+        {
+         "cevap": "Hepsi tahıl ve patates, protein yok."
         }
        ],
        [
         "B",
         {
-         "cevap": "Evet"
+         "cevap": "—"
         },
         {
          "cevap": "—"
+        },
+        {
+         "cevap": "Her gruptan var, dengeli."
         }
        ],
        [
         "C",
         {
-         "cevap": "Hayır"
+         "cevap": "Ekmek, salata, meyve"
         },
         {
-         "cevap": "Yalnız protein var; tahıl, sebze-meyve eksik"
+         "cevap": "Etin bir kısmı"
+        },
+        {
+         "cevap": "Yalnız protein var."
         }
        ],
        [
         "D",
         {
-         "cevap": "Hayır"
+         "cevap": "Yemek, sebze, meyve, su"
         },
         {
-         "cevap": "Şekerli ve işlenmiş besinler fazla"
+         "cevap": "Cips, gazoz, şeker"
+        },
+        {
+         "cevap": "Çok şeker ve tuz var."
         }
        ]
       ]
      }
     ],
-    "cevap": "Dengeli olan B. A: protein ve sebze eksik · C: yalnız protein · D: şekerli/işlenmiş"
+    "cevap": "B dengelidir, değişiklik gerekmez. A, C ve D’nin düzeltmeleri tabloda."
+   },
+   {
+    "tip": "gorsel",
+    "ikon": "dusun",
+    "yonerge": "Kerem her akşam böyle oturuyor. Üç ay sonra vücudunda neler olabilir? Neden–sonuç zinciri kur.",
+    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.2.1.4/F.4.2.1.4_V09.png",
+    "gyuk": 48,
+    "alt": [
+     {
+      "tip": "tablo",
+      "baslik": [
+       "Ne yapıyor?",
+       "Vücudunda ne olabilir?",
+       "Onun yerine ne yapmalı?"
+      ],
+      "satir_yuk": 15,
+      "satirlar": [
+       [
+        {
+         "cevap": "Her gün gazoz içiyor."
+        },
+        {
+         "cevap": "Dişleri çürüyebilir."
+        },
+        {
+         "cevap": "Su ya da ayran içmeli."
+        }
+       ],
+       [
+        {
+         "cevap": "Cips yiyor, hareket etmiyor."
+        },
+        {
+         "cevap": "Fazla kilo alabilir, çabuk yorulabilir."
+        },
+        {
+         "cevap": "Meyve yemeli, dışarıda oynamalı."
+        }
+       ]
+      ]
+     }
+    ]
    }
   ],
   [
    {
-    "tip": "gorsel",
-    "ikon": "gozle",
-    "yonerge": "Yusuf bir hafta boyunca her gün yediği meyve-sebze porsiyonunu grafiğe işledi. Tabloyu doldur.",
-    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.2.1.4/F.4.2.1.4_V05.png",
-    "gyuk": 34,
-    "alt": [
-     {
-      "tip": "tablo",
-      "baslik": [
-       "1. gün",
-       "7. gün",
-       "Nasıl değişti?",
-       "Bu değişim sağlığını nasıl etkiler?"
-      ],
-      "satir_yuk": 13,
-      "satirlar": [
-       [
-        {
-         "cevap": "1 porsiyon"
-        },
-        {
-         "cevap": "6 porsiyon"
-        },
-        {
-         "cevap": "Arttı"
-        },
-        {
-         "cevap": "Vitamin ve mineral alır, hastalıklara karşı daha dirençli olur."
-        }
-       ]
-      ]
-     }
-    ],
-    "cevap": "1. gün 1, 7. gün 6 porsiyon; arttı; vücudu daha korunaklı olur."
+    "tip": "cizim",
+    "ikon": "ciz",
+    "yonerge": "Bir kâğıt tabağı bölümlere ayır, üstüne besin resimleri çizip yapıştır. Tabağının küçük bir kopyasını buraya çiz.",
+    "yuk": 74,
+    "etiket": "Benim dengeli tabağım",
+    "cevap": "Öğrenciye özgü. Tabakta tahıl, protein (et, yumurta, baklagil), sebze, meyve ve yanında su, süt ya da ayran bulunmalıdır."
    },
    {
-    "tip": "gorsel",
-    "genislik": "yarim",
-    "ikon": "dusun",
-    "yonerge": "Şeker, gazoz ve çikolatayı çok tüketmek dişlere ne yapar?",
-    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.2.1.4/F.4.2.1.4_V04.png",
-    "gyuk": 24,
-    "satir": 3,
-    "cevap": "Dişlerin çürümesine yol açar. Az tüketmeli, dişleri fırçalamalıyız."
-   },
-   {
-    "tip": "gorsel",
-    "genislik": "yarim",
-    "ikon": "yaz",
-    "yonerge": "Kerem her akşam televizyon karşısında cips ve gazoz tüketiyor. Ona iki öneri yaz.",
-    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.2.1.4/F.4.2.1.4_V09.png",
-    "gyuk": 24,
-    "satir": 3,
-    "cevap": "Cips ve gazoz yerine meyve, ayran ya da su tüketmeli. Uzun süre oturmak yerine hareket etmeli, oyun oynamalı."
-   },
-   {
-    "tip": "gorsel",
+    "tip": "tablo",
     "ikon": "grup",
-    "rozet": "Grup",
-    "yonerge": "Okul kantinine dengeli bir menü önerin! Grubunuzla her gruptan besin içeren bir öğle menüsü hazırlayıp sınıfa sunun.",
-    "gorsel": "/mnt/project-files/gorseller/fen/4/F.4.2.1.4/F.4.2.1.4_V12.png",
-    "gyuk": 22,
+    "yonerge": "Tabağını arkadaşınla değiştir. Arkadaşının tabağını denetle.",
+    "rozet": "İkili",
+    "satir_yuk": 12,
+    "baslik": [
+     "Tahıl",
+     "Et, yumurta, baklagil",
+     "Sebze",
+     "Meyve",
+     "Süt ürünü, su"
+    ],
+    "satirlar": [
+     [
+      {
+       "cevap": "Örn. bulgur"
+      },
+      {
+       "cevap": "köfte"
+      },
+      {
+       "cevap": "salata"
+      },
+      {
+       "cevap": "mandalina"
+      },
+      {
+       "cevap": "ayran"
+      }
+     ]
+    ],
     "alt": [
      {
-      "tip": "tablo",
-      "baslik": [
-       "Tahıl",
-       "Protein",
-       "Sebze",
-       "Meyve",
-       "İçecek"
-      ],
-      "satir_yuk": 12,
-      "satirlar": [
-       [
-        {
-         "cevap": "Örn. bulgur pilavı"
-        },
-        {
-         "cevap": "köfte"
-        },
-        {
-         "cevap": "salata"
-        },
-        {
-         "cevap": "mandalina"
-        },
-        {
-         "cevap": "ayran"
-        }
-       ]
-      ]
+      "tip": "metin",
+      "metin": "Arkadaşıma önerim:"
+     },
+     {
+      "tip": "yazi",
+      "satir": 1,
+      "cevap": "Örnek: Sebze az olmuş, yanına salata ekleyebilirsin."
      }
     ],
-    "cevap": "Gruplara göre değişir; her grup tahıl, protein, sebze, meyve ve sağlıklı içecek içermelidir."
+    "cevap": "Tabağa göre değişir."
+   },
+   {
+    "tip": "yazi",
+    "ikon": "konus",
+    "yonerge": "Yanlış düşünceyi düzelt. Açıklamanda en az iki besin grubu kullan.",
+    "balon": "Can: “Et çok yararlı. Her öğün yalnız et yersem hiç hasta olmam.”",
+    "satir": 3,
+    "cevap": "Örnek: Et vücudu onarır ama tek başına yetmez. Hastalıklardan korunmak için sebze ve meyve, enerji için tahıl da yemelisin."
    }
   ]
  ],
  "oz_degerlendirme": [
-  "Dengeli bir tabakta hangi besinlerin olması gerektiğini biliyorum.",
-  "Dengesiz beslenmenin sağlığa etkilerini açıklayabiliyorum.",
-  "Kendi beslenmem için öneri yapabiliyorum."
+  "Bir tabağın dengeli olup olmadığını anlayabiliyorum.",
+  "Beslenmenin sağlığı nasıl etkilediğini açıklayabiliyorum.",
+  "Dengeli bir tabak hazırlayabiliyorum."
  ],
  "ogretmen": {
   "amac": "Öğrenci dengeli beslenmenin (her besin grubundan yeterli miktarda, yeterli su) sağlıklı büyüme, enerji ve hastalıklara karşı korunma ile ilişkisini açıklar.",
   "materyal": [
-   "Kâğıt tabak, besin resimleri",
-   "Su bardağı (sayma etkinliği için)"
+   "Kâğıt tabak (öğrenci başına 1)",
+   "Besin resimleri ya da market broşürü",
+   "Makas, yapıştırıcı, boya kalemi"
   ],
   "uygulama": [
-   "“Dün akşam ne yediniz?” diye sorun; yanıtları besin gruplarına göre tahtada toplayın.",
-   "1 ve 3. görevlerde dengeli tabağın dört bölmesini vurgulayın.",
-   "2. görevde günlük su ihtiyacını sorun; sıcak havada ve spor sonrası artacağını ekleyin.",
-   "4. görevde grafiği birlikte okuyun.",
-   "7. görevde menüleri sınıf panosuna asın; okul idaresiyle paylaşmayı önerebilirsiniz."
+   "“Dün akşam ne yedin?” diye sorun; yanıtları besin gruplarına göre tahtada toplayın.",
+   "1. görevde B tabağının değişmeden kalabileceğini öğrenci kendisi bulsun; önceden söylemeyin.",
+   "2. görevde alışkanlık ile sonucunu birlikte söyletin. Öğrencilerin kendi kilosu hakkında konuşulmamasına dikkat edin.",
+   "3. görevde kâğıt tabak, resim ve yapıştırıcı dağıtın; tabakları sergileyin.",
+   "4. görevde öneriler kibar bir dille yazılsın.",
+   "5. görevi bireysel yazdırın."
   ],
   "farklilastirma": {
-   "destek": "Kâğıt tabağa besin resimlerini yapıştırarak dengeli tabak oluştursun.",
+   "destek": "Hazır kesilmiş besin resimlerini verin; öğrenci tabağa yerleştirip adlarını söylesin.",
    "zengin": "Öğrenci kendi bir günlük beslenmesini kaydedip eksik besin grubunu bulsun."
   },
-  "olcme": "Öğrenci dengeli tabağı ayırt ediyor mu? Beslenme ile sağlık arasındaki ilişkiyi (diş çürüğü, enerji, hastalık) gerekçeli açıklıyor mu?"
+  "olcme": "Öğrenci eksik besin grubunu buluyor mu? Alışkanlıkla sağlık sonucu arasında neden–sonuç bağı kuruyor mu? Kendi tabağında bütün gruplar var mı?",
+  "yanilgilar": [
+   {
+    "yanilgi": "Tek bir yararlı besin yeter.",
+    "soru": "Yalnız et yiyen biri vitamini nereden alır?"
+   },
+   {
+    "yanilgi": "Dengeli beslenmek az yemektir.",
+    "soru": "B tabağında kaç farklı besin var?"
+   },
+   {
+    "yanilgi": "Dengesiz beslenmenin zararı hemen görülür.",
+    "soru": "Dişler bir günde mi çürür, uzun sürede mi?"
+   }
+  ],
+  "kabul": [
+   "B tabağına “su ya da ayran eklerim” yanıtı.",
+   "3. görevde etsiz ama baklagilli tabaklar."
+  ],
+  "cevaplar": [
+   "B dengelidir, değişiklik gerekmez. A, C ve D’nin düzeltmeleri tabloda.",
+   "Her gün gazoz içiyor. / Dişleri çürüyebilir. / Su ya da ayran içmeli. · Cips yiyor, hareket etmiyor. / Fazla kilo alabilir, çabuk yorulabilir. / Meyve yemeli, dışarıda oynamalı.",
+   "Öğrenciye özgü. Tabakta tahıl, protein (et, yumurta, baklagil), sebze, meyve ve yanında su, süt ya da ayran bulunmalıdır.",
+   "Tabağa göre değişir. Örnek: Sebze az olmuş, yanına salata ekleyebilirsin.",
+   "Örnek: Et vücudu onarır ama tek başına yetmez. Hastalıklardan korunmak için sebze ve meyve, enerji için tahıl da yemelisin."
+  ]
  }
 }

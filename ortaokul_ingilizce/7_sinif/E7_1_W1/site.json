@@ -12,7 +12,7 @@
  "sorular": [
   {
    "no": 1,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_1W1_T01",
    "tip": "Görselli · cümle seçme",
    "kalip": "Görselli · cümle seçme",
@@ -39,14 +39,21 @@
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.1.W1 Students will be able to write simple pieces to compare people.",
-   "gorsel": "gorseller/T01.png",
+   "gorsel": "gorseller/v3_T01.png",
    "gorsel_kaynak": "/mnt/project-files/gorseller/ingilizce/7/E7.1.W1/ING7_E71W_G03.png",
    "cizim_tarif": null,
-   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak"
+   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak",
+   "duzeltme": "onar",
+   "cizim": {
+    "tur": "resim",
+    "uretici": "Gemini/ChatGPT sahnesi + kodla yazı",
+    "tarif": "",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 2,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_1W1_T02",
    "tip": "Görselli · karşılaştırma",
    "kalip": "Görselli · karşılaştırma",
@@ -57,7 +64,7 @@
    "kok_tipi": "olumlu",
    "kok": "For the school magazine, Selin writes a short paragraph about her grandparents. She looks at their photo first.\n\n**Which paragraph is correct according to the photo?**",
    "secenekler": [
-    "Grandma is taller than Grandpa. Grandpa wears glasses.",
+    "Grandma is taller than Grandpa. Grandpa wears glasses, but Grandma doesn't.",
     "Grandpa is shorter than Grandma. They both wear glasses.",
     "Grandpa is taller than Grandma. Grandma wears glasses, but Grandpa doesn't.",
     "They are the same height. Grandpa wears glasses, but Grandma doesn't."
@@ -65,52 +72,61 @@
    "cevap": "C",
    "ilke": "Paragraftaki her bilgi görselle sınanır.",
    "veri": "Dede uzun; nine gözlüklü.",
-   "sonuc": "İlk paragraf doğrudur. Cevap C.",
+   "sonuc": "Boy, gözlük ve 'but' karşıtlığı yalnız C paragrafında doğru verilmiştir.",
    "celdiriciler": {
-    "A": "İki bilgi de ters.",
-    "B": "Dede daha uzun; yalnız nine gözlüklü.",
-    "D": "Boyları farklı; gözlük ninede."
+    "A": "Dede ile ninenin boylarını ve gözlük bilgisini birlikte ters okur.",
+    "B": "'Both' ile gözlüğü ikisine de verir; dedede gözlük yoktur.",
+    "D": "Boy çizgilerine bakmaz, gözlüğün kimde olduğunu da karıştırır."
    },
    "uzun_sikli": true,
    "ogrenme_ciktisi": "E7.1.W1 Students will be able to write simple pieces to compare people.",
    "gorsel": "gorseller/T02.png",
    "gorsel_kaynak": "/mnt/project-files/gorseller/ingilizce/7/E7.1.W1/ING7_E71W_G05.png",
    "cizim_tarif": null,
-   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak"
+   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 3,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_1W1_T03",
-   "tip": "Görselli · profil kartı",
+   "tip": "Görselli · kız kardeşlerin cumartesisi",
    "kalip": "Görselli · profil kartı",
    "beceri": "but ile karşıtlık",
-   "zorluk": "orta",
-   "uyaran": "resim",
+   "zorluk": "zor",
+   "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "For a writing task, Tuna has two profile cards: one for Zeynep and one for Elif.\n\n**Which sentence compares their hobbies correctly, according to the profile cards?**",
+   "kok": "Eda and Sıla are sisters. Their brother makes a graph about their Saturdays, and he wants to write a sentence to compare their personalities.\n\n**Which sentence does the graph support?**",
    "secenekler": [
-    "Zeynep likes painting, but Elif likes chess.",
-    "Zeynep likes chess, but Elif likes painting.",
-    "Both of them like taking photos.",
-    "Elif likes reading, but Zeynep doesn't."
+    "Sıla is more talkative than Eda because she spends more time with friends.",
+    "Eda is more outgoing than Sıla because she spends more time with friends.",
+    "Eda is more hard-working than Sıla because she spends more time at home.",
+    "Sıla is more generous than Eda because she spends more time with family."
    ],
    "cevap": "B",
-   "ilke": "'but' ile iki kişinin farklılığı yazılır.",
-   "veri": "Zeynep: satranç, kitap; Elif: boya, kamera.",
-   "sonuc": "Doğru: Zeynep chess, Elif painting. Cevap B.",
+   "ilke": "Kişilik karşılaştırması, grafikteki veriyle desteklenen bir 'because' cümlesiyle yazılır.",
+   "veri": "Arkadaşlarla: Eda 5, Sıla 1 saat. Yalnız: Eda 1, Sıla 5 saat. Aileyle: ikisi de 3 saat.",
+   "sonuc": "Arkadaşlarıyla daha çok zaman geçiren Eda daha dışa dönüktür.",
    "celdiriciler": {
-    "A": "Ters eşleşme.",
-    "C": "Kamera yalnız Elif'te.",
-    "D": "Kitap Zeynep'in kartında."
+    "A": "Sütunların renklerini karıştırıp arkadaşlarla geçen beş saati Sıla'ya verir.",
+    "C": "Evde tek başına geçen süreyi Eda'nınki sanır; ders çalışma bilgisi de yoktur.",
+    "D": "Aile süresi iki kardeşte eşittir; grafikten cömertlik sonucu da çıkmaz."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.1.W1 Students will be able to write simple pieces to compare people.",
-   "gorsel": "gorseller/T03.png",
-   "gorsel_kaynak": "/mnt/project-files/gorseller/ingilizce/7/E7.1.W1/ING7_E71W_G06.png",
-   "cizim_tarif": null,
-   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak"
+   "gorsel": "gorseller/v3_T03.png",
+   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "kız kardeşlerin cumartesisi",
+   "gorsel_islev": "Kardeşlerin zamanı nasıl geçirdiği yalnız grafiktedir.",
+   "cizim": {
+    "tur": "grafik",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Kardeşlerin zamanı nasıl geçirdiği yalnız grafiktedir.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 4,
@@ -144,147 +160,179 @@
    "gorsel": "gorseller/T04.png",
    "gorsel_kaynak": "kodla çizilen grafik",
    "cizim_tarif": null,
-   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak"
+   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak",
+   "duzeltme": "birak"
   },
   {
    "no": 5,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_1W1_T05",
-   "tip": "Görselli · eşleştirme",
+   "tip": "Görselli · masal kahramanlarını karşılaştırma",
    "kalip": "Görselli · eşleştirme",
    "beceri": "karşılaştırma denetimi",
    "zorluk": "zor",
-   "uyaran": "resim",
+   "uyaran": "tablo",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "Can wrote one sentence for each of the four family photos I–IV.\n\n**Which of Can's sentences is NOT correct?**",
+   "kok_tipi": "olumlu",
+   "kok": "Tuna writes about two fairy tale characters for the school magazine. He uses this table:\n\n<i>(I) The Giant is cleverer than Keloğlan. (II) Keloğlan is shorter than the Giant. (III) Keloğlan is more patient than the Giant. (IV) The Giant is stronger than Keloğlan.</i>\n\n**Which sentence doesn't match the table?**",
    "secenekler": [
-    "In picture II, Ali is taller than Zeynep.",
-    "In picture I, Dad is taller than Mum.",
-    "In picture III, Grandpa is taller than Grandma.",
-    "In picture IV, Can wears glasses."
+    "Sentence I",
+    "Sentence II",
+    "Sentence III",
+    "Sentence IV"
    ],
    "cevap": "A",
-   "ilke": "Her cümle ilgili panelle kontrol edilir.",
-   "veri": "II'de Zeynep Ali'den uzun.",
-   "sonuc": "Yanlış cümle II hakkındadır. Cevap A.",
+   "ilke": "Karşılaştırma cümlesinde 'than'den önceki kişinin o özelliğe daha çok sahip olması gerekir.",
+   "veri": "Dev her oyuna kanar, Keloğlan her soruna çözüm bulur: daha zeki olan Keloğlan'dır.",
+   "sonuc": "Birinci cümle tersine yazılmıştır.",
    "celdiriciler": {
-    "B": "Resimde doğru.",
-    "C": "Doğru.",
-    "D": "Doğru; Can gözlüklü."
+    "B": "'Shorter than' yapısında kısa olanın Dev olduğunu sanır.",
+    "C": "'Gets angry quickly' notunun sabırsızlık anlamına geldiğini çıkaramaz.",
+    "D": "Ağaçları eliyle çeken Dev'in güçlü olduğunu tablodan okumaz."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.1.W1 Students will be able to write simple pieces to compare people.",
-   "gorsel": "gorseller/T05.png",
-   "gorsel_kaynak": "/mnt/project-files/gorseller/ingilizce/7/E7.1.W1/ING7_E71W_G09.png",
-   "cizim_tarif": null,
-   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak"
+   "gorsel": "gorseller/v3_T05.png",
+   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG4",
+   "baglam_alani": "masal kahramanlarını karşılaştırma",
+   "gorsel_islev": "Kahramanların özellikleri yalnız tablodadır.",
+   "cizim": {
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Kahramanların özellikleri yalnız tablodadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 6,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_1W1_T06",
-   "tip": "Görselli · tek doğru",
+   "tip": "Görselli · iki kafe çalışanı",
    "kalip": "Görselli · tek doğru",
    "beceri": "cümle-resim",
-   "zorluk": "orta",
-   "uyaran": "resim",
+   "zorluk": "zor",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ali writes in his diary: <i>\"Can and I are the same height.\"</i> His mum wants to find the matching photo.\n\n**Which of the photos A–D matches Ali's sentence?**",
+   "kok": "İpek is writing about two waiters at her uncle's café. She doesn't know some things about them yet, so there are question marks in her notes.\n\n**Which sentence can İpek write with the information she has?**",
    "secenekler": [
-    "A",
-    "B",
-    "C",
-    "D"
+    "Nuri is taller and more patient than Tahir.",
+    "Nuri is older and more patient than Tahir.",
+    "Tahir is older and more careful than Nuri.",
+    "Tahir is shorter and more talkative than Nuri."
    ],
    "cevap": "B",
-   "ilke": "'the same height' eşit boy demektir.",
-   "veri": "B'de iki çocuk eşit.",
-   "sonuc": "Cevap B. Cevap B.",
+   "ilke": "İki kişiyi karşılaştırmak için o özelliğin iki sütunda da bilinmesi gerekir.",
+   "veri": "İki sütunu da dolu satırlar: yaş (34, 29), müşterilere davranış, konuşma. Boy satırında Tahir, dikkat satırında Tahir bilinmiyor.",
+   "sonuc": "Yaş ve sabır bilgisi tam olduğu için yalnız B yazılabilir.",
    "celdiriciler": {
-    "A": "A'da Ali daha uzun.",
-    "C": "C'de Can daha uzun.",
-    "D": "D'de Can çok daha uzun."
+    "A": "Tahir'in boyunu bilmeden karşılaştırma yapar; tabloda soru işareti vardır.",
+    "C": "Yaşları ters okur, dikkat bilgisinin Tahir için bulunmadığını görmez.",
+    "D": "Boy bilgisi eksikken kısa olduğunu varsayar; yalnız konuşkanlık bilgisine bakar."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.1.W1 Students will be able to write simple pieces to compare people.",
-   "gorsel": "gorseller/T06.png",
-   "gorsel_kaynak": "/mnt/project-files/gorseller/ingilizce/7/E7.1.W1/ING7_E71W_G12.png",
-   "cizim_tarif": null,
-   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak"
+   "gorsel": "gorseller/v3_T06.png",
+   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG9",
+   "baglam_alani": "iki kafe çalışanı",
+   "gorsel_islev": "Bilinen ve bilinmeyen bilgiler yalnız not tablosundadır.",
+   "cizim": {
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Bilinen ve bilinmeyen bilgiler yalnız not tablosundadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 7,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_1W1_T07",
-   "tip": "Görselli · süreç",
+   "tip": "Görselli · öğretmenin düzeltme notu",
    "kalip": "Görselli · süreç",
    "beceri": "yazma süreci",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "taslak",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Zeynep is writing about her friends for homework. The pictures show the steps she follows.\n\n**What is the correct order of Zeynep's work?**",
+   "kok": "Arda writes about his aunt and uncle. His teacher likes his ideas but leaves a note at the bottom of the page.\n\n**Which sentence follows the teacher's note and keeps Arda's ideas?**",
    "secenekler": [
-    "take notes → observe → read her writing",
-    "read her writing → observe → take notes",
-    "observe → read her writing → take notes",
-    "observe → take notes → read her writing"
+    "They are both tall, but my uncle is calmer than my aunt.",
+    "My aunt is calm and short, and my uncle is calm and tall.",
+    "They are both calm, but my aunt is taller than my uncle.",
+    "They are both calm, but my uncle is taller than my aunt."
    ],
    "cevap": "D",
-   "ilke": "Yazma süreci: gözlem, not, sunum.",
-   "veri": "I park, II defter, III sahne.",
-   "sonuc": "Doğru sıra ilk seçenek. Cevap D.",
+   "ilke": "'Both' ortak özelliği, 'but' farklılığı bağlar; anlam değişmemelidir.",
+   "veri": "Ortak: calm. Fark: aunt short, uncle tall → uncle is taller.",
+   "sonuc": "Notu uygulayan ve bilgileri koruyan cümle D'dir.",
    "celdiriciler": {
-    "A": "Önce gözlem yapıyor (I).",
-    "B": "Okuma en sonda (III).",
-    "C": "Not alma ikinci adım."
+    "A": "Ortak özellik ile farklı özelliğin yerini değiştirir.",
+    "B": "Bilgiyi korur ama 'both' ve 'but' sözcüklerini kullanmaz.",
+    "C": "Notu uygular, boy karşılaştırmasını ters yazar."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.1.W1 Students will be able to write simple pieces to compare people.",
-   "gorsel": "gorseller/T07.png",
-   "gorsel_kaynak": "/mnt/project-files/gorseller/ingilizce/7/E7.1.W1/ING7_E71W_G13.png",
-   "cizim_tarif": null,
-   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak"
+   "gorsel": "gorseller/v3_T07.png",
+   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG7",
+   "baglam_alani": "öğretmenin düzeltme notu",
+   "gorsel_islev": "Arda'nın cümleleri ve öğretmenin isteği yalnız kâğıttadır.",
+   "cizim": {
+    "tur": "taslak",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Arda'nın cümleleri ve öğretmenin isteği yalnız kâğıttadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 8,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_1W1_T08",
    "tip": "Görselli · çıkarım",
    "kalip": "Görselli · çıkarım",
    "beceri": "yazma",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "On Saturday, Defne and Elif are in the kitchen together. Later, Elif writes a paragraph about Defne and herself.\n\n**Which sentence is suitable for Elif's paragraph, according to the picture?**",
+   "kok": "On Saturday, Defne and Elif give stars to their hobbies. Five stars mean \"I love it\", and one star means \"I don't like it\". Later, Elif writes a paragraph about Defne and herself.\n\n**Which sentence is suitable for Elif's paragraph, according to their stars?**",
    "secenekler": [
     "I love cooking, but Defne prefers reading.",
-    "We both love cooking.",
+    "Defne and I both love cooking at weekends.",
     "Defne loves cooking, but I prefer reading.",
-    "Defne and I never read books."
+    "Defne and I both prefer reading to cooking."
    ],
    "cevap": "C",
-   "ilke": "Görseldeki etkinlik farkı 'but' ile yazılır.",
-   "veri": "Defne kek yapıyor; Elif okuyor.",
-   "sonuc": "Uygun cümle ilk seçenek. Cevap C.",
+   "ilke": "İki kişinin farklı tercihleri 'but' ile karşılaştırılır; 'I' yazıyı yazan Elif'tir.",
+   "veri": "Defne: cooking 5, reading 2. Elif: cooking 2, reading 5.",
+   "sonuc": "Farklı ilgileri 'but' ile doğru yazan cümle C'dir.",
    "celdiriciler": {
-    "A": "Ters; kek yapan Defne.",
-    "B": "Elif kitap okuyor.",
-    "D": "Elif kitap okuyor."
+    "A": "Defne'nin sütunu ile Elif'in sütununu ters okur.",
+    "B": "Yalnız Defne'nin beş yıldızına bakar; Elif yemek yapmaya iki yıldız vermiştir.",
+    "D": "Yalnız Elif'in tercihini okur, Defne'yi de aynı sayar."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.1.W1 Students will be able to write simple pieces to compare people.",
-   "gorsel": "gorseller/T08.png",
-   "gorsel_kaynak": "/mnt/project-files/gorseller/ingilizce/7/E7.1.W1/ING7_E71W_G14.png",
+   "gorsel": "gorseller/v3_T08.png",
    "cizim_tarif": null,
-   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak"
+   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak",
+   "duzeltme": "onar",
+   "gorsel_islev": "İki kızın tercihleri yalnız yıldız tablosundadır.",
+   "cizim": {
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "İki kızın tercihleri yalnız yıldız tablosundadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 9,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_1W1_T09",
    "tip": "Bağlam · bağlaç",
    "kalip": "Bağlam · bağlaç",
@@ -302,23 +350,24 @@
    ],
    "cevap": "D",
    "ilke": "Karşıt iki bilgi 'but' ile bağlanır.",
-   "veri": "sporty ↔ doesn't like sports.",
+   "veri": "Erkek kardeş 'very sporty', kız kardeş ise 'doesn't like sports at all': iki bilgi birbirine karşıttır.",
    "sonuc": "but. Cevap D.",
    "celdiriciler": {
-    "A": "Karşıtlık var; 'and' ekleme yapar.",
-    "B": "Neden-sonuç yok.",
-    "C": "Sonuç ilişkisi yok."
+    "A": "Cümlelerin yalnız sıralandığını sanır; ikinci cümle birinciye karşıttır.",
+    "B": "Kız kardeşin sporu sevmemesini erkek kardeşin sporcu olmasının nedeni sayar.",
+    "C": "'So' ile sonuç bağlar; birinin sporcu olması ötekinin sevmemesine yol açmaz."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.1.W1 Students will be able to write simple pieces to compare people.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak"
+   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 10,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_1W1_T10",
    "tip": "Bağlam · hata bulma",
    "kalip": "Bağlam · hata bulma",
@@ -339,20 +388,21 @@
    "veri": "'more taller' yanlış.",
    "sonuc": "Hata II'de. Cevap C.",
    "celdiriciler": {
-    "A": "'older than' doğru.",
-    "B": "Uzun sıfatta 'more talkative' doğru.",
-    "D": "Doğru."
+    "A": "'Old' sıfatının '-er' aldığını bilmez, 'older than' yapısını yanlış sanır.",
+    "B": "Uzun sıfatta 'more' kullanıldığını unutur, 'talkative' için '-er' bekler.",
+    "D": "Karşılaştırma içermeyen cümleyi hatalı sayar; 'both friendly' doğrudur."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.1.W1 Students will be able to write simple pieces to compare people.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak"
+   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 11,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_1W1_T11",
    "tip": "Bağlam · sıralama",
    "kalip": "Bağlam · sıralama",
@@ -373,54 +423,63 @@
    "veri": "2 tanıtır, 4 ortak özellik, 1 karşıtlık, 3 örnek.",
    "sonuc": "2-4-1-3. Cevap A.",
    "celdiriciler": {
-    "B": "'But' ile paragraf başlamaz.",
-    "C": "Benzerlikten sonra 'But' gelmeli; 3 farklılığın örneği.",
-    "D": "Önce kişi tanıtılmalı."
+    "B": "Numara sırasını izler; paragraf 'But' ile başlayamaz.",
+    "C": "Farkı anlatan 3'ü, farkların duyurulduğu 1'den önce yazar.",
+    "D": "'We' zamiriyle başlatır; kimden söz edildiği henüz belli değildir."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.1.W1 Students will be able to write simple pieces to compare people.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak"
+   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 12,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_1W1_T12",
-   "tip": "Görselli · tablo",
+   "tip": "Görselli · her yıl ölçülen boylar",
    "kalip": "Görselli · tablo",
    "beceri": "tablodan yazma",
    "zorluk": "orta",
    "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ali wants to write about Zeynep and Emre, so he first fills in a chart.\n\n**Which sentence can Ali write, according to the chart?**",
+   "kok": "Two years ago, Naz wrote in her diary: \"Berk is taller than me.\" Today she wants to write a new sentence with the information in the table.\n\n**Which sentence is correct for 2026?**",
    "secenekler": [
-    "Emre is taller than Zeynep.",
-    "Zeynep plays football and the guitar.",
-    "Emre likes reading more than Zeynep.",
-    "Zeynep is taller than Emre, and she likes reading."
+    "Berk is still taller than me.",
+    "Berk and I are the same height.",
+    "Berk is shorter than last year.",
+    "I am taller than Berk now."
    ],
    "cevap": "D",
-   "ilke": "Tablo bilgileri cümleye aktarılır.",
-   "veri": "Zeynep: tall, reading; Emre: football, guitar.",
-   "sonuc": "İlk seçenek doğrudur. Cevap D.",
+   "ilke": "Karşılaştırma, istenen yıla ait iki ölçü okunarak yazılır.",
+   "veri": "2024: Berk 150, Naz 146. 2025: ikisi 152. 2026: Berk 154, Naz 159.",
+   "sonuc": "Bu yıl Naz, Berk'ten 5 cm uzundur.",
    "celdiriciler": {
-    "A": "Tabloya göre Zeynep daha uzun.",
-    "B": "Futbol ve gitar Emre'nin.",
-    "C": "Emre okumayı sevmiyor."
+    "A": "2024 sütununa bakar; o yıl Berk daha uzundu.",
+    "B": "Boyların eşit olduğu 2025 sütununu bu yıl sanır.",
+    "C": "Naz'ın Berk'i geçmesini boyunun kısalması diye yorumlar."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.1.W1 Students will be able to write simple pieces to compare people.",
-   "gorsel": "gorseller/T12.png",
-   "gorsel_kaynak": "kodla çizilen veri tablosu",
-   "cizim_tarif": null,
-   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak"
+   "gorsel": "gorseller/v3_T12.png",
+   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG5",
+   "baglam_alani": "her yıl ölçülen boylar",
+   "gorsel_islev": "Üç yılın boyları yalnız tablodadır.",
+   "cizim": {
+    "tur": "tablo",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Üç yılın boyları yalnız tablodadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 13,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_1W1_T13",
    "tip": "Öncüllü",
    "kalip": "Öncüllü",
@@ -441,20 +500,21 @@
    "veri": "45 > 40; baba daha güçlü; ikisi de bıyıklı.",
    "sonuc": "I ve III. Cevap B.",
    "celdiriciler": {
-    "A": "III de doğru.",
-    "C": "Daha güçlü olan baba.",
-    "D": "II yanlış."
+    "A": "Yaş bilgisini doğru okur ama 'They both have got moustaches' cümlesini atlar.",
+    "C": "'My father is stronger' cümlesindeki kişiyi amca sanır.",
+    "D": "'Taller' olan amcanın 'stronger' da olduğunu varsayar."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.1.W1 Students will be able to write simple pieces to compare people.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak"
+   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 14,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_1W1_T14",
    "tip": "Görselli · kontrol listesi",
    "kalip": "Görselli · kontrol listesi",
@@ -465,60 +525,69 @@
    "kok_tipi": "olumlu",
    "kok": "Before he hands in his homework, Ali checks it with a writing checklist. He wrote: <i>\"Can is my friend. He has got curly hair and glasses.\"</i>\n\n**According to the checklist, what should Ali add to complete his writing?**",
    "secenekler": [
-    "Can's name",
-    "Can's appearance",
+    "Can's name and his class",
+    "Can's hair and his glasses",
     "Can's personality and a comparison",
-    "Nothing, it is complete"
+    "nothing, because it is complete"
    ],
    "cevap": "C",
    "ilke": "Kontrol listesinde işaretlenmeyen maddeler tamamlanır.",
-   "veri": "Yazılan: isim, görünüş.",
+   "veri": "Listede 'name' ve 'appearance' satırlarında Yes, 'personality' ve 'comparison' satırlarında No yazar.",
    "sonuc": "Eksik: kişilik ve karşılaştırma. Cevap C.",
    "celdiriciler": {
-    "A": "İsim yazılmış.",
-    "B": "Görünüş yazılmış.",
-    "D": "Kişilik ve karşılaştırma eksik."
+    "A": "Listede 'name' satırının yanında 'Yes' yazdığını görmez.",
+    "B": "Saç ve gözlük bilgisinin 'appearance' olduğunu fark etmez.",
+    "D": "'No' yazan iki satırı okumadan listeyi tamamlanmış sayar."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.1.W1 Students will be able to write simple pieces to compare people.",
    "gorsel": "gorseller/T14.png",
    "gorsel_kaynak": "kodla çizilen veri tablosu",
    "cizim_tarif": null,
-   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak"
+   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 15,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_1W1_T15",
-   "tip": "Görselli · e-posta",
+   "tip": "Görselli · sorumluluk paragrafı",
    "kalip": "Görselli · e-posta",
    "beceri": "e-posta",
    "zorluk": "zor",
-   "uyaran": "resim",
+   "uyaran": "taslak",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Elif's pen friend in London wants to know about her classmates, so Elif starts an e-mail about Can and Defne.\n\n**Which part is the best for Elif's e-mail, according to the picture?**",
+   "kok": "Umut writes a paragraph about his friend Sena and her brother. The first sentence gives his opinion, and he needs a second sentence to support it.\n\n**Which sentence should Umut write in the empty line?**",
    "secenekler": [
-    "Can has got long red hair. Defne wears glasses.",
-    "Can and Defne are twins. They look the same.",
-    "Defne has got short black hair and a beard.",
-    "Can has got curly black hair and he wears glasses. Defne has got long red hair. Can is quieter than Defne."
+    "She has got long dark hair, but he has got short hair.",
+    "She loves their old cat, and he loves it very much, too.",
+    "She is thirteen years old, but he is only ten years old.",
+    "She feeds their cat every day, but he often forgets it."
    ],
    "cevap": "D",
-   "ilke": "E-posta bölümü görseldeki kişilerle tutarlı olmalı ve karşılaştırma içermeli.",
-   "veri": "Can: kıvırcık, gözlük; Defne: uzun kızıl saç.",
-   "sonuc": "İlk seçenek doğrudur. Cevap D.",
+   "ilke": "Destekleyen cümle, ilk cümledeki özelliği gösteren bir davranış vermelidir.",
+   "veri": "'responsible' işini düzenli yapan kişidir: Sena kediyi her gün besler, kardeşi unutur.",
+   "sonuc": "İddiayı davranışla kanıtlayan cümle D'dir.",
    "celdiriciler": {
-    "A": "Özellikler yer değiştirmiş.",
-    "B": "Görünüşleri farklı.",
-    "C": "Defne için yanlış ve mantıksız."
+    "A": "Karşılaştırma içerdiği için uygun bulur; görünüş sorumluluğu kanıtlamaz.",
+    "B": "Kedi konusunu yeterli sayar; ortak sevgi aradaki farkı göstermez.",
+    "C": "Büyük kardeşin daha sorumlu olacağını varsayar; yaş kanıt değildir."
    },
    "uzun_sikli": true,
    "ogrenme_ciktisi": "E7.1.W1 Students will be able to write simple pieces to compare people.",
-   "gorsel": "gorseller/T15.png",
-   "gorsel_kaynak": "/mnt/project-files/gorseller/ingilizce/7/E7.1.W1/ING7_E71W_G15.png",
-   "cizim_tarif": null,
-   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak"
+   "gorsel": "gorseller/v3_T15.png",
+   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG18",
+   "baglam_alani": "sorumluluk paragrafı",
+   "gorsel_islev": "Paragrafın ilk ve son cümlesi yalnız kâğıttadır.",
+   "cizim": {
+    "tur": "taslak",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Paragrafın ilk ve son cümlesi yalnız kâğıttadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 16,
@@ -552,41 +621,43 @@
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak"
+   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak",
+   "duzeltme": "birak"
   },
   {
    "no": 17,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_1W1_T17",
-   "tip": "Bağlam · olumsuz kök",
+   "tip": "Bağlam · öğretmenlere veda kartı",
    "kalip": "Bağlam · olumsuz kök",
    "beceri": "tutarlılık",
    "zorluk": "orta",
    "uyaran": "metin",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "Defne has twin brothers, Mert and Arda, and they look exactly the same. She writes about them for a school project.\n\n**Which sentence can Defne NOT write about the twins?**",
+   "kok_tipi": "olumlu",
+   "kok": "Two teachers, Ms Ak and Mr Er, are leaving the school. Class 7-E wants to write one sentence on their goodbye card. The sentence must compare the two teachers, and it must make both of them happy.\n\n**Which sentence is the best for the card?**",
    "secenekler": [
-    "They have both got brown eyes.",
-    "They are the same height.",
-    "Mert has got blond hair, but Arda has got black hair.",
-    "Mert is more talkative than Arda."
+    "Ms Ak is funnier than Mr Er, and he is more boring than her.",
+    "Ms Ak and Mr Er are our favourite teachers at this school.",
+    "Ms Ak is funnier than Mr Er, and he is more patient than her.",
+    "Ms Ak is better than Mr Er, but we like him, too."
    ],
    "cevap": "C",
-   "ilke": "Aynı görünüşlü ikizlerde görünüş farkı yazılamaz.",
-   "veri": "'They look the same.'",
-   "sonuc": "Saç rengi farkı yazılamaz. Cevap C.",
+   "ilke": "Cümle iki ölçütü birlikte sağlamalıdır: karşılaştırma yapısı ve iki kişiye de olumlu özellik.",
+   "veri": "C: 'funnier than' ve 'more patient than' iki karşılaştırmadır; ikisi de olumlu sıfattır.",
+   "sonuc": "Karta en uygun cümle C'dir.",
    "celdiriciler": {
-    "A": "Aynı görünüşe uygun.",
-    "B": "Uygun.",
-    "D": "Kişilik farkı olabilir."
+    "A": "Karşılaştırma vardır ama Mr Er'i üzecek bir sıfat içerir; ikinci ölçütü atlar.",
+    "B": "İki öğretmeni de mutlu eder ama aralarında karşılaştırma yapmaz.",
+    "D": "Birini ötekinden üstün tutar; 'we like him, too' bunu düzeltmez."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.1.W1 Students will be able to write simple pieces to compare people.",
    "gorsel": null,
-   "gorsel_kaynak": null,
-   "cizim_tarif": null,
-   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak"
+   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "öğretmenlere veda kartı"
   },
   {
    "no": 18,
@@ -620,11 +691,12 @@
    "gorsel": "gorseller/T18.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_1_W1.py)",
    "cizim_tarif": null,
-   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak"
+   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak",
+   "duzeltme": "birak"
   },
   {
    "no": 19,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_1W1_T19",
    "tip": "Bağlam · en iyi cümle",
    "kalip": "Bağlam · en iyi cümle",
@@ -636,29 +708,30 @@
    "kok": "Kerem is writing a comparison about his sister. His teacher says: <i>\"Good comparisons give a reason.\"</i>\n\n**Which sentence gives a reason?**",
    "secenekler": [
     "My sister is more patient than me because she never gets angry.",
-    "My sister is more patient than me.",
-    "My sister and I are twelve.",
+    "My sister is more patient than me and my little brother.",
+    "My sister and I are both twelve and we are both patient.",
     "My sister has got long hair and I have got short hair."
    ],
    "cevap": "A",
    "ilke": "Gerekçe 'because' ile yazılır.",
    "veri": "İlk seçenekte 'because' var.",
-   "sonuc": "Gerekçeli cümle ilk seçenek. Cevap A.",
+   "sonuc": "'because' ile neden bildiren tek cümle A'dır.",
    "celdiriciler": {
-    "B": "Gerekçe yok.",
-    "C": "Karşılaştırma ve gerekçe yok.",
-    "D": "Gerekçe yok."
+    "B": "Doğru bir karşılaştırma seçer ama nedenini bildiren bölümü aramaz.",
+    "C": "Ortak yaşı bildirir; ne karşılaştırma ne neden vardır.",
+    "D": "İki görünüş bilgisini yan yana getirmeyi neden göstermek sanır."
    },
    "uzun_sikli": true,
    "ogrenme_ciktisi": "E7.1.W1 Students will be able to write simple pieces to compare people.",
    "gorsel": null,
    "gorsel_kaynak": null,
    "cizim_tarif": null,
-   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak"
+   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak",
+   "duzeltme": "onar"
   },
   {
    "no": 20,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_1W1_T20",
    "tip": "Görselli · yazma kâğıdı",
    "kalip": "Görselli · yazma kâğıdı",
@@ -671,24 +744,25 @@
    "secenekler": [
     "Can wears glasses, but I don't.",
     "I wear glasses, but Can doesn't.",
-    "We both wear glasses.",
-    "Can doesn't wear glasses."
+    "Can and I both wear glasses.",
+    "Can doesn't wear glasses, and I don't."
    ],
    "cevap": "A",
    "ilke": "Görseldeki farklılık 'but I don't' ile yazılır.",
    "veri": "Can gözlüklü; Ali değil.",
-   "sonuc": "İlk seçenek doğru. Cevap A.",
+   "sonuc": "Farkı doğru kişiyle ve 'but' ile yazan cümle A'dır.",
    "celdiriciler": {
-    "B": "Ters.",
-    "C": "Ali gözlük takmıyor.",
-    "D": "Can gözlüklü."
+    "B": "Yazan kişinin Ali olduğunu unutup 'I' zamirini Can için kullanır.",
+    "C": "'Short dark hair' için geçerli olan 'both'u gözlüğe de uygular.",
+    "D": "Portrelerdeki gözlüğün Can'da olduğunu ters okur."
    },
    "uzun_sikli": false,
    "ogrenme_ciktisi": "E7.1.W1 Students will be able to write simple pieces to compare people.",
    "gorsel": "gorseller/T20.png",
    "gorsel_kaynak": "/mnt/project-files/gorseller/ingilizce/7/E7.1.W1/ING7_E71W_G01.png",
    "cizim_tarif": null,
-   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak"
+   "kaynak": "Program E7.1.W1 · Students will be able to write simple pieces to compare people. — dayanak",
+   "duzeltme": "onar"
   }
  ]
 }

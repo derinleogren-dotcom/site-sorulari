@@ -28,7 +28,7 @@
      "puanlama": {
       "tam": "1.1. TAM PUAN (3 PUAN)",
       "tam_cevap": "9 komşu il.",
-      "kismi": "1.1. KISMİ PUAN (1 PUAN): İşlemi doğru kurup («9 komşu il») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "kismi": "1.1. KISMİ PUAN: Haritadaki komşuları sayarken bir fazla ya da bir eksik (8 ya da 10) yazan cevap 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -42,21 +42,21 @@
      "puanlama": {
       "tam": "1.2. TAM PUAN (4 PUAN)",
       "tam_cevap": "Kuzeyinde: Ankara · Güneybatısında: Antalya. Her doğru cevap 2 puan.",
-      "kismi": "1.2. KISMİ PUAN (2 PUAN): İşlemi doğru kurup («Kuzeyinde – Ankara · Güneybatısında – Antalya. Her doğru…») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "kismi": "1.2. KISMİ PUAN: Ankara'yı ya da Antalya'yı doğru yöne yazan cevap 2 puan; iki ili ters yönlere yazan cevap 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Konya'nın denize kıyısı yoktur. Konya'dan Akdeniz kıyısına ulaşmak isteyen biri, Konya'nın hangi komşu illerinden geçebilir? İki il yazınız.",
-     "beklenen": "Antalya veya Mersin. İkisi de yazılırsa tam puan; biri yazılırsa 2 puan.",
+     "kok": "Konya'nın denize kıyısı yoktur. Konya'dan çıkıp Akdeniz kıyısına ulaşmak isteyen biri hangi komşu illerden geçebilir? İki il yazınız.",
+     "beklenen": "Antalya ve Mersin. Her doğru il 2 puan.",
      "puan": 4,
      "surec_bileseni": "a",
      "oy_no": "1.3.",
      "puanlama": {
       "tam": "1.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Antalya veya Mersin. İkisi de yazılırsa tam puan; biri yazılırsa 2 puan.",
-      "kismi": "1.3. KISMİ PUAN (2 PUAN): İstenen 2 öğeden her doğru öğe için 2 puan verilir (beklenen öğeler «Antalya veya Mersin. İkisi de yazılırsa tam puan; biri yazılırsa 2 puan»).",
+      "tam_cevap": "Antalya ve Mersin. Her doğru il 2 puan.",
+      "kismi": "1.3. KISMİ PUAN: Antalya ya da Mersin'den birini yazan cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -70,7 +70,7 @@
      "puanlama": {
       "tam": "1.4. TAM PUAN (4 PUAN)",
       "tam_cevap": "Örnek: Konya'nın denize kıyısı yoktur ve 9 komşu ili vardır. Kuzeyinde Ankara, güneyinde Karaman ve Mersin bulunur. Konum bilgisi içeren her doğru cümle 2 puan.",
-      "kismi": "1.4. KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («Konya'nın denize kıyısı yoktur ve 9 komşu ili vardır») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "kismi": "1.4. KISMİ PUAN: Denize kıyı durumu ya da komşu ille ilgili doğru tek cümle yazan cevap 2 puan; yönü yanlış cümleye puan verilmez.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -80,8 +80,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Bir ilin göreceli konumu; komşu illeri, yönleri ve denizlere uzaklığıyla anlatılır.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) 9 komşu il. b) Kuzeyinde: Ankara · Güneybatısında: Antalya. Her doğru cevap 2 puan. c) Antalya ve Mersin. Her doğru il 2 puan. ç) Örnek: Konya'nın denize kıyısı yoktur ve 9 komşu ili vardır. Kuzeyinde Ankara, güneyinde Karaman ve Mersin bulunur. Konum bilgisi içeren her doğru cümle 2 puan.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O1_01.svg",
@@ -97,7 +97,10 @@
    "no": 1,
    "ogrenme_ciktisi": "SB.5.2.1 Yaşadığı ilin göreceli konum özelliklerini algılayabilme",
    "kaynak": "Program SB.5.2.1 · Yaşadığı ilin göreceli konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "b2120a3e"
   },
   {
    "tur": "açık uçlu",
@@ -119,7 +122,7 @@
      "puanlama": {
       "tam": "2.1. TAM PUAN (4 PUAN)",
       "tam_cevap": "Denize göre konum (Marmara Denizi) ve komşu illere göre konum (Balıkesir, Bilecik, Kütahya). Her doğru tür 2 puan.",
-      "kismi": "2.1. KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («Denize göre konum (Marmara Denizi) ve komşu illere göre konum…») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "kismi": "2.1. KISMİ PUAN: Denize göre konumu ya da komşu illere göre konumu yazan cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -133,7 +136,7 @@
      "puanlama": {
       "tam": "2.2. TAM PUAN (8 PUAN)",
       "tam_cevap": "Öğrencinin ili için yön ve komşu il / deniz / göl / dağ / ulaşım yolu bilgisi içeren her doğru cümle 2 puan. Konum dışı bilgiler (yemek, nüfus, iklim) puan almaz.",
-      "kismi": "2.2. KISMİ PUAN (2 PUAN): İstenen 4 öğeden her doğru öğe için 2 puan verilir (beklenen öğeler «Öğrencinin ili için yön ve komşu il / deniz / göl / dağ / ulaşım yolu bilgisi içeren her doğru cümle 2 puan.…»).",
+      "kismi": "2.2. KISMİ PUAN: İlin denize, komşu ile, dağa, göle ya da yola göre yerini doğru veren her cümle 2 puan; yemek, nüfus ve iklim cümlesine puan verilmez.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -147,7 +150,7 @@
      "puanlama": {
       "tam": "2.3. TAM PUAN (3 PUAN)",
       "tam_cevap": "İl ortada, kuzey yukarıda; iki yer doğru yönde gösterilmişse tam puan. Her doğru yerleştirilen yer 1 puan, yön oku veya K harfi 1 puan.",
-      "kismi": "2.3. KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "kismi": "2.3. KISMİ PUAN: Doğru yöne yerleştirilen her yer 1 puan; kuzey gösterilmişse 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -157,8 +160,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Göreceli konum; yön bilgisi ile denizler ve komşu iller kullanılarak anlatılır.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) Denize göre konum (Marmara Denizi) ve komşu illere göre konum (Balıkesir, Bilecik, Kütahya). Her doğru tür 2 puan. b) Öğrencinin ili için yön ve komşu il / deniz / göl / dağ / ulaşım yolu bilgisi içeren her doğru cümle 2 puan. Konum dışı bilgiler (yemek, nüfus, iklim) puan almaz. c) İl ortada, kuzey yukarıda; iki yer doğru yönde gösterilmişse tam puan. Her doğru yerleştirilen yer 1 puan, yön oku veya K harfi 1 puan.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O1_02.svg",
@@ -174,7 +177,10 @@
    "no": 2,
    "ogrenme_ciktisi": "SB.5.2.1 Yaşadığı ilin göreceli konum özelliklerini algılayabilme",
    "kaynak": "Program SB.5.2.1 · Yaşadığı ilin göreceli konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "b2120a3e"
   },
   {
    "tur": "açık uçlu",
@@ -196,7 +202,7 @@
      "puanlama": {
       "tam": "3.1. TAM PUAN (4 PUAN)",
       "tam_cevap": "Kuzeyinde: Bulgaristan · Batısında: Yunanistan. Her doğru cevap 2 puan.",
-      "kismi": "3.1. KISMİ PUAN (2 PUAN): İşlemi doğru kurup («Kuzeyinde – Bulgaristan · Batısında – Yunanistan. Her doğru…») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "kismi": "3.1. KISMİ PUAN: Bulgaristan'ı ya da Yunanistan'ı doğru yöne yazan cevap 2 puan; ülkeleri ters yönlere yazan cevap 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -210,7 +216,7 @@
      "puanlama": {
       "tam": "3.2. TAM PUAN (4 PUAN)",
       "tam_cevap": "Kırklareli ve Tekirdağ. Her doğru il 2 puan.",
-      "kismi": "3.2. KISMİ PUAN (2 PUAN): İstenen 2 öğeden her doğru öğe için 2 puan verilir (beklenen öğeler «Kırklareli ve Tekirdağ. Her doğru il 2 puan»).",
+      "kismi": "3.2. KISMİ PUAN: Kırklareli ya da Tekirdağ'dan birini yazan cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -224,7 +230,7 @@
      "puanlama": {
       "tam": "3.3. TAM PUAN (4 PUAN)",
       "tam_cevap": "Sınır kapılarından ticaret yapılması, yabancı turistlerin gelmesi, taşımacılığın gelişmesi, iş imkânlarının artması vb. Her doğru etki 2 puan.",
-      "kismi": "3.3. KISMİ PUAN (2 PUAN): İstenen 2 öğeden her doğru öğe için 2 puan verilir (beklenen öğeler «Sınır kapılarından ticaret yapılması, yabancı turistlerin gelmesi, taşımacılığın gelişmesi, iş imkânlarının…»).",
+      "kismi": "3.3. KISMİ PUAN: Sınır kapısıyla ilgili bir etki (ticaret, yolculuk, iş) yazan cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -234,8 +240,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Komşu ülkelere göre konum, sınır illerinde ticaret ve ulaşımı etkiler.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) Kuzeyinde: Bulgaristan · Batısında: Yunanistan. Her doğru cevap 2 puan. b) Kırklareli ve Tekirdağ. Her doğru il 2 puan. c) Sınır kapılarından ticaret yapılması, yabancı turistlerin gelmesi, taşımacılığın gelişmesi, iş imkânlarının artması vb. Her doğru etki 2 puan.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O1_03.svg",
@@ -251,7 +257,10 @@
    "no": 3,
    "ogrenme_ciktisi": "SB.5.2.1 Yaşadığı ilin göreceli konum özelliklerini algılayabilme",
    "kaynak": "Program SB.5.2.1 · Yaşadığı ilin göreceli konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "b2120a3e"
   },
   {
    "tur": "açık uçlu",
@@ -273,7 +282,7 @@
      "puanlama": {
       "tam": "4.1. TAM PUAN (8 PUAN)",
       "tam_cevap": "Kuzeyinde Akdeniz değil Karadeniz vardır. Batısında Gümüşhane değil Giresun vardır (Gümüşhane güneydedir). Her hata ve doğrusu 4 puan.",
-      "kismi": "4.1. KISMİ PUAN (4 PUAN): İşlemi doğru kurup («Kuzeyinde Akdeniz değil Karadeniz vardır. Batısında…») hesaplama hatası yapan cevaba 4 puan verilir.",
+      "kismi": "4.1. KISMİ PUAN: Akdeniz ya da Gümüşhane hatasından birini bulup doğrusunu yazan cevap 4 puan; hataları gösterip doğrusunu yazmayan cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -287,7 +296,7 @@
      "puanlama": {
       "tam": "4.2. TAM PUAN (2 PUAN)",
       "tam_cevap": "Gümüşhane.",
-      "kismi": "4.2. KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -301,7 +310,7 @@
      "puanlama": {
       "tam": "4.3. TAM PUAN (4 PUAN)",
       "tam_cevap": "Kuzeyinde Karadeniz vardır. Doğusunda Rize, batısında Giresun bulunur. Güneyinde Gümüşhane, güneydoğusunda Bayburt vardır. Her doğru cümle yaklaşık 1–2 puan.",
-      "kismi": "4.3. KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («Kuzeyinde Karadeniz vardır») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "kismi": "4.3. KISMİ PUAN: Kuzey, doğu ve batıdan ikisini doğru anlatan cevap 3 puan; birini doğru anlatan cevap 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -311,8 +320,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Göreceli konum, harita ile karşılaştırılarak doğru yönlerle yazılmalıdır.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) Kuzeyinde Akdeniz değil Karadeniz vardır. Batısında Gümüşhane değil Giresun vardır (Gümüşhane güneydedir). Her hata ve doğrusu 4 puan. b) Gümüşhane. c) Kuzeyinde Karadeniz vardır. Doğusunda Rize, batısında Giresun bulunur. Güneyinde Gümüşhane, güneydoğusunda Bayburt vardır. Her doğru cümle yaklaşık 1–2 puan.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O1_04.svg",
@@ -328,7 +337,10 @@
    "no": 4,
    "ogrenme_ciktisi": "SB.5.2.1 Yaşadığı ilin göreceli konum özelliklerini algılayabilme",
    "kaynak": "Program SB.5.2.1 · Yaşadığı ilin göreceli konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "b2120a3e"
   },
   {
    "tur": "açık uçlu",
@@ -350,7 +362,7 @@
      "puanlama": {
       "tam": "5.1. TAM PUAN (6 PUAN)",
       "tam_cevap": "Doğru değildir. Göreceli konum, karşılaştırılan yere göre değişir. Kayseri bazı illerin güneyinde, bazı illerin kuzeyindedir. Gerekçeli cevap tam puan.",
-      "kismi": "5.1. KISMİ PUAN (3 PUAN): Yargıyı/sonucu doğru verip («Doğru değildir») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 3 puan verilir.",
+      "kismi": "5.1. KISMİ PUAN: “Doğru değildir” deyip yönün karşılaştırılan yere göre değiştiğini söylemeyen cevap 2 puan; yalnız bir örnek yönle açıklayan cevap 4 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -364,7 +376,7 @@
      "puanlama": {
       "tam": "5.2. TAM PUAN (4 PUAN)",
       "tam_cevap": "Yozgat'a göre güneyde · Adana'ya göre kuzeyde. Her doğru cevap 2 puan.",
-      "kismi": "5.2. KISMİ PUAN (2 PUAN): İşlemi doğru kurup («Yozgat'a göre güneyde · Adana'ya göre kuzeyde. Her doğru…») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "kismi": "5.2. KISMİ PUAN: Yozgat'a ya da Adana'ya göre yönü doğru yazan cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -374,14 +386,17 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Göreceli konum, bir yerin başka bir yere göre durumudur.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) Doğru değildir. Göreceli konum, karşılaştırılan yere göre değişir. Kayseri bazı illerin güneyinde, bazı illerin kuzeyindedir. Gerekçeli cevap tam puan. b) Yozgat'a göre güneyde · Adana'ya göre kuzeyde. Her doğru cevap 2 puan.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "no": 5,
    "ogrenme_ciktisi": "SB.5.2.1 Yaşadığı ilin göreceli konum özelliklerini algılayabilme",
    "kaynak": "Program SB.5.2.1 · Yaşadığı ilin göreceli konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "b2120a3e"
   },
   {
    "tur": "açık uçlu",
@@ -403,13 +418,13 @@
      "puanlama": {
       "tam": "6.1. TAM PUAN (4 PUAN)",
       "tam_cevap": "En yakın: Rize (75 km) · En uzak: Erzurum (300 km). Her doğru cevap 2 puan.",
-      "kismi": "6.1. KISMİ PUAN (2 PUAN): İşlemi doğru kurup («En yakın – Rize (75 km) · En uzak – Erzurum (300 km). Her…») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 2 puan verilir.",
+      "kismi": "6.1. KISMİ PUAN: Rize'yi ya da Erzurum'u doğru yere yazan cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Trabzon'dan Erzurum'a olan uzaklık, Rize'ye olan uzaklıktan kaç km fazladır? İşlemle gösteriniz.",
+     "kok": "Erzurum'un uzaklığından Rize'nin uzaklığını çıkararak aradaki uzaklığı işlemle bulunuz.",
      "beklenen": "300 − 75 = 225 km. İşlem 2, sonuç 2 puan.",
      "puan": 4,
      "surec_bileseni": "a",
@@ -417,7 +432,7 @@
      "puanlama": {
       "tam": "6.2. TAM PUAN (4 PUAN)",
       "tam_cevap": "300 − 75 = 225 km. İşlem 2, sonuç 2 puan.",
-      "kismi": "6.2. KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («300 − 75 = 225 km») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "kismi": "6.2. KISMİ PUAN: 300 − 75 işlemini kurup sonucu yanlış bulan cevap 2 puan; birimi yazmayan doğru sonuç 3 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -431,7 +446,7 @@
      "puanlama": {
       "tam": "6.3. TAM PUAN (4 PUAN)",
       "tam_cevap": "Erzurum. Diğer illere göre çok uzaktadır (300 km); komşu iller genellikle daha yakındır. Kanıtlı cevap tam puan.",
-      "kismi": "6.3. KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Erzurum») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "kismi": "6.3. KISMİ PUAN: Erzurum'u yazıp 300 km'yi kanıt göstermeyen cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -441,8 +456,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "İller arası uzaklık da göreceli konum bilgisidir.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) En yakın: Rize (75 km) · En uzak: Erzurum (300 km). Her doğru cevap 2 puan. b) 300 − 75 = 225 km. İşlem 2, sonuç 2 puan. c) Erzurum. Diğer illere göre çok uzaktadır (300 km); komşu iller genellikle daha yakındır. Kanıtlı cevap tam puan.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O1_06.svg",
@@ -458,7 +473,10 @@
    "no": 6,
    "ogrenme_ciktisi": "SB.5.2.1 Yaşadığı ilin göreceli konum özelliklerini algılayabilme",
    "kaynak": "Program SB.5.2.1 · Yaşadığı ilin göreceli konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "b2120a3e"
   },
   {
    "tur": "açık uçlu",
@@ -480,7 +498,7 @@
      "puanlama": {
       "tam": "7.1. TAM PUAN (4 PUAN)",
       "tam_cevap": "Kuzeyinde Ağrı · Batısında Bitlis. Her doğru cevap 2 puan.",
-      "kismi": "7.1. KISMİ PUAN (2 PUAN): İşlemi doğru kurup («Kuzeyinde Ağrı · Batısında Bitlis. Her doğru cevap 2 puan») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "kismi": "7.1. KISMİ PUAN: Ağrı'yı ya da Bitlis'i doğru yöne yazan cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -494,7 +512,7 @@
      "puanlama": {
       "tam": "7.2. TAM PUAN (4 PUAN)",
       "tam_cevap": "İran · doğusunda. Her doğru cevap 2 puan.",
-      "kismi": "7.2. KISMİ PUAN (2 PUAN): İşlemi doğru kurup («İran · doğusunda. Her doğru cevap 2 puan») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "kismi": "7.2. KISMİ PUAN: Ülkeyi İran yazıp yönü yazmayan ya da yalnız doğu yazan cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
@@ -508,7 +526,7 @@
      "puanlama": {
       "tam": "7.3. TAM PUAN (4 PUAN)",
       "tam_cevap": "Örnek: Van'ın doğusunda İran vardır. Van Gölü'nün kıyısında yer alır. Kuzeyinde Ağrı, batısında Bitlis, güneyinde Hakkari bulunur. Her doğru cümle 2 puan.",
-      "kismi": "7.3. KISMİ PUAN (2 PUAN): Beklenen cevabın ana fikrini («Van'ın doğusunda İran vardır») içerip öğelerin bir kısmını eksik bırakan cevaba 2 puan verilir.",
+      "kismi": "7.3. KISMİ PUAN: Van'ın gölü, komşu ili ya da İran sınırıyla ilgili doğru tek cümle yazan cevap 2 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -518,8 +536,8 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Sınır illerinin göreceli konumu anlatılırken komşu ülkeler de belirtilir.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) Kuzeyinde Ağrı · Batısında Bitlis. Her doğru cevap 2 puan. b) İran · doğusunda. Her doğru cevap 2 puan. c) Örnek: Van'ın doğusunda İran vardır. Van Gölü'nün kıyısında yer alır. Kuzeyinde Ağrı, batısında Bitlis, güneyinde Hakkari bulunur. Her doğru cümle 2 puan.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
    "gorsel": "gorseller/O1_07.svg",
@@ -535,7 +553,10 @@
    "no": 7,
    "ogrenme_ciktisi": "SB.5.2.1 Yaşadığı ilin göreceli konum özelliklerini algılayabilme",
    "kaynak": "Program SB.5.2.1 · Yaşadığı ilin göreceli konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "kısmi puan bu soruya özgü değildi",
+   "yama": "b2120a3e"
   },
   {
    "tur": "açık uçlu",
@@ -544,36 +565,34 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "K9",
-   "kok": "Yağmur, Ankara'nın turuncuyla gösterildiği ve dört ilin numaralandırıldığı bir haritada illerin Ankara'ya göre yönlerini harflerle kodluyor:\n\nK: kuzey · G: güney · D: doğu · B: batı\nÖrneğin Ankara'nın kuzeydoğusundaki bir il KD, güneybatısındaki bir il GB ile gösterilir.\n\nAşağıdaki soruları cevaplayınız.",
+   "kalip": "tablolu + kodlama",
+   "kok": "Yağmur, ilçesindeki yerleri kareli bir plana yazıyor. Planın üst tarafı kuzeydir. Yağmur, yerlerin <b>okula göre</b> yönünü harflerle kodluyor:\n\nK: kuzey · G: güney · D: doğu · B: batı\n\nÖrneğin okulun kuzeydoğusundaki ormanın kodu KD'dir.\n\nAşağıdaki soruları cevaplayınız.",
    "parts": [
     {
-     "label": "a",
-     "kok": "Haritadaki numaralı illerin Ankara'ya göre kodlarını yazınız.\n\n1: ____  2: ____  3: ____  4: ____",
-     "beklenen": "1: KB · 2: KD · 3: GB · 4: D. İşaret ana yöne çok yakınsa yakın kod da kabul edilir (2: D, 3: G, 4: GD). Her doğru kod 2 puan.",
-     "puan": 8,
-     "surec_bileseni": "b",
-     "oy_no": "8.1.",
      "puanlama": {
       "tam": "8.1. TAM PUAN (8 PUAN)",
-      "tam_cevap": "1: KB · 2: KD · 3: GB · 4: D. İşaret ana yöne çok yakınsa yakın kod da kabul edilir (2: D, 3: G, 4: GD). Her doğru kod 2 puan.",
-      "kismi": "8.1. KISMİ PUAN (4 PUAN): İşlemi doğru kurup («1 – KB · 2 – KD · 3 – GB · 4 – D. İşaret ana yöne çok…») hesaplama hatası yapan cevaba 4 puan verilir.",
+      "tam_cevap": "Göl: K · Hastane: D · Stat: GD · Tren garı: GB",
+      "kismi": "8.1. KISMİ PUAN: Doğru her kod 2 puan; GD yerine DG gibi harf sırası ters yazılan kod da doğru sayılır. Ara yönü tek harfle (G) yazan kod 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
-     }
+     },
+     "kok": "Göl, hastane, stat ve tren garının okula göre kodlarını yazınız.",
+     "puan": 8,
+     "beklenen": "Göl: K · Hastane: D · Stat: GD · Tren garı: GB",
+     "label": "a",
+     "oy_no": "8.1."
     },
     {
-     "label": "b",
-     "kok": "Ankara'ya göre kodu G olacak bir il bulmak isteyen öğrenci, haritada Ankara'dan hangi yöne bakmalıdır? Açıklayınız.",
-     "beklenen": "Ankara'nın aşağısına, yani güneyine bakmalıdır; pusula gülünde aşağı yön güneydir.",
-     "puan": 2,
-     "surec_bileseni": "a",
-     "oy_no": "8.2.",
      "puanlama": {
       "tam": "8.2. TAM PUAN (2 PUAN)",
-      "tam_cevap": "Ankara'nın aşağısına, yani güneyine bakmalıdır; pusula gülünde aşağı yön güneydir.",
-      "kismi": "8.2. KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Ankara'nın aşağısına, yani güneyine bakmalıdır») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "K. Çarşı okulun güneyindedir; çarşıdan bakınca okul kuzeyde kalır.",
+      "kismi": "8.2. KISMİ PUAN: K yazıp nedenini açıklamayan cevap 1 puan.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
-     }
+     },
+     "kok": "Çarşıdan okula bakan birinin okul için yazacağı kodu yazınız ve nedenini açıklayınız.",
+     "puan": 2,
+     "beklenen": "K. Çarşı okulun güneyindedir; çarşıdan bakınca okul kuzeyde kalır.",
+     "label": "b",
+     "oy_no": "8.2."
     }
    ],
    "puan": 10,
@@ -581,24 +600,50 @@
    "beceri": "KB2.4 çözümleme",
    "ilke": "Ana ve ara yönler, illerin birbirine göre konumunu kısaca göstermeyi sağlar.",
    "veri": "",
-   "sonuc": "",
-   "surum": 1,
+   "sonuc": "a) Göl: K · Hastane: D · Stat: GD · Tren garı: GB b) K. Çarşı okulun güneyindedir; çarşıdan bakınca okul kuzeyde kalır.",
+   "surum": 2,
    "soru_sinifi": "Sınıf5",
    "aktarim": "🟡",
-   "gorsel": "gorseller/O1_08.svg",
+   "gorsel": "gorseller/O1_08_g2.svg",
    "ek_uyaran": [
     "gorsel"
    ],
    "cizim": {
-    "tur": "harita",
-    "tarif": "Ankara ve 4 işaret (V08)",
-    "kaynak": "vektör ders kitabı görseli + metin katmanı",
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "İlçenin planı (üst taraf kuzey)",
+     "satirlar": [
+      [
+       "Dağ köyü",
+       "Göl",
+       "Orman"
+      ],
+      [
+       "Köprü",
+       "OKUL",
+       "Hastane"
+      ],
+      [
+       "Tren garı",
+       "Çarşı",
+       "Stat"
+      ]
+     ]
+    },
+    "cizen": "kod",
     "sizdirma": "yok"
    },
    "no": 8,
    "ogrenme_ciktisi": "SB.5.2.1 Yaşadığı ilin göreceli konum özelliklerini algılayabilme",
    "kaynak": "Program SB.5.2.1 · Yaşadığı ilin göreceli konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG7",
+   "baglam_alani": "ilçe planı",
+   "gorsel_islev": "Öğrenci yerlerin okula göre konumunu yalnız plandan alır.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "Ankara haritası üç soruda kullanılıyordu",
+   "yama": "b2120a3e"
   }
  ],
  "set_no": "O1"

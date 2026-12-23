@@ -13,40 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Burak yazısını bitirdikten sonra kontrol listesini doldurdu.",
+   "kok": "Naz, köyde geçirdiği bir günü anlattığı yazısını bitirince kendine iki not yazmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Burak'ın güçlü yönlerini ve gelişmeye açık yönlerini ayrı ayrı yazınız.",
-     "beklenen": "Güçlü: paragraf, büyük harf, yazım · Gelişmeye açık: başlık, nokta",
-     "puan": 6
+     "kok": "<b>Naz'ın yazısındaki güçlü yönü ve geliştirmesi gereken yönü notlarından yararlanarak yazınız.</b>",
+     "beklenen": "Güçlü yön: Tandır başındaki kokuyu ve sesi canlı anlatması. Geliştirilecek yön: Her cümleye “sonra” sözcüğüyle başlaması. Kısmi puan: Yalnız güçlü ya da yalnız geliştirilecek yönü doğru yazan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Güçlü yön: Tandır başındaki kokuyu ve sesi canlı anlatması. Geliştirilecek yön: Her cümleye “sonra” sözcüğüyle başlaması.",
+      "kismi": "Yalnız güçlü ya da yalnız geliştirilecek yönü doğru yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Gelişmeye açık her yön için birer tedbir yazınız.",
-     "beklenen": "Başlık: yazıyı bitirince konuyu yansıtan bir başlık koyup koymadığını kontrol etmek · Nokta: her cümlenin sonunu okuyarak noktayı denetlemek",
-     "puan": 6
+     "kok": "<b>Naz'ın geliştirmesi gereken yön için bir sonraki yazısında yapabileceği bir işi yazınız.</b>",
+     "beklenen": "Yazısını bitirince “sonra” sözcüklerinin altını çizip bir kısmını silebilir ya da “ardından, o sırada, akşama doğru” gibi ifadelerle değiştirebilir. (Aynı soruna yönelik başka uygun işler de kabul edilir.) Kısmi puan: “Daha dikkatli yazmalı.” gibi ne yapılacağını göstermeyen cevap 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Yazısını bitirince “sonra” sözcüklerinin altını çizip bir kısmını silebilir ya da “ardından, o sırada, akşama doğru” gibi ifadelerle değiştirebilir. (Aynı soruna yönelik başka uygun işler de kabul edilir.)",
+      "kismi": "“Daha dikkatli yazmalı.” gibi ne yapılacağını göstermeyen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Güçlü: paragraf, büyük harf, yazım · Gelişmeye açık: başlık, nokta; b) Başlık: yazıyı bitirince konuyu yansıtan bir başlık koyup koymadığını kontrol etmek · Nokta: her cümlenin sonunu okuyarak noktayı denetlemek",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her grup 3; b'de her tedbir 3 puan.",
-    "sifir": "Yönler belirlenememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Tablo: Burak'ın yazı kontrol listesi (başlık ✗, paragraf ✓, büyük harf ✓, nokta ✗, yazım ✓)",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "belge.py"
    },
    "kod": "T5_Y17_OYSS_01",
    "ogrenme_ciktisi": "T.Y.5.17. Yazma sürecini değerlendirebilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · yazma sürecini değerlendirme",
    "no": 1,
-   "gorsel": "gorseller/T5_Y17_OYSS_01.png"
+   "gorsel": "gorseller/T5_Y17_OYSS_01_v2.png",
+   "gorsel_islev": "Naz'ın notları yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -54,40 +59,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Melis, bu dönem yazdığı beş yazıdaki yanlışları saydı ve grafiğe döktü.",
+   "kok": "Rüzgâr, dört yazısında aldığı düzeltmeleri iki öbeğe ayırıp saymıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Melis'in yazım ve noktalama yanlışlarındaki değişimi birer cümleyle yazınız.",
-     "beklenen": "Yazım yanlışları 11'den 3'e düştü; noktalama yanlışları ise 6'dan 5'e düştü, neredeyse hiç azalmadı.",
-     "puan": 6
+     "kok": "<b>Yazım ve noktalama düzeltmelerinin birinci yazıdan dördüncü yazıya nasıl değiştiğini sayılarla yazınız.</b>",
+     "beklenen": "Yazım düzeltmeleri 12'den 3'e inmiştir (9 azalma). Noktalama düzeltmeleri 7'den 6'ya inmiştir, neredeyse hiç değişmemiştir. Kısmi puan: İki türden yalnız birinin değişimini sayılarla doğru yazan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Yazım düzeltmeleri 12'den 3'e inmiştir (9 azalma). Noktalama düzeltmeleri 7'den 6'ya inmiştir, neredeyse hiç değişmemiştir.",
+      "kismi": "İki türden yalnız birinin değişimini sayılarla doğru yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Melis'in bundan sonra hangi konuya daha çok çalışması gerektiğini grafiğe dayanarak açıklayınız.",
-     "beklenen": "Noktalama; beşinci yazıda noktalama yanlışı (5) yazım yanlışından (3) fazladır ve son üç yazıda hiç azalmamıştır.",
-     "puan": 6
+     "kok": "<b>Rüzgâr'ın bundan sonra hangi konuya öncelik vermesi gerektiğini grafiğe dayanarak açıklayınız.</b>",
+     "beklenen": "Noktalamaya öncelik vermelidir; çünkü son yazıda noktalama düzeltmesi (6) yazım düzeltmesinden (3) fazladır ve dört yazıda yalnız 1 azalmıştır. Kısmi puan: “Noktalama” deyip grafikten gerekçe göstermeyen cevap 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Noktalamaya öncelik vermelidir; çünkü son yazıda noktalama düzeltmesi (6) yazım düzeltmesinden (3) fazladır ve dört yazıda yalnız 1 azalmıştır.",
+      "kismi": "“Noktalama” deyip grafikten gerekçe göstermeyen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Yazım yanlışları 11'den 3'e düştü; noktalama yanlışları ise 6'dan 5'e düştü, neredeyse hiç azalmadı.; b) Noktalama; beşinci yazıda noktalama yanlışı (5) yazım yanlışından (3) fazladır ve son üç yazıda hiç azalmamıştır.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her cümle 3; b'de karar 2, grafik dayanağı 4 puan.",
-    "sifir": "Grafik yorumlanamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Çift çizgili grafik: Melis'in beş yazısındaki yanlışlar (yazım 11, 9, 6, 4, 3; noktalama 6, 6, 5, 5, 5)",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "belge.py"
    },
    "kod": "T5_Y17_OYSS_02",
    "ogrenme_ciktisi": "T.Y.5.17. Yazma sürecini değerlendirebilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · yazma sürecini değerlendirme",
    "no": 2,
-   "gorsel": "gorseller/T5_Y17_OYSS_02.png"
+   "gorsel": "gorseller/T5_Y17_OYSS_02_v2.png",
+   "gorsel_islev": "Düzeltme sayıları yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +146,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kaan, yazma hedeflerini sınıftaki panoda izliyor.",
+   "kok": "Eymen, öyküsünün aynı bölümünü iki kez yazmış, altına değerlendirmesini eklemiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Kaan'ın tamamladığı ve sürdürdüğü hedefleri yazınız.",
-     "beklenen": "Tamamlanan: cümle başlarında büyük harf, yüksek sesle okuma · Süren: bağlantı ifadeleri kullanma",
-     "puan": 5
+     "kok": "<b>İkinci taslakta yapılan iki değişikliği yazınız.</b>",
+     "beklenen": "Örnek: Korktuğunu söylemek yerine dizlerinin titremesiyle göstermiştir. Kapının sesini eklemiştir. Kısa cümleleri birleştirmiştir (ikisi yeterlidir). Kısmi puan: Tek değişikliği doğru yazan cevap 3 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Örnek: Korktuğunu söylemek yerine dizlerinin titremesiyle göstermiştir. Kapının sesini eklemiştir. Kısa cümleleri birleştirmiştir (ikisi yeterlidir).",
+      "kismi": "Tek değişikliği doğru yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Kaan için panoya eklenebilecek yeni bir yazma hedefi öneriniz ve bu hedefin nasıl izleneceğini yazınız.",
-     "beklenen": "Örnek: Yazıyı paragraflara ayırmak; her yazıda paragraf sayısını not edip panoya işaretlemek.",
-     "puan": 6
+     "kok": "<b>Eymen'in değerlendirmesine katılıp katılmadığınızı taslaklardan bir kanıt göstererek yazınız.</b>",
+     "beklenen": "Katılmıyorum; ikinci taslak yalnız uzamamış, “dizlerim titredi” ve “kapı inledi” ayrıntılarıyla korkuyu okura hissettirmiştir. (Katıldığını söyleyen cevap, taslaktan geçerli bir kanıtla desteklenmişse kabul edilir.) Kısmi puan: Görüşünü yazıp taslaktan kanıt göstermeyen cevap 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Katılmıyorum; ikinci taslak yalnız uzamamış, “dizlerim titredi” ve “kapı inledi” ayrıntılarıyla korkuyu okura hissettirmiştir. (Katıldığını söyleyen cevap, taslaktan geçerli bir kanıtla desteklenmişse kabul edilir.)",
+      "kismi": "Görüşünü yazıp taslaktan kanıt göstermeyen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Tamamlanan: cümle başlarında büyük harf, yüksek sesle okuma · Süren: bağlantı ifadeleri kullanma; b) Örnek: Yazıyı paragraflara ayırmak; her yazıda paragraf sayısını not edip panoya işaretlemek.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a 5; b'de hedef 3, izleme yolu 3 puan.",
-    "sifir": "Hedefler belirlenememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Hedef panosu: Kaan — cümle başında büyük harf (tamamlandı), bağlantı ifadeleri (sürüyor), yüksek sesle okuma (tamamlandı)",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "belge.py"
    },
    "kod": "T5_Y17_OYSS_04",
    "ogrenme_ciktisi": "T.Y.5.17. Yazma sürecini değerlendirebilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · yazma sürecini değerlendirme",
    "no": 4,
-   "gorsel": "gorseller/T5_Y17_OYSS_04.png"
+   "gorsel": "gorseller/T5_Y17_OYSS_04_v2.png",
+   "gorsel_islev": "Taslaklar ve değerlendirme yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +192,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bu dönem yazdığınız yazılardan birini düşününüz. O yazıyı yazarken yaşadığınız süreci değerlendiren, en az 8 cümlelik bir yazı yazınız. Yazınızda planlama, taslak yazma ve gözden geçirme aşamalarını nasıl yaptığınızı; en az iki güçlü yönünüzü ve iki gelişmeye açık yönünüzü; her gelişmeye açık yönünüz için bir tedbiri ve güçlü yönlerinizi sonraki yazılarınıza nasıl aktaracağınızı belirtiniz. Yazınıza bir başlık koyunuz.",
+   "kok": "Bu dönem yazdığınız bir yazıyı düşününüz. <b>O yazının nasıl ortaya çıktığını baştan sona anlatan, en az 8 cümlelik bir “yazının öyküsü” yazınız.</b> Yazınızda nasıl başladığınızı, takıldığınız bir yeri ve onu nasıl aştığınızı, bir güçlü yönünüzü ve bir sonraki yazınızda değiştireceğiniz bir alışkanlığı belirtiniz. Yazınıza başlık koyunuz.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Kendi yazma deneyimine dayanan; plan, taslak ve gözden geçirme aşamalarını anlatan; örneğin ilgi çekici giriş ve düzenli paragraf gibi güçlü yönleri, noktalama ve sözcük tekrarı gibi gelişmeye açık yönleri ve bunlara uygun tedbirleri içeren, başlıklı, en az 8 cümlelik yazı.",
+   "beklenen": "Yazma sürecini sırasıyla anlatan, başlıklı ve en az 8 cümlelik bir yazı. Başlangıç (plan, konu bulma), takılınan yer ve çözümü, örnekle gösterilmiş bir güçlü yön ve somut bir değişiklik kararı yer alır. Puanlama: başlangıç 10, takılınan yer ve çözümü 13, güçlü yön 10, değişiklik kararı 10, düzen ile yazım ve noktalama 10 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Başlık 3; yazma aşamalarının anlatılması 9; iki güçlü yön 8; iki gelişmeye açık yön 8; uygun tedbirler 10; güçlü yönleri aktarma planı 6; en az 8 cümle 4; yazım-noktalama 5.",
-    "sifir": "Yazı yazılmamış."
+    "tam": "Beş ölçütün tamamı: 53 puan.",
+    "kismi": "Takılınan yeri yazıp nasıl aşıldığını yazmayan o ölçütten 6 puan; güçlü yönü örneksiz yazan 5 puan; “Daha iyi yazacağım.” gibi genel bir karar yazan 4 puan alır.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 130,
    "kod": "T5_Y17_OYSS_05",
    "ogrenme_ciktisi": "T.Y.5.17. Yazma sürecini değerlendirebilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · yazma sürecini değerlendirme",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

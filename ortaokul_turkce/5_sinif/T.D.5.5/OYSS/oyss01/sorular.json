@@ -10,84 +10,94 @@
   {
    "tur": "açık uçlu",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "sahne",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Akşam haberlerinde okunan bir haberin dökümü aşağıdaki kartta verilmiştir.",
+   "kok": "Bir haber videosunun bu karesinde muhabir şöyle demektedir: “Bu sabah iskelede unutulan eski bir sandığın içinden üç yavru kedi çıktı. Kedileri, balık tutmaya gelen iki kardeş buldu.”",
    "parts": [
     {
      "label": "a",
-     "kok": "Haberdeki olayın ne olduğunu, nerede ve ne zaman yaşandığını yazınız.",
-     "beklenen": "Karaya vuran yavru yunusun yeniden denize bırakılması; Muğla'daki bir koyda; geçen cumartesi",
-     "puan": 6
+     "kok": "<b>Muhabirin sözlerinden “Ne bulundu?”, “Nerede bulundu?” ve “Kim buldu?” sorularının yanıtlarını yazınız.</b>",
+     "beklenen": "Üç yavru kedi bulundu; iskelede, eski bir sandığın içinde bulundu; balık tutmaya gelen iki kardeş buldu. Kısmi puan: Her doğru yanıt 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Üç yavru kedi bulundu; iskelede, eski bir sandığın içinde bulundu; balık tutmaya gelen iki kardeş buldu.",
+      "kismi": "Her doğru yanıt 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Yunusu kimlerin kurtardığını ve yunusun neden kıyıda kaldığını yazınız.",
-     "beklenen": "Balıkçı Ahmet Usta ve arkadaşları; dalgaların etkisiyle sığ suya sürüklendiği için",
-     "puan": 6
+     "kok": "<b>Karede görülen ama muhabirin söylemediği iki bilgiyi yazınız.</b>",
+     "beklenen": "Örnek: Kedilerden biri siyahtır; iskelede martılar vardır; sandığın yanında oltalar ve kova vardır; arkada bir yelkenli vardır (ikisi yeterlidir). Kısmi puan: Her doğru bilgi 3 puandır; karede görülmeyen tahminler puan almaz.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Kedilerden biri siyahtır; iskelede martılar vardır; sandığın yanında oltalar ve kova vardır; arkada bir yelkenli vardır (ikisi yeterlidir).",
+      "kismi": "Her doğru bilgi 3 puandır; karede görülmeyen tahminler puan almaz.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Karaya vuran yavru yunusun yeniden denize bırakılması; Muğla'daki bir koyda; geçen cumartesi; b) Balıkçı Ahmet Usta ve arkadaşları; dalgaların etkisiyle sığ suya sürüklendiği için",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her bilgi 2 puan; b'de kişiler 3, neden 3 puan.",
-    "sifir": "Bilgiler metinden çıkarılamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Haber dökümü kartı: geçen cumartesi Muğla'daki bir koyda karaya vuran yavru yunus, balıkçı Ahmet Usta ve arkadaşlarının yardımıyla yeniden denize bırakıldı; uzmanlar yunusun dalgaların etkisiyle sığ suya sürüklendiğini açıkladı.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "kompoze kart (B)"
+    "cizen": "Claude (kodla çizim) + belge.py"
    },
    "kod": "T5_D5_OYSS_01",
    "ogrenme_ciktisi": "T.D.5.5. Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı",
    "no": 1,
-   "gorsel": "gorseller/T5_D5_OYSS_01.png"
+   "gorsel": "gorseller/T5_D5_OYSS_01_v2.png",
+   "gorsel_islev": "İkinci bölümün yanıtı yalnız karededir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "kartlar",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okul bülteninin sesli sürümünde okunan haber aşağıdaki kartta verilmiştir.",
+   "kok": "Bir öykü dinletisinden sonra iki dinleyici, akıllarında kalanı yazmıştır. Dinlenen bölüm şudur: “Nakışçı Fidan, pazara yetişmek için gece boyunca çalıştı. Mumu bitince işini ay ışığında sürdürdü. Sabah pazarda örtüsünü ilk alan, köyün ebesi oldu.”",
    "parts": [
     {
      "label": "a",
-     "kok": "Etkinliğin ne olduğunu ve nerede yapıldığını yazınız.",
-     "beklenen": "Doğa temalı duvar resmi çizme; okulun bahçe duvarı",
-     "puan": 6
+     "kok": "<b>İlhan'ın notundaki yanlış bilgiyi bulup dinlenen metne göre düzeltiniz.</b>",
+     "beklenen": "Fidan mum bitince uyumamış, işini ay ışığında sürdürmüştür. Kısmi puan: Yanlışı bulup doğrusunu yazmayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Fidan mum bitince uyumamış, işini ay ışığında sürdürmüştür.",
+      "kismi": "Yanlışı bulup doğrusunu yazmayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Kimin kime ne gösterdiğini bir cümleyle yazınız.",
-     "beklenen": "Resim öğretmeni Selma Hanım, 5-B öğrencilerine bahçe duvarına doğa temalı resim çizmeyi gösterdi.",
-     "puan": 6
+     "kok": "<b>Gamze'nin notunda metinde söylenmeyen bilgiyi bulup neden söylenmemiş saydığınızı açıklayınız.</b>",
+     "beklenen": "“Çok para kazandı” bilgisi; metinde örtüyü kimin aldığı söylenmiş, kaça satıldığı ya da ne kazanıldığı belirtilmemiştir. Kısmi puan: Yalnız söylenmeyen bilgiyi yazan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "“Çok para kazandı” bilgisi; metinde örtüyü kimin aldığı söylenmiş, kaça satıldığı ya da ne kazanıldığı belirtilmemiştir.",
+      "kismi": "Yalnız söylenmeyen bilgiyi yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Doğa temalı duvar resmi çizme; okulun bahçe duvarı; b) Resim öğretmeni Selma Hanım, 5-B öğrencilerine bahçe duvarına doğa temalı resim çizmeyi gösterdi.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her bilgi 3 puan; b'de kim, kime, ne öğeleri 2'şer puan.",
-    "sifir": "Bilgiler metinden çıkarılamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Okul bülteni kartı: çarşamba öğleden sonra resim öğretmeni Selma Hanım, 5-B öğrencilerine okulun bahçe duvarına doğa temalı bir resim çizmeyi gösterdi; resim cuma günü tamamlanacak.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "kompoze kart (B)"
+    "cizen": "belge.py"
    },
    "kod": "T5_D5_OYSS_02",
    "ogrenme_ciktisi": "T.D.5.5. Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı",
    "no": 2,
-   "gorsel": "gorseller/T5_D5_OYSS_02.png"
+   "gorsel": "gorseller/T5_D5_OYSS_02_v2.png",
+   "gorsel_islev": "Çözümde kullanılacak metin yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,81 +105,91 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "27 kişilik 5-H sınıfı bir radyo haberini dinledikten sonra altı soruyu cevaplamıştır. Grafik, her soruyu doğru cevaplayan öğrenci sayısını göstermektedir.",
+   "kok": "Hayvanat parkının sesli rehberi şöyle demektedir: “En çok yiyen hayvanımız fildir, günde 90 kilo ot ve sebze yer. Zürafa bunun üçte birini, deve ise zürafadan 10 kilo azını yer.” Bir ziyaretçi duyduklarını grafiğe geçirmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "En çok ve en az doğru cevaplanan soruyu sayılarıyla yazınız.",
-     "beklenen": "En çok: Kim? (25) · En az: Neden? (8)",
-     "puan": 6
+     "kok": "<b>Grafikte yanlış gösterilen hayvanı ve doğru değeri, nasıl bulduğunuzu göstererek yazınız.</b>",
+     "beklenen": "Deve; zürafa 90'ın üçte biri olan 30 kilo yer, deve 30 − 10 = 20 kilo yer. Grafikte 10 gösterilmiştir. Kısmi puan: Yalnız hayvanı yazan cevap 2, hayvanı ve doğru değeri yazıp yolu göstermeyen cevap 4 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Deve; zürafa 90'ın üçte biri olan 30 kilo yer, deve 30 − 10 = 20 kilo yer. Grafikte 10 gösterilmiştir.",
+      "kismi": "Yalnız hayvanı yazan cevap 2, hayvanı ve doğru değeri yazıp yolu göstermeyen cevap 4 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Öğrencilerin \"Neden?\" sorusunu daha iyi cevaplayabilmesi için dinlerken neye dikkat etmeleri gerektiğini yazınız.",
-     "beklenen": "\"Çünkü, bu yüzden, için, -den dolayı\" gibi sebep bildiren sözlere dikkat etmek.",
-     "puan": 6
+     "kok": "<b>Ziyaretçinin bu yanlışı hangi sözü nasıl anladığı için yapmış olabileceğini açıklayınız.</b>",
+     "beklenen": "“10 kilo azını” sözünü “10 kilosunu” gibi anlamış; karşılaştırmayı miktarın kendisi sanmıştır. Kısmi puan: “İyi dinlememiş” gibi, sözü göstermeyen cevap 1 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "“10 kilo azını” sözünü “10 kilosunu” gibi anlamış; karşılaştırmayı miktarın kendisi sanmıştır.",
+      "kismi": "“İyi dinlememiş” gibi, sözü göstermeyen cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) En çok: Kim? (25) · En az: Neden? (8); b) \"Çünkü, bu yüzden, için, -den dolayı\" gibi sebep bildiren sözlere dikkat etmek.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her soru ve sayı 3 puan; b'de uygun öneri 6 puan.",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: 5-H soruyu doğru cevaplayan öğrenci sayısı; Kim 25, Ne 23, Nerede 20, Ne zaman 16, Nasıl 14, Neden 8.",
     "durum": "cizildi",
-    "cizen": "matplotlib (B)"
+    "cizen": "belge.py"
    },
    "kod": "T5_D5_OYSS_03",
    "ogrenme_ciktisi": "T.D.5.5. Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı",
    "no": 3,
-   "gorsel": "gorseller/T5_D5_OYSS_03.png"
+   "gorsel": "gorseller/T5_D5_OYSS_03_v2.png",
+   "gorsel_islev": "Sayısal veriler yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "zor",
-   "uyaran": "resim",
+   "uyaran": "mesaj",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Köy yaşamını anlatan bir videonun dökümü aşağıdaki kartta verilmiştir.",
+   "kok": "Kuzenini otogardan alacak olan Berat, amcasından bir sesli mesaj almıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Metindeki kişileri ve her birinin ne yaptığını yazınız.",
-     "beklenen": "Rüzgâr ile Su: elma topladı · Dede: elmaları kasalara yerleştirdi · Nine: elmalardan reçel yaptı",
-     "puan": 5
+     "kok": "<b>Berat'ın hangi gün, saat kaçta ve hangi kapıda beklemesi gerektiğini yazınız.</b>",
+     "beklenen": "Cuma günü, 18.30'da, 4 numaralı kapıda. Kısmi puan: Gün 1, saat 2, kapı 2 puandır. Düzeltilmeden önceki saati (17.30) yazan cevap saatten puan alamaz.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Cuma günü, 18.30'da, 4 numaralı kapıda.",
+      "kismi": "Gün 1, saat 2, kapı 2 puandır. Düzeltilmeden önceki saati (17.30) yazan cevap saatten puan alamaz.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Metne göre cevabı \"hafta sonu\" ve \"dedelerinin bahçesinde\" olan iki soru yazınız.",
-     "beklenen": "Rüzgâr ile Su ne zaman elma topladı? · Rüzgâr ile Su nerede elma topladı?",
-     "puan": 6
+     "kok": "<b>Mesajda yanıtı bulunan bir soru ile yanıtı bulunmayan bir soru yazınız.</b>",
+     "beklenen": "Örnek: Yanıtı var: “Kuzenin yanında ne getiriyor?” (Kafesiyle muhabbet kuşu.) Yanıtı yok: “Kuzen kaç gün kalacak?” Kısmi puan: Doğru türde yazılan her soru 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Yanıtı var: “Kuzenin yanında ne getiriyor?” (Kafesiyle muhabbet kuşu.) Yanıtı yok: “Kuzen kaç gün kalacak?”",
+      "kismi": "Doğru türde yazılan her soru 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Rüzgâr ile Su: elma topladı · Dede: elmaları kasalara yerleştirdi · Nine: elmalardan reçel yaptı; b) Rüzgâr ile Su ne zaman elma topladı? · Rüzgâr ile Su nerede elma topladı?",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a'da her kişi ve eylemi 5/3 puan; b'de her soru 3 puan.",
-    "sifir": "Kişi ve eylemler eşleştirilememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Video dökümü kartı: hafta sonu Rüzgâr ile Su köydeki dedelerinin bahçesinde elma topladı; dedeleri elmaları kasalara yerleştirdi; nineleri elmalardan reçel yaptı.",
+    "tur": "mesaj",
     "durum": "cizildi",
-    "cizen": "kompoze kart (B)"
+    "cizen": "belge.py"
    },
    "kod": "T5_D5_OYSS_04",
    "ogrenme_ciktisi": "T.D.5.5. Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı",
    "no": 4,
-   "gorsel": "gorseller/T5_D5_OYSS_04.png"
+   "gorsel": "gorseller/T5_D5_OYSS_04_v2.png",
+   "gorsel_islev": "Çözümde kullanılacak metin yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +197,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Son zamanlarda dinlediğiniz ya da izlediğiniz bir haberi, bir okul duyurusunu veya bir videoyu düşününüz. Bu içeriği arkadaşlarınıza aktaran en az 8 cümlelik bir yazı yazınız. Yazınızda kim, ne, nerede, ne zaman, nasıl ve neden sorularının cevaplarını açıkça veriniz; dinlediğinizde/izlediğinizde olmayan bilgileri eklemeyiniz. Yazınızın sonunda, bu içerikle ilgili cevabını bulamadığınız bir soruyu da yazınız. Yazınıza bir başlık koyunuz.",
+   "kok": "Son günlerde dinlediğiniz ya da izlediğiniz bir haberi, belgeseli, öyküyü veya anonsu seçiniz. <b>Bu içeriği, onu hiç duymamış birine aktaran en az sekiz cümlelik bir yazı yazınız.</b> Yazınızda kim, ne, nerede, ne zaman, nasıl ve neden sorularını yanıtlayınız. Olayları dinlediğiniz sırayla veriniz. Yazının sonuna, içerikte yanıtını bulamadığınız bir soru ekleyiniz.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Dinlediği/izlediği bir içeriği 5N1K sorularının cevaplarıyla eksiksiz aktaran, içerikte olmayan bilgi eklemeyen, sonunda cevabı içerikte bulunmayan bir soru yazan, başlıklı, en az 8 cümlelik yazı.",
+   "beklenen": "Kaynağı (haber, belgesel, öykü, anons) belirten; altı soruya açık yanıt veren; olayları sırasıyla aktaran; tahmin ve yorumları dinlenmiş bilgi gibi sunmayan bir yazı ile içerikte yanıtlanmamış bir soru. Örnek soru: “Kurtarılan yavru foka hangi ad verildi?”",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Başlık 3; kim 6; ne 6; nerede 6; ne zaman 6; nasıl 6; neden 6; cevabı olmayan soru 6; en az 8 cümle 4; yazım-noktalama 4.",
-    "sifir": "Yazı yazılmamış."
+    "tam": "Ölçütlerin tamamı: 53 puan. Altı sorunun yanıtı 24 (her biri 4); olay sırası 9; yorum katmadan aktarma 7; yanıtsız soru 5; yazım, noktalama ve en az sekiz cümle 8.",
+    "kismi": "Belirsiz verilen yanıtlar (“bir yerde”, “bir gün”) 2 puan alır; sırası karışan ama anlaşılan anlatım sıra ölçütünden 4 puan alır.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 130,
    "kod": "T5_D5_OYSS_05",
    "ogrenme_ciktisi": "T.D.5.5. Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

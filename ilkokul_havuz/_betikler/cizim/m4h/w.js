@@ -1,0 +1,1 @@
+const L=require('./lib.js');L.basla(async()=>{const o={};for(const c of 'abcçdefgğhıijklmnoöpqrsştuüvwxyzABCÇDEFGĞHIİJKLMNOÖPQRSŞTUÜVWXYZ0123456789 .,:;?!“”’\'()/÷×=≈→–-+₺▢■▲%')o[c]=await L.olc(c,100)/100;L.fs.writeFileSync('w.json',JSON.stringify(o))});

@@ -24,41 +24,47 @@
     {
      "label": "a",
      "kok": "Write message (1). Refuse the invitation politely.",
-     "beklenen": "Sorry, I can't. / I'd love to, but I can't.",
+     "beklenen": "I'd love to, but I can't. / Sorry, I'm afraid I can't.",
      "puan": 2,
+     "oy_no": "1.1.",
      "puanlama": {
-      "tam": "Kibar ret kalıbı (Sorry, I can't / I'd love to, but…) doğru: 2 puan.",
-      "kismi": "Ret anlaşılır ama kibarlık ifadesi yok (No. / I can't.): 1 puan.",
-      "sifir": "Kabul eder ya da ret anlaşılmaz: 0 puan."
+      "tam": "1.1. TAM PUAN (2 PUAN)",
+      "tam_cevap": "I'd love to, but I can't. / Sorry, I'm afraid I can't.",
+      "kismi": "1.1. KISMİ PUAN (1 PUAN)\nKibarlık sözü kullanmadan \"No\" ya da \"I can't\" yazan cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Write message (2). Give a reason for not coming.",
-     "beklenen": "I have to visit my grandparents. / I have a lot of homework.",
+     "kok": "Write message (2). Give a reason that explains why you can't go on Saturday.",
+     "beklenen": "I have to visit my grandparents on Saturday. / I have a volleyball match.",
      "puan": 3,
+     "oy_no": "1.2.",
      "puanlama": {
-      "tam": "Anlamlı gerekçe, doğru cümle yapısı: 3 puan.",
-      "kismi": "Gerekçe anlaşılır, dil bilgisi hatası var: 2 puan; tek sözcük (homework): 1 puan.",
-      "sifir": "Gerekçe yok ya da ilgisiz: 0 puan."
+      "tam": "1.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "I have to visit my grandparents on Saturday. / I have a volleyball match.",
+      "kismi": "1.2. KISMİ PUAN (2 PUAN)\nGerekçesi anlaşılan ama cumartesiyle ilgisi kurulmayan ya da yapısı hatalı cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Write message (3). Suggest another day.",
+     "kok": "Write message (3). Suggest another day for the zoo.",
      "beklenen": "How about Sunday? / Can we go next Saturday?",
      "puan": 2,
+     "oy_no": "1.3.",
      "puanlama": {
-      "tam": "Başka gün öneren doğru kalıp: 2 puan.",
-      "kismi": "Gün var, kalıp eksik (Sunday?): 1 puan.",
-      "sifir": "Öneri yok: 0 puan."
+      "tam": "1.3. TAM PUAN (2 PUAN)",
+      "tam_cevap": "How about Sunday? / Can we go next Saturday?",
+      "kismi": "1.3. KISMİ PUAN (1 PUAN)\nYalnız gün adını (\"Sunday\") yazan cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 7,
    "ilke": "Kibar ret = özür kalıbı + gerekçe + alternatif öneri.",
    "sonuc": "Bkz. alt maddelerin beklenen yanıtları ve puanlama.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/01.png",
    "cizim": {
     "tur": "resim",
@@ -66,7 +72,9 @@
     "tarif": "Defne–Can mesaj ekranı; Can'ın üç mesajı boş.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar",
+   "kurgu": "KG17"
   },
   {
    "no": 2,
@@ -84,42 +92,48 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Who accepted the invitation? Write the name and the words that show it.",
-     "beklenen": "Elif. \"Sure! What time?\"",
+     "kok": "Write who accepted the invitation. Copy the word or words that show it.",
+     "beklenen": "Elif. She says, \"Sure! What time?\"",
      "puan": 2,
+     "oy_no": "2.1.",
      "puanlama": {
-      "tam": "Doğru ad + kanıt ifade: 2 puan.",
-      "kismi": "Yalnız doğru ad: 1 puan.",
-      "sifir": "Yanlış ad: 0 puan."
+      "tam": "2.1. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Elif. She says, \"Sure! What time?\"",
+      "kismi": "2.1. KISMİ PUAN (1 PUAN)\nYalnız \"Elif\" yazıp kanıt sözü göstermeyen cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Why did Can refuse? Write one sentence.",
-     "beklenen": "Because he is visiting his uncle.",
-     "puan": 2,
+     "kok": "Compare Can's answer and Elif's answer. Write one sentence with \"but\".",
+     "beklenen": "Elif accepts the invitation, but Can refuses it because he is visiting his uncle.",
+     "puan": 3,
+     "oy_no": "2.2.",
      "puanlama": {
-      "tam": "Doğru gerekçe tam cümleyle: 2 puan.",
-      "kismi": "Gerekçe doğru, cümle eksik (uncle): 1 puan.",
-      "sifir": "Gerekçe yanlış: 0 puan."
+      "tam": "2.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Elif accepts the invitation, but Can refuses it because he is visiting his uncle.",
+      "kismi": "2.2. KISMİ PUAN (2 PUAN)\nİki yanıtı doğru yazıp \"but\" ile bağlamayan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Imagine you are Elif. Write one more question to Defne about the invitation.",
-     "beklenen": "Where is your house? / Should I bring my books? / What will we study?",
-     "puan": 2,
+     "kok": "Can wants to study with Defne on another day. Write the message he sends to her.",
+     "beklenen": "Hi Defne! Are you free tomorrow? We can study at my house.",
+     "puan": 3,
+     "oy_no": "2.3.",
      "puanlama": {
-      "tam": "Davetle ilgili, doğru kurulmuş soru: 2 puan.",
-      "kismi": "İlgili ama yapı hatalı soru: 1 puan.",
-      "sifir": "Soru değil ya da ilgisiz: 0 puan."
+      "tam": "2.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Hi Defne! Are you free tomorrow? We can study at my house.",
+      "kismi": "2.3. KISMİ PUAN (1 PUAN)\nYalnız gün yazıp öneri ya da soru kurmayan cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "puan": 6,
+   "puan": 8,
    "ilke": "İki sohbetin karşılaştırılması: kabul/ret ifadesi ve basit bilgi sorusu.",
    "sonuc": "Bkz. alt maddelerin beklenen yanıtları ve puanlama.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/02.png",
    "cizim": {
     "tur": "belge",
@@ -127,7 +141,9 @@
     "tarif": "Yan yana iki sohbet ekranı: Defne–Can (ret, amca ziyareti), Defne–Elif (kabul, saat 4).",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar",
+   "kurgu": "KG1"
   },
   {
    "no": 3,
@@ -141,46 +157,54 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Here are three everyday situations at school and with friends.",
+   "kok": "Every day we say different things to different people. Here are three moments from your week at school.",
    "parts": [
     {
      "label": "a",
-     "kok": "Your friend offers you a sandwich, but you are not hungry. Write what you say.",
-     "beklenen": "No, thank you. I'm not hungry.",
+     "kok": "Your friend offers you half of her sandwich, but you have already had lunch. Write what you say to her.",
+     "beklenen": "No, thank you. I've already had lunch.",
      "puan": 2,
+     "oy_no": "3.1.",
      "puanlama": {
-      "tam": "Teşekkürlü kibar ret: 2 puan.",
-      "kismi": "Ret var, teşekkür yok: 1 puan.",
-      "sifir": "Kabul eder ya da ilgisiz: 0 puan."
+      "tam": "3.1. TAM PUAN (2 PUAN)",
+      "tam_cevap": "No, thank you. I've already had lunch.",
+      "kismi": "3.1. KISMİ PUAN (1 PUAN)\nTeşekkür etmeden yalnız \"No\" yazan cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "You broke your friend's pencil by mistake. Write an apology.",
-     "beklenen": "I'm so sorry, I broke your pencil. I'll buy you a new one.",
+     "kok": "You broke your friend's ruler by mistake. Write what you say. Apologize and offer a solution.",
+     "beklenen": "I'm so sorry, I broke your ruler. I'll buy you a new one.",
      "puan": 3,
+     "oy_no": "3.2.",
      "puanlama": {
-      "tam": "Özür + durum/telafi: 3 puan.",
-      "kismi": "Yalnız 'Sorry': 1 puan; özür + durum, hatalı yapı: 2 puan.",
-      "sifir": "Özür yok: 0 puan."
+      "tam": "3.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "I'm so sorry, I broke your ruler. I'll buy you a new one.",
+      "kismi": "3.2. KISMİ PUAN (2 PUAN)\nÖzür dileyip çözüm önermeyen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "You want to learn the time of the school concert. Write a question to your teacher.",
-     "beklenen": "Excuse me, what time does the concert start?",
-     "puan": 2,
+     "kok": "You want to learn when the school concert starts. Write the question that you ask your teacher politely.",
+     "beklenen": "Excuse me, what time does the concert start? / Could you tell me when the concert starts?",
+     "puan": 3,
+     "oy_no": "3.3.",
      "puanlama": {
-      "tam": "Doğru wh- sorusu: 2 puan.",
-      "kismi": "Anlaşılır ama yapı hatalı (What time concert?): 1 puan.",
-      "sifir": "Soru yok: 0 puan."
+      "tam": "3.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Excuse me, what time does the concert start? / Could you tell me when the concert starts?",
+      "kismi": "3.3. KISMİ PUAN (2 PUAN)\nDoğru soruyu kurup kibar bir giriş sözü kullanmayan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "puan": 7,
+   "puan": 8,
    "ilke": "Durumlara uygun işlev: ikramı reddetme, özür, bilgi sorma.",
    "sonuc": "Bkz. alt maddelerin beklenen yanıtları ve puanlama.",
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar",
+   "kurgu": "KG7"
   },
   {
    "no": 4,
@@ -194,54 +218,63 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Four friends wrote down how many invitations they got this month and how many of them they accepted.",
+   "kok": "Naz has a toothache, and she calls the dentist. The receptionist looks at the free times in the book. Naz finishes school at 3 p.m. every day, and she has a piano lesson on Mondays at 4 p.m.",
    "parts": [
     {
      "label": "a",
-     "kok": "Who refused the most invitations? How many?",
-     "beklenen": "Elif. She refused 6 (10 − 4).",
+     "kok": "Write Naz's first sentence on the phone. She asks for an appointment politely.",
+     "beklenen": "Hello, I'd like to see the dentist, please. / Could I see Dr. Ak this week?",
      "puan": 2,
+     "oy_no": "4.1.",
      "puanlama": {
-      "tam": "Doğru ad + doğru sayı: 2 puan.",
-      "kismi": "Yalnız ad ya da yalnız sayı doğru: 1 puan.",
-      "sifir": "İkisi de yanlış: 0 puan."
+      "tam": "4.1. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Hello, I'd like to see the dentist, please. / Could I see Dr. Ak this week?",
+      "kismi": "4.1. KISMİ PUAN (1 PUAN)\nYalnız \"dentist, toothache\" gibi sözcüklerle isteği anlatan cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Write a sentence comparing Emre and Defne.",
-     "beklenen": "Emre accepted more invitations than Defne. / Emre refused 3 invitations, but Defne refused only 1.",
-     "puan": 2,
+     "kok": "Write the best time for Naz. Explain why the other two times aren't suitable.",
+     "beklenen": "Wednesday at 3.30 p.m. She is at school on Tuesday at 11 a.m., and she can't be back for her piano lesson on Monday at 4 p.m.",
+     "puan": 4,
+     "oy_no": "4.2.",
      "puanlama": {
-      "tam": "Grafiğe uygun karşılaştırma cümlesi: 2 puan.",
-      "kismi": "Doğru bilgi, karşılaştırma yapısı hatalı: 1 puan.",
-      "sifir": "Grafikle çelişen: 0 puan."
+      "tam": "4.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Wednesday at 3.30 p.m. She is at school on Tuesday at 11 a.m., and she can't be back for her piano lesson on Monday at 4 p.m.",
+      "kismi": "4.2. KISMİ PUAN (2 PUAN)\nDoğru zamanı yazıp gerekçe vermeyen cevap 2, tek zamanın gerekçesini yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Elif wants to accept more invitations next month. Write one piece of advice for her.",
-     "beklenen": "You should say yes more often. / You can plan your homework earlier.",
-     "puan": 2,
+     "kok": "The receptionist calls back: \"I'm very sorry, but Dr. Ak is ill on Wednesday.\" Write Naz's answer. Accept the apology and ask a question.",
+     "beklenen": "That's all right. When can I see her? / No problem. Is she free on Thursday?",
+     "puan": 3,
+     "oy_no": "4.3.",
      "puanlama": {
-      "tam": "Uygun öneri, doğru yapı: 2 puan.",
-      "kismi": "Öneri anlaşılır, yapı hatalı: 1 puan.",
-      "sifir": "Öneri yok: 0 puan."
+      "tam": "4.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "That's all right. When can I see her? / No problem. Is she free on Thursday?",
+      "kismi": "4.3. KISMİ PUAN (2 PUAN)\nÖzrü kabul edip soru sormayan ya da yalnız soru soran cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "puan": 6,
+   "puan": 9,
    "ilke": "Reddedilen = 10 − kabul edilen; grafik verisiyle karşılaştırma.",
    "sonuc": "Bkz. alt maddelerin beklenen yanıtları ve puanlama.",
-   "surum": 2,
-   "gorsel": "gorseller/04.png",
+   "surum": 3,
+   "gorsel": "gorseller/v3_O04.png",
    "cizim": {
     "tur": "tablo",
-    "uretici": "kod (_onarim/kart8.py, 2. aşama)",
-    "tarif": "Tablo: alınan ve kabul edilen davet sayıları (Can 8/6, Elif 10/4, Emre 12/9, Defne 6/5).",
-    "sizdirma": "Görselde cevap yazmaz.",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "Boş randevu saatleri yalnız defterdedir.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "diş hekimi randevusu",
+   "gorsel_islev": "Boş randevu saatleri yalnız defterdedir."
   },
   {
    "no": 5,
@@ -255,45 +288,65 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Emre gives his classmates an invitation card for his birthday party.",
+   "kok": "Emre gives this card to his classmates on Monday.",
    "parts": [
     {
      "label": "a",
-     "kok": "Write a reply to Emre. Accept the invitation and ask ONE question about the party.",
-     "beklenen": "Thanks for the invitation, Emre! I'd love to come. Should I bring anything?",
+     "kok": "You haven't got a kite, but you want to go. Write a reply to Emre. Accept the invitation and ask him for something.",
+     "beklenen": "Thanks, Emre! I'd love to come. Can I use one of your kites?",
      "puan": 4,
+     "oy_no": "5.1.",
      "puanlama": {
-      "tam": "Teşekkür/kabul + davetle ilgili doğru soru: 4 puan.",
-      "kismi": "Kabul var, soru eksik ya da hatalı: 2 puan; yalnız 'Yes': 1 puan.",
-      "sifir": "Ret ya da ilgisiz: 0 puan."
+      "tam": "5.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Thanks, Emre! I'd love to come. Can I use one of your kites?",
+      "kismi": "5.1. KISMİ PUAN (2 PUAN)\nDaveti kabul edip uçurtma istemeyen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Your friend Can can't go. Write his short note to Emre: apologize and give a reason.",
-     "beklenen": "Dear Emre, I'm sorry I can't come to your party. I'm going to my cousin's wedding that day. Have fun!",
+     "kok": "Can has a basketball match on Saturday at 2 p.m. Write his note to Emre. Apologize and give the reason.",
+     "beklenen": "I'm sorry, Emre, but I can't come on Saturday. I have a basketball match at 2 p.m.",
      "puan": 4,
+     "oy_no": "5.2.",
      "puanlama": {
-      "tam": "Özür + gerekçe + uygun kapanış: 4 puan.",
-      "kismi": "Özür + gerekçe, kapanış yok ya da dil hataları: 3 puan; yalnız özür: 1 puan.",
-      "sifir": "Özür ve gerekçe yok: 0 puan."
+      "tam": "5.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "I'm sorry, Emre, but I can't come on Saturday. I have a basketball match at 2 p.m.",
+      "kismi": "5.2. KISMİ PUAN (2 PUAN)\nYalnız özür dileyen ya da yalnız maçı yazan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "c",
+     "kok": "Naz answers Emre on Friday. Explain what is wrong with this.",
+     "beklenen": "She is late, because Emre wants the answers by Thursday.",
+     "puan": 2,
+     "oy_no": "5.3.",
+     "puanlama": {
+      "tam": "5.3. TAM PUAN (2 PUAN)",
+      "tam_cevap": "She is late, because Emre wants the answers by Thursday.",
+      "kismi": "5.3. KISMİ PUAN (1 PUAN)\nYalnız \"She is late\" yazıp son günü belirtmeyen cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "puan": 8,
+   "puan": 10,
    "ilke": "Davete yazılı yanıt: kabul + soru; ret + özür + gerekçe.",
    "sonuc": "Bkz. alt maddelerin beklenen yanıtları ve puanlama.",
-   "surum": 2,
+   "surum": 3,
    "belge": {
-    "baslik": "YOU'RE INVITED!",
+    "baslik": "KITE DAY ON THE BEACH",
     "satirlar": [
-     "Come to my 14th birthday party!",
      "Day: Saturday, 12 October",
-     "Time: 3–6 p.m.",
-     "Place: 25 Lale Street",
-     "Please reply by Thursday. – Emre"
+     "Time: 1–4 p.m.",
+     "Place: Martı Beach, next to the café",
+     "No kite? No problem! I've got three extra kites.",
+     "Please answer by Thursday. – Emre"
     ]
-   }
+   },
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "uçurtma günü kartı"
   }
  ]
 }

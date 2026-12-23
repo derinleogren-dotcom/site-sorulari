@@ -1,0 +1,2 @@
+const n=require('./nes.js');const{G,T}=n;
+n.basla(async()=>{for(const [ad,M] of [['M',n.M],['A',n.A],['N2',n.N2],['P',{...n.P,...n.B}],['S',n.S]]){const ks=Object.keys(M).filter(k=>k!='ek');let s='';ks.forEach((k,i)=>{let v='';try{v=typeof M[k]=='function'?M[k]():M[k]}catch(e){}if(typeof v!='string')v='';s+=G(60+(i%16)*110,65+(i/16|0)*130,.8,v)+T(60+(i%16)*110,125+(i/16|0)*130,k,15)});await n.uret('y4b/den',{[ad]:[1770,130*Math.ceil(ks.length/16)+10,s]})}})

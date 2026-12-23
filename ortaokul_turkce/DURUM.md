@@ -300,3 +300,17 @@ Gemini kuyruğu 5. sınıf için kapandı: 1. dönem 52 kazanımın vektör gör
 - T.8.4.17 (yazdıklarını paylaşma): test01 (20) + OYSS01 (5); 20 mantık, en çok %5, görsel %65; kör çözüm 20/20; PDF ✓
 - T.8.4.18 (cümlenin ögeleri): test01 (20) + OYSS01 (5); 20 mantık, en çok %5, görsel %65; kör çözüm 20/20; PDF ✓
 - T.8.4.19 (cümle türleri): test01 (20) + OYSS01 (5); 20 mantık, en çok %5, görsel %65; kör çözüm 19/20 (S11 netleştirildi); PDF ✓
+
+## Aralık 2026 güncellemesi (yeni soru yazım ölçüsü)
+- 225 kazanımın 452 setindeki 5.655 soru yeniden yazıldı (7-8: 3.150, 5-6: 2.505). Araçlar ve kurallar: `_guncelleme/`.
+- 4.530 test sorusu cevap anahtarı görülmeden çözüldü: 1 uyuşmazlık. Uyuşmayan ve itiraz doğurabilecek 71 soru düzeltilip yeniden çözüldü. OYSS'nin açık uçlu soruları kör çözümden geçmedi.
+- 7 ve 8. sınıfın bütün sahneleri yerleşti. 5-6. sınıfın 59 sahnesi kodla çizildi (`_guncelleme/cizim/`). 204 soru Gemini sahnesi bekliyor (6: 116, 5: 88). Bu soruların yeni hâli setin `bekleyen.json` dosyasındadır; PDF'te sahne gelene kadar eski soru basılır. Uygulama: `SAHNE=<png klasörü> python3 _guncelleme/uygula.py --sahne .`
+- Maarif etkinlikleri: `etkinlik/<sınıf>/`, basım `_guncelleme/etkinlik.py`.
+
+### Maarif etkinlikleri (22.12.2026)
+
+- 7. sınıf 61, 8. sınıf 65 olmak üzere 126 kazanımın her birine bir etkinlik yazıldı: `etkinlik/<sınıf>/<KAZANIM>_E1.json`, yanında öğrenci ve öğretmen PDF'i.
+- Basım ve biçim denetimi: `_guncelleme/etkinlik.py`; yazım kuralları: `_guncelleme/BRIEF_ETKINLIK.md`.
+- Cevaplar yazanlarca kontrol edildi, 18 etkinlik ayrıca baştan sona okundu; bağımsız kör çözüm yapılmadı.
+- 5. sınıf 40, 6. sınıf 59 kazanıma da birer etkinlik yazıldı (toplam 225); bunların 6 tanesi baştan sona okundu.
+- Mert'in kararıyla görseller karma üretiliyor: 75 insansız sahne elle SVG çizildi (`cizimler/`, kurallar `_guncelleme/BRIEF_CIZIM.md`), insanlı sahneler Gemini/ChatGPT'den geliyor.

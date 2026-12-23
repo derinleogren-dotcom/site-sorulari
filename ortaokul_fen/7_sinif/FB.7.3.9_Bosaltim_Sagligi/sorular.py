@@ -1,4 +1,4 @@
-KOD="FB.7.3.9"; AD="Boşaltım sisteminin sağlığı ile ilgili araştırma yapabilme"
+KOD="FB.7.3.9"; AD="Boşaltım sisteminin sağlığı için yapılması gerekenler konusunda bilgi toplayabilme"
 from ciz import *
 import textwrap
 import matplotlib.patches as mp
@@ -143,7 +143,7 @@ def yatay_cubuk(ad,de,xl,renk="#80cbc4",xlim=None,gen=(5.8,2.8)):
     def f(ax):
         y=np.arange(len(ad))[::-1]
         ax.barh(y,de,color=renk,ec="k"); ax.set_yticks(y); ax.set_yticklabels(ad,fontsize=9)
-        for yy,v in zip(y,de): ax.text(v+max(de)*.02,yy,str(v),va="center",fontsize=8.5)
+        for yy,v in zip(y,de): ax.text(v+max(de)*.02,yy,f"{v:g}".replace(".",","),va="center",fontsize=8.5)
         if xlim: ax.set_xlim(*xlim)
         ax.xaxis.set_major_locator(matplotlib.ticker.MaxNLocator(integer=True))
         ax.set_xlabel(xl,fontsize=9.5); ax.spines[["top","right"]].set_visible(False)
@@ -190,7 +190,7 @@ CIZ={
  "P06":kartlar([("1","Doğruladığı bilgileri kaynaklarıyla birlikte bir tabloya kaydetmek"),("2","Bilgiye ulaşmak için hangi araçları kullanacağına karar vermek"),
                 ("3","Bulduğu bilgileri farklı güvenilir kaynaklarla karşılaştırarak doğrulamak"),("4","\"Böbreklerimi korumak için ne yapmalıyım?\" sorusunu belirlemek"),
                 ("5","Seçtiği araçları kullanarak bilgi toplamak")],sutun=2,gen=(6.0,3.3),w=30),
- "P07":tb(["Atıştırmalık","100 gramındaki tuz (g)"],[["Cips","1,5"],["Tuzlu kraker","2,0"],["Turşu","2,5"],["Peynirli sandviç","1,2"],["Elma","0"]],gen=(4.6,None)),
+ 
  "P09":ekran_su(),
  "P10":yatay_cubuk(["Tuvaletler temiz değil","Oyunu bırakmak istemiyor","Teneffüs kısa, sıra uzun","Derste izin istemekten çekiniyor"],[14,8,6,4],"Öğrenci sayısı",xlim=(0,17)),
  "P12":agac(["Susamadan da gün içinde düzenli su içilmelidir.","İdrarı uzun süre tutmak boşaltım sistemini zorlar.","Gazlı içecekler suyun yerini tutar.",
@@ -215,12 +215,9 @@ CIZ={
           [["Günlük su ihtiyacı","Yaşa, etkinliğe ve havaya göre değişir.","Herkes günde tam 5 litre su içmelidir."],
            ["Gazlı içecekler","Su yerine tüketilmemelidir.","Su ile aynı etkiyi yapar."],
            ["İdrarı tutmak","Uzun süre tutulmamalıdır.","İdrar kesesini güçlendirmek için tutulmalıdır."]]),
- "P22":tb(["Bölüm","A menüsü","B menüsü"],
-          [["Ana yemek","Kızarmış patates ve sosis","Fırında tavuk ve bulgur pilavı"],["Yanında","Turşu","Mevsim salatası"],
-           ["İçecek","Gazlı içecek","Su"],["Tatlı","Çikolatalı gofret","Mevsim meyvesi"]]),
+ 
  "P24":xetiket(cubuk(["0-2","3-4","5-6","7-8","9 ve üzeri"],[3,9,10,6,2],"Öğrenci sayısı",renk="#81d4fa",ylim=(0,12)),"Günde içilen su (bardak)"),
- "P26":tb(["Gün","İçilen su (bardak)","Ekran süresi (saat)","Açık havada etkinlik (dk)"],
-          [["Pazartesi","7","1","60"],["Salı","4","4","0"],["Çarşamba","8","1","90"],["Perşembe","3","5","0"],["Cuma","6","2","45"]]),
+ 
  "P28":kantin(),
  "P30":tb(["Öğrenci","Günde içilen su (bardak)","Tuzlu atıştırmalık","Günlük ekran süresi","Haftalık spor"],
           [["Ayşe","8","Haftada 1","1 saat","3 gün"],["Barış","3","Her gün","5 saat","Hiç"],["Cem","7","Her gün","2 saat","2 gün"]]),
@@ -239,8 +236,7 @@ CIZ={
            ["Alan uzmanı","Aile hekimi ya da okul hemşiresi","Hayır, randevu gerekir","Uzmanlık alanı konuyla ilgili olmalıdır."]]),
  "P41":tb(["Gün","İçilen su (bardak)","Hava","Akşam idrar rengi (skala no.)"],
           [["1. gün","3","Sıcak","7"],["2. gün","8","Sıcak","2"],["3. gün","6","Serin","2"]]),
- "P43":grafik([1,2,3,4,5,6,7],[([2,3,3,5,6,5,4],"Ekran süresi (saat)","-o","#8e24aa"),([7,6,6,4,3,4,5],"İçilen su (bardak)","-s","#0288d1")],
-              "Gün","Miktar",gen=(5.6,3.0),ylim=(0,8.5),xt=[1,2,3,4,5,6,7],deger=True),
+ 
  "P45":tb(["Tarih","Bilgi","Kaynak"],
           [["3 Aralık","Gün içinde düzenli su içmek böbreklerin çalışmasını destekler.","Okul hemşiresi ile görüşme"],
            ["4 Aralık","Tuzlu yiyecekler az tüketilmelidir.","—"],
@@ -260,16 +256,16 @@ GEM={
  "P15":("Single scene inside a long-distance school trip bus, side view: a middle-school girl sitting by the window refuses the water bottle her friend offers by pushing it away with her hand and shaking her head; on the seat back in front there is a small window showing a highway rest stop sign shape with a toilet symbol only (no letters). Other students on the bus are relaxed. No text, letters, numbers or logos.",[]),
  "P18":("Two equal panels side by side, flat textbook illustration of a school toilet area. Panel 1: a dirty school toilet sink area with an empty soap dispenser, a broken paper towel holder, puddles on the floor and an overflowing trash bin. Panel 2: a clean, bright school toilet sink area with a full soap dispenser, paper towels, a dry floor and a student washing her hands with soap foam. No text, letters, numbers or logos; leave an empty band under the panels.",["1. tuvalet","2. tuvalet"]),
  "P21":("Single scene at a family dinner table, flat textbook style: a father shakes a salt shaker heavily over his soup before tasting it, holding the spoon in his other hand without having tried the soup; his middle-school son watches him with a worried look; on the table there are bread, salad and a jug of water. No text, letters, numbers or logos.",[]),
- "P23":("Single scene: a middle-school boy in sports clothes, sweaty after a football match, standing in front of a small school canteen refrigerator. The refrigerator has three clearly separated shelves: the top shelf holds bottles of plain still water, the middle shelf holds colourful fizzy soda cans, and the bottom shelf holds sweet energy-drink cans. The boy is thinking, with his hand on his chin. No text, letters, numbers or logos on any product.",[]),
- "P25":("Single classroom scene, flat textbook illustration: during a lesson a middle-school girl raises her hand politely and the smiling teacher nods and points toward the classroom door, giving her permission to go to the toilet; other students continue working at their desks. No text, letters, numbers or logos.",[]),
- "P27":("Two equal panels side by side showing two middle-school boys playing in a sunny schoolyard on a very hot day (bright sun in the sky). Panel 1: a boy who is red-faced and sweating heavily, with no water bottle anywhere. Panel 2: a boy who takes a short break in the shade and drinks from his own refillable water bottle. No text, letters, numbers or logos; leave an empty band under the panels.",["1. öğrenci","2. öğrenci"]),
+ 
+ 
+ 
  "P29":("Single scene in a school corridor: a water dispenser stands against the wall, its water bottle is empty and a piece of tape crosses its tap; a short queue of thirsty students waits in front of it, one student holding an empty cup and looking disappointed. No text, letters, numbers or logos.",[]),
  "P31":("Single scene, top view of a family dinner table, flat textbook illustration: a large plate of pickles, a bowl of salty olives, a block of white salty cheese, a bowl of salty snack crackers and a salt shaker, and only one small glass of water for four plates. No people. No text, letters, numbers or logos.",[]),
- "P32":("Single scene in a quiet clinic office: a middle-school girl sits across a desk from a family doctor in a white coat; the girl holds a notebook and a small voice recorder and is asking a question; a model of a human urinary system stands on the desk. No text, letters, numbers or logos.",[]),
- "P34":("Single wide scene of a school garden during a sports and social activity day, flat friendly style: groups of middle-school students play volleyball, skip rope and plant saplings; there is a shaded table with a large water jug and cups where students take short drink breaks; a clean toilet building stands at the side. No text, letters, numbers or logos.",[]),
+ 
+ 
  # OYSS
- "P37":("Single scene in a living room in the evening: a middle-school girl sits cross-legged on the sofa playing a game on a tablet, pressing her knees together and squirming because she needs the toilet but does not stop playing; an empty glass and a half-eaten bag of salty chips are on the table; through the window the sky is getting dark. No text, letters, numbers or logos.",[]),
- "P39":("Single scene at a family dinner table, flat textbook style: a mother puts a plate of homemade food in front of her middle-school son; on the table there are a bowl of pickles, a salt shaker, a plate of salty cheese, a bottle of fizzy soda and no water. The son looks at the table thoughtfully. No text, letters, numbers or logos.",[]),
+ 
+ 
  "P42":("Single scene of a school toilet entrance during a short break: a long queue of students waits in front of the door, the floor near the sinks is wet and dirty, the soap dispenser is empty, and two students walk away without using the toilet. No text, letters, numbers or logos.",[]),
  "P44":("Single flat illustration of a class on a full-day nature trip in hot sunny weather: middle-school students walk on a forest path with backpacks; a teacher in front points to a shaded resting area with a wooden table and a water fountain; one student is drinking from a refillable bottle, another student has no bottle. No text, letters, numbers or logos.",[]),
  "P46":("Single wide scene of a school sports day: middle-school students run a relay race on a field, others cheer; at the side there is a shaded water station with a big jug and cups where several students drink water during the break. No text, letters, numbers or logos.",[]),
@@ -345,13 +341,16 @@ t(tip="sıralama-süreç",kalip="görselli",z="orta",g="P06",
        "Bilgiler kaydedilmeden önce doğrulanmalıdır; doğrulanmamış bilgi kaydedilirse yanlış bilgi saklanmış olur."],
   coz="Araştırma bir soruyla başlar (4). Ardından bilgiye ulaşmak için kullanılacak araçlar belirlenir (2) ve bu araçlarla bilgi toplanır (5). Bulunan bilgiler farklı güvenilir kaynaklarla doğrulanır (3) ve doğrulanan bilgiler kaynaklarıyla birlikte kaydedilir (1). '4 – 2 – 5 – 1 – 3' çeldiricisi, doğrulamayı kaydetmeden sonraya bırakan öğrenciyi yakalar.")
 
-t(tip="karar-tercih",kalip="görselli",z="kolay",g="P07",
-  k="Teneffüste yemek için atıştırmalık seçen Kaan, kantindeki bazı ürünlerin etiketlerinden tuz miktarlarını okuyup tabloya yazdı.\n\n**Kaan boşaltım sisteminin sağlığını göz önünde bulundurursa tablodaki atıştırmalıklardan hangisini seçmelidir?**",
-  s=["Elma","Peynirli sandviç","Cips","Tuzlu kraker"],
-  cel=[None,"Peynirli sandviçte 100 gramda 1,2 g tuz vardır; elmaya göre çok fazladır.",
-       "Cipste 100 gramda 1,5 g tuz vardır.",
-       "Tuzlu krakerde 100 gramda 2,0 g tuz vardır."],
-  coz="Fazla tuz tüketildiğinde böbrekler vücuttaki fazla tuzu uzaklaştırmak için daha çok çalışır. Tabloda tuz içermeyen tek atıştırmalık elmadır. Turşu ve tuzlu kraker en tuzlu ürünlerdir; peynirli sandviç ise tuzu daha az olsa da elmaya göre yine fazladır.")
+CIZ["P70"]=tb(["Atıştırmalık","100 gramındaki tuz (g)","Paketin kütlesi (g)"],
+              [["Patates cipsi","1,4","50"],["Tuzlu çubuk kraker","2,4","25"],["Peynirli kraker","1,6","30"],["Yulaflı bisküvi","0,9","60"]],gen=(5.8,1.9))
+t(tip="karar-tercih",kalip="görselli",z="zor",g="P70",kurgu="KG1",islev="Öğrenci ürünlerin tuz oranını ve paket kütlesini yalnız görselden alır.",
+  k="Böbreklerinin yükünü artırmamak için daha az tuz almaya karar veren Kaan, kantinden bir paket atıştırmalık alıp tamamını yiyecek. Karar vermeden önce paketlerin arkasındaki bilgileri tabloya aktardı.\n\n**Kaan'ın en az tuz alması için seçmesi gereken paket hangisidir?**",
+  s=["Peynirli kraker","Yulaflı bisküvi","Tuzlu çubuk kraker","Patates cipsi"],
+  cel=[None,"Yalnız 100 gramdaki tuza bakar; paket 60 g olduğu için alınan tuz 0,9 × 0,6 = 0,54 g'dır.",
+       "Yalnız en küçük paketi seçer; 25 gramlık pakette 2,4 × 0,25 = 0,60 g tuz vardır.",
+       "100 gramdaki tuzu 25 gramlık çubuk krakerden az bulunca durur; 50 gramlık pakette 0,70 g tuz vardır."],
+  coz="Alınan tuz hem ürünün tuz oranına hem de paketin kütlesine bağlıdır. Paketlerdeki tuz: cips 1,4 × 0,50 = 0,70 g; çubuk kraker 2,4 × 0,25 = 0,60 g; peynirli kraker 1,6 × 0,30 = 0,48 g; bisküvi 0,9 × 0,60 = 0,54 g. En az tuz peynirli krakerdedir. Fazla tuz böbreklerin daha çok çalışmasına yol açtığı için karşılaştırmanın paketteki tuz üzerinden yapılması gerekir.")
+
 
 t(tip="öncüllü çıkarım",kalip="öncüllü",z="kolay",sira=True,dogru="II ve III",
   k="Okul radyosunda \"Sağlıklı boşaltım\" konulu konuşma yapacak Esra, konuşmasında anlatmak için şu davranışları seçti:\nI. Gün boyunca su yerine gazlı içecek tüketmek\nII. İdrar gelince bekletmeden tuvalete gitmek\nIII. Tuzlu yiyecekleri sınırlı tüketmek\n\n**Esra'nın seçtiği davranışlardan hangileri boşaltım sisteminin sağlığını destekler?**",
@@ -362,7 +361,7 @@ t(tip="öncüllü çıkarım",kalip="öncüllü",z="kolay",sira=True,dogru="II v
   coz="İdrar ihtiyacını ertelemeden tuvalete gitmek idrar kesesinin aşırı gerilmesini önler (II). Tuzlu yiyecekleri sınırlı tüketmek, böbreklerin fazla tuzu atmak için zorlanmasını önler (III). Gazlı içecekler suyun yerini tutmaz; su yerine tüketilmeleri boşaltım sisteminin sağlığını desteklemez, bu yüzden I yanlıştır.")
 
 t(tip="neden-sonuç",kalip="görselli",z="orta",g="P08",
-  k="Hafta sonu saatlerce bilgisayar oyunu oynayan Ozan'ın odası, gece yarısına doğru çizildi.\n\n**Çizimdeki ipuçlarına göre Ozan'ın boşaltım sisteminin sağlığı için değiştirmesi gereken iki alışkanlık hangi seçenekte birlikte verilmiştir?**",
+  k="Hafta sonu saatlerce bilgisayar oyunu oynayan Ozan'ın odası, gece geç saatte çizildi.\n\n**Çizimdeki ipuçlarına göre Ozan'ın boşaltım sisteminin sağlığı için değiştirmesi gereken iki alışkanlık hangi seçenekte birlikte verilmiştir?**",
   s=["Su içmeyi ihmal etmek ve tuzlu atıştırmalık tüketmek",
      "Su içmeyi ihmal etmek ve kulaklık takmak",
      "Tuzlu atıştırmalık tüketmek ve oyun kolu kullanmak",
@@ -391,13 +390,14 @@ t(tip="veri yorumlama",kalip="grafikli",z="kolay",g="P10",
        "Oyunu bırakmak istememek 8 öğrencinin nedenidir; en sık belirtilen neden tuvaletlerin temizliğidir."],
   coz="Grafikte en sık belirtilen neden 14 öğrenciyle tuvaletlerin temiz olmamasıdır. Öğrencilerin tuvalet ihtiyacını ertelememesi için öncelikle bu sorun giderilmelidir. Temiz ve hijyenik tuvaletler, idrarın uzun süre tutulmasını önleyerek boşaltım sisteminin sağlığını destekler.")
 
-t(tip="olumsuz kök",kalip="bağlam",z="kolay",
-  k="Aile hekimi Ayten Hanım, okulda velilere boşaltım sisteminin sağlığını korumak için öneriler sundu.\n\n**Aşağıdakilerden hangisi Ayten Hanım'ın önerebileceği davranışlardan biri değildir?**",
-  s=["Susama hissi oluşana kadar hiç su içmemek","Gün içinde düzenli aralıklarla su içmek","Yemeklere tadına bakmadan tuz eklememek","Tuvalet ihtiyacını uzun süre ertelememek"],
-  cel=[None,"Düzenli su içmek boşaltım sisteminin sağlığını destekler.",
-       "Tuzu az tüketmek böbreklerin zorlanmasını önler.",
-       "İdrarı tutmamak idrar kesesinin aşırı gerilmesini önler."],
-  coz="Susama hissi, vücudun suya ihtiyaç duymaya başladığını gösteren geç bir işarettir; susamayı beklemeden gün içinde düzenli su içilmelidir. Tuzu az tüketmek ve tuvalet ihtiyacını ertelememek de boşaltım sisteminin sağlığı için önerilen davranışlardır. Bu yüzden önerilmeyecek davranış, susayana kadar hiç su içmemektir.")
+t(tip="karar-tercih",kalip="bağlam",z="orta",kurgu="KG15",
+  k="Okul gezisi için otobüs 09.00'da yola çıkıp 16.30'da varacak. Öğretmen Ayten Hanım, kimsenin idrarını 3 saatten uzun tutmaması için yalnız iki mola vermek istiyor. Yoldaki tesislere 10.30, 11.45, 13.30 ve 15.00'te ulaşılıyor. 11.45'te ulaşılan tesisin tuvaleti onarımda olduğundan kullanılamıyor.\n\n**Ayten Hanım molaları hangi saatlerde vermelidir?**",
+  s=["10.30 ve 13.30","11.45 ve 13.30","10.30 ve 15.00","13.30 ve 15.00"],
+  cel=[None,"Saat aralıklarını doğru hesaplar ama 11.45'teki tesisin tuvaletinin kullanılamadığını gözden kaçırır.",
+       "İlk ve son tesisi seçip aradaki süreye bakmaz; iki mola arasında 4,5 saat geçer.",
+       "Molaları yolun ikinci yarısına koyar; ilk molaya kadar 4,5 saat geçtiğini hesaplamaz."],
+  coz="İdrarı uzun süre tutmamak için yola çıkış, molalar ve varış arasındaki sürelerin hiçbiri 3 saati aşmamalıdır. 11.45'teki tesisin tuvaleti kullanılamadığı için elenir. İlk mola en geç 12.00'de olmalıdır; bu koşula uyan tek yer 10.30'dur. 10.30'dan sonra en geç 13.30'da durulmalıdır. 13.30 ile 16.30 arası da tam 3 saattir; plan uygundur.")
+
 
 t(tip="karşılaştırma",kalip="görselli",z="kolay",g="P11",
   k="Okul yemekhanesinde iki öğrencinin seçtiği öğle yemeği tepsileri resimlendi.\n\n**Tepsiler boşaltım sisteminin sağlığı açısından karşılaştırıldığında aşağıdakilerden hangisi doğrudur?**",
@@ -410,35 +410,38 @@ t(tip="karşılaştırma",kalip="görselli",z="kolay",g="P11",
        "Gazlı içecekler suyun yerini tutmaz."],
   coz="1. tepside tuzlanmış patates kızartması, sosis, turşu, gazlı içecek ve çikolata vardır; bu tepsi çok tuzlu ve şekerlidir. 2. tepside fırında tavuk, bulgur pilavı, salata, meyve ve su bulunur. Dengeli beslenme ve tuzu az tüketmek böbreklerin zorlanmasını önlediği için 2. tepsi daha uygundur.")
 
-t(tip="D-Y değerlendirme",kalip="görselli",z="zor",g="P12",
-  k="Konuyu tekrar eden Melis, tanılayıcı dallanmış ağaçtaki ifadeleri ilk ifadeden başlayarak doğru (D) ya da yanlış (Y) olarak değerlendirdi ve bütün değerlendirmelerini doğru yaptı.\n\n**Melis tanılayıcı ağaçta hangi çıkışa ulaşmıştır?**",
-  s=["2","1","3","5"],
-  cel=[None,"1. çıkışa, tadına bakmadan tuz eklemenin doğru olduğu kabul edildiğinde ulaşılır.",
-       "3. çıkışa, idrarı uzun süre tutmanın sistemi zorlamadığı kabul edildiğinde ulaşılır.",
-       "5. çıkışa, ilk ifade yanlış kabul edildiğinde ulaşılır; oysa susamadan da düzenli su içilmelidir."],
-  coz="İlk ifade doğrudur: susama hissi geç bir işarettir, gün içinde düzenli su içilmelidir. D yolundan gelinen 'İdrarı uzun süre tutmak boşaltım sistemini zorlar.' ifadesi de doğrudur. Ardından gelen 'Yemeklere tadına bakmadan tuz eklemek doğru bir alışkanlıktır.' ifadesi yanlış olduğu için Melis 2. çıkışa ulaşır.")
+T.append(dict(tip="D-Y değerlendirme",kalip="görselli",z="zor",g="P12",kurgu="KG4",
+ k="Sağlık kulübünün koridora astığı ağaçta Lara 1. çıkışa, Kağan 4. çıkışa ulaşıyor. Nöbetçi öğretmen, \"İkinizin de hatası var ama yollarınızın ayrıldığı yerde biriniz doğru karar vermiş.\" diyor.\n\n**Yolların ayrıldığı ifade ve orada doğru karar veren öğrenci hangisidir?**",
+ s=["İdrarı uzun süre tutma ifadesi – Lara",
+ "İdrarı uzun süre tutma ifadesi – Kağan",
+ "Yemeğe tuz ekleme ifadesi – Kağan",
+ "Susamadan su içme ifadesi – Lara"],
+ cel=[None,
+ "Ayrılma yeri doğrudur, ama Kağan burada Y demiştir; idrarı uzun süre tutmak sistemi zorladığı için kararı hatalıdır.",
+ "Tuz ifadesi Lara'nın hata yaptığı yerdir; Kağan bu kutuya hiç gelmemiştir.",
+ "İlk ifadeye ikisi de D demiştir; yolları burada ayrılmamıştır."],
+ coz="1. çıkışın yolu D, D, D; 4. çıkışın yolu D, Y, Y'dir. İkisi ilk ifadeden birlikte geçip idrar tutma ifadesinde ayrılmıştır. İdrarı uzun süre tutmak boşaltım sistemini zorlar; D diyen Lara doğru karar vermiştir. Lara daha sonra tadına bakmadan tuz ekleme ifadesinde yanılmıştır.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır."))
 
-t(tip="hipotez sınama",kalip="bağlam",z="orta",
-  k="Sınıfına su şişesi getiren arkadaşlarının gün içinde daha sık su içtiğini fark eden Batu, bu gözlemini bir araştırmayla sınamak istiyor.\n\n**Batu'nun gözlemine dayanarak kurabileceği en uygun hipotez aşağıdakilerden hangisidir?**",
-  s=["Yanında su şişesi taşıyan öğrenciler gün içinde daha fazla su içer.",
-     "Su şişesi taşıyan öğrencilerin hepsi düzenli spor yapar.",
-     "Su şişesinin rengi, öğrencinin içtiği su miktarını belirler.",
-     "Öğrenciler yalnız susadıklarında su içer."],
-  cel=[None,"Batu'nun gözlemi spor yapmakla ilgili değildir; bu ifade gözlemden çıkmaz.",
-       "Gözlemde şişenin rengiyle ilgili bir ipucu yoktur.",
-       "Bu ifade, şişe taşıma ile su içme arasındaki ilişkiyi ele almaz."],
-  coz="Hipotez, bir gözlemi açıklayan ve sınanabilen bir önermedir. Batu'nun gözleminde değişen şey öğrencilerin yanında su şişesi olup olmamasıdır; bu nedenle hipotez şişe taşıma ile içilen su miktarı arasındaki ilişkiyi kurmalıdır. Bu hipotez, şişe taşıyan ve taşımayan öğrencilerin günlük su tüketimi karşılaştırılarak sınanabilir.")
+t(tip="hipotez sınama",kalip="bağlam",z="orta",kurgu="KG10",
+  k="Sinema kulübünde Batu, \"Tuzlu yiyecek yiyenler daha çok su içmek ister.\" hipotezini sınıyor. Birbirine benzer iki gruptan birine tuzlu, diğerine aynı miktarda tuzsuz patlamış mısır veriyor. Film boyunca iki grubun içtiği suyu ölçüyor.\n\n**Batu'nun elde edeceği sonuçlardan hangisi hipoteziyle çelişir?**",
+  s=["İki grubun kişi başına eşit miktarda su içmesi","Tuzsuz mısır yiyenlerin daha az su içmesi","Tuzlu mısır yiyenlerin daha erken su istemesi","Tuzlu mısır yiyenlerin iki kat su içmesi"],
+  cel=[None,"Cümledeki \"az\" sözcüğünü olumsuz sonuç sayar; bu sonuç hipotezin öngördüğü durumun aynısıdır.",
+       "Ölçülmeyen süreyi çelişki sanır; erken su istemek hipotezle uyumlu bir davranıştır.",
+       "Farkın büyük olmasını hipoteze aykırı bulur; büyük fark hipotezi destekler."],
+  coz="Hipotez doğruysa tuzlu mısır yiyen grubun daha çok su içmesi beklenir. İki grup eşit miktarda su içerse yenen tuzun su isteğini değiştirmediği görülür ve sonuç hipotezle çelişir. Tuzsuz grubun az, tuzlu grubun çok su içmesi aynı durumun iki anlatımıdır ve hipotezi destekler. Gecikme ya da miktar farkının büyüklüğü de hipotezin karşıtı değildir.")
+
 
 t(tip="karar-tercih",kalip="görselli",z="orta",g="P13",
   k="Sağlık kulübü öğrencileri bir afiş hazırladı ve ortadaki boş alana yazılacak slogan için öneriler getirdi.\n\n**Afişteki resimlerin tümünü en iyi özetleyen slogan aşağıdakilerden hangisidir?**",
-  s=["\"Su iç, dengeli beslen, hareket et, temiz kal: Boşaltım sistemini koru!\"",
+  s=["\"Su iç, dengeli beslen, hareket et, temiz kal!\"",
      "\"Yalnız suyunu iç, gerisini hiç dert etme!\"",
      "\"Spor yap, madalyaları topla, hep kazan!\"",
      "\"Meyve ye, sebze ye, ekrandan uzak dur!\""],
   cel=[None,"Bu slogan yalnız su içmeyi öne çıkarır; afişteki beslenme, spor ve temizlik resimlerini dışarıda bırakır.",
        "Bu slogan yalnız sporu ve yarışmayı anlatır; boşaltım sistemiyle bağ kurmaz.",
        "Afişte ekranla ilgili bir resim yoktur; su ve temizlik resimleri de slogana yansımamıştır."],
-  coz="Afişte su şişesi, sebze ve meyve tabağı, koşan bir çocuk ve el yıkama lavabosu bulunan temiz bir tuvalet yer almaktadır. Bu resimler sırasıyla yeterli su tüketimini, dengeli beslenmeyi, sportif etkinlikleri ve hijyeni anlatır. Dördünü birlikte özetleyen ve boşaltım sistemiyle ilişkilendiren slogan ilk seçenektir.")
+  coz="Afişte su şişesi, sebze ve meyve tabağı, koşan bir çocuk ve el yıkama lavabosu bulunan temiz bir tuvalet yer almaktadır. Bu resimler sırasıyla yeterli su tüketimini, dengeli beslenmeyi, sportif etkinlikleri ve hijyeni anlatır. Su, beslenme, hareket ve temizliğin dördünü birlikte anlatan slogan bu yüzden en uygunudur.",kurgu="KG8",islev="Öğrenci afişte hangi davranışların resimlendiği bilgisini yalnız görselden alır.")
 
 t(tip="D-Y değerlendirme",kalip="görselli",z="orta",g="P14",
   k="Sınıf içi değerlendirmede Nehir, tablodaki ifadeleri doğru (D) ya da yanlış (Y) olarak işaretledi.\n\n**Nehir kaç ifadeyi doğru değerlendirmiştir?**",
@@ -457,7 +460,7 @@ t(tip="karar-tercih",kalip="görselli",z="orta",g="P15",
   cel=[None,"Saatlerce su içmeyip sonra bir anda bol su içmek, gün boyu düzenli su içmenin yerini tutmaz.",
        "Gazlı içecek suyun yerini tutmaz; tuvalet ihtiyacını ertelemek de idrar kesesini zorlar.",
        "Tuzlu yiyecekler susuzluğu artırır ve böbreklerin işini zorlaştırır."],
-  coz="Uzun yolculuklarda su içmemek vücudun susuz kalmasına ve idrarın koyulaşmasına yol açar. Ece az az ve düzenli su içmeli, tuvalet ihtiyacını mola yerlerinde ertelemeden gidermelidir. Resimde otobüsün yaklaştığı mola yerindeki tuvalet işareti de bu fırsatı göstermektedir.")
+  coz="Uzun yolculuklarda su içmemek vücudun susuz kalmasına ve idrarın koyulaşmasına yol açar. Ece az az ve düzenli su içmeli, tuvalet ihtiyacını mola yerlerinde ertelemeden gidermelidir. Resimde koltuğun arkasındaki ekranda görünen tuvalet işareti de mola yerinin yaklaştığını göstermektedir.")
 
 t(tip="veri yorumlama",kalip="grafikli",z="zor",g="P16",
   k="Emre, bir gün boyunca hangi saat aralıklarında ne kadar su içtiğini kaydedip sütun grafiğine aktardı.\n\n**Emre'nin sütun grafiğine göre su içme alışkanlığıyla ilgili en uygun değerlendirme hangisidir?**",
@@ -468,7 +471,7 @@ t(tip="veri yorumlama",kalip="grafikli",z="zor",g="P16",
   cel=[None,"Emre'nin gün boyu içtiği su 0 + 0,1 + 0,2 + 0,3 + 1,2 = 1,8 L'dir.",
        "Emre 07.00-10.00 arasında hiç su içmemiştir; en çok suyu 19.00-22.00 arasında içmiştir.",
        "Gün içinde uzun süre su içmemek, vücudun saatlerce susuz kalmasına yol açar; zamanlama da önemlidir."],
-  coz="Grafikte Emre sabah hiç su içmemiş, gün boyu çok az içmiş ve 1,8 L'lik suyun 1,2 L'sini akşam 19.00-22.00 arasında içmiştir. Bu durumda Emre okulda saatlerce susuz kalır, akşam ise bir anda çok su içer. Su ihtiyacı gün boyunca düzenli aralıklarla karşılanmalıdır. Son çeldirici, yalnız toplam miktara bakan öğrenciyi yakalar.")
+  coz="Grafikte Emre sabah hiç su içmemiş, gün boyu çok az içmiş ve 1,8 L'lik suyun 1,2 L'sini akşam 19.00-22.00 arasında içmiştir. Bu durumda Emre okulda saatlerce susuz kalır, akşam ise bir anda çok su içer. Su ihtiyacı gün boyunca düzenli aralıklarla karşılanmalıdır. Yalnız toplam miktara bakmak, suyun günün hangi bölümünde içildiğini gizler.",kurgu="KG3",islev="Öğrenci saat aralıklarında içilen su miktarı bilgisini yalnız görselden alır.")
 
 t(tip="kavram ilişkilendirme",kalip="görselli",z="zor",g="P17",
   k="Proje ödevi için kavram haritası hazırlayan Tuna, haritadaki bazı kavramların yerine harf yazdı.\n\n**Kavram haritasında K, L ve M yerine sırasıyla hangi kavramlar yazılmalıdır?**",
@@ -541,16 +544,15 @@ t(tip="neden-sonuç",kalip="görselli",z="kolay",g="P21",
        "Tuz idrar kesesini büyütmez; fazla tuz böbreklerin işini zorlaştırır."],
   coz="Vücuda fazla tuz alındığında böbrekler bu fazlalığı idrarla atmak için daha çok çalışır. Yemeklere tadına bakmadan tuz eklemek gereğinden fazla tuz tüketilmesine yol açar. Bu nedenle Yusuf'un gerekçesi, fazla tuzun böbreklerin işini zorlaştırması olmalıdır.")
 
-t(tip="karşılaştırma",kalip="görselli",z="orta",g="P22",
-  k="Okul kantininin haftalık menüsünü hazırlayan aşçı, iki öğle menüsü seçeneğini öğrenci meclisine sundu.\n\n**Öğrenci meclisi boşaltım sisteminin sağlığını göz önünde bulundurursa hangi menüyü seçmeli ve neden?**",
-  s=["B menüsünü; tuzu daha az, sebze ve meyvesi bol ve içeceği su olduğu için",
-     "A menüsünü; turşu ve gazlı içecek vücuttaki suyu artırdığı için",
-     "A menüsünü; kızarmış yiyecekler daha hızlı sindirildiği için",
-     "B menüsünü; içindeki yiyeceklerde hiç tuz bulunmadığı için"],
-  cel=[None,"Turşu çok tuzludur, gazlı içecek de suyun yerini tutmaz.",
-       "Kızarmış yiyecekler daha sağlıklı değildir; bu gerekçe boşaltım sistemiyle de ilgili değildir.",
-       "B menüsü daha az tuzludur ama tavuk ve pilavda da bir miktar tuz bulunur; seçimin gerekçesi tuzun hiç olmaması değildir."],
-  coz="A menüsünde kızarmış patates, sosis, turşu, gazlı içecek ve çikolatalı gofret vardır; menü tuzlu ve şekerlidir. B menüsünde fırında tavuk, bulgur pilavı, salata, su ve meyve yer alır. Dengeli beslenmeye uygun, tuzu daha az ve içeceği su olan B menüsü boşaltım sisteminin sağlığını daha iyi destekler.")
+CIZ["P71"]=yatay_cubuk(["Zeytin","Beyaz peynir","Çorbaya eklenen tuz","Ekmek","Turşu","Cips"],[1.2,0.8,1.5,0.9,1.4,0.7],"Bir günde alınan tuz (g)",renk="#ffcc80",xlim=(0,2))
+t(tip="veri yorumlama",kalip="grafikli",z="zor",g="P71",kurgu="KG13",islev="Öğrenci yiyeceklerden alınan tuz miktarlarını yalnız görselden alır.",
+  k="Diyetisyen, bir yetişkinin günde en fazla 5 g tuz almasını öneriyor. Bir gün boyunca yediklerini kaydeden Aşçı Hasan Usta, aldığı tuzu hesaplayıp grafiğini çizdi. Hasan Usta, alışkanlıklarından yalnız birini değiştirerek öneriye uymak istiyor.\n\n**Hasan Usta bunun için hangi değişikliği yapmalıdır?**",
+  s=["Çorbayı tuz eklemeden pişirmek","Öğünlerden turşuyu çıkarmak","Kahvaltıda zeytin yememek","Atıştırmalık olarak cips yememek"],
+  cel=[None,"Toplamı 6,5 g bulur ama kalan tuzu hesaplamaz: 6,5 − 1,4 = 5,1 g ile sınır yine aşılır.",
+       "Her gün yenen yiyeceği çıkarmanın yeteceğini düşünür; 6,5 − 1,2 = 5,3 g tuz kalır.",
+       "En sağlıksız bulduğu yiyeceği çıkarır; cipsteki tuz yalnız 0,7 g olduğundan 5,8 g kalır."],
+  coz="Grafikteki değerlerin toplamı 1,2 + 0,8 + 1,5 + 0,9 + 1,4 + 0,7 = 6,5 gramdır. Öneriye uymak için en az 6,5 − 5 = 1,5 g azaltma gerekir. Tek değişiklikle bunu sağlayan, çorbaya eklenen 1,5 g tuzdur; toplam 5,0 grama iner. Tuz azaldığında böbreklerin vücuttan uzaklaştırması gereken fazla tuz da azalır.")
+
 
 t(tip="deney tasarımı",kalip="bağlam",z="orta",
   k="Sena, okulundaki öğrencilerin su içme alışkanlıklarını belirlemek için bir anket hazırlıyor. Sena, spor yapan öğrencilerin spor yapmayanlara göre daha çok su içip içmediğini öğrenmek istiyor.\n\n**Sena'nın bu amaçla anketine eklemesi gereken iki soru hangi seçenekte birlikte verilmiştir?**",
@@ -563,21 +565,23 @@ t(tip="deney tasarımı",kalip="bağlam",z="orta",
        "Ekran süresi başka bir değişkendir; spor yapma durumu sorulmamıştır."],
   coz="Sena iki değişken arasındaki ilişkiyi araştırmaktadır: spor yapma durumu ve içilen su miktarı. Anketteki sorular bu iki değişkeni ölçülebilir biçimde sormalıdır. 'Haftada kaç gün spor yapıyorsun?' ve 'Günde kaç bardak su içiyorsun?' soruları sayısal cevaplar verdiği için karşılaştırma yapmayı da kolaylaştırır.")
 
-t(tip="karar-tercih",kalip="görselli",z="kolay",g="P23",
-  k="Sıcak bir günde futbol maçından çıkan Rüzgâr, kantin dolabının önünde ne içeceğine karar vermeye çalışıyor.\n\n**Rüzgâr'ın dolaptaki içeceklerden hangisini seçmesi en uygundur?**",
-  s=["Üst raftaki suyu","Orta raftaki gazlı içeceği","Alt raftaki enerji içeceğini","Orta ve alt raftaki içecekleri birlikte"],
-  cel=[None,"Gazlı içecekler şekerlidir ve suyun yerini tutmaz.",
-       "Enerji içecekleri şekerli ve uyarıcıdır; terle kaybedilen suyu yerine koymak için uygun değildir.",
-       "İki içecek de suyun yerini tutmaz; birlikte tüketilmeleri de uygun değildir."],
-  coz="Maçta terle çok su kaybeden Rüzgâr'ın bu suyu yerine koyması gerekir. Susuzluğu gidermek ve böbreklerin çalışmasını desteklemek için en uygun içecek sudur. Gazlı ve enerji içecekleri şekerlidir ve suyun yerini tutmaz.")
+GEM["P72"]=("Single top-view illustration of a kitchen counter with a pot of vegetable soup in the middle and four clearly separate small groups of ingredients around it. Upper left: a halved lemon, a sprig of fresh mint and a small heap of dried thyme on a wooden board. Upper right: an open glass jar of pickled cucumbers in cloudy brine. Lower left: a bowl of black olives covered with visible coarse salt crystals. Lower right: a block of white cheese standing in salty brine in a glass dish. "+_ISARET+" Place a star pointing at the lemon-and-herbs group, a triangle pointing at the pickle jar, a circle pointing at the olives, and a square pointing at the cheese. No people. No text, letters, numbers or logos.",[])
+t(tip="karar-tercih",kalip="görselli",z="kolay",g="P72",kurgu="KG8",islev="Öğrenci malzeme gruplarının neler olduğunu yalnız görselden alır.",
+  k="Dedesinin doktoru, böbreklerini korumak için yemeklerdeki tuzu azaltmasını istedi. Rüzgâr, dedesinin çorbasını tuz koymadan pişirdi. Şimdi tuz miktarını artırmadan çorbaya lezzet verecek bir malzeme grubu seçecek.\n\n**Rüzgâr'ın seçmesi gereken malzeme grubu hangi işaretle gösterilmiştir?**",
+  s=["Yıldız","Üçgen","Daire","Kare"],
+  cel=[None,"Turşuyu sebze olduğu için uygun bulur; turşu tuzlu suda bekletilir ve çorbaya tuz ekler.",
+       "Zeytini bitkisel ve doğal olduğu için seçer; sofralık zeytin tuzlanarak hazırlanır.",
+       "Peynirin besleyici olmasına bakar; salamura peynir tuzlu suda bekletildiğinden tuz miktarını artırır."],
+  coz="Aranan malzemenin iki koşulu sağlaması gerekir: çorbaya lezzet vermeli ve tuz eklememelidir. Turşu, zeytin ve salamura peynir lezzet verir ama üçü de tuzla hazırlanır; çorbadaki tuzu artırırlar. Limon, nane ve kekik ise tuz eklemeden lezzet katar. Bu grup yıldızla gösterilmiştir.")
+
 
 t(tip="veri yorumlama",kalip="grafikli",z="kolay",g="P24",
   k="Fen kulübü, 30 kişilik bir sınıfta öğrencilere günde kaç bardak su içtiklerini sordu ve cevapları sütun grafiğine aktardı.\n\n**Sütun grafiğine göre günde en fazla 4 bardak su içen öğrenci sayısı kaçtır?**",
   s=["12","9","3","22"],
   cel=[None,"Yalnız 3-4 bardak içenler sayılmıştır; 0-2 bardak içen 3 öğrenci de eklenmelidir.",
        "Yalnız 0-2 bardak içen öğrenciler sayılmıştır.",
-       "Bu sayı, 3-8 bardak arası içen öğrencilerin toplamıdır."],
-  coz="Günde en fazla 4 bardak su içen öğrenciler 0-2 bardak (3 öğrenci) ve 3-4 bardak (9 öğrenci) gruplarındadır; toplam 12 öğrencidir. Bu, sınıfın beşte ikisinin az su içtiğini gösterir. Fen kulübü bu sonuca göre sınıfta su içmeyi özendiren bir çalışma başlatabilir.")
+       "\"En fazla 4\" sınırına 5-6 bardak içenleri de katar ve 3 + 9 + 10 = 22 der."],
+  coz="Günde en fazla 4 bardak su içen öğrenciler 0-2 bardak (3 öğrenci) ve 3-4 bardak (9 öğrenci) gruplarındadır; toplam 12 öğrencidir. Bu, sınıfın beşte ikisinin az su içtiğini gösterir. Fen kulübü bu sonuca göre sınıfta su içmeyi özendiren bir çalışma başlatabilir.",kurgu="KG3",islev="Öğrenci su miktarına göre öğrenci sayısı bilgisini yalnız görselden alır.")
 
 t(tip="öncüllü çıkarım",kalip="öncüllü",z="zor",sira=True,dogru="I ve III",
   k="Bilgi toplama sürecini anlatan rehber öğretmen Gül Hanım, öğrencilerine şunları söyledi:\nI. Alan uzmanıyla görüşme, bilgiye ulaşmak için kullanılabilecek araçlardan biridir.\nII. Bir bilgi birçok sosyal medya hesabında paylaşılmışsa doğru olduğu kesindir.\nIII. Doğrulanan bilgiler, kaynaklarıyla birlikte kaydedilmelidir.\n\n**Gül Hanım'ın söylediklerinden hangileri doğrudur?**",
@@ -587,27 +591,25 @@ t(tip="öncüllü çıkarım",kalip="öncüllü",z="zor",sira=True,dogru="I ve I
        "II yanlıştır; çok paylaşılan bir bilgi de güvenilir kaynaklarla doğrulanmalıdır."],
   coz="Alan uzmanıyla görüşme; basılı kaynaklar ve güvenilir genel ağ adresleri gibi bilgiye ulaşmak için kullanılan araçlardandır (I). Doğrulanan bilgiler kaynaklarıyla birlikte kaydedilmelidir; böylece sonradan kontrol edilebilir (III). Bir bilginin çok paylaşılması doğru olduğunu göstermez, bu yüzden II yanlıştır. 'I, II ve III' çeldiricisi, paylaşım sayısını güvenilirlik ölçütü sanan öğrenciyi yakalar.")
 
-t(tip="neden-sonuç",kalip="görselli",z="kolay",g="P25",
-  k="Ders sırasında tuvalet ihtiyacı duyan Lale, öğretmeninden izin istedi ve öğretmeni izin verdi.\n\n**Öğretmenin bu davranışı boşaltım sisteminin sağlığı açısından neden doğrudur?**",
-  s=["İdrarın uzun süre tutulmasını önleyerek boşaltım sisteminin zorlanmasını engeller.",
-     "Böbreklerin idrar üretmesini hızlandırarak sistemi güçlendirir.",
-     "İdrar kesesinin büyümesini sağlayarak daha çok idrar depolanmasına yardım eder.",
-     "Öğrencinin daha az su içmesine fırsat vererek tuvalet ihtiyacını azaltır."],
-  cel=[None,"Tuvalete gitmek böbreklerin idrar üretme hızını değiştirmez.",
-       "Tuvalete gitmek keseyi boşaltır; keseyi büyütmez.",
-       "İzin verilmesi su içmeyi azaltmaz; su içmeyi azaltmak zaten doğru bir davranış değildir."],
-  coz="Tuvalet ihtiyacı duyulduğunda idrarı uzun süre tutmak idrar kesesini aşırı gerer ve boşaltım sistemini zorlar. Öğretmen izin vererek Lale'nin ihtiyacını ertelemeden gidermesini sağlamıştır. Okulda öğrencilerin tuvalet ihtiyacını rahatça giderebilmesi boşaltım sisteminin sağlığı için önemlidir.")
+GEM["P73"]=("Single winter scene at a ski slope: a middle-school girl on skis has stopped to rest halfway down a sunny snowy slope. Her thick jacket is unzipped, there are visible sweat drops on her forehead and a clear white cloud of breath in front of her mouth. In the open side pocket of her backpack there is a transparent water bottle that is completely full and still sealed. Other skiers are small in the background. No text, letters, numbers or logos.",[])
+t(tip="neden-sonuç",kalip="görselli",z="orta",g="P73",kurgu="KG15",islev="Öğrenci kayakçının vücudundan su kaybettiğini gösteren ipuçlarını yalnız görselden alır.",
+  k="Kayak merkezinde sabahtan beri kayan Lale, \"Hava çok soğuk, su içmeme gerek yok.\" diyerek öğleye kadar su içmedi. Antrenörü, Lale'nin molada çizilen görünümündeki ipuçlarına dayanarak ona su içmesini söyledi.\n\n**Antrenörün bu uyarısının nedeni aşağıdakilerden hangisidir?**",
+  s=["Lale'nin soğukta da ter ve solukla su kaybetmesi","Lale'nin soğukta böbreklerinin su üretememesi","Lale'nin ısınmak için bol suya gereksinim duyması","Lale'nin içtiği suyun tamamını solukla vermesi"],
+  cel=[None,"Böbrekleri su üreten organ sanır; böbrekler kanı süzer, su üretmez.",
+       "Suyun görevini ısıtmak olarak düşünür; uyarının nedeni ısınmak değil kaybedilen suyu yerine koymaktır.",
+       "Solukla su kaybını doğru fark eder ama abartır; suyun bir bölümü ter ve idrarla da atılır."],
+  coz="Resimde Lale'nin alnındaki ter damlaları ve ağzından çıkan buğu, soğuk havada da vücuttan su çıktığını gösterir. Şişesinin hiç açılmamış olması bu suyun yerine konmadığını anlatır. Su kaybı karşılanmazsa böbrekler atıkları daha az suyla uzaklaştırmak zorunda kalır. Bu yüzden soğuk havada spor yaparken de düzenli su içilmelidir.")
 
-t(tip="veri yorumlama",kalip="görselli",z="zor",g="P26",
-  k="Alışkanlıklarını bir hafta boyunca kaydeden Pelin, okul günlerine ait verileri bir tabloya yazdı.\n\n**Pelin'in tablosundaki verilerle desteklenen yorum aşağıdakilerden hangisidir?**",
-  s=["Ekran süresinin uzun olduğu ve açık havada etkinlik yapılmayan günlerde içilen su miktarı azalmıştır.",
-     "Açık havada etkinlik yapılan günlerde ekran süresi de artmıştır.",
-     "En çok su içilen gün, ekran süresinin en uzun olduğu gündür.",
-     "Ekran süresi ile içilen su miktarı arasında hiçbir ilişki görülmemektedir."],
-  cel=[None,"Açık havada etkinlik yapılan pazartesi ve çarşamba ekran süresi 1 saattir; ekran süresi en kısadır.",
-       "En çok su (8 bardak) çarşamba içilmiştir; o gün ekran süresi 1 saattir.",
-       "Ekran süresi 4-5 saat olan günlerde 3-4 bardak, 1 saat olan günlerde 7-8 bardak su içilmiştir."],
-  coz="Tabloda ekran süresinin 4 ve 5 saat olduğu salı ve perşembe günleri açık havada hiç etkinlik yapılmamış, içilen su 4 ve 3 bardağa inmiştir. Ekran süresinin 1 saat olduğu pazartesi ve çarşamba günleri ise 60-90 dakika açık havada etkinlik yapılmış, 7-8 bardak su içilmiştir. Bu veriler, teknoloji kullanımının artmasının su içme ve hareket alışkanlıklarını olumsuz etkileyebileceğini düşündürür.")
+
+CIZ["P74"]=cubuk(["Hiç","Bir kez","İki kez","Üç ya da\ndaha çok"],[3,8,9,6],"Öğrenci sayısı",renk="#90caf9",ylim=(0,12))
+t(tip="hata bulma",kalip="grafikli",z="zor",g="P74",kurgu="KG6",islev="Öğrenci her gruptaki öğrenci sayısını yalnız görselden alır.",
+  k="Pelin, 30 arkadaşına okulda günde kaç kez tuvalete gittiklerini sordu ve cevapları bir çubuk grafiğe aktardı. Aktarırken çubuklardan yalnız birini yanlış yükseklikte çizdi. Defterinde şu notlar vardı: \"Hiç gitmeyenler ankete katılanların onda biri. En kalabalık grup, iki kez gidenler.\"\n\n**Pelin'in yanlış çizdiği çubuk ve olması gereken değer hangi seçenekte verilmiştir?**",
+  s=["İki kez – 13","Bir kez – 12","Üç ya da daha çok – 10","Hiç – 7"],
+  cel=[None,"Eksik 4 kişiyi ikinci en uzun çubuğa ekler; bu durumda en kalabalık grup bir kez gidenler olur.",
+       "Eksik 4 kişiyi son çubuğa ekler; 10 kişi, iki kez gidenlerin 9 kişisini geçer ve not yanlış çıkar.",
+       "Yalnız ikinci notu denetler; hiç gitmeyenler 7 kişi olsaydı 30 kişinin onda biri olmazdı."],
+  coz="Grafikteki değerlerin toplamı 3 + 8 + 9 + 6 = 26'dır; ankete 30 öğrenci katıldığına göre bir çubuk 4 eksik çizilmiştir. Hiç gitmeyenler 30'un onda biri, yani 3 kişidir; bu çubuk doğrudur. 4 kişi \"bir kez\" ya da \"üç ya da daha çok\" çubuğuna eklenirse (12 ya da 10) en kalabalık grup iki kez gidenler olmaz. Bu yüzden yanlış çubuk iki kez gidenlerindir; değeri 9 + 4 = 13 olmalıdır.")
+
 
 t(tip="varsayım",kalip="bağlam",z="zor",
   k="Sınıfta \"Bir öğrenci bir hafta boyunca ihtiyacından çok daha az su içerse ne olur?\" sorusu tartışıldı. Öğretmen, öğrencilerden boşaltım sistemiyle ilgili bilgilerini kullanmalarını istedi.\n\n**Bu varsayıma göre gözlenmesi beklenen değişim aşağıdakilerden hangisidir?**",
@@ -620,16 +622,15 @@ t(tip="varsayım",kalip="bağlam",z="zor",
        "Böbrekler durmaz; ayrıca deri atıkların yalnız küçük bir kısmını atabilir."],
   coz="Vücuda az su girdiğinde böbrekler vücuttaki suyu korumak için daha az su içeren idrar oluşturur; idrar azalır ve koyulaşır. Atıkların daha az suyla uzaklaştırılması böbreklerin işini zorlaştırır. Bu nedenle su ihtiyacı her gün düzenli olarak karşılanmalıdır.")
 
-t(tip="karşılaştırma",kalip="görselli",z="orta",g="P27",
-  k="Çok sıcak bir günde okul bahçesinde oynayan iki öğrencinin durumu resimlendi.\n\n**Resimdeki öğrenciler karşılaştırıldığında aşağıdakilerden hangisi söylenebilir?**",
-  s=["2. öğrenci terle kaybettiği suyu yerine koyduğu için boşaltım sistemini daha az zorlar.",
-     "1. öğrenci daha çok terlediği için böbrekleri daha az çalışır ve daha sağlıklıdır.",
-     "İki öğrenci aynı ortamda oynadığı için davranışlarının boşaltım sistemine etkisi aynıdır.",
-     "2. öğrenci gölgede durduğu için vücudundan hiç su kaybetmez."],
-  cel=[None,"Çok terleyip su içmemek, vücudun susuz kalmasına ve böbreklerin zorlanmasına yol açar.",
-       "Aynı ortamda olsalar da biri su içip gölgede dinlenmekte, diğeri susuz kalmaktadır.",
-       "Gölgede dinlenmek su kaybını azaltır ama ortadan kaldırmaz; 2. öğrenci de terler."],
-  coz="Sıcak havada iki öğrenci de terle su kaybeder. 1. öğrenci çok terlediği hâlde su içmemektedir; vücudu susuz kalır ve böbrekler atıkları daha az suyla atmak zorunda kalır. 2. öğrenci gölgede kısa bir mola verip su içerek kaybettiği suyu yerine koymaktadır. Bu nedenle 2. öğrencinin davranışı boşaltım sisteminin sağlığına daha uygundur.")
+GEM["P75"]=("Two equal panels side by side, each showing the empty office desk of a different person at the end of the working day, same desk type, evening light, nobody present. Panel 1: a large transparent water bottle that is almost empty, a drinking glass with a little water, an apple core on a small plate, walking shoes under the desk. Panel 2: an identical large transparent water bottle that is completely full and still sealed, two empty crumpled salty snack bags with crumbs, two empty plain soft-drink cans, a game controller lying in front of the monitor. No people. No text, letters, numbers, logos or brand marks; leave an empty band under the panels.",["1. masa","2. masa"])
+t(tip="gözlem yorumlama",kalip="görselli",z="orta",g="P75",kurgu="KG3",islev="Öğrenci masalardaki su, yiyecek ve içecek izlerini yalnız görselden alır.",
+  k="Bir ofiste sağlıklı yaşam çalışması yapan Efe, mesai bitince iki çalışanın masasını olduğu gibi çizdi. Çalışanları gün içinde görmediği için yalnız masalarda gördüklerinden çıkarım yapacak.\n\n**Efe'nin çizimdeki ipuçlarına dayanarak yapabileceği çıkarım hangisidir?**",
+  s=["2. masadaki kişi gün içinde şişesindeki suyu içmemiştir.","2. masadaki kişinin böbrekleri görevini yapamamaktadır.","1. masadaki kişi gün boyunca hiç tuz almamıştır.","1. masadaki kişi tuvalet ihtiyacını hiç ertelememiştir."],
+  cel=[None,"Uygun olmayan alışkanlıktan doğrudan organın bozulduğu sonucunu çıkarır; masada bunu gösteren bir ipucu yoktur.",
+       "Tuzlu paket görmeyince tuz alınmadığını varsayar; kişinin öğünlerde ne yediği çizimden bilinemez.",
+       "Suyun içilmiş olmasını tuvalet alışkanlığına genişletir; çizimde bununla ilgili bir ize rastlanmaz."],
+  coz="Çıkarımın çizimdeki bir ipucuna dayanması gerekir. 2. masadaki su şişesi dolu ve kapağı açılmamıştır; bu yüzden kişinin bu şişeden su içmediği söylenebilir. Böbreklerin çalışması, gün boyunca alınan tuz ya da tuvalet alışkanlığı masadaki eşyalardan anlaşılamaz; bunlar için ayrı bilgi toplanmalıdır.")
+
 
 t(tip="hata bulma",kalip="uzun şıklı",z="zor",
   k="Sağlık kulübü bültenine yazı hazırlayan Hira'nın metnindeki cümlelerden biri bilimsel olarak hatalıdır:\n(1) Yeterli su içmek, böbreklerin atıkları vücuttan uzaklaştırmasını kolaylaştırır. (2) Susama hissi vücudun suya ihtiyaç duyduğunun geç bir işaretidir; bu yüzden susamayı beklemeden su içilmelidir. (3) Gazlı ve şekerli içecekler suyun yerini tutar, bu yüzden su yerine tüketilebilir. (4) Spor yaparken terle kaybedilen su yerine konmalıdır.\n\n**Hira'nın metnindeki hatalı cümle ve doğru düzeltmesi hangi seçenekte verilmiştir?**",
@@ -654,7 +655,7 @@ t(tip="hipotez sınama",kalip="grafikli",z="zor",g="P28",
   coz="Kampanyadan sonra cips (120'den 70'e) ve gazlı içecek (100'den 60'a) satışı azalmış, şişe su (80'den 140'a) ve meyve (40'tan 75'e) satışı artmıştır; veriler hipotezi destekler. Ancak iki ay arasında hava sıcaklığı gibi başka etkenler de değişmiş olabilir; bu yüzden sonuç kesin bir kanıt sayılmaz. 'Kesin olarak kanıtlar' çeldiricisi, desteklemek ile kanıtlamayı karıştıran öğrenciyi yakalar.")
 
 t(tip="karar-tercih",kalip="görselli",z="orta",g="P29",
-  k="Okul koridorundaki su sebilinin bir haftadır boş ve bozuk olduğunu fark eden öğrenci temsilcisi Kuzey, bu durumla ilgili ne yapacağını düşünüyor.\n\n**Kuzey'in boşaltım sisteminin sağlığını da göz önünde bulundurarak yapacağı en uygun davranış hangisidir?**",
+  k="Okul koridorundaki su sebilinin bir haftadır bozuk olduğunu fark eden öğrenci temsilcisi Kuzey, bu durumla ilgili ne yapacağını düşünüyor.\n\n**Kuzey'in boşaltım sisteminin sağlığını da göz önünde bulundurarak yapacağı en uygun davranış hangisidir?**",
   s=["Durumu okul yönetimine bildirmek ve sorun giderilene kadar öğrencilere evden su şişesi getirmelerini önermek",
      "Sebil onarılana kadar öğrencilere kantinden gazlı içecek almalarını önermek",
      "Sebil bozuk olduğu için okulda bir süre su içilmemesinin sakıncası olmadığını söylemek",
@@ -676,7 +677,7 @@ t(tip="olumsuz kök",kalip="uzun şıklı",z="orta",
   coz="Bilgi kaydetmenin amacı, doğrulanan bilgilerin kaynaklarıyla birlikte düzenli biçimde saklanmasıdır. Doğrulanmamış bir bilgi, doğrulanmış bilgilerle aynı listeye ayırt edilmeden yazılırsa yanlış bilginin doğruymuş gibi kullanılmasına yol açabilir. Diğer üç uygulama, bilginin kontrol edilebilir ve düzenli kaydedilmesini sağlar.")
 
 t(tip="karşılaştırma",kalip="görselli",z="zor",g="P30",
-  k="Sağlıklı yaşam haftasında üç öğrenci, bazı alışkanlıklarını bir tabloya yazdı.\n\n**Tablodaki verilere göre aşağıdaki değerlendirmelerden hangisi doğrudur?**",
+  k="Sağlıklı yaşam haftasında üç arkadaş, boşaltım sistemlerini ne kadar koruduklarını görmek istedi. Günlük ve haftalık alışkanlıklarını aynı tabloya yazıp birbirlerine öneri verdiler.\n\n**Tablodaki verilere göre aşağıdaki değerlendirmelerden hangisi doğrudur?**",
   s=["Cem yeterli su içse de tuzlu atıştırmalık tüketimini azaltmalıdır; Barış ise su, ekran ve spor alışkanlıklarının tümünü değiştirmelidir.",
      "Ayşe'nin alışkanlıkları, üç öğrenci içinde boşaltım sisteminin sağlığı açısından en az uygun olanıdır.",
      "Cem'in alışkanlıklarında boşaltım sisteminin sağlığı açısından değiştirmesi gereken hiçbir şey yoktur.",
@@ -684,7 +685,7 @@ t(tip="karşılaştırma",kalip="görselli",z="zor",g="P30",
   cel=[None,"Ayşe en çok su içen, tuzlu atıştırmalığı en az tüketen, ekran süresi en kısa ve en çok spor yapan öğrencidir.",
        "Cem her gün tuzlu atıştırmalık tüketmektedir; bu alışkanlık böbreklerin işini zorlaştırır.",
        "Barış günde yalnız 3 bardak su içmekte, her gün tuzlu atıştırmalık tüketmekte ve hiç spor yapmamaktadır."],
-  coz="Ayşe'nin alışkanlıkları en uygun olanıdır. Cem yeterli su içmekte ve spor yapmaktadır ama her gün tuzlu atıştırmalık tüketmektedir. Barış az su içmekte, her gün tuzlu atıştırmalık tüketmekte, günde 5 saat ekran başında kalmakta ve hiç spor yapmamaktadır. Bu nedenle Barış'ın birden çok alışkanlığını birlikte değiştirmesi gerekir.")
+  coz="Ayşe'nin alışkanlıkları en uygun olanıdır. Cem yeterli su içmekte ve spor yapmaktadır ama her gün tuzlu atıştırmalık tüketmektedir. Barış az su içmekte, her gün tuzlu atıştırmalık tüketmekte, günde 5 saat ekran başında kalmakta ve hiç spor yapmamaktadır. Bu nedenle Barış'ın birden çok alışkanlığını birlikte değiştirmesi gerekir.",kurgu="KG8",islev="Öğrenci öğrencilerin alışkanlıkları bilgisini yalnız görselden alır.")
 
 t(tip="gözlem yorumlama",kalip="görselli",z="orta",g="P31",
   k="Bayram ziyaretinde misafir olarak gittiği evde Yiğit, kurulan akşam sofrasını dikkatle inceledi. Sofra yukarıdan resimlendi.\n\n**Resimdeki sofra boşaltım sisteminin sağlığı açısından değerlendirildiğinde en belirgin sorun hangisidir?**",
@@ -705,13 +706,14 @@ t(tip="deney tasarımı",kalip="bağlam",z="zor",
        "Karşılaştırma grubu olmadan hatırlatıcının etkisi anlaşılamaz; az sayıda öğrenciyle tüm okula genelleme de yapılamaz."],
   coz="Deneyde bağımsız değişken hatırlatıcının kurulup kurulmamasıdır; bağımlı değişken ise içilen su miktarıdır. Bir grup hatırlatıcı kurmalı, diğer grup karşılaştırma için kurmamalıdır. Yaş, etkinlik düzeyi ve suya ulaşma imkânı gibi içilen suyu etkileyebilecek diğer değişkenler iki grupta benzer tutulmalı, ölçüm de aynı yöntemle yapılmalıdır.")
 
-t(tip="kaynak değerlendirme",kalip="görselli",z="kolay",g="P32",
-  k="Boşaltım sisteminin sağlığı üzerine bir rapor hazırlayan Asya, bilgi toplamak için aile hekimini ziyaret etti.\n\n**Resimde Asya'nın bilgiye ulaşmak için kullandığı yöntem aşağıdakilerden hangisidir?**",
-  s=["Alan uzmanıyla görüşme","Basılı kaynak tarama","Genel ağda arama yapma","Deney yapma"],
-  cel=[None,"Resimde kitap ya da dergi incelenmemektedir.",
-       "Resimde bilgisayar ya da telefonla arama yapılmamaktadır.",
-       "Resimde bir deney düzeneği yoktur; Asya hekime sorular sormaktadır."],
-  coz="Resimde Asya, elinde not defteri ve ses kayıt cihazıyla aile hekimine sorular sormaktadır. Bu, bilgiye ulaşmak için kullanılan araçlardan biri olan alan uzmanıyla görüşmedir. Görüşmede alınan notlar tarih ve kişinin unvanıyla birlikte kaydedilirse bilgi sonradan kontrol edilebilir.")
+t(tip="kaynak değerlendirme",kalip="bağlam",z="kolay",kurgu="KG18",
+  k="Asya'nın teyzesine telefonla şu ileti geldi: \"Böbreklerinizi üç günde temizleyen bitki çayı! Boşaltım sistemi vücut için çok önemlidir. Kullananlar çok memnun. Son 20 kutu, hemen sipariş verin!\" Asya, iletinin bilgilendirmek için değil satış yapmak için yazıldığını teyzesine göstermek istiyor.\n\n**Asya bunun için iletinin hangi bölümünü göstermelidir?**",
+  s=["\"Son 20 kutu, hemen sipariş verin!\"","\"Kullananlar çok memnun.\"","\"Boşaltım sistemi vücut için çok önemlidir.\"","\"Böbreklerinizi üç günde temizleyen bitki çayı!\""],
+  cel=[None,"Kanıtsız bir görüşü satışın göstergesi sayar; bu cümle iletinin güvenilirliğini zayıflatır ama bir şey satıldığını söylemez.",
+       "İletideki doğru bilgiyi seçer; bu cümle konuyu tanıtır, yazılma amacını göstermez.",
+       "Abartılı iddiaya yönelir; iddianın kanıta gereksinimi vardır ama tek başına alışverişe çağırmaz."],
+  coz="Bir iletinin amacını, okuyandan ne yapmasını istediği gösterir. \"Son 20 kutu, hemen sipariş verin!\" cümlesi okuyanı aceleyle satın almaya çağırır; bu, satış amacını doğrudan ortaya koyar. Üç günde temizleme ve memnuniyet cümleleri kanıt gösterilmeyen iddialardır. Böyle bir bilgi, güvenilir sağlık kaynaklarından ya da bir uzmandan doğrulanmadan kullanılmamalıdır.")
+
 
 t(tip="hipotez sınama",kalip="görselli",z="zor",g="P33",
   k="Basketbol takımındaki Taylan, üç antrenman gününe ait verilerini tabloya yazdı. İdrar rengini, okul hemşiresinin gösterdiği açıktan koyuya 1-8 numaralı renk skalasına göre belirledi.\n\n**Taylan'ın tablosundaki verilerle desteklenen hipotez aşağıdakilerden hangisidir?**",
@@ -724,24 +726,23 @@ t(tip="hipotez sınama",kalip="görselli",z="zor",g="P33",
        "Antrenman süresi 30, 60 ve 90 dakika olduğunda terle kaybedilen su 300, 600 ve 900 mL'dir; süre arttıkça artmıştır."],
   coz="30 ve 90 dakikalık antrenmanlarda terle kaybedilen su kadar su içilmiş ve idrar rengi açık (2) kalmıştır. 60 dakikalık antrenmanda 600 mL su kaybedilmiş ama yalnız 300 mL içilmiş, idrar rengi 5'e koyulaşmıştır. Veriler, terle kaybedilen su yerine konmadığında idrarın koyulaştığı hipotezini destekler.")
 
-t(tip="neden-sonuç",kalip="bağlam",z="kolay",
-  k="Okulda \"Temiz tuvalet, sağlıklı öğrenci\" kampanyası düzenleyen sağlık kulübü, tuvaletlere sabun ve kâğıt havlu konmasını, tuvaletlerin her teneffüs sonrası kontrol edilmesini istedi.\n\n**Bu kampanya boşaltım sisteminin sağlığını nasıl destekler?**",
-  s=["Temiz tuvaletler, öğrencilerin tuvalet ihtiyacını ertelemeden gidermesini kolaylaştırır.",
-     "Sabun kullanımı böbreklerin daha çok idrar üretmesini sağlar.",
-     "Kâğıt havlu kullanımı vücuttaki tuz miktarını azaltır.",
-     "Temiz tuvaletler öğrencilerin daha az su içmesine yardım eder."],
-  cel=[None,"Sabun hijyen sağlar; böbreklerin idrar üretmesini etkilemez.",
-       "Kâğıt havlunun vücuttaki tuz miktarıyla bir ilgisi yoktur.",
-       "Daha az su içmek boşaltım sisteminin sağlığını desteklemez; amaç bu değildir."],
-  coz="Öğrenciler kirli tuvaletleri kullanmak istemediği için tuvalet ihtiyaçlarını erteleyebilir. Temiz, sabunu ve havlusu olan tuvaletler hem hijyeni sağlar hem de öğrencilerin ihtiyaçlarını zamanında gidermesini kolaylaştırır. Böylece idrarın uzun süre tutulması önlenir ve boşaltım sisteminin sağlığı desteklenir.")
+t(tip="neden-sonuç",kalip="bağlam",z="kolay",kurgu="KG17",
+  k="Defne, yazın öğleden sonraları atıştırmalık olarak tuzlu kraker yerine karpuz ve salatalık yemeye başladı. Annesi bu değişikliğin boşaltım sistemini de desteklediğini söyledi.\n\n**Annesinin bu sözünün gerekçesi aşağıdakilerden hangisidir?**",
+  s=["Su oranı yüksek, tuzu az besinlerin seçilmesi","Bu besinlerdeki suyun doğrudan keseye geçmesi","Bu besinlerin böbreğin yerine kanı süzmesi","Bu besinler yenince su içmeye gerek kalmaması"],
+  cel=[None,"Besinlerdeki suyun kana karışmadığını düşünür; su önce kana geçer, sonra böbreklerde süzülür.",
+       "Besinlerin organların görevini üstlendiğini sanır; kanı süzen organ böbrektir.",
+       "Besinlerin su desteğini abartır; sulu besinler katkı sağlar ama su içmenin yerini tutmaz."],
+  coz="Karpuz ve salatalığın büyük bölümü sudur ve tuz oranları düşüktür; tuzlu kraker ise vücuda fazladan tuz alınmasına yol açar. Defne bu değişiklikle daha az tuz ve daha çok su almış olur. Böylece böbreklerin uzaklaştırması gereken fazla tuz azalır, atıkların suyla atılması kolaylaşır. Yine de düzenli su içmek gerekir.")
 
-t(tip="görüş değerlendirme",kalip="görselli",z="kolay",g="P34",
-  k="Okulun \"Sağlıklı yaşam şenliği\" resmedildi. Şenliği izleyen öğrenciler şu görüşleri belirtti:\nOya: \"Şenlikte su içmek için mola verilmesi, terle kaybedilen suyun yerine konmasını sağlar.\"\nPolat: \"Sportif etkinlikler yalnız kasları etkiler, boşaltım sistemiyle bir ilgisi yoktur.\"\nRana: \"Şenlik boyunca tuvalete gitmek zorunda kalmamak için su içmemek gerekir.\"\nSarp: \"Etkinlikler açık havada yapıldığı için vücuttan hiç su kaybı olmaz.\"\n\n**Hangi öğrencinin görüşü resimdeki uygulamayı bilimsel olarak doğru açıklar?**",
-  s=["Oya","Polat","Rana","Sarp"],
-  cel=[None,"Sportif etkinliklerde terle su ve tuz kaybedilir; bu, boşaltım sistemini de ilgilendirir.",
-       "Su içmemek vücudun susuz kalmasına yol açar; tuvalet ihtiyacı ertelenmemeli, giderilmelidir.",
-       "Açık havada hareket eden kişi terle su kaybeder."],
-  coz="Resimde öğrenciler spor yapmakta ve gölgedeki masada su içmek için mola vermektedir. Sportif etkinliklerde terle kaybedilen su bu molalarda yerine konur; bu nedenle Oya'nın görüşü doğrudur. Bahçedeki temiz tuvalet de öğrencilerin ihtiyacını ertelemeden gidermesini sağlar.")
+
+t(tip="görüş değerlendirme",kalip="bağlam",z="orta",kurgu="KG18",
+  k="Pazardan turşu alan dört arkadaş, turşunun boşaltım sistemine etkisini konuşuyor.\nOya: \"Turşunun suyu da sudur, içersek su ihtiyacımızı karşılar.\"\nEmre: \"Turşuyu suda bekletmek tuzunun bir bölümünü azaltır ama yine de az yemeliyiz.\"\nNaz: \"Turşudan sonra çok su içersek tuzun böbreklerle işi kalmaz.\"\nCem: \"Turşu sebzeden yapıldığı için tuzu böbreklere yük olmaz.\"\n\n**Bilimsel bilgilere uygun konuşan öğrenci hangisidir?**",
+  s=["Emre","Oya","Naz","Cem"],
+  cel=[None,"Turşu suyunun çok tuzlu olduğunu atlar; bu sıvı vücuda su kadar fazla tuz da verir.",
+       "Suyun tuzu yok ettiğini düşünür; fazla tuzu kandan süzüp idrarla atan yine böbreklerdir.",
+       "Besinin kaynağına bakıp eklenen tuzu önemsemez; tuzun böbreklere etkisi hangi besinle alındığına göre değişmez."],
+  coz="Suda bekletilen turşunun tuzunun bir bölümü suya geçer; bu yüzden turşu daha az tuzlu olur ama içinde yine tuz kalır. Emre'nin hem azaltma yolunu hem de az yeme gereğini söylemesi doğrudur. Turşu suyu çok tuzludur, su içmek tuzu yok etmez, sebzeye eklenen tuz da böbreklerden atılır; bu nedenle diğer üç görüş yanlıştır.")
+
 
 t(tip="karar-tercih",kalip="görselli",z="zor",g="P35",
   k="Sıcak bir günde tam gün sürecek bir doğa gezisine çıkacak öğrenciler, su içme planlarını tabloya yazdı.\n\n**Boşaltım sisteminin sağlığı açısından tablodaki planlardan hangisi en uygundur?**",
@@ -777,17 +778,18 @@ t(tip="veri yorumlama",kalip="grafikli",z="orta",g="P36",
 O=[]
 def o(**k): O.append(k)
 
-o(tip="örnek olay",z="kolay",g="P37",
-  k="Akşam saatlerinde salonda tablet oyunu oynayan Derin, tuvalete gitme ihtiyacı duyduğu hâlde oyunu bırakmak istemedi. Annesi, Derin'in öğleden beri neredeyse hiç su içmediğini ve tuzlu cips yediğini fark etti.",
-  p=[("Resimde Derin'in boşaltım sisteminin sağlığını olumsuz etkileyen üç davranışını belirleyiniz.",
-      "İdrarını tutup tuvalete gitmeyi ertelemesi; uzun süredir su içmemesi (boş bardak); tuzlu cips yemesi. Uzun süre ekran başında hareketsiz kalması da kabul edilir.",3,
-      "Her doğru belirlenen davranış 1 puandır; 'tablet ekranı gözü yorar' gibi boşaltım sistemiyle ilgisi olmayan davranışlara puan verilmez."),
-     ("Derin'in idrarını tutmasının boşaltım sistemini nasıl etkilediğini açıklayınız.",
-      "Böbrekler idrar oluşturmayı sürdürdüğü için idrar kesesi dolmaya devam eder. İdrarın uzun süre tutulması kesenin aşırı gerilmesine ve boşaltım sisteminin zorlanmasına yol açar.",3,
-      "Kesenin zorlandığını yazıp böbreklerin idrar oluşturmayı sürdürdüğünü belirtmeyen öğrenciye 2 puan; 'idrar geri kana karışır' yazan öğrenciye puan verilmez."),
-     ("Derin'in ekran kullanırken boşaltım sisteminin sağlığını korumak için uygulayabileceği bir günlük plan öneriniz.",
-      "Örnek: Ekran süresini sınırlamak ve her yarım saatte bir ara vermek; aralarda su içmek ve tuvalet ihtiyacını hemen gidermek; tuzlu atıştırmalık yerine meyve yemek; günün bir bölümünde açık havada hareket etmek.",4,
-      "Su, tuvalet ve beslenmeden yalnız ikisine değinen öğrenciye 3 puan; uygulanabilir olmayan genel öneriler ('sağlıklı yaşasın') yazan öğrenciye 1 puan verilir.")])
+o(tip="örnek olay",z="kolay",kurgu="KG4",
+  k="Sınav haftasında kütüphanede çalışan Derin, bir gününü günlüğüne şöyle yazdı:\n08.30 – Kahvaltıda bol zeytin yedim, bir bardak çay içtim.\n09.00-13.00 – Ders çalıştım. 11.00'de tuvalete gitmem gerekti ama yerimi kaptırmamak için bekledim.\n13.00 – Hazır çorba ve gazlı içecekle öğle yemeği yedim.\n13.30-18.00 – Hiç kalkmadan çalıştım.\n18.30 – İdrarımın koyu renkli olduğunu fark ettim.",
+  p=[("Derin'in boşaltım sisteminin sağlığını olumsuz etkileyen üç davranışını günlükten yazınız.",
+      "Gün boyunca su içmemesi (çay ve gazlı içecekle yetinmesi), tuvalet ihtiyacını iki saat ertelemesi, tuzlu yiyecekler (bol zeytin, hazır çorba) tüketmesi. Uzun süre hareketsiz kalması da kabul edilir.",3,
+      "Her doğru davranış 1 puandır; 'ders çalışması' gibi boşaltımla ilgisi kurulmayan cevaplar puan almaz."),
+     ("Derin'in idrar renginin koyulaşmasını böbreklerin çalışmasıyla ilişkilendirerek açıklayınız.",
+      "Vücuda yeterince su alınmadığı için böbrekler atıkları daha az suyla uzaklaştırır. Aynı atık daha az suda bulunduğundan idrar koyu renkli olur.",3,
+      "'Su içmediği için' yazıp idrardaki su ve atık ilişkisini kurmayan öğrenciye 1 puan; ilişkiyi böbrekten söz etmeden kurana 2 puan verilir."),
+     ("Derin'in günlüğündeki iki satırı, çalışma süresini kısaltmadan boşaltım sistemini destekleyecek biçimde yeniden yazınız.",
+      "Örnek: 09.00-13.00 – Yanımda su şişesiyle çalıştım, saat başı birkaç yudum içtim; 11.00'de kısa bir ara verip tuvalete gittim. 13.00 – Ev yemeği ve ayranla, yanında su içerek öğle yemeği yedim.",4,
+      "Her uygun satır 2 puandır; davranışı değiştirip boşaltım sistemiyle ilgisi olmayan bir öneri yazılan satıra 1 puan verilir.")])
+
 
 o(tip="veri analizi",z="orta",g="P38",
   k="Fen kulübü, 30 kişilik bir sınıfta öğrencilerin günde içtiği su miktarını ve yanlarında su şişesi taşıyıp taşımadıklarını araştırdı. Sonuçlar tabloya yazıldı.",
@@ -813,17 +815,18 @@ o(tip="deney tasarımı",z="zor",
       "Örnek: Sonuçları grafikle gösteren bir afiş hazırlanıp okul panosuna asılabilir ya da okul radyosunda kısa bir sunum yapılabilir; duyuruda verilerin kaynağı ve tarihi belirtilmelidir.",3,
       "Uygun bir duyuru yolu önerip verilerin kaynağına ya da tarihine değinmeyen öğrenciye 2 puan verilir.")])
 
-o(tip="örnek olay",z="orta",g="P39",
-  k="Akşam yemeğinde annesinin hazırladığı sofraya oturan Burak, sofradaki yiyecek ve içecekleri dikkatle inceledi. Burak, fen dersinde boşaltım sisteminin sağlığıyla ilgili öğrendiklerini düşündü.",
-  p=[("Resimdeki sofrada boşaltım sisteminin sağlığı açısından uygun olmayan iki durumu yazınız ve nedenlerini açıklayınız.",
-      "Turşu, tuzlu peynir ve tuzluk ile sofrada fazla tuz bulunması: fazla tuz böbreklerin işini zorlaştırır. Su yerine gazlı içecek bulunması: gazlı içecekler suyun yerini tutmaz ve sofrada hiç su yoktur.",4,
-      "İki durumu belirleyip yalnız birinin nedenini açıklayan öğrenciye 3 puan; yalnız bir durumu nedeniyle açıklayan öğrenciye 2 puan verilir."),
-     ("Burak, sofrayı daha sağlıklı hâle getirmek için annesine hangi değişiklikleri önerebilir? İki öneri yazınız.",
-      "Örnek: Sofraya gazlı içecek yerine bir sürahi su konması; turşu ve tuzlu peynir yerine salata ya da mevsim sebzesi konması; yemeklere tadına bakmadan tuz eklenmemesi.",3,
-      "Bir uygun öneri yazan öğrenciye 2 puan; boşaltım sistemiyle ilişkisiz öneri (tabakları değiştirmek) yazana puan verilmez."),
-     ("Burak'ın önerilerini annesine bilimsel bir kaynağa dayanarak sunabilmesi için hangi bilgi toplama araçlarını kullanabileceğini yazınız.",
-      "Örnek: Fen bilimleri ders kitabı, Sağlık Bakanlığının resmî sitesi, aile hekimi ya da okul hemşiresiyle görüşme.",3,
-      "Bir güvenilir araç yazan öğrenciye 2 puan; yalnız sosyal medya ya da reklamları gösteren öğrenciye puan verilmez.")])
+o(tip="problem çözme",z="orta",kurgu="KG13",
+  k="Yemek kulübünde Burak dört kişilik çorba tarifi yazıyor. Tarifte 6 g sofra tuzu, 5 g tuz içeren bir hazır et suyu tableti ve 1 g tuz içeren peynir var. Kulüp danışmanı, bir yetişkinin günlük toplam tuzunun en fazla 5 g olması gerektiğini hatırlatıyor.",
+  p=[("Bir tabak çorbayla alınan tuzu hesaplayınız. Sonucu günlük sınırla karşılaştırınız.",
+      "Tarifteki tuz 6 + 5 + 1 = 12 gramdır; bir tabağa 12 ÷ 4 = 3 g düşer. Tek tabak çorba, günlük 5 gramlık sınırın yarısından fazlasını (%60'ını) doldurur.",4,
+      "Toplam 12 gramı bulup kişi sayısına bölmeyen öğrenciye 1 puan; 3 gramı bulup sınırla karşılaştırmayan öğrenciye 3 puan verilir."),
+     ("Her gün fazla tuz alınmasının böbreklerin çalışmasını nasıl etkileyeceğini açıklayınız.",
+      "Fazla tuz kana geçer; böbrekler bu tuzu süzüp idrarla atmak için daha çok çalışır ve bunun için daha fazla suya gereksinim duyulur.",3,
+      "'Böbrekler yorulur' yazıp fazla tuzun kandan süzülerek atıldığını belirtmeyen öğrenciye 1 puan verilir."),
+     ("Tarifi, bir tabaktaki tuz 1 gramı geçmeyecek biçimde değiştiriniz. Değişikliğinizin yettiğini işlemle gösteriniz.",
+      "Örnek: Tablet çıkarılıp sofra tuzu 3 grama indirilir, lezzet limon ve naneyle artırılır. Toplam tuz 3 + 1 = 4 g olur; bir tabağa 4 ÷ 4 = 1 g düşer.",3,
+      "Uygun bir değişiklik önerip işlemle göstermeyen öğrenciye 1 puan; işlemi doğru olup toplamı 4 gramın üzerinde bırakan öğrenciye 2 puan verilir.")])
+
 
 o(tip="kaynak değerlendirme",z="orta",g="P40",
   k="\"Böbreklerimizi koruyalım\" konulu bir afiş hazırlayacak olan Nisa, bilgi toplamak için kullanabileceği araçları bir tabloda karşılaştırdı.",
@@ -873,21 +876,24 @@ o(tip="problem çözme",z="orta",g="P42",
       "Örnek: Uygulamadan önce ve sonra teneffüste tuvaleti kullanmadan dönen öğrenci sayısı, kuyruk süresi, sabun ve havlu bulunma durumu; öğrencilere tuvalete gitmeyi erteleyip ertelemedikleri sorulabilir.",3,
       "Ölçülebilir bir veri yazıp önce-sonra karşılaştırmasından söz etmeyen öğrenciye 2 puan verilir.")])
 
-o(tip="veri analizi",z="zor",g="P43",
-  k="Ekran süresini ve içtiği suyu yedi gün boyunca kaydeden İlker, verilerini çizgi grafiğinde gösterdi.",
-  p=[("Grafikte ekran süresinin en uzun olduğu gün ile en kısa olduğu günü bulunuz. Bu günlerde içilen su miktarlarını karşılaştırınız.",
-      "Ekran süresi en uzun 5. gündür (6 saat); o gün 3 bardak su içilmiştir. Ekran süresi en kısa 1. gündür (2 saat); o gün 7 bardak su içilmiştir. Ekran süresinin uzun olduğu gün daha az su içilmiştir.",3,
-      "Günleri doğru bulup su miktarlarını karşılaştırmayan öğrenciye 2 puan verilir."),
-     ("Grafikteki iki değişken arasındaki ilişkiyi yazınız. Bu ilişkinin olası bir nedenini açıklayınız.",
-      "Ekran süresi arttıkça içilen su azalmış, ekran süresi azalınca su yeniden artmıştır; ters yönlü bir ilişki vardır. Ekran başında uzun süre kalan kişi oyuna ya da videoya dalarak su içmeyi unutabilir ve hareketsiz kaldığı için susuzluğunu fark etmeyebilir.",4,
-      "İlişkinin yönünü doğru yazıp neden açıklamayan öğrenciye 2 puan; nedeni açıklayıp ilişkinin yönünü yanlış yazana 1 puan verilir."),
-     ("İlker'in bu iki değişken arasında neden-sonuç ilişkisi olduğunu kesin olarak söyleyebilmesi için ne yapması gerekir?",
-      "Tek kişinin bir haftalık verileri ilişkiyi gösterir ama nedeni kanıtlamaz. İlker daha uzun süre ve daha çok kişiyle veri toplamalı ya da ekran süresini bilinçli olarak değiştirip diğer koşulları (hava, etkinlik) sabit tutarak içilen suyu ölçmelidir.",3,
-      "Daha fazla veri toplamayı önerip değişken kontrolünden söz etmeyen öğrenciye 2 puan verilir.")])
+CIZ["P76"]=grafik([1,2,3,4,5,6],[([11,10.5,8.5,8,6,5.5],"Aile ortalaması","-o","#c62828"),([5]*6,"Önerilen en fazla miktar","--","#2e7d32")],
+                  "Hafta","Kişi başına günlük tuz (g)",gen=(5.8,3.0),ylim=(0,12),deger=False)
+o(tip="veri analizi",z="zor",g="P76",kurgu="KG3",islev="Öğrenci haftalık tuz miktarlarını ve önerilen sınırı yalnız görselden alır.",
+  k="Annesinin böbreklerini korumak isteyen İlker, ailesiyle altı haftalık bir \"tuz günlüğü\" tuttu. Aile üçüncü haftanın başında hazır çorbayı bıraktı, beşinci haftanın başında sofradan tuzluğu kaldırdı. İlker, kişi başına düşen günlük tuzu grafiğe aktardı.",
+  p=[("Tuzdaki en büyük iki düşüşün hangi haftalar arasında olduğunu belirleyiniz. Bu düşüşleri ailenin yaptığı değişikliklerle ilişkilendiriniz.",
+      "En büyük düşüşler 2. ve 3. haftalar arasında (10,5 → 8,5; 2 g) ve 4. ve 5. haftalar arasındadır (8 → 6; 2 g). İlki hazır çorbanın bırakılmasıyla, ikincisi tuzluğun sofradan kaldırılmasıyla aynı zamana denk gelir.",4,
+      "Her düşüşü doğru haftalarla bulmak 1, ilgili değişiklikle eşleştirmek 1 puandır."),
+     ("Ailenin hedefe ulaşıp ulaşmadığını grafikteki verilerle değerlendiriniz.",
+      "Ulaşmamıştır. Tuz 11 gramdan 5,5 grama, yani yarıya inmiştir ama altıncı haftada bile 5 gramlık sınırın 0,5 g üzerindedir.",3,
+      "Hedefe ulaşılamadığını sayı kullanmadan yazan öğrenciye 1 puan; azalmaya bakıp 'ulaştı' diyen öğrenciye 0 puan verilir."),
+     ("Bu grafiğin, annenin böbreklerinin daha sağlıklı olduğunu kanıtlayıp kanıtlamayacağını gerekçesiyle açıklayınız.",
+      "Kanıtlamaz. Grafik yalnız alınan tuzu gösterir; tuzun azalması böbreklerin yükünü azaltır ama böbreklerin durumu için ayrıca sağlık incelemesi gerekir. Değerler aile ortalaması olduğundan annenin kendi miktarı da bilinmemektedir.",3,
+      "Kanıtlamayacağını yazıp grafiğin neyi ölçtüğünü belirtmeyen öğrenciye 1 puan; iki gerekçeden birini yazan öğrenciye 3 puan verilir.")])
+
 
 o(tip="planlama",z="orta",g="P44",
   k="7. sınıflar, sıcak bir yaz gününde sabahtan akşama sürecek bir doğa yürüyüşüne çıkacak. Rehber öğretmen, öğrencilerden boşaltım sisteminin sağlığını gözeten bir gezi planı hazırlamalarını istedi.",
-  p=[("Resimdeki öğrencilerden su şişesi olmayanın gezi boyunca karşılaşabileceği sorunu boşaltım sistemiyle ilişkilendirerek açıklayınız.",
+  p=[("Resimde elini alnına götüren öğrencinin su şişesi yoktur. Bu öğrencinin gezi boyunca karşılaşabileceği sorunu boşaltım sistemiyle ilişkilendirerek açıklayınız.",
       "Sıcakta yürürken terle çok su kaybeder; kaybettiği suyu yerine koyamazsa vücudu susuz kalır, idrarı azalır ve koyulaşır, böbrekler atıkları daha az suyla atmak zorunda kalır.",3,
       "Susuz kalacağını yazıp bunun idrara ya da böbreklere etkisini açıklamayan öğrenciye 1 puan verilir."),
      ("Gezi için su içme, beslenme ve tuvalet ihtiyacını kapsayan bir plan hazırlayınız.",
@@ -902,12 +908,12 @@ o(tip="veri analizi",z="orta",g="P45",
   p=[("Selim'in kayıt tablosundaki hangi bilgi bilimsel olarak yanlıştır? Doğrusunu yazınız.",
       "5 Aralık'taki 'İdrar kesesini güçlendirmek için idrar tutulmalıdır.' bilgisi yanlıştır. Doğrusu: İdrar uzun süre tutulmamalıdır; idrarı tutmak keseyi güçlendirmez, aşırı gerer ve boşaltım sistemini zorlar.",4,
       "Yanlış bilgiyi bulup düzeltmeyi yazmayan öğrenciye 2 puan; düzeltmeyi yazıp nedenini açıklamayan öğrenciye 3 puan verilir."),
-     ("Tablodaki kayıtlardan hangisinde kaydetme eksikliği vardır? Bu eksiklik neden sorun oluşturur?",
+     ("Tablodaki kayıtlardan eksik tutulmuş olanı belirleyiniz. Bu eksikliğin araştırmada yol açacağı sorunu açıklayınız.",
       "4 Aralık'taki kayıtta kaynak yazılmamıştır. Kaynağı belli olmayan bir bilginin güvenilirliği ve doğruluğu sonradan kontrol edilemez.",3,
       "Eksik kaydı bulup neden sorun olduğunu açıklamayan öğrenciye 1 puan verilir."),
-     ("Selim'in 5 Aralık'taki bilgiyi kaydetmeden önce hangi adımları izlemesi gerekirdi?",
+     ("Selim'in 5 Aralık'taki bilgiyi kaydetmeden önce izlemesi gereken adımları sırasıyla yazınız.",
       "Video yorumunun güvenilir bir kaynak olmadığını fark edip bilgiyi ders kitabı ya da resmî sağlık kurumlarının siteleri gibi güvenilir kaynaklarla karşılaştırmalı, okul hemşiresine danışarak doğrulamalı, ancak ondan sonra kaydetmeliydi.",3,
-      "Doğrulama gerektiğini yazıp nasıl doğrulanacağını belirtmeyen öğrenciye 2 puan verilir.")])
+      "Doğrulama gerektiğini yazıp nasıl doğrulanacağını belirtmeyen öğrenciye 2 puan verilir.")],kurgu="KG4",islev="Öğrenci kayıtlardaki bilgi ve kaynaklar bilgisini yalnız görselden alır.")
 
 o(tip="gözlem yorumlama",z="kolay",g="P46",
   k="Okulun spor şenliğinde bayrak yarışı düzenlendi. Öğretmenler, yarış aralarında öğrencilerin gölgedeki su istasyonuna gitmesini istedi.",
@@ -921,17 +927,18 @@ o(tip="gözlem yorumlama",z="kolay",g="P46",
       "Sportif ve sosyal etkinlikler kişiyi hareket ettirir, ekran başında geçen süreyi azaltır ve düzenli su içme alışkanlığını destekler. Teknoloji bağımlılığında ise kişi uzun süre hareketsiz kalabilir, su içmeyi ve tuvalete gitmeyi erteleyebilir.",3,
       "Yalnız sportif etkinliklerin katkısını yazıp karşılaştırma yapmayan öğrenciye 2 puan verilir.")])
 
-o(tip="görüş değerlendirme",z="orta",
-  k="Sınıfta \"Su içmek için susamayı beklemek gerekir mi?\" sorusu tartışıldı.\nKaya: \"Vücudumuz suya ihtiyaç duyunca bizi susatarak uyarır; susamadan su içmek gereksizdir.\"\nLeyla: \"Susama geç bir uyarıdır; özellikle sıcakta ve spor yaparken susamayı beklemeden düzenli su içmeliyiz.\"",
-  p=[("Hangi öğrencinin görüşü bilimsel olarak doğrudur? Gerekçenizi yazınız.",
-      "Leyla'nın görüşü doğrudur. Susama hissi, vücut su kaybetmeye başladıktan bir süre sonra ortaya çıkan geç bir uyarıdır. Susamayı beklemek, vücudun bir süre susuz kalmasına ve böbreklerin atıkları daha az suyla atmasına yol açar.",4,
-      "Doğru öğrenciyi seçip gerekçe yazmayan öğrenciye 1 puan; gerekçeyi açıklayıp boşaltım sistemiyle ilişkilendirmeyen öğrenciye 3 puan verilir."),
-     ("Kaya'nın görüşünü bilimsel olarak düzelten bir cümle yazınız.",
-      "Örnek: Susama vücudun suya ihtiyacının geç bir işaretidir; bu yüzden susamayı beklemeden gün içinde düzenli aralıklarla su içmeliyiz.",3,
-      "Kaya'nın yanlış olduğunu yazıp düzeltme cümlesi kurmayan öğrenciye 1 puan verilir."),
-     ("İki öğrencinin tartışmayı bilimsel bir sonuca bağlayabilmesi için hangi bilgi toplama yollarını kullanabileceğini yazınız.",
-      "Örnek: Fen bilimleri ders kitabını incelemek, Sağlık Bakanlığının resmî sitesini okumak, okul hemşiresi ya da aile hekimiyle görüşmek; bulunan bilgileri birbiriyle karşılaştırıp doğrulamak.",3,
-      "Bir güvenilir yol yazan öğrenciye 2 puan; doğrulama adımından söz etmeden iki yol yazan öğrenciye 2 puan verilir.")])
+o(tip="kaynak değerlendirme",z="orta",kurgu="KG18",
+  k="Kaya, araştırma ödevi için bir yapay zekâ sohbet uygulamasına boşaltım sisteminin sağlığını sordu. Uygulama kaynak göstermeden şu cevabı verdi: \"Herkes günde tam 12 bardak su içmelidir. Gazlı içecekler su ihtiyacının tamamını karşılar. Tuvalet ihtiyacı uzun süre ertelenmemelidir.\" Kardeşi Leyla, \"Uygulama yazdıysa doğrudur, ödevine geçir.\" dedi.",
+  p=[("Cevaptaki üç cümleden bilimsel olarak uygun olanı ve hatalı olan iki cümleyi belirleyiniz. Hatalı cümlelerin nedenini yazınız.",
+      "Uygun cümle, tuvalet ihtiyacının uzun süre ertelenmemesidir. Su miktarı cümlesi hatalıdır, çünkü ihtiyaç yaşa, etkinliğe ve sıcaklığa göre değişir. Gazlı içecek cümlesi hatalıdır, çünkü şekerli gazlı içecekler suyun yerini tutmaz.",4,
+      "Uygun cümleyi seçmek 1, hatalı cümleleri seçmek 1, her doğru gerekçe 1 puandır."),
+     ("Leyla'nın görüşünü bilgi kaynağının güvenilirliği açısından değerlendiriniz.",
+      "Görüş uygun değildir. Uygulama yanlış bilgi de üretebilir; kaynak göstermediği için bilginin nereden geldiği kontrol edilemez. Bilgi doğrulanmadan ödeve yazılmamalıdır.",3,
+      "Görüşü uygun bulmayıp gerekçe olarak yalnız 'uygulama yanlış yapabilir' yazan öğrenciye 2 puan verilir."),
+     ("Kaya'nın bu cevabı ödevinde kullanmadan önce izlemesi gereken iki doğrulama basamağını yazınız.",
+      "Bilgiyi ders kitabı ya da resmî sağlık kurumlarının sitesi gibi güvenilir kaynaklarla karşılaştırmalı; çelişen bilgiyi okul hemşiresi ya da aile hekimi gibi bir uzmana sormalı ve kullandığı kaynağı ödevine yazmalıdır.",3,
+      "Bir basamağı doğru yazan öğrenciye 2 puan; aynı soruyu uygulamaya yeniden sormayı öneren öğrenciye o basamak için puan verilmez.")])
+
 
 o(tip="örnek olay",z="zor",g="P47",
   k="Okul kütüphanesinde boşaltım sisteminin sağlığıyla ilgili rapor hazırlayan bir grup öğrenci, okulu ziyaret eden aile hekimiyle de görüştü. Grup; ders kitabı, bir resmî kurum sitesi ve hekimden aldığı bilgileri bir defterde topluyor.",

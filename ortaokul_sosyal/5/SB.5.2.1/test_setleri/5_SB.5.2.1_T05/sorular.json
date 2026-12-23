@@ -15,7 +15,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + yön",
-   "kok": "Doğa gezisinde Ece, pusulayla kuzey yönünü buluyor ve yüzünü kuzeye dönüyor.\n\nBu durumda Ece'nin sağ kolu hangi yönü gösterir?",
+   "kok": "Doğa gezisinde Ece, pusulayla kuzey yönünü buluyor ve yüzünü kuzeye dönüyor.\n\n<b>Bu durumda Ece'nin sağ kolu hangi yönü gösterir?</b>",
    "secenekler": [
     "Batı",
     "Doğu",
@@ -27,11 +27,11 @@
    "veri": "",
    "sonuc": "Yüzü kuzeye dönük olan Ece'nin sağ kolu doğuyu gösterir. Cevap B.",
    "celdiriciler": {
-    "A": "Batı sol koldur.",
-    "C": "Güney arkada kalır.",
-    "D": "Kuzeydoğu ara yöndür, sağ kol tam doğuyu gösterir."
+    "A": "Sağ ile sol kolu karıştırır; batı soldadır.",
+    "C": "Güney arkada kalır; sağ kolu arka yön sanır.",
+    "D": "Sağ kolu iki yönün arasında sanır; kol tam doğuyu gösterir."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip4d",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -51,7 +51,11 @@
    "no": 1,
    "ogrenme_ciktisi": "SB.5.2.1 Yaşadığı ilin göreceli konum özelliklerini algılayabilme",
    "kaynak": "Program SB.5.2.1 · Yaşadığı ilin göreceli konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG16",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldirici gerekçeleri yetersizdi",
+   "yama": "ff8837c2"
   },
   {
    "zorluk": "kolay",
@@ -59,31 +63,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "görselli",
-   "kok": "Bir harita bulmacasında dört il farklı renklere boyanıp numaralandırılmış.\n\nGöreceli konumu \"Batısında Ege Denizi bulunur.\" cümlesiyle anlatılabilecek il hangi numaralıdır?",
+   "kalip": "görselli + kuşbakışı",
+   "kok": "Muhtar, köyün girişine göreceli konumu anlatan bir tabela astıracak. Köy ve çevresi yukarıdan bakılarak çizilmiştir.\n\n<b>Tabelaya hangi cümle yazılmalıdır?</b>",
    "secenekler": [
-    "1",
-    "2",
-    "3",
-    "4"
+    "Köyümüz, dağın güneyinde ve gölün doğusundadır.",
+    "Köyümüz, dağın doğusunda ve gölün kuzeyindedir.",
+    "Köyümüz, ormanın doğusunda ve yolun güneyindedir.",
+    "Köyümüz, dağın kuzeyinde ve gölün batısındadır."
    ],
-   "cevap": "C",
-   "ilke": "Ege Denizi Türkiye'nin batısındadır; bu denize kıyısı olan illerin batısında deniz bulunur.",
+   "cevap": "A",
+   "ilke": "Bir yerin yönü, hangi yere göre söylendiğine bağlıdır.",
    "veri": "",
-   "sonuc": "3 numaralı il ülkenin batı kıyısındadır; batısında Ege Denizi vardır. Cevap C.",
+   "sonuc": "Dağ köyün kuzeyindedir; öyleyse köy dağın güneyindedir. Göl köyün batısındadır; öyleyse köy gölün doğusundadır. Cevap A.",
    "celdiriciler": {
-    "A": "1 Karadeniz kıyısındadır.",
-    "B": "2 Akdeniz kıyısındadır.",
-    "D": "4'ün denize kıyısı yoktur."
+    "B": "Dağ ile gölün yerlerini birbirine karıştırır.",
+    "C": "Orman ile yolun köye göre yönünü köyün yönü sanır.",
+    "D": "Dağın ve gölün köye göre yönünü yazar, tersini düşünmez."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3f",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
    "surec_bileseni": "a",
    "beceri": "KB2.4 çözümleme",
    "tur": "T02",
-   "gorsel": "gorseller/T05_02.svg",
+   "gorsel": "gorseller/SB.5.2.1_T05_02_v2.jpg",
    "ek_uyaran": [
     "gorsel"
    ],
@@ -96,7 +100,21 @@
    "no": 2,
    "ogrenme_ciktisi": "SB.5.2.1 Yaşadığı ilin göreceli konum özelliklerini algılayabilme",
    "kaynak": "Program SB.5.2.1 · Yaşadığı ilin göreceli konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG16",
+   "baglam_alani": "dağ köyü",
+   "gorsel_islev": "Öğrenci dağın, gölün, ormanın ve yolun yerini yalnız görselden alır.",
+   "gorsel_etiketleri": [
+    "K = sağ üst köşede kuzeyi (yukarıyı) gösteren yön oku",
+    "Dağ = üst ortadaki dağ",
+    "Göl = soldaki göl",
+    "Orman = sağdaki orman",
+    "Yol = alttaki yol",
+    "Köy = ortadaki evler"
+   ],
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "dört denizli harita üç soruda kullanılıyordu",
+   "yama": "ff8837c2"
   },
   {
    "zorluk": "orta",
@@ -105,7 +123,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "bağlam + ortak özellik",
-   "kok": "Konya'nın komşuları Afyonkarahisar, Aksaray, Ankara, Antalya, Eskişehir, Isparta, Karaman, Mersin ve Niğde'dir. Kayseri'nin komşuları ise Adana, Kahramanmaraş, Nevşehir, Niğde, Sivas ve Yozgat'tır.\n\nBu listelere göre aşağıdaki illerden hangisi hem Konya'nın hem de Kayseri'nin komşusudur?",
+   "kok": "Konya'nın komşuları Afyonkarahisar, Aksaray, Ankara, Antalya, Eskişehir, Isparta, Karaman, Mersin ve Niğde'dir. Kayseri'nin komşuları ise Adana, Kahramanmaraş, Nevşehir, Niğde, Sivas ve Yozgat'tır.\n\n<b>Bu listelere göre aşağıdaki illerden hangisi hem Konya'nın hem de Kayseri'nin komşusudur?</b>",
    "secenekler": [
     "Aksaray",
     "Sivas",
@@ -117,11 +135,11 @@
    "veri": "",
    "sonuc": "Niğde her iki listede de yer alır. Aksaray ve Karaman yalnız Konya'nın, Sivas yalnız Kayseri'nin komşusudur. Cevap C.",
    "celdiriciler": {
-    "A": "Aksaray yalnız Konya'nın komşusudur.",
-    "B": "Sivas yalnız Kayseri'nin komşusudur.",
-    "D": "Karaman yalnız Konya'nın komşusudur."
+    "A": "Aksaray yalnız Konya'nın listesindedir; ikinci listeyi kontrol etmez.",
+    "B": "Sivas yalnız Kayseri'nin listesindedir; ilk listeyi kontrol etmez.",
+    "D": "Karaman yalnız Konya'nın listesindedir; yakınlığa göre tahmin eder."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3g",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -131,7 +149,11 @@
    "no": 3,
    "ogrenme_ciktisi": "SB.5.2.1 Yaşadığı ilin göreceli konum özelliklerini algılayabilme",
    "kaynak": "Program SB.5.2.1 · Yaşadığı ilin göreceli konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG1",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldirici gerekçeleri yetersizdi",
+   "yama": "ff8837c2"
   },
   {
    "zorluk": "orta",
@@ -140,7 +162,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "öncüllü + grafikli",
-   "kok": "Ders kitabında bazı illerin sınır komşusu olan ülke sayıları bir grafikle gösteriliyor.\n\nI. Grafikteki bütün iller başka bir ülkeyle sınır komşusudur.\nII. Iğdır'ın sınır komşusu olan ülke sayısı Edirne'ninkinden fazladır.\nIII. Hatay ile Van'ın sınır komşusu olan ülke sayıları eşittir.\n\nGrafikteki ülke sayılarından bu yargılardan hangilerine ulaşılabilir?",
+   "kok": "Ders kitabında bazı illerin sınır komşusu olan ülke sayıları bir grafikle gösteriliyor.\n\nI. Grafikteki bütün iller başka bir ülkeyle sınır komşusudur.\nII. Iğdır'ın sınır komşusu olan ülke sayısı Edirne'ninkinden fazladır.\nIII. Hatay ile Van'ın sınır komşusu olan ülke sayıları eşittir.\n\n<b>Grafikteki ülke sayılarından bu yargılardan hangilerine ulaşılabilir?</b>",
    "secenekler": [
     "Yalnız I",
     "Yalnız II",
@@ -152,11 +174,11 @@
    "veri": "",
    "sonuc": "Konya'nın sınır komşusu ülkesi yoktur (I yanlış). 3 > 2 (II). Hatay ve Van birer ülkeyle sınırdır (III). Cevap D.",
    "celdiriciler": {
-    "A": "Konya'nın değeri 0'dır.",
-    "B": "III de doğrudur.",
-    "C": "I yanlıştır."
+    "A": "Konya'nın sütununun 0 olduğunu gözden kaçırır.",
+    "B": "Hatay ve Van sütunlarının eşit olduğunu fark etmez.",
+    "C": "0 değerini de bir ülke sayar, I'i doğru sanır."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip5a",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -176,7 +198,11 @@
    "no": 4,
    "ogrenme_ciktisi": "SB.5.2.1 Yaşadığı ilin göreceli konum özelliklerini algılayabilme",
    "kaynak": "Program SB.5.2.1 · Yaşadığı ilin göreceli konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG3",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldirici gerekçeleri yetersizdi",
+   "yama": "ff8837c2"
   },
   {
    "zorluk": "orta",
@@ -184,44 +210,85 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "görselli + ipucu",
-   "kok": "Antalya ve komşularının gösterildiği haritada dört il numaralandırılmış. Bilmece oyununda Mete, bir ili şu ipuçlarıyla anlatıyor:\n\n• Antalya'nın komşusuyum.\n• Benim de denize kıyım var.\n• Antalya'nın doğusundayım.\n\nMete'nin anlattığı il hangi numarayla gösterilmiştir?",
+   "kalip": "tablolu + bağlam",
+   "kok": "Bir kargo şirketi yeni deposu için il seçecek. Üç koşulu var: Depo denize kıyısı olan bir ilde olacak, ilin en az beş komşu ili bulunacak ve Ankara'ya uzaklığı 500 km'yi geçmeyecek.\n\n<b>Tablodaki illerden hangisi üç koşulu da sağlar?</b>",
    "secenekler": [
-    "1",
-    "2",
-    "3",
-    "4"
+    "Trabzon",
+    "Konya",
+    "Samsun",
+    "Kırşehir"
    ],
-   "cevap": "D",
-   "ilke": "Birden çok göreceli konum bilgisi birlikte kullanılarak bir il bulunabilir.",
+   "cevap": "C",
+   "ilke": "Birden çok koşul varsa her seçenek bütün koşullarla tek tek sınanır.",
    "veri": "",
-   "sonuc": "Denize kıyısı olan komşular 1 ve 4'tür. Bunlardan Antalya'nın doğusunda kalan 4'tür. Cevap D.",
+   "sonuc": "Kıyısı olanlar Samsun ve Trabzon'dur. Trabzon'un 4 komşusu vardır ve uzaklığı 500 km'den çoktur. Samsun'un 5 komşusu vardır, uzaklığı 410 km'dir. Cevap C.",
    "celdiriciler": {
-    "A": "1 kıyı ilidir ama batıdadır.",
-    "B": "2'nin denize kıyısı yoktur.",
-    "C": "3'ün denize kıyısı yoktur."
+    "A": "Yalnız kıyıya bakar; komşu sayısı da uzaklığı da uymaz.",
+    "B": "Komşu sayısına ve uzaklığa bakar, denize kıyısı olmadığını atlar.",
+    "D": "En yakın ili seçer, kıyı koşulunu unutur."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip2b",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
    "surec_bileseni": "a",
    "beceri": "KB2.4 çözümleme",
    "tur": "T02",
-   "gorsel": "gorseller/T05_05.svg",
+   "gorsel": "gorseller/T05_05_g2.svg",
    "ek_uyaran": [
     "gorsel"
    ],
    "cizim": {
-    "tur": "yakın harita",
-    "tarif": "Antalya ve komşuları (V25)",
-    "kaynak": "vektör ders kitabı görseli + metin katmanı",
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Dört ilin konum bilgileri",
+     "basliklar": [
+      "İl",
+      "Denize kıyısı",
+      "Komşu il sayısı",
+      "Ankara'ya uzaklık (yaklaşık)"
+     ],
+     "satirlar": [
+      [
+       "Konya",
+       "Yok",
+       "9",
+       "260 km"
+      ],
+      [
+       "Samsun",
+       "Var",
+       "5",
+       "410 km"
+      ],
+      [
+       "Trabzon",
+       "Var",
+       "4",
+       "740 km"
+      ],
+      [
+       "Kırşehir",
+       "Yok",
+       "5",
+       "185 km"
+      ]
+     ]
+    },
+    "cizen": "kod",
     "sizdirma": "yok"
    },
    "no": 5,
    "ogrenme_ciktisi": "SB.5.2.1 Yaşadığı ilin göreceli konum özelliklerini algılayabilme",
    "kaynak": "Program SB.5.2.1 · Yaşadığı ilin göreceli konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG8",
+   "baglam_alani": "kargo deposu",
+   "gorsel_islev": "Öğrenci üç koşulun verisini yalnız tablodan alır.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "Antalya haritası üç soruda kullanılıyordu",
+   "yama": "ff8837c2"
   },
   {
    "zorluk": "orta",
@@ -230,23 +297,23 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "bağlam + çıkarım",
-   "kok": "Sınıfta Kayseri'nin göreceli konumu konuşulurken Zehra \"Kayseri, Ankara'nın güneydoğusundadır.\" demiştir. Emir ise \"Kayseri, Adana'nın kuzeyindedir.\" demiştir. Öğretmen, iki öğrencinin de doğru söylediğini belirtmiştir.\n\nBu durumdan aşağıdaki sonuçlardan hangisine ulaşılabilir?",
+   "kok": "Sınıfta Kayseri'nin göreceli konumu konuşulurken Zehra \"Kayseri, Ankara'nın güneydoğusundadır.\" demiştir. Emir ise \"Kayseri, Adana'nın kuzeyindedir.\" demiştir. Öğretmen, iki öğrencinin de doğru söylediğini belirtmiştir.\n\n<b>Bu durumdan aşağıdaki sonuçlardan hangisine ulaşılabilir?</b>",
    "secenekler": [
-    "Bir yerin göreceli konumu, hangi yere göre anlatıldığına bağlı olarak değişir.",
-    "Kayseri'nin haritadaki yeri yıllar içinde değişmiştir.",
-    "Yönler, her ilde farklı adlarla söylenir.",
-    "Kayseri'nin hiçbir komşu ili yoktur."
+    "İki farklı yön söylendiğine göre öğrencilerden biri yanılmıştır.",
+    "Kayseri, Ankara ile Adana'ya eşit uzaklıkta bulunmaktadır.",
+    "Göreceli konum anlatılırken komşu olmayan iller kullanılamaz.",
+    "Bir ilin göreceli konumu, seçilen yere göre farklı söylenebilir."
    ],
-   "cevap": "A",
+   "cevap": "D",
    "ilke": "Göreceli konum, bir yerin başka yerlere göre durumudur; karşılaştırılan yer değişince anlatım da değişir.",
    "veri": "",
-   "sonuc": "Kayseri yerinden oynamamıştır; Ankara'ya göre güneydoğuda, Adana'ya göre kuzeydedir. Anlatım, karşılaştırılan yere göre değişir. Cevap A.",
+   "sonuc": "Kayseri yerinden oynamamıştır; Ankara'ya göre güneydoğuda, Adana'ya göre kuzeydedir. Anlatım, karşılaştırılan yere göre değişir. Cevap D.",
    "celdiriciler": {
-    "B": "İllerin yeri değişmez.",
-    "C": "Yönlerin adları her yerde aynıdır.",
-    "D": "Adana Kayseri'nin komşusudur."
+    "A": "Bir ilin tek bir yönü olduğunu sanır; öğretmen ikisini de onaylamıştır.",
+    "B": "Yön bilgisinden uzaklık bilgisi çıkarmaya çalışır.",
+    "C": "Adana'yı yeterli görür; Ankara ile de konum anlatılabildiğini atlar."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3b",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -255,7 +322,11 @@
    "tur": "Sözel",
    "no": 6,
    "ogrenme_ciktisi": "SB.5.2.1 Yaşadığı ilin göreceli konum özelliklerini algılayabilme",
-   "kaynak": "Program SB.5.2.1 · Yaşadığı ilin göreceli konum özelliklerini algılayabilme — dayanak"
+   "kaynak": "Program SB.5.2.1 · Yaşadığı ilin göreceli konum özelliklerini algılayabilme — dayanak",
+   "kurgu": "KG2",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldiriciler saçmaydı",
+   "yama": "ff8837c2"
   },
   {
    "zorluk": "orta",
@@ -263,44 +334,80 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "görselli + tamamlama",
-   "kok": "Arda, Eskişehir'in göreceli konumunu tanıtmak için resimli bir kart hazırlıyor. Öğretmeni, kartta Eskişehir'in çevresindeki illere göre konumunu gösteren bilginin eksik olduğunu söylemiştir.\n\nArda'nın kartına eklemesi gereken bilgi aşağıdakilerden hangisidir?",
+   "kalip": "tablolu + oyun",
+   "kok": "Efe, tablodaki illerden birini aklından tutuyor: Samsun. Arkadaşları, Efe'nin vereceği tek bir ipucuyla ili bulacak.\n\n<b>Hangi ipucu yalnız Samsun'u gösterir?</b>",
    "secenekler": [
-    "Eskişehir'den geçen hızlı tren hattı",
-    "Eskişehir'deki havalimanı",
-    "Eskişehir'in içinden geçen akarsu",
-    "Eskişehir'in komşu illeri ve bu illerin yönleri"
+    "Doğumda Ordu ili var.",
+    "Kuzeyimde Karadeniz var.",
+    "Ordu iline komşuyum.",
+    "Batımda bir komşu il var."
    ],
-   "cevap": "D",
-   "ilke": "Bir ilin göreceli konumu anlatılırken komşu illeri ve yönleri de belirtilir.",
+   "cevap": "A",
+   "ilke": "Bir ipucu tek bir ile uyuyorsa o ili bulmaya yeter.",
    "veri": "",
-   "sonuc": "Kartta tren, akarsu, havalimanı, üniversite ve dağlar vardır; komşu iller yoktur. Cevap D.",
+   "sonuc": "Tabloda doğusunda Ordu yazan tek il Samsun'dur. Öteki ipuçları birden çok ile uyar. Cevap A.",
    "celdiriciler": {
-    "A": "Hızlı tren kartta vardır.",
-    "B": "Havalimanı kartta vardır.",
-    "C": "Porsuk Çayı kartta vardır."
+    "B": "Bu ipucu tablodaki dört ile de uyar.",
+    "C": "Ordu'nun batısında Samsun, doğusunda Giresun vardır; iki il uyar.",
+    "D": "Tablodaki her ilin batısında komşu il vardır."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3c",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
    "surec_bileseni": "c",
    "beceri": "KB2.4 çözümleme",
    "tur": "T02",
-   "gorsel": "gorseller/T05_07.svg",
+   "gorsel": "gorseller/T05_07_g2.svg",
    "ek_uyaran": [
     "gorsel"
    ],
    "cizim": {
-    "tur": "konum kartı",
-    "tarif": "Eskişehir kartı (V22)",
-    "kaynak": "vektör ders kitabı görseli + metin katmanı",
+    "tur": "tablo",
+    "veri": {
+     "tur": "tablo",
+     "baslik": "Karadeniz kıyısındaki dört il",
+     "basliklar": [
+      "İl",
+      "Batısında",
+      "Doğusunda"
+     ],
+     "satirlar": [
+      [
+       "Sinop",
+       "Kastamonu",
+       "Samsun"
+      ],
+      [
+       "Samsun",
+       "Sinop",
+       "Ordu"
+      ],
+      [
+       "Ordu",
+       "Samsun",
+       "Giresun"
+      ],
+      [
+       "Giresun",
+       "Ordu",
+       "Trabzon"
+      ]
+     ]
+    },
+    "cizen": "kod",
     "sizdirma": "yok"
    },
    "no": 7,
    "ogrenme_ciktisi": "SB.5.2.1 Yaşadığı ilin göreceli konum özelliklerini algılayabilme",
    "kaynak": "Program SB.5.2.1 · Yaşadığı ilin göreceli konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG9",
+   "baglam_alani": "il bulma oyunu",
+   "gorsel_islev": "Öğrenci illerin doğusundaki ve batısındaki komşuları yalnız tablodan alır.",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "Eskişehir kartı üç soruda kullanılıyordu",
+   "yama": "ff8837c2"
   },
   {
    "zorluk": "zor",
@@ -309,23 +416,23 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "uzun şıklı",
-   "kok": "Edirne'yi tanıtan bir belgesel için örnek cümleler toplanıyor.\n\nAşağıdakilerden hangisi, Edirne'nin göreceli konumunun orada yaşayan insanların hayatını etkilediğine örnektir?",
+   "kok": "Edirne'yi tanıtan bir belgesel için örnek cümleler toplanıyor.\n\n<b>Aşağıdakilerden hangisi, Edirne'nin göreceli konumunun orada yaşayan insanların hayatını etkilediğine örnektir?</b>",
    "secenekler": [
-    "Edirne'de yaşayan Can'ın ailesi, evlerinin bahçesinde domates, biber ve fasulye yetiştirmektedir.",
-    "Edirne, Bulgaristan ve Yunanistan'a sınır olduğu için sınır kapılarında ticaret ve yolculuk canlıdır.",
-    "Edirne'de yaşayan Elif, kardeşleriyle birlikte her hafta sonu ilçe kütüphanesine gitmeyi çok sever.",
-    "Edirne'de yaşayan Ali'nin dedesi, gençliğinde uzun yıllar öğretmenlik yapmış ve emekli olmuştur."
+    "Edirne'de Selimiye Camii bulunduğu için ile her yıl çok sayıda gezgin gelir.",
+    "Edirne'de yazlar sıcak geçtiği için halk akşamları nehir kıyısında gezer.",
+    "Edirne'de ciğer yemeği ünlü olduğu için çarşıda çok sayıda lokanta vardır.",
+    "Edirne iki ülkeye sınır olduğu için ilde birçok kişi sınır ticaretiyle uğraşır."
    ],
-   "cevap": "B",
+   "cevap": "D",
    "ilke": "Komşu ülkelere yakınlık gibi göreceli konum özellikleri; ticaret, ulaşım ve geçim kaynaklarını etkiler.",
    "veri": "",
-   "sonuc": "B'de Edirne'nin iki ülkeye sınır olması, ticaret ve yolculuğu etkilemiştir. Diğerleri kişisel tercihler ve aile bilgileridir. Cevap B.",
+   "sonuc": "Yunanistan ve Bulgaristan'a sınır olmak komşu ülkelere göre konumdur; bu konum insanların işini etkilemiştir. Ötekilerde neden tarihî eser, yemek ya da iklimdir. Cevap D.",
    "celdiriciler": {
-    "A": "Bahçe işleri konumla ilişkilendirilmemiştir.",
-    "C": "Kütüphaneye gitmek kişisel bir tercihtir.",
-    "D": "Meslek bilgisi konumla ilgili değildir."
+    "A": "Tarihî eserin etkisini göreceli konumun etkisi sanır.",
+    "B": "İklimin etkisini göreceli konumun etkisi sanır.",
+    "C": "Yöresel yemeği göreceli konumla ilgili sayar."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3j",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -335,7 +442,11 @@
    "no": 8,
    "ogrenme_ciktisi": "SB.5.2.1 Yaşadığı ilin göreceli konum özelliklerini algılayabilme",
    "kaynak": "Program SB.5.2.1 · Yaşadığı ilin göreceli konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG17",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldiriciler konu dışıydı",
+   "yama": "ff8837c2"
   },
   {
    "zorluk": "orta",
@@ -343,31 +454,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "görselli + kroki",
-   "kok": "Elif'in mahallesinin krokisinde kırmızı işaret Elif'in evini gösteriyor. Elif, evinin yerini yeni taşınan arkadaşına kısaca tarif edecek.\n\nKrokiye göre Elif'in yapacağı doğru tarif hangisidir?",
+   "kalip": "görselli + hatayı bulma",
+   "kok": "İzci lideri, kamp alanını yeni gelenlere dört cümleyle tarif ediyor. Kamp alanı yukarıdan bakılarak çizilmiştir.\n\n1. Kapıdan kuzeye yürüyün, ateş yerine ulaşırsınız.\n2. Ateş yerinden doğuya dönün, mutfağa ulaşırsınız.\n3. Mutfaktan doğuya devam edin, gölete ulaşırsınız.\n4. Ateş yerine geri dönüp kuzeye yürüyün, kuleye ulaşırsınız.\n\n<b>Tarifin hangi cümlesinde hata vardır?</b>",
    "secenekler": [
-    "Evimin kuzeyinde orman, doğusunda kütüphane vardır.",
-    "Evimin kuzeyinde market, doğusunda itfaiye vardır.",
-    "Evimin güneyinde orman, batısında kütüphane vardır.",
-    "Evimin kuzeyinde hastane, doğusunda okul vardır."
+    "1. cümle",
+    "2. cümle",
+    "3. cümle",
+    "4. cümle"
    ],
-   "cevap": "A",
-   "ilke": "Bir yerin tarifi, çevresindeki yerlere göre yapılır.",
+   "cevap": "C",
+   "ilke": "Kuşbakışı çizimde yukarısı kuzey ise sağ doğu, sol batı, aşağı güneydir.",
    "veri": "",
-   "sonuc": "Elif'in evi sol alt köşededir. Hemen kuzeyinde orman, hemen doğusunda kütüphane vardır. Cevap A.",
+   "sonuc": "Gölet alanın solunda, yani batısındadır. Mutfaktan gölete gitmek için doğuya değil batıya yürünür. Cevap C.",
    "celdiriciler": {
-    "B": "Market ve itfaiye sağ taraftadır.",
-    "C": "Orman kuzeyde, kütüphane doğudadır.",
-    "D": "Hastane ve okul uzaktadır."
+    "A": "Kapı aşağıda, ateş yeri ortadadır; kuzeye yürünür, cümle doğrudur.",
+    "B": "Doğu ile batıyı karıştırır; mutfak ateş yerinin sağında, yani doğusundadır.",
+    "D": "Kule yukarıdadır; ateş yerinden kuzeye yürünür, cümle doğrudur."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3i",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
    "surec_bileseni": "c",
    "beceri": "KB2.4 çözümleme",
    "tur": "T02",
-   "gorsel": "gorseller/T05_09.svg",
+   "gorsel": "gorseller/SB.5.2.1_T05_09_v2.jpg",
    "ek_uyaran": [
     "gorsel"
    ],
@@ -380,7 +491,22 @@
    "no": 9,
    "ogrenme_ciktisi": "SB.5.2.1 Yaşadığı ilin göreceli konum özelliklerini algılayabilme",
    "kaynak": "Program SB.5.2.1 · Yaşadığı ilin göreceli konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG4",
+   "baglam_alani": "izci kampı",
+   "gorsel_islev": "Öğrenci beş yerin birbirine göre konumunu yalnız görselden alır.",
+   "sira_sabit": true,
+   "gorsel_etiketleri": [
+    "K = sağ üst köşede yukarıyı gösteren yön oku",
+    "Kapı = alt ortadaki kapı",
+    "Ateş yeri = ortadaki ateş",
+    "Mutfak = sağdaki kulübe",
+    "Gölet = soldaki gölet",
+    "Kule = üstteki kule"
+   ],
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "mahalle krokisi üç soruda kullanılıyordu",
+   "yama": "ff8837c2"
   },
   {
    "zorluk": "kolay",
@@ -389,7 +515,7 @@
    "baglam": true,
    "kok_tipi": "olumsuz",
    "kalip": "görselli + olumsuz",
-   "kok": "Trabzon'daki bir otelin broşüründe Trabzon ve komşu illeri gösteriliyor.\n\nBroşürdeki haritaya göre aşağıdaki illerden hangisi Trabzon'un komşusu <u>değildir</u>?",
+   "kok": "Trabzon'daki bir otelin broşüründe Trabzon ve komşu illeri gösteriliyor.\n\n<b>Broşürdeki haritaya göre aşağıdaki illerden hangisi Trabzon'un komşusu <u>değildir</u>?</b>",
    "secenekler": [
     "Rize",
     "Giresun",
@@ -401,11 +527,11 @@
    "veri": "",
    "sonuc": "Rize, Giresun ve Gümüşhane Trabzon'la sınırdır. Artvin haritada Trabzon'a değmez; Rize'nin doğusundadır. Cevap D.",
    "celdiriciler": {
-    "A": "Rize doğuda sınırdır.",
-    "B": "Giresun batıda sınırdır.",
-    "C": "Gümüşhane güneyde sınırdır."
+    "A": "Rize haritada doğudan Trabzon'a bitişiktir; komşusudur.",
+    "B": "Giresun haritada batıdan Trabzon'a bitişiktir; komşusudur.",
+    "C": "Gümüşhane haritada güneyden Trabzon'a bitişiktir; komşusudur."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3a",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -425,7 +551,11 @@
    "no": 10,
    "ogrenme_ciktisi": "SB.5.2.1 Yaşadığı ilin göreceli konum özelliklerini algılayabilme",
    "kaynak": "Program SB.5.2.1 · Yaşadığı ilin göreceli konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG3",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldirici gerekçeleri yetersizdi",
+   "yama": "ff8837c2"
   },
   {
    "zorluk": "orta",
@@ -434,7 +564,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + bağlam",
-   "kok": "Selin bir il bulmacası çözüyor: üstte üç ilin şekli numaralanmış, alttaki haritada bu illerin yerleri aynı renklerle gösterilmiş. Selin kendi ilini şöyle anlatıyor: \"İlimin denize kıyısı yoktur. Kuzeyinde Artvin ve Rize vardır.\"\n\nSelin'in yaşadığı ilin numarası ve adı aşağıdakilerin hangisinde doğru verilmiştir?",
+   "kok": "Selin bir il bulmacası çözüyor: üstte üç ilin şekli numaralanmış, alttaki haritada bu illerin yerleri aynı renklerle gösterilmiş. Selin kendi ilini şöyle anlatıyor: \"İlimin denize kıyısı yoktur. Kuzeyinde Artvin ve Rize vardır.\"\n\n<b>Selin'in yaşadığı ilin numarası ve adı aşağıdakilerin hangisinde doğru verilmiştir?</b>",
    "secenekler": [
     [
      "1",
@@ -486,7 +616,9 @@
    "no": 11,
    "ogrenme_ciktisi": "SB.5.2.1 Yaşadığı ilin göreceli konum özelliklerini algılayabilme",
    "kaynak": "Program SB.5.2.1 · Yaşadığı ilin göreceli konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG6",
+   "duzeltme": "birak"
   },
   {
    "zorluk": "zor",
@@ -495,7 +627,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "grafikli",
-   "kok": "Bir sınıftaki öğrenciler, yaşadıkları ilin göreceli konumunu anlatan cümleler yazıyor. Öğretmen bu cümleleri türlerine göre bir grafikte topluyor.\n\nGrafiğe göre en çok yazılan iki türdeki cümle sayısı, diğer iki türdeki cümle sayısının kaç katıdır?",
+   "kok": "Bir sınıftaki öğrenciler, yaşadıkları ilin göreceli konumunu anlatan cümleler yazıyor. Öğretmen bu cümleleri türlerine göre bir grafikte topluyor.\n\n<b>Grafiğe göre en çok yazılan iki türdeki cümle sayısı, diğer iki türdeki cümle sayısının kaç katıdır?</b>",
    "secenekler": [
     "2",
     "3",
@@ -507,11 +639,11 @@
    "veri": "",
    "sonuc": "En çok yazılanlar 8 + 7 = 15, diğerleri 3 + 2 = 5 cümledir. 15 ÷ 5 = 3. Cevap B.",
    "celdiriciler": {
-    "A": "15, 5'in iki katı değildir.",
-    "C": "15, 5'in dört katı değildir.",
-    "D": "15, 5'in beş katı değildir."
+    "A": "Yalnız 8 ile 3 + 2 toplamını karşılaştırıp yaklaşık yarısını düşünür.",
+    "C": "Yalnız en çok ve en az yazılanları karşılaştırır: 8 ÷ 2 = 4 der.",
+    "D": "Az yazılan iki türün toplamı olan 5'i cevap sanır."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip5c",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -531,7 +663,11 @@
    "no": 12,
    "ogrenme_ciktisi": "SB.5.2.1 Yaşadığı ilin göreceli konum özelliklerini algılayabilme",
    "kaynak": "Program SB.5.2.1 · Yaşadığı ilin göreceli konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG3",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldirici gerekçeleri yetersizdi",
+   "yama": "ff8837c2"
   },
   {
    "zorluk": "kolay",
@@ -540,7 +676,7 @@
    "baglam": true,
    "kok_tipi": "olumlu",
    "kalip": "görselli + güzergâh",
-   "kok": "Bir kamyon şoförü, İzmir ve komşularını gösteren haritaya bakarak İzmir'in doğusundaki komşu ile yola çıkacak.\n\nŞoförün İzmir'den sonra ulaşacağı il hangisidir?",
+   "kok": "Bir kamyon şoförü, İzmir ve komşularını gösteren haritaya bakarak İzmir'in doğusundaki komşu ile yola çıkacak.\n\n<b>Şoförün İzmir'den sonra ulaşacağı il hangisidir?</b>",
    "secenekler": [
     "Balıkesir",
     "Aydın",
@@ -548,15 +684,15 @@
     "Muğla"
    ],
    "cevap": "C",
-   "ilke": "Güzergâhlar, illerin birbirine göre konumu kullanılarak belirlenir.",
+   "ilke": "Komşu illerin yönü haritadaki pusula gülüne göre bulunur: Sağ taraf doğudur.",
    "veri": "",
-   "sonuc": "Haritada İzmir'in doğusundaki komşu il Manisa'dır. Cevap C.",
+   "sonuc": "Haritada İzmir'in sağında Manisa vardır. Balıkesir kuzeyde, Aydın güneydedir. Cevap C.",
    "celdiriciler": {
-    "A": "Balıkesir kuzeydedir.",
-    "B": "Aydın güneydedir.",
-    "D": "Muğla İzmir'in komşusu değildir."
+    "A": "Balıkesir kuzeydedir; doğu ile kuzeyi karıştırır.",
+    "B": "Aydın güneydedir; doğu ile güneyi karıştırır.",
+    "D": "Muğla daha güneydedir ve İzmir'e komşu değildir."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip4c",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
@@ -576,7 +712,11 @@
    "no": 13,
    "ogrenme_ciktisi": "SB.5.2.1 Yaşadığı ilin göreceli konum özelliklerini algılayabilme",
    "kaynak": "Program SB.5.2.1 · Yaşadığı ilin göreceli konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG12",
+   "duzeltme": "onar",
+   "duzeltme_nedeni": "çeldirici gerekçeleri yetersizdi",
+   "yama": "ff8837c2"
   },
   {
    "zorluk": "kolay",
@@ -584,44 +724,42 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "görselli + yön",
-   "kok": "Samsun'dan Tokat'a gidecek olan Hakan, Samsun ve komşularını gösteren bir haritaya bakıyor.\n\nHaritaya göre Hakan, Samsun'dan hangi yönde yolculuk yapar?",
+   "kalip": "bağlam + ters yön",
+   "kok": "Hakan, Ankara'dan doğuya doğru giderek Erzurum'daki dedesine varıyor. Dedesi, Ankara'nın Erzurum'a göre yönünü soruyor.\n\n<b>Hakan dedesine hangi cevabı vermelidir?</b>",
    "secenekler": [
-    "Güneydoğu",
-    "Kuzeybatı",
-    "Batı",
-    "Kuzey"
+    "Erzurum, Ankara'nın batısındadır.",
+    "Ankara, Erzurum'un batısındadır.",
+    "Ankara, Erzurum'un güneyindedir.",
+    "Ankara, Erzurum'un doğusundadır."
    ],
-   "cevap": "A",
-   "ilke": "Bir ile göre başka bir ilin yönü pusula gülü yardımıyla belirlenir.",
+   "cevap": "B",
+   "ilke": "İki yerin birbirine göre yönleri terstir.",
    "veri": "",
-   "sonuc": "Tokat, Samsun'un sağ alt tarafındadır; yani güneydoğusundadır. Cevap A.",
+   "sonuc": "Erzurum Ankara'nın doğusundadır. Bakılan yer değişince yön tersine döner: Ankara Erzurum'un batısındadır. Cevap B.",
    "celdiriciler": {
-    "B": "Kuzeybatıda deniz ve Sinop vardır.",
-    "C": "Batıda Sinop vardır.",
-    "D": "Kuzeyde Karadeniz vardır."
+    "A": "Dönüş yönünü Erzurum'un konumu sanır.",
+    "C": "Doğunun tersini güney olarak düşünür.",
+    "D": "Giderken izlediği yönü Ankara'nın yönü sanır."
    },
-   "surum": 1,
+   "surum": 2,
    "tip": "Tip3e",
    "soru_sinifi": "Sınıf1",
    "aktarim": "🟡",
    "surec_bileseni": "a",
    "beceri": "KB2.4 çözümleme",
    "tur": "T02",
-   "gorsel": "gorseller/T05_14.svg",
    "ek_uyaran": [
     "gorsel"
    ],
-   "cizim": {
-    "tur": "yakın harita",
-    "tarif": "Samsun ve komşuları (V15)",
-    "kaynak": "vektör ders kitabı görseli + metin katmanı",
-    "sizdirma": "yok"
-   },
    "no": 14,
    "ogrenme_ciktisi": "SB.5.2.1 Yaşadığı ilin göreceli konum özelliklerini algılayabilme",
    "kaynak": "Program SB.5.2.1 · Yaşadığı ilin göreceli konum özelliklerini algılayabilme — dayanak",
-   "dil_surum": 2
+   "dil_surum": 2,
+   "kurgu": "KG5",
+   "baglam_alani": "bayram ziyareti",
+   "duzeltme": "yenile",
+   "duzeltme_nedeni": "Samsun haritası üç soruda kullanılıyordu",
+   "yama": "ff8837c2"
   }
  ],
  "set_no": "T05"

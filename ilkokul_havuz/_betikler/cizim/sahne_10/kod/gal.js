@@ -1,0 +1,4 @@
+const k=require('./s.js');const{G,T}=k;
+const src={hay:require('./s05/hay.js'),h2:require('./s02/h.js'),o2:require('./s02/o.js'),W:require('./obj.js').W,PM:require('./p.js').M,n3:require('./s03/n.js').n,n1:require('./s01/nes.js'),Z4:require('./s04/h.js').Z,Z:require('./sek.js').Z,A:k.A,M:k.M,N2:k.N2,Y:require('./a0.js').Y,s4M:require('./s04/nes.js').N};
+const L={};for(const[a,q]of Object.entries(src)){if(!q){console.log('yok',a);continue}L['_g_'+a]=()=>{let s='',i=0;for(const kk of Object.keys(q)){let v='';try{v=typeof q[kk]=='function'?q[kk]():q[kk]}catch(e){continue}if(typeof v!='string'||/NaN|undefined/.test(v))continue;const cc=a=='hay'||a=='h2'?.6:.9;s+=`<g transform="translate(${70+(i%11)*140},${80+(i/11|0)*150}) scale(${cc})">${v}</g>`+T(70+(i%11)*140,150+(i/11|0)*150,kk,14);i++}return[1560,150*Math.ceil(i/11)+20,s]}}
+k.kos(L);

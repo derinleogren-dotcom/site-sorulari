@@ -1,0 +1,3 @@
+const n=require('./nes.js');const{G,T,M,A,N2,B}=n;const N=require('./tortak.js').N;
+n.basla(async()=>{for(const [ad,X] of Object.entries({M,A,N2,B,N,N0:n.N})){const ks=Object.keys(X).filter(k=>typeof X[k]=='function');let s='';ks.forEach((k,i)=>{let v='';try{v=X[k]()}catch(e){console.log(ad,k,e.message)}s+=G(80+(i%12)*145,95+(i/12|0)*180,1,v)+T(80+(i%12)*145,175+(i/12|0)*180,k,16)});
+const H=180*Math.ceil(ks.length/12)+10;const p=global.pg;await p.setViewportSize({width:1760,height:H});await p.setContent(`<style>*{margin:0}</style><svg width="1760" height="${H}"><defs>${Object.values(n.defs||{}).join('')}</defs>${s}</svg>`);await p.screenshot({path:'/tmp/w/ciz/s04/den_'+ad+'.png'})}})

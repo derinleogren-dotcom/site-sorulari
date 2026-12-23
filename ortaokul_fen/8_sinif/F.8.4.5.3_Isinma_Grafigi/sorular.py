@@ -246,13 +246,18 @@ CIZ["P11"]=agac(["Isınma grafiğinin yatay bölümünde madde ısı almaz.",
                  "Kütle artarsa erime noktası yükselir.",
                  "Aynı ısıtıcıyla ısıtılan buzun kütlesi artarsa erime süresi uzar.",
                  "Kaynama sırasında sıvının sıcaklığı artmaya devam eder."])
-q("tanilayici_agac","görselli","zor",
-"Fen öğretmeni Sevgi Hanım, ısınma grafikleri konusunu bitirdikten sonra tanılayıcı dallanmış ağaç etkinliği hazırlıyor. Öğrenci ilk ifadeden başlıyor; ifadeyi doğru bulursa D, yanlış bulursa Y okunu izleyerek bir çıkışa ulaşıyor.\n\n**İfadelerin hepsini doğru değerlendiren bir öğrenci hangi çıkışa ulaşır?**",
-["5","1","6","8"],
-[None,"İlk ifadeyi doğru sanan öğrenci (yatay bölümde ısı alınmadığını düşünen) üstteki dala geçer ve 1. çıkışa ulaşır.",
+T.append(dict(tip="tanilayici_agac",kalip="görselli",z="zor",g="P11",kurgu="KG8",
+ k="Çikolata atölyesinin duvarında ısınma ve soğuma grafikleriyle ilgili bir ağaç asılı. Ustalık belgesi isteyen çırak, her ifadeyi doğru (D) ya da yanlış (Y) diye değerlendirerek ilerliyor; belge yalnız hatasız yolun ucundaki kutuda.\n\n**Çırağın belgeyi alabilmesi için hangi çıkışa ulaşması gerekir?**",
+ s=["5",
+ "1",
+ "6",
+ "8"],
+ cel=[None,
+ "İlk ifadeyi doğru sanan öğrenci (yatay bölümde ısı alınmadığını düşünen) üstteki dala geçer ve 1. çıkışa ulaşır.",
  "Kütle artınca erime süresinin uzadığını bilmeyen öğrenci son ifadeye Y der ve 6. çıkışa ulaşır.",
  "Erime ve donma noktalarının eşit olduğunu bilmeyen öğrenci alt dala geçer; kaynama ifadesine Y diyerek 8. çıkışa varır."],
-"İlk ifade yanlıştır: yatay bölümde madde ısı alır, ama bu ısı hâl değişiminde kullanılır. Y okuyla 'Saf bir maddenin donma noktası erime noktasına eşittir.' ifadesine geçilir; bu doğrudur. D okuyla 'Aynı ısıtıcıyla ısıtılan buzun kütlesi artarsa erime süresi uzar.' ifadesine varılır; bu da doğru olduğundan 5. çıkışa ulaşılır. 1. çıkış en güçlü çeldiricidir, çünkü 'sıcaklık değişmiyorsa ısı alınmıyordur' yanılgısı çok yaygındır.","P11")
+ coz="İlk ifade yanlıştır: yatay bölümde madde ısı alır, ama bu ısı hâl değişiminde kullanılır. Y okuyla 'Saf bir maddenin donma noktası erime noktasına eşittir.' ifadesine geçilir; bu doğrudur. D okuyla 'Aynı ısıtıcıyla ısıtılan buzun kütlesi artarsa erime süresi uzar.' ifadesine varılır; bu da doğru olduğundan 5. çıkışa ulaşılır. 1. çıkış en güçlü çeldiricidir, çünkü 'sıcaklık değişmiyorsa ısı alınmıyordur' yanılgısı çok yaygındır.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır."))
 # 12
 CIZ["P12"]=gr([([0,8],[20,100],"K"),([0,2,8],[20,40,40],"L")],list(range(0,9,1)),list(range(0,121,20)),gen=(5.2,3.1))
 q("olumsuz_kok","grafikli","zor",
@@ -397,15 +402,15 @@ q("deney_yorumlama","grafikli","orta",
 "Saf suyun grafiğinde 4. ile 10. dakikalar arasında 0 °C'de bir yatay bölüm vardır; saf su bu sıcaklıkta donmuştur. Tuzlu suyun grafiğinde yatay bölüm yoktur, sıcaklık 0 °C'nin altında yavaşlayarak ama sürekli düşmüştür. Bu, hâl değişimi sırasında sıcaklığın sabit kalmasının saf maddelere özgü olduğunu gösterir. C seçeneği, yatay bölümde maddenin ısı aldığını sanan öğrencinin seçeceği çeldiricidir.","P24")
 # 25
 q("model_benzetme","bağlam","kolay",
-"Bir öğretmen ısınma grafiğini bir binanın merdivenine benzetiyor: \"Basamakları çıkan kişi yükselir. Kat aralarındaki sahanlıklarda ise yürümeye devam ettiği hâlde yüksekliği değişmez.\"\n\n**Bu benzetmede bir sahanlığın daha uzun olması ısınma grafiğindeki hangi duruma karşılık gelir?**",
-["Hâl değişiminin, aynı ısıtıcıyla daha uzun sürmesine",
- "Hâl değişiminin daha yüksek bir sıcaklıkta olmasına",
- "Maddenin tek hâldeyken daha hızlı ısınmasına",
- "Maddenin hâl değiştirirken çevresine ısı vermesine"],
-[None,"Benzetmede sıcaklık yüksekliğe karşılık gelir; sahanlığın uzunluğu değil, hangi katta olduğu sıcaklığı gösterir.",
- "Hızlı ısınma, basamakların daha dik olmasına benzer; sahanlıkla ilgili değildir.",
- "Isınma grafiğinde madde hâl değiştirirken ısı alır; sahanlıkta yürümeye devam etmek ısı almayı sürdürmeyi temsil eder."],
-"Benzetmede yükseklik sıcaklığa, yürünen yol zamana (verilen ısıya) karşılık gelir. Sahanlık, sıcaklığın sabit kaldığı yatay bölümdür; sahanlığın uzun olması, hâl değişiminin aynı ısıtıcıyla daha uzun sürdüğünü, yani daha çok ısı gerektirdiğini gösterir. B seçeneği en güçlü çeldiricidir: sahanlığın 'hangi yükseklikte' olduğu sıcaklığı gösterir, uzunluğu ise süreyi.")
+"Bir öğretmen buzun ısınmasını su fıçısıyla modelliyor. Fıçıya sabit akan musluk ısıtıcıyı, fıçıdaki suyun düzeyi sıcaklığı temsil ediyor. Düzey yan delikteki seviyeye gelince su yandaki kovaya akıyor; kova dolana kadar düzey yükselmiyor, dolunca yeniden yükseliyor.\n\n**Erime noktası buzla aynı, ancak erimesi için daha çok ısı gereken bir madde bu modelde nasıl gösterilir?**",
+["Delik aynı yükseklikte bırakılıp daha büyük kova konur.",
+ "Delik daha yukarıya açılıp aynı kova kullanılır.",
+ "Delik daha aşağıya açılıp daha küçük kova konur.",
+ "Delik ve kova değiştirilmeden musluk daha çok açılır."],
+[None,"Deliğin yüksekliği erime noktasını gösterir; yükseltmek erime noktasını değiştirir, erime ısısını değil.",
+ "İki özellik de ters yönde değiştirilmiştir; erime noktası düşer ve erime için daha az ısı gerekir.",
+ "Musluk ısıtıcıyı temsil eder; çok açmak maddeyi değil, ısı verilme hızını değiştirir."],
+"Modelde düzey sıcaklıktır; düzeyin durduğu delik yüksekliği erime noktasını, kovanın büyüklüğü erime için gereken ısıyı gösterir. Erime noktası aynı olduğundan delik yerinde kalmalı, daha çok ısı gerektiğinden kova büyümelidir. Böyle bir maddenin grafiğinde yatay bölüm aynı sıcaklıkta ama daha uzun olur.",kurgu="KG12")
 # 26
 CIZ["P26"]=tablo(["Deney","Madde","Kütle (g)","Erime noktası (°C)","Erime süresi (dk)"],[["1","Buz","50","0","4"],["2","Buz","100","0","8"],["3","Naftalin","50","80","2"],["4","Naftalin","100","80","4"]],gen=(5.8,2.1))
 q("hipotez_sinama","tablolu","zor",
@@ -445,27 +450,31 @@ q("veri_grafik","grafikli","orta",
  "L'nin yatay bölümü 10. dakikada başlar; 7. dakikada L yalnız sıvıdır."],
 "K'nin grafiği 4. ile 10. dakikalar arasında 60 °C'de yataydır; K sıvı olarak başladığı için bu yatay bölüm kaynamayı gösterir ve 7. dakikada K'nin sıvı ve gaz hâlleri bir aradadır. L ise 10. dakikaya kadar yükselmektedir; 7. dakikada yaklaşık 69 °C'de, yalnız sıvı hâlde ısınmaktadır. B seçeneği, yatay bölümün başladığı anda maddenin tamamen gaz olduğunu sanan öğrencinin seçeceği çeldiricidir.","P29")
 # 30
-def _p30(ax):
-    m=["25 g","50 g","75 g","100 g"]; d=[2,4,6,8]
-    ax.bar(m,d,color="#64b5f6",ec="#333",width=.55)
-    for i,v in enumerate(d): ax.text(i,v+.15,str(v),ha="center",fontsize=10)
-    ax.set_ylim(0,10); ax.set_yticks(range(0,11,2)); ax.set_ylabel("Erime süresi (dk)",fontsize=9.5); ax.set_xlabel("Buzun kütlesi",fontsize=9.5)
-    ax.spines[["top","right"]].set_visible(False); ax.grid(axis="y",alpha=.3)
-CIZ["P30"]=(_p30,(4.6,3.0))
+
+
+def _p70(ax):
+    R=["#90caf9","#fff59d","#ffab91"]; V=[("K",2,6,4),("L",4,3,5),("M",3,4,5)]
+    for i,(e,a,b,c) in enumerate(V):
+        x=0
+        for v,r in zip((a,b,c),R): ax.barh(e,v,left=x,color=r,ec="#333",height=.5); x+=v
+    ax.invert_yaxis(); ax.set_xticks(range(0,13)); ax.set_xlim(0,12); ax.tick_params(labelsize=9.5); ax.grid(axis="x",alpha=.4); ax.set_axisbelow(True)
+    ax.set_xlabel("Zaman (dk)",fontsize=9.5); ax.spines[["top","right"]].set_visible(False)
+    ax.legend(handles=[mp.Patch(fc=r,ec="#333",label=t) for r,t in zip(R,("yalnız katı","katı + sıvı","yalnız sıvı"))],ncol=3,fontsize=9,loc="lower center",bbox_to_anchor=(.5,1.0),frameon=False)
+CIZ["P70"]=(_p70,(5.6,2.6))
 q("karsilastirma","grafikli","kolay",
-"Bir buz fabrikasının kalite biriminde, 0 °C'deki farklı kütlelerde buz parçaları özdeş ısıtıcılarla ayrı ayrı eritiliyor ve her parçanın tamamen erimesi için geçen süre ölçülüyor.\n\n**Sütun grafiğindeki sonuçların karşılaştırılmasıyla hangi yargıya ulaşılır?**",
-["Buzun kütlesi arttıkça tamamen erimesi için geçen süre artar.",
- "Buzun kütlesi arttıkça erime noktası yükselir.",
- "Buzun erime süresi kütlesinden bağımsızdır.",
- "Kütlesi büyük olan buz, erimek için daha az ısı alır."],
-[None,"Grafikte erime noktası değil erime süresi gösterilmiştir; bütün parçalar 0 °C'dedir ve 0 °C'de erir.",
- "Süre 2 dakikadan 8 dakikaya çıkmıştır; erime süresi kütleye bağlıdır.",
- "Isıtıcılar özdeş olduğundan uzun süre daha çok ısı alındığını gösterir; büyük kütle daha çok ısı alır."],
-"Grafikte buzun kütlesi 25 g'dan 100 g'a çıktıkça tamamen erimesi için geçen süre 2 dakikadan 8 dakikaya yükselmiştir. Isıtıcılar özdeş olduğundan bu, kütlesi büyük olan buzun erimek için daha çok ısı aldığını gösterir. B seçeneği en güçlü çeldiricidir: kütle erimenin süresini değiştirir, erime noktasını değiştirmez.","P30")
+"Mum üreten bir atölyede saf K, L ve M katıları özdeş ısıtıcılarla aynı anda ısıtılmaya başlanıyor. Çalışan Zehra termometre kullanmıyor; yalnız kaplarda hangi hâllerin görüldüğünü dakika dakika kaydediyor.\n\n**Aynı deneyin ısınma grafikleri çizilseydi hangisi kesin olarak görülürdü?**",
+["K'nin grafiğindeki yatay bölüm en uzun olurdu.",
+ "L'nin grafiğindeki yatay bölüm en yüksekte olurdu.",
+ "M'nin grafiğindeki yatay bölüm en erken başlardı.",
+ "6. dakikada üç grafik de yükselen bölümde olurdu."],
+[None,"L'nin en geç erimeye başlaması erime noktasının en yüksek olduğunu kanıtlamaz; kayıtta sıcaklık yoktur.",
+ "Erimeye ilk başlayan M değil K'dir; K'de 2. dakikada katı ve sıvı bir arada görülür.",
+ "6. dakikada üç kapta da katı ile sıvı bir aradadır; grafikler yatay bölümdedir."],
+"Katı ile sıvının bir arada görüldüğü süre, ısınma grafiğindeki yatay bölümün süresidir. Bu süre K'de 6, L'de 3, M'de 4 dakikadır; en uzun yatay bölüm K'nindir. Kayıtta sıcaklık bulunmadığı için hangi yatay bölümün daha yüksekte olacağı söylenemez.","P70",kurgu="KG7",islev="Öğrenci hâllerin görülme süresi bilgisini yalnız görselden alır.")
 # 31
 GEM["P31"]=("""Two panels side by side, kitchen stove scene, straight side view. Each panel shows an identical stainless-steel cooking pot full of water that is boiling (bubbles and a little steam), on an identical gas burner. Inside each pot stands an identical long glass cooking thermometer clipped to the rim, its red liquid column clearly visible; the red column reaches EXACTLY the same height in both thermometers. Panel 1: the blue gas flame under the pot is very small and low. Panel 2: the blue gas flame under the pot is large and high, licking the sides of the pot, and the boiling is more vigorous with much more steam. No people, no text, no readable numbers.""",["1","2"])
 q("olumsuz_kok","görselli","orta",
-"Makarna haşlamak için iki tencerede su kaynatan bir aşçı, tencerelerin altındaki ateşi farklı ayarlıyor ve her tencereye aynı tür bir mutfak termometresi yerleştiriyor.\n\n**Fotoğraftaki ateşleri ve termometreleri inceleyen biri için aşağıdaki yorumlardan hangisi <u>yanlıştır</u>?**",
+"Makarna haşlamak için iki tencerede su kaynatan bir aşçı, tencerelerin altındaki ateşi farklı ayarlıyor ve her tencereye aynı tür bir mutfak termometresi yerleştiriyor.\n\n**Görseldeki ateşleri ve termometreleri inceleyen biri için aşağıdaki yorumlardan hangisi <u>yanlıştır</u>?**",
 ["2. tenceredeki su daha yüksek sıcaklıkta kaynamaktadır.",
  "İki tenceredeki su da ocaktan ısı almaktadır.",
  "2. tenceredeki su daha hızlı buharlaşarak azalır.",
@@ -473,7 +482,7 @@ q("olumsuz_kok","görselli","orta",
 [None,"İki tencerenin altında da ateş yanmaktadır; kaynayan su ısı almayı sürdürür, bu yorum doğrudur.",
  "Büyük ateş aynı sürede daha çok ısı verir; su daha hızlı kaynayarak buharlaşır, bu yorum doğrudur.",
  "Saf su kaynarken sıcaklığı sabit kalır; bu yorum doğrudur."],
-"Fotoğrafta 2. tencerenin altındaki ateş büyük olduğu hâlde iki termometredeki kırmızı sıvı aynı yüksekliktedir; iki tenceredeki suyun sıcaklığı eşittir. Kaynama sırasında suyun sıcaklığı sabit kalır, ateşi açmak yalnız kaynamayı hızlandırır, yani suyun daha çabuk buharlaşmasını sağlar. Bu yüzden 'daha yüksek sıcaklıkta kaynar' yorumu yanlıştır; makarnanın pişme sıcaklığı da değişmez.","P31")
+"Görselde 2. tencerenin altındaki ateş büyük olduğu hâlde iki termometredeki kırmızı sıvı aynı yüksekliktedir; iki tenceredeki suyun sıcaklığı eşittir. Kaynama sırasında suyun sıcaklığı sabit kalır, ateşi açmak yalnız kaynamayı hızlandırır, yani suyun daha çabuk buharlaşmasını sağlar. Bu yüzden 'daha yüksek sıcaklıkta kaynar' yorumu yanlıştır; makarnanın pişme sıcaklığı da değişmez.","P31")
 # 32
 q("hata_bulma","uzun şıklı","zor",
 "Mustafa, deney raporuna şu dört cümleyi yazıyor:\n(1) 100 g buzu −10 °C'den başlayarak ısıttım.\n(2) Sıcaklık 0 °C'ye ulaşınca 5 dakika boyunca değişmedi.\n(3) Bu sürede buz ısı almadığı için sıcaklığı sabit kaldı.\n(4) Buz tamamen eridikten sonra sıcaklık yeniden yükseldi.\n\n**Mustafa'nın raporundaki hatalı cümle ve doğrusu hangi seçenekte verilmiştir?**",
@@ -502,14 +511,15 @@ q("karar","tablolu","zor",
  "N 95 °C'de erir; 70 °C'de hâlâ katı olduğu için devre zamanında açılmaz."],
 "Mühendisin aradığı madde katı olmalı ve 70 °C'de erimelidir. Tabloda 70 °C'de yatay bölüm veren iki madde vardır: L ve M. L ısıtmaya sıvı olarak başladığından yatay bölümü kaynamayı gösterir; M ise katı olarak başlamıştır ve yatay bölümü erime noktasıdır. Bu nedenle M seçilmelidir; L, yatay bölümün her zaman erime olduğunu düşünen öğrenciyi yanıltan güçlü bir çeldiricidir.","P34")
 # 35
-CIZ["P35"]=gr([([0,2,4,6,8,10,12,14,16],[20,45,70,80,80,80,80,95,110])],list(range(0,17,2)),list(range(0,121,10)),nokta=True,gen=(5.2,3.1))
-q("veri_grafik","grafikli","kolay",
-"Bir öğrenci, katı hâldeki saf Z maddesini ısıtırken iki dakikada bir ölçtüğü sıcaklıkları grafik kâğıdına nokta olarak işaretliyor; noktaları henüz birleştirmemiş.\n\n**İşaretlenen ölçümlere göre Z maddesinin erime noktası kaç °C'dir?**",
-["80","70","95","110"],
-[None,"70 °C'den sonra sıcaklık yükselmeye devam etmiştir; bu değer erime noktası değildir.",
- "95 °C, erime bittikten sonra sıvının ulaştığı bir sıcaklıktır.",
- "110 °C son ölçümdür; madde bu sırada sıvı hâlde ısınmaktadır."],
-"Saf bir katı erirken sıcaklığı sabit kalır. İşaretlenen noktalarda 6, 8, 10 ve 12. dakikalarda sıcaklık 80 °C'de kalmıştır; bu değer Z'nin erime noktasıdır. B seçeneği, yatay bölümden hemen önceki ölçümü erime noktası sanan öğrencinin seçeceği çeldiricidir.","P35")
+
+CIZ["P71"]=tablo(["Zaman (dk)","Sıcaklık (°C)"],[["0","20"],["3","50"],["6","80"],["9","?"],["12","80"],["15","100"]],gen=(3.4,2.6))
+q("veri_grafik","tablolu","kolay",
+"Gökçe, saf bir katıyı sabit güçteki ısıtıcıyla ısıtıp sıcaklığını üç dakikada bir tabloya yazıyor. Kapı çalınca 9. dakikadaki ölçümü kaçırıyor; döndüğünde kapta hâlâ katı parçalar olduğunu görüyor.\n\n**Gökçe'nin kaçırdığı ölçüm kaç °C olmalıdır?**",
+["65","80","90","110"],
+["50 °C ile 80 °C'nin ortası alınmıştır; ısıtılan maddenin sıcaklığı bu aralıkta geriye düşmez.",None,
+ "80 °C ile 100 °C'nin ortası alınmıştır; oysa 12. dakikada sıcaklık yeniden 80 °C okunmuştur.",
+ "İlk dakikalardaki 30 °C'lik artışın sürdüğü düşünülmüştür; hâl değişimi sırasında sıcaklık artmaz."],
+"Sıcaklık 6. ve 12. dakikalarda 80 °C'dir ve ısıtıcı hiç kapatılmamıştır. Isı aldığı hâlde sıcaklığı değişmeyen saf madde erimektedir; kapta katı parçaların kalması da bunu destekler. Erime sürdükçe sıcaklık sabit kaldığından 9. dakikadaki değer de 80 °C olmalıdır.","P71",sira=True,dogru="80",kurgu="KG6",islev="Öğrenci ölçülen sıcaklık değerleri bilgisini yalnız görselden alır.")
 # 36
 def _p36(ax):
     xt=[0,1,2,5,6,10,12]; T_=[-10,0,0,0,0,40,60]; i=list(range(len(xt)))
@@ -616,21 +626,21 @@ q("hipotez_sinama","görselli","zor",
 # 45
 GEM["P45"]=("""Three panels side by side, school laboratory, side view, each showing a glass beaker with ice on an electric hot plate and a long glass thermometer (no readable numbers). Panel 1: a beaker with a few large whole ice cubes; the thermometer is held by a clamp so that its bulb TOUCHES THE HOT BOTTOM GLASS of the beaker, below the ice. Panel 2: a beaker filled with finely crushed ice; the thermometer bulb is pushed into the MIDDLE of the crushed ice, not touching the glass, and a glass stirring rod stands in the ice. Panel 3: one single big ice block filling the beaker; the thermometer simply LIES ON TOP of the block, its bulb in the air above the ice. Make the thermometer bulb position in each panel very clear. No people, no text, no numbers.""",["1","2","3"])
 q("karar","görselli","kolay",
-"Bir öğretmen, buzun ısınma grafiğini çizecek üç grubun kurduğu düzenekleri ölçüm başlamadan önce fotoğraflıyor ve gruplarla birlikte inceliyor.\n\n**Hangi düzenekle çizilen grafik buzun sıcaklık değişimini en doğru gösterir?**",
-["2","1","3","Üçü de aynı doğrulukta"],
-[None,"1'de termometrenin haznesi ısıtıcının üzerindeki sıcak cam tabana değer; buzun değil, camın sıcaklığı okunur.",
- "3'te termometrenin haznesi buzun içinde değil, havadadır; ölçülen değer çoğunlukla havanın sıcaklığıdır.",
- "Termometrenin yeri ölçülen değeri doğrudan değiştirir; üç düzenek aynı doğrulukta olamaz."],
-"Termometre, sıcaklığı ölçülen maddenin içinde olmalı ve kabın sıcak tabanına değmemelidir. 2. düzenekte haznesi kırılmış buzun ortasındadır; kırılmış buz ve karıştırıcı, ısının buzun her yerine eşit dağılmasını sağlar. 1. düzenek en güçlü çeldiricidir: termometre buza yakın görünse de ısıtıcının üzerindeki cama değdiği için gerçekte olduğundan yüksek değerler okunur.","P45")
+"Bir öğretmen, buzun ısınma grafiğini çizecek üç grubun kurduğu düzenekleri ölçüm başlamadan önce fotoğraflıyor ve gruplarla birlikte inceliyor.\n\n**Hangi düzeneklerle yapılan ölçümler buzun sıcaklık değişimini doğru gösterir?**",
+["Yalnız 1","Yalnız 2","1 ve 2","2 ve 3"],
+["1'de termometrenin haznesi ısıtıcının üzerindeki sıcak cam tabana değer; buzun değil, camın sıcaklığı okunur.",None,
+ "2 uygundur ama 1'de hazne buzdan çok, ısıtıcının ısıttığı cam tabana değmektedir.",
+ "2 uygundur ama 3'te hazne buzun içinde değil, havadadır; çoğunlukla havanın sıcaklığı ölçülür."],
+"Termometre, sıcaklığı ölçülen maddenin içinde olmalı ve kabın sıcak tabanına değmemelidir. 2. düzenekte haznesi kırılmış buzun ortasındadır; kırılmış buz ve karıştırıcı, ısının buzun her yerine dağılmasını kolaylaştırır. 1. düzenekte hazne cama değdiği için gerçekte olduğundan yüksek değerler, 3. düzenekte ise havanın sıcaklığı okunur.","P45",sira=True,dogru="Yalnız 2",kurgu="KG8",islev="Öğrenci termometre haznesinin yeri bilgisini yalnız görselden alır.")
 # 46
 CIZ["P46"]=gr([([0,2,5,8],[80,40,40,10],"K"),([0,5,9,11],[80,10,10,0],"L")],list(range(0,12,1)),list(range(0,91,10)),gen=(5.2,3.0))
 q("veri_grafik","grafikli","zor",
-"Bir kimyager, 80 °C'deki sıvı hâlde bulunan saf K ve L maddelerini soğutarak soğuma grafiklerini çiziyor. Daha sonra bu maddeleri 30 °C'deki bir depoda saklayacak.\n\n**Grafiğe göre 30 °C'deki depoda hangi madde katı hâlde bulunur?**",
-["Yalnız K","Yalnız L","K ve L","Hiçbiri"],
-[None,"L'nin donma noktası 10 °C'dir; 30 °C bu değerin üzerinde olduğu için L sıvı hâlde bulunur.",
- "L 30 °C'de sıvıdır; yalnız donma noktası 30 °C'den yüksek olan K katı olur.",
- "K'nin donma noktası 40 °C'dir; 30 °C'de K donmuş, yani katıdır."],
-"Grafikte K'nin yatay bölümü 40 °C'de, L'ninki 10 °C'dedir; bunlar maddelerin donma (ve erime) noktalarıdır. 30 °C, K'nin donma noktasının altında olduğu için K bu sıcaklıkta katıdır; L'nin donma noktasının üzerinde olduğu için L sıvıdır. B seçeneği, yatay bölümü daha uzun sürede tamamlanan L'yi 'daha çok katılaşan' madde sanan öğrencinin seçeceği çeldiricidir.","P46")
+"Bir kimyager, 80 °C'deki sıvı hâlde bulunan saf K ve L maddelerini soğutarak soğuma grafiklerini çiziyor. Daha sonra bu maddeleri 30 °C'deki bir depoda uzun süre saklayacak.\n\n**Kimyager depoya girdiğinde maddeleri hangi hâllerde bulur?**",
+["K katı, L sıvı","K sıvı, L katı","İkisi de katı","İkisi de sıvı"],
+[None,"Donma noktaları ters yorumlanmıştır; 30 °C, L'nin donma noktasının üstünde, K'ninkinin altındadır.",
+ "L'nin donması için sıcaklığın 10 °C'ye inmesi gerekir; 30 °C'de L donmaz.",
+ "K 40 °C'de donmaya başlar; 30 °C'de uzun süre bekleyen K tamamen donmuştur."],
+"Grafikte K'nin yatay bölümü 40 °C'de, L'ninki 10 °C'dedir; bunlar maddelerin donma (ve erime) noktalarıdır. 30 °C, K'nin donma noktasının altında olduğu için K depoda katıdır; L'nin donma noktasının üzerinde olduğu için L sıvı kalır.","P46",kurgu="KG3",islev="Öğrenci donma noktaları bilgisini yalnız görselden alır.")
 # 47
 CIZ["P47"]=gr([([0,2,8,10],[-20,0,0,20])],list(range(0,11,1)),list(range(-20,31,10)),gen=(5.0,3.0))
 q("varsayim","grafikli","zor",
@@ -657,7 +667,7 @@ q("neden_sonuc","uzun şıklı","kolay",
 # 49
 GEM["P49"]=("""Two panels side by side, school laboratory, side view. Panel 1: a LARGE glass beaker filled to the top with crushed ice, standing directly on a large ELECTRIC HOT PLATE; a thermometer is in the middle of the ice. Panel 2: a small glass test tube containing only a SMALL amount of white naphthalene crystals (a short layer at the bottom), held by a clamp in a small beaker of water (water bath) which is heated by a small SPIRIT LAMP with a small blue flame; a thermometer is in the naphthalene. The difference in the amount of substance (large beaker of ice versus a little naphthalene) and the different heat sources (electric hot plate versus small spirit lamp) must be very clear. No people, no text, no numbers.""",["1","2"])
 q("deney_tasarimi","görselli","zor",
-"Mina, buzun ve naftalinin erimesi için gereken ısıyı karşılaştırmak istiyor. Fotoğraftaki iki düzeneği kuruyor, iki maddenin erime sürelerini ölçüyor ve \"Buzu eritmek, naftalini eritmekten daha çok ısı gerektirir.\" sonucuna varıyor.\n\n**Mina'nın düzeneklerindeki hangi durum bu karşılaştırmayı geçersiz kılar?**",
+"Mina, buzun ve naftalinin erimesi için gereken ısıyı karşılaştırmak istiyor. Görseldeki iki düzeneği kuruyor, iki maddenin erime sürelerini ölçüyor ve \"Buzu eritmek, naftalini eritmekten daha çok ısı gerektirir.\" sonucuna varıyor.\n\n**Mina'nın düzeneklerindeki hangi durum bu karşılaştırmayı geçersiz kılar?**",
 ["Maddelerin miktarları ve ısı kaynakları farklıdır.",
  "Termometreler maddelerin içine yerleştirilmiştir.",
  "Naftalin su banyosunda ısıtılmıştır.",
@@ -665,7 +675,7 @@ q("deney_tasarimi","görselli","zor",
 [None,"Termometrenin maddenin içinde olması doğru bir uygulamadır; karşılaştırmayı bozmaz.",
  "Su banyosu naftalinin güvenli ve dengeli ısınmasını sağlar; asıl sorun ısı kaynağının farklı olmasıdır.",
  "Erime noktalarının farklı olması maddelerin doğal özelliğidir; karşılaştırmayı geçersiz kılan bir düzenek hatası değildir."],
-"Erime için gereken ısıyı erime süreleriyle karşılaştırabilmek için maddelerin kütleleri eşit olmalı ve özdeş ısı kaynakları kullanılmalıdır. Fotoğrafta büyük bir beher dolusu buz güçlü bir elektrikli ısıtıcıyla, az miktardaki naftalin ise küçük bir ispirto ocağıyla ısıtılmaktadır. Süre farkı maddenin cinsinden mi, miktardan mı, ısı kaynağından mı kaynaklanıyor, anlaşılamaz. C seçeneği, su banyosunu hata sanan öğrencinin seçeceği çeldiricidir.","P49")
+"Erime için gereken ısıyı erime süreleriyle karşılaştırabilmek için maddelerin kütleleri eşit olmalı ve özdeş ısı kaynakları kullanılmalıdır. Görselde büyük bir beher dolusu buz güçlü bir elektrikli ısıtıcıyla, az miktardaki naftalin ise küçük bir ispirto ocağıyla ısıtılmaktadır. Süre farkı maddenin cinsinden mi, miktardan mı, ısı kaynağından mı kaynaklanıyor, anlaşılamaz. C seçeneği, su banyosunu hata sanan öğrencinin seçeceği çeldiricidir.","P49")
 # 50
 CIZ["P50"]=gr([([0,2,6,10,16,18],[140,90,90,30,30,10])],list(range(0,19,2)),list(range(0,161,20)),gen=(5.2,3.0))
 q("oncullu","öncüllü","zor",
@@ -679,10 +689,10 @@ ONC2,["I ve III de doğrudur; yoğuşma noktası kaynama noktasına eşittir ve 
 # O1 — deney tasarlatan
 GEM["P51"]=("""One panel: laboratory materials laid out neatly on a white bench, seen from slightly above. From left to right: three identical empty glass beakers; a bowl of finely crushed ice with a small scoop; an electronic balance with a blank display; three identical small electric hot plates; three identical glass thermometers; a digital stopwatch with a blank display; a glass stirring rod; a pad of square-grid graph paper and a pencil. Everything clearly separated and recognisable. No people, no text, no numbers.""",[])
 o("deney_tasarimi","orta",
-"Bir fen kulübü, \"Buzun kütlesi, ısınma grafiğindeki erime bölümünü nasıl etkiler?\" sorusunu araştıracak. Kulüp sorumlusu masaya fotoğraftaki malzemeleri hazırlamıştır.",
+"Bir fen kulübü, \"Buzun kütlesi, ısınma grafiğindeki erime bölümünü nasıl etkiler?\" sorusunu araştıracak. Kulüp sorumlusu masaya görseldeki malzemeleri hazırlamıştır.",
 [("Bu araştırma için sınanabilir bir hipotez yazınız.","Buzun kütlesi arttıkça, özdeş ısıtıcıyla ısıtılan buzun erime süresi (grafikteki yatay bölümün uzunluğu) artar; erime sıcaklığı ise değişmez.",2,
   "Kütle ile erime süresi arasındaki ilişkinin yönünü doğru yazıp ısıtıcıların özdeş olacağını ya da sıcaklığın değişmeyeceğini belirtmeyen cevap 1 puan; yalnız \"kütle erimeyi etkiler\" diyen cevap 0 puan."),
- ("Fotoğraftaki malzemeleri kullanarak deneyin bağımsız, bağımlı ve kontrol değişkenlerini yazınız.","Bağımsız: buzun kütlesi (teraziyle ölçülen farklı kütleler, ör. 50, 100, 150 g). Bağımlı: yatay bölümün süresi (kronometreyle) ve sıcaklığı (termometreyle). Kontrol: özdeş ısıtıcılar, özdeş beherler, buzun başlangıç sıcaklığı ve kırılmış hâli, ölçüm aralığı.",3,
+ ("Görseldeki malzemeleri kullanarak deneyin bağımsız, bağımlı ve kontrol değişkenlerini yazınız.","Bağımsız: buzun kütlesi (teraziyle ölçülen farklı kütleler, ör. 50, 100, 150 g). Bağımlı: yatay bölümün süresi (kronometreyle) ve sıcaklığı (termometreyle). Kontrol: özdeş ısıtıcılar, özdeş beherler, buzun başlangıç sıcaklığı ve kırılmış hâli, ölçüm aralığı.",3,
   "Bağımsız değişkeni kütle olarak veren 1 puan; bağımlı değişkeni erime süresi ya da yatay bölüm olarak veren 1 puan; kontrol değişkenleri arasında en az özdeş ısıtıcıyı yazan 1 puan alır. Kontrol olarak yalnız \"buz\" yazana son puan verilmez."),
  ("Deneyin adımlarını sırasıyla yazınız.","1) Teraziyle üç farklı kütlede kırılmış buzu ölçüp özdeş beherlere koymak. 2) Termometreleri buzların ortasına yerleştirmek. 3) Özdeş ısıtıcıları ve kronometreyi aynı anda başlatmak. 4) Her dakika sıcaklıkları okuyup tabloya yazmak, ara ara karıştırmak. 5) Her buz için grafik çizip yatay bölümlerin süresini ve sıcaklığını karşılaştırmak.",3,
   "Kütlenin ölçülmesi, eşit aralıklı sıcaklık ölçümü ve grafiklerin karşılaştırılması adımlarını içeren ama özdeş ısıtıcı kullanımını ya da termometrenin buzun içine konmasını belirtmeyen cevap 2 puan; yalnız \"buzları ısıtıp ölçerim\" düzeyinde kalan cevap 1 puan.")],"P51")
@@ -703,7 +713,7 @@ o("veri_grafik","zor",
 "Deniz seviyesinde 130 °C'deki su buharı soğutularak buz elde ediliyor. Soğuma grafiği beş bölgeye ayrılmıştır.",
 [("Grafikteki yatay bölgelerde hangi hâl değişimleri gerçekleşir? Her birinin sıcaklığını yazınız.","II. bölgede 100 °C'de yoğuşma, IV. bölgede 0 °C'de donma gerçekleşir.",2,
   "İki hâl değişimini doğru adlandırıp sıcaklıkları yazmayan ya da yalnız birini sıcaklığıyla doğru veren cevap 1 puan."),
- ("III. bölgede suyun hâli nedir ve bu bölgede su çevresiyle nasıl bir ısı alışverişi yapar?","III. bölgede su yalnız sıvı hâldedir; çevresine ısı verir ve sıcaklığı 100 °C'den 0 °C'ye düşer.",2,
+ ("III. bölgede suyun hangi hâlde olduğunu ve çevresiyle nasıl ısı alışverişi yaptığını yazınız.","III. bölgede su yalnız sıvı hâldedir; çevresine ısı verir ve sıcaklığı 100 °C'den 0 °C'ye düşer.",2,
   "Hâli doğru yazıp ısı alışverişinin yönünü belirtmeyen ya da \"ısı alır\" diyen cevap 1 puan."),
  ("Bir öğrenci \"IV. bölgede sıcaklık değişmediğine göre su bu sırada ısı vermez.\" diyor. Bu görüşü grafiğe dayanarak değerlendiriniz.","Görüş yanlıştır. IV. bölgede su donmaktadır ve donma sırasında çevresine ısı vermeye devam eder; verilen ısı hâl değişiminden kaynaklandığı için sıcaklık 0 °C'de sabit kalır. Donma bitince (15. dakikadan sonra) sıcaklık düşmeyi sürdürür.",3,
   "Görüşün yanlış olduğunu söyleyip donma sırasında ısı verildiğini açıklayan ama sıcaklığın neden sabit kaldığını ilişkilendirmeyen cevap 2 puan; yalnız \"yanlıştır\" diyen cevap 1 puan.")],"P53")
@@ -723,9 +733,9 @@ o("deney_yorumlama","kolay",
 "Bir öğrenci, deniz seviyesinde −15 °C'deki buzu ısıtırken üç farklı anda kabın fotoğrafını çekiyor; fotoğrafları karışık numaralandırıyor.",
 [("Fotoğrafları çekim sırasına göre sıralayınız.","2, 3, 1. Önce yalnız buz (2), sonra eriyen buz ile su (3), en son yalnız su (1) görülür.",2,
   "Sıralamada bir fotoğrafın yeri yanlış olan cevap 1 puan."),
- ("Hangi fotoğraf çekildiğinde termometrenin gösterdiği değer belirli bir sayıdır? Bu sayı nedir, neden?","3 numaralı fotoğraf; buz ve su bir arada olduğu için buz erimektedir ve sıcaklık 0 °C'dir. Erime sırasında saf maddenin sıcaklığı sabit kalır.",2,
+ ("Termometrenin gösterdiği değerin kesin olarak bilinebileceği fotoğrafı, sıcaklık değerini ve nedenini yazınız.","3 numaralı fotoğraf; buz ve su bir arada olduğu için buz erimektedir ve sıcaklık 0 °C'dir. Erime sırasında saf maddenin sıcaklığı sabit kalır.",2,
   "3 numaralı fotoğrafı seçip sıcaklığı yazmayan ya da gerekçesiz bırakan cevap 1 puan."),
- ("1 numaralı fotoğraftaki kap ısıtılmaya devam edilirse kabın grafiğinde bir sonraki yatay bölüm hangi sıcaklıkta oluşur ve kapta ne gözlenir?","100 °C'de oluşur; su kaynar, kabın her yerinden büyük kabarcıklar çıkar ve sıvı ile buhar bir arada bulunur.",2,
+ ("1 numaralı fotoğraftaki kap ısıtılmaya devam edilirse grafikte bir sonraki yatay bölümün kaç °C'de oluşacağını ve kapta ne gözleneceğini yazınız.","100 °C'de oluşur; su kaynar, kabın her yerinden büyük kabarcıklar çıkar ve sıvı ile buhar bir arada bulunur.",2,
   "Sıcaklığı doğru yazıp gözlemi belirtmeyen ya da kaynamayı adlandırıp sıcaklığı yazmayan cevap 1 puan.")],"P55")
 # O6 — deney tasarlatan
 o("deney_tasarimi","zor",
@@ -734,7 +744,7 @@ o("deney_tasarimi","zor",
   "Değiştirilen ve ölçülen değişkenleri doğru verip sabit tutulanlara en az iki doğru örnek yazmayan cevap 2 puan; yalnız değiştirilen değişkeni doğru veren cevap 1 puan."),
  ("Deneyin nasıl yapılacağını adım adım yazınız.","1) Her maddeden eşit kütlede örnek alıp özdeş tüplere koymak. 2) Termometreyi maddenin içine yerleştirmek. 3) Tüpleri su banyosunda özdeş ısıtıcılarla ısıtmak; her dakika sıcaklığı yazmak. 4) Her madde için ısınma grafiği çizip yatay bölümün sıcaklığını okumak.",3,
   "Isıtma, düzenli ölçüm ve grafikten yatay bölümü okuma adımlarını içeren ama eşit kütle ya da termometrenin maddenin içine konmasını belirtmeyen cevap 2 puan; adımlardan yalnız biri yazılmışsa 1 puan."),
- ("Hipotezin desteklenmesi için deney sonunda ne gözlenmelidir?","Üç maddenin ısınma grafiğindeki yatay bölümlerin farklı sıcaklıklarda oluşması gerekir.",1,
+ ("Hipotezin desteklenmesi için deney sonunda gözlenmesi gereken durumu yazınız.","Üç maddenin ısınma grafiğindeki yatay bölümlerin farklı sıcaklıklarda oluşması gerekir.",1,
   "Bu madde tam ya da sıfır puanlanır; yatay bölümlerin süresinden söz eden cevap 0 puandır.")])
 # O7
 def _p56(ax):
@@ -745,11 +755,11 @@ def _p56(ax):
 CIZ["P56"]=(_p56,(4.8,3.0))
 o("hata_bulma","orta",
 "Murat, −10 °C'deki buzu ısıtırken iki dakikada bir şu ölçümleri alıyor: −10, −4, 0, 0, 6, 20 °C. Ardından grafiği aşağıdaki gibi çiziyor.",
-[("Murat'ın grafiğindeki eksen hatası nedir?","Eksenler ters yazılmıştır; zaman yatay eksende, sıcaklık dikey eksende olmalıdır. Ayrıca eksendeki değerler ölçülen niceliklerle uyuşmamaktadır.",2,
+[("Murat'ın grafiğindeki eksen hatasını yazınız.","Eksenler ters yazılmıştır; zaman yatay eksende, sıcaklık dikey eksende olmalıdır. Ayrıca eksendeki değerler ölçülen niceliklerle uyuşmamaktadır.",2,
   "Eksenlerin ters olduğunu belirtmeyen ama eksen adlarındaki uyumsuzluğu fark eden cevap 1 puan."),
- ("Ölçümlere bakıldığında Murat'ın grafiğinde eksik olan bölüm nedir? Neden oluşması gerekirdi?","0 °C'de yatay bölüm eksiktir. 4. ve 6. dakikalarda ölçülen sıcaklık 0 °C'dir; buz bu sırada erimiş ve sıcaklık sabit kalmıştır. Murat ölçümlerini değil, düzgün artan bir çizgi çizmiştir.",3,
+ ("Ölçümlere göre Murat'ın grafiğinde eksik olan bölümü belirleyiniz ve bu bölümün neden oluşması gerektiğini açıklayınız.","0 °C'de yatay bölüm eksiktir. 4. ve 6. dakikalarda ölçülen sıcaklık 0 °C'dir; buz bu sırada erimiş ve sıcaklık sabit kalmıştır. Murat ölçümlerini değil, düzgün artan bir çizgi çizmiştir.",3,
   "Yatay bölümün eksik olduğunu belirtip 0 °C'deki ölçümlere dayanmayan cevap 2 puan; yalnız \"grafik yanlış\" diyen cevap 0 puan, yalnız ölçümlerin grafikle uyuşmadığını söyleyen cevap 1 puan."),
- ("Ölçümlere göre 8. ile 10. dakikalar arasında suyun sıcaklığı nasıl değişmiştir?","6 °C'den 20 °C'ye yükselmiştir; su tamamen erimiş ve sıvı hâlde ısınmaktadır.",2,
+ ("Ölçümlere göre 8. ile 10. dakikalar arasında suyun sıcaklığının nasıl değiştiğini nedeniyle yazınız.","6 °C'den 20 °C'ye yükselmiştir; su tamamen erimiş ve sıvı hâlde ısınmaktadır.",2,
   "Değerleri doğru okuyup suyun hâlini yazmayan cevap 1 puan.")],"P56")
 # O8
 o("gorus_degerlendirme","orta",
@@ -766,7 +776,7 @@ o("veri_grafik","kolay",
 "Bir öğrenci, kar dolu bir kabı ısıtırken üç dakikada bir termometrenin fotoğrafını çekiyor. Fotoğraflardaki termometreler yan yana çizilmiştir.",
 [("Termometrelerdeki değerleri zaman ve sıcaklık sütunlarından oluşan bir tabloya yazınız.","0. dk: −8 °C; 3. dk: 0 °C; 6. dk: 0 °C; 9. dk: 0 °C; 12. dk: 10 °C; 15. dk: 20 °C.",2,
   "Altı değerden en çok bir tanesi yanlış okunmuşsa 1 puan."),
- ("Karın erime noktası nedir ve erime en az hangi zaman aralığında sürmüştür?","0 °C; erime en az 3. ile 9. dakikalar arasında sürmüştür, çünkü bu ölçümlerde sıcaklık 0 °C'de sabittir.",2,
+ ("Karın erime noktasını ve erimenin en az hangi zaman aralığında sürdüğünü yazınız.","0 °C; erime en az 3. ile 9. dakikalar arasında sürmüştür, çünkü bu ölçümlerde sıcaklık 0 °C'de sabittir.",2,
   "Erime noktasını doğru verip zaman aralığını yanlış yazan cevap 1 puan."),
  ("Öğrenci daha kesin bir grafik için ölçümlerini nasıl değiştirmelidir? Gerekçesiyle yazınız.","Sıcaklığı daha kısa ve eşit aralıklarla (örneğin her dakika) okumalıdır; böylece erimenin tam olarak ne zaman başlayıp bittiği daha doğru belirlenir.",2,
   "Ölçüm aralığının kısaltılması gerektiğini söyleyip gerekçe yazmayan cevap 1 puan.")],"P57")
@@ -776,29 +786,29 @@ o("deney_yorumlama","orta",
 "Bir parfüm fabrikasında iki sıvı hammaddenin saf olup olmadığı anlaşılmak isteniyor. Sıvılar soğutularak soğuma grafikleri çiziliyor.",
 [("Hangi sıvının saf olduğu söylenebilir? Grafikteki bir veriyle açıklayınız.","K saftır; K'nin grafiğinde 3. ile 9. dakikalar arasında 52 °C'de bir yatay bölüm vardır, saf maddeler donarken sıcaklıkları sabit kalır.",2,
   "K'yi seçip yatay bölümün sıcaklığını ya da zaman aralığını belirtmeyen cevap 1 puan."),
- ("L'nin grafiği K'ninkinden nasıl ayrılır? Bu fark L hakkında ne düşündürür?","L'nin grafiğinde yatay bölüm yoktur; sıcaklık yavaşlayarak da olsa sürekli düşmüştür. Bu, L'nin saf olmadığını, birden çok maddenin karışımı olduğunu düşündürür.",2,
+ ("L'nin grafiğinin K'ninkinden farkını yazınız ve bu farkın L hakkında ne düşündürdüğünü açıklayınız.","L'nin grafiğinde yatay bölüm yoktur; sıcaklık yavaşlayarak da olsa sürekli düşmüştür. Bu, L'nin saf olmadığını, birden çok maddenin karışımı olduğunu düşündürür.",2,
   "Yatay bölümün olmadığını belirtip L'nin saf olmadığı sonucunu yazmayan cevap 1 puan."),
- ("K'nin erime noktası kaç °C'dir? Neden?","52 °C'dir; saf bir maddenin donma ve erime noktaları aynı sıcaklıktır.",1,
+ ("K'nin erime noktasını nedeniyle birlikte yazınız.","52 °C'dir; saf bir maddenin donma ve erime noktaları aynı sıcaklıktır.",1,
   "Bu madde tam ya da sıfır puanlanır.")],"P58")
 # O11
 GEM["P59"]=("""Three panels side by side, school laboratory, side view. In each panel an identical small glass beaker of water (water bath) sits on an identical electric hot plate, and an identical glass test tube held by a clamp is dipped into the water, with a thin thermometer standing inside the tube (no readable numbers). All three tubes contain white solid crystals of the same substance at the start. Panel 1: a small amount of crystals, filling one fifth of the tube. Panel 2: twice as much, filling two fifths of the tube. Panel 3: three times as much, filling three fifths of the tube. All crystals are still fully solid. No people, no text, no numbers.""",["1","2","3"])
 o("varsayim","zor",
 "Bir öğretmen, 20 °C'deki naftalin kristallerini farklı miktarlarda üç tüpe koyuyor ve tüpleri özdeş su banyolarında aynı anda ısıtmaya başlıyor. Naftalinin erime noktası 80 °C'dir.",
-[("Üç tüpün ısınma grafikleri aynı kâğıda çizilirse grafikler hangi yönleriyle aynı, hangi yönleriyle farklı olur?","Aynı: üç grafikte de yatay bölüm 80 °C'de oluşur ve grafikler 20 °C'den başlar. Farklı: miktar arttıkça 80 °C'ye ulaşma süresi ve yatay bölümün süresi uzar; en kısa 1. tüpte, en uzun 3. tüpte olur.",3,
+[("Üç tüpün ısınma grafikleri aynı kâğıda çizilseydi grafiklerin hangi yönlerden aynı, hangi yönlerden farklı olacağını yazınız.","Aynı: üç grafikte de yatay bölüm 80 °C'de oluşur ve grafikler 20 °C'den başlar. Farklı: miktar arttıkça 80 °C'ye ulaşma süresi ve yatay bölümün süresi uzar; en kısa 1. tüpte, en uzun 3. tüpte olur.",3,
   "Yatay bölümün sıcaklığının aynı olduğunu ve sürelerin farklı olduğunu yazıp sıralamayı vermeyen cevap 2 puan; yalnız birini doğru yazan cevap 1 puan."),
  ("1. tüpteki naftalin tamamen eridiği anda 3. tüpteki termometre yaklaşık kaç °C gösterir? Açıklayınız.","3. tüpteki naftalin 80 °C'ye henüz ulaşmamış olabilir ya da erimeye yeni başlamış olabilir; termometre en çok 80 °C gösterir, çünkü 3. tüpteki çok miktardaki naftalin daha yavaş ısınır ve erimesi daha uzun sürer.",2,
   "\"80 °C ya da altında\" sonucunu gerekçesiz veren cevap 1 puan."),
- ("Su banyosu yerine tüpler doğrudan alevde ısıtılsaydı ne gibi bir sorun çıkabilirdi?","Tüp ve naftalin dengesiz ısınır; alev değen yerler aşırı ısınıp erime noktasının üzerine çıkar, ölçülen sıcaklık maddenin tamamını göstermez; ayrıca naftalin alev alabilir, güvenli değildir.",2,
+ ("Su banyosu yerine tüpler doğrudan alevde ısıtılsaydı çıkabilecek sorunu nedeniyle açıklayınız.","Tüp ve naftalin dengesiz ısınır; alev değen yerler aşırı ısınıp erime noktasının üzerine çıkar, ölçülen sıcaklık maddenin tamamını göstermez; ayrıca naftalin alev alabilir, güvenli değildir.",2,
   "Dengesiz ısınma ya da güvenlik sorunlarından yalnız birini yazan cevap 1 puan.")],"P59")
 # O12 — deney tasarlatan
 GEM["P60"]=("""One panel: laboratory materials on a white bench, slightly from above. From left to right: a small sealed brown glass bottle of an unknown clear liquid; a round-bottom flask; a few small white boiling chips in a dish; a lab stand with a clamp; an electric heating mantle; a glass thermometer; safety goggles; a digital stopwatch with a blank display; a pad of graph paper with a pencil. No people, no text, no labels, no numbers.""",[])
 o("deney_tasarimi","zor",
-"Bir laboratuvarda kaynama noktası bilinmeyen saf bir sıvının kaynama noktası belirlenecek. Teknisyen masaya fotoğraftaki malzemeleri hazırlamıştır.",
+"Bir laboratuvarda kaynama noktası bilinmeyen saf bir sıvının kaynama noktası belirlenecek. Teknisyen masaya görseldeki malzemeleri hazırlamıştır.",
 [("Kaynama noktasını ısınma grafiğinden belirlemek için deneyin adımlarını yazınız.","1) Gözlüğü takmak. 2) Sıvıyı balona koyup kaynama taşlarını eklemek. 3) Balonu ısıtıcıya oturtup kıskaçla sabitlemek, termometrenin haznesini sıvının içine yerleştirmek. 4) Isıtıcıyı ve kronometreyi başlatıp her dakika sıcaklığı yazmak. 5) Grafiği çizip yatay bölümün sıcaklığını okumak.",3,
   "Isıtma, düzenli ölçüm ve grafikten yatay bölümü okuma adımlarını içeren ama termometrenin yerini ya da güvenlik önlemini belirtmeyen cevap 2 puan; yalnız \"ısıtıp ölçerim\" düzeyinde kalan cevap 1 puan."),
- ("Grafikte kaynama noktasını nasıl tanırsınız? Kapta bu sırada ne gözlenir?","Sıvının sıcaklığının bir süre sabit kaldığı yatay bölümün sıcaklığı kaynama noktasıdır. Bu sırada sıvının her yerinden kabarcıklar çıkar, sıvı ve buhar bir arada bulunur.",2,
+ ("Grafikte kaynama noktasının nasıl tanınacağını ve kapta bu sırada ne gözleneceğini yazınız.","Sıvının sıcaklığının bir süre sabit kaldığı yatay bölümün sıcaklığı kaynama noktasıdır. Bu sırada sıvının her yerinden kabarcıklar çıkar, sıvı ve buhar bir arada bulunur.",2,
   "Yatay bölümü belirtip gözlemi yazmayan cevap 1 puan."),
- ("Teknisyen deneyi daha fazla sıvıyla tekrarlarsa kaynama noktası değişir mi? Neden?","Değişmez; kaynama noktası saf maddeye özgüdür, miktara bağlı değildir. Yalnız kaynamanın başlaması ve sürmesi daha uzun zaman alır.",2,
+ ("Teknisyen deneyi daha fazla sıvıyla yinelerse kaynama noktasının değişip değişmeyeceğini nedeniyle açıklayınız.","Değişmez; kaynama noktası saf maddeye özgüdür, miktara bağlı değildir. Yalnız kaynamanın başlaması ve sürmesi daha uzun zaman alır.",2,
   "\"Değişmez\" deyip gerekçe yazmayan cevap 1 puan.")],"P60")
 # O13
 def _p61(ax):
@@ -811,25 +821,25 @@ o("veri_grafik","orta",
 "Bir grup, 0 °C'deki farklı kütlelerde buzları aynı ısıtıcıyla ayrı ayrı eritiyor ve ısınma grafiklerindeki yatay bölümün süresini ölçüp bu grafiği çiziyor.",
 [("Grafikten buzun kütlesi ile yatay bölümün süresi arasındaki ilişkiyi yazınız.","Buzun kütlesi arttıkça yatay bölümün süresi aynı oranda artar; kütle iki katına çıkınca süre de iki katına çıkar (50 g'da 3 dk, 100 g'da 6 dk).",2,
   "İlişkinin yönünü doğru yazıp grafikten bir veriyle desteklemeyen cevap 1 puan."),
- ("250 g buz aynı ısıtıcıyla eritilirse yatay bölümün süresi için ne beklenir? Hangi sıcaklıkta oluşur?","Yaklaşık 15 dakika sürmesi beklenir; yatay bölüm yine 0 °C'de oluşur.",2,
+ ("250 g buz aynı ısıtıcıyla eritilirse yatay bölümün yaklaşık kaç dakika süreceğini ve hangi sıcaklıkta oluşacağını yazınız.","Yaklaşık 15 dakika sürmesi beklenir; yatay bölüm yine 0 °C'de oluşur.",2,
   "Süreyi doğru tahmin edip sıcaklığı yazmayan ya da sıcaklığı doğru yazıp süreyi yanlış tahmin eden cevap 1 puan."),
- ("Bu deneyde yatay bölümün süresi buzun aldığı ısı hakkında ne söyler?","Isıtıcı aynı olduğundan süre, buzun erimesi için aldığı ısıyı gösterir; kütle arttıkça erime için gereken ısı da artar.",2,
+ ("Bu deneyde yatay bölümün süresinin, buzun aldığı ısı hakkında ne gösterdiğini açıklayınız.","Isıtıcı aynı olduğundan süre, buzun erimesi için aldığı ısıyı gösterir; kütle arttıkça erime için gereken ısı da artar.",2,
   "Sürenin ısıyla ilişkili olduğunu söyleyip kütle ile ilişkilendirmeyen cevap 1 puan.")],"P61")
 # O14
 o("varsayim","zor",
-"Bir öğrenci, −10 °C'deki 100 g buzu ısıtırken erimenin tam ortasında ısıtıcıyı 3 dakikalığına kapatıyor; sonra yeniden açıyor. Kabın bulunduğu oda 0 °C'dir ve kap ile oda arasındaki ısı alışverişi önemsenmeyecektir.",
-[("Isıtıcının kapalı olduğu 3 dakikada kaptaki madde ve sıcaklık için ne gözlenir? Açıklayınız.","Buz ve su bir arada kalır, sıcaklık 0 °C'de sabittir; ısı alınmadığı için erime durur, ısı verilmediği için donma da olmaz.",2,
-  "Sıcaklığın 0 °C'de kalacağını söyleyip erimenin durduğunu belirtmeyen cevap 1 puan."),
- ("Bu deneyin ısınma grafiği, ısıtıcı hiç kapatılmadan çizilen grafikten nasıl farklı olur?","0 °C'deki yatay bölüm 3 dakika daha uzun görünür; erimenin sıcaklığı değişmez, grafiğin geri kalanı 3 dakika ileri kayar.",3,
-  "Yatay bölümün uzayacağını belirtip sıcaklığın değişmediğini yazmayan cevap 2 puan; yalnız \"grafik değişir\" diyen cevap 0 puan, yalnız sıcaklığın aynı kalacağını söyleyen cevap 1 puan."),
- ("Bu grafiğe bakan biri yatay bölümün süresinden buzun kütlesi hakkında yanlış bir sonuca varabilir mi? Açıklayınız.","Evet; yatay bölüm uzun göründüğü için buzun kütlesinin olduğundan büyük olduğu sanılabilir. Bu yüzden süre karşılaştırmalarında ısıtıcının sürekli ve aynı güçte çalışması gerekir.",2,
-  "Yanlış sonuca varılabileceğini söyleyip nedenini açıklamayan cevap 1 puan.")])
+"Sera su deposunu buzdan kurtarmaya çalışan Yiğit, işi önce küçük bir denemeyle planlıyor. −10 °C'deki buzu tek ısıtıcıyla ısıtınca buz 1 dakikada 0 °C'ye ulaşıyor, erime 16 dakika sürüyor, oluşan su da 4 dakikada 20 °C'ye çıkıyor. İkinci denemede aynı miktar buzu aynı biçimde ısıtıyor; ancak buzun yarısı eridiği anda özdeş bir ısıtıcı daha açıyor.",
+[("İkinci denemede erimenin toplam kaç dakika sürdüğünü hesaplayınız.","Buzun yarısı 8 dakikada erir. Kalan yarısı için de aynı miktarda ısı gerekir; iki özdeş ısıtıcı bu ısıyı 4 dakikada verir. Erime 8 + 4 = 12 dakika sürer.",2,
+  "İlk yarının 8 dakikada eridiğini bulup ikinci ısıtıcının etkisini hesaba katmayan cevap 1 puan."),
+ ("İki denemenin ısınma grafiklerini yatay bölümün sıcaklığı, yatay bölümün süresi ve sonraki bölümün eğimi bakımından karşılaştırınız.","İki grafikte de yatay bölüm 0 °C'dedir. İkinci denemede yatay bölüm daha kısadır (16 yerine 12 dakika). Yatay bölümden sonra su iki ısıtıcıyla ısındığı için çizgi daha diktir; 20 °C'ye 4 yerine 2 dakikada ulaşılır.",3,
+  "Üç özellikten ikisini doğru karşılaştıran cevap 2 puan, yalnız birini doğru karşılaştıran cevap 1 puan."),
+ ("Arkadaşı, \"Erime kısaldığına göre buz bu kez daha az ısı aldı.\" diyor. Bu görüşü değerlendiriniz.","Görüş yanlıştır. Buzun kütlesi değişmediği için erimesi için gereken ısı aynıdır; iki ısıtıcı bu ısıyı daha kısa sürede vermiştir.",2,
+  "Görüşün yanlış olduğunu yazıp ısının kütleye bağlı olduğunu ya da daha hızlı verildiğini açıklamayan cevap 1 puan.")])
 # O15
 CIZ["P62"]=gr([([0,10,40,48],[4,0,0,4],"Buz kalıplı kutu"),([0,10,20,48],[4,13,20,25],"Buz kalıpsız kutu")],list(range(0,49,6)),list(range(-5,31,5)),
               xl="Zaman (saat)",yl="Kutunun içi (°C)",gen=(5.4,3.1))
 o("karar","orta",
 "Aşı taşıyan bir sağlık ekibi, sıcak bir günde iki taşıma kutusunu deniyor. Kutulardan birine donmuş buz kalıpları konuyor, diğerine konmuyor. Kutuların içindeki sıcaklık 48 saat boyunca ölçülüp grafiğe aktarılıyor.",
-[("Buz kalıplı kutunun grafiğinde 10. ile 40. saatler arasında sıcaklığın sabit kalmasının nedeni nedir?","Bu sürede buz kalıpları erimektedir; buz eridiği sürece kutunun içi 0 °C'de kalır, çünkü dışarıdan gelen ısı buzun erimesinde kullanılır.",2,
+[("Buz kalıplı kutunun grafiğinde 10. ile 40. saatler arasında sıcaklığın sabit kalmasının nedenini açıklayınız.","Bu sürede buz kalıpları erimektedir; buz eridiği sürece kutunun içi 0 °C'de kalır, çünkü dışarıdan gelen ısı buzun erimesinde kullanılır.",2,
   "Buzun eridiğini söyleyip ısının erimede kullanıldığını belirtmeyen cevap 1 puan."),
  ("Aşıların 0 °C ile 8 °C arasında tutulması gerekiyorsa sağlık ekibi hangi kutuyu seçmelidir? Grafikten gerekçe yazınız.","Buz kalıplı kutuyu seçmelidir; bu kutunun içi 48 saat boyunca 0 °C ile 4 °C arasında kalmıştır. Buz kalıpsız kutunun içi yaklaşık 5. saatte 8 °C'yi geçmiştir.",2,
   "Doğru kutuyu seçip grafikten değer okumayan cevap 1 puan."),

@@ -13,40 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ece, yaşadığı bir olayı anlattığı öykünün paragraflarını harfli kartlara yazmış; kartlar karışmıştır.",
+   "kok": "Bir öğrenci, unutamadığı bir günü anlatan yazısı için aklına gelenleri yazmıştır. Yazısında “korktuğu bir şeyi yapmanın” onu nasıl değiştirdiğini anlatacaktır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Kartları olay sırasına koyunuz ve sıralamanızı kartlardaki bir ipucuyla gerekçelendiriniz.",
-     "beklenen": "M – L – N – K; ör. 'Sabah' başlangıcı, 'Gün boyu' zaman geçişi, 'Akşam' sonu gösterir.",
-     "puan": 6
+     "kok": "<b>Öğrencinin yazısına <u>almaması</u> gereken iki notu, nedeniyle yazınız.</b>",
+     "beklenen": "Tramplenin yeni boyanması ve havuzun yanındaki büfede satılanlar. Bu notlar korkuyu, atlayışı ya da öğrencinin değişimini anlatmaya katkı vermez. Kısmi puan: Her doğru not 2 puan, amaca bağlanan neden 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Tramplenin yeni boyanması ve havuzun yanındaki büfede satılanlar. Bu notlar korkuyu, atlayışı ya da öğrencinin değişimini anlatmaya katkı vermez.",
+      "kismi": "Her doğru not 2 puan, amaca bağlanan neden 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Öyküye uygun bir başlık ve öyküyü toparlayan bir sonuç cümlesi yazınız.",
-     "beklenen": "Ör. Başlık: Pamuk'u Beklerken; sonuç: O günden sonra Pamuk'un kapısını hep açık bıraktık.",
-     "puan": 6
+     "kok": "<b>Kalan notları kullanarak yazının giriş cümlesini ve sonuç cümlesini yazınız.</b>",
+     "beklenen": "Örnek giriş: \"Üç metre, yukarıdan bakınca otuz metreymiş.\" Örnek sonuç: \"O günden sonra korktuğum her kapının önünde içimden üçe kadar sayıyorum.\" Kısmi puan: Uygun giriş 3 puan, değişimi gösteren sonuç 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek giriş: \"Üç metre, yukarıdan bakınca otuz metreymiş.\" Örnek sonuç: \"O günden sonra korktuğum her kapının önünde içimden üçe kadar sayıyorum.\"",
+      "kismi": "Uygun giriş 3 puan, değişimi gösteren sonuç 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) M – L – N – K; ör. 'Sabah' başlangıcı, 'Gün boyu' zaman geçişi, 'Akşam' sonu gösterir.; b) Ör. Başlık: Pamuk'u Beklerken; sonuç: O günden sonra Pamuk'un kapısını hep açık bıraktık.",
-   "puanlama_anahtari": {
-    "tam": "a'da doğru sıra ve ipucu, b'de uygun başlık ve sonuç cümlesi: 12 puan.",
-    "kismi": "a'da gerekçesiz doğru sıra 3; b'de başlık ya da sonuç 3.",
-    "sifir": "Sıralama yapılmamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Ece'nin karışık sıradaki dört paragraf kartı (K, L, M, N): kedisi Pamuk'un kaybolup geri dönmesi.",
+    "tur": "defter",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "belge.py"
    },
    "kod": "T7_Y3_OYSS_01",
    "ogrenme_ciktisi": "T.Y.7.3. Yazısında içerik ve yapıya yönelik seçimlerini yönetebilme",
    "hafta": "1. Tema · 1-6. hafta · içerik ve yapı",
    "no": 1,
-   "gorsel": "gorseller/T7_Y3_OYSS_01.png"
+   "gorsel": "gorseller/T7_Y3_OYSS_01_v2.png",
+   "gorsel_islev": "Notlar yalnız defterdedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -54,33 +59,39 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"(I) Kediler çok temiz hayvanlardır. (II) Günün büyük bölümünü tüylerini yalayarak geçirirler. (III) Köpekler ise sahiplerine çok bağlıdır. (IV) Kediler tuvalet ihtiyaçlarını da belirli bir yerde giderir.\"",
+   "kok": "“(I) Eskiden köyümüzün saati, meydandaki çınardı. (II) Gölgesi çeşmeye değince öğle olurdu. (III) Çınar yaprakları el biçimindedir ve sonbaharda dökülür. (IV) Gölge fırının duvarına tırmanınca ekmekler çıkardı.”",
    "parts": [
     {
      "label": "a",
-     "kok": "Anlam bütünlüğünü bozan cümleyi ve nedenini yazınız.",
-     "beklenen": "III; konu kedilerin temizliği, köpek konu dışı",
-     "puan": 6
+     "kok": "<b>Paragrafın akışını bozan cümleyi belirleyiniz ve nedenini açıklayınız.</b>",
+     "beklenen": "III. cümle. Paragraf çınarın saat gibi kullanılmasını anlatır; III yaprağın biçiminden söz ederek bu düşünceden ayrılır. Kısmi puan: Yalnız cümleyi doğru yazan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "III. cümle. Paragraf çınarın saat gibi kullanılmasını anlatır; III yaprağın biçiminden söz ederek bu düşünceden ayrılır.",
+      "kismi": "Yalnız cümleyi doğru yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Paragrafa uygun bir sonuç cümlesi ekleyiniz.",
-     "beklenen": "Kediler temizlikleriyle ... vb.",
-     "puan": 6
+     "kok": "<b>Çıkardığınız cümlenin yerine geçecek ve paragrafı bitirecek birer cümle yazınız.</b>",
+     "beklenen": "Yerine: \"Çocuklar, gölge kuyuya varmadan oyunu bırakmazdı.\" Bitiriş: \"Bugün herkesin kolunda saat var ama kimse çınara bakmıyor.\" Cümleler gölge-zaman ilişkisini sürdürmelidir. Kısmi puan: Her uygun cümle 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Yerine: \"Çocuklar, gölge kuyuya varmadan oyunu bırakmazdı.\" Bitiriş: \"Bugün herkesin kolunda saat var ama kimse çınara bakmıyor.\" Cümleler gölge-zaman ilişkisini sürdürmelidir.",
+      "kismi": "Her uygun cümle 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) III; konu kedilerin temizliği, köpek konu dışı; b) Kediler temizlikleriyle ... vb.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
-    "sifir": "Cümle belirlenmemiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "kod": "T7_Y3_OYSS_02",
    "ogrenme_ciktisi": "T.Y.7.3. Yazısında içerik ve yapıya yönelik seçimlerini yönetebilme",
    "hafta": "1. Tema · 1-6. hafta · içerik ve yapı",
-   "no": 2
+   "no": 2,
+   "duzeltme": "yenile",
+   "gorsel": null
   },
   {
    "tur": "açık uçlu",
@@ -88,40 +99,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Elif'in aynı hafta yazdığı iki yazıdan ilki küçük kardeşine, ikincisi okul müdürlüğüne yöneliktir.",
+   "kok": "Bir yazar, öyküsünün kahramanını bu fotoğraftaki kişiden esinlenerek kuracaktır.",
    "parts": [
     {
      "label": "a",
-     "kok": "İki yazı arasındaki üç farkı yazılardan örnek vererek yazınız.",
-     "beklenen": "Hitap (Canım kardeşim / Müdürlüğüne); dil (samimi, ünlemli / resmî, 'arz ederim'); biçim (tarih, ad-soyad, sınıf-numara dilekçede var).",
-     "puan": 6
+     "kok": "<b>Kahramanın kişiliğini, bu özelliği doğrudan söylemeden sezdiren iki cümle yazınız.</b>",
+     "beklenen": "Örnek: \"Yağmur ceketinin içine işliyordu ama şemsiyeyi kediden ayırmadı.\" Fotoğraftaki davranışla merhameti ya da özveriyi göstermelidir. Kısmi puan: \"Çok iyi kalpliydi.\" gibi özelliği doğrudan söyleyen cümle 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: \"Yağmur ceketinin içine işliyordu ama şemsiyeyi kediden ayırmadı.\" Fotoğraftaki davranışla merhameti ya da özveriyi göstermelidir.",
+      "kismi": "\"Çok iyi kalpliydi.\" gibi özelliği doğrudan söyleyen cümle 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu farkların nedenini okuyucu ve amaç kavramlarıyla açıklayınız.",
-     "beklenen": "Okuyucular (kardeş / okul yönetimi) ve amaçlar (kutlama / resmî istek) farklı olduğu için içerik, dil ve biçim buna göre seçilmiştir.",
-     "puan": 6
+     "kok": "<b>Bu sahneyi öykünün başına mı sonuna mı koyacağınızı belirtiniz ve seçiminizin nedenini açıklayınız.</b>",
+     "beklenen": "Örnek: Başına koyarım; okur \"Bu adam neden böyle yapıyor?\" diye merak eder. Ya da sonuna koyarım; başta sert görünen kahramanın değiştiğini gösterir. Kısmi puan: Yalnız yerini belirten cevap 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Başına koyarım; okur \"Bu adam neden böyle yapıyor?\" diye merak eder. Ya da sonuna koyarım; başta sert görünen kahramanın değiştiğini gösterir.",
+      "kismi": "Yalnız yerini belirten cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Hitap (Canım kardeşim / Müdürlüğüne); dil (samimi, ünlemli / resmî, 'arz ederim'); biçim (tarih, ad-soyad, sınıf-numara dilekçede var).; b) Okuyucular (kardeş / okul yönetimi) ve amaçlar (kutlama / resmî istek) farklı olduğu için içerik, dil ve biçim buna göre seçilmiştir.",
-   "puanlama_anahtari": {
-    "tam": "a'da örnekli üç fark, b'de okuyucu ve amaçla açıklama: 12 puan.",
-    "kismi": "a'da her örnekli fark 2; b'de yalnız okuyucu ya da yalnız amaç 3.",
-    "sifir": "Fark belirlenmemiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Yan yana iki yazı: (1) Elif'in kardeşi Ozan'a doğum günü kartı (samimi hitap, ünlemler, imza \"ablan Elif\"); (2) okul müdürlüğüne satranç kulübü dilekçesi (resmî hitap, gerekçe, \"arz ederim\", tarih, ad-soyad, sınıf-numara).",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T7_Y3_OYSS_03",
    "ogrenme_ciktisi": "T.Y.7.3. Yazısında içerik ve yapıya yönelik seçimlerini yönetebilme",
    "hafta": "1. Tema · 1-6. hafta · içerik ve yapı",
    "no": 3,
-   "gorsel": "gorseller/T7_Y3_OYSS_03.png"
+   "gorsel": "gorseller/T7_Y3_OYSS_03_v2.png",
+   "gorsel_islev": "Kişinin davranışı ve görünüşü yalnız fotoğraftadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -129,40 +145,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Türkçe öğretmeni, sınıf yazılarındaki paragraf yapısı hatalarını türlerine göre saymıştır.",
+   "kok": "Bir öykü yarışmasının seçici kurulu, elenen öykülerin elenme nedenlerini grafikte göstermiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "En sık ve en seyrek görülen hatayı sayılarıyla yazınız.",
-     "beklenen": "En sık: yeni düşünceye yeni paragrafla geçilmemesi (13); en seyrek: sonuç cümlesi olmaması (4).",
-     "puan": 5
+     "kok": "<b>Olayın kurgusuyla ilgili nedenlerle elenen öykülerin toplamını bulunuz.</b>",
+     "beklenen": "Kurguyla ilgili olanlar \"son inandırıcı değil\" (18) ve \"olay kopuk\" (12) nedenleridir: 30 öykü. Yazım yanlışı ve sayfa sınırı kurguyla değil, biçimle ilgilidir. Kısmi puan: Doğru iki nedeni seçip toplamada yanılan ya da yalnız birini yazan cevap 3 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Kurguyla ilgili olanlar \"son inandırıcı değil\" (18) ve \"olay kopuk\" (12) nedenleridir: 30 öykü. Yazım yanlışı ve sayfa sınırı kurguyla değil, biçimle ilgilidir.",
+      "kismi": "Doğru iki nedeni seçip toplamada yanılan ya da yalnız birini yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "En sık görülen hatayı önlemek için yazara bir öneri yazınız ve bu önerinin okura sağlayacağı yararı belirtiniz.",
-     "beklenen": "Her yeni ana düşünceye yeni bir paragrafla başlamak; okur düşünceleri ayırt eder, yazıyı kolay izler.",
-     "puan": 6
+     "kok": "<b>En çok görülen elenme nedenini önlemek için bir yazara iki öneri yazınız.</b>",
+     "beklenen": "Örnek: Sonu hazırlayan bir ayrıntıyı başa yerleştirmek; sorunu rastlantıyla değil kahramanın davranışıyla çözmek; öyküyü başkasına okutup sonunu sormak. Kısmi puan: Her uygun öneri 3 puandır; \"Daha güzel yazmalı.\" gibi genel sözler puan almaz.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Sonu hazırlayan bir ayrıntıyı başa yerleştirmek; sorunu rastlantıyla değil kahramanın davranışıyla çözmek; öyküyü başkasına okutup sonunu sormak.",
+      "kismi": "Her uygun öneri 3 puandır; \"Daha güzel yazmalı.\" gibi genel sözler puan almaz.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) En sık: yeni düşünceye yeni paragrafla geçilmemesi (13); en seyrek: sonuç cümlesi olmaması (4).; b) Her yeni ana düşünceye yeni bir paragrafla başlamak; okur düşünceleri ayırt eder, yazıyı kolay izler.",
-   "puanlama_anahtari": {
-    "tam": "a'da iki hata ve sayıları, b'de uygun öneri ve okura yararı: 11 puan.",
-    "kismi": "a'da sayısız ya da tek hata 3; b'de yararı belirtilmemiş öneri 3.",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: sınıf yazılarındaki paragraf yapısı hataları: konu cümlesi yok 7, destekleyici cümle eksik 10, sonuç cümlesi yok 4, yeni düşünceye yeni paragrafla geçilmemiş 13.",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "belge.py"
    },
    "kod": "T7_Y3_OYSS_04",
    "ogrenme_ciktisi": "T.Y.7.3. Yazısında içerik ve yapıya yönelik seçimlerini yönetebilme",
    "hafta": "1. Tema · 1-6. hafta · içerik ve yapı",
    "no": 4,
-   "gorsel": "gorseller/T7_Y3_OYSS_04.png"
+   "gorsel": "gorseller/T7_Y3_OYSS_04_v2.png",
+   "gorsel_islev": "Elenme sayıları yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -170,21 +191,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okulunuzun yeni gelen öğrencilerine okulunuzu tanıtan bir yazı yazınız. Yazınızda uygun bir başlık, merak uyandıran bir giriş, en az iki gelişme paragrafı ve toparlayıcı bir sonuç bulunsun. Her paragrafın bir konu cümlesi olsun ve konu dışı bilgiye yer vermeyiniz. Yazının altına okuyucunuzu göz önünde bulundurarak hangi içerik ve dil seçimlerini yaptığınızı iki cümleyle açıklayınız.",
+   "kok": "Şu olayı düşününüz: “Kentte bir sabah bütün saatler durur ve akşama kadar çalışmaz.” <b>Bu olaydan yola çıkarak bir öykü yazınız. Öykünüze başlamadan önce okurunuzu, anlatıcınızı ve öykünüzün sonunu bir plan kutusunda belirtiniz.</b> Öykünüz; durumu tanıtan bir giriş, bir sorunun yaşandığı gelişme ve girişle bağlantılı bir sonuçtan oluşsun; öykünüze bir başlık koyunuz.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Başlıklı, girişi, iki gelişmesi ve sonucu olan, konu bütünlüğü korunmuş tanıtım yazısı ve seçim açıklaması.",
+   "beklenen": "Okur, anlatıcı ve son kararlarını gösteren plan; plana uyan bir anlatım; durumu tanıtan giriş; saatlerin durmasından doğan bir sorun ve gelişmesi; girişteki bir ögeye dönen sonuç; öyküyü sezdiren başlık. Puanlama: plan 9, giriş 9, gelişme 13, girişle bağlantılı sonuç 10, başlık 4, dil ile yazım ve noktalama 8 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Başlık 4; giriş 7; iki gelişme paragrafı (konu cümlesi ve destek) 16; sonuç 6; konu bütünlüğü 6; okuyucu açıklaması 6; yazım-noktalama 8.",
-    "sifir": "Yazı yazılmamış."
+    "tam": "Altı ölçütün tamamı: 53 puan.",
+    "kismi": "Planda üç karardan her biri 3 puandır; sonuç girişle bağlantısızsa 5 puan; gelişmede sorun yoksa 6 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 140,
    "kod": "T7_Y3_OYSS_05",
    "ogrenme_ciktisi": "T.Y.7.3. Yazısında içerik ve yapıya yönelik seçimlerini yönetebilme",
    "hafta": "1. Tema · 1-6. hafta · içerik ve yapı",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

@@ -50,7 +50,7 @@ def yorunge4(et=("I","II","III","IV"),aci=(0,90,180,270),ok_yon=1,elips=1.0,en_y
     def f(ax):
         A,B=2.6,1.35*elips
         t=np.linspace(0,2*np.pi,300); ax.plot(A*np.cos(t),B*np.sin(t),c="#888",ls="--",lw=1)
-        ax.add_patch(Circle((0,0),.35,fc="#ffd54f",ec="#f57f17",lw=1.5,zorder=3)); ax.text(0,-.6,"Güneş",ha="center",fontsize=9)
+        ax.add_patch(Circle((0,0),.35,fc="#ffd54f",ec="#f57f17",lw=1.5,zorder=3)); ax.text(.45,0,"Güneş",ha="left",va="center",fontsize=9)
         for e,a in zip(et,aci):
             r=math.radians(a); x,y=A*math.cos(r),B*math.sin(r)
             ax.add_patch(Circle((x,y),.24,fc="#64b5f6",ec="#1f4f7f",zorder=4))
@@ -58,13 +58,13 @@ def yorunge4(et=("I","II","III","IV"),aci=(0,90,180,270),ok_yon=1,elips=1.0,en_y
             tt=math.radians(EG); ax.plot([x+.38*math.sin(tt),x-.38*math.sin(tt)],[y-.38*math.cos(tt),y+.38*math.cos(tt)],c="#333",lw=1.4,zorder=6)
             ax.text(x-.38*math.sin(tt)-.04,y+.38*math.cos(tt)+.04,"K",fontsize=7.5,weight="bold",zorder=6)
             c_,s_=math.cos(r),math.sin(r); ha="left" if c_>.5 else ("right" if c_<-.5 else "center")
-            ax.text(x+.42*c_,y+.5*s_+(.12 if s_>.5 else (-.12 if s_<-.5 else 0)),e,fontsize=11 if len(e)<4 else 9.5,weight="bold",ha=ha,va="center",color="#b71c1c")
+            ax.text(x+.42*c_,y+.5*s_+(.27 if s_>.5 else (-.12 if s_<-.5 else 0)),e,fontsize=11 if len(e)<4 else 9.5,weight="bold",ha=ha,va="center",color="#b71c1c")
         for a in (45,225):
             r1,r2=math.radians(a),math.radians(a+20*ok_yon)
             ax.annotate("",(A*math.cos(r2),B*math.sin(r2)),(A*math.cos(r1),B*math.sin(r1)),arrowprops=dict(arrowstyle="-|>",lw=1.5,color="#444",connectionstyle=f"arc3,rad={.15*ok_yon}"))
         if en_yakin:
             for txt,a in en_yakin: r=math.radians(a); ax.text(A*math.cos(r),-B-.75,txt,fontsize=8.5,ha="center",style="italic")
-        L_=max(len(e) for e in et); ax.set_xlim(-3.5-(.17*L_ if L_>3 else 0),3.5+(.17*L_ if L_>3 else 0)); ax.set_ylim(-2.1,2.1); ax.set_aspect("equal"); ax.axis("off")
+        L_=max(len(e) for e in et); ax.set_xlim(-3.5-(.17*L_ if L_>3 else 0),3.5+(.17*L_ if L_>3 else 0)); ax.set_ylim(-2.1,2.3); ax.set_aspect("equal"); ax.axis("off")
     return (f,gen)
 def _kutu(ax,x,y,t,w=18,fs=9,fc="#e3f2fd",ec="#1565c0"):
     ax.text(x,y,textwrap.fill(t,w),ha="center",va="center",fontsize=fs,bbox=dict(boxstyle="round,pad=.4",fc=fc,ec=ec,lw=1.2),zorder=3)
@@ -113,10 +113,10 @@ def _p01(ax):
     t=math.radians(EG); R=1
     ax.add_patch(Circle((0,0),R,fc="#bfe3ff",ec="#1f4f7f",lw=1.4))
     ax.plot([-2.4,2.4],[0,0],c="#2e7d32",lw=1.4); ax.text(2.35,.08,"1",fontsize=10,weight="bold",ha="right",va="bottom",color="#2e7d32",bbox=dict(boxstyle="circle,pad=.15",fc="#fff9c4",ec="#555"))
-    ax.plot([0,0],[-1.45,1.45],c="#1565c0",ls="--",lw=1.2); ax.text(.08,1.42,"2",fontsize=10,weight="bold",color="#1565c0",bbox=dict(boxstyle="circle,pad=.15",fc="#fff9c4",ec="#555"))
-    ax.plot([-1.45*math.sin(t),1.45*math.sin(t)],[-1.45*math.cos(t),1.45*math.cos(t)],c="#333",lw=1.8); ax.text(-1.5*math.sin(t)-.25,1.48*math.cos(t),"3",fontsize=10,weight="bold",bbox=dict(boxstyle="circle,pad=.15",fc="#fff9c4",ec="#555"))
+    ax.plot([0,0],[-1.45,1.45],c="#1565c0",ls="--",lw=1.2); ax.text(-.3,1.38,"2",fontsize=10,weight="bold",color="#1565c0",bbox=dict(boxstyle="circle,pad=.15",fc="#fff9c4",ec="#555"))
+    ax.plot([-1.45*math.sin(t),1.45*math.sin(t)],[-1.45*math.cos(t),1.45*math.cos(t)],c="#333",lw=1.8); ax.text(1.5*math.sin(t)+.12,1.4*math.cos(t),"3",fontsize=10,weight="bold",bbox=dict(boxstyle="circle,pad=.15",fc="#fff9c4",ec="#555"))
     ax.plot([-math.cos(t),math.cos(t)],[math.sin(t),-math.sin(t)],c="#c62828",lw=1.4); ax.text(math.cos(t)+.08,-math.sin(t)-.05,"4",fontsize=10,weight="bold",color="#c62828",bbox=dict(boxstyle="circle,pad=.15",fc="#fff9c4",ec="#555"))
-    ax.add_patch(Arc((0,0),1.9,1.9,theta1=90,theta2=90+EG,color="#6a1b9a",lw=1.4)); ax.text(-.27,1.12,"x",fontsize=11,color="#6a1b9a",weight="bold")
+    ax.add_patch(Arc((0,0),1.9,1.9,theta1=90-EG,theta2=90,color="#6a1b9a",lw=1.4)); ax.text(.2,1.02,"x",fontsize=11,color="#6a1b9a",weight="bold")
     ax.add_patch(Arc((0,0),1.3,1.3,theta1=-EG,theta2=0,color="#e65100",lw=1.4)); ax.text(.75,-.17,"y",fontsize=11,color="#e65100",weight="bold")
     ax.set_xlim(-2.5,2.5); ax.set_ylim(-1.6,1.7); ax.set_aspect("equal"); ax.axis("off")
 CIZ["P01"]=(_p01,(4.2,2.9))
@@ -126,7 +126,7 @@ q("kavram_tanima","görselli","kolay",
 [None,"y, Ekvator ile dolanma düzlemi arasındaki açıdır; büyüklüğü de 23° 27' olsa da eksen eğikliği eksenin dik doğruyla yaptığı açı olarak tanımlanır.",
  "2 numaralı kesikli çizgi dolanma düzlemine dik doğrudur; Dünya bu çizgi çevresinde değil 3 numaralı eksen çevresinde döner.",
  "4 numaralı çizgi Ekvator'dur; dönme ekseni Ekvator'a diktir ve kutuplardan geçer."],
-"Dönme ekseni Dünya'nın kutuplarından geçen ve Ekvator'a dik olan çizgidir; posterde 3 numarayla gösterilmiştir. Eksen eğikliği, dönme ekseni ile dolanma düzlemine dik doğru (2) arasındaki açıdır; bu da x'tir. y açısı da 23° 27'dir ama bu açı Ekvator düzlemi ile dolanma düzlemi arasındadır; eksen eğikliği olarak tanımlanan açı değildir.","P01")
+"Dönme ekseni Dünya'nın kutuplarından geçen ve Ekvator'a dik olan çizgidir; posterde 3 numarayla gösterilmiştir. Eksen eğikliği, dönme ekseni ile dolanma düzlemine dik doğru (2) arasındaki açıdır; bu da x'tir. y açısı da 23° 27'dir ama bu açı Ekvator düzlemi ile dolanma düzlemi arasındadır; eksen eğikliği olarak tanımlanan açı değildir.","P01",kurgu="KG12",islev="Öğrenci çizgi ve açıların model üzerindeki yeri bilgisini yalnız görselden alır.")
 # 2
 CIZ["P02"]=yorunge4(et=("I","II","III","IV"),aci=(0,90,180,270))
 q("cizim_yorumlama","görselli","kolay",
@@ -171,7 +171,7 @@ q("deney_tasarimi","görselli","kolay",
 [None,"Görselde cetveller iki kartın lambaya eşit uzaklıkta olduğunu gösterir; uzaklık sabit tutulmuştur.",
  "İki kart da özdeş siyah karttır; renk kontrol değişkenidir.",
  "Sıcaklık, deney sonunda termometreden okunan bağımlı değişkendir; Defne bunu değiştirmez, ölçer."],
-"Düzenekte iki kart özdeştir, aynı lambaya eşit uzaklıkta durur ve aynı termometrelerle ölçülür. Farklı olan tek şey kartların duruşudur: 1. kart lambaya dik bakarken 2. kart neredeyse yatay tutulmuştur, ışık ona çok eğik gelir. Bu yüzden değiştirilen (bağımsız) değişken geliş açısıdır; sıcaklık ise ölçülen (bağımlı) değişkendir. D seçeneği bağımlı ile bağımsız değişkeni karıştıran öğrencinin seçeneğidir.","P05")
+"Düzenekte iki kart özdeştir, aynı lambaya eşit uzaklıkta durur ve aynı termometrelerle ölçülür. Farklı olan tek şey kartların duruşudur: 1. kart lambaya dik bakarken 2. kart yatırılarak tutulmuştur, ışık ona eğik gelir. Bu yüzden değiştirilen (bağımsız) değişken geliş açısıdır; sıcaklık ise ölçülen (bağımlı) değişkendir. D seçeneği bağımlı ile bağımsız değişkeni karıştıran öğrencinin seçeneğidir.","P05",kurgu="KG11",islev="Öğrenci kartların ışığa göre duruşu bilgisini yalnız görselden alır.")
 # 6
 def _p06(ax):
     for p,(x0,ang,et) in enumerate(((0,90,"1. durum"),(7.5,30,"2. durum"))):
@@ -214,16 +214,14 @@ q("neden_sonuc","görselli","orta",
  "Dünya kendi ekseni etrafında dönmeyi hiç durdurmaz; gece ve gündüz her gün yaşanır."],
 "Avustralya'dan paylaşılan fotoğrafta yaz, Kars'tan paylaşılanda kış yaşanmaktadır. 21 Aralık'ta Dünya'nın ekseni Güney Yarım Küre'yi Güneş'e doğru eğik tutar; güneş ışınları Oğlak Dönencesi'ne dik gelir ve Güney Yarım Küre'de yaz başlar. Aynı tarihte Kuzey Yarım Küre'ye ışınlar eğik gelir ve kış başlar. B seçeneği yaygın uzaklık yanılgısıdır.","P07")
 # 8
-q("gorus_degerlendirme","bağlam","kolay",
-"Bir bilim sohbetinde Dünya'nın Güneş'e Ocak başında en yakın, Temmuz başında en uzak konumda olduğu öğreniliyor. Bunun üzerine iki öğrenci şunları söylüyor.\nSarp: \"O hâlde Ocak'ta bütün Dünya'da yaz, Temmuz'da bütün Dünya'da kış olmalı.\"\nNil: \"Ocak'ta Türkiye'de kış yaşandığına göre mevsimleri Güneş'e uzaklık belirlemiyor; asıl neden eksen eğikliği.\"\n\n**Bu tartışmayla ilgili aşağıdaki değerlendirmelerden hangisi doğrudur?**",
-["Nil haklıdır; çünkü iki yarım kürede aynı anda farklı mevsimler yaşanır.",
- "Sarp haklıdır; çünkü Güneş'e yakın olan Dünya daha çok enerji alır.",
- "İkisi de haklıdır; çünkü mevsimler hem uzaklıkla hem eksen eğikliğiyle eşit ölçüde oluşur.",
- "İkisi de haksızdır; çünkü mevsimler yalnız Dünya'nın kendi ekseni etrafında dönmesiyle oluşur."],
-[None,"Mevsimler uzaklıkla oluşsaydı iki yarım kürede aynı anda aynı mevsim yaşanırdı; oysa Ocak'ta Kuzey'de kış, Güney'de yaz yaşanır.",
- "Uzaklık farkı küçüktür ve mevsimlerin oluşumunda belirleyici değildir; iki etkenin eşit olduğu söylenemez.",
- "Dünya'nın kendi ekseni etrafında dönmesi gece ile gündüzü oluşturur; mevsimler eksen eğikliği ve dolanma ile oluşur."],
-"Dünya Güneş'e en yakın konumdayken (Ocak) Kuzey Yarım Küre'de kış, Güney Yarım Küre'de yaz yaşanır. Mevsimler uzaklıkla oluşsaydı iki yarım kürede aynı anda aynı mevsim görülürdü. Bu gözlem Sarp'ı çürütür ve Nil'i destekler: mevsimleri eksen eğikliği ile Dünya'nın Güneş etrafında dolanması birlikte oluşturur.")
+q(tip="neden_sonuc",kalip="bağlam",z="kolay",kurgu="KG15",
+k="Kuş gözlemcisi Nil, kutup sumrusu adlı göçmen kuşu izliyor. Bu kuş Haziran'da Kuzey Kutbu çevresinde, Aralık'ta ise Antarktika kıyılarında besleniyor. İki bölge arasında her yıl on binlerce kilometre uçuyor.\n\n**Kuşun bu yolculukla sağladığı üstünlük aşağıdakilerden hangisidir?**",
+s=["Yılda iki kez uzun gündüzlü yaz dönemi yaşaması","Yıl boyunca Güneş'e en yakın bölgede kalması","Yılda iki kez uzun geceli kış dönemi yaşaması","Yıl boyunca gece ile gündüzü eşit yaşaması"],
+cel=[None,"Mevsimleri Güneş'e uzaklıkla açıklar; iki kutup bölgesi de Güneş'e Dünya'nın öteki yerlerinden belirgin biçimde yakın değildir.",
+"Yarım kürelerin mevsimlerini tersine çevirir; Haziran'da Kuzey, Aralık'ta Güney Yarım Küre'de yaz yaşanır.",
+"Gece ile gündüzün eşitliğini kutuplara taşır; bu durum yıl boyunca yalnız Ekvator'da görülür."],
+coz="Haziran'da Kuzey Yarım Küre Güneş'e doğru eğiktir; Kuzey Kutbu çevresinde yaz yaşanır ve gündüzler çok uzundur. Aralık'ta ise Güney Yarım Küre Güneş'e doğru eğiktir; bu kez Antarktika'da yaz ve uzun gündüzler vardır. Kuş, mevsimlere göre yarım küre değiştirerek bir yılda iki yaz geçirir. Uzun gündüzler ona beslenmek için daha çok zaman kazandırır.")
+
 # 9
 CIZ["P08"]=kure_ciz(egim=-EG,isaret={"K":70,"L":40,"M":0,"N":-23.44},et_par=False)
 q("cizim_yorumlama","görselli","orta",
@@ -327,13 +325,18 @@ CIZ["P15"]=agac(["21 Aralık'ta Türkiye'de yılın en uzun gecesi yaşanır.",
                  "21 Aralık'ta güneş ışınları Yengeç Dönencesi'ne dik gelir.","21 Aralık'ta Kuzey Kutup Dairesi'nde 24 saat gündüz yaşanır.",
                  "Eksen eğikliği olmasaydı mevsimler belirginleşirdi.","23 Eylül'de Ekvator'da öğle vakti gölge oluşmaz.",
                  "Mevsimler, Dünya'nın Güneş'e uzaklığıyla oluşur.","Ekvator'da gece ile gündüz yıl boyunca eşittir."])
-q("dallanmis_agac","görselli","zor",
-"Bir yarışmada öğrenciler ilk kutudaki ifadeden başlıyor. İfadeyi doğru bulan D okunu, yanlış bulan Y okunu izleyerek ilerliyor ve bir çıkışa ulaşıyor.\n\n**Bütün ifadeleri doğru değerlendiren yarışmacı dallanmış ağaçta hangi çıkışa ulaşır?**",
-["3","2","4","8"],
-[None,"21 Aralık'ta ışınların Yengeç Dönencesi'ne dik geldiğini sanan öğrenci ikinci kutuda D okunu izler; eksen eğikliğiyle ilgili ifadeye doğru olarak Y deyip 2. çıkışa ulaşır.",
+T.append(dict(tip="dallanmis_agac",kalip="görselli",z="zor",g="P15",kurgu="KG8",
+ k="Kutup araştırma gemisinin eğlence gecesinde ekip üyeleri, duvara yansıtılan şemada ilk kutudan başlayıp doğru buldukları ifadede D, yanlış buldukları ifadede Y okunu izliyor.\n\n**Hiçbir ifadede yanılmayan ekip üyesi şemada hangi çıkışa varır?**",
+ s=["3",
+ "2",
+ "4",
+ "8"],
+ cel=[None,
+ "21 Aralık'ta ışınların Yengeç Dönencesi'ne dik geldiğini sanan öğrenci ikinci kutuda D okunu izler; eksen eğikliğiyle ilgili ifadeye doğru olarak Y deyip 2. çıkışa ulaşır.",
  "23 Eylül'de Ekvator'da gölge oluşacağını sanan öğrenci son kutuda Y'yi seçer ve 4. çıkışa ulaşır.",
  "İlk ifadeye Y diyen ve Ekvator'da gece ile gündüzün eşit olduğunu da yanlış sanan öğrenci 8. çıkışa ulaşır."],
-"İlk ifade doğrudur (D): 21 Aralık'ta Kuzey Yarım Küre'de, dolayısıyla Türkiye'de yılın en uzun gecesi yaşanır. D oku \"21 Aralık'ta güneş ışınları Yengeç Dönencesi'ne dik gelir.\" kutusuna gider; bu tarihte ışınlar Oğlak Dönencesi'ne dik geldiği için ifade yanlıştır (Y). Y oku \"23 Eylül'de Ekvator'da öğle vakti gölge oluşmaz.\" kutusuna ulaşır; ışınlar o gün Ekvator'a dik geldiği için bu ifade doğrudur ve D oku 3. çıkışa çıkar. 2. çıkış, ışınların dik geldiği dönenceyi karıştıran öğrencinin ulaştığı en güçlü çeldiricidir.","P15")
+ coz="İlk ifade doğrudur (D): 21 Aralık'ta Kuzey Yarım Küre'de, dolayısıyla Türkiye'de yılın en uzun gecesi yaşanır. D oku \"21 Aralık'ta güneş ışınları Yengeç Dönencesi'ne dik gelir.\" kutusuna gider; bu tarihte ışınlar Oğlak Dönencesi'ne dik geldiği için ifade yanlıştır (Y). Y oku \"23 Eylül'de Ekvator'da öğle vakti gölge oluşmaz.\" kutusuna ulaşır; ışınlar o gün Ekvator'a dik geldiği için bu ifade doğrudur ve D oku 3. çıkışa çıkar. 2. çıkış, ışınların dik geldiği dönenceyi karıştıran öğrencinin ulaştığı en güçlü çeldiricidir.",
+ islev="Öğrenci ifadeleri, okları ve çıkış numaralarını yalnız görselden alır."))
 # 19
 q("neden_sonuc","bağlam","kolay",
 "Norveç'in kuzeyinde, Kuzey Kutup Dairesi'nin içindeki bir kasabayı Haziran sonunda ziyaret eden bir gezgin, gece yarısı bile Güneş'in ufkun üzerinde olduğunu görüyor.\n\n**Gezginin gözlemlediği durumun nedeni aşağıdakilerden hangisidir?**",
@@ -437,14 +440,27 @@ q("karsilastirma","uzun şıklı","kolay",
  "Karşılaştırma doğru olsa da gerekçe yanlıştır; Dünya 21 Haziran'da Güneş'e daha uzaktır."],
 "21 Haziran'da Kuzey Yarım Küre Güneş'e doğru eğik olduğundan Ankara'da gündüz yılın en uzun hâlindedir ve Güneş öğle vakti en yükseğe çıkar; gölgeler kısalır. 21 Aralık'ta ise tersi yaşanır: gündüz en kısa, Güneş en alçakta, öğle gölgesi en uzundur. D seçeneği karşılaştırmayı doğru yapsa da nedeni uzaklıkla açıkladığı için yanlıştır.")
 # 26
-CIZ["P20"]=kure_ciz(egim=0,isin=True)
-q("olumsuz_kok","görselli","orta",
-"Bir televizyon belgeselinde, Dünya'nın yılın belirli bir günündeki konumu yandaki gibi modellenmiş; aydınlığı karanlıktan ayıran çizginin iki kutuptan geçtiği gösterilmiştir.\n\n**Modeldeki gün için aşağıdakilerden hangisi <u>yanlıştır</u>?**",
-["Kuzey Kutup Dairesi'nin kuzeyinde 24 saat gündüz yaşanır.","Güneş ışınları öğle vakti Ekvator'a dik gelir.","Türkiye'de gece ve gündüz süreleri eşittir.","İki yarım küre eşit miktarda güneş ışığı alır."],
-[None,"Modelde ışınlar Ekvator'a dik gelmektedir; bu ifade doğrudur.",
- "Aydınlık sınırı kutuplardan geçtiği için bütün paralellerin yarısı aydınlıktır; Türkiye'de de gece ile gündüz eşittir.",
- "Eksen Güneş'e göre yana eğik olduğundan iki yarım küre eşit aydınlanır; ifade doğrudur."],
-"Aydınlık ile karanlığı ayıran çizginin kutuplardan geçmesi 21 Mart ya da 23 Eylül durumudur. Bu günlerde güneş ışınları Ekvator'a dik gelir, her paralelin yarısı aydınlık kaldığından her yerde gece ile gündüz eşittir ve iki yarım küre eşit aydınlanır. Kuzey Kutup Dairesi'nin kuzeyinde 24 saat gündüz ise 21 Haziran'da yaşanır; bu yüzden A'daki ifade yanlıştır.","P20")
+
+def _p70(ax):
+    s=math.sin(math.radians(EG)); y=np.linspace(-1,1,200); e=s*np.sqrt(1-y*y); dd=np.sqrt(1-y*y)
+    ax.add_patch(Circle((0,0),1,fc="#bfe3ff",ec="#1f4f7f",lw=1.5,zorder=1)); ax.fill_betweenx(y,e,dd,color="#1a237e",alpha=.5,lw=0,zorder=2)
+    for r,ec in ((.31,"#b71c1c"),(.60,"#555"),(.80,"#555")): ax.add_patch(Circle((0,0),r,fc="none",ec=ec if r<0 else "#555",ls="--",lw=1,zorder=3))
+    ax.plot(0,0,"+",c="k",ms=9,mew=1.6,zorder=4); ax.text(-.02,-.13,"Kuzey Kutbu",fontsize=7.6,ha="center",zorder=5)
+    for t_,r,a in (("K",.31,35),("L",.60,165),("M",.80,250),("N",1,200)):
+        x_,y_=r*math.cos(math.radians(a)),r*math.sin(math.radians(a)); ax.plot(x_,y_,"o",c="#ffeb3b",mec="#333",ms=8,zorder=6); ax.text(x_-.03,y_+.1 if t_!="N" else y_-.13,t_,fontsize=11,weight="bold",color="#b71c1c",ha="center",va="center",zorder=7)
+    for k in range(-4,5):
+        yy=k*.22; ax.annotate("",(-math.sqrt(1-yy*yy)-.03,yy),(-1.75,yy),arrowprops=dict(arrowstyle="-|>",color="#f9a825",lw=1.1))
+    ax.text(-1.75,1.12,"Güneş ışınları",fontsize=9,color="#e65100"); ax.annotate("",(.55,1.1),(.95,.82),arrowprops=dict(arrowstyle="-|>",lw=1.4,color="#444",connectionstyle="arc3,rad=.25")); ax.text(.98,1.08,"Dönme yönü",fontsize=8.5,ha="left",va="center")
+    ax.set_xlim(-1.8,1.75); ax.set_ylim(-1.1,1.25); ax.set_aspect("equal"); ax.axis("off")
+CIZ["P70"]=(_p70,(4.8,3.2))
+q(tip="cizim_yorumlama",kalip="görselli",z="zor",g="P70",kurgu="KG16",islev="Öğrenci noktaların bir tam dönüşte gece bölgesine girip girmediğini yalnız görselden alır.",
+k="Bir belgeselde Dünya, yılın belirli bir gününde Kuzey Kutbu'nun tam üstünden bakılarak gösteriliyor. Koyu bölgede gece yaşanıyor. Kesikli çemberler, Dünya kendi ekseni çevresinde dönerken K, L ve M noktalarının izlediği yolları gösteriyor; N noktası ise Ekvator üzerindedir.\n\n**Belgeseldeki gün Güneş'in hiç batmadığı yer hangi harfle gösterilmiştir?**",
+sira=True,dogru="K",s=["K","L","M","N"],
+cel=[None,"Noktanın o anda Güneş'e dönük olmasına bakar; Dünya döndükçe L'nin yolu koyu bölgeden geçer.",
+"Yarıçapı büyük yolun daha çok ışık aldığını düşünür; M'nin yolu koyu bölgenin içinden uzun süre geçer.",
+"Işınların önce Ekvator'a ulaştığını düşünüp N'yi seçer; Ekvator'da gece ile gündüz eşittir."],
+coz="Dünya bir günde kendi ekseni çevresinde bir tam dönüş yapar; noktalar da kesikli çemberler boyunca ilerler. L, M ve N'nin yolları koyu bölgenin içinden geçer, yani bu yerlerde gece yaşanır. K'nin yolu ise bütünüyle aydınlık bölgede kalır; bu yüzden orada Güneş hiç batmaz. Kuzey Kutbu'nun aydınlıkta olması, Kuzey Yarım Küre'nin Güneş'e doğru eğik olduğunu, yani yaz mevsiminde bulunulduğunu gösterir.")
+
 # 27
 GEM["P21"]=("""Four panels in a row showing the SAME deciduous tree (same trunk, same branches, same position) in a park in the Northern Hemisphere, with a park bench beside it, at four different times of the year. Panel 1: the tree is bare with snow on the branches and on the ground, a child in a winter coat. Panel 2: the tree is covered with fresh light-green leaves and white-pink blossoms, green grass. Panel 3: the tree has dense dark-green leaves, bright sun, a child in shorts eating an ice cream. Panel 4: the tree has orange, red and yellow leaves, many fallen leaves on the ground, a child in a light jacket. The panels are NOT in seasonal order; keep exactly this order. No text, no numbers.""",["1","2","3","4"])
 q("cizim_yorumlama","görselli","kolay",
@@ -463,14 +479,16 @@ ONC,["III de doğrudur; 21 Aralık'ta güneş ışınları öğle vakti Oğlak D
  "I de doğrudur; ayrıca II yanlıştır."],
 "21 Aralık'ta Kuzey Yarım Küre Güneş'ten uzağa eğiktir; Türkiye'de yılın en uzun gecesi yaşanır (I). Güneş ışınları bu tarihte Oğlak Dönencesi'ne dik gelir (III). Kuzey Kutup Dairesi'nin kuzeyi ise Dünya dönse de karanlık bölgeden çıkamaz ve 24 saat gece yaşanır; II yanlıştır.",sira=True,dogru="I ve III")
 # 29
-CIZ["P22"]=kure_ciz(egim=EG,isaret={"K":0,"L":40,"M":75,"N":-40},et_par=False)
-q("cizim_yorumlama","görselli","zor",
-"Bir gezegen evi gösterisinde Dünya'nın yılın belirli bir günündeki konumu gösteriliyor ve modelin üzerinde K, L, M ve N noktaları işaretleniyor.\n\n**Modeldeki gün için bu noktalarda gündüz sürelerinin uzundan kısaya doğru sıralanışı hangisidir?**",
-["M, L, K, N","N, K, L, M","K, L, M, N","L, M, K, N"],
-[None,"Sıralama ters kurulmuştur; modelde Kuzey Yarım Küre Güneş'e eğik olduğundan kuzeydeki noktaların gündüzleri uzundur.",
- "Ekvator'daki K'nin gündüzü her zaman 12 saattir; Kuzey'deki L ve M'de bu tarihte gündüz 12 saatten uzundur.",
- "M Kuzey Kutup Dairesi'nin kuzeyinde olduğu için 24 saat gündüz yaşar; en uzun gündüz M'dedir."],
-"Modelde Kuzey Kutbu Güneş'e doğru eğiktir; bu 21 Haziran durumudur. M, Kuzey Kutup Dairesi'nin kuzeyindedir ve 24 saat gündüz yaşar; L Kuzey Yarım Küre'de orta enlemdedir ve gündüzü 12 saatten uzundur. Ekvator'daki K'de gündüz 12 saattir; Güney Yarım Küre'deki N'de ise gündüz 12 saatten kısadır. Bu nedenle sıralama M, L, K, N'dir.","P22")
+
+CIZ["P71"]=tablo(["Yer","21 Haziran'da gündüz süresi","21 Aralık'ta gündüz süresi"],[[f"{e}° Kuzey",ss_dk(gun_suresi(e,EG)),ss_dk(gun_suresi(e,-EG))] for e in (30,40,50)],gen=(5.6,1.7))
+q(tip="veri_yorumlama",kalip="tablolu",z="zor",g="P71",kurgu="KG14",islev="Öğrenci üç enlemdeki gündüz sürelerini yalnız görselden alır.",
+k="Arjantin'de 40° Güney enlemindeki bir çiftliği yöneten Nazlı, 21 Haziran'da seraların kaç saat gün ışığı alacağını bilmek istiyor. Elinde yalnız Kuzey Yarım Küre'deki üç yerin gündüz süreleri var. Nazlı, iki yarım küre arasındaki ilişkiden yararlanarak aradığı değeri buluyor.\n\n**Nazlı'nın bulduğu gündüz süresi aşağıdakilerden hangisidir?**",
+s=[ss_dk(gun_suresi(40,-EG)),ss_dk(gun_suresi(40,EG)),ss_dk(gun_suresi(30,-EG)),"12 sa 00 dk"],
+cel=[None,"Enlemi doğru bulur ama yarım küreyi önemsemez; 21 Haziran'da Güney Yarım Küre'de kış vardır.",
+"Mevsimin ters olduğunu düşünür ama 40° yerine 30° satırını okur.",
+"İki yarım küreyi birbirini dengeleyen yerler sayıp ortalamayı alır; eşitlik yalnız 21 Mart ve 23 Eylül'de görülür."],
+coz="21 Haziran'da Kuzey Yarım Küre Güneş'e doğru, Güney Yarım Küre ise Güneş'ten uzağa eğiktir. Altı ay sonra durum tersine döner. Bu yüzden 40° Güney'de 21 Haziran'da yaşanan durum, 40° Kuzey'de 21 Aralık'ta yaşanan durumla aynıdır. Tabloda 40° Kuzey'in 21 Aralık değeri "+ss_dk(gun_suresi(40,-EG))+" olduğuna göre seralar 21 Haziran'da bu kadar gün ışığı alır.")
+
 # 30
 q("karar_tercih","bağlam","kolay",
 "Denizde yüzmeyi çok seven bir aile, Aralık ayının sonunda iki haftalık tatile çıkacak. Aile, yaz mevsiminin yaşandığı bir ülkeye gitmek istiyor.\n\n**Ailenin tatil için seçmesi en uygun ülke aşağıdakilerden hangisidir?**",
@@ -485,7 +503,7 @@ q("hipotez_sinama","görselli","orta",
 [None,"Yörüngenin elips olması uzaklığın değiştiğini gösterir ama mevsimlerin uzaklıkla oluşup oluşmadığını sınamaz.",
  "Dolanma süresi hipotezle çelişmez; mevsimlerin bir yılda bir kez tekrarlandığını açıklar.",
  "Temmuz'da günlerin uzun olması doğrudur ama uzaklıkla ilgili hipotezi tek başına çürütmez."],
-"Çizime göre Dünya Ocak başında Güneş'e en yakın, Temmuz başında en uzaktır. Ceren'in hipotezi doğru olsaydı Türkiye'de Ocak'ta yaz yaşanmalıydı. Oysa Dünya Güneş'e en yakınken Türkiye'de kış yaşanır; bu gözlem hipotezi çürütür. D seçeneğindeki bilgi doğrudur ama günlerin uzunluğunu uzaklıkla ilişkilendirmediği için hipotezi sınamaz.","P23")
+"Çizime göre Dünya Ocak başında Güneş'e en yakın, Temmuz başında en uzaktır. Ceren'in hipotezi doğru olsaydı Türkiye'de Ocak'ta yaz yaşanmalıydı. Oysa Dünya Güneş'e en yakınken Türkiye'de kış yaşanır; bu gözlem hipotezi çürütür. D seçeneğindeki bilgi doğrudur ama günlerin uzunluğunu uzaklıkla ilişkilendirmediği için hipotezi sınamaz.","P23",kurgu="KG10",islev="Öğrenci Dünya'nın Güneş'e en yakın ve en uzak olduğu dönemler bilgisini yalnız görselden alır.")
 # 32
 CIZ["P24"]=gunes_yolu([("1",2.2,2.9),("2",1.55,2.25),("3",.85,1.6)])
 q("karsilastirma","görselli","orta",
@@ -496,32 +514,29 @@ q("karsilastirma","görselli","orta",
  "Türkiye Yengeç Dönencesi'nin kuzeyinde olduğu için ışınlar Kayseri'ye hiçbir zaman dik gelmez."],
 "1 numaralı yol hem en uzun hem de öğle vakti en yüksek olan yoldur. Güneş'in gökyüzünde uzun bir yol izlemesi gündüzün uzun olduğunu, öğle vakti yüksekte olması ise ışınların dike yakın gelip gölgelerin kısa olduğunu gösterir; bu, Haziran sonuna ait bir gözlemdir. D seçeneği Güneş'in yüksekte olmasını dik gelmesiyle karıştıran öğrencinin seçeneğidir.","P24")
 # 33
-q("model_benzetme","uzun şıklı","kolay",
-"Bir öğretmen, karanlık sınıfta el fenerini tahtaya önce dik, sonra eğik tutarak tahtadaki ışık lekesinin büyüyüp soluklaştığını gösteriyor. Bu etkinliği mevsimleri anlatmak için kullanıyor.\n\n**Öğretmenin etkinliğinde fenerin eğik tutulması gerçekte hangi duruma karşılık gelir?**",
-["Güneş ışınlarının bir yere eğik gelmesi ve birim yüzeye düşen enerjinin azalması",
- "Dünya'nın Güneş'ten uzaklaşması ve Güneş'ten gelen toplam enerjinin azalması",
- "Dünya'nın kendi ekseni etrafında dönmesi ve gece ile gündüzün oluşması",
- "Güneş'in yaydığı ışık miktarının kış aylarında azalması"],
-[None,"Fenerin tahtaya uzaklığı değiştirilmemiştir; model uzaklığı değil geliş açısını temsil eder.",
- "Modelde fener döndürülmemiş, yalnız eğilmiştir; gece ve gündüzün oluşumu modellenmemiştir.",
- "Fenerin verdiği ışık değişmemiştir; tıpkı bunun gibi Güneş'in yaydığı ışık da mevsimlere göre değişmez."],
-"Fener eğik tutulunca aynı ışık tahtada daha geniş bir alana yayılır ve leke soluklaşır; birim alana düşen ışık azalır. Bu durum, güneş ışınlarının kışın bir yere eğik gelmesine karşılık gelir: Güneş'in yaydığı ışık aynıdır ama birim yüzeye düşen enerji azalır. B seçeneği etkinlikte değişmeyen uzaklığı değişmiş sanan öğrencinin seçeneğidir.")
+q(tip="varsayim",kalip="bağlam",z="orta",kurgu="KG2",
+k="Bir çizgi film ekibi, Dünya'nın 21 Haziran'dan 21 Aralık'a kadar Güneş çevresindeki hareketini canlandırıyor. Ekip, bilgisayarda bazı özellikleri \"değişken\", bazılarını \"sabit\" olarak işaretleyecek.\n\n**Ekibin \"sabit\" olarak işaretlemesi gereken özellik hangisidir?**",
+s=["Dönme ekseninin uzayda eğik olduğu yön","Güneş'e doğru eğik olan yarım küre","Güneş ışınlarının dik geldiği enlem","Türkiye'de gündüzün kaç saat sürdüğü"],
+cel=[None,"Eksenin yönü ile Güneş'e göre konumunu karıştırır; Haziran'da Kuzey, Aralık'ta Güney Yarım Küre Güneş'e doğru eğiktir.",
+"Işınların hep Ekvator'a dik geldiğini düşünür; dik gelinen enlem Yengeç ile Oğlak dönenceleri arasında yer değiştirir.",
+"Gündüz süresini yalnız Dünya'nın kendi çevresindeki dönüşüne bağlar; süre Haziran'dan Aralık'a kısalır."],
+coz="Dünya Güneş'in çevresinde dolanırken dönme ekseni hep aynı yöne doğru eğik kalır. Eksenin yönü değişmediği hâlde Dünya yörüngenin karşı tarafına geçtiği için bu kez öteki yarım küre Güneş'e doğru eğik olur. Bunun sonucunda ışınların dik geldiği enlem ve gündüz süreleri değişir. Yani mevsimleri değiştiren, eksenin dönmesi değil, Dünya'nın eğik eksenle dolanmasıdır.")
+
 # 34
-q("hata_bulma","bağlam","orta",
-"Emre, mevsimler konusunu özetlemek için defterine dört cümle yazıyor. Öğretmeni cümlelerden birinin bilimsel olarak hatalı olduğunu söylüyor.\n\n**Emre'nin yazdığı hatalı cümle hangisidir?**",
-["Haziran'da Dünya Güneş'e yaklaştığı için Kuzey Yarım Küre'de yaz olur.",
- "Dünya'nın dönme ekseni dolanma düzlemine dik doğruyla 23° 27'lik açı yapar.",
- "21 Haziran'da güneş ışınları Yengeç Dönencesi'ne dik gelir.",
- "Eksen eğikliği nedeniyle yarım kürelere yıl içinde düşen enerji miktarı değişir."],
-[None,"Eksen eğikliğinin doğru tanımıdır.","21 Haziran'da ışınlar Yengeç Dönencesi'ne dik gelir; cümle doğrudur.",
- "Eksen eğikliği ve dolanma nedeniyle yarım kürelerin aldığı enerji değişir; cümle doğrudur."],
-"Kuzey Yarım Küre'de yaz, Dünya Güneş'e yaklaştığı için değil, bu yarım küre Güneş'e doğru eğik olduğu için yaşanır. Hatta Dünya Temmuz başında Güneş'e en uzak konumdadır. Diğer üç cümle eksen eğikliğini, 21 Haziran'daki ışın durumunu ve eğikliğin enerji dağılımına etkisini doğru anlatır.")
+q(tip="hata_bulma",kalip="uzun şıklı",z="orta",kurgu="KG4",
+k="Emre, Türkiye'de kışın neden soğuk olduğunu dört adımda açıklıyor:\n1. adım: 21 Aralık'ta Kuzey Yarım Küre Güneş'ten uzağa doğru eğiktir.\n2. adım: Bu nedenle güneş ışınları Türkiye'ye eğik gelir.\n3. adım: Eğik gelen ışınlar yeryüzünde daha dar bir alana yayılır.\n4. adım: Birim yüzeye düşen enerji azaldığı için hava soğur.\n\n**Emre'nin açıklamasındaki hatanın bulunduğu adım ve düzeltilmiş hâli hangi seçenekte verilmiştir?**",
+s=["3. adım; eğik gelen ışınlar daha geniş bir alana yayılır.","1. adım; Kuzey Yarım Küre Güneş'e doğru eğiktir.","2. adım; güneş ışınları Türkiye'ye dik gelir.","4. adım; birim yüzeye düşen enerji arttığı için hava soğur."],
+cel=[None,"21 Haziran'daki durumu 21 Aralık'a taşır; Kuzey Yarım Küre'nin Güneş'e doğru eğik olması yaza karşılık gelir.",
+"Işınların Türkiye'ye dik gelebildiğini düşünür; Türkiye Yengeç Dönencesi'nin kuzeyinde olduğundan ışınlar hiçbir gün dik gelmez.",
+"3. adımdaki yanlış bilgiyi doğru kabul edip son adımı ona uydurur; enerjinin artması havayı soğutmaz, ısıtır."],
+coz="1. ve 2. adımlar doğrudur: Kuzey Yarım Küre 21 Aralık'ta Güneş'ten uzağa eğiktir ve ışınlar Türkiye'ye eğik gelir. Eğik gelen ışık demeti dar değil, daha geniş bir alana yayılır; hata 3. adımdadır. Aynı enerji geniş alana dağıldığı için birim yüzeye düşen enerji azalır. 4. adım da bu doğru bilginin sonucudur.")
+
 # 35
 q("neden_sonuc","bağlam","kolay",
 "Antarktika'da çalışan bir araştırma ekibi, yazın bile hava sıcaklığının çoğu zaman sıfırın altında kaldığını raporuna yazıyor.\n\n**Kutup bölgelerinin yıl boyunca soğuk olmasının temel nedeni aşağıdakilerden hangisidir?**",
 ["Güneş ışınlarının bu bölgelere yıl boyunca çok eğik gelmesi","Kutupların Güneş'e Ekvator'dan çok daha uzak olması","Kutuplarda yıl boyunca hiç gündüz yaşanmaması","Kutuplarda Güneş'in hiç doğmaması"],
 [None,"Kutuplar ile Ekvator'un Güneş'e uzaklık farkı önemsizdir.","Kutuplarda yılın bir döneminde aylarca süren gündüzler yaşanır.","Yazın kutuplarda Güneş batmadan günlerce gökyüzünde kalır."],
-"Dünya'nın küre biçimi nedeniyle güneş ışınları kutuplara her mevsimde çok eğik gelir; aynı ışık çok geniş bir alana yayılır ve birim yüzeye düşen enerji azdır. Yazın kutuplarda aylarca gündüz yaşansa da ışınlar eğik geldiği için hava soğuk kalır. B seçeneği uzaklık yanılgısına, C ve D ise kutuplardaki uzun gündüzlerin bilinmemesine dayanır.")
+"Dünya'nın küre biçimi nedeniyle güneş ışınları kutuplara her mevsimde çok eğik gelir; aynı ışık çok geniş bir alana yayılır ve birim yüzeye düşen enerji azdır. Yazın kutuplarda aylarca gündüz yaşansa da ışınlar eğik geldiği için hava soğuk kalır. B seçeneği uzaklık yanılgısına, öteki iki seçenek ise kutuplardaki uzun gündüzlerin bilinmemesine dayanır.",kurgu="KG17")
 # 36
 q("olumsuz_kok","bağlam","zor",
 "Ekvator üzerindeki Ekvador'a giden bir gezgin, gezi blogunda bu bölgeyle ilgili notlar paylaşıyor.\n\n**Gezginin notlarından hangisi <u>yanlıştır</u>?**",
@@ -529,7 +544,7 @@ q("olumsuz_kok","bağlam","zor",
 [None,"Ekvator her tarihte yarısı aydınlık kalan tek paraleldir; gece ve gündüz hep eşittir.",
  "Işınlar 21 Mart ve 23 Eylül'de Ekvator'a dik gelir; ifade doğrudur.",
  "Ekvator'da ışınların geliş açısı yıl boyunca dike yakın kalır; sıcaklık farkı azdır."],
-"Güneş ışınları Ekvator'a yalnız 21 Mart ve 23 Eylül'de dik gelir; o günlerde öğle vakti dik bir çubuğun gölgesi oluşmaz. Yılın diğer günlerinde ışınlar dönencelerden birine doğru kaydığı için Ekvator'da da öğle vakti kısa bir gölge oluşur. Bu yüzden A'daki not yanlıştır. B seçeneği güçlü bir çeldiricidir ama Ekvator'da gece ile gündüz gerçekten yıl boyunca eşittir.")
+"Güneş ışınları Ekvator'a yalnız 21 Mart ve 23 Eylül'de dik gelir; o günlerde öğle vakti dik bir çubuğun gölgesi oluşmaz. Yılın diğer günlerinde ışınlar dönencelerden birine doğru kaydığı için Ekvator'da da öğle vakti kısa bir gölge oluşur. Bu yüzden gölgenin yıl boyunca oluşmadığını söyleyen not yanlıştır. B seçeneği güçlü bir çeldiricidir ama Ekvator'da gece ile gündüz gerçekten yıl boyunca eşittir.",kurgu="KG10")
 # 37
 q("varsayim","bağlam","zor",
 "Bir düşünce deneyinde Dünya'nın ekseninin bugünkü gibi eğik kaldığı, ancak Dünya'nın Güneş çevresinde dolanmayı durdurup hep 21 Haziran'daki konumunda kaldığı varsayılıyor. Dünya kendi ekseni çevresinde dönmeye devam ediyor.\n\n**Bu durumda Türkiye'de nasıl bir değişiklik olurdu?**",
@@ -539,11 +554,14 @@ q("varsayim","bağlam","zor",
  "Mevsimlerin değişmesi için Dünya'nın Güneş çevresinde dolanması gerekir; dolanma olmazsa mevsim değişmez."],
 "Mevsimlerin birbirini izlemesi, eksen eğikliğinin yanı sıra Dünya'nın Güneş çevresinde dolanmasına bağlıdır. Dünya 21 Haziran konumunda kalsaydı Kuzey Yarım Küre hep Güneş'e eğik kalır, Türkiye'de ışınlar yıl boyunca bugünkü yaz açısıyla gelir ve sürekli yaz yaşanırdı. Dünya kendi çevresinde döndüğü için gece ve gündüz oluşmaya devam ederdi; C seçeneği dönme ile dolanmayı karıştırır.")
 # 38
-q("veri_yorumlama","bağlam","kolay",
-"Bir duvar takviminin yaprağında şu bilgi yer alıyor: \"Gündüz süresi: 9 saat 15 dakika — Gece süresi: 14 saat 45 dakika\". Takvim Türkiye'de basılmıştır.\n\n**Bu takvim yaprağı aşağıdaki tarihlerden hangisine aittir?**",
-["21 Aralık","21 Haziran","21 Mart","23 Eylül"],
-[None,"21 Haziran'da Türkiye'de gündüz geceden uzundur.","21 Mart'ta gece ve gündüz eşittir.","23 Eylül'de gece ve gündüz eşittir."],
-"Takvim yaprağında gece gündüzden yaklaşık 5,5 saat uzundur. Türkiye'de gecenin gündüzden en uzun olduğu gün, Kuzey Yarım Küre'nin Güneş'ten uzağa eğik olduğu 21 Aralık'tır. 21 Mart ve 23 Eylül'de gece ile gündüz eşit, 21 Haziran'da ise gündüz geceden uzundur.")
+q(tip="veri_yorumlama",kalip="bağlam",z="orta",kurgu="KG15",
+k="Sinop'taki bir deniz fenerinin bekçisi, fenerin yanma saatini ayarlamak için gündüz süresini not ediyor. Defterinde önce \"10 saat 5 dakika\", bir hafta sonra \"10 saat 20 dakika\" yazıyor. Notların tarihleri silinmiştir.\n\n**Bekçi bu notları hangi tarihler arasında almış olabilir?**",
+s=["21 Aralık – 21 Mart","21 Mart – 21 Haziran","21 Haziran – 23 Eylül","23 Eylül – 21 Aralık"],
+cel=[None,"Gündüzün uzadığını doğru görür ama süreye bakmaz; bu dönemde Türkiye'de gündüz 12 saatten uzundur.",
+"Uzun bir süre geçtiğini düşünüp yaz dönemini seçer; bu dönemde gündüz kısalmaktadır ve 12 saatten uzundur.",
+"Gündüzün 12 saatten kısa olmasına bakar ama değişimin yönünü atlar; bu dönemde gündüz her gün kısalır."],
+coz="Notlardan iki bilgi çıkar: Gündüz 12 saatten kısadır ve bir haftada 15 dakika uzamıştır. Türkiye'de gündüz 23 Eylül ile 21 Mart arasında geceden kısadır. Bu sürenin 21 Aralık'a kadar olan bölümünde gündüz kısalır, 21 Aralık'tan sonra uzamaya başlar. İki koşulu birden sağlayan dönem 21 Aralık ile 21 Mart arasıdır.")
+
 # 39
 def _p25(ax):
     ay=["Oca","Şub","Mar","Nis","May","Haz","Tem","Ağu","Eyl","Eki","Kas","Ara"]
@@ -572,13 +590,14 @@ q("gozlem_yorumlama","görselli","zor",
  "21 Mart'ta her yerde gece ile gündüz eşittir; kutup bölgesinde öğle saatinde tamamen karanlık olmaz."],
 "1. fotoğrafta öğle saatinde bile Güneş görünmemekte, kutup gecesi yaşanmaktadır. Antarktika'da bu durum Güney Yarım Küre'nin Güneş'ten uzağa eğik olduğu 21 Haziran civarında görülür. Aynı tarihte Kuzey Yarım Küre Güneş'e eğiktir ve Türkiye'de yılın en uzun gündüzü yaşanır. B seçeneği Antarktika'yı Kuzey Kutbu gibi düşünen öğrencinin seçeneğidir.","P26")
 # 41
-q("onculu","öncüllü","kolay",
-"Bir fen öğretmeni, bir yerde mevsimleri belirleyen etkenleri tartışmak için tahtaya üç nicelik yazıyor.\n\nI. Güneş ışınlarının yere geliş açısı\nII. Gündüz süresi\nIII. Dünya ile Güneş arasındaki uzaklık\n\n**Tahtadaki niceliklerden hangileri bir yerde mevsimlerin oluşmasında etkilidir?**",
-ONC,["II de etkilidir; gündüz uzadıkça yerin ısınma süresi artar.",
- None,
- "III etkili değildir; uzaklık değişimi mevsimleri belirlemez.",
- "I de etkilidir; ayrıca III mevsimleri belirlemez."],
-"Bir yerin ne kadar ısınacağını, güneş ışınlarının geliş açısı (birim yüzeye düşen enerji) ve gündüz süresi (ısınma süresi) belirler; ikisi de eksen eğikliği nedeniyle yıl içinde değişir. Dünya ile Güneş arasındaki uzaklık yıl içinde biraz değişse de mevsimlerin oluşmasında etkili değildir. Bu yüzden doğru cevap I ve II'dir.",sira=True,dogru="I ve II")
+q(tip="onculu",kalip="öncüllü",z="zor",kurgu="KG9",
+k="Bir ada ülkesine ait eski bir günlüğü inceleyen tarihçi, adanın hangi yarım kürede olduğunu bulmaya çalışıyor. Günlükten birbirinden bağımsız üç bilgi elde ediyor.\n\nI. 21 Haziran'da gündüz 10 saat sürmüştür.\nII. 21 Mart'ta gece ile gündüz eşit sürmüştür.\nIII. 21 Aralık'ta gündüz, yılın en uzun gündüzüdür.\n\n**Bu bilgilerden hangileri, adanın Güney Yarım Küre'de olduğunu göstermek için tek başına yeterlidir?**",
+sira=True,dogru="I ve III",s=["Yalnız I","I ve III","II ve III","I, II ve III"],
+cel=["Gündüzün uzunluğunu saatle görmek ister; en uzun gündüzün Aralık'ta yaşanmasının da yarım küreyi gösterdiğini atlar.",None,
+"21 Mart'ı Güney Yarım Küre'ye özgü bir gün sanır ve Haziran'daki kısa gündüzü kışla ilişkilendirmez.",
+"Her doğru bilgiyi yeterli sayar; 21 Mart'taki eşitlik iki yarım kürede de yaşandığı için ayırt edici değildir."],
+coz="21 Haziran'da Kuzey Yarım Küre'de gündüz 12 saatten uzun, Güney Yarım Küre'de kısadır; 10 saatlik gündüz adanın güneyde olduğunu tek başına gösterir (I yeterli). 21 Mart'ta gece ile gündüz her iki yarım kürede de eşittir; bu bilgi ayırt etmez (II yetersiz). En uzun gündüz Güney Yarım Küre'de 21 Aralık'ta yaşanır; bu da yeterlidir (III). Cevap I ve III'tür.")
+
 # 42
 CIZ["P27"]=kure_ciz(egim=EG,isaret={"K":25,"L":55},et_par=True)
 q("karsilastirma","görselli","zor",
@@ -662,8 +681,8 @@ q("gorus_degerlendirme","bağlam","zor",
 ["Elif ve Deniz","Ali ve Elif","Yalnız Deniz","Ali, Elif ve Deniz"],
 [None,"Ali'nin görüşü uzaklık yanılgısına dayanır; Ekvator'u sıcak yapan, ışınların dike yakın gelmesidir.",
  "Elif'in görüşü de doğrudur; kutuplarda uzun gündüzlere rağmen ışınlar çok eğik gelir.",
- "Ali'nin görüşü yanlıştır."],
-"Ekvator ile kutupların Güneş'e uzaklık farkı önemsizdir; Ali'nin görüşü yanlıştır. Elif, kutuplarda uzun gündüzlere rağmen ışınların eğik gelmesi nedeniyle birim yüzeye düşen enerjinin az kaldığını doğru belirtmiştir. Deniz de Ekvator'da ışınların yıl boyunca dike yakın gelmesi nedeniyle mevsimler arası farkın az olduğunu doğru söylemiştir.")
+ "Güneş'e yakınlığı sıcaklığın nedeni sayıp Ali'yi de ekler; oysa sıcaklığı belirleyen, ışınların geliş açısıdır."],
+"Ekvator ile kutupların Güneş'e uzaklık farkı önemsizdir; Ali'nin görüşü yanlıştır. Elif, kutuplarda uzun gündüzlere rağmen ışınların eğik gelmesi nedeniyle birim yüzeye düşen enerjinin az kaldığını doğru belirtmiştir. Deniz de Ekvator'da ışınların yıl boyunca dike yakın gelmesi nedeniyle mevsimler arası farkın az olduğunu doğru söylemiştir.",kurgu="KG18")
 # 50
 q("deney_yorumlama","bağlam","zor",
 "Bir öğrenci, ayaklı bir küreyi masanın ortasındaki lambanın çevresinde dolaştırıyor. Kürenin eksenini hep aynı yöne eğik tutuyor ve kürede Türkiye'nin üzerine küçük bir termometre yapıştırıyor. Kürenin kuzey ucu lambaya doğru eğik olduğu konumda termometre en yüksek değeri gösteriyor.\n\n**Öğrencinin bu gözlemi gerçekte hangi durumu modellemektedir?**",
@@ -677,30 +696,34 @@ q("deney_yorumlama","bağlam","zor",
 "Modelde kürenin kuzey ucu lambaya doğru eğikken Kuzey Yarım Küre ışığı daha dik alır; bu konum 21 Haziran'ı temsil eder. Termometrenin en yüksek değeri göstermesi, Türkiye'ye güneş ışınlarının yılın en dik açısıyla gelmesine ve birim yüzeye düşen enerjinin artmasına karşılık gelir. B seçeneği hem tarihi hem de nedeni (uzaklık) yanlış veren öğrencinin seçeneğidir.")
 
 # ===================== OYSS =====================
-def o(tip,z,k,p,g=None):
-    d=dict(tip=tip,z=z,k=k,p=p)
+def o(tip,z,k,p,g=None,**e):
+    d=dict(tip=tip,z=z,k=k,p=p); d.update(e)
     if g: d["g"]=g
     O.append(d)
 # O1 — deney tasarlatan
 GEM["P32"]=("""One panel: materials laid out on a white classroom table, seen from slightly above. In the centre a desk lamp with a bare bright bulb. Next to it a small school globe on a stand whose axis is tilted (the stand can be carried around), two small identical stick thermometers, a roll of tape, a protractor, a pencil and a sheet of white paper with a large circle drawn on it (the path to carry the globe around the lamp). All objects clearly separated. No people, no text, no numbers readable.""",[])
 o("deney_tasarimi","orta",
 "Bir fen kulübünün malzeme masasında lamba, ekseni eğik ayaklı bir küre, iki küçük termometre, bant, açıölçer ve üzerine büyük bir çember çizilmiş kâğıt bulunuyor. Kulüp, \"Eksen eğikliği, bir yarım kürenin aldığı enerjiyi yıl içinde nasıl değiştirir?\" sorusunu bu malzemelerle modellemek istiyor.",
-[("Modelde lamba, küre ve kâğıttaki çember neyi temsil eder?","Lamba Güneş'i, küre Dünya'yı, çember Dünya'nın Güneş çevresindeki yörüngesini (dolanma yolunu) temsil eder.",2,
+[("Modeldeki lambanın, kürenin ve kâğıttaki çemberin neyi temsil ettiğini yazınız.","Lamba Güneş'i, küre Dünya'yı, çember Dünya'nın Güneş çevresindeki yörüngesini (dolanma yolunu) temsil eder.",2,
   "Üç öğeden ikisini doğru eşleştiren cevap 1 puan."),
  ("Termometreleri nereye yapıştırmalı ve küreyi çember üzerinde nasıl dolaştırmalıdır? Eksenin yönüne dikkat ederek yazınız.","Termometrelerden biri kürede Kuzey Yarım Küre'deki bir noktaya (örneğin Türkiye), diğeri Güney Yarım Küre'de aynı enlemdeki bir noktaya yapıştırılır. Küre çember üzerinde dört konuma götürülürken eksen hep aynı yöne (örneğin sınıfın kapısına doğru) eğik tutulur, lambaya döndürülmez.",3,
   "Termometrelerin iki yarım küreye konacağını ve eksenin hep aynı yönde tutulacağını belirtip ölçümün nasıl yapılacağını yazmayan cevap 2 puan; yalnız birini doğru yazan cevap 1 puan."),
- ("Kürenin kuzey ucunun lambaya doğru eğik olduğu konumda termometrelerden ne gözlenmesini beklersiniz? Bu konum gerçekte hangi tarihe karşılık gelir?","Kuzey Yarım Küre'deki termometrenin daha çok ısınması beklenir; çünkü ışık bu bölgeye dike yakın gelir. Bu konum 21 Haziran'a karşılık gelir.",2,
-  "Beklenen gözlemi doğru yazıp tarihi yanlış veren ya da tarihi doğru verip gözlemi açıklamayan cevap 1 puan.")],"P32")
+ ("Kürenin kuzey ucunun lambaya doğru eğik olduğu konumda termometrelerde gözlenecek farkı tahmin ediniz. Bu konumun gerçekte karşılık geldiği tarihi yazınız.","Kuzey Yarım Küre'deki termometrenin daha çok ısınması beklenir; çünkü ışık bu bölgeye dike yakın gelir. Bu konum 21 Haziran'a karşılık gelir.",2,
+  "Beklenen gözlemi doğru yazıp tarihi yanlış veren ya da tarihi doğru verip gözlemi açıklamayan cevap 1 puan.")],"P32",kurgu="KG12",islev="Öğrenci masadaki malzemelerin özellikleri bilgisini yalnız görselden alır.")
 # O2
-CIZ["P33"]=kure_ciz(egim=EG,isaret={"A":70,"B":40,"C":0,"D":-40},et_par=False)
-o("cizim_yorumlama","orta",
-"Bir ders kitabında Dünya'nın yılın belirli bir günündeki konumu modellenmiş ve model üzerinde A, B, C ve D noktaları işaretlenmiştir. Gece yaşanan yarı koyu renkle gösterilmiştir.",
-[("Model hangi tarihe aittir? Modelden bir ipucuyla gerekçelendiriniz.","21 Haziran; Dünya'nın ekseninin kuzey ucu Güneş'e doğru eğiktir (Kuzey Kutup Dairesi'nin kuzeyi tamamen aydınlıktadır).",2,
-  "Tarihi doğru verip gerekçe olarak modelden ipucu kullanmayan cevap 1 puan."),
- ("A, B, C ve D noktalarını gündüz sürelerine göre uzundan kısaya sıralayınız.","A, B, C, D (A'da 24 saat gündüz, B'de 12 saatten uzun, C'de 12 saat, D'de 12 saatten kısa).",2,
-  "Sıralamada yalnız iki noktanın yerini karıştıran cevap 1 puan."),
- ("Bu tarihten altı ay sonra B ve D noktalarında hangi mevsimler başlar? Nedenini yazınız.","21 Aralık'ta B'de (Kuzey Yarım Küre) kış, D'de (Güney Yarım Küre) yaz başlar; çünkü eksen aynı yöne eğik kaldığı hâlde Dünya yörüngenin karşı tarafına geçer ve Güney Yarım Küre Güneş'e eğik olur.",3,
-  "Mevsimleri doğru yazıp eksenin yönünün korunduğunu ya da Dünya'nın yörüngenin karşı tarafına geçtiğini açıklamayan cevap 2 puan; mevsimlerden yalnız birini doğru yazan cevap 1 puan.")],"P33")
+
+o(tip="gozlem_yorumlama",z="zor",kurgu="KG6",
+k="Dünya turuna çıkan bir denizci, teknenin konumunu yazmayı unuttuğu seyir defterinde yalnız şu gözlemleri bırakmıştır:\n21 Haziran – Gündüz 9 saat 30 dakika sürdü.\n23 Eylül – Gece ile gündüz eşitti.\n21 Aralık – Öğle vakti direğin gölgesi hiç oluşmadı, Güneş tam tepedeydi.",
+p=[("Teknenin 21 Haziran'da hangi yarım kürede olduğunu gerekçesiyle belirleyiniz.",
+"Güney Yarım Küre'dedir; çünkü 21 Haziran'da bu yarım küre Güneş'ten uzağa eğiktir ve gündüzler 12 saatten kısadır.",2,
+"'Güney' yazıp gündüz süresiyle ilişki kurmayan cevap 1 puan."),
+("Teknenin 21 Aralık'ta hangi paralel üzerinde olduğunu bulunuz. Cevabınızı güneş ışınlarının geliş açısıyla açıklayınız.",
+"Oğlak Dönencesi üzerindedir. Güneş'in öğle vakti tam tepede olması ışınların dik geldiğini gösterir; 21 Aralık'ta ışınlar yalnız Oğlak Dönencesi'ne dik gelir.",3,
+"Işınların dik geldiğini yazıp dönenceyi yanlış belirten cevap 1 puan; dönenceyi doğru yazıp gerekçe göstermeyen cevap 2 puan."),
+("23 Eylül kaydından teknenin yarım küresinin bulunup bulunamayacağını nedeniyle yazınız.",
+"Bulunamaz; 23 Eylül'de Dünya'nın her yerinde gece ile gündüz eşittir, bu bilgi iki yarım küreyi ayırt etmez.",2,
+"'Bulunamaz' deyip eşitliğin her yerde yaşandığını belirtmeyen cevap 1 puan.")])
+
 # O3
 CIZ["P34"]=tablo(["Ölçüm","Öğle vakti gölge boyu (1 m çubuk)","Gündüz süresi"],[["A","2,00 m","9 sa 10 dk"],["B","0,84 m","12 sa"],["C","0,30 m","14 sa 50 dk"],["D","0,84 m","12 sa"]],gen=(5.2,1.9))
 o("veri_yorumlama","orta",
@@ -716,25 +739,35 @@ def _p35(ax):
     ay=["Oca","Şub","Mar","Nis","May","Haz","Tem","Ağu","Eyl","Eki","Kas","Ara"]; dek=[-20.1,-11.2,0,11.6,20.1,23.4,20.4,12.1,0,-11.5,-20.2,-23.4]
     for e,s,l in ((0,"-^","X şehri"),(40,"-o","Y şehri"),(-40,"-s","Z şehri")): ax.plot(ay,[gun_suresi(e,d) for d in dek],s,ms=4,label=l)
     ax.set_ylabel("Gündüz süresi (saat)"); ax.set_ylim(8,16.5); ax.grid(alpha=.3); ax.legend(fontsize=8.5,ncol=3,loc="upper center"); ax.tick_params(axis="x",labelsize=8.5); ax.spines[["top","right"]].set_visible(False)
-CIZ["P35"]=(_p35,(5.6,3.0))
-o("grafik_yorumlama","zor",
-"Bir gezi yazarı, ziyaret ettiği X, Y ve Z şehirlerinde her ayın 21'inde gündüz süresinin ne kadar olduğunu bir uygulamadan bulup grafiğe dönüştürüyor.",
-[("X, Y ve Z şehirlerinin Dünya üzerindeki konumları hakkında ne söylenebilir? Grafikten gerekçelendiriniz.","X Ekvator'dadır (gündüz yıl boyunca 12 saat). Y Kuzey Yarım Küre'dedir (gündüz Haziran'da en uzun). Z Güney Yarım Küre'dedir (gündüz Aralık'ta en uzun).",3,
-  "Üç şehirden ikisinin konumunu gerekçesiyle doğru veren cevap 2 puan; yalnız birini doğru veren cevap 1 puan."),
- ("Yazar 21 Aralık'ta Y'den Z'ye uçarsa iki şehirde hangi mevsimlerle karşılaşır? Nedenini yazınız.","Y'de kış, Z'de yaz; çünkü 21 Aralık'ta Güney Yarım Küre Güneş'e doğru eğiktir.",2,
-  "Mevsimleri doğru yazıp nedeni açıklamayan cevap 1 puan."),
- ("X şehrinde yıl boyunca belirgin mevsimler görülmemesinin nedenini açıklayınız.","Ekvator'da gündüz süresi yıl boyunca değişmez ve güneş ışınları yıl boyunca dike yakın açıyla gelir; birim yüzeye düşen enerji ve ısınma süresi yıl içinde fazla değişmez.",2,
-  "Yalnız gündüz süresinin değişmediğini ya da yalnız ışınların dike yakın geldiğini yazan cevap 1 puan.")],"P35")
+
+def _p72(ax):
+    ay=["Oca","Şub","Mar","Nis","May","Haz","Tem","Ağu","Eyl","Eki","Kas","Ara"]; v=[435,370,360,320,290,275,285,310,360,395,420,445]
+    ax.bar(range(12),v,color="#ffe082",ec="#333"); ax.set_xticks(range(12)); ax.set_xticklabels(ay,fontsize=9); ax.set_ylim(0,500)
+    for i,b in enumerate(v): ax.text(i,b+8,str(b),ha="center",fontsize=8)
+    ax.set_ylabel("Lambaların aylık yanma süresi (saat)",fontsize=8.8); ax.spines[["top","right"]].set_visible(False)
+CIZ["P72"]=(_p72,(5.8,3.1))
+o(tip="grafik_yorumlama",z="zor",g="P72",kurgu="KG3",islev="Öğrenci lambaların aylara göre yanma sürelerini yalnız görselden alır.",
+k="Kayseri'deki bir parkın lambaları gün batınca kendiliğinden yanıyor, gün doğunca sönüyor. Belediyede çalışan bir mühendis, lambaların her ay toplam kaç saat yandığını grafiğe aktarıyor.",
+p=[("Lambaların en uzun ve en kısa süre yandığı ayları yazınız. Bu farkı eksen eğikliğiyle ilişkilendirerek açıklayınız.",
+"En uzun Aralık (445 saat), en kısa Haziran (275 saat). Eksen eğikliği nedeniyle Kuzey Yarım Küre Aralık'ta Güneş'ten uzağa eğiktir ve geceler uzundur; Haziran'da Güneş'e doğru eğiktir ve geceler kısadır.",3,
+"Ayları doğru yazıp nedeni yalnız 'geceler uzun' diye açıklayan cevap 2 puan; yalnız ayları yazan cevap 1 puan."),
+("Mart ve Eylül değerlerinin birbirine eşit olmasının nedenini yazınız.",
+"Bu ayların içinde 21 Mart ve 23 Eylül vardır; bu tarihlerde gece ile gündüz eşittir. İki ayda da geceler ortalama yaklaşık 12 saat sürdüğü için lambalar aynı süre yanmıştır.",2,
+"Gece ile gündüzün eşitliğini yazıp lambaların yanma süresiyle ilişkilendirmeyen cevap 1 puan."),
+("Aynı lambalar, Kayseri ile Ekvator'a eşit uzaklıkta olan Güney Yarım Küre'deki bir kente takılsaydı en çok hangi ayda yanacağını gerekçesiyle tahmin ediniz.",
+"Haziran'da; çünkü Haziran'da Güney Yarım Küre Güneş'ten uzağa eğiktir, orada kış başlar ve yılın en uzun geceleri yaşanır.",2,
+"'Haziran' yazıp yarım kürelerin ters mevsimler yaşadığını belirtmeyen cevap 1 puan.")])
+
 # O5 — çözüm tasarlatan
 GEM["P36"]=("""Two panels side by side, the same small one-storey house in cross-section side view, with a large south-facing window on the left wall and a horizontal roof overhang (eave) sticking out above the window. The Sun is on the left. Panel 1 (summer noon): the Sun is HIGH; a few straight parallel sunbeams come steeply from the upper left and are blocked by the roof overhang, so only a small strip of sunlight falls just inside the window on the floor; the room is shaded. Panel 2 (winter noon): the Sun is LOW; parallel sunbeams come at a low angle, pass under the overhang through the window and reach deep into the room, lighting the floor up to the back wall. A sofa and a plant inside the room. No text, no numbers.""",["Yaz öğlesi","Kış öğlesi"])
 o("karar_tercih","zor",
 "Bir mimar, Türkiye'de inşa edeceği bir evin güneye bakan penceresinin üstüne belirli uzunlukta bir çatı saçağı tasarlıyor. Çizimde aynı evin yaz ve kış öğlesindeki durumu gösterilmiştir.",
-[("Saçağın yazın güneş ışığını engelleyip kışın engellememesinin nedenini açıklayınız.","Yazın Güneş öğle vakti yüksekte olduğu için ışınlar dike yakın, dik bir açıyla gelir ve saçak onları keser. Kışın Güneş alçakta olduğu için ışınlar eğik gelir ve saçağın altından geçerek odaya girer.",3,
+[("Saçağın yazın güneş ışığını engelleyip kışın engellememesinin nedenini açıklayınız.","Yazın Güneş öğle vakti yüksekte olduğu için ışınlar dike yakın bir açıyla gelir ve saçak onları keser. Kışın Güneş alçakta olduğu için ışınlar eğik gelir ve saçağın altından geçerek odaya girer.",3,
   "Güneş'in yaz ve kıştaki yüksekliğini karşılaştırıp saçakla ilişkisini yalnız bir mevsim için açıklayan cevap 2 puan; yalnız \"yazın Güneş yüksektedir\" diyen cevap 1 puan."),
  ("Bu tasarımın evde yaşayanlara yazın ve kışın sağlayacağı birer yararı yazınız.","Yazın odanın doğrudan güneş almaması evin aşırı ısınmasını önler (soğutma ihtiyacını azaltır); kışın odaya giren güneş ışığı evi ısıtır ve ısınma giderini azaltır.",2,
   "Yararlardan yalnız birini yazan cevap 1 puan."),
  ("Aynı ev Güney Yarım Küre'de, örneğin Avustralya'da yapılsaydı pencere ve saçak hangi yöne bakmalıydı? Gerekçesini yazınız.","Kuzeye bakmalıydı; Güney Yarım Küre'de öğle vakti Güneş kuzey gökyüzünde görülür.",2,
-  "\"Kuzeye\" deyip gerekçe yazmayan cevap 1 puan.")],"P36")
+  "\"Kuzeye\" deyip gerekçe yazmayan cevap 1 puan.")],"P36",kurgu="KG5",islev="Öğrenci ışınların saçağa göre izlediği yol bilgisini yalnız görselden alır.")
 # O6
 CIZ["P37"]=yorunge4(et=("21 Haziran","21 Aralık","23 Eylül","21 Mart"),aci=(0,90,180,270),gen=(6,3.4))
 o("hata_bulma","orta",
@@ -742,7 +775,7 @@ o("hata_bulma","orta",
 [("Hangi konumların tarihleri yanlış yazılmıştır? Doğru tarihlerini yazınız.","Güneş'in solundaki konum (öğrencinin 23 Eylül yazdığı) 21 Aralık olmalıdır; çünkü orada Kuzey Kutbu Güneş'ten uzağa eğiktir. Üstteki konum (öğrencinin 21 Aralık yazdığı) ise 23 Eylül olmalıdır. Sağdaki 21 Haziran ve alttaki 21 Mart doğrudur.",4,
   "İki hatalı konumu bulup yalnız birinin doğru tarihini veren cevap 3 puan; iki hatalı konumu bulup tarihlerini düzeltmeyen cevap 2 puan; yalnız bir hatalı konumu bulan cevap 1 puan."),
  ("Doğru tarihleri belirlerken hangi ipucunu kullandınız?","Eksenin kuzey ucunun Güneş'e göre durumunu: Güneş'e doğru eğikse 21 Haziran, Güneş'ten uzağa eğikse 21 Aralık, Güneş'e göre yana eğikse ekinoks; ekinokslar arasındaki sıra da okların yönüne göre belirlenir.",2,
-  "Eksenin Güneş'e göre durumunu yazıp okların yönünü dikkate almayan cevap 1 puan.")],"P37")
+  "Eksenin Güneş'e göre durumunu yazıp okların yönünü dikkate almayan cevap 1 puan.")],"P37",kurgu="KG4",islev="Öğrenci konumlara yazılan tarihler ve eksenin yönü bilgisini yalnız görselden alır.")
 # O7
 def _p38(ax):
     for p,(x0,ang,et) in enumerate(((0,90,"1. durum"),(7.5,30,"2. durum"))):
@@ -754,23 +787,29 @@ def _p38(ax):
         ax.text(cx,-.6,et,ha="center",fontsize=10,weight="bold")
     ax.text(0,3.3,"Eşit genişlikteki ışık demetleri; zemindeki her kare 0,5 birimdir.",fontsize=8.5)
     ax.set_xlim(-.3,14.3); ax.set_ylim(-.95,3.6); ax.set_aspect("equal"); ax.axis("off")
-CIZ["P38"]=(_p38,(5.8,2.0))
-o("model_benzetme","orta",
-"Bir öğretmen, eşit genişlikteki iki ışık demetinin kareli bir zemine farklı açılarla geldiğini gösteren çizimi tahtaya asıyor. Demetlerin taşıdığı enerji eşittir.",
-[("Her durumda aydınlanan kare sayısını yazınız ve birim yüzeye düşen enerjinin hangi durumda büyük olduğunu gerekçesiyle belirtiniz.","1. durumda 2 kare, 2. durumda 4 kare aydınlanır. Aynı enerji 1. durumda daha küçük alana düştüğü için birim yüzeye düşen enerji 1. durumda büyüktür (2. durumdakinin iki katı).",3,
-  "Kare sayılarını doğru verip karşılaştırmayı gerekçelendirmeyen cevap 2 puan; yalnız hangi durumda büyük olduğunu söyleyen cevap 1 puan."),
- ("Türkiye için 21 Haziran ve 21 Aralık'ı bu iki durumdan hangileri daha iyi temsil eder? Açıklayınız.","1. durum 21 Haziran'ı (ışınlar dike yakın), 2. durum 21 Aralık'ı (ışınlar eğik) temsil eder.",2,
-  "Eşleştirmeyi doğru yapıp açıklamayan cevap 1 puan.")],"P38")
+
+o(tip="model_benzetme",z="orta",kurgu="KG12",
+k="Rüzgârsız bir günde yağmur dik yağarken Deniz, bahçeye özdeş iki tepsi bırakıyor. Birini yatay, ötekini bir takozla eğik yerleştiriyor. Yağmur dinince yatay tepside 600 mL, eğik tepside 300 mL su biriktiğini ölçüyor. Deniz bu gözlemi, güneş ışınlarının yeryüzünü ısıtmasını anlatan bir model olarak kullanmak istiyor.",
+p=[("Yağmurun, tepsilerin ve biriken su miktarının modelde neye karşılık geldiğini yazınız.",
+"Yağmur güneş ışınlarını, tepsiler ışınların düştüğü yeryüzü parçalarını, biriken su miktarı aynı büyüklükteki yüzeye düşen enerjiyi temsil eder.",3,
+"Her doğru karşılık 1 puandır."),
+("Türkiye'nin Aralık ayındaki durumunu temsil eden tepsiyi seçiniz. Seçiminizi ölçüm sonuçlarıyla gerekçelendiriniz.",
+"Eğik tepsi. Aynı büyüklükteki tepside yatay olanın yarısı kadar su birikmiştir; Aralık'ta da ışınlar Türkiye'ye eğik geldiği için birim yüzeye düşen enerji azalır.",2,
+"Eğik tepsiyi seçip ölçüm sonuçlarını kullanmayan cevap 1 puan."),
+("Yaz ile kış arasındaki sıcaklık farkını etkileyen, ancak bu modelin gösteremediği bir etkeni yazınız.",
+"Gündüz süresi. Yazın gündüzler uzun olduğu için yeryüzü daha uzun süre ısınır; model yalnız geliş açısının etkisini gösterir.",2,
+"Gündüz süresini yazıp ısınmayla ilişkisini kurmayan cevap 1 puan; 'Güneş'e uzaklık' yazan cevaba puan verilmez.")])
+
 # O8 — deney tasarlatan
 GEM["P39"]=("""One panel, a sunny school yard at noon, side view. Two middle-school students (a boy and a girl, normal proportions, school uniforms) are measuring the shadow of a straight vertical wooden stick fixed in a flat sandy patch of ground: the girl holds a measuring tape along the shadow on the ground, the boy writes in a notebook. A plumb line hangs next to the stick to show it is vertical. The school building is in the background. No text, no numbers.""",[])
 o("deney_tasarimi","zor",
 "Ankara'daki bir okulda iki öğrenci, okul bahçesine dik olarak sabitledikleri bir çubuğun gölgesini ölçüyor. Öğrenciler, gölge boyunun yıl boyunca nasıl değiştiğini bir yıl süren bir gözlem projesiyle incelemek istiyor.",
 [("Bu projede gölge boyunu her seferinde hangi koşullarda ölçmeleri gerekir? En az iki koşul yazınız ve nedenini açıklayınız.","Her ölçüm günün aynı saatinde (öğle vakti) ve aynı çubukla, aynı yerde yapılmalıdır; çünkü gölge boyu gün içinde de değişir, yalnız mevsimin etkisinin görülmesi için diğer koşullar sabit tutulmalıdır.",3,
   "İki koşulu yazıp nedenini açıklamayan cevap 2 puan; yalnız bir koşul yazan cevap 1 puan."),
- ("Ölçümleri ne sıklıkla yapmalı ve verileri nasıl göstermelidirler?","Örneğin her ayın 21'inde (ya da her hafta) ölçüm yapıp sonuçları ay-gölge boyu tablosuna ve çizgi grafiğine aktarmalıdırlar.",2,
+ ("Ölçümlerin hangi aralıklarla yapılacağını ve verilerin nasıl gösterileceğini planlayınız.","Örneğin her ayın 21'inde (ya da her hafta) ölçüm yapıp sonuçları ay-gölge boyu tablosuna ve çizgi grafiğine aktarmalıdırlar.",2,
   "Düzenli bir ölçüm aralığı önerip veri gösterimini yazmayan ya da yalnız gösterimi yazan cevap 1 puan."),
  ("Ölçümlerin sonunda grafikte gölge boyunun en kısa ve en uzun olduğu tarihleri tahmin ediniz.","En kısa 21 Haziran civarında, en uzun 21 Aralık civarında olur.",2,
-  "İki tarihten yalnız birini doğru tahmin eden cevap 1 puan.")],"P39")
+  "İki tarihten yalnız birini doğru tahmin eden cevap 1 puan.")],"P39",kurgu="KG11",islev="Öğrenci ölçümün nasıl yapıldığı bilgisini yalnız görselden alır.")
 # O9
 CIZ["P40"]=kure_ciz(egim=45,par=False,baslik="Ekseni 45° eğik hayalî bir gezegen")
 o("varsayim","zor",
@@ -783,50 +822,79 @@ o("varsayim","zor",
 def _p41(ax):
     ay=["21 Mar","21 Haz","23 Eyl","21 Ara"]; dek=[0,EG,0,-EG]; x=np.arange(4)
     a=[90-36+d for d in dek]; b=[90-42+d for d in dek]
-    ax.bar(x-.18,a,.36,color="#ffb74d",ec="#333",label="Antalya (36° K)"); ax.bar(x+.18,b,.36,color="#90caf9",ec="#333",label="Sinop (42° K)")
+    ax.bar(x-.18,a,.36,color="#ffb74d",ec="#333",label="Anamur (36° K)"); ax.bar(x+.18,b,.36,color="#90caf9",ec="#333",label="Sinop (42° K)")
     for i in range(4): ax.text(i-.18,a[i]+1,f"{a[i]:.0f}°",ha="center",fontsize=8); ax.text(i+.18,b[i]+1,f"{b[i]:.0f}°",ha="center",fontsize=8)
     ax.set_xticks(x); ax.set_xticklabels(ay); ax.set_ylabel("Öğle vakti Güneş'in\nufuktan yüksekliği (°)"); ax.set_ylim(0,90); ax.legend(fontsize=8.5,loc="upper right"); ax.spines[["top","right"]].set_visible(False)
 CIZ["P41"]=(_p41,(5.4,3.0))
 o("karsilastirma","orta",
-"Bir astronomi kulübü, Antalya ve Sinop'ta dört önemli tarihte öğle vakti Güneş'in ufuktan yüksekliğini hesaplayıp grafiğe aktarıyor.",
-[("Aynı tarihte hangi şehirde öğle vakti dik bir çubuğun gölgesi daha uzun olur? Grafikten bir veriyle açıklayınız.","Sinop'ta; örneğin 21 Aralık'ta Güneş Sinop'ta 25°, Antalya'da 31° yüksekliktedir. Güneş daha alçakta olduğu için ışınlar daha eğik gelir ve gölge daha uzun olur.",2,
+"Bir astronomi kulübü, Anamur ve Sinop'ta dört önemli tarihte öğle vakti Güneş'in ufuktan yüksekliğini hesaplayıp grafiğe aktarıyor.",
+[("Aynı tarihte hangi şehirde öğle vakti dik bir çubuğun gölgesi daha uzun olur? Grafikten bir veriyle açıklayınız.","Sinop'ta; örneğin 21 Aralık'ta Güneş Sinop'ta 25°, Anamur'da 31° yüksekliktedir. Güneş daha alçakta olduğu için ışınlar daha eğik gelir ve gölge daha uzun olur.",2,
   "Sinop'u seçip grafikten veri kullanmayan cevap 1 puan."),
  ("Her iki şehirde de 21 Haziran ile 21 Aralık arasındaki yükseklik farkı yaklaşık kaç derecedir? Bu farkın nedenini yazınız.","Yaklaşık 47°'dir; bu fark eksen eğikliğinin (yaklaşık 23,5°) iki katıdır. Işınların dik geldiği paralel Yengeç ve Oğlak dönenceleri arasında yer değiştirdiği için öğle yüksekliği yaz ile kış arasında bu kadar değişir.",3,
-  "Farkı doğru bulup nedenini eksen eğikliğine bağlamayan cevap 2 puan; farkı yaklaşık doğru bulan ama hesabı göstermeyen cevap 1 puan.")],"P41")
+  "Farkı doğru bulup nedenini eksen eğikliğine bağlamayan cevap 2 puan; farkı yaklaşık doğru bulan ama hesabı göstermeyen cevap 1 puan.")],"P41",kurgu="KG3",islev="Öğrenci iki şehirde Güneş'in öğle yüksekliği bilgisini yalnız görselden alır.")
 # O11
-o("gorus_degerlendirme","orta",
-"Bir sınıf tartışmasında iki öğrenci mevsimlerin nedenini tartışıyor.\nArda: \"Yazın Dünya Güneş'e yaklaşır, bu yüzden sıcak olur.\"\nBeren: \"Ocak'ta Dünya Güneş'e en yakındır ama Türkiye'de kış yaşanır; mevsimlerin nedeni eksen eğikliğidir.\"",
-[("Hangi öğrencinin görüşü bilimsel olarak doğrudur? Gerekçesiyle yazınız.","Beren'in görüşü doğrudur. Dünya Güneş'e en yakınken Kuzey Yarım Küre'de kış yaşanır; ayrıca aynı anda iki yarım kürede farklı mevsimler görülür. Mevsimleri eksen eğikliği ve dolanma oluşturur.",3,
-  "Beren'i seçip yalnız bir gerekçe yazan cevap 2 puan; Beren'i gerekçesiz seçen cevap 1 puan."),
- ("Arda'nın görüşü doğru olsaydı Türkiye ile Avustralya'da aynı tarihlerde hangi mevsimler yaşanırdı? Bu tahmin gerçek gözlemlerle nasıl çelişir?","İki ülkede de aynı anda aynı mevsim yaşanırdı. Oysa gerçekte Türkiye'de kış yaşanırken Avustralya'da yaz yaşanır.",2,
-  "Tahmini doğru yazıp çelişkiyi açıklamayan cevap 1 puan.")])
+o(tip="gorus_degerlendirme",z="orta",kurgu="KG18",
+k="Bir spor kulübü, Şili'nin orta enlemlerindeki bir kayak merkezinde yarış düzenleyecek. Yarışın doğal karla yapılması isteniyor.\nArda: \"Yarışı Ocak'ta yapalım; Ocak Dünya'nın her yerinde kış ayıdır.\"\nBeren: \"Yarışı Temmuz'da yapalım; Şili'de o ayda kış yaşanır.\"",
+p=[("Hangi öğrencinin önerisinin uygun olduğunu eksen eğikliğinden yararlanarak açıklayınız.",
+"Beren'in önerisi uygundur. Temmuz'da Kuzey Yarım Küre Güneş'e doğru, Şili'nin bulunduğu Güney Yarım Küre Güneş'ten uzağa eğiktir; bu yüzden Şili'de kış yaşanır.",3,
+"Beren'i seçip yalnız 'orada mevsimler terstir' yazan cevap 2 puan; gerekçesiz seçim 1 puan."),
+("Yarış Arda'nın önerdiği ayda yapılsaydı Şili'deki gündüz süresi ile ışınların geliş açısının nasıl olacağını yazınız.",
+"Ocak'ta Şili'de yaz yaşanır: gündüzler geceden uzundur ve güneş ışınları yılın diğer zamanlarına göre dike yakın gelir.",2,
+"İki özellikten yalnız birini doğru yazan cevap 1 puan."),
+("Arda'nın sözünü bilimsel olarak doğru olacak biçimde yeniden yazınız.",
+"Örnek: 'Ocak Kuzey Yarım Küre'de kış, Güney Yarım Küre'de yaz ayıdır.'",2,
+"Yalnız bir yarım küreden söz eden doğru cümle 1 puan.")])
+
 # O12
-CIZ["P42"]=gunes_yolu([("1",2.2,2.9),("2",1.55,2.25),("3",.85,1.6)],gen=(5,2.6))
-o("cizim_yorumlama","kolay",
-"Eskişehir'de yaşayan bir öğrenci, 21 Haziran, 21 Mart ve 21 Aralık'ta Güneş'in doğudan batıya izlediği yolu güneye bakarak çiziyor; ancak yolların yanına tarih yazmıyor.",
-[("1, 2 ve 3 numaralı yolların ait olduğu tarihleri yazınız.","1: 21 Haziran, 2: 21 Mart, 3: 21 Aralık.",2,
-  "Üç tarihten ikisini doğru eşleştiren cevap 1 puan."),
- ("Güneş'in izlediği yolun uzunluğu ile gündüz süresi arasında nasıl bir ilişki vardır? 1 ve 3 numaralı yolları karşılaştırarak açıklayınız.","Yol uzadıkça Güneş gökyüzünde daha uzun süre kalır, gündüz uzar. 1 numaralı yol en uzundur ve gündüz en uzun, 3 numaralı yol en kısadır ve gündüz en kısadır.",2,
-  "İlişkiyi doğru yazıp iki yolu karşılaştırmayan cevap 1 puan.")],"P42")
+
+GEM["P73"]=("Two equal panels side by side showing the same simple living room in side view, same furniture, same grey cat, at noon, with one tall window on the left wall. Panel 1: outside the window a bare snowy tree; the sunlight comes in at a very low slanting angle and makes a long bright patch that reaches across the whole floor to the back wall on the right; the cat sleeps in the bright patch near the back wall. Panel 2: outside the window a green leafy tree; the sunlight comes in very steeply and makes only a short bright patch on the floor right next to the window; the cat sleeps in that short patch by the window. The Sun itself is not visible. No text, letters or numbers; leave an empty band under the panels.",["1. gün","2. gün"])
+o(tip="gozlem_yorumlama",z="kolay",g="P73",kurgu="KG3",islev="Öğrenci güneş ışığının odanın neresine kadar ulaştığını yalnız görselden alır.",
+k="Kedisi Boncuk'un hep güneş alan yerde uyuduğunu fark eden Ela, yılın iki farklı gününde öğle vakti aynı odanın resmini çiziyor. Odanın penceresi güneye bakıyor ve ev Eskişehir'de bulunuyor.",
+p=[("Hangi günde güneş ışınlarının daha eğik geldiğini, odadaki aydınlık bölgeden yararlanarak açıklayınız.",
+"1. günde. Işınlar eğik geldiği için pencereden giren ışık odanın içine, arka duvara kadar ulaşmış ve uzun bir aydınlık bölge oluşturmuştur.",3,
+"1. günü seçip aydınlık bölgenin uzunluğuna değinmeyen cevap 1 puan."),
+("Bu iki günün 21 Haziran ve 21 Aralık olduğu bilindiğine göre her resmi tarihiyle eşleştiriniz.",
+"1. gün 21 Aralık, 2. gün 21 Haziran'dır.",2,
+"Yalnız ağaç ve kar ipucuna dayanarak doğru eşleştiren cevap da tam puan alır; tarihleri ters yazan cevaba puan verilmez."),
+("Boncuk'un uyuma yerinin 21 Aralık'tan 21 Haziran'a kadar nasıl değişeceğini nedeniyle yazınız.",
+"Arka duvarın yanından pencereye doğru yaklaşır; çünkü Güneş öğle vakti her gün biraz daha yükselir, ışınlar daha dik gelir ve aydınlık bölge kısalır.",2,
+"Yer değiştirmenin yönünü yazıp ışınların geliş açısındaki değişmeye bağlamayan cevap 1 puan.")])
+
 # O13
-CIZ["P43"]=tablo(["Tarih","Gündüz süresi","Öğle vakti gölge boyu (1 m çubuk)"],[["21 Mart","12 sa","0,78 m"],["21 Haziran","9 sa 20 dk","1,83 m"],["23 Eylül","12 sa","0,78 m"],["21 Aralık","14 sa 40 dk","0,26 m"]],gen=(5.4,1.9))
-o("veri_yorumlama","zor",
-"Bir öğrenci, yurt dışında yaşayan kuzeninin şehrinde ölçtüğü gündüz süreleri ve öğle vakti gölge boylarını bir tabloda paylaşıyor.",
-[("Kuzenin yaşadığı şehir hangi yarım kürededir? Tablodan iki veriyle gerekçelendiriniz.","Güney Yarım Küre'dedir; 21 Aralık'ta gündüz en uzun (14 sa 40 dk) ve gölge en kısa (0,26 m), 21 Haziran'da gündüz en kısa ve gölge en uzundur.",2,
-  "Doğru yarım küreyi yazıp yalnız bir veriyle gerekçelendiren cevap 1 puan."),
- ("Bu şehirde 21 Haziran'da hangi mevsim başlar? Bu tarihte Türkiye'deki durumla karşılaştırınız.","Kış başlar; aynı tarihte Türkiye'de yaz başlar.",2,
-  "Mevsimi doğru yazıp Türkiye ile karşılaştırmayan cevap 1 puan."),
- ("21 Mart ve 23 Eylül'de gölge boylarının eşit olmasının nedenini yazınız.","Bu iki tarihte güneş ışınları Ekvator'a dik gelir; şehre ışınlar iki tarihte de aynı açıyla gelir.",2,
-  "Ekinoks tarihlerini belirtip ışınların aynı açıyla geldiğini açıklamayan cevap 1 puan.")],"P43")
+
+def _p74(ax):
+    x=[0,10,EG,40,50,60,80]; y=[90-abs(l-EG) for l in x]
+    ax.plot([0,EG,80],[90-EG,90,90-(80-EG)],c="#ef6c00",lw=1.8); ax.plot(x,y,"o",c="#ef6c00",ms=5)
+    for a,b in zip(x,y): ax.text(a+(1.2 if a>=EG else -1.2),b+2.5,f"{b:.0f}°",fontsize=8.8,ha="left" if a>=EG else "center")
+    ax.set_xticks([0,10,EG,40,50,60,80]); ax.set_xticklabels(["0°\n(Ekvator)","10°","23,5°","40°","50°","60°","80°"],fontsize=8.8)
+    ax.set_xlim(-4,86); ax.set_ylim(0,100); ax.set_xlabel("Kuzey enlemi",fontsize=9.5); ax.set_ylabel("Öğle vakti Güneş'in\nufuktan yüksekliği (°)",fontsize=9.5); ax.grid(alpha=.3); ax.spines[["top","right"]].set_visible(False)
+CIZ["P74"]=(_p74,(5.6,3.2))
+o(tip="veri_yorumlama",z="zor",g="P74",kurgu="KG3",islev="Öğrenci farklı enlemlerde Güneş'in öğle yüksekliğini yalnız görselden alır.",
+k="Aynı boylam üzerindeki gözlem evlerinde çalışan araştırmacılar, yılın belirli bir gününde öğle vakti Güneş'in ufuktan yüksekliğini aynı anda ölçüyor. Ölçümler, Ekvator'dan kuzeye doğru sıralanarak grafiğe aktarılıyor.",
+p=[("Güneş ışınlarının dik geldiği enlemi grafikten bulunuz. Ölçümlerin yapıldığı tarihi bu bilgiye dayanarak belirleyiniz.",
+"Işınlar 23,5° Kuzey enlemine, yani Yengeç Dönencesi'ne dik (90°) gelmektedir. Bu durum yalnız 21 Haziran'da yaşanır.",3,
+"Enlemi doğru bulup tarihi yazmayan cevap 2 puan; en yüksek değeri okuyup enlemi dönenceyle ilişkilendirmeyen cevap 1 puan."),
+("40° enlemindeki 1 metrelik çubuğun öğle gölgesi ile 60° enlemindekini karşılaştırınız ve nedenini yazınız.",
+"60° enlemindeki gölge daha uzundur; Güneş orada yaklaşık 53° yükseklikte, 40° enleminde ise yaklaşık 73° yüksekliktedir. Işınlar daha eğik geldiği için gölge uzar.",2,
+"Gölgeyi doğru karşılaştırıp grafikteki yüksekliklerden yararlanmayan cevap 1 puan."),
+("Ölçümler altı ay sonra yinelenseydi 40° enlemindeki değerin nasıl değişeceğini gerekçesiyle tahmin ediniz.",
+"Azalırdı (yaklaşık 27° olurdu); çünkü 21 Aralık'ta Kuzey Yarım Küre Güneş'ten uzağa eğiktir ve ışınlar çok daha eğik gelir.",2,
+"'Azalır' yazıp eksen eğikliğine değinmeyen cevap 1 puan; sayısal değer istenmez.")])
+
 # O14 — çözüm tasarlatan
-o("karar_tercih","orta",
-"Bir aile, Kayseri'deki evinin çatısına yıl boyunca kullanacağı güneş enerjili bir su ısıtıcısı kurduracak. Ustanın elinde, eğimi ayarlanamayan sabit bir ısıtıcı ile eğimi mevsime göre ayarlanabilen bir ısıtıcı var.",
-[("Isıtıcının toplayıcı yüzeyi hangi yöne bakacak biçimde kurulmalıdır? Nedenini yazınız.","Güneye bakmalıdır; çünkü Türkiye Kuzey Yarım Küre'dedir ve öğle vakti Güneş güney gökyüzündedir.",2,
-  "\"Güneye\" deyip gerekçe yazmayan cevap 1 puan."),
- ("Aile ayarlanabilen ısıtıcıyı seçerse yaz ve kış aylarında yüzeyin eğimini nasıl değiştirmelidir? Gerekçesiyle açıklayınız.","Yazın yüzey daha yatık, kışın daha dik ayarlanmalıdır. Kışın Güneş alçakta olduğu için yüzeyi dikleştirmek ışınların yüzeye dike yakın gelmesini sağlar ve birim yüzeye düşen enerji artar.",3,
-  "Eğim değişikliğini doğru yazıp gerekçesini birim yüzeye düşen enerjiyle ilişkilendirmeyen cevap 2 puan; yalnız bir mevsimin ayarını doğru veren cevap 1 puan."),
- ("Isıtıcı doğru ayarlansa bile kış aylarında yazdan daha az sıcak su elde edilmesinin bir başka nedenini yazınız.","Kışın gündüz süresi kısadır; ısıtıcı gün boyunca daha kısa süre güneş ışığı alır.",2,
-  "Gündüz süresini belirtip ısınma süresiyle ilişkilendirmeyen cevap 1 puan.")])
+CIZ["P75"]=cubuk(["21 Mart","21 Haziran","23 Eylül","21 Aralık"],[8.4,3.0,8.4,20.0],"Binanın öğle vakti gölgesi (m)",ylim=(0,24))
+o(tip="karar_tercih",z="orta",g="P75",kurgu="KG8",islev="Öğrenci binanın dört tarihteki gölge boyunu yalnız görselden alır.",
+k="Ankara'da 10 metre yüksekliğindeki bir okul binasının kuzeyine çocuk parkı yapılacak. Şehir plancısı Aylin Hanım, binanın öğle vakti kuzeye doğru uzanan gölgesinin boyunu dört tarih için hesaplayıp grafiğe aktarıyor. Park, binaya 6 metre ya da 14 metre uzaklıktaki bir alana kurulabilir.",
+p=[("Yazın öğle vakti gölgede kalması istenen bir kum havuzunun 6 metre uzağa kurulmasının uygun olup olmadığını grafikteki veriyle değerlendiriniz.",
+"Uygun değildir; 21 Haziran'da gölge yalnız 3 metreye ulaşır, 6 metre uzaktaki kum havuzu güneşte kalır.",2,
+"'Uygun değildir' yazıp grafikteki değeri kullanmayan cevap 1 puan."),
+("14 metre uzaktaki alanın hangi tarihlerde öğle vakti güneş alacağını belirleyiniz. Kışın gölgede kalmasının nedenini açıklayınız.",
+"21 Mart, 21 Haziran ve 23 Eylül'de güneş alır; gölge 14 metreden kısadır. 21 Aralık'ta gölge 20 metreye uzar, çünkü ışınlar Ankara'ya yılın en eğik açısıyla gelir.",3,
+"Tarihleri doğru belirleyip nedeni açıklamayan cevap 2 puan; yalnız 21 Aralık'ı ayıran cevap 1 puan."),
+("Aynı bina Güney Yarım Küre'de aynı enlemde yapılsaydı gölgenin en uzun olacağı tarihi ve gölgenin uzanacağı yönü yazınız.",
+"21 Haziran'da en uzun olur ve güneye doğru uzanır; çünkü o tarihte orada kış başlar ve Güneş öğle vakti kuzey yönünde görülür.",2,
+"Tarih ya da yönden yalnız birini doğru yazan cevap 1 puan.")])
+
 # O15
 o("varsayim","zor",
 "Bir gezegen bilimci, Mars'ın dönme ekseninin dolanma düzlemine dik doğruyla yaklaşık 25°'lik açı yaptığını ve Mars'ın Güneş çevresindeki bir turunu yaklaşık 687 Dünya gününde tamamladığını anlatıyor.",
@@ -834,5 +902,5 @@ o("varsayim","zor",
   "\"Oluşur\" deyip yalnız eksen eğikliğini ya da yalnız dolanmayı gerekçe olarak yazan cevap 1 puan."),
  ("Mars'taki bir mevsim Dünya'dakine göre daha uzun mu, daha kısa mı sürer? Açıklayınız.","Daha uzun sürer; Mars'ın bir yılı yaklaşık 687 gün olduğundan dört mevsim bu uzun süreye yayılır, her mevsim Dünya'dakinin yaklaşık iki katı sürer.",2,
   "\"Daha uzun\" deyip gerekçe olarak dolanma süresini kullanmayan cevap 1 puan."),
- ("Mars'ta yaz ile kış arasındaki farkın eksen eğikliği bakımından Dünya'dakine benzer olacağını söyleyebilir miyiz? Neden?","Evet; Mars'ın eksen eğikliği (yaklaşık 25°) Dünya'nınkine (yaklaşık 23,5°) çok yakındır. Bu yüzden geliş açısındaki yıllık değişim benzerdir.",2,
-  "Benzer olacağını söyleyip iki eğikliği karşılaştırmayan cevap 1 puan.")])
+ ("Mars'ta yaz ile kış arasındaki farkı eksen eğikliği bakımından Dünya'dakiyle karşılaştırınız.","Evet; Mars'ın eksen eğikliği (yaklaşık 25°) Dünya'nınkine (yaklaşık 23,5°) çok yakındır. Bu yüzden geliş açısındaki yıllık değişim benzerdir.",2,
+  "Benzer olacağını söyleyip iki eğikliği karşılaştırmayan cevap 1 puan.")],kurgu="KG14")

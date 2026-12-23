@@ -51,125 +51,140 @@
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Videoda anne termometreye bakıp \"Ateşin hâlâ düşmedi, yarın sabah doktora gidelim.\" diyor.",
+   "kok": "Bir radyo oyununda iki arkadaş konuşmaktadır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Çocuğun durumunu ve annenin duygusunu yazınız.",
-     "beklenen": "Çocuk hastadır; anne endişelidir.",
-     "puan": 6
+     "kok": "<b>Bora’nın “Ellerim biraz soğuk.” sözüyle ne demek istediğini yazınız ve bir ipucu gösteriniz.</b>",
+     "beklenen": "Heyecanlı ya da kaygılı olduğunu söylemektedir. İpucu: yarışmaya çıkacak olması, sesinin titremesi ya da su istemesi. Kısmi puan: Duyguyu yazan 3 puan, ipucunu yazan 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Heyecanlı ya da kaygılı olduğunu söylemektedir. İpucu: yarışmaya çıkacak olması, sesinin titremesi ya da su istemesi.",
+      "kismi": "Duyguyu yazan 3 puan, ipucunu yazan 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu çıkarımları destekleyen biri görüntüden, biri sözlerden iki ipucu yazınız.",
-     "beklenen": "Görüntü: battaniye, termometre, ilaç · Söz: \"Ateşin hâlâ düşmedi\", \"doktora gidelim\"",
-     "puan": 6
+     "kok": "<b>Simge’nin eldiven vermek yerine neden sıra arkasındaki pankarttan söz ettiğini açıklayınız.</b>",
+     "beklenen": "Bora’nın üşümediğini, heyecanlandığını anlamıştır. Pankartla arkadaşlarının yanında olduğunu hatırlatıp onu yüreklendirmek istemiştir. Kısmi puan: Bora’nın heyecanını anladığını yazan 3 puan, yüreklendirme amacını yazan 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Bora’nın üşümediğini, heyecanlandığını anlamıştır. Pankartla arkadaşlarının yanında olduğunu hatırlatıp onu yüreklendirmek istemiştir.",
+      "kismi": "Bora’nın heyecanını anladığını yazan 3 puan, yüreklendirme amacını yazan 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Çocuk hastadır; anne endişelidir.; b) Görüntü: battaniye, termometre, ilaç · Söz: \"Ateşin hâlâ düşmedi\", \"doktora gidelim\"",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her çıkarım 3; b'de her ipucu 3 puan.",
-    "sifir": "Çıkarım yapılamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Oda: battaniyeye sarılı çocuk; masada termometre, ilaç kutusu, su bardağı; yanında ayakta anne.",
+    "tur": "diyalog",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T5_D6_OYSS_02",
    "ogrenme_ciktisi": "T.D.5.6. Basit çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme",
    "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım",
    "no": 2,
-   "gorsel": "gorseller/T5_D6_V06.png"
+   "gorsel": "gorseller/T5_D6_OYSS_02_v2.png",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "grafik",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "26 kişilik 5-B sınıfı sessiz bir kısa film izlemiştir. Grafik, öğrencilerin kahramanın ne yaşadığını anlamak için en çok hangi ipucunu kullandığını göstermektedir.",
+   "kok": "Bir öğrenci, izlediği sessiz filmdeki ipuçlarını tabloya yazmış; çıkarım sütununda iki yeri boş bırakmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "En çok ve en az kullanılan ipucunu sayılarıyla yazınız.",
-     "beklenen": "En çok: beden hareketleri (10) · En az: renkler (3)",
-     "puan": 6
+     "kok": "<b>Boş bırakılan iki çıkarımı yazınız.</b>",
+     "beklenen": "1. sahne: Kız uzun süredir haber bekliyor ya da birini özlüyor. 3. sahne: Beklenen haber gelmiştir ve güzeldir; kız sevinmiştir. Kısmi puan: Her doğru çıkarım 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "1. sahne: Kız uzun süredir haber bekliyor ya da birini özlüyor. 3. sahne: Beklenen haber gelmiştir ve güzeldir; kız sevinmiştir.",
+      "kismi": "Her doğru çıkarım 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Sessiz bir filmde müzikten nasıl çıkarım yapılabileceğini bir örnekle açıklayınız.",
-     "beklenen": "Örnek: Müzik hızlanıp gerilim yaratıyorsa kahraman tehlikededir; hüzünlü ve yavaşsa kahraman üzgündür.",
-     "puan": 6
+     "kok": "<b>2. sahnedeki çıkarımın neden doğru olmadığını, ipucuna dayanarak açıklayınız.</b>",
+     "beklenen": "Postacının başını iki yana sallaması “yok” demektir; kıza mektup gelmemiştir. Kız, postacıya kızdığı için değil haber gelmediği için eve yavaşça dönmüştür. Kısmi puan: Yalnız “Kızgın değildir.” yazan 2 puan, postacının hareketini de açıklayan 6 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Postacının başını iki yana sallaması “yok” demektir; kıza mektup gelmemiştir. Kız, postacıya kızdığı için değil haber gelmediği için eve yavaşça dönmüştür.",
+      "kismi": "Yalnız “Kızgın değildir.” yazan 2 puan, postacının hareketini de açıklayan 6 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) En çok: beden hareketleri (10) · En az: renkler (3); b) Örnek: Müzik hızlanıp gerilim yaratıyorsa kahraman tehlikededir; hüzünlü ve yavaşsa kahraman üzgündür.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her ipucu ve sayı 3 puan; b'de uygun örnek 6 puan.",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Daire grafik: 5-B sınıfının sessiz filmde kullandığı ipucu: beden hareketleri 10, müzik 8, yüz ifadesi 5, renkler 3.",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "matplotlib (B)"
+    "cizen": "belge.py"
    },
    "kod": "T5_D6_OYSS_03",
    "ogrenme_ciktisi": "T.D.5.6. Basit çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme",
    "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım",
    "no": 3,
-   "gorsel": "gorseller/T5_D6_OYSS_03.png"
+   "gorsel": "gorseller/T5_D6_OYSS_03_v2.png",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "zor",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Postacı Hasan Bey, her gün uğradığı sokaktaki bir evin önünde durdu.",
+   "kok": "Öğretmen, “Eski Ayakkabılar” öyküsünden bir bölümü sesli okumuştur.",
    "parts": [
     {
      "label": "a",
-     "kok": "Ev hakkında bir çıkarım yazınız ve en az iki ipucuyla destekleyiniz.",
-     "beklenen": "Evde uzun süredir kimse yok; mektuplar alınmamış, çiçekler sulanmamış, örümcek ağı var.",
-     "puan": 5
+     "kok": "<b>Ayakkabıcının parayı neden geri verdiğini yazınız.</b>",
+     "beklenen": "Çocuğun parasının az olduğunu anlamış, onu kırmadan yardım etmek istemiştir. Kısmi puan: “İyi biri olduğu için.” gibi olaya dayanmayan cevap 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Çocuğun parasının az olduğunu anlamış, onu kırmadan yardım etmek istemiştir.",
+      "kismi": "“İyi biri olduğu için.” gibi olaya dayanmayan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Ev sahiplerinin neden uzun süredir evde olmadığına dair iki olası açıklama yazınız.",
-     "beklenen": "Uzun bir yolculuğa çıkmış olabilirler; başka bir şehre taşınmış olabilirler (uygun herhangi ikisi).",
-     "puan": 6
+     "kok": "<b>Ayakkabıcı, neden “Fazla vermişsin.” demiş olabilir? Metindeki bir ipucunu göstererek açıklayınız.</b>",
+     "beklenen": "Çocuğu utandırmamak, yardımı belli etmemek için söylemiştir. İpucu: çocuğun bozuk paraları avcunda saklaması, iki kez sayması ya da başını eğmesi. Kısmi puan: Nedeni yazan 3 puan, uygun ipucunu gösteren 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Çocuğu utandırmamak, yardımı belli etmemek için söylemiştir. İpucu: çocuğun bozuk paraları avcunda saklaması, iki kez sayması ya da başını eğmesi.",
+      "kismi": "Nedeni yazan 3 puan, uygun ipucunu gösteren 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Evde uzun süredir kimse yok; mektuplar alınmamış, çiçekler sulanmamış, örümcek ağı var.; b) Uzun bir yolculuğa çıkmış olabilirler; başka bir şehre taşınmış olabilirler (uygun herhangi ikisi).",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a'da çıkarım 1, ipuçları 4; b'de her açıklama 3 puan.",
-    "sifir": "Çıkarım yapılamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Kapı önünde yığılmış mektuplar ve gazeteler; pencerede solmuş çiçekler; kapıda örümcek ağı.",
+    "tur": "kitap",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T5_D6_OYSS_04",
    "ogrenme_ciktisi": "T.D.5.6. Basit çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme",
    "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım",
    "no": 4,
-   "gorsel": "gorseller/T5_D6_V07.png"
+   "gorsel": "gorseller/T5_D6_OYSS_04_v2.png",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +192,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Son zamanlarda izlediğiniz bir film, çizgi film ya da video sahnesini düşününüz. Bu sahnede açıkça söylenmeyen ama ipuçlarından anladığınız bilgileri anlatan, en az 8 cümlelik bir yazı yazınız. Yazınızda sahneyi kısaca tanıtınız; bir kahramanın duygusuyla ilgili bir çıkarımınızı ve sahnedeki olayla ilgili bir çıkarımınızı yazınız. Her çıkarımınızı görüntü ve sözlerdeki ipuçlarıyla destekleyiniz. Yazınıza bir başlık koyunuz.",
+   "kok": "Bir film sahnesi düşününüz: Bir çocuk, yağmurda, kapalı bir dükkânın önünde elinde bir paketle beklemektedir. <b>Çocuğun kim olduğunu, neden beklediğini ve ne hissettiğini hiç doğrudan söylemeden, yalnız ipuçlarıyla sezdiren en az 8 cümlelik bir yazı yazınız.</b> Yazınızın altına, okurun çıkarmasını istediğiniz iki bilgiyi ekleyiniz.",
    "parts": [],
    "puan": 53,
-   "beklenen": "İzlediği bir sahneyi tanıtan; bir kahramanın duygusunu ve olayla ilgili açıkça söylenmeyen bir bilgiyi, görüntü (yüz ifadesi, nesneler, ortam) ve söz (ses tonu, sözcükler) ipuçlarıyla destekleyerek çıkaran, başlıklı, en az 8 cümlelik yazı.",
+   "beklenen": "Çocuğun duygusunu ve bekleme nedenini “üzgündü, bekliyordu çünkü…” gibi doğrudan söylemeyip hareket, eşya, ses ve ortam ayrıntılarıyla sezdiren en az 8 cümlelik yazı. Altındaki iki bilgi yazıdaki ipuçlarıyla uyuşmalıdır (ör. “Annesine armağan almış.”). Puanlama: sahnenin anlatımı 12, duyguyu sezdiren ipuçları 12, nedeni sezdiren ipuçları 12, iki bilginin yazıyla uyumu 9, yazım ve noktalama 8 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Başlık 3; sahneyi tanıtma 6; duygu çıkarımı 8 ve ipuçları 8; olay çıkarımı 8 ve ipuçları 8; görüntü ve söz ipuçlarını birlikte kullanma 4; en az 8 cümle 4; yazım-noktalama 4.",
-    "sifir": "Yazı yazılmamış."
+    "tam": "Beş ölçütün tamamı: 53 puan.",
+    "kismi": "Duyguyu ya da nedeni ipucu vermeden doğrudan söyleyen cevap o ölçütten 4 puan alır. Yazının altına tek bilgi ekleyen cevap uyum ölçütünden 5 puan alır.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 130,
    "kod": "T5_D6_OYSS_05",
    "ogrenme_ciktisi": "T.D.5.6. Basit çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme",
    "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

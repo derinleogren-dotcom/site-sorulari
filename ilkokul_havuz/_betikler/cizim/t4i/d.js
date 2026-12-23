@@ -1,0 +1,1 @@
+const n=require('./z.js');const{T,G,Z,R}=n;n.cal('t4i/tn',()=>{let S=R(0,0,1200,900,'#fff',0,0);Object.keys(Z).forEach((k,i)=>{const v=typeof Z[k]=='function'?Z[k]():Z[k];S+=G(90+i%7*165,110+Math.floor(i/7)*210,1.2,v)+T(90+i%7*165,200+Math.floor(i/7)*210,k,22)});return{x:[1200,900,S]}})

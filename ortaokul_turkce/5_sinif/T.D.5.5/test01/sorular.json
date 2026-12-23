@@ -56,40 +56,42 @@
     "metin",
     "nerede"
    ],
-   "uyaran": "resim",
+   "uyaran": "mesaj",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Lina, okul çıkışında telefonuna gelen sesli mesajı dinlemiştir. Mesajın yazıya dökülmüş hâli aşağıdadır.\n\n<b>Mesaja göre Lina okuldan sonra nereye gitmelidir?</b>",
+   "kok": "Seda, okuldan çıkınca annesinin bıraktığı sesli mesajı dinlemiştir.\n\n<b>Mesaja göre Seda anahtarı nerede bulacaktır?</b>",
    "secenekler": [
-    "Annesinin iş yerine",
-    "Kendi evine",
-    "Babaannesinin evine",
-    "Okulda beklemeye"
+    "Sardunya saksısının altında",
+    "Komşu Hayriye Teyze'de",
+    "Ayakkabılığın üstünde",
+    "Mutfak penceresinin önünde"
    ],
    "cevap": "C",
-   "ilke": "\"Nerede/nereye?\" sorusunun cevabı, metindeki yer bildiren ifadelerdir.",
-   "veri": "Annesi \"Okuldan sonra doğrudan babaannenin evine git.\" demektedir.",
-   "sonuc": "Doğru cevap C'dir.",
+   "ilke": "Dinlerken sonradan yapılan düzeltmeler, önceki bilginin yerine geçer.",
+   "sonuc": "Anne önce saksının altını söyler, sonra saksıyı içeri aldığını hatırlayıp sözünü düzeltir. Geçerli olan son bilgi, anahtarın ayakkabılığın üstünde olduğudur. Doğru cevap C'dir.",
    "celdiriciler": {
-    "A": "Karıştırılan kavram: anne işten geç çıkacağını söylemiştir, Lina'yı oraya çağırmamıştır.",
-    "B": "Eksik adım: anahtar babaannededir; Lina'nın eve gitmesi istenmemiştir.",
-    "D": "Doğru ama ilgisiz: mesajda okulda beklemekten söz edilmez."
+    "A": "Mesajın başındaki ilk bilgiyi aklında tutar; anne “yok, yok” diyerek bu bilgiyi düzeltmiştir.",
+    "B": "Son söylenen adı yanıt sanır; Hayriye Teyze'de anahtar değil, bir kap çorba vardır.",
+    "D": "Saksının içeri alındığı yeri anahtarın yeri sanır; pencerenin önünde yalnız saksı durur."
    },
    "beceri": "nerede sorusu",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K6 yer",
-   "gorsel": "gorseller/T5_D5_002.png",
+   "gorsel": "gorseller/T5_D5_002_v2.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sesli mesaj dökümü kartı: annesi işten geç çıkacak; Lina okuldan sonra doğrudan babaannesinin evine gitmeli; anahtarı babaanneye bıraktı; akşam yemeğinden sonra onu oradan alacak.",
+    "tur": "mesaj",
     "durum": "cizildi",
-    "cizen": "kompoze kart (B)"
+    "cizen": "belge.py"
    },
    "no": 2,
    "kod": "T5_D5_002",
    "ogrenme_ciktisi": "T.D.5.5. Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı",
+   "kurgu": "KG5",
+   "baglam_alani": "sesli mesaj",
+   "gorsel_islev": "Çözümde kullanılacak metin yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "kolay",
@@ -98,30 +100,29 @@
     "metin",
     "ne zaman"
    ],
-   "uyaran": "resim",
+   "uyaran": "metin",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Okul hoparlöründen yapılan anonsun metni aşağıdadır.\n\n<b>Anonsa göre bilim sergisi ne zaman açılacaktır?</b>",
+   "kok": "Hayvanat parkının hoparlöründen şu ses duyulmuştur: “Dikkat! Sarı şapkalı, altı yaşındaki Doruk, fil havuzunun yanında bulunmuştur. Kendisi danışmada sizi beklemektedir.”\n\n<b>Bu anonsla kimin ne yapması istenmektedir?</b>",
    "secenekler": [
-    "Salı günü saat 14.00'te",
-    "Perşembe günü saat 14.00'te",
-    "Çarşamba akşamı",
-    "Perşembe sabahı"
+    "Doruk'un ailesinin danışmaya gelmesi",
+    "Doruk'un fil havuzunun yanına dönmesi",
+    "Ziyaretçilerin sarı şapkayı araması",
+    "Görevlinin fil havuzunu kapatması"
    ],
-   "cevap": "B",
-   "ilke": "\"Ne zaman?\" sorusunun cevabı, metindeki gün ve saat bildiren ifadelerdir.",
-   "veri": "Anonsta serginin salı değil, perşembe günü saat 14.00'te açılacağı söylenmektedir.",
-   "sonuc": "Doğru cevap B'dir.",
+   "cevap": "A",
+   "ilke": "Bir anons dinlenirken kime seslenildiği ve ne istendiği belirlenir.",
+   "sonuc": "Doruk bulunmuş ve danışmaya götürülmüştür. “Sizi beklemektedir” sözü, onu arayan ailesine yöneliktir; onların danışmaya gelmesi beklenir. Doğru cevap A'dır.",
    "celdiriciler": {
-    "A": "Grafik okuma hatası: salı, değiştirilen eski gündür.",
-    "C": "Karıştırılan kavram: çarşamba akşamı projelerin son teslim zamanıdır.",
-    "D": "Eksik adım: gün doğru, saat yanlıştır."
+    "B": "Bulunduğu yeri beklediği yer sanır; çocuk şimdi danışmadadır.",
+    "C": "Çocuğu tanıtan şapkayı kayıp eşya sayar; kaybolan şapka değil, çocuktur.",
+    "D": "“Dikkat” sözünü tehlike uyarısı sanır; anonsta havuzla ilgili bir istek yoktur."
    },
    "beceri": "ne zaman sorusu",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K10 zaman",
-   "gorsel": "gorseller/T5_D5_003.png",
+   "gorsel": null,
    "cizim": {
     "tur": "resim",
     "tarif": "Okul anonsu kartı: fen bilimleri sergisi salı günü değil, perşembe günü saat 14.00'te spor salonunda açılacak; projeler çarşamba akşamına kadar teslim edilecek.",
@@ -131,7 +132,10 @@
    "no": 3,
    "kod": "T5_D5_003",
    "ogrenme_ciktisi": "T.D.5.5. Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı",
+   "kurgu": "KG3",
+   "baglam_alani": "hayvanat parkı",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "orta",
@@ -140,40 +144,42 @@
     "metin",
     "kim"
    ],
-   "uyaran": "resim",
+   "uyaran": "tablo",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Okul podcast'inin \"Yeni Köşemiz\" bölümünün dökümü aşağıdadır.\n\n<b>Podcast'e göre okuma köşesinin duvar resmini kim çizmiştir?</b>",
+   "kok": "Bir belgeselden şu bölüm dinletilmiştir: “Sakız ağacı çok yavaş büyür. Köylüler reçineyi yazın toplar. Toplanan damlalar kışın kadınlarca tek tek ayıklanır.”\n\n<b>Dinlediğini eksiksiz ve doğru not alan öğrenci hangisidir?</b>",
    "secenekler": [
-    "Defne",
-    "Hasan Bey",
-    "Resim öğretmeni Ayla Hanım ile 5-A öğrencileri",
-    "Hasan Bey ile Defne"
+    "Sarp",
+    "Buse",
+    "Yunus",
+    "Tülin"
    ],
-   "cevap": "C",
-   "ilke": "\"Kim?\" sorusunun cevabı, eylemi yapan kişidir; her eylem doğru kişiyle eşleştirilmelidir.",
-   "veri": "Dökümde duvar resmini resim öğretmeni Ayla Hanım ile 5-A öğrencilerinin çizdiği söylenir.",
-   "sonuc": "Doğru cevap C'dir.",
+   "cevap": "D",
+   "ilke": "Doğru bir not, dinlenen her bilgiyi değiştirmeden içerir.",
+   "sonuc": "Belgeselde büyüme yavaş, toplama yazın, ayıklama kışındır. Tablodaki her satır bu üç bilgiyle karşılaştırılınca yalnız Tülin'in notları tam uyar. Doğru cevap D'dir.",
    "celdiriciler": {
-    "A": "Karıştırılan kavram: Defne köşeyi tasarlamıştır.",
-    "B": "Karıştırılan kavram: Hasan Bey rafları yerleştirmiştir.",
-    "D": "Karıştırılan kavram: iki farklı eylemin kişileri birleştirilmiştir."
+    "A": "Ağacın büyümesini doğru yazar; toplama ile ayıklamanın mevsimlerini yer değiştirir.",
+    "B": "Mevsimleri doğru yazar; ağacın yavaş değil hızlı büyüdüğünü not eder.",
+    "C": "İlk iki bilgiyi doğru yazar; ayıklama işini söylenenden farklı bir zamana koyar."
    },
    "beceri": "kim sorusu",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K11 kişi",
-   "gorsel": "gorseller/T5_D5_004.png",
+   "gorsel": "gorseller/T5_D5_004_v2.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Podcast dökümü kartı: okuma köşesini 6-B'den Defne tasarladı; rafları okul görevlisi Hasan Bey yerleştirdi; duvar resmini resim öğretmeni Ayla Hanım ile 5-A öğrencileri çizdi.",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "kompoze kart (B)"
+    "cizen": "belge.py"
    },
    "no": 4,
    "kod": "T5_D5_004",
    "ogrenme_ciktisi": "T.D.5.5. Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı",
+   "kurgu": "KG8",
+   "baglam_alani": "not alma",
+   "gorsel_islev": "Karşılaştırılacak bilgiler yalnız tablodadır.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "kolay",
@@ -182,40 +188,42 @@
     "metin",
     "neden"
    ],
-   "uyaran": "resim",
+   "uyaran": "grafik",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bisiklet kulübünün gruba gönderdiği sesli duyurunun dökümü aşağıdadır.\n\n<b>Duyuruya göre pazar günkü tur neden ertelenmiştir?</b>",
+   "kok": "Salyangoz yarışı bittiğinde salyangozların aldığı yol grafikle gösterilmiştir.\n\n<b>Yarış spikerinin söylediği hangi söz bu grafiğe uygundur?</b>",
    "secenekler": [
-    "Bisikletler bakımda olduğu için",
-    "Katılımcı sayısı az olduğu için",
-    "Kuvvetli fırtına beklendiği için",
-    "Rehber hastalandığı için"
+    "“Pıtır ile Fındık başa baş bitirdi!”",
+    "“Boncuk bütün rakiplerini geride bıraktı!”",
+    "“Zıpzıp yarışı ikinci sırada tamamladı!”",
+    "“Fındık, Pıtır'ı kıl payı geçti!”"
    ],
-   "cevap": "C",
-   "ilke": "\"Neden?\" sorusunun cevabı, \"için, -den dolayı\" gibi sebep bildiren ifadelerde aranır.",
-   "veri": "Duyuruda turun, hava durumu uyarısında kuvvetli fırtına beklendiği için ertelendiği söylenir.",
-   "sonuc": "Doğru cevap C'dir.",
+   "cevap": "A",
+   "ilke": "Dinlenen bir bilginin doğruluğu, grafikteki sayılarla karşılaştırılarak denetlenir.",
+   "sonuc": "Pıtır 35, Fındık 35, Boncuk 28, Zıpzıp 12 santim yol almıştır. En yüksek iki değer eşittir; “başa baş” sözü bu eşitliği anlatır. Doğru cevap A'dır.",
    "celdiriciler": {
-    "A": "Doğru ama ilgisiz: bakım, gelecek haftaya yapılacak hazırlık olarak geçer, erteleme nedeni değildir.",
-    "B": "Doğru ama ilgisiz: katılımcı sayısından söz edilmez.",
-    "D": "Doğru ama ilgisiz: rehberden söz edilmez."
+    "B": "Boncuk'un sütununu en uzun sanır; 28 santim, Pıtır ve Fındık'ın yolundan kısadır.",
+    "C": "Sütunların soldan sağa dizilişini sıralama sanır; Zıpzıp en kısa yolu almıştır.",
+    "D": "En uzun iki sütunu bulur; ikisinin de 35 santim olduğunu gözden kaçırır."
    },
    "beceri": "neden sorusu",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K4 neden",
-   "gorsel": "gorseller/T5_D5_005.png",
+   "gorsel": "gorseller/T5_D5_005_v2.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sesli duyuru dökümü kartı: pazar günkü sahil turu, hava durumu uyarısında kuvvetli fırtına beklendiği için bir hafta ertelendi; bu sürede bisikletlerin fren bakımını yapın.",
+    "tur": "grafik",
     "durum": "cizildi",
-    "cizen": "kompoze kart (B)"
+    "cizen": "belge.py"
    },
    "no": 5,
    "kod": "T5_D5_005",
    "ogrenme_ciktisi": "T.D.5.5. Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı",
+   "kurgu": "KG7",
+   "baglam_alani": "salyangoz yarışı",
+   "gorsel_islev": "Sayısal veriler yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "orta",
@@ -224,30 +232,29 @@
     "metin",
     "görsel-metin uyumu"
    ],
-   "uyaran": "resim",
+   "uyaran": "metin",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sahil yolunda çekilen bir videonun bu karesinde şu sözler dinleniyor:\n\n\"Ali ile Elif, akşamüstü güneş batarken sahil yolunda bisiklet sürdüler. Kasklarını takmayı unutmadılar çünkü güvenlik her şeyden önce gelir.\"\n\n<b>Aşağıdaki bilgilerden hangisi hem dinlenen metinde hem de karede vardır?</b>",
+   "kok": "Radyoda bir ekmek tarifi verilmektedir: “Hamuru yoğurmadan önce sütü ılıtın. Mayayı ılık sütte eritin. Yoğurduğunuz hamuru, fırına koymadan bir saat dinlendirin.”\n\n<b>Tarifi dinleyen biri, işleri hangi sırayla yapmalıdır?</b>",
    "secenekler": [
-    "Denizdeki yelkenli",
-    "Ali'nin sırt çantasının rengi",
-    "Gökyüzündeki martılar",
-    "Bisiklet sürmenin sahil yolunda ve gün batımında olması"
+    "Yoğurma - sütü ılıtma - mayayı eritme - dinlendirme",
+    "Sütü ılıtma - mayayı eritme - yoğurma - dinlendirme",
+    "Mayayı eritme - sütü ılıtma - yoğurma - dinlendirme",
+    "Sütü ılıtma - yoğurma - mayayı eritme - dinlendirme"
    ],
-   "cevap": "D",
-   "ilke": "Yüzey anlam belirlenirken metin ve görüntü karşılaştırılır.",
-   "veri": "Metinde \"sahil yolu\" ve \"güneş batarken\"; karede deniz kıyısı ve batan güneş vardır.",
-   "sonuc": "Doğru cevap D'dir.",
+   "cevap": "B",
+   "ilke": "“-madan önce” gibi sözler, işlerin söylenme sırası ile yapılma sırasının farklı olduğunu gösterir.",
+   "sonuc": "Süt, yoğurmadan önce ılıtılır; maya bu sütte eritilir. Ardından hamur yoğrulur ve fırına girmeden bir saat dinlendirilir. Doğru cevap B'dir.",
    "celdiriciler": {
-    "B": "Eksik adım: yalnızca karededir.",
-    "C": "Eksik adım: yalnızca karededir.",
-    "A": "Eksik adım: yalnızca karededir."
+    "A": "Tarifte ilk duyduğu işi başa yazar; “yoğurmadan önce” sözü sütün daha erken ılıtılacağını bildirir.",
+    "C": "Yoğurma ve dinlendirmeyi doğru yere koyar; mayanın önceden ılıtılmış sütte eritildiğini atlar.",
+    "D": "İlk adımı doğru bulur; maya, hamur yoğrulmadan önce süte katılmalıdır."
    },
    "beceri": "görsel-metin karşılaştırma",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K7c karşılaştırma",
-   "gorsel": "gorseller/T5_D5_V03.png",
+   "gorsel": null,
    "cizim": {
     "tur": "resim",
     "tarif": "Gün batımında sahil yolunda kasklı Ali ve Elif bisiklet sürüyor; martılar.",
@@ -258,7 +265,10 @@
    "no": 6,
    "kod": "T5_D5_006",
    "ogrenme_ciktisi": "T.D.5.5. Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı",
+   "kurgu": "KG17",
+   "baglam_alani": "radyoda tarif",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "kolay",
@@ -267,40 +277,42 @@
     "metin",
     "nasıl"
    ],
-   "uyaran": "resim",
+   "uyaran": "diyalog",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okul radyosunda dinlenen öykünün bir bölümü aşağıdaki kartta verilmiştir.\n\n<b>Öyküye göre Kuzey'in uçurtması ağaca nasıl takılmıştır?</b>",
+   "kok": "Yerel radyoda bir terziyle yapılan söyleşiden kısa bir bölüm dinlenmiştir.\n\n<b>Söyleşiye göre Sabri Usta dikiş dikmeyi kimden öğrenmiştir?</b>",
    "secenekler": [
-    "Kuzey onu ağaca doğru fırlattığı için",
-    "İpi Kuzey'in elinden kayınca rüzgârla havalandığı için",
-    "Babası onu dala astığı için",
-    "Bir kuş onu ağaca taşıdığı için"
+    "Babasından",
+    "Teyzesinden",
+    "Komşusundan",
+    "Müşterisinden"
    ],
-   "cevap": "B",
-   "ilke": "\"Nasıl?\" sorusunun cevabı, olayın gerçekleşme biçimini anlatan ifadelerdir.",
-   "veri": "Öyküde uçurtmanın, ipi elinden kayınca rüzgârla havalanıp dala takıldığı anlatılır.",
-   "sonuc": "Doğru cevap B'dir.",
+   "cevap": "C",
+   "ilke": "Dinlenen metinde adı geçen kişilerin her birinin ne yaptığı ayrı ayrı izlenir.",
+   "sonuc": "Baba balıkçıdır, teyze dükkânı vermiştir, postacı ilk müşteridir. İğne tutmayı öğreten kişi olarak kapı komşusu Leman Hanım'ın adı verilmiştir. Doğru cevap C'dir.",
    "celdiriciler": {
-    "A": "Doğru ama ilgisiz: Kuzey uçurtmayı fırlatmamıştır.",
-    "C": "Ters ilişki: babası uçurtmayı dala asmamış, oradan indirmiştir.",
-    "D": "Doğru ama ilgisiz: öyküde kuş geçmez."
+    "A": "Baba sözünü duyunca mesleğin babadan geçtiğini düşünür; babası terzi değil, balıkçıdır.",
+    "B": "Dükkânın sahibini öğreten kişi sanır; teyzesi ona yalnız dükkânı vermiştir.",
+    "D": "İlk pantolonu diktiren kişiyi öğretici sanır; o yalnız ilk işi veren müşteridir."
    },
    "beceri": "nasıl sorusu",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K5 nasıl",
-   "gorsel": "gorseller/T5_D5_007.png",
+   "gorsel": "gorseller/T5_D5_007_v2.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Öykü kartı: Kuzey'in uçurtmasının ipi elinden kaydı, rüzgârla havalanıp kavak ağacının dalına takıldı; babası uzun bir merdivenle uçurtmayı indirdi.",
+    "tur": "diyalog",
     "durum": "cizildi",
-    "cizen": "kompoze kart (B)"
+    "cizen": "belge.py"
    },
    "no": 7,
    "kod": "T5_D5_007",
    "ogrenme_ciktisi": "T.D.5.5. Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı",
+   "kurgu": "KG3",
+   "baglam_alani": "terziyle söyleşi",
+   "gorsel_islev": "Çözümde kullanılacak metin yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "orta",
@@ -309,40 +321,42 @@
     "metin",
     "olumsuz"
    ],
-   "uyaran": "resim",
+   "uyaran": "web",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kok": "Sınıf öğretmeni Nurten Hanım, veli ve öğrencilerin bulunduğu gruba müze gezisiyle ilgili sesli mesaj göndermiştir. Mesajın dökümü aşağıdadır.\n\n<b>Aşağıdakilerden hangisi mesajda <u>yer almaz</u>?</b>",
+   "kok": "Bir çocuk podcastinin (dinlenen sesli yayın) dökümü siteye konmuştur.\n\n<b>Dinleyicilerin hangi sorusunun yanıtı yayında <u>yoktur</u>?</b>",
    "secenekler": [
-    "Buluşma saati",
-    "Öğrencilerin yanlarına alacakları",
-    "Öğle yemeğinin nerede verileceği",
-    "Gezinin dönüş saati"
+    "Bekçi kulede kiminle yaşıyormuş?",
+    "Bekçi günde kaç basamak çıkıyormuş?",
+    "Fener ne zaman yakılıyormuş?",
+    "Bekçi neden bu işi bırakmış?"
    ],
    "cevap": "D",
-   "ilke": "Dinlenen metinde açıkça söylenen ve söylenmeyen bilgiler ayırt edilir.",
-   "veri": "Mesajda buluşma saati (08.30), alınacaklar (su, defter) ve öğle yemeği yeri (müze) vardır; dönüş saati söylenmemiştir.",
-   "sonuc": "Doğru cevap D'dir.",
+   "ilke": "Bir sorunun yanıtı, dinlenen metinde açıkça söyleniyorsa yüzey bilgidir.",
+   "sonuc": "Dökümde kedi, basamak sayısı ve ışığın yakılma zamanı söylenmiştir. Bekçinin işi geçen yıl bıraktığı belirtilmiş ama nedeni açıklanmamıştır. Doğru cevap D'dir.",
    "celdiriciler": {
-    "A": "Ters ilişki: 08.30 olarak verilmiştir.",
-    "B": "Ters ilişki: su ve defter olarak verilmiştir.",
-    "C": "Ters ilişki: müzede verileceği söylenmiştir."
+    "A": "Yalnız yaşadığını düşünür; dökümde kedisi Kaptan'ın adı geçmektedir.",
+    "B": "Sayının verilmediğini sanır; “yüz yirmi basamağı” günde iki kez çıktığı söylenmiştir.",
+    "C": "Saat verilmediği için yanıtsız sayar; “güneş batarken” sözü zamanı bildirir."
    },
    "beceri": "metinde olmayan bilgi",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K3 olumsuz",
-   "gorsel": "gorseller/T5_D5_008.png",
+   "gorsel": "gorseller/T5_D5_008_v2.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sesli mesaj dökümü kartı: yarın müze gezisi; 08.30'da okul önünde buluşma; yanınıza su ve defter alın; öğle yemeği müzede verilecek.",
+    "tur": "web",
     "durum": "cizildi",
-    "cizen": "kompoze kart (B)"
+    "cizen": "belge.py"
    },
    "no": 8,
    "kod": "T5_D5_008",
    "ogrenme_ciktisi": "T.D.5.5. Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı",
+   "kurgu": "KG9",
+   "baglam_alani": "deniz feneri podcasti",
+   "gorsel_islev": "Çözümde kullanılacak metin yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "kolay",
@@ -351,40 +365,42 @@
     "metin",
     "konu"
    ],
-   "uyaran": "resim",
+   "uyaran": "gazete",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Öğle arasında okul radyosundan yapılan duyurunun metni aşağıdadır.\n\n<b>Duyurunun konusu aşağıdakilerden hangisidir?</b>",
+   "kok": "Bir yerel kanalın video haberi yazıya geçirilmiş, başlığı boş bırakılmıştır.\n\n<b>Haberde anlatılan olaya uygun başlık hangisidir?</b>",
    "secenekler": [
-    "Spor salonunun yeniden düzenlenmesi",
-    "Spor salonunda bulunan kayıp eşyalar",
-    "Müdür yardımcısının yeni odası",
-    "Okul formalarının satışı"
+    "Kermesin geliri kuşlara yuva oldu",
+    "Marangozlar okulda ders verdi",
+    "Kermeste en çok kurabiye satıldı",
+    "Öğrenciler parkta kuş saydı"
    ],
-   "cevap": "B",
-   "ilke": "Dinlenen metnin konusu, metnin bütününde anlatılan temel durumdur.",
-   "veri": "Duyuru, spor salonunda bulunan matara ve eşofmanın sahiplerine nereden alınacağını bildirir.",
-   "sonuc": "Doğru cevap B'dir.",
+   "cevap": "A",
+   "ilke": "Başlık, haberdeki olayın tamamını kapsamalı ve haberde olmayan bilgi içermemelidir.",
+   "sonuc": "Haberde kermeste para toplanmış, bu parayla tahta alınmış ve parka otuz kuş yuvası asılmıştır. Gelir ile yuvaları birlikte anlatan başlık uygundur. Doğru cevap A'dır.",
    "celdiriciler": {
-    "A": "Doğru ama ilgisiz: salon yalnız eşyaların bulunduğu yer olarak geçer.",
-    "C": "Eksik adım: oda, eşyaların alınacağı yer olarak geçen bir ayrıntıdır.",
-    "D": "Doğru ama ilgisiz: satıştan söz edilmez."
+    "B": "Marangozun adı geçince onu haberin konusu sanır; marangoz yalnız tahtaları kesmiştir.",
+    "C": "Haberdeki bir ayrıntıyı başlığa taşır; kurabiyenin en çok satıldığı da söylenmemiştir.",
+    "D": "Kuş ve park sözlerini birleştirir; öğrenciler kuş saymamış, yuva asmıştır."
    },
    "beceri": "duyuru konusu",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K8 konu",
-   "gorsel": "gorseller/T5_D5_009.png",
+   "gorsel": "gorseller/T5_D5_009_v2.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Duyuru kartı: Kayıp eşya; dün spor salonunda mavi bir su matarası ve gri bir eşofman üstü bulundu; sahipleri müdür yardımcısının odasından alabilir.",
+    "tur": "gazete",
     "durum": "cizildi",
-    "cizen": "kompoze kart (B)"
+    "cizen": "belge.py"
    },
    "no": 9,
    "kod": "T5_D5_009",
    "ogrenme_ciktisi": "T.D.5.5. Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı",
+   "kurgu": "KG3",
+   "baglam_alani": "okul kermesi",
+   "gorsel_islev": "Çözümde kullanılacak metin yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "zor",
@@ -393,40 +409,42 @@
     "metin",
     "eşleştirme"
    ],
-   "uyaran": "resim",
+   "uyaran": "defter",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Tiyatro kulübünün okul radyosundaki duyurusu aşağıdaki kartta verilmiştir.\n\nI. Oyunun sahneleneceği yer\nII. Biletlerin alınacağı yer\nIII. Biletler için son gün\n\n<b>Duyuruya göre sorular ile cevapların doğru eşleştirilmesi hangisidir?</b>",
+   "kok": "Çağan, radyo tiyatrosundan şu bölümü dinlerken not tutmuştur: “Kervan şafakta yola çıktı. İki deve hastaydı, onlar handa kaldı. On devenin yükü sekizine paylaştırıldı. Akşam, kum fırtınası başlamadan kuyuya vardılar.”\n\n<b>Çağan'ın hangi notu dinlediği metne uymaz?</b>",
    "secenekler": [
-    "I: konferans salonu · II: kütüphane · III: 10 Mayıs",
-    "I: kütüphane · II: konferans salonu · III: 12 Mayıs",
-    "I: konferans salonu · II: kütüphane · III: 12 Mayıs",
-    "I: konferans salonu · II: kantin · III: 10 Mayıs"
+    "1. not",
+    "2. not",
+    "3. not",
+    "4. not"
    ],
-   "cevap": "A",
-   "ilke": "Her soru, metinde kendisine karşılık gelen bilgiyle eşleştirilir.",
-   "veri": "Oyun konferans salonunda, biletler kütüphanede; biletler için son gün 10 Mayıs'tır (12 Mayıs oyun günüdür).",
-   "sonuc": "Doğru cevap A'dır.",
+   "cevap": "D",
+   "ilke": "Notlar, dinlenen metindeki zaman ve sayı bilgileriyle tek tek karşılaştırılır.",
+   "sonuc": "Metinde kervanın kuyuya “fırtına başlamadan” vardığı söylenir. 4. not ise fırtınadan sonra varıldığını yazar; olayların sırası ters çevrilmiştir. Doğru cevap D'dir.",
    "celdiriciler": {
-    "B": "Ters ilişki: iki yer bilgisi yer değiştirmiştir.",
-    "C": "Karıştırılan kavram: oyun günü ile biletin son günü karıştırılmıştır.",
-    "D": "Doğru ama ilgisiz: kantin duyuruda geçmez."
+    "A": "“Şafak” sözcüğünün sabahın ilk ışığı olduğunu bilmez; not doğrudur.",
+    "B": "On deveden ikisi handa kalınca sekiz deve kaldığını hesaplamaz; not doğrudur.",
+    "C": "Yükün azaldığını düşünür; bütün yük sekiz deveye paylaştırıldığı için her birinin yükü artmıştır."
    },
    "beceri": "ayrıntı eşleştirme",
-   "surum": 1,
+   "surum": 2,
    "mantik": "Tip3k eşleştirme",
-   "gorsel": "gorseller/T5_D5_010.png",
+   "gorsel": "gorseller/T5_D5_010_v2.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Duyuru kartı: Keloğlan oyunu 12 Mayıs cuma 15.00'te konferans salonunda; biletler 10 Mayıs'a kadar kütüphaneden ücretsiz alınabilir.",
+    "tur": "defter",
     "durum": "cizildi",
-    "cizen": "kompoze kart (B)"
+    "cizen": "belge.py"
    },
    "no": 10,
    "kod": "T5_D5_010",
    "ogrenme_ciktisi": "T.D.5.5. Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı",
+   "kurgu": "KG4",
+   "baglam_alani": "dinlerken not tutma",
+   "gorsel_islev": "Çözümde kullanılacak metin yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "kolay",
@@ -477,40 +495,42 @@
     "metin",
     "öncüllü"
    ],
-   "uyaran": "resim",
+   "uyaran": "kartlar",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Satranç takımıyla ilgili, okul radyosunda okunan haberin metni aşağıdadır.\n\nI. Turnuva Ankara'da yapılmıştır.\nII. Takım turnuvayı birinci bitirmiştir.\nIII. Kupa pazartesi günü teslim edilecektir.\n\n<b>Bu bilgilerden hangileri haberde yer almaktadır?</b>",
+   "kok": "Kitap şenliği için belediye hoparlöründen aynı gün iki anons yapılmıştır.\n\n<b>Buna göre</b>\n\nI. Şenliğin yapılacağı gün değişmemiştir.\nII. Şenliğin yeri, yağmur beklendiği için değişmiştir.\nIII. Şenlik, ilk duyurulan saatten daha erken başlayacaktır.\n\n<b>ifadelerinden hangileri doğrudur?</b>",
    "secenekler": [
-    "I ve III",
-    "Yalnız II",
+    "Yalnız I",
     "I ve II",
+    "I ve III",
     "II ve III"
    ],
-   "cevap": "A",
-   "ilke": "Yargılar, dinlenen metindeki bilgilerle tek tek karşılaştırılır.",
-   "veri": "Turnuva Ankara'da yapılmıştır (I doğru); takım ikinci olmuştur (II yanlış); kupa pazartesi teslim edilecektir (III doğru).",
-   "sonuc": "Doğru cevap A'dır.",
+   "cevap": "B",
+   "ilke": "Aynı konudaki iki duyuru dinlenirken değişen ve değişmeyen bilgiler ayrılır.",
+   "sonuc": "I doğrudur: İkinci anons “yine cumartesi” der. II doğrudur: Yağmur beklendiği için iskeleden kapalı pazara alınmıştır. III yanlıştır: Saat 14.00'ten 15.00'e alınmış, başlama gecikmiştir. Doğru cevap B'dir.",
    "celdiriciler": {
-    "B": "Karıştırılan kavram: takım birinci değil ikinci olmuştur.",
-    "C": "Aşırı genelleme: II yanlıştır.",
-    "D": "Aşırı genelleme: II yanlıştır."
+    "A": "Yer değişikliğinin nedenini gözden kaçırır; ikinci anonsta yağmur beklendiği söylenmektedir.",
+    "C": "Saatlerin farklı olduğunu görür ama yönünü karıştırır; 15.00, 14.00'ten sonradır.",
+    "D": "Yer değişikliğini doğru bulur; gün ile ilgili “yine cumartesi” sözünü atlar, saati de ters yorumlar."
    },
    "beceri": "doğru-yanlış",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K1c öncüllü",
-   "gorsel": "gorseller/T5_D5_012.png",
+   "gorsel": "gorseller/T5_D5_012_v2.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Haber kartı: satranç takımı cumartesi Ankara'daki il turnuvasında ikinci oldu; kaptan Yiğit finalde berabere kaldı; kupa pazartesi bayrak töreninde müdüre teslim edilecek.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "kompoze kart (B)"
+    "cizen": "belge.py"
    },
    "no": 12,
    "kod": "T5_D5_012",
    "ogrenme_ciktisi": "T.D.5.5. Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı",
+   "kurgu": "KG2",
+   "baglam_alani": "değişen anons",
+   "gorsel_islev": "Çözümde kullanılacak metin yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "kolay",
@@ -519,30 +539,29 @@
     "metin",
     "veri"
    ],
-   "uyaran": "grafik",
+   "uyaran": "metin",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Grafikte, bir haber dinleyen 5-F sınıfındaki 24 öğrenciden beş soruyu doğru cevaplayanların sayısı gösterilmiştir.\n\n<b>Grafiğe göre öğrencilerin en çok zorlandığı soru hangisidir?</b>",
+   "kok": "Şemsiyesini hayvanat parkında unutan Erdem, parkı arayınca şu kaydı duymuştur: “Biletler için 1'i, çalışma saatleri için 2'yi, kayıp eşyalar için 3'ü, görevliyle görüşmek için 0'ı tuşlayınız. Görevlimiz bugün izinlidir.”\n\n<b>Erdem hangi tuşa basmalıdır?</b>",
    "secenekler": [
-    "Kim?",
-    "Neden?",
-    "Nerede?",
-    "Ne zaman?"
+    "0",
+    "1",
+    "2",
+    "3"
    ],
-   "cevap": "B",
-   "ilke": "En az doğru cevaplanan soru, en çok zorlanılan sorudur.",
-   "veri": "\"Neden?\" 10 ile en kısa sütundur.",
-   "sonuc": "Doğru cevap B'dir.",
+   "cevap": "D",
+   "ilke": "Dinlenen seçeneklerden, ihtiyacı karşılayan bilgi seçilir.",
+   "sonuc": "Erdem'in ihtiyacı unuttuğu şemsiyedir; bu, kayıp eşyalar konusuna girer. Kayıtta kayıp eşyalar için 3 tuşu söylenmiştir. Doğru cevap D'dir.",
    "celdiriciler": {
-    "A": "Ters ilişki: en kolay sorudur.",
-    "C": "Grafik okuma hatası: 18'dir.",
-    "D": "Grafik okuma hatası: 15'tir."
+    "A": "Derdini birine anlatmak ister; kaydın sonunda görevlinin izinli olduğu söylenmiştir.",
+    "B": "İlk duyduğu seçeneğe basar; 1 yalnız biletler içindir.",
+    "C": "Parka ne zaman gideceğini öğrenmek ister; aradığı bilgi önce şemsiyenin bulunup bulunmadığıdır."
    },
    "beceri": "grafik okuma",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K12 grafik",
-   "gorsel": "gorseller/T5_D5_G01.png",
+   "gorsel": null,
    "cizim": {
     "tur": "grafik",
     "tarif": "Sütun grafik: 5-F sınıfında dinleme sonrası 5N1K sorularını doğru cevaplayan öğrenci sayısı: kim 22, ne 20, nerede 18, ne zaman 15, neden 10.",
@@ -553,7 +572,10 @@
    "no": 13,
    "kod": "T5_D5_013",
    "ogrenme_ciktisi": "T.D.5.5. Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı",
+   "kurgu": "KG8",
+   "baglam_alani": "telefon menüsü",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "orta",
@@ -566,36 +588,38 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "26 kişilik 5-G sınıfı bir haber dinledikten sonra beş soruyu cevaplamıştır. Grafik, her soruyu doğru cevaplayan öğrenci sayısını göstermektedir.\n\n<b>\"Neden?\" sorusunu yanlış cevaplayanlar, \"Kim?\" sorusunu yanlış cevaplayanlardan kaç fazladır?</b>",
+   "kok": "Radyoda şu hava durumu okunmuştur: “Bugün Muğla'da sıcaklık 21, Rize'de 14, Van'da 4 derece. Kars ise Van'dan 3 derece daha soğuk.” Bir dinleyici duyduklarını grafiğe geçirmiştir.\n\n<b>Dinleyici hangi ilin sıcaklığını yanlış geçirmiştir?</b>",
    "secenekler": [
-    "2",
-    "15",
-    "17",
-    "24"
+    "Van",
+    "Kars",
+    "Rize",
+    "Muğla"
    ],
    "cevap": "B",
-   "ilke": "Yanlış cevaplayanlar, mevcuttan doğru cevaplayanlar çıkarılarak bulunur.",
-   "veri": "Neden: 26 − 9 = 17; Kim: 26 − 24 = 2; 17 − 2 = 15.",
-   "sonuc": "Doğru cevap B'dir.",
+   "ilke": "“3 derece” ile “3 derece daha soğuk” farklı bilgilerdir; ikincisi karşılaştırma bildirir.",
+   "sonuc": "Kars, Van'dan 3 derece daha soğuk olduğuna göre 4 − 3 = 1 derecedir. Dinleyici “3” sayısını sıcaklığın kendisi sanıp grafiğe 3 yazmıştır. Doğru cevap B'dir.",
    "celdiriciler": {
-    "A": "Eksik adım: yalnız \"Kim?\"i yanlış cevaplayanlar bulunmuştur.",
-    "C": "Eksik adım: yalnız \"Neden?\"i yanlış cevaplayanlar bulunmuştur.",
-    "D": "Grafik okuma hatası: \"Kim?\"i doğru cevaplayanların sayısıdır."
+    "A": "“Van'dan 3 derece” sözünü Van'ın sıcaklığı sanır; Van için 4 derece söylenmiştir.",
+    "C": "14 sayısını 4 ile karıştırır; grafikteki 14 değeri radyoda söylenenle aynıdır.",
+    "D": "En yüksek sütunun abartılı olduğunu düşünür; radyoda da 21 derece denmiştir."
    },
    "beceri": "grafik hesap",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K15 hesap",
-   "gorsel": "gorseller/T5_D5_014.png",
+   "gorsel": "gorseller/T5_D5_014_v2.png",
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: 5-G soruyu doğru cevaplayan öğrenci sayısı; Kim 24, Ne 21, Nerede 19, Ne zaman 13, Neden 9.",
     "durum": "cizildi",
-    "cizen": "matplotlib (B)"
+    "cizen": "belge.py"
    },
    "no": 14,
    "kod": "T5_D5_014",
    "ogrenme_ciktisi": "T.D.5.5. Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı",
+   "kurgu": "KG4",
+   "baglam_alani": "hava durumu",
+   "gorsel_islev": "Sayısal veriler yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "zor",
@@ -604,40 +628,42 @@
     "metin",
     "öncüllü"
    ],
-   "uyaran": "grafik",
+   "uyaran": "kitap",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "5-F (24 öğrenci) ve 5-G (26 öğrenci) sınıfları aynı haberi dinleyip beş soruyu cevaplamıştır. Grafik, her soruyu doğru cevaplayanların sayısını göstermektedir.\n\nI. İki sınıfta da en az doğru cevaplanan soru \"Neden?\"dir.\nII. 5-G'de \"Ne zaman?\" sorusunu doğru cevaplayanlar, sınıfın yarısıdır.\nIII. Her soruda 5-G'nin doğru sayısı 5-F'ninkinden fazladır.\n\n<b>Grafikteki verilere göre bu yargılardan hangileri doğrudur?</b>",
+   "kok": "Sesli kitaptan dinlenen bir bölümde, bir gece feneri elden ele geçmektedir.\n\n<b>Köprüden sonra yola devam edilirken fener kimdedir?</b>",
    "secenekler": [
-    "Yalnız I",
-    "I ve II",
-    "I ve III",
-    "II ve III"
+    "Sena'da",
+    "Rıfat'ta",
+    "Nalan'da",
+    "Bekçide"
    ],
-   "cevap": "B",
-   "ilke": "Yargılar, iki sınıfın değerleri ve mevcutları kullanılarak sınanır.",
-   "veri": "I: 10 ve 9 en düşük değerlerdir; doğru. II: 13 = 26 ÷ 2; doğru. III: \"Ne zaman?\"da 13 < 15, \"Neden?\"de 9 < 10; yanlış.",
-   "sonuc": "Doğru cevap B'dir.",
+   "cevap": "C",
+   "ilke": "Dinlenen olayda bir nesnenin yeri, her değişiklik sırayla izlenerek bulunur.",
+   "sonuc": "Fener Sena'dan Rıfat'a, ondan Nalan'a geçer. Köprüde Sena kısa süre tutar, bağcık bağlanınca Nalan'a geri verir. Bekçi yalnız selam vermiştir. Doğru cevap C'dir.",
    "celdiriciler": {
-    "A": "Eksik adım: II de doğrudur.",
-    "C": "Grafik okuma hatası: son iki soruda 5-F daha yüksektir.",
-    "D": "Eksik adım: I doğrudur, III yanlıştır."
+    "A": "Fenerin son anıldığı eli arar; Sena onu yalnız bağcık bağlanırken tutmuş, geri vermiştir.",
+    "B": "Fenerin yokuşa kadar onda olduğunu aklında tutar; Rıfat yorulunca feneri vermiştir.",
+    "D": "Metinde en son geçen kişiyi seçer; bekçi fenere dokunmamış, yalnız selam vermiştir."
    },
    "beceri": "grafik yorumu",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K1 öncüllü",
-   "gorsel": "gorseller/T5_D5_015.png",
+   "gorsel": "gorseller/T5_D5_015_v2.png",
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Gruplu sütun grafik: soruyu doğru cevaplayanlar; 5-F / 5-G: Kim 22/24, Ne 20/21, Nerede 18/19, Ne zaman 15/13, Neden 10/9.",
+    "tur": "kitap",
     "durum": "cizildi",
-    "cizen": "matplotlib (B)"
+    "cizen": "belge.py"
    },
    "no": 15,
    "kod": "T5_D5_015",
    "ogrenme_ciktisi": "T.D.5.5. Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı",
+   "kurgu": "KG17",
+   "baglam_alani": "gece feneri",
+   "gorsel_islev": "Çözümde kullanılacak metin yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "zor",
@@ -650,29 +676,31 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okul radyosunda şu haber dinlendi: \"Salı günü öğleden sonra 5-A sınıfı öğrencileri, okulun yakınındaki parkta çöp toplama etkinliği düzenledi. Öğrenciler, parkı ziyaret edenlerin temiz bir ortamda vakit geçirmesi için iki saat boyunca çalıştı.\"\n\n<b>Haberi kim, ne, nerede, ne zaman ve neden sorularının cevaplarını eksiksiz içerecek biçimde özetleyen cümle hangisidir?</b>",
+   "kok": "Radyoda şu haber dinlenmiştir: “Çınar Sokağı'ndaki çukur, dün geceki yağmurla küçük bir göle döndü. Sabah işe giden fırıncı Halis, geçenler ıslanmasın diye üstüne iki kalas koydu. Belediye çukuru öğleden sonra doldurdu.”\n\n<b>Haberi, <u>söylenmeyen bir bilgi katmadan</u> aktaran cümle hangisidir?</b>",
    "secenekler": [
-    "Salı öğleden sonra 5-A öğrencileri, ziyaretçiler temiz bir ortamda vakit geçirsin diye okulun yakınındaki parkta çöp topladı.",
-    "5-A öğrencileri parkta iki saat boyunca çok güzel vakit geçirdi.",
-    "Salı günü okulun yakınındaki parkta bir etkinlik düzenlendi.",
-    "Öğrenciler, temiz bir çevre için her gün çöp topluyor."
+    "Komşuların şikâyet ettiği çukuru belediye doldurdu.",
+    "Fırıncı Halis, içine düştüğü çukurun üstüne kalas koydu.",
+    "Belediye, yıllardır duran çukuru yağmurdan sonra doldurdu.",
+    "Fırıncı Halis'in kalas koyduğu çukuru belediye doldurdu."
    ],
-   "cevap": "A",
-   "ilke": "Özet, yüzey anlamdaki temel bilgileri eksiksiz içermelidir.",
-   "veri": "A; kim (5-A), ne (çöp toplama), nerede (park), ne zaman (salı öğleden sonra), neden (temiz ortam) bilgilerini içerir.",
-   "sonuc": "Doğru cevap A'dır.",
+   "cevap": "D",
+   "ilke": "Dinlenen bir haber aktarılırken yalnız söylenen bilgiler kullanılır, tahminler eklenmez.",
+   "sonuc": "Kalası Halis'in koyduğu ve çukuru belediyenin doldurduğu haberde açıkça söylenmiştir. Şikâyet, düşme ve “yıllardır” bilgileri dinleyenin eklediği tahminlerdir. Doğru cevap D'dir.",
    "celdiriciler": {
-    "B": "Ters ilişki: öğrenciler çalışmıştır, eğlenmemiştir.",
-    "C": "Eksik adım: kim, ne ve neden eksiktir.",
-    "D": "Aşırı genelleme: her gün denmemiştir."
+    "A": "Belediyenin birinin isteğiyle geldiğini varsayar; haberde şikâyetten söz edilmemiştir.",
+    "B": "Kalasın konmasına kendince neden bulur; amaç, geçenlerin ıslanmamasıdır.",
+    "C": "Çukurun eski olduğunu düşünür; haber yalnız dün geceki yağmuru bildirir."
    },
    "beceri": "5N1K özeti",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K5b özet",
    "no": 16,
    "kod": "T5_D5_016",
    "ogrenme_ciktisi": "T.D.5.5. Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı",
+   "kurgu": "KG10",
+   "baglam_alani": "su birikintisi haberi",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "orta",
@@ -681,33 +709,42 @@
     "olumsuz",
     "cevaplanamayan soru"
    ],
-   "uyaran": "metin",
+   "uyaran": "diyalog",
    "uyaranlar": [],
    "baglam": false,
    "kok_tipi": "olumsuz",
-   "kok": "Dinlenen bir öyküde şöyle denmektedir: \"Pazartesi sabahı Ayşe, okulun bahçesinde yaralı bir serçe buldu. Serçeyi yumuşak bir bezle kutuya koyup öğretmenine götürdü.\"\n\n<b>Aşağıdaki sorulardan hangisinin cevabı dinlenen metinde <u>yoktur</u>?</b>",
+   "kok": "Emekli olan postacı Kadir'le yapılan söyleşi yayımlanmıştır.\n\n<b>Buna göre</b>\n\nI. Kadir Bey otuz yıl postacılık yapmıştır.\nII. Mektup sayısı yıllar içinde azalmıştır.\nIII. Kadir Bey, mesleğini bıraktığı için pişmandır.\n\n<b>bilgilerinden hangileri söyleşide açıkça söylenmiştir?</b>",
    "secenekler": [
-    "Serçe nerede bulundu?",
-    "Serçeyi kim buldu?",
-    "Serçe neden yaralanmıştı?",
-    "Ayşe serçeyi kime götürdü?"
+    "Yalnız I",
+    "I ve II",
+    "II ve III",
+    "I, II ve III"
    ],
-   "cevap": "C",
-   "ilke": "Yüzey anlam sorularının cevapları metinde açıkça bulunmalıdır.",
-   "veri": "Metinde serçenin neden yaralandığı söylenmemiştir.",
-   "sonuc": "Doğru cevap C'dir.",
+   "cevap": "B",
+   "ilke": "Açıkça söylenen bilgi ile dinleyenin yaptığı yorum birbirinden ayrılmalıdır.",
+   "sonuc": "I doğrudur: “Tam otuz yıl” denmiştir. II doğrudur: “Mektuplar azaldı” sözü açıktır. III söylenmemiştir: Kadir Bey sokakları özlediğini belirtir, pişman olduğunu söylemez. Doğru cevap B'dir.",
    "celdiriciler": {
-    "B": "Ters ilişki: cevabı Ayşe'dir.",
-    "A": "Ters ilişki: cevabı okul bahçesidir.",
-    "D": "Ters ilişki: cevabı öğretmenidir."
+    "A": "Çantanın hafiflemesini yalnız bir anı sayar; hemen ardından mektupların azaldığı söylenmiştir.",
+    "C": "Sayıyla verilen süreyi atlar; “özlüyorum” sözünü de pişmanlık diye yorumlar.",
+    "D": "Özlemeyi pişmanlıkla bir tutar; Kadir Bey dinlenmenin iyi geldiğini söylemiştir."
    },
    "beceri": "cevaplanamayan soru",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K3b yanlış seçim",
    "no": 17,
    "kod": "T5_D5_017",
    "ogrenme_ciktisi": "T.D.5.5. Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı",
+   "kurgu": "KG18",
+   "baglam_alani": "postacıyla söyleşi",
+   "gorsel_islev": "Çözümde kullanılacak metin yalnız görseldedir.",
+   "duzeltme": "yenile",
+   "gorsel": "gorseller/T5_D5_017_v2.png",
+   "cizim": {
+    "tur": "diyalog",
+    "durum": "cizildi",
+    "cizen": "belge.py"
+   }
   },
   {
    "zorluk": "orta",
@@ -716,33 +753,42 @@
     "sıralama",
     "olay sırası"
    ],
-   "uyaran": "metin",
+   "uyaran": "kunye",
    "uyaranlar": [],
    "baglam": false,
    "kok_tipi": "öncüllü",
-   "kok": "Dinlenen bir öyküde olaylar şöyle anlatılıyor: \"Mert sabah erkenden uyandı. Kahvaltısını yaptıktan sonra çantasını hazırladı. Okula giderken yolda arkadaşı Kerem'le karşılaştı ve birlikte yürüdüler.\" Olaylar karışık verilmiştir:\n1. Kerem'le karşılaştı.\n2. Çantasını hazırladı.\n3. Uyandı.\n4. Kahvaltısını yaptı.\n\n<b>Olayların dinlenen metindeki sırası hangisidir?</b>",
+   "kok": "Rehber, otobüste şu bilgiyi vermiştir: “Kaleye en son, serinlikte çıkacağız. İskeleye öğle yemeğinden hemen sonra ineceğiz. Güne sandık müzesiyle başlıyoruz.”\n\n<b>Gezi kartındaki boş saatlere sırasıyla hangi yerler yazılmalıdır?</b>",
    "secenekler": [
-    "3 - 4 - 1 - 2",
-    "3 - 2 - 4 - 1",
-    "4 - 3 - 2 - 1",
-    "3 - 4 - 2 - 1"
+    "Kale, iskele, müze",
+    "Müze, kale, iskele",
+    "Müze, iskele, kale",
+    "İskele, müze, kale"
    ],
-   "cevap": "D",
-   "ilke": "Olay sırası, metindeki zaman sözcüklerinden çıkarılır.",
-   "veri": "Uyandı (3), kahvaltı (4), çanta (2), Kerem (1).",
-   "sonuc": "Doğru cevap D'dir.",
+   "cevap": "C",
+   "ilke": "Dinlerken “en son”, “hemen sonra”, “güne … başlıyoruz” gibi zaman sözleri sırayı belirler.",
+   "sonuc": "Güne müzeyle başlanır: 10.00. Öğle yemeğinden hemen sonra iskele gelir: 14.00. Kale en sonadır: 17.00. Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Eksik adım: çanta kahvaltıdan sonra hazırlanmıştır.",
-    "C": "Ters ilişki: önce uyanılır.",
-    "A": "Eksik adım: karşılaşma okul yolundadır."
+    "A": "Rehberin söyleme sırasını gezi sırası sanır; kaleye “en son” çıkılacağı belirtilmiştir.",
+    "B": "İlk yeri doğru bulur; öğle yemeğinden hemen sonra iskeleye inileceğini atlar.",
+    "D": "Son yeri doğru bulur; güne müzeyle başlanacağı en sonda söylendiği için gözünden kaçar."
    },
    "beceri": "olay sırası",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K14 sıralama",
    "no": 18,
    "kod": "T5_D5_018",
    "ogrenme_ciktisi": "T.D.5.5. Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı",
+   "kurgu": "KG15",
+   "baglam_alani": "gezi programı",
+   "gorsel_islev": "Çözümde kullanılacak metin yalnız görseldedir.",
+   "duzeltme": "yenile",
+   "gorsel": "gorseller/T5_D5_018_v2.png",
+   "cizim": {
+    "tur": "kunye",
+    "durum": "cizildi",
+    "cizen": "belge.py"
+   }
   },
   {
    "zorluk": "kolay",
@@ -755,29 +801,31 @@
    "uyaranlar": [],
    "baglam": false,
    "kok_tipi": "olumlu",
-   "kok": "Selin şöyle diyor: \"Bir haberi dinlerken yalnızca olayın kimin başına geldiğini anlamam yeterlidir.\"\n\n<b>Selin'in düşüncesi hangi biçimde düzeltilirse doğru olur?</b>",
+   "kok": "Annesi, kuzenlerini bekleyen Oğuz'a seslenir: “Büyük tabaktaki börekler kuzenlerin, onlara dokunma. Küçük tabaktakiler bizim. Tepsideki de çok sıcak, soğusun.”\n\n<b>Oğuz şimdi nereden börek yiyebilir?</b>",
    "secenekler": [
-    "\"Bir haberi dinlerken kim, ne, nerede, ne zaman, nasıl ve neden sorularının cevaplarını belirlerim.\"",
-    "\"Bir haberi dinlerken yalnızca olayın yerini anlamam yeterlidir.\"",
-    "\"Bir haberi dinlerken spikerin giysilerine dikkat ederim.\"",
-    "\"Bir haberi dinlerken yalnızca başlığı dinlerim.\""
+    "Küçük tabaktan",
+    "Büyük tabaktan",
+    "Hem küçük hem büyük tabaktan",
+    "Hem tepsiden hem küçük tabaktan"
    ],
    "cevap": "A",
-   "ilke": "Yüzey anlam, 5N1K sorularının cevaplarıyla belirlenir.",
-   "veri": "A, haberin temel bilgilerinin tümünü kapsar.",
-   "sonuc": "Doğru cevap A'dır.",
+   "ilke": "Dinlenen yönergede her uyarının hangi nesneyle ilgili olduğu ayrı ayrı izlenir.",
+   "sonuc": "Büyük tabak kuzenlere ayrılmıştır, tepsi sıcaktır. “Bizim” denen ve hakkında uyarı yapılmayan tek yer küçük tabaktır. Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Eksik adım: yine tek bilgiyle yetinir.",
-    "C": "Doğru ama ilgisiz: içerikle ilgili değildir.",
-    "D": "Eksik adım: ayrıntılar kaçırılır."
+    "B": "“Dokunma” sözünün hangi tabak için söylendiğini karıştırır; o börekler kuzenler içindir.",
+    "C": "Yalnız tepsiyle ilgili uyarıyı aklında tutar; büyük tabak için de uyarı yapılmıştır.",
+    "D": "Küçük tabağı doğru bulur; tepsinin daha soğuması gerektiğini atlar."
    },
    "beceri": "5N1K",
-   "surum": 1,
+   "surum": 2,
    "mantik": "Tip3d düzeltme",
    "no": 19,
    "kod": "T5_D5_019",
    "ogrenme_ciktisi": "T.D.5.5. Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı",
+   "kurgu": "KG1",
+   "baglam_alani": "kuzen ziyareti",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "kolay",
@@ -786,33 +834,42 @@
     "soru-cevap",
     "uyum"
    ],
-   "uyaran": "metin",
+   "uyaran": "tablo",
    "uyaranlar": [],
    "baglam": false,
    "kok_tipi": "olumlu",
-   "kok": "Dinlenen bir haberde şöyle denmektedir:\n\n\"Dün gece Karadeniz'deki bir köyde aniden bastıran yağmur sele yol açtı. Su basan evlerdeki yirmi kişi, itfaiye ekipleri tarafından kurtarıldı.\"\n\n<b>\"İtfaiye ekipleri tarafından\" cevabı aşağıdaki sorulardan hangisine aittir?</b>",
+   "kok": "Dinlenen haber şöyledir: “Akvaryumdan kaybolan kaplumbağa Tosbik, dün akşam terzi dükkânının vitrininde bulundu. Terzi Nazan onu, kabuğundaki yeşil noktadan tanıdı.” Bir öğrenci bu haberi tabloya geçirmektedir.\n\n<b>Tablodaki boş yere hangi bilgi yazılmalıdır?</b>",
    "secenekler": [
-    "Sel ne zaman oldu?",
-    "Sel nerede oldu?",
-    "Evlerdeki insanlar kimler tarafından kurtarıldı?",
-    "Sel neden oldu?"
+    "Dükkânın vitrininde dururken",
+    "Kabuğundaki yeşil noktadan",
+    "Akvaryumdan kaybolduğu için",
+    "Dün akşam, hava kararınca"
    ],
-   "cevap": "C",
-   "ilke": "Cevap, onu isteyen soru sözcüğüyle eşleşir.",
-   "veri": "\"Kimler tarafından\" sorusu, kurtaranları sorar.",
-   "sonuc": "Doğru cevap C'dir.",
+   "cevap": "B",
+   "ilke": "“Nasıl?” sorusunun yanıtı, işin hangi yolla ya da hangi ipucuyla yapıldığını bildirir.",
+   "sonuc": "Tablodaki son soru, Tosbik'in nasıl tanındığıdır. Haberde terzinin onu kabuğundaki yeşil noktadan tanıdığı söylenmiştir. Doğru cevap B'dir.",
    "celdiriciler": {
-    "B": "Karıştırılan kavram: cevabı Karadeniz'deki köydür.",
-    "A": "Karıştırılan kavram: cevabı dün gecedir.",
-    "D": "Karıştırılan kavram: cevabı yağmurdur."
+    "A": "Kaplumbağanın bulunduğu yeri yazar; bu bilgi “Nerede?” satırında zaten vardır.",
+    "C": "Haberde duyduğu ilk olayı seçer; soru, terzinin kaplumbağayı nasıl tanıdığıdır.",
+    "D": "Zaman bildiren sözü yazar; “hava kararınca” haberde de söylenmemiştir."
    },
    "beceri": "soru-cevap uyumu",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K9 uyum",
    "no": 20,
    "kod": "T5_D5_020",
    "ogrenme_ciktisi": "T.D.5.5. Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı",
+   "kurgu": "KG9",
+   "baglam_alani": "kayıp kaplumbağa haberi",
+   "gorsel_islev": "Karşılaştırılacak bilgiler yalnız tablodadır.",
+   "duzeltme": "yenile",
+   "gorsel": "gorseller/T5_D5_020_v2.png",
+   "cizim": {
+    "tur": "tablo",
+    "durum": "cizildi",
+    "cizen": "belge.py"
+   }
   }
  ],
  "set_no": "01"

@@ -12,7 +12,7 @@
  "sorular": [
   {
    "no": 1,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP2_O01",
    "tur": "açık uçlu",
    "tip": "tablo raporu",
@@ -23,14 +23,27 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Write your report.",
+     "kok": "Report on the trip in three sentences. Use a different time from the timetable in each sentence.",
      "beklenen": "We arrived at the forest park at 9 a.m. At 10 a.m. we saw deer near the lake. At 1 p.m. we planted trees with the rangers.",
-     "puan": 10,
+     "puan": 6,
      "oy_no": "1.1.",
      "puanlama": {
-      "tam": "1.1. TAM PUAN (10 PUAN)",
+      "tam": "1.1. TAM PUAN (6 PUAN)",
       "tam_cevap": "We arrived at the forest park at 9 a.m. At 10 a.m. we saw deer near the lake. At 1 p.m. we planted trees with the rangers.",
-      "kismi": "1.1. KISMİ PUAN (5 PUAN): İki doğru cümle ya da zaman hataları.",
+      "kismi": "1.1. KISMİ PUAN (4 PUAN)\nHer doğru cümle 2 puandır; iki doğru cümle 4 puan, bilgileri doğru verip fiilleri geniş zamanda yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "b",
+     "kok": "The trees from the trip are in the forest today. Write one sentence about them in the present.",
+     "beklenen": "Now the trees are growing in the forest park. / There are new trees in the park now.",
+     "puan": 4,
+     "oy_no": "1.2.",
+     "puanlama": {
+      "tam": "1.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Now the trees are growing in the forest park. / There are new trees in the park now.",
+      "kismi": "1.2. KISMİ PUAN (2 PUAN)\nAğaçlardan söz edip geçmiş zaman kullanan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -40,11 +53,13 @@
    "gorsel": "gorseller/O01.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_SP2.py)",
    "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak",
-   "cizim_tarif": null
+   "cizim_tarif": null,
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 2,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP2_O02",
    "tur": "açık uçlu",
    "tip": "geçmiş-şimdi",
@@ -55,27 +70,40 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Past",
-     "beklenen": "In 1990 there were about 400 deer.",
-     "puan": 5,
+     "kok": "Write one sentence about the deer in 1990. Use the number.",
+     "beklenen": "In 1990, there were about 400 deer.",
+     "puan": 3,
      "oy_no": "2.1.",
      "puanlama": {
-      "tam": "2.1. TAM PUAN (5 PUAN)",
-      "tam_cevap": "In 1990 there were about 400 deer.",
-      "kismi": "2.1. KISMİ PUAN: Bu maddede kısmi puan yoktur; cevap ya tam ya sıfırdır.",
+      "tam": "2.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "In 1990, there were about 400 deer.",
+      "kismi": "2.1. KISMİ PUAN (1 PUAN)\nSayıyı doğru yazıp \"is / are\" kullanan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Today",
-     "beklenen": "Today there are about 260 deer.",
-     "puan": 5,
+     "kok": "Write one sentence about the deer today. Compare it with 2005.",
+     "beklenen": "Today there are about 260 deer, and this is more than in 2005.",
+     "puan": 3,
      "oy_no": "2.2.",
      "puanlama": {
-      "tam": "2.2. TAM PUAN (5 PUAN)",
-      "tam_cevap": "Today there are about 260 deer.",
-      "kismi": "2.2. KISMİ PUAN: Bu maddede kısmi puan yoktur; cevap ya tam ya sıfırdır.",
+      "tam": "2.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Today there are about 260 deer, and this is more than in 2005.",
+      "kismi": "2.2. KISMİ PUAN (1 PUAN)\nBugünkü sayıyı doğru yazıp karşılaştırma yapmayan cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "c",
+     "kok": "A visitor says, \"There are more deer today than in 1990.\" Decide if this is correct. Use two numbers from the graph.",
+     "beklenen": "It isn't correct. There were 400 deer in 1990, but there are 260 today.",
+     "puan": 4,
+     "oy_no": "2.3.",
+     "puanlama": {
+      "tam": "2.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "It isn't correct. There were 400 deer in 1990, but there are 260 today.",
+      "kismi": "2.3. KISMİ PUAN (2 PUAN)\n\"It isn't correct\" yazıp iki sayıyı kanıt göstermeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -85,11 +113,13 @@
    "gorsel": "gorseller/O02.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_SP2.py)",
    "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak",
-   "cizim_tarif": null
+   "cizim_tarif": null,
+   "duzeltme": "onar",
+   "kurgu": "KG1"
   },
   {
    "no": 3,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP2_O03",
    "tur": "açık uçlu",
    "tip": "fiil",
@@ -100,40 +130,27 @@
    "parts": [
     {
      "label": "a",
-     "kok": "(1)",
-     "beklenen": "went",
-     "puan": 3,
+     "kok": "Complete blanks (1), (2) and (3) with the correct form of the verbs.",
+     "beklenen": "(1) went, (2) were playing, (3) love",
+     "puan": 6,
      "oy_no": "3.1.",
      "puanlama": {
-      "tam": "3.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "went",
-      "kismi": "3.1. KISMİ PUAN: Bu maddede kısmi puan yoktur; cevap ya tam ya sıfırdır.",
+      "tam": "3.1. TAM PUAN (6 PUAN)",
+      "tam_cevap": "(1) went, (2) were playing, (3) love",
+      "kismi": "3.1. KISMİ PUAN (4 PUAN)\nHer doğru fiil 2 puandır; iki boşluğu doğru tamamlayan cevap 4, birini tamamlayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "(2)",
-     "beklenen": "were playing",
-     "puan": 3,
+     "kok": "Explain why the verb in (3) isn't in the past form.",
+     "beklenen": "It is a general fact. Monkeys always love bananas, not only yesterday.",
+     "puan": 4,
      "oy_no": "3.2.",
      "puanlama": {
-      "tam": "3.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "were playing",
-      "kismi": "3.2. KISMİ PUAN: Bu maddede kısmi puan yoktur; cevap ya tam ya sıfırdır.",
-      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
-     }
-    },
-    {
-     "label": "c",
-     "kok": "(3)",
-     "beklenen": "love",
-     "puan": 4,
-     "oy_no": "3.3.",
-     "puanlama": {
-      "tam": "3.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "love",
-      "kismi": "3.3. KISMİ PUAN: Bu maddede kısmi puan yoktur; cevap ya tam ya sıfırdır.",
+      "tam": "3.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "It is a general fact. Monkeys always love bananas, not only yesterday.",
+      "kismi": "3.2. KISMİ PUAN (2 PUAN)\n\"It is present simple\" yazıp genel gerçek olduğunu söylemeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -143,68 +160,80 @@
    "gorsel": "gorseller/O03.png",
    "gorsel_kaynak": "kodla çizilen veri görseli (faz2, _onarim/f2/E7_4_SP2.py)",
    "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak",
-   "cizim_tarif": null
+   "cizim_tarif": null,
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 4,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP2_O04",
    "tur": "açık uçlu",
    "tip": "haber",
    "kalip": "OYSS haber",
    "zorluk": "orta",
-   "uyaran": "metin",
-   "kok": "A ranger is reporting on the forest at a town meeting: <i>\"Ten years ago, there were only 20 deer in this forest. We protected them. Now there are 150 deer.\"</i>",
+   "uyaran": "belge",
+   "kok": "A monkey left the city zoo yesterday and went into Mr. Can's bakery. Mr. Can wrote these notes: <i>\"15.00 – A monkey came in. It ate two cakes. 16.00 – The zookeepers took it back to the zoo.\"</i> Two students report on the event for the school radio.",
    "parts": [
     {
      "label": "a",
-     "kok": "How many deer were there ten years ago?",
-     "beklenen": "Twenty.",
-     "puan": 3,
+     "kok": "Write whose report is correct. Give one reason from Mr. Can's notes.",
+     "beklenen": "Ece's report is correct because the monkey ate two cakes. / because it is at the zoo now.",
+     "puan": 4,
      "oy_no": "4.1.",
      "puanlama": {
-      "tam": "4.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Twenty.",
-      "kismi": "4.1. KISMİ PUAN: Bu maddede kısmi puan yoktur; cevap ya tam ya sıfırdır.",
+      "tam": "4.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Ece's report is correct because the monkey ate two cakes. / because it is at the zoo now.",
+      "kismi": "4.1. KISMİ PUAN (2 PUAN)\n\"Ece\" yazıp notlardan neden göstermeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "How many deer are there now?",
-     "beklenen": "One hundred and fifty.",
-     "puan": 3,
+     "kok": "Write the two wrong pieces of information in the other report and correct them.",
+     "beklenen": "The monkey didn't eat twenty cakes; it ate two cakes. It isn't in the bakery now; it is at the zoo.",
+     "puan": 4,
      "oy_no": "4.2.",
      "puanlama": {
-      "tam": "4.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "One hundred and fifty.",
-      "kismi": "4.2. KISMİ PUAN: Bu maddede kısmi puan yoktur; cevap ya tam ya sıfırdır.",
+      "tam": "4.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "The monkey didn't eat twenty cakes; it ate two cakes. It isn't in the bakery now; it is at the zoo.",
+      "kismi": "4.2. KISMİ PUAN (2 PUAN)\nYanlış bilgilerden yalnız birini düzelten cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "What did the rangers do?",
-     "beklenen": "They protected them.",
-     "puan": 4,
+     "kok": "Imagine you are at the zoo now. Write one sentence about what the monkey is doing.",
+     "beklenen": "The monkey is sleeping in a tree.",
+     "puan": 2,
      "oy_no": "4.3.",
      "puanlama": {
-      "tam": "4.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "They protected them.",
-      "kismi": "4.3. KISMİ PUAN: Bu maddede kısmi puan yoktur; cevap ya tam ya sıfırdır.",
+      "tam": "4.3. TAM PUAN (2 PUAN)",
+      "tam_cevap": "The monkey is sleeping in a tree.",
+      "kismi": "4.3. KISMİ PUAN (1 PUAN)\nUygun bir iş yazıp \"is … -ing\" yapısını kullanmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
    "ogrenme_ciktisi": "E7.4.SP2 Students will be able to report on past and present events.",
-   "gorsel": null,
+   "gorsel": "gorseller/v3_O04.png",
    "gorsel_kaynak": null,
-   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak"
+   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak",
+   "duzeltme": "yenile",
+   "kurgu": "KG18",
+   "baglam_alani": "fırına giren maymun haberi",
+   "gorsel_islev": "İki öğrencinin raporu yalnız kartlardadır.",
+   "cizim": {
+    "tur": "belge",
+    "uretici": "kod (_havuz_guncelleme/ing_din)",
+    "tarif": "İki öğrencinin raporu yalnız kartlardadır.",
+    "durum": "cizildi"
+   }
   },
   {
    "no": 5,
-   "surum": 2,
+   "surum": 3,
    "soru_kodu": "ING7_4SP2_O05",
    "tur": "açık uçlu",
    "tip": "kişisel rapor",
@@ -215,14 +244,27 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Write your report.",
-     "beklenen": "Past experience + 2 facts in present simple.",
-     "puan": 10,
+     "kok": "Report on a wild animal you saw at a zoo, on TV or in nature. Write two sentences in the past.",
+     "beklenen": "Last month I saw a turtle on the beach. It was walking to the sea.",
+     "puan": 5,
      "oy_no": "5.1.",
      "puanlama": {
-      "tam": "5.1. TAM PUAN (10 PUAN)",
-      "tam_cevap": "Past experience + 2 facts in present simple.",
-      "kismi": "5.1. KISMİ PUAN (5 PUAN): Ölçütlerin yarısı.",
+      "tam": "5.1. TAM PUAN (5 PUAN)",
+      "tam_cevap": "Last month I saw a turtle on the beach. It was walking to the sea.",
+      "kismi": "5.1. KISMİ PUAN (3 PUAN)\nBir doğru geçmiş zaman cümlesi yazan ya da iki cümlede de anlamı bozmayan fiil hatası yapan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
+    },
+    {
+     "label": "b",
+     "kok": "Write two general facts about the same animal in the present simple.",
+     "beklenen": "Sea turtles live in warm seas. They lay their eggs in the sand.",
+     "puan": 5,
+     "oy_no": "5.2.",
+     "puanlama": {
+      "tam": "5.2. TAM PUAN (5 PUAN)",
+      "tam_cevap": "Sea turtles live in warm seas. They lay their eggs in the sand.",
+      "kismi": "5.2. KISMİ PUAN (3 PUAN)\nBir doğru genel bilgi yazan ya da bilgileri geçmiş zamanla veren cevap 3 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
@@ -231,7 +273,9 @@
    "ogrenme_ciktisi": "E7.4.SP2 Students will be able to report on past and present events.",
    "gorsel": null,
    "gorsel_kaynak": null,
-   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak"
+   "kaynak": "Program E7.4.SP2 · Students will be able to report on past and present events. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG7"
   }
  ]
 }

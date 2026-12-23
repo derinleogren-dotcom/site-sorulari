@@ -9,59 +9,125 @@
   [
    {
     "tip": "gorsel",
-    "ikon": "boya",
-    "yonerge": "Adı **r** sesiyle başlayanı boya.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/1/SES_v2/r/SES_r_B1.png",
-    "gyuk": 30,
-    "genislik": "yarim",
-    "cevap": "roket"
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "gozle",
-    "yonerge": "Hangisinin adı **r** sesiyle başlamıyor? Daire içine al.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/1/SES_v2/r/SES_r_C.png",
-    "gyuk": 26,
-    "genislik": "yarim",
-    "cevap": "ip"
-   },
-   {
-    "tip": "gorsel",
     "ikon": "dinle",
-    "yonerge": "Resimlerin adını söyle. Adında **ı** sesini duyduklarını boya.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/1/SES_etk/SES_ı_D.png",
-    "gyuk": 46,
-    "genislik": "tam",
-    "cevap": "ışık, halı, çadır"
+    "yonerge": "Kutuya **r** ya da **ı** yaz. Adı **r** ile başlıyorsa **r**, adında **ı** duyarsan **ı**.",
+    "gorseller": [
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/e/SES_e_B1.png",
+      "kirp": [
+       0.0,
+       0.0,
+       0.3333,
+       1.0
+      ],
+      "bos": true,
+      "cevap": "r"
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/d/SES_d_B2.png",
+      "kirp": [
+       0.3333,
+       0.0,
+       0.6667,
+       1.0
+      ],
+      "bos": true,
+      "cevap": "ı"
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/e/SES_e_C.png",
+      "kirp": [
+       0.0,
+       0.0,
+       0.3333,
+       1.0
+      ],
+      "bos": true
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_etk/SES_ı_D.png",
+      "kirp": [
+       0.0,
+       0.0,
+       0.3333,
+       0.5
+      ],
+      "bos": true,
+      "cevap": "ı"
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/a/SES_a_C.png",
+      "kirp": [
+       0.6667,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "bos": true,
+      "cevap": "r"
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/k/SES_k_A.png",
+      "kirp": [
+       0.6667,
+       0.5,
+       1.0,
+       1.0
+      ],
+      "bos": true
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/b/SES_b_B1.png",
+      "kirp": [
+       0.6667,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "bos": true,
+      "cevap": "ı"
+     },
+     {
+      "yol": "/mnt/project-files/gorseller/turkce/1/SES_v2/e/SES_e_A.png",
+      "kirp": [
+       0.6667,
+       0.0,
+       1.0,
+       0.5
+      ],
+      "bos": true
+     }
+    ],
+    "gyuk": 27,
+    "gsutun": 25,
+    "bos_en": 16,
+    "cevap": "r: radyo, roket · ı: ışık, halı, balık · ev, kedi ve elmanın kutusu boş kalır."
    },
    {
     "tip": "ogeler",
-    "ikon": "gozle",
-    "yonerge": "**r** ve **ı** harflerini bul, daire içine al.",
+    "ikon": "yaz",
+    "yonerge": "**r** ve **ı** harflerini bul, daire içine al. Sonra satıra yaz.",
     "ogeler": [
      "r",
      "ı",
      "i",
-     "r",
-     "ı",
+     "R",
      "n",
-     "r",
      "ı",
+     "r",
+     "I",
      "l",
      "r"
     ],
-    "cevap": "r: 4 tane, ı: 3 tane"
+    "alt": [
+     {
+      "tip": "yazi",
+      "satir": 2,
+      "balon": "r R   ı I"
+     }
+    ],
+    "cevap": "r: 3 tane, ı: 2 tane. Yazıda harfin yönüne ve satıra oturmasına bakın."
    },
-   {
-    "tip": "yazi",
-    "ikon": "yaz",
-    "yonerge": "Harfleri örnekteki gibi satıra yaz. Yeşil noktadan başla, satırın içinde kal.",
-    "satir": 2,
-    "balon": "r R   ı I",
-    "cevap": "Gözlem: harfin yazılış yönü ve satıra oturması."
-   }
-  ],
-  [
    {
     "tip": "tablo",
     "ikon": "oku",
@@ -84,68 +150,104 @@
       }
      ],
      [
-      "n + u + r",
+      "ı + r + a + k",
       {
-       "cevap": "Nur"
+       "cevap": "ırak"
       }
      ]
     ],
-    "satir_yuk": 10
-   },
+    "satir_yuk": 11
+   }
+  ],
+  [
    {
     "tip": "tablo",
-    "ikon": "dinle",
-    "yonerge": "Öğretmenin söylediği sözcüklerde **r** sesini nerede duydun? ✓ koy.",
+    "ikon": "yaz",
+    "yonerge": "Soldaki sözcüğü oku. **i** harflerinin noktasını sil, yeni sözcüğü yaz.",
     "baslik": [
-     "Sözcük",
-     "Başta",
-     "Ortada",
-     "Sonda"
+     "Noktalı",
+     "Noktasız"
     ],
     "satirlar": [
      [
-      "1",
+      "kir",
       {
-       "cevap": "✓"
-      },
-      {
-       "cevap": ""
-      },
-      {
-       "cevap": ""
+       "cevap": "kır"
       }
      ],
      [
-      "2",
+      "kil",
       {
-       "cevap": ""
-      },
-      {
-       "cevap": ""
-      },
-      {
-       "cevap": "✓"
+       "cevap": "kıl"
       }
      ],
      [
-      "3",
+      "ilik",
       {
-       "cevap": ""
-      },
+       "cevap": "ılık"
+      }
+     ],
+     [
+      "kin",
       {
-       "cevap": "✓"
-      },
-      {
-       "cevap": ""
+       "cevap": "kın"
       }
      ]
     ],
-    "satir_yuk": 8
+    "satir_yuk": 14
+   },
+   {
+    "tip": "adimlar",
+    "ikon": "konus",
+    "yonerge": "Aynada bak",
+    "adimlar": [
+     "Aynanın karşısında “i” de, sonra “ı” de.",
+     "Ağzın nasıl değişti? Nokta gidince sözcük aynı kaldı mı? Anlat."
+    ],
+    "cevap": "i derken dudaklar yana gerilir, ı derken gevşer. Nokta gidince ses de sözcüğün anlamı da değişir.",
+    "rozet": "Dene"
+   },
+   {
+    "tip": "kutular",
+    "ikon": "dinle",
+    "yonerge": "Öğretmenin iki sözcük söyler. Dinle, yaz.",
+    "satirlar": [
+     {
+      "on": "1",
+      "degerler": [
+       {
+        "cevap": "a"
+       },
+       {
+        "cevap": "r"
+       },
+       {
+        "cevap": "ı"
+       }
+      ]
+     },
+     {
+      "on": "2",
+      "degerler": [
+       {
+        "cevap": "i"
+       },
+       {
+        "cevap": "r"
+       },
+       {
+        "cevap": "i"
+       }
+      ]
+     }
+    ],
+    "yan": true,
+    "cevap": "1. arı · 2. iri"
    },
    {
     "tip": "metin",
     "ikon": "oku",
-    "yonerge": "Cümleleri oku. Birini aşağıya yaz; büyük harfle başla, nokta koy.",
+    "yonerge": "Cümleleri oku. Birini aşağıya yaz.",
     "metin": "Eren kar atar. Nur kartalı tanır.",
     "alt": [
      {
@@ -153,47 +255,48 @@
       "satir": 1
      }
     ],
-    "cevap": "Eren kar atar."
-   },
-   {
-    "tip": "adimlar",
-    "ikon": "grup",
-    "yonerge": "Ses oyunu",
-    "adimlar": [
-     "Öğretmenin sözcükler söyler. Sözcükte **r** sesini duyarsan ayağa kalk, duymazsan otur."
-    ],
-    "rozet": "Oyun",
-    "cevap": "Gözlem: sesi sözcük içinde ayırt eder."
+    "cevap": "Öğrencinin seçtiği cümle; büyük harfle başlar, noktayla biter."
    }
   ]
  ],
  "oz_degerlendirme": [
-  "r-ı sesini sözcüklerde duyabiliyorum.",
-  "r-ı harfini doğru yazabiliyorum.",
-  "Öğrendiğim seslerle hece ve sözcük okuyabiliyorum."
+  "r ve ı seslerini sözcüklerde duyabiliyorum.",
+  "ı ile i harfini ayırabiliyorum.",
+  "Yeni sözcükleri okuyabiliyorum."
  ],
  "ogretmen": {
-  "amac": "Öğrenci r-ı sesini sözcüklerde ayırt eder, harfini doğru yönde ve satır içinde yazar; öğrendiği seslerle hece, sözcük ve cümle okur.",
+  "amac": "Öğrenci r ve ı seslerini ayırt eder; ı ile i arasındaki ses ve anlam farkını sözcük çiftlerinden kendisi çıkarır.",
   "materyal": [
-   "Boya kalemleri",
-   "Ses/harf kartları"
+   "Küçük el aynaları (iki öğrenciye bir)",
+   "Kurşun kalem"
   ],
   "uygulama": [
-   "Yönergeleri siz okuyun.",
-   "Bu sayfa yıllık plandaki 10. hafta (r-ı sesi) içindir.",
-   "Resim görevlerinde önce resimlerin adını sınıfça söyleyin; sesi uzatarak vurgulayın.",
-   "3. görevdeki resimler: ışık (trafik ışığı), kedi, halı, elma, çadır, kurt. ı sesi sözcüğün içinde duyulur.",
-   "Ses yeri tablosu için sözcükleri sırayla, sesi uzatarak söyleyin: roket, kar, ırmak.",
-   "Ek okuma sözcükleri (tahtaya yazın): arı, kar, nar, tırtıl, kartal, Eren.",
-   "Harf yazımını önce havada, sonra tahtada, en son defterde çalıştırın."
+   "Bu sayfa yıllık plandaki 10. hafta (r ve ı sesleri) içindir.",
+   "Yönergeleri siz okuyun; resimlerin adını önce sınıfça söyleyin.",
+   "1. görev resimleri: radyo, halı, ev, ışık (trafik ışığı), roket, kedi, balık, elma. “Işık” adını siz verin.",
+   "Harfi önce havada, sonra tahtada gösterin; yazım yönünü siz modelleyin.",
+   "4. görevde sözcüklerin anlamını kısaca söyleyin: kil (yumuşak toprak), kıl, ilik (düğme deliği), ılık, kir, kır, kin (uzun süren kızgınlık), kın (kılıcın kabı).",
+   "Farkı siz söylemeyin; 5. görevde öğrenciden alın.",
+   "6. görevde sırayla “arı” ve “iri” deyin; bulunan fark bu sözcüklerde sınanır."
+  ],
+  "yanilgilar": [
+   {
+    "yanilgi": "Noktayı önemsiz görür, kır yerine kir okur.",
+    "soru": "“Kırda gezdim.” ile “Kirde gezdim.” aynı şey mi?"
+   },
+   {
+    "yanilgi": "Büyük I’yı i’nin büyüğü sanır.",
+    "soru": "İnek yazarken büyük harfin üstünde nokta var mı?"
+   }
   ],
   "farklilastirma": {
-   "destek": "Harf kartını sırasına koyun; resimli görevlerde sözcüğü siz söyleyin, o sesi duyunca el kaldırsın.",
-   "zengin": "Adında r-ı sesi olan yeni sözcükler bulup listesini yapsın."
+   "destek": "4. görevde ilk iki satırı yapsın; sözcükleri siz okuyun.",
+   "zengin": "“kır” ve “kir” sözcüklerinin ikisini de kullanarak iki cümle söylesin."
   },
-  "olcme": "Sesi başta, ortada ve sonda ayırt edebiliyor mu? Harfi doğru yönde yazıyor mu? Hece birleştirmede takıldığı ses var mı?"
+  "olcme": "ı ile i’yi hem okurken hem yazarken ayırıyor mu? Farkı kendi sözüyle söylüyor mu?"
  },
  "ders_kod": "turkce",
  "sure": "2 ders saati",
- "bicim": "bireysel"
+ "bicim": "bireysel",
+ "etk_sinifi": "E2"
 }

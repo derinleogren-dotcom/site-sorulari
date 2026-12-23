@@ -4,125 +4,206 @@
  "kod": "T.4.4.18",
  "no": "57",
  "kazanim": "Yazılarında bağlaçları kuralına uygun kullanır",
- "baslik": "Bağlaçlarla Bağlıyorum",
+ "etk_sinifi": "E2",
+ "baslik": "Ayrı mı, Bitişik mi?",
  "sure": "2 ders saati",
- "bicim": "grup",
+ "bicim": "ikili",
  "sayfalar": [
   [
    {
-    "tip": "metin",
-    "yonerge": "Cümleleri oku. Bağlaçların altını çiz.",
-    "metin": "Kerem <u>ve</u> Ece parka gitti. Hava güzeldi <u>ama</u> biraz rüzgârlıydı. Top <u>ya da</u> ip atlama oynayacaklardı. Ece ip getirmişti, <u>çünkü</u> ipi çok seviyordu.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/2/T.O.2.2/T.O.2.2_V13.png",
-    "gyuk": 16,
-    "ikon": "oku",
-    "cevap": "Metni okur; bilgiler sonraki görevlerde kullanılır."
+    "tip": "gorsel",
+    "yonerge": "Her cümleyi önce olduğu gibi, sonra koyu yazılı bölümü atlayarak oku. Ne değiştiğini yaz.",
+    "ikon": "konus",
+    "gorsel": "gorseller/turkce/4/T.4.3.28/T.4.3.28_V11.png",
+    "gyuk": 40,
+    "alt": [
+     {
+      "tip": "tablo",
+      "baslik": [
+       "Cümle",
+       " Atlayınca cümle bozuldu mu? ",
+       "Ayrı mı, bitişik mi yazılmış?"
+      ],
+      "satirlar": [
+       [
+        "Ece <b>de</b> sahile geldi.",
+        {
+         "cevap": "Bozulmadı"
+        },
+        {
+         "cevap": "ayrı"
+        }
+       ],
+       [
+        "Top kum<b>da</b> duruyor.",
+        {
+         "cevap": "Bozuldu (Top kum duruyor.)"
+        },
+        {
+         "cevap": "bitişik"
+        }
+       ],
+       [
+        "Yelkenli <b>de</b> görünüyor.",
+        {
+         "cevap": "Bozulmadı"
+        },
+        {
+         "cevap": "ayrı"
+        }
+       ],
+       [
+        "Yelkenli deniz<b>de</b> görünüyor.",
+        {
+         "cevap": "Bozuldu"
+        },
+        {
+         "cevap": "bitişik"
+        }
+       ]
+      ],
+      "satir_yuk": 11
+     }
+    ],
+    "cevap": "1 ve 3: bozulmadı, ayrı · 2 ve 4: bozuldu, bitişik"
    },
    {
-    "tip": "eslestir",
-    "yonerge": "Bağlaçları görevleriyle eşleştir.",
-    "sol": [
-     "ve",
-     "ama",
-     "çünkü",
-     "ya da"
-    ],
-    "sag": [
-     "Seçenek bildirir.",
-     "Neden bildirir.",
-     "Karşıtlık bildirir.",
-     "Ekleme yapar."
-    ],
-    "cevap": "ve → ekleme · ama → karşıtlık · çünkü → neden · ya da → seçenek",
-    "ikon": "eslestir"
-   },
-   {
-    "tip": "tablo",
-    "baslik": [
-     "Cümleler",
-     "Birleşmiş hâli"
-    ],
-    "satirlar": [
-     [
-      "Yağmur yağıyor. Şemsiyem yok.",
-      {
-       "cevap": "Yağmur yağıyor ama şemsiyem yok."
-      }
-     ],
-     [
-      "Okula erken gittim. Nöbetçiydim.",
-      {
-       "cevap": "Okula erken gittim çünkü nöbetçiydim."
-      }
-     ]
-    ],
-    "satir_yuk": 10,
-    "yonerge": "Cümleleri uygun bağlaçla birleştir.",
-    "ikon": "yaz"
+    "tip": "yazi",
+    "yonerge": "Tablona bakarak kuralı yaz: Bu küçük söz ne zaman ayrı yazılıyor?",
+    "ikon": "dusun",
+    "satir": 3,
+    "cevap": "Cümleden çıkarınca cümle bozulmuyorsa “de/da” bağlaçtır, ayrı yazılır. Çıkarınca bozuluyorsa ektir, bitişik yazılır. — Sonra: Dedem de yüzmeyi sever. · Havlum çantada kaldı.",
+    "alt": [
+     {
+      "tip": "metin",
+      "metin": "<b>Kuralını iki yeni cümlede dene. Ayraçtaki parçaları doğru biçimde yaz.</b>"
+     },
+     {
+      "tip": "tablo",
+      "baslik": [
+       "Cümle",
+       "                                           Doğru yazılışı                                           "
+      ],
+      "satirlar": [
+       [
+        "(Dedem + de) yüzmeyi sever.",
+        {
+         "cevap": "Dedem de"
+        }
+       ],
+       [
+        "Havlum (çanta + da) kaldı.",
+        {
+         "cevap": "çantada"
+        }
+       ]
+      ],
+      "satir_yuk": 11
+     }
+    ]
    }
   ],
   [
    {
-    "tip": "dy",
-    "yonerge": "“de/da” bağlacı ayrı mı yazılmış?",
-    "ifadeler": [
-     {
-      "ifade": "Ben de geleceğim.",
-      "cevap": "D"
-     },
-     {
-      "ifade": "Kerem'de bizimle gelsin.",
-      "cevap": "Y"
-     },
-     {
-      "ifade": "Sen de mi okudun?",
-      "cevap": "D"
-     }
-    ],
-    "duzeltme": "2. Kerem de (bağlaç ayrı yazılır).",
-    "gorsel": "/mnt/project-files/gorseller/turkce/3/T.Y.3.3/T.Y.3.3_V10.png",
-    "gyuk": 14,
-    "ikon": "isaretle"
-   },
-   {
-    "tip": "yazi",
-    "yonerge": "Resme bakarak “ve, ama, çünkü” bağlaçlarını kullanan üç cümle yaz.",
-    "satir": 3,
-    "cevap": "Örnek: Kerem ve Yusuf kar topu oynadı. Hava soğuktu ama eğlendiler. Erken döndüler çünkü üşümüşlerdi.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/3/T.Y.3.2/T.Y.3.2_V06.png",
-    "gyuk": 18,
-    "ikon": "yaz"
+    "tip": "gorsel",
+    "yonerge": "Mesajlarda iki yazım yanlışı var. Biri bir bağlaçta. İkisini de bul, doğrusunu yaz.",
+    "ikon": "gozle",
+    "gorsel": "gorseller/turkce/4/T.4.4.18/T.4.4.18_C03.png",
+    "gyuk": 56,
+    "satir": 2,
+    "cevap": "Biliyor ki (“ki” bağlacı ayrı yazılır) · gelecek misin (soru eki ayrı yazılır)"
    },
    {
     "tip": "adimlar",
-    "yonerge": "Bağlaç zinciri: Grupça bir hikâye kurun; her kişi bir bağlaçla cümleyi sürdürsün.",
-    "adimlar": [
-     "İlk cümleyi söyleyin.",
-     "Sıradaki “ve, ama, çünkü” ile devam etsin."
-    ],
-    "cevap": "Gözlem.",
+    "yonerge": "Cümle köprüsü: Şeritleri bağlaçlarla birleştir. Anlamı değişen bir örneğinizi yazın.",
     "ikon": "grup",
-    "rozet": "Oyun"
+    "rozet": "Kes, yap",
+    "adimlar": [
+     "Altı kâğıt şeride birer kısa cümle yazın. Örnek: Deniz dalgalıydı.",
+     "Üç küçük kâğıda “ve”, “ama”, “çünkü” yazın.",
+     "İki şeridi bir bağlaçla birleştirin. Bağlacı değiştirip yeniden okuyun."
+    ],
+    "alt": [
+     {
+      "tip": "tablo",
+      "baslik": [
+       "                     Bağlaç                     ",
+       "            Kurduğumuz cümle            ",
+       "            Bağlaç ne kattı?            "
+      ],
+      "satirlar": [
+       [
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": ""
+        }
+       ],
+       [
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": ""
+        },
+        {
+         "cevap": ""
+        }
+       ]
+      ],
+      "satir_yuk": 13
+     },
+     {
+      "tip": "metin",
+      "metin": "<b>Bir deniz ya da göl kıyısı gezisini anlat. “ama”, “çünkü” ve ayrı yazılan “de/da” bağlacını kullan.</b>"
+     },
+     {
+      "tip": "yazi",
+      "satir": 4
+     }
+    ],
+    "cevap": "Örnek: Deniz dalgalıydı ama yüzdük. (beklenmeyen durum) · Yüzmedik çünkü deniz dalgalıydı. (neden) — Sonra: Örnek: Sabah göle gittik. Hava güneşliydi ama su soğuktu. Kıyıda oynadık çünkü yüzmek zordu. Kuzenim de bizimle geldi."
    }
   ]
  ],
  "oz_degerlendirme": [
-  "Bağlaçların görevini biliyorum.",
-  "Bağlaçları cümlede doğru kullanıyorum.",
-  "“de/da” bağlacını ayrı yazıyorum."
+  "“de/da”nın ayrı mı, bitişik mi yazılacağını sınayabiliyorum.",
+  "Cümleleri anlamına uygun bağlaçla birleştirebiliyorum."
  ],
  "ogretmen": {
   "amac": "Öğrenci yazılarında bağlaçları kuralına uygun kullanır.",
   "materyal": [
-   "Etkinlik sayfası"
+   "Etkinlik sayfası",
+   "İkili başına 9 kâğıt şerit"
   ],
   "uygulama": [
-   "de/da bağlacının ayrı yazımını “çıkarınca anlam bozulmaz” kuralıyla gösterin."
+   "1. görevde cümleleri gerçekten sesli okutup koyu bölümü atlatın.",
+   "2. görevde kuralı öğrenci cümlesiyle tahtaya yazın, sonra iki yeni cümlede sınatın.",
+   "3. görevde yalnız bağlaç yanlışını değil, soru ekini de konuşun.",
+   "4. görevde aynı iki şeridi farklı bağlaçla okutun. Eşler “de/da”ları atlayarak denetlesin."
+  ],
+  "yanilgilar": [
+   {
+    "yanilgi": "“de/da”yı özel adlarda kesmeyle ayırır (Ece'de geldi).",
+    "soru": "“de”yi atlayınca cümle bozuldu mu? O zaman ek mi, bağlaç mı?"
+   },
+   {
+    "yanilgi": "Ayrı yazılan “de/da”yı “te/ta” yapar.",
+    "soru": "Tek başına duran bu sözü hiç “te” diye yazdık mı?"
+   },
+   {
+    "yanilgi": "“ama” ile “çünkü”yü birbirinin yerine kullanır.",
+    "soru": "İkinci cümle neden mi söylüyor, beklenmedik bir şey mi?"
+   }
   ],
   "farklilastirma": {
-   "destek": "Bağlaç kartlarından seçsin.",
-   "zengin": "Bağlaçlarla bir paragraf yazsın."
+   "destek": "4. görevde cümle şeritleri hazır verilsin.",
+   "zengin": "“ki” bağlacının ayrı yazıldığı üç cümle bulsun."
   },
-  "olcme": "Bağlaçları anlama uygun seçiyor mu?"
+  "olcme": "Kuralı deneyerek buluyor mu? Yazısında bağlaçları anlama uygun ve doğru yazıyor mu?"
  }
 }

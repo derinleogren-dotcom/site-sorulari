@@ -35,14 +35,12 @@ def medrese(x, y, w):
     o += path(f"M{x+w*0.2},{y-h} A{w*0.14},{w*0.14} 0 0 1 {x+w*0.48},{y-h} Z", "#7FA9C9", sw=3)
     return o
 
-OSM = ['Turkey', 'Syria', 'Iraq', 'Egypt', 'Greece', 'Bulgaria', 'Romania', 'Serbia', 'Bosnia and Herz.', 'Albania', 'North Macedonia', 'Montenegro', 'Kosovo', 'Lebanon', 'Israel', 'Palestine', 'Jordan', 'Cyprus', 'Hungary', 'Moldova', 'Kuwait']  # XVI-XVIII. yy Osmanlı toprakları (temsilî, bugünkü sınırlarla)
+# XVI-XVIII. yy Osmanlı toprakları (temsilî, bugünkü sınırlar kullanılmaz)
+OSM = [(16.5, 45.8), (18.5, 47.8), (22.5, 48), (28.5, 47.5), (30.5, 46.2), (28.5, 43.5), (29.5, 41.6), (35, 42.4), (41.8, 42), (44, 40.2), (45, 37), (46.3, 34), (48.3, 30.3), (46, 29.2), (40, 30.5), (39.5, 24), (36, 22.5), (25.5, 22.5), (25, 32.3), (32, 32), (33.8, 32.3), (35.4, 35.5), (30, 35.5), (24, 34.5), (20.5, 36.5), (18.8, 41.5), (15.8, 44)]
 
 def V01():  # Coğrafi keşifler: eski yol (Osmanlı toprakları üzerinden, kırmızı) ve yeni deniz yolu (Afrika'nın güneyinden, mavi)
-    s = Sahne(1600, 1000); pr = Proj((-25, -40, 95, 50), 20, 20, 1560, 880, pay=0.0); g = [rect(20, 20, 1560, 880, A["deniz"], sw=0)]
-    for n, geo in U.items():
-        b = bbox_of([geo])
-        if b[2] > -35 and b[0] < 105 and b[3] > -50 and b[1] < 60: g.append(sekil(geo, pr, A["vurgu"] if n in OSM else A["kara"], sw=0.8))
-    s.ekle(kirp("ck", 20, 20, 1560, 880, "\n".join(g)), cerceve(20, 20, 1560, 880, renk=P["koyu_gri"], sw=3))
+    osmanli = bolge(OSM, 0.6)
+    s = Sahne(1600, 1000); pr = tarihi(s, 20, 20, 1560, 880, (-25, -40, 95, 50), [(osmanli, A["vurgu"])], kid="ck", sw=1)
     eski = [(77, 12), (58, 22), (48, 29), (38, 35), (30, 39), (20, 40), (12, 44), (2, 47)]
     yeni = [(77, 12), (60, 0), (40, -25), (20, -36), (5, -25), (-15, 0), (-18, 20), (-12, 35), (-9, 40), (-5, 46), (2, 47)]
     for yol_, c in ((eski, P["kirmizi"]), (yeni, P["mavi"])):

@@ -13,40 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Yerel bir televizyon kanalı, haber bülteninde bu görüntüyle canlı bağlantı yapmıştır.",
+   "kok": "Yerel televizyonda yayımlanan bir haberin görüntüsü budur. Sunucu, “Olay bu sabah yaşandı, kimse yaralanmadı.” demiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Haber için ne, nerede, ne zaman sorularını cevaplayınız.",
-     "beklenen": "Yangın; orman; öğleden sonra",
-     "puan": 6
+     "kok": "<b>Haberin ne, nerede, ne zaman sorularının yanıtlarını, görüntüden ve sunucunun sözünden yararlanarak yazınız.</b>",
+     "beklenen": "Ne: Bir ağaç devrilip park hâlindeki bir kamyonetin üstüne düşmüştür. Nerede: Pazar yerinde / tezgâhların kurulduğu sokakta. Ne zaman: Bu sabah. Kısmi puan: Her doğru yanıt 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Ne: Bir ağaç devrilip park hâlindeki bir kamyonetin üstüne düşmüştür. Nerede: Pazar yerinde / tezgâhların kurulduğu sokakta. Ne zaman: Bu sabah.",
+      "kismi": "Her doğru yanıt 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Ekranın altındaki boş bant için bir haber başlığı yazınız.",
-     "beklenen": "Ormanda yangın: ekipler müdahale ediyor",
-     "puan": 6
+     "kok": "<b>Görüntüde ya da sunucunun sözünde yanıtı bulunmayan iki soru yazınız.</b>",
+     "beklenen": "Örnek: Ağaç neden devrildi? Kamyonet kime ait? Pazar yeniden ne zaman kuruldu? (Yanıtı verilmemiş başka sorular da kabul edilir.) Kısmi puan: Her uygun soru 3 puandır; “Yaralanan oldu mu?” gibi yanıtı verilmiş soruya puan verilmez.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Ağaç neden devrildi? Kamyonet kime ait? Pazar yeniden ne zaman kuruldu? (Yanıtı verilmemiş başka sorular da kabul edilir.)",
+      "kismi": "Her uygun soru 3 puandır; “Yaralanan oldu mu?” gibi yanıtı verilmiş soruya puan verilmez.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Yangın; orman; öğleden sonra; b) Ormanda yangın: ekipler müdahale ediyor",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Orman yangını haberi.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T7_D5_OYSS_01",
    "ogrenme_ciktisi": "T.D.7.5. Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme",
    "hafta": "1. Tema · 1-2. hafta · yüzey anlam (5N1K)",
    "no": 1,
-   "gorsel": "gorseller/T7_D5_V01.png"
+   "gorsel": "gorseller/T7_D5_OYSS_01_v2.png",
+   "gorsel_islev": "Olay ve yer bilgisi yalnız görüntüdedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -54,40 +59,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Elif ile dedesinin bahçede geçirdiği bir günü anlatan kısa video üç sahneden oluşmaktadır.",
+   "kok": "Bir halk masalını dinleyen Oya, olayları anlatılış sırasıyla kartlara yazmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Videodaki olayları zaman sırasıyla yazınız.",
-     "beklenen": "Sabah dikim, öğle sulama, akşam dinlenme",
-     "puan": 6
+     "kok": "<b>Kartlardaki olayları oluş sırasına koyup kart numaralarıyla yazınız.</b>",
+     "beklenen": "2 – 4 – 1 – 3. Önce değirmenci çuvalı deler, sonra un yola dökülür, ardından tilki ize düşer, en son değirmende yakalanır. Kısmi puan: İlk ve son olayı doğru yerleştiren cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "2 – 4 – 1 – 3. Önce değirmenci çuvalı deler, sonra un yola dökülür, ardından tilki ize düşer, en son değirmende yakalanır.",
+      "kismi": "İlk ve son olayı doğru yerleştiren cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Videoda cevabı verilmeyen bir soru yazınız.",
-     "beklenen": "Fidan hangi ağaçtır? vb.",
-     "puan": 6
+     "kok": "<b>Tilkinin değirmeni nasıl bulduğunu, masaldaki bilgilerle iki cümleyle açıklayınız.</b>",
+     "beklenen": "Değirmencinin çuvalı deliktir ve un yol boyunca dökülmüştür. Tilki bu un izini izleyerek değirmene ulaşmıştır. Kısmi puan: Yalnız “İzi takip etmiştir.” yazıp izin nasıl oluştuğunu belirtmeyen cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Değirmencinin çuvalı deliktir ve un yol boyunca dökülmüştür. Tilki bu un izini izleyerek değirmene ulaşmıştır.",
+      "kismi": "Yalnız “İzi takip etmiştir.” yazıp izin nasıl oluştuğunu belirtmeyen cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Sabah dikim, öğle sulama, akşam dinlenme; b) Fidan hangi ağaçtır? vb.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Elif ve dedesi fidan dikiyor: sabah, öğle, akşam.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T7_D5_OYSS_02",
    "ogrenme_ciktisi": "T.D.7.5. Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme",
    "hafta": "1. Tema · 1-2. hafta · yüzey anlam (5N1K)",
    "no": 2,
-   "gorsel": "gorseller/T7_D5_V04.png"
+   "gorsel": "gorseller/T7_D5_OYSS_02_v2.png",
+   "gorsel_islev": "Cevap için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,40 +105,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Fen bilimleri dersinde izlenen bir doğa belgeselinde, kurbağaların gelişimi göl kıyısında soldan sağa doğru sırayla gösterilmiştir.",
+   "kok": "Kasaba radyosu, bir öğrencinin yaptığı röportajı yayımlamıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Belgeselde gösterilen aşamaları sırasıyla yazınız.",
-     "beklenen": "Yumurta, iribaş, ayaklı iribaş, kurbağa",
-     "puan": 6
+     "kok": "<b>Sepetçinin sepet örmeye ne zaman ve neden başladığını yazınız.</b>",
+     "beklenen": "On iki yaşında başlamıştır; babası kolunu kırınca siparişleri yetiştirmek zorunda kalmıştır. Kısmi puan: Zaman 3 puan, neden 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "On iki yaşında başlamıştır; babası kolunu kırınca siparişleri yetiştirmek zorunda kalmıştır.",
+      "kismi": "Zaman 3 puan, neden 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu aşamalardan birini kendi cümlenizle anlatınız.",
-     "beklenen": "Doğru anlatım",
-     "puan": 6
+     "kok": "<b>“Bugün” ve “eskiden” söylediği durumları karşılaştıran bir cümle yazınız.</b>",
+     "beklenen": "Örnek: Eskiden pazarda günde on sepet satılırken bugün haftada bir sepet satılmaktadır; ama şimdi gelenler sepetin nasıl örüldüğünü de öğrenmek istemektedir. Kısmi puan: Yalnız bugünü ya da yalnız eskiyi doğru aktaran cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Eskiden pazarda günde on sepet satılırken bugün haftada bir sepet satılmaktadır; ama şimdi gelenler sepetin nasıl örüldüğünü de öğrenmek istemektedir.",
+      "kismi": "Yalnız bugünü ya da yalnız eskiyi doğru aktaran cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Yumurta, iribaş, ayaklı iribaş, kurbağa; b) Doğru anlatım",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Kurbağanın yaşam döngüsü.",
+    "tur": "diyalog",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T7_D5_OYSS_03",
    "ogrenme_ciktisi": "T.D.7.5. Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme",
    "hafta": "1. Tema · 1-2. hafta · yüzey anlam (5N1K)",
    "no": 3,
-   "gorsel": "gorseller/T7_D5_V03.png"
+   "gorsel": "gorseller/T7_D5_OYSS_03_v2.png",
+   "gorsel_islev": "Cevap için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +151,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okul radyosunda, kütüphanenin \"Okuma Ayı\" etkinliğiyle ilgili bir haber verilmiş; kütüphane görevlisi dört haftada ödünç alınan kitap sayılarını grafikle paylaşmıştır.",
+   "kok": "Bir köy radyosu, kuyudaki su yüksekliğini dört ay boyunca duyurmuştur. Sunucu temmuzda, “Su bir metrenin altına inerse bahçeler gün aşırı sulanacak.” demiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Dört haftada toplam kaç kitap ödünç alınmıştır? İşleminizi gösteriniz.",
-     "beklenen": "120 + 180 + 150 + 90 = 540",
-     "puan": 5
+     "kok": "<b>Bahçelerin gün aşırı sulanacağı ayı grafikten bulup gerekçesini yazınız.</b>",
+     "beklenen": "Eylül. Su yüksekliği 0,8 metreye inmiştir; bu, bir metrenin altıdır. Kısmi puan: Yalnız ayı yazan cevap 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Eylül. Su yüksekliği 0,8 metreye inmiştir; bu, bir metrenin altıdır.",
+      "kismi": "Yalnız ayı yazan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Grafiğe dayanarak haber için iki açık bilgi cümlesi yazınız.",
-     "beklenen": "Örn. En çok kitap 2. haftada (180) ödünç alındı. 2. haftadan sonra ödünç alınan kitap sayısı her hafta azaldı.",
-     "puan": 6
+     "kok": "<b>Grafikteki bilgilerle, köylüye okunacak iki cümlelik bir radyo haberi yazınız.</b>",
+     "beklenen": "Örnek: “Köy kuyumuzda haziranda 2,4 metre olan su, eylülde 0,8 metreye indi. Bu nedenle bahçeler gün aşırı sulanacak.” (En az iki doğru veri ya da bir veri ile sonucu içeren başka haberler de kabul edilir.) Kısmi puan: Grafikten yalnız bir doğru bilgi kullanan tek cümlelik haber 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Köy kuyumuzda haziranda 2,4 metre olan su, eylülde 0,8 metreye indi. Bu nedenle bahçeler gün aşırı sulanacak.” (En az iki doğru veri ya da bir veri ile sonucu içeren başka haberler de kabul edilir.)",
+      "kismi": "Grafikten yalnız bir doğru bilgi kullanan tek cümlelik haber 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) 120 + 180 + 150 + 90 = 540; b) Örn. En çok kitap 2. haftada (180) ödünç alındı. 2. haftadan sonra ödünç alınan kitap sayısı her hafta azaldı.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a: işlem doğru sonuç yanlış 3; b: her doğru cümle 3.",
-    "sifir": "Yanıt yok ya da grafikle ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: dört haftada okul kütüphanesinden ödünç alınan kitap sayısı.",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "belge.py"
    },
    "kod": "T7_D5_OYSS_04",
    "ogrenme_ciktisi": "T.D.7.5. Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme",
    "hafta": "1. Tema · 1-2. hafta · yüzey anlam (5N1K)",
    "no": 4,
-   "gorsel": "gorseller/T7_D5_OYSS_04.png"
+   "gorsel": "gorseller/T7_D5_OYSS_04_v2.png",
+   "gorsel_islev": "Cevap için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +197,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Aşağıdaki haber metninin dinlendiğini düşününüz:\n\"Geçen cumartesi Bursa'da düzenlenen Gençlik Bilim Şenliği'nde 7. sınıf öğrencisi Elif Kaya, plastik atıklardan yaptığı güneş enerjili su arıtma düzeneğiyle birinci oldu. Elif, projesini altı ayda tamamladığını ve köyündeki temiz su sorununu çözmek istediğini söyledi. Ödülünü il millî eğitim müdürü verdi.\"\nBu haberin yüzey anlamını belirleyen bir özet yazınız. Özetinizde kim, ne, nerede, ne zaman, nasıl, niçin sorularının cevaplarını haberdeki bilgilere sadık kalarak veriniz ve haberde cevabı bulunmayan iki soru yazınız.",
+   "kok": "Şu radyo haberini dinlediğinizi düşününüz: “Karataş köyünden emekli postacı Nuri Sarı, kırk yıl önce sahibine ulaşmayan bir mektubu geçen salı teslim etti. Mektup, yıkılan eski postanenin duvarından çıktı. Zarfın üstündeki adres silinmişti; Nuri Bey, pulun yanındaki küçük çiçek çiziminden göndereni tanıdı ve alıcının kızını komşu ilçede buldu.” <b>Haberin yüzey anlamını veren bir özet yazınız; özetinizde kim, ne, nerede, ne zaman, nasıl sorularını yanıtlayınız.</b> Sonra haberde yanıtı bulunmayan iki soru ekleyiniz.",
    "parts": [],
    "puan": 53,
-   "beklenen": "5N1K cevaplarını doğru veren, cevapsız iki soru içeren özet.",
+   "beklenen": "Kim: emekli postacı Nuri Sarı. Ne: kırk yıl önce ulaşmayan mektubu teslim etti. Nerede: alıcının kızını bulduğu komşu ilçede (mektup, Karataş'taki eski postanenin duvarından çıktı). Ne zaman: geçen salı. Nasıl: çiçek çiziminden göndereni tanıyıp alıcının kızına ulaşarak. Yanıtsız soru örnekleri: Mektupta ne yazıyordu? Mektup duvara nasıl girmişti? Puanlama: beş sorunun yanıtı 30 (her biri 6), habere bağlılık ve kendi cümlesiyle anlatım 9, iki soru 8, yazım ve noktalama 6 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Altı sorunun doğru cevabı (her biri 5) 30; iki cevapsız soru (10); bilgiye sadakat (8); düzen ve yazım (5).",
-    "sifir": "Özet yok."
+    "tam": "Dört ölçütün tamamı: 53 puan.",
+    "kismi": "Eksik yanıtlanan her soru için 3 puan verilir; haberde olmayan bir bilgi eklenmişse habere bağlılık ölçütünden 4 puan alınır; tek uygun soru 4 puandır.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 140,
    "kod": "T7_D5_OYSS_05",
    "ogrenme_ciktisi": "T.D.7.5. Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme",
    "hafta": "1. Tema · 1-2. hafta · yüzey anlam (5N1K)",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

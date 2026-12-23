@@ -13,40 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okul meclisi, \"okulda kâğıt israfı\" sorununa önerilen dört çözümü tabloda değerlendirmiştir.",
+   "kok": "Bir kıyı kasabasında yaşanan sorun ile önerilen iki çözüm kartlara yazılmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Tabloya göre okul için en uygun çözümü seçiniz ve seçiminizi tablodaki üç ölçütle gerekçelendiriniz.",
-     "beklenen": "Ödevlerin çevrim içi teslimi: maliyeti düşük, bir haftada uygulanabilir ve etkisi yüksek.",
-     "puan": 6
+     "kok": "<b>İki çözümü, sorunun nedenine yönelik olup olmamaları bakımından karşılaştırınız.</b>",
+     "beklenen": "Işıkları denizden görünmeyecek biçimde kapatmak nedene yöneliktir; çünkü yavrular ışığa yönelmektedir. Yavruları toplayıp denize taşımak sonuca yöneliktir; ışık durdukça sorun sürer. Kısmi puan: Yalnız bir çözümü doğru değerlendiren cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Işıkları denizden görünmeyecek biçimde kapatmak nedene yöneliktir; çünkü yavrular ışığa yönelmektedir. Yavruları toplayıp denize taşımak sonuca yöneliktir; ışık durdukça sorun sürer.",
+      "kismi": "Yalnız bir çözümü doğru değerlendiren cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Afiş çözümünün etkisinin neden düşük olabileceğini açıklayınız ve bu çözümü daha etkili hâle getirecek bir ekleme öneriniz.",
-     "beklenen": "Afiş yalnızca hatırlatır, davranışı zorunlu olarak değiştirmez. Ör. sınıflar arası \"en az kâğıt kullanan sınıf\" yarışmasıyla desteklenebilir.",
-     "puan": 6
+     "kok": "<b>Bu sorun için kartlarda bulunmayan bir çözüm önerip nasıl uygulanacağını açıklayınız.</b>",
+     "beklenen": "Örnek: Yavruların çıktığı haftalarda kumsala bakan işletmeler saat 21.00'den sonra kırmızı, kısık ışık kullanır; belediye takvimi önceden duyurur. Nedene uygun ve yapılabilir öneriler kabul edilir. Kısmi puan: Uygun öneri 3, uygulama biçimi 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Yavruların çıktığı haftalarda kumsala bakan işletmeler saat 21.00'den sonra kırmızı, kısık ışık kullanır; belediye takvimi önceden duyurur. Nedene uygun ve yapılabilir öneriler kabul edilir.",
+      "kismi": "Uygun öneri 3, uygulama biçimi 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Ödevlerin çevrim içi teslimi: maliyeti düşük, bir haftada uygulanabilir ve etkisi yüksek.; b) Afiş yalnızca hatırlatır, davranışı zorunlu olarak değiştirmez. Ör. sınıflar arası \"en az kâğıt kullanan sınıf\" yarışmasıyla desteklenebilir.",
-   "puanlama_anahtari": {
-    "tam": "Tüm bölümler doğru ve gerekçeli: 12 puan.",
-    "kismi": "a) 6 puan; b) 6 puan; eksik ya da gerekçesiz yanıtlara bölüm puanının yarısı verilir.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Tablo: \"okulda kâğıt israfı\" için dört çözümün maliyet, süre ve etki değerlendirmesi.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "kod (PIL/matplotlib)"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_22_OYSS_01",
    "ogrenme_ciktisi": "T.8.3.22. Metinde ele alınan sorunlara farklı çözümler üretir.",
    "hafta": "2. Tema · sorun ve çözüm",
    "no": 1,
-   "gorsel": "gorseller/T8_3_22_OYSS_01.png"
+   "gorsel": "gorseller/T8_3_22_OYSS_01_v2.png",
+   "gorsel_islev": "Yanıt için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -54,81 +59,91 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Yerel gazetede, bir köy yolunun ulaşıma kapanmasıyla ilgili haber yayımlanmıştır.",
+   "kok": "Bir semt pazarının akşamki hâli fotoğraflanmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Haberdeki temel sorunu ve bu sorunun yol açtığı iki sonucu haberden kanıt göstererek yazınız.",
-     "beklenen": "Sorun: Toprak köy yolunun yağmurla çamura dönmesi. Sonuçlar: 18 öğrenci okula gidemiyor; yaşlı hastalar hastaneye ulaşamıyor.",
-     "puan": 6
+     "kok": "<b>Fotoğrafta görülen iki ayrı sorunu, her biri için bir ayrıntı göstererek yazınız.</b>",
+     "beklenen": "Yenebilir ürünlerin israf edilmesi: çöpün yanında sağlam sebze ve meyve yığını. Kaldırımın kapanması: kasaların yolu kapatması, bebek arabalı kişinin geçememesi. Kısmi puan: Her sorun 2, her doğru ayrıntı 1 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Yenebilir ürünlerin israf edilmesi: çöpün yanında sağlam sebze ve meyve yığını. Kaldırımın kapanması: kasaların yolu kapatması, bebek arabalı kişinin geçememesi.",
+      "kismi": "Her sorun 2, her doğru ayrıntı 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Biri hemen uygulanabilecek, biri kalıcı olmak üzere iki çözüm öneriniz.",
-     "beklenen": "Hemen: Öğrenciler için dört çeker araçla geçici taşıma. Kalıcı: Yolun asfaltlanması ya da su kanalları açılması.",
-     "puan": 6
+     "kok": "<b>Bu iki sorunu birlikte azaltacak tek bir çözüm öneriniz ve nasıl işleyeceğini açıklayınız.</b>",
+     "beklenen": "Örnek: Pazar kapanınca sağlam ürünler kasalarıyla belirli bir noktada toplanır, gönüllüler bunları aşevine ulaştırır; hem israf azalır hem kaldırım boşalır. Kısmi puan: Yalnız bir sorunu çözen öneri 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Pazar kapanınca sağlam ürünler kasalarıyla belirli bir noktada toplanır, gönüllüler bunları aşevine ulaştırır; hem israf azalır hem kaldırım boşalır.",
+      "kismi": "Yalnız bir sorunu çözen öneri 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Sorun: Toprak köy yolunun yağmurla çamura dönmesi. Sonuçlar: 18 öğrenci okula gidemiyor; yaşlı hastalar hastaneye ulaşamıyor.; b) Hemen: Öğrenciler için dört çeker araçla geçici taşıma. Kalıcı: Yolun asfaltlanması ya da su kanalları açılması.",
-   "puanlama_anahtari": {
-    "tam": "Tüm bölümler doğru ve gerekçeli: 12 puan.",
-    "kismi": "a) 6 puan; b) 6 puan; eksik ya da gerekçesiz yanıtlara bölüm puanının yarısı verilir.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Gazete haberi: yağmurlarla çamura dönen köy yolu; okula gidemeyen çocuklar, hastaneye ulaşamayan köylüler.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "kod (PIL/matplotlib)"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T8_3_22_OYSS_02",
    "ogrenme_ciktisi": "T.8.3.22. Metinde ele alınan sorunlara farklı çözümler üretir.",
    "hafta": "2. Tema · sorun ve çözüm",
    "no": 2,
-   "gorsel": "gorseller/T8_3_22_OYSS_02.png"
+   "gorsel": "gorseller/T8_3_22_OYSS_02_v2.png",
+   "gorsel_islev": "Yanıt için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okul meclisi, her sabah okul önünde yaşanan trafik sıkışıklığını görüşmek için öğrencilerin okula geliş biçimlerini araştırmıştır. Araştırmaya göre özel araçla gelen öğrencilerin 120'si okula 1 kilometreden daha yakın oturmaktadır.",
+   "kok": "Bir ilçede geç gelen ambulans sorunu araştırılmış, gecikmelerin nedenleri grafikte gösterilmiştir. Kaymakam, elindeki parayla yalnız iki önlem alabilecektir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Grafikteki ve açıklamadaki verilere dayanarak trafiği azaltacak iki çözüm öneriniz; her birinin hangi veriye dayandığını belirtiniz.",
-     "beklenen": "Ör. 1 km'den yakın oturan 120 öğrenci için \"yürüyen okul otobüsü\" grupları (açıklamadaki veri); en büyük grup özel araç (220) olduğu için velilere servis ya da araç paylaşımı teşviki.",
-     "puan": 8
+     "kok": "<b>Kaymakam için iki çözüm öneriniz ve her birini grafikteki bir veriyle gerekçelendiriniz.</b>",
+     "beklenen": "Adreslerin bulunamaması için (%45) sokak ve kapı numaralarını yenilemek; yola park eden araçlar için (%30) dar sokaklarda park yasağı ya da cepler yapmak. En büyük iki nedene yönelik öneriler tam puan alır. Kısmi puan: Her çözüm 2, her doğru veri 2 puandır; küçük paylı bir nedene yönelen çözüm 1 puan alır.",
+     "puan": 8,
+     "puanlama": {
+      "tam_cevap": "Adreslerin bulunamaması için (%45) sokak ve kapı numaralarını yenilemek; yola park eden araçlar için (%30) dar sokaklarda park yasağı ya da cepler yapmak. En büyük iki nedene yönelik öneriler tam puan alır.",
+      "kismi": "Her çözüm 2, her doğru veri 2 puandır; küçük paylı bir nedene yönelen çözüm 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Önerdiğiniz çözümlerden birinin olası bir dezavantajını ve bunun nasıl giderilebileceğini yazınız.",
-     "beklenen": "Ör. Yürüyerek gelmek kötü havada zorlaşır; kış aylarında servis indirimiyle desteklenebilir.",
-     "puan": 4
+     "kok": "<b>Çözümlerden birinin işe yarayıp yaramadığının nasıl anlaşılacağını yazınız.</b>",
+     "beklenen": "Aynı nedenle yaşanan gecikmelerin sayısı ya da ambulansın ortalama varış süresi, uygulamadan önce ve sonra karşılaştırılır. Kısmi puan: “Halka sorulur.” gibi ölçüsüz bir yol yazan cevap 2 puan alır.",
+     "puan": 4,
+     "puanlama": {
+      "tam_cevap": "Aynı nedenle yaşanan gecikmelerin sayısı ya da ambulansın ortalama varış süresi, uygulamadan önce ve sonra karşılaştırılır.",
+      "kismi": "“Halka sorulur.” gibi ölçüsüz bir yol yazan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Ör. 1 km'den yakın oturan 120 öğrenci için \"yürüyen okul otobüsü\" grupları (açıklamadaki veri); en büyük grup özel araç (220) olduğu için velilere servis ya da araç paylaşımı teşviki.; b) Ör. Yürüyerek gelmek kötü havada zorlaşır; kış aylarında servis indirimiyle desteklenebilir.",
-   "puanlama_anahtari": {
-    "tam": "Tüm bölümler doğru ve gerekçeli: 12 puan.",
-    "kismi": "a) 8 puan; b) 4 puan; eksik ya da gerekçesiz yanıtlara bölüm puanının yarısı verilir.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Yatay sütun grafik: 550 öğrencinin okula geliş biçimi (özel araç 220, servis 180, yürüyerek 90, toplu taşıma 60).",
+    "tur": "grafik",
     "durum": "cizildi",
-    "cizen": "kod (PIL/matplotlib)"
+    "cizen": "belge.py"
    },
    "kod": "T8_3_22_OYSS_03",
    "ogrenme_ciktisi": "T.8.3.22. Metinde ele alınan sorunlara farklı çözümler üretir.",
    "hafta": "2. Tema · sorun ve çözüm",
    "no": 3,
-   "gorsel": "gorseller/T8_3_22_OYSS_03.png"
+   "gorsel": "gorseller/T8_3_22_OYSS_03_v2.png",
+   "gorsel_islev": "Yanıt için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -136,29 +151,33 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okul kantinindeki plastik şişe atığını azaltmak için 3. haftada depozito makinesi kurulmuş, 5. haftada da bütün öğrencilere matara dağıtılmıştır.",
+   "kok": "“Kasabanın son saatçisi Fikret Usta dükkânını kapatıyor. ‘Müşteri var, çırak yok,’ diyor. ‘Gençler gelip iki gün duruyor, on yıl beklemek istemiyorlar.’ Usta gidince kule saatini de onaracak kimse kalmayacak.”",
    "parts": [
     {
      "label": "a",
-     "kok": "İki çözümün etkisini grafikten aldığınız sayılarla karşılaştırınız.",
-     "beklenen": "Depozito makinesi atığı 410'dan 300'e (110 şişe) düşürdü; matara 280'den 150'ye (130 şişe) düşürdü. Matara daha etkili oldu.",
-     "puan": 6
+     "kok": "<b>Metindeki asıl sorunu ve bu sorunun doğuracağı bir sonucu metinden kanıtla yazınız.</b>",
+     "beklenen": "Asıl sorun, zanaatı öğrenecek çırak bulunamamasıdır (“Müşteri var, çırak yok”). Sonuç: Kule saatini onaracak kimsenin kalmaması ya da dükkânın kapanması. Kısmi puan: Sorun 2, kanıt 2, sonuç 2 puandır; sorunu müşteri azlığı diye yazan cevap yalnız sonuçtan puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Asıl sorun, zanaatı öğrenecek çırak bulunamamasıdır (“Müşteri var, çırak yok”). Sonuç: Kule saatini onaracak kimsenin kalmaması ya da dükkânın kapanması.",
+      "kismi": "Sorun 2, kanıt 2, sonuç 2 puandır; sorunu müşteri azlığı diye yazan cevap yalnız sonuçtan puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Mataranın daha etkili olmasının nedenini sorun-çözüm ilişkisi açısından yorumlayınız.",
-     "beklenen": "Depozito, oluşan atığı toplar; matara ise şişe satın alma ihtiyacını, yani sorunun kaynağını ortadan kaldırır.",
-     "puan": 6
+     "kok": "<b>Gençlerin “on yıl beklemek istememesi” gerekçesini dikkate alan bir çözüm öneriniz ve gençlere ne kazandıracağını açıklayınız.</b>",
+     "beklenen": "Örnek: Meslek lisesiyle ortak, altı ayda belge veren kısa saatçilik kursu açılır; genç hem erken belge alır hem çalışırken ücret kazanır. Bekleme süresini kısaltan ya da değerli kılan öneriler kabul edilir. Kısmi puan: Uygun çözüm 3, gence kazancı 3 puandır; gerekçeyi göz ardı eden öneri en çok 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Meslek lisesiyle ortak, altı ayda belge veren kısa saatçilik kursu açılır; genç hem erken belge alır hem çalışırken ücret kazanır. Bekleme süresini kısaltan ya da değerli kılan öneriler kabul edilir.",
+      "kismi": "Uygun çözüm 3, gence kazancı 3 puandır; gerekçeyi göz ardı eden öneri en çok 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Depozito makinesi atığı 410'dan 300'e (110 şişe) düşürdü; matara 280'den 150'ye (130 şişe) düşürdü. Matara daha etkili oldu.; b) Depozito, oluşan atığı toplar; matara ise şişe satın alma ihtiyacını, yani sorunun kaynağını ortadan kaldırır.",
-   "puanlama_anahtari": {
-    "tam": "Tüm bölümler doğru ve gerekçeli: 12 puan.",
-    "kismi": "a) 6 puan; b) 6 puan; eksik ya da gerekçesiz yanıtlara bölüm puanının yarısı verilir.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "resim",
     "tarif": "Çizgi grafik: kantinde haftalık plastik şişe atığı (1. hafta 400, 2. hafta 410, 3. hafta 300 – depozito makinesi, 4. hafta 280, 5. hafta 150 – herkese matara, 6. hafta 140).",
@@ -169,7 +188,8 @@
    "ogrenme_ciktisi": "T.8.3.22. Metinde ele alınan sorunlara farklı çözümler üretir.",
    "hafta": "2. Tema · sorun ve çözüm",
    "no": 4,
-   "gorsel": "gorseller/T8_3_22_OYSS_04.png"
+   "gorsel": null,
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +197,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Okulumuzda teneffüslerde kantin önünde uzun kuyruklar oluşuyor; birçok öğrenci teneffüs bitmeden alışverişini yapamıyor ve derse geç kalıyor.\"\n\nBu soruna yönelik üç farklı çözüm öneren bir yazı yazınız. Her çözümün nasıl uygulanacağını, olası yararını ve zorluğunu belirtiniz. Yazınızın sonunda en uygun gördüğünüz çözümü gerekçesiyle seçiniz.",
+   "kok": "“Köyümüzün gençleri akşamları tek ışıklı yer olan benzin istasyonunda oturuyor. İstasyonun sahibi gürültüden, aileler yol kenarındaki tehlikeden, gençler ise gidecek başka yer olmamasından yakınıyor.”\n\n<b>Bu soruna yönelik birbirinden farklı üç çözüm öneren bir yazı yazınız. Her çözümün hangi tarafın yakınmasını giderdiğini ve bir güçlüğünü belirtiniz; sonunda bir çözümü seçip gerekçelendiriniz.</b>",
    "parts": [],
-   "puan": 53,
-   "beklenen": "Kantin kuyruğu için karşılaştırmalı üç çözüm.",
+   "puan": 52,
+   "beklenen": "Birbirinden farklı türde üç çözüm (örneğin eski okulun gençlik evi yapılması, meydanın aydınlatılması, haftalık film akşamı); her biri için giderdiği yakınma ve bir güçlük; gerekçeli seçim. Puanlama: çözümler 18, yakınmayla ilişkisi 12, güçlükler 9, gerekçeli seçim 8, düzen ve yazım 5 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Üç farklı uygulanabilir çözüm (21); yarar-zorluk (12); gerekçeli seçim (10); yazım (10).",
-    "sifir": "Metin yok."
+    "tam": "Beş ölçütün tamamı: 52 puan.",
+    "kismi": "Aynı çözümün değişik söylenişi tek çözüm sayılır ve 6 puan alır; yalnız yasak öneren çözüm 3 puan; gerekçesiz seçim 3 puan alır.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 140,
    "kod": "T8_3_22_OYSS_05",
    "ogrenme_ciktisi": "T.8.3.22. Metinde ele alınan sorunlara farklı çözümler üretir.",
    "hafta": "2. Tema · sorun ve çözüm",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

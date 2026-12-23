@@ -6,194 +6,134 @@
  "kazanim": "Trafik kurallarına uymanın önemine ilişkin özgün ürünler sentezleyebilme",
  "baslik": "Trafik Kampanyamız",
  "sure": "2 ders saati",
- "bicim": "bireysel",
+ "bicim": "ikili",
  "sayfalar": [
   [
    {
     "tip": "gorsel",
-    "ikon": "isaretle",
-    "yonerge": "Kerem hangi resimde kurala uyuyor? ✓ koy. Kurala uymazsa ne olabilir? Yaz.",
-    "gorseller": [
-     {
-      "yol": "/mnt/project-files/gorseller/hayat_bilgisi/3/HB.3.2.3/HB.3.2.3_V01.png",
-      "kirp": [
-       0.0,
-       0.0,
-       0.5,
-       1.0
-      ],
-      "bos": true,
-      "cevap": "✗"
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/hayat_bilgisi/3/HB.3.2.3/HB.3.2.3_V01.png",
-      "kirp": [
-       0.5,
-       0.0,
-       1.0,
-       1.0
-      ],
-      "bos": true,
-      "cevap": "✓"
-     }
-    ],
-    "gsutun": 50,
-    "gyuk": 26,
-    "satir": 1,
-    "cevap": "2. resim (yeşil ışıkta geçiyor). Kırmızıda geçerse araç çarpabilir."
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "siniflandir",
-    "yonerge": "Hangileri trafikte bizi korur? Altına ✓ koy, ne zaman kullanıldığını yaz.",
-    "gorseller": [
-     {
-      "yol": "/mnt/project-files/gorseller/hayat_bilgisi/3/HB.3.2.3/HB.3.2.3_V02.png",
-      "kirp": [
-       0.0,
-       0.0,
-       0.25,
-       1.0
-      ],
-      "bos": true,
-      "cevap": "✓ bisiklette"
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/hayat_bilgisi/3/HB.3.2.3/HB.3.2.3_V02.png",
-      "kirp": [
-       0.25,
-       0.0,
-       0.5,
-       1.0
-      ],
-      "bos": true,
-      "cevap": "✓ arabada"
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/hayat_bilgisi/3/HB.3.2.3/HB.3.2.3_V02.png",
-      "kirp": [
-       0.5,
-       0.0,
-       0.75,
-       1.0
-      ],
-      "bos": true,
-      "cevap": ""
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/hayat_bilgisi/3/HB.3.2.3/HB.3.2.3_V02.png",
-      "kirp": [
-       0.75,
-       0.0,
-       1.0,
-       1.0
-      ],
-      "bos": true,
-      "cevap": ""
-     }
-    ],
-    "gsutun": 25,
-    "gyuk": 20,
-    "bos_en": 24,
-    "cevap": "Kask (bisiklete binerken) ✓, oto koltuğu ve kemer (arabada) ✓; bisiklet ve top koruyucu değildir."
-   },
-   {
-    "tip": "gorsel",
-    "genislik": "yarim",
     "ikon": "gozle",
-    "yonerge": "Yusuf servisi nerede beklemeli? Doğru resme ✓ koy.",
-    "gorseller": [
-     {
-      "yol": "/mnt/project-files/gorseller/hayat_bilgisi/3/HB.3.2.3/HB.3.2.3_V04.png",
-      "kirp": [
-       0.0,
-       0.0,
-       0.5,
-       1.0
-      ],
-      "bos": true,
-      "cevap": "✗"
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/hayat_bilgisi/3/HB.3.2.3/HB.3.2.3_V04.png",
-      "kirp": [
-       0.5,
-       0.0,
-       1.0,
-       1.0
-      ],
-      "bos": true,
-      "cevap": "✓"
-     }
-    ],
-    "gsutun": 50,
-    "gyuk": 20,
-    "cevap": "2. resim (kaldırımda)"
+    "yonerge": "Kerem’in çevresine bak. İki tehlike bul, her biri için ona birer uyarı yaz.",
+    "gorsel": "gorseller/hayat_bilgisi/3/HB.3.2.3/HB.3.2.3_V05.png",
+    "gyuk": 60,
+    "satir": 3,
+    "cevap": "Taşıt yolunda yürüyor ve topla oynuyor; otobüs yaklaşıyor. Örnek: “Yoldan çık, kaldırıma geç!”, “Topunu parkta oyna!”"
    },
    {
-    "tip": "gorsel",
-    "genislik": "yarim",
-    "ikon": "dusun",
-    "yonerge": "Kerem’e bir uyarı yaz.",
-    "gorsel": "/mnt/project-files/gorseller/hayat_bilgisi/3/HB.3.2.3/HB.3.2.3_V05.png",
-    "gyuk": 24,
-    "satir": 2,
-    "cevap": "“Taşıt yolunda top oynama! Otobüs geliyor, parka git.”"
+    "tip": "tablo",
+    "baslik": [
+     "Afişte ne olmalı?",
+     "Var mı?",
+     "                          Yoksa ne eklersin?                          "
+    ],
+    "satir_yuk": 15,
+    "satirlar": [
+     [
+      "Uzaktan okunan bir başlık",
+      {
+       "cevap": "Yok"
+      },
+      {
+       "cevap": "Örnek: “Geçit varsa oradan geç!”"
+      }
+     ],
+     [
+      "Kuralı anlatan resim",
+      {
+       "cevap": "Var"
+      },
+      {
+       "cevap": "Levha ve geçit var"
+      }
+     ],
+     [
+      "Kuralın nedeni",
+      {
+       "cevap": "Yok"
+      },
+      {
+       "cevap": "Sürücü seni geçitte daha kolay görür."
+      }
+     ]
+    ],
+    "ikon": "yaz",
+    "yonerge": "Ece ile Ayşe’nin afişi yarım kalmış. Afişi incele ve tamamla.",
+    "gorsel": "gorseller/hayat_bilgisi/3/HB.3.2.3/HB.3.2.3_V03.png",
+    "gyuk": 52
    }
   ],
   [
    {
-    "tip": "gorsel",
-    "ikon": "gozle",
-    "yonerge": "Ece ile Ayşe’nin afişine bak. Afişin başlığı boş. Kısa ve dikkat çekici bir slogan yaz.",
-    "gorsel": "/mnt/project-files/gorseller/hayat_bilgisi/3/HB.3.2.3/HB.3.2.3_V03.png",
-    "gyuk": 34,
-    "satir": 1,
-    "cevap": "Örnek: “Yaya geçidi hayat geçidi!”"
-   },
-   {
-    "tip": "adimlar",
-    "ikon": "dusun",
-    "yonerge": "Kendi trafik ürününü planla. Seçeneklerden birini seç: afiş, şiir, slogan, kısa video senaryosu, broşür.",
-    "adimlar": [
-     "Ürünüm: ____________",
-     "Anlatacağım kural: ____________",
-     "Bu kural neden önemli: ____________",
-     "Ürünümü kime göstereceğim: ____________"
-    ]
-   },
-   {
     "tip": "cizim",
-    "ikon": "grup",
-    "rozet": "Grupla",
-    "yonerge": "Planına göre ürününün taslağını hazırla. Grupla birleştirip “Trafik Haftası” kampanyası yapın.",
-    "yuk": 46,
-    "etiket": "Ürün taslağım"
+    "ikon": "ciz",
+    "yonerge": "Kendi afişinin taslağını çiz. Bir kural seç; başlığını, resmini ve nedenini ekle.",
+    "rozet": "Tasarla",
+    "yuk": 78,
+    "etiket": "Taslağım",
+    "cevap": "Öğrenciye özgü. Başlık kısa, resim kurala uygun, neden doğru olmalı."
+   },
+   {
+    "tip": "tablo",
+    "baslik": [
+     "Deneme",
+     "      Arkadaşım ne anladı?      ",
+     "      Neyi değiştireceğim?      "
+    ],
+    "satir_yuk": 34,
+    "satirlar": [
+     [
+      "5 saniye göster, sakla ve sor.",
+      {
+       "cevap": ""
+      },
+      {
+       "cevap": ""
+      }
+     ]
+    ],
+    "ikon": "konus",
+    "rozet": "Dene, düzelt",
+    "yonerge": "Taslağını arkadaşında dene. Sonra düzeltip büyük kâğıda çiz.",
+    "cevap": "Öğrenciye özgü. Arkadaş kuralı söyleyemediyse başlık ya da resim sadeleşir."
    }
   ]
  ],
  "oz_degerlendirme": [
-  "Trafik kurallarını ve önemini açıklayabiliyorum.",
-  "Trafik güvenliği için özgün bir ürün hazırladım.",
-  "Ürünümü arkadaşlarıma tanıttım."
+  "Bir trafik kuralının nedenini açıklayabiliyorum.",
+  "Kuralı anlatan özgün bir afiş hazırladım.",
+  "Arkadaşımın yanıtına göre afişimi geliştirdim."
  ],
  "ogretmen": {
-  "amac": "Öğrenci trafik kurallarına uymanın önemini kavrar ve bu önemi anlatan afiş, slogan, şiir gibi özgün ürünler oluşturur.",
+  "amac": "Öğrenci trafikteki tehlikeyi fark eder, yarım bir afişi ölçütlerle inceler; kendi afişini tasarlar, dener ve geliştirir.",
   "materyal": [
-   "Kartonlar",
-   "Boya kalemleri",
-   "Varsa tablet (video için)"
+   "Büyük kâğıt, boya kalemleri",
+   "Saat"
   ],
   "uygulama": [
-   "Okul çevresindeki trafik sorunlarını konuşarak başlayın.",
-   "1-4. görevlerde her kuralın “neden”ini öğrencinin söylemesini isteyin.",
-   "6-7. görevlerde farklı ürün türlerini teşvik edin; aynı ürünün kopyalanmasını önleyin.",
-   "Ürünleri okul girişinde sergileyin; Trafik ve İlk Yardım Haftası (mayıs ilk hafta) ile ilişkilendirebilirsiniz."
+   "Okul yolunda görülen bir tehlikeyle başlayın.",
+   "1. görevde “Sürücü Kerem’i görüp durabilir mi?” diye sorun.",
+   "2. görevde üç ölçütü öğrencilerle konuşun; kendi afişlerinde de aynı ölçütleri kullanacaklar.",
+   "3. görevde öğrenciler farklı kurallar seçsin: kemer, kask, ışık, geçit, servis bekleme.",
+   "4. görevde afişi gören kişi kuralı kendi sözüyle söylesin. Son ürünleri okul girişine asın."
   ],
   "farklilastirma": {
-   "destek": "Ürün olarak slogan ve resim seçeneği sunun.",
-   "zengin": "Öğrenci kısa bir trafik şiiri ya da video senaryosu yazsın."
+   "destek": "Kuralı ve ilk başlık sözcüğünü verin.",
+   "zengin": "Öğrenci aynı kuralı sürücülere ve küçük çocuklara anlatan iki ayrı başlık yazsın."
   },
-  "olcme": "Öğrenci kuralların önemini gerekçeleriyle anlatabiliyor mu? Ürünü özgün ve mesajı açık mı?"
- }
+  "olcme": "3 düzey: (3) Afiş kuralı ve nedenini açıkça anlatır, denemeden sonra gelişir. (2) Kuralı anlatır, nedeni ya da düzeltmesi eksiktir. (1) Afişte kural yardımla anlaşılır.",
+  "kabul": [
+   "1. görev: Geçidin dışında bulunma ya da otobüse bakmama",
+   "3. görev: Afiş yerine şiirli kart ya da broşür; başlık, resim ve neden bulunmalı"
+  ],
+  "yanilgilar": [
+   {
+    "yanilgi": "Yaya geçidindeysem yola bakmama gerek yok.",
+    "soru": "Sürücü seni görmediyse ne olur?"
+   },
+   {
+    "yanilgi": "Güzel afiş, çok yazılı ve çok renkli olandır.",
+    "soru": "Arkadaşın 5 saniyede hangi cümleyi okuyabildi?"
+   }
+  ]
+ },
+ "etk_sinifi": "E5"
 }

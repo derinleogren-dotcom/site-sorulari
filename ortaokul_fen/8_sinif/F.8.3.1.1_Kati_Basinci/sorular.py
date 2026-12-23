@@ -114,7 +114,7 @@ q("deney_tasarimi","görselli","orta",
 [None,"1 ve 2'deki şişelerde su miktarı aynıdır; değişen, şişenin süngere değen yüzeyidir. Bu çift ağırlığın değil yüzeyin etkisini gösterir.",
  "2 ile 3 arasında hem su miktarı hem şişenin duruşu farklıdır; iki değişken birlikte değiştiğinden ağırlığın etkisi ayrılamaz.",
  "Üç düzenek birlikte alınınca iki değişken birden değişmiş olur; ağırlığın etkisi tek başına görülemez."],
-"Ağırlığın etkisini görmek için şişelerin süngere değen yüzeyi aynı, su miktarı farklı olmalıdır. Görselde 1 ve 3'te şişeler dik durur (tabanları süngere değer); 1 ağzına kadar, 3 yarıya kadar doludur. Dolu şişe süngeri daha çok çökertmiştir. 1-2 çifti en güçlü çeldiricidir; bu çiftte su miktarı aynı olduğundan yalnız yüzey alanının etkisi görülür.","P02")
+"Ağırlığın etkisini görmek için şişelerin süngere değen yüzeyi aynı, su miktarı farklı olmalıdır. Görselde 1 ve 3'te şişeler dik durur (tabanları süngere değer); 1 ağzına kadar, 3 yarıya kadar doludur. 1-2 çifti en güçlü çeldiricidir; bu çiftte su miktarı aynı olduğundan yalnız yüzey alanının etkisi görülür.","P02",kurgu="KG11",islev="Öğrenci şişelerdeki su miktarı ve duruş bilgisini yalnız görselden alır.")
 # 3
 CIZ["P03"]=tablo(["Deneme","Ağırlık (N)","Taban alanı (cm²)","Batma derinliği (cm)"],[["1","10","50","2"],["2","20","50","4"],["3","20","100","2"],["4","30","50","6"]],gen=(5.6,2.0))
 q("hipotez_sinama","tablolu","orta",
@@ -169,15 +169,15 @@ q("gorus_degerlendirme","görselli","orta",
 # 8
 GEM["P08"]=("""Two panels side by side showing a soft, muddy ploughed farm field; the soil is drawn as a cut-away cross-section so the depth of the wheel tracks is visible. Each panel shows the same model of green farm tractor (identical size and body, no trailer, no load), drawn in the same three-quarter rear view so that the width of the rear tyres is clearly visible. Panel 1: the tractor has narrow, tall tyres; the wheels have sunk into the mud to about one quarter of the wheel height, leaving deep narrow ruts behind. Panel 2: the identical tractor has very wide twin tyres on each side, each wheel set clearly about three times as wide as in panel 1; the wheels sink only slightly, leaving shallow wide tracks. The undisturbed field surface is at the same height in both panels. A driver may be seen from behind only. No text, no numbers.""",["1","2"])
 q("gunluk_yasam","uzun şıklı","kolay",
-"Yağışlı geçen bir haftanın ardından bir çiftçi, tarlasını sürmek için kiralayabileceği iki traktörü deniyor ve traktörlerin tarlada bıraktığı izleri görseldeki gibi gözlemliyor. Çiftçi, toprağın sıkışıp verimin düşmesini istemiyor.\n\n**Çiftçinin hangi traktörü seçmesi uygundur ve bunun gerekçesi nedir?**",
-["2. traktör; lastiklerinin toprağa değen yüzeyi büyük olduğundan toprağa daha az basınç uygular.",
- "1. traktör; dar lastikleri toprağa daha küçük kuvvet uyguladığından toprağı daha az sıkıştırır.",
- "2. traktör; geniş lastikleri traktörün ağırlığını azalttığından toprağa daha az basınç uygular.",
+"Yağışlı geçen bir haftanın ardından bir çiftçi, tarlasını sürmek için kiralayabileceği iki traktörü deniyor ve traktörlerin tarlada bıraktığı izleri görseldeki gibi gözlemliyor. Traktörler aynı modeldir ve ek lastiklerin ağırlığı önemsenmeyecek kadar azdır. Çiftçi, toprağın sıkışıp verimin düşmesini istemiyor.\n\n**Çiftçinin hangi traktörü seçmesi uygundur ve bunun gerekçesi nedir?**",
+["2. traktör; çift lastikleri toprağa değen yüzeyi büyüttüğünden toprağa daha az basınç uygular.",
+ "1. traktör; tek lastikleri toprağa daha küçük kuvvet uyguladığından toprağı daha az sıkıştırır.",
+ "2. traktör; çift lastikleri traktörün ağırlığını azalttığından toprağa daha az basınç uygular.",
  "1. traktör; bıraktığı derin iz, toprağa uyguladığı basıncın küçük olduğunu gösterir."],
-[None,"Traktörler aynı modeldir; toprağa uyguladıkları kuvvet (ağırlık) eşittir. Dar lastik basıncı artırır.",
- "Seçim doğru, gerekçe yanlış: lastik genişliği ağırlığı değiştirmez, ağırlığı daha büyük alana dağıtır.",
+[None,"Traktörler aynı modeldir; ağırlıkları eşit kabul edilir. Toprağa değen yüzeyi küçük olan tek lastik basıncı artırır.",
+ "Seçim doğru, gerekçe yanlış: çift lastik ağırlığı azaltmaz, ağırlığı daha büyük alana dağıtır.",
  "Derin iz büyük basıncın göstergesidir; iz derinliği ile basınç ters değil aynı yönde ilişkilidir."],
-"Görseldeki iki traktör aynı modeldir, yani ağırlıkları eşittir; farklı olan lastiklerin genişliğidir. 1. traktörün dar lastikleri çamurda derin iz, 2. traktörün geniş lastikleri sığ iz bırakmıştır; iz derinliği toprağa uygulanan basıncı gösterir. 2. traktör aynı ağırlığı daha büyük alana dağıttığı için toprağı daha az sıkıştırır; C seçeneği doğru traktörü seçse de \"ağırlığı azaltır\" gerekçesi yanlıştır.","P08")
+"Traktörler aynı model olduğundan ağırlıkları eşit kabul edilir; görselde farklı olan, lastiklerin tek ya da çift takılmasıdır. 1. traktörün tek lastikleri çamurda derin iz, 2. traktörün çift lastikleri sığ iz bırakmıştır; iz derinliği toprağa uygulanan basıncı gösterir. 2. traktör aynı ağırlığı daha büyük alana dağıttığı için toprağı daha az sıkıştırır; C seçeneği doğru traktörü seçse de \"ağırlığı azaltır\" gerekçesi yanlıştır.","P08",kurgu="KG8",islev="Öğrenci lastiklerin tek ya da çift olduğu ve iz derinliği bilgisini yalnız görselden alır.")
 # 9
 CIZ["P09"]=kareli([("K",[(1,2),(2,2)],"12 N","#90caf9"),("L",[(4,1),(5,1),(4,2),(5,2)],"12 N","#ffcc80"),
                    ("M",[(7,2),(8,2),(9,2),(10,2)],"24 N","#a5d6a7"),("N",[(12,1),(13,1),(14,1),(12,2),(13,2),(14,2)],"24 N","#ce93d8")],nx=16,ny=4,gen=(6.4,2.4))
@@ -208,14 +208,17 @@ q("karar_tasarim","görselli","zor",
  "K'de kare başına 600 N düşer; küçük tabanın basıncı azaltacağını sanmak ters bir yanılgıdır."],
 "Heykelin 1200 N'luk ağırlığı kaidenin tabanındaki karelere eşit dağılır. Görselde K 2, L 3, M 4, N 6 kare kaplar; kare başına düşen kuvvetler sırasıyla 600, 400, 300 ve 200 N'dur. Sınırı aşmayanlar M ve N'dir; bunlardan tabanı daha küçük olan M seçilir. N de güvenlidir ama gereğinden büyüktür.","P11")
 # 12
-GEM["P12"]=("""Four panels side by side, left to right, each a simple everyday scene on a white background, side view, natural proportions. Panel 1: a hiker walking on deep snow wearing large oval snowshoes; the snowshoes sink only slightly into the snow. Panel 2: a student seen from behind carrying a heavy school backpack with very wide, thick padded shoulder straps. Panel 3: a close-up of a kitchen knife with a very thin, sharp blade edge slicing easily into a loaf of bread on a wooden cutting board. Panel 4: a camel walking on desert sand, with its broad, flat, padded feet clearly visible and leaving shallow footprints. No text, no numbers, no arrows.""",["1","2","3","4"])
-q("olumsuz_kok","görselli","kolay",
-"Bilim müzesindeki \"Tasarımın arkasındaki bilim\" sergisinde rehber, ziyaretçilere görseldeki dört örneği gösteriyor.\n\n**Görseldeki örneklerden hangisinde amaç basıncı azaltmak değildir?**",
-["3. örnek","1. örnek","2. örnek","4. örnek"],
-[None,"Kar ayakkabısı ağırlığı geniş yüzeye yayar; amacı basıncı azaltmaktır.",
- "Geniş askı omuza değen yüzeyi büyütür; amacı basıncı azaltmaktır.",
- "Devenin geniş ayak tabanı kuma batmayı önler; basıncı azaltan bir yapıdır."],
-"Görseldeki 1. örnekte kar ayakkabısı, 2. örnekte geniş çanta askısı, 4. örnekte devenin geniş ayak tabanı aynı ağırlığı daha büyük yüzeye dağıtarak basıncı küçültür. 3. örnekteki bıçağın ağzı çok incedir; ekmeğe değen yüzey çok küçük olduğundan aynı el kuvvetiyle büyük basınç oluşur ve ekmek kolay kesilir. Amacı basıncı artırmak olan tek örnek budur.","P12")
+q("olumsuz_kok","bağlam","kolay",
+"Buz pateni pistinde çalışan Rana, iki patenin üzerinde hareketsiz dururken buzda oluşan izleri inceliyor. Ardından duruşunu ya da üzerindekileri değiştirerek buza uyguladığı basıncın nasıl etkileneceğini düşünüyor.\n\n**Rana'nın yapacağı değişikliklerden hangisi buza uyguladığı basıncı <u>değiştirmez</u>?**",
+["Ayaklarını yana açıp yine iki paten üzerinde durması",
+ "Bir patenini kaldırıp öteki paten üzerinde durması",
+ "Eline ağır bir kupa alıp iki paten üzerinde durması",
+ "Patenlerini çıkarıp düz tabanlı ayakkabıyla durması"],
+[None,"Ağırlık aynı kalırken buza değen yüzey yarıya iner; basınç artar.",
+ "Buza değen yüzey aynı kalırken buza etki eden ağırlık artar; basınç büyür.",
+ "Düz taban, paten demirinden çok daha geniş bir yüzeyle buza değer; basınç azalır."],
+"Buza uygulanan basınç, etki eden ağırlığa ve buza değen yüzeye bağlıdır. Rana ayaklarını yana açtığında ne ağırlığı ne de iki paten demirinin buza değen yüzeyi değişir; basınç aynı kalır. Tek patene geçmek yüzeyi küçültür, kupa almak ağırlığı artırır, ayakkabı giymek ise yüzeyi büyütür; üçü de basıncı değiştirir.",kurgu="KG2")
+
 # 13
 GEM["P13"]=("""One close-up panel, side view. A wooden hexagonal pencil is held horizontally and squeezed between the tip of a left index finger and the tip of a right index finger (only the two fingertips and part of the fingers are visible). The pencil's LEFT end is the sharpened conical point, the RIGHT end is the flat, unsharpened end. The left fingertip shows a small but clearly deep, pointed dent where the pencil tip presses; the right fingertip shows a wide, very shallow flat dent. Make the difference in dent depth clearly visible. No text, no numbers, no arrows.""",["Sol parmak","Sağ parmak"])
 q("deney_yorumlama","uzun şıklı","kolay",
@@ -256,14 +259,18 @@ q("oran_karsilastirma","görselli","zor",
  "Basıncı taban alanıyla doğru orantılı sanan yanılgıdır; taban küçülünce basınç artar."],
 "Görselde K, L ve M'nin her biri dört küpten oluşur; ağırlıkları eşittir (20 N). K'de dört küpün tamamı süngere değer, M'de ise yalnız en alttaki tek küp değer; M'nin taban alanı K'ninkinin dörtte biridir. Ağırlık aynıyken taban alanı dörtte birine inerse basınç 4 katına çıkar. \"Eşit\" seçeneği, ağırlık eşitliğini basınç eşitliği sanan öğrencinin yanılgısıdır.","P16")
 # 17
-CIZ["P17"]=cubuk(["1. model","2. model","3. model","4. model"],[2.4,1.2,3.6,.6],"Kumdaki iz derinliği (cm)",renk="#8d6e63",ylim=(0,4.2))
-q("grafik_yorumlama","grafikli","kolay",
-"Ayakkabı firmasında çalışan bir mühendis, aynı kişiye dört farklı modeldeki ayakkabıyı sırayla giydiriyor. Kişi ıslak kumda hareketsiz durduğunda bıraktığı izin derinliğini ölçüp grafiğe aktarıyor.\n\n**Grafiğe göre tabanının kuma değen yüzeyi en büyük olan ayakkabı hangisidir?**",
-["4. model","3. model","1. model","2. model"],
-[None,"En derin izi bırakan modeldir; tabanı en büyük değil en küçük olandır.",
- "İz derinliği 2,4 cm ile ortalarda kalır; tabanı en büyük olan model değildir.",
- "İkinci en sığ izi bırakır; 4. modelden daha küçük bir tabana sahiptir."],
-"Ayakkabıları giyen kişi aynı olduğundan ağırlık her denemede eşittir; iz derinliğini yalnız tabanın kuma değen yüzeyi değiştirir. Grafikte en sığ iz 0,6 cm ile 4. modele aittir; aynı ağırlığı en geniş yüzeye yayan ayakkabı budur. En derin izi (3,6 cm) bırakan 3. model ise en küçük tabana sahiptir; derin izi büyük tabanla ilişkilendirmek ters bir yorumdur.","P17")
+CIZ["P71"]=vir((lambda ax:(ax.plot([0,1,2,3,4,4,5,6,7,8],[1,2,3,4,5,2.5,3,3.5,4,4.5],"-o",ms=4,lw=2,color="#1565c0"),ax.set_xlabel("Zaman (dakika)",fontsize=9.5),ax.set_ylabel("Süngerin çökme miktarı (cm)",fontsize=9.5),ax.set_xticks(range(9)),ax.set_ylim(0,6),ax.grid(alpha=.35),ax.spines[["top","right"]].set_visible(False)),(5.2,3)))
+q("grafik_yorumlama","grafikli","zor",
+"Bir laboratuvarda kalın ve esnek bir süngerin üzerine konan kova, musluktan sabit hızla akan suyla dolduruluyor. Süngerin çökme miktarı sürekli ölçülüyor. Dördüncü dakikada görevli düzenekte tek bir değişiklik yapıyor.\n\n**Grafikteki değişime göre görevlinin yaptığı işlem hangisi olabilir?**",
+["Kovanın altına, kovanın tabanından geniş bir tahta koymuştur.",
+ "Kovadaki suyun yarısını boşaltıp aynı hızla doldurmayı sürdürmüştür.",
+ "Musluğu biraz daha açarak suyun akış hızını artırmıştır.",
+ "Musluğu kapatıp kovayı süngerin üzerinde bekletmiştir."],
+[None,"Su boşaltılsaydı çökme azalırdı ama taban aynı kaldığı için çökme sonra eski hızıyla, dakikada 1 cm artardı.",
+ "Akış hızının artması çökmeyi birden azaltmaz; çizginin daha dik yükselmesine yol açardı.",
+ "Musluk kapansaydı ağırlık değişmez, grafik dördüncü dakikadan sonra yatay ilerlerdi."],
+"Grafikte ilk dört dakikada çökme dakikada 1 cm artmış, dördüncü dakikada 5 cm'den 2,5 cm'ye inmiş, sonra dakikada 0,5 cm artmıştır. Çökmenin birden yarıya inmesi ve aynı su eklendiği hâlde daha yavaş artması, ağırlığın daha büyük bir yüzeye dağıldığını gösterir. Bunu kovanın altına geniş tahta konması sağlar. B seçeneğinde ani azalma açıklanır ama sonraki yavaş artış açıklanamaz.","P71",kurgu="KG17",islev="Öğrenci çökmenin zamanla değişimi bilgisini yalnız görselden alır.")
+
 # 18
 GEM["P18"]=("""Two panels side by side, side view, each showing a dump truck parked on a freshly laid, still-soft black asphalt road; the asphalt is drawn as a cut-away cross-section so the depth of the wheel dents is visible. Both trucks have the same cab and the same cargo body design. Panel 1: a truck with 3 axles (3 wheels visible on this side); its open cargo bed is filled with grey gravel only to about one third of its height. Panel 2: a longer truck of the same design with 5 axles (5 wheels visible on this side); its cargo bed is filled with gravel completely to the top, heaped. All wheels and tyres in both trucks are identical in size and width. The wheels of both trucks sink to exactly the same small depth into the soft asphalt. No driver details, no text, no numbers.""",["1","2"])
 q("varsayim","bağlam","orta",
@@ -411,13 +418,17 @@ q("gorus_degerlendirme","tablolu","zor",
  "Hira'nın yorumu bilimsel olarak doğru olsa da bu tablodaki verilerle doğrudan gösterilemez."],
 "Doruk için alanı aynı olan 1 ve 2. denemelere bakılır: ağırlık 400 N'dan 800 N'a çıkınca batma 5 cm'den 10 cm'ye çıkmıştır. Feyza için ağırlığı aynı olan 1 ve 3. denemelere bakılır: alan iki katına çıkınca batma 5 cm'den 2,5 cm'ye inmiştir. Hira'nın yorumu için ağırlığı ve alanı birlikte iki katına çıkan bir çift gerekir; 1 ve 4. denemelerde ağırlık iki, alan dört katına çıktığı için bu yorum tablodan doğrudan desteklenemez.","P32")
 # 33
-q("hipotez_sinama","bağlam","kolay",
-"Ömer, kış tatilinde \"Kar ayakkabısının tabanı ne kadar genişse kişi karda o kadar az batar.\" hipotezini kuruyor ve bunu sınamak için bir deney planlıyor.\n\n**Ömer'in hipotezindeki bağımsız değişken hangisidir?**",
-["Kar ayakkabısı tabanının genişliği","Kişinin karda batma derinliği","Kişinin ağırlığı","Karın sıcaklığı"],
-[None,"Batma derinliği, taban genişliğine bağlı olarak değişen bağımlı değişkendir.",
- "Hipotezde ağırlıktan söz edilmez; deneyde sabit tutulması gereken kontrol değişkenidir.",
- "Karın sıcaklığı hipotezde yer almaz; sabit tutulması gereken bir koşuldur."],
-"Bağımsız değişken, araştırmacının bilerek değiştirdiği değişkendir. Ömer'in hipotezinde değiştirilecek olan kar ayakkabısı tabanının genişliği, buna bağlı olarak gözlenecek olan ise karda batma derinliğidir. B seçeneği bağımlı değişkendir; kişinin ağırlığı ise deneyde sabit tutulması gereken bir kontrol değişkenidir.")
+q("hipotez_sinama","bağlam","orta",
+"Fosil bilimci Nil, eskiden çamur olan aynı kaya tabakasında iki dinozorun ayak izlerini buluyor. İki dinozor da iz bırakırken tek ayağının üzerinde durmuştur. İzlerin derinlikleri eşittir; 1. izin alanı 2. izinkinin iki katıdır. Nil'in yardımcısı \"Derinlikler eşit olduğuna göre dinozorların ağırlıkları da eşittir.\" hipotezini kuruyor.\n\n**Bulgular bu hipotez hakkında ne gösterir?**",
+["Hipotez çürür; 1. izi bırakan dinozor daha ağırdır.",
+ "Hipotez çürür; 2. izi bırakan dinozor daha ağırdır.",
+ "Hipotez desteklenir; iki dinozor eşit ağırlıktadır.",
+ "Hipotez sınanamaz; iki dinozorun boyu bilinmemektedir."],
+[None,"Küçük iz alanı, eşit basınç için daha küçük ağırlığın yettiğini gösterir; ilişki ters kurulmuştur.",
+ "Eşit derinlik eşit basınç demektir; alanlar farklı olduğu için ağırlıklar eşit olamaz.",
+ "Ağırlıkları karşılaştırmak için iz derinliği ile iz alanı yeterlidir; boy bilgisi gerekmez."],
+"Aynı çamurda eşit derinlikte iz bırakan iki dinozor çamura eşit basınç uygulamıştır. 1. izin alanı iki kat büyük olduğundan, aynı basıncı oluşturmak için 1. dinozorun ağırlığı da iki kat büyük olmalıdır. Ağırlıklar farklı çıktığı için hipotez çürür. C seçeneği eşit basıncı eşit ağırlık sanan öğrencinin seçimidir.",kurgu="KG6")
+
 # 34
 CIZ["P34"]=cizgi2([1,2,3,4,5],[[1,2,3,4,5],[3,6,9,12,15]],["Geniş yüzü üzerinde","Dar yüzü üzerinde"],"Üst üste konan takoz sayısı","Süngerin ezilmesi (mm)",ylim=(0,17))
 q("grafik_yorumlama","grafikli","orta",
@@ -457,23 +468,23 @@ q("gunluk_yasam","öncüllü","kolay",
 ONC,["III de ağırlığı çok sayıda tekerleğe yayarak basıncı azaltır.","Delgecin keskin kenarları kâğıda değen yüzeyi küçültür; amaç basıncı artırmaktır.",None,"Delgecin keskin uçları basıncı artırmak içindir; I de basıncı azaltan bir uygulamadır."],
 "I'de geniş paletler iş makinesinin ağırlığını büyük bir yüzeye dağıtarak zemine batmayı önler. III'te çok sayıda tekerlek tırın ağırlığını daha büyük toplam yüzeye yayar ve yola uygulanan basıncı küçültür. II'de ise delgecin keskin kenarları kâğıda değen yüzeyi küçültür; aynı el kuvvetiyle büyük basınç oluşturarak kâğıdı kolay deler.",None,sira=True,dogru="I ve III")
 # 38
-CIZ["P38"]=kareli([("X",[(1,1),(1,2),(2,1)],"30 N","#ffe082"),("Y",[(5,1),(5,2)],"30 N","#80cbc4"),("Z",[(8,1),(9,1),(10,1),(8,2),(9,2),(10,2)],"60 N","#f48fb1")],nx=12,ny=4,gen=(5.4,2.4))
 q("oran_karsilastirma","öncüllü","zor",
-"Bir bahçe mimarı, parktaki üç beton saksının zemine oturan tabanlarını eşit karelere bölünmüş plana çiziyor ve her saksının ağırlığını yazıyor. Plana bakan stajyeri şu yorumları yapıyor:\n\nI. Y'nin zemine uyguladığı basınç X'inkinden büyüktür.\nII. X ile Z'nin zemine uyguladığı basınçlar eşittir.\nIII. Z en ağır saksı olduğu için zemine en büyük basıncı uygular.\n\n**Stajyerin yorumlarından hangileri doğrudur?**",
-ONC,["X ve Z'de bir kareye 10 N düşer; II de doğrudur.",None,"Z en ağırdır ama tabanı da en büyüktür; Y'den daha küçük basınç uygular.","I de doğrudur; ayrıca III, en ağır cismin en büyük basıncı uygulayacağı yanılgısına dayanır."],
-"Görselde X 3 kare, Y 2 kare, Z 6 kare kaplar. Kare başına düşen kuvvet X için 30/3 = 10 N, Y için 30/2 = 15 N, Z için 60/6 = 10 N'dur. Buna göre Y'nin basıncı X'inkinden büyüktür (I doğru), X ile Z'nin basınçları eşittir (II doğru). Z en ağır saksı olsa da tabanı da en geniş olduğundan basıncı Y'ninkinden küçüktür; III yanlıştır.","P38",sira=True,dogru="I ve II")
+"Sahne görevlisi Tolga, üç özdeş ayağı olan bir hoparlörün ahşap sahneyi çizmemesi için değişiklikler planlıyor. Ayakların ve eklenecek parçaların ağırlığı önemsenmeyecek kadar azdır. Tolga şu öngörüleri yazıyor:\n\nI. Her ayağın altına, ayak tabanının iki katı alanda sert plaka konursa sahneye uygulanan basınç yarıya iner.\nII. Hoparlöre aynı ayaklardan üç tane daha takılırsa basınç yarıya iner.\nIII. Özdeş ikinci hoparlör birincinin yanına, kendi ayakları üzerine konursa basınç iki katına çıkar.\n\n**Tolga'nın öngörülerinden hangileri doğrudur?**",
+ONC,["II de doğrudur; ayak sayısı iki katına çıkınca ağırlık iki kat büyük yüzeye dağılır.",None,"III yanlıştır; ikinci hoparlör ağırlıkla birlikte sahneye değen yüzeyi de iki katına çıkarır.","I de doğrudur; ayrıca III'te yalnız ağırlığın arttığı düşünülmüş, yüzey unutulmuştur."],
+"Plakalar sahneye değen toplam yüzeyi iki katına çıkarır; ağırlık aynı kaldığından basınç yarıya iner, I doğrudur. Üç ayak daha takılınca da toplam yüzey iki katına çıkar, II doğrudur. İkinci hoparlör eklenince ağırlık da yüzey de iki katına çıkar; basınç değişmez, III yanlıştır.",sira=True,dogru="I ve II",kurgu="KG5")
+
 # 39
 GEM["P39"]=("""Two panels side by side showing a school sandbox with damp sand drawn as a cut-away cross-section so the depth of the bricks in the sand is visible. Identical red clay bricks are used, drawn with clear proportions (length twice the width, width twice the thickness). Panel 1: a single brick standing upright on its smallest end face, sunk into the sand to a clearly visible depth. Panel 2: two identical bricks stacked on top of each other, both lying flat on their largest face; the bottom brick has sunk into the sand to exactly the SAME depth as the brick in panel 1. No people, no text, no numbers.""",["1","2"])
 q("hata_bulma","görselli","orta",
-"Batu, ağırlığın katı basıncına etkisini araştırmak için özdeş tuğlalarla görseldeki iki düzeneği kuruyor. Batma derinliklerinin eşit çıktığını görünce \"Ağırlık, katı basıncını etkilemez.\" sonucuna varıyor.\n\n**Batu'nun vardığı sonucun hatalı olmasının nedeni hangisidir?**",
-["İki düzenekte tuğlaların kuma değen yüzleri farklı olduğundan ağırlığın etkisi tek başına incelenmemiştir.",
+"Batu, ağırlığın katı basıncına etkisini araştırmak için özdeş tuğlalarla görseldeki iki düzeneği kuruyor. Batma derinliklerinin birbirine çok yakın çıktığını görünce \"Ağırlık, katı basıncını etkilemez.\" sonucuna varıyor.\n\n**Batu'nun vardığı sonucun hatalı olmasının nedeni hangisidir?**",
+["Kuma değen yüzler farklı olduğundan ağırlığın etkisi tek başına görülemez.",
  "İki düzenekte aynı kum kullanıldığından zeminin etkisi görülememiştir.",
  "Tuğlaların batma derinliği yerine yükseklikleri ölçülmesi gerekirdi.",
  "Tuğlalar özdeş olduğundan iki düzenekteki ağırlıklar da eşittir."],
 [None,"Aynı kumun kullanılması doğru bir uygulamadır; zemin kontrol değişkenidir.",
  "Tuğlaların yüksekliği deneyin sonucu değildir; basıncın etkisi batma derinliğinden anlaşılır.",
  "2. düzenekte iki tuğla vardır; ağırlık 1. düzenektekinin iki katıdır."],
-"Görselde 1. düzenekte tek tuğla en küçük yüzü üzerinde dik durur; 2. düzenekte iki tuğla en geniş yüzleri üzerinde üst üste yatar. Ağırlık iki katına çıkmış ama kuma değen yüzey de büyümüştür; iki etki birbirini dengelediği için derinlikler eşit çıkmıştır. Ağırlığın etkisini görmek için tuğlaların kuma aynı yüzleriyle değmesi gerekirdi; D seçeneği 2. düzenekteki ikinci tuğlayı gözden kaçırır.","P39")
+"Görselde 1. düzenekte tek tuğla dar bir yüzü üzerinde dik durur; 2. düzenekte iki tuğla daha geniş yüzleri üzerinde üst üste yatar. Ağırlık iki katına çıkmış ama kuma değen yüzey de büyümüştür; biri basıncı artırırken öteki azalttığı için derinlikler birbirine yakın çıkmıştır. Ağırlığın etkisini görmek için tuğlaların kuma aynı yüzleriyle değmesi gerekirdi; D seçeneği 2. düzenekteki ikinci tuğlayı gözden kaçırır.","P39",kurgu="KG4",islev="Öğrenci tuğla sayısı ve tuğlaların duruşu bilgisini yalnız görselden alır.")
 # 40
 CIZ["P40"]=cizgi2([20,40,80,160],[[8,4,2,1]],["15 N"],"Taban alanı (cm²)","İz derinliği (mm)",baslik="Cismin ağırlığı tüm denemelerde 15 N",stil=("-o",),ylim=(0,9))
 q("olumsuz_kok","grafikli","zor",
@@ -510,23 +521,36 @@ q("gorus_degerlendirme","bağlam","kolay",
  "Çınar'ın ifadesi de doğrudur; Melis'in söylediğinin nedeni zaten budur."],
 "Basınç, yüzeye dik etki eden kuvvetin o yüzeyin büyüklüğüne göre ne kadar yoğunlaştığını anlatır; kuvvetle aynı kavram değildir. Çınar'ın dediği gibi aynı kuvvet küçük yüzeyde büyük, büyük yüzeyde küçük basınç oluşturur. Melis de haklıdır: bir tuğlayı farklı yüzü üzerine çevirmek ağırlığı değiştirmeden basıncı değiştirir. Yağmur'un ifadesi \"basınç ile kuvvet aynıdır\" yanılgısını yansıtır.")
 # 44
-CIZ["P44"]=cubuk(["Uç: 1 mm","Uç: 2 mm","Uç: 3 mm","Uç: 4 mm"],[24,12,8,6],"Tahtaya girme derinliği (mm)",renk="#9e9e9e",ylim=(0,28))
-q("grafik_yorumlama","grafikli","kolay",
-"Bir marangoz, uç genişlikleri farklı dört çiviyi aynı tahtaya, aynı çekiçle ve eşit sayıda vuruşla çakıyor. Çivilerin tahtaya girme derinliklerini grafikte gösteriyor.\n\n**Grafiğe göre en sivri uçlu çivi, en küt uçlu çiviye göre kaç kat derine girmiştir?**",
-["4 kat","2 kat","3 kat","6 kat"],
-[None,"1 mm ve 2 mm'lik uçlar karşılaştırılmıştır; en küt uç 4 mm'liktir.",
- "24 mm ile 8 mm karşılaştırılmıştır; 8 mm, 3 mm'lik ucun değeridir.",
- "En küt çivinin girme derinliği (6 mm) oran sanılmıştır."],
-"Grafikte en sivri (1 mm) uçlu çivi 24 mm, en küt (4 mm) uçlu çivi 6 mm girmiştir; 24, 6'nın 4 katıdır. Çekiç ve vuruş sayısı aynı olduğundan çivilere etki eden kuvvet eşittir; fark, kuvvetin etki ettiği uç yüzeyinin büyüklüğünden gelir. 3 kat cevabını veren öğrenci en küt çiviyi 3 mm'lik uçla karıştırmıştır.","P44")
+def _dort(ax):
+    X=[0,1,2,3,4]
+    for i,Yk in enumerate([[0,1,2,3,4],[1,1.75,2.5,3.25,4],[2.5]*5,[4,3.25,2.5,1.75,1]]):
+        x0=(i%2)*7.6; y0=-(i//2)*6.6
+        ax.annotate("",(x0+5,y0),(x0,y0),arrowprops=dict(arrowstyle="-|>",lw=1.3)); ax.annotate("",(x0,y0+4.8),(x0,y0),arrowprops=dict(arrowstyle="-|>",lw=1.3))
+        ax.plot([x0+a for a in X],[y0+b for b in Yk],lw=2.2,color="#c62828")
+        ax.text(x0+2.5,y0-.35,"Çuval sayısı",ha="center",va="top",fontsize=9); ax.text(x0-.3,y0+2.3,"Basınç",ha="right",va="center",rotation=90,fontsize=9)
+        ax.text(x0+4.4,y0+4.6,str(i+1),fontsize=12,weight="bold",ha="center",va="center"); ax.text(x0-.15,y0-.1,"0",fontsize=8.5,ha="right",va="top")
+    ax.set_xlim(-1.3,13); ax.set_ylim(-7.7,5.2); ax.axis("off")
+CIZ["P72"]=(_dort,(5.4,4))
+q("grafik_yorumlama","grafikli","orta",
+"Bir yem deposunda işçi, ahşap bir paleti beton zemine koyuyor. Ardından eşit ağırlıktaki çuvalları tek tek paletin üzerine diziyor. Depo sorumlusu, paletin zemine uyguladığı basıncın çuval sayısına göre değişimini gösteren grafiği arıyor.\n\n**Depo sorumlusunun seçmesi gereken grafik hangisidir?**",
+["1","2","3","4"],
+["Palet boşken de ağırlığı nedeniyle zemine basınç uygular; çizgi sıfırdan başlayamaz.",None,
+ "Paletin zemine değen yüzeyi değişmez ama ağırlık her çuvalla artar; basınç sabit kalamaz.",
+ "Çuval eklendikçe ağırlık artar; basınç azalmaz, büyür."],
+"Paletin zemine değen yüzeyi değişmediği için basınç yalnız toplam ağırlığa bağlı olarak değişir. Eşit ağırlıktaki her çuval basıncı aynı miktarda artırır; çizgi düzgün biçimde yükselir. Çuval yokken paletin kendi ağırlığı zemine basınç uyguladığından çizgi sıfırın üzerinden başlar. 1. grafiği seçen öğrenci paletin ağırlığını unutmuştur.","P72",sira=True,dogru="2",kurgu="KG7",islev="Öğrenci grafiklerin biçimi ve başlangıç noktası bilgisini yalnız görselden alır.")
+
 # 45
-CIZ["P45"]=duzenek([dict(w=.5,kupler=[(0,0),(0,1),(0,2)],et="K",c="#ef9a9a"),dict(w=.5,kupler=[(0,0),(1,0),(0,1),(1,1),(0,2),(1,2)],et="L",c="#ef9a9a"),dict(w=.5,kupler=[(0,0),(1,0),(2,0)],et="M",c="#ef9a9a")],zemin="hamur",olc=False,gen=(5.6,2.8))
-q("oran_karsilastirma","görselli","zor",
-"Bir okul öncesi öğretmeni, özdeş plastik küplerle görseldeki K, L ve M kulelerini kuruyor ve bunları kalın bir köpük minderin üzerine koyuyor.\n\n**Kulelerin köpüğe uyguladığı basınçlar arasındaki ilişki hangisidir?**",
-["K = L > M","L > K > M","L > K = M","K > L > M"],
-[None,"L en ağır kule olduğu için basıncı en büyük sanılmıştır; L'nin tabanı da K'ninkinin iki katıdır.",
- "K ve M'nin ağırlıkları eşit olduğu için basınçları eşit sanılmıştır; tabanları farklıdır.",
- "L'nin ağırlığının da K'ninkinin iki katı olduğu gözden kaçırılmıştır."],
-"Görselde K üç küpten oluşur ve köpüğe bir küp tabanıyla değer; L altı küplüdür ve iki küp tabanıyla değer; M üç küplüdür ve üç küp tabanıyla değer. Bir taban küpüne düşen küp sayısı K'de 3, L'de 3, M'de 1'dir. Buna göre K ile L'nin basınçları eşit, M'ninki bunlardan küçüktür. L > K > M seçeneği yalnız ağırlığa bakan öğrencinin seçeceği çeldiricidir.","P45")
+q("oran_karsilastirma","bağlam","zor",
+"Bir uzay ajansı, gezegen araştırma aracını kum pistinde deniyor. 150 N ağırlığındaki araçta altı tekerlek vardır ve her tekerleğin kuma değen yüzeyi 25 cm²'dir. Araca yeni cihazlar eklenince ağırlığı 300 N oluyor. Mühendisler, aracın kuma uyguladığı basıncın eski değerinde kalmasını istiyor.\n\n**Mühendislerin araca takması gereken tekerlekler hangisidir?**",
+["Kuma değen yüzeyi 50 cm² olan altı tekerlek",
+ "Kuma değen yüzeyi 50 cm² olan üç tekerlek",
+ "Kuma değen yüzeyi 25 cm² olan sekiz tekerlek",
+ "Kuma değen yüzeyi 100 cm² olan altı tekerlek"],
+[None,"Toplam yüzey yine 150 cm² olur; ağırlık iki katına çıktığı için basınç da iki katına çıkar.",
+ "Toplam yüzey 200 cm² olur; 300 N için gereken 300 cm²'ye ulaşılamaz.",
+ "Toplam yüzey 600 cm² olur; basınç eski değerinin yarısına iner, aynı kalmaz."],
+"İlk durumda toplam yüzey 6 × 25 = 150 cm²'dir ve her 1 cm²'ye 1 N düşer. Ağırlık 300 N olunca basıncın değişmemesi için toplam yüzey de iki katına, 300 cm²'ye çıkmalıdır. 50 cm²'lik altı tekerlek 6 × 50 = 300 cm² sağlar. B seçeneği tek tekerleğin yüzeyini büyütür ama tekerlek sayısını azalttığı için toplam yüzey değişmez.",kurgu="KG5")
+
 # 46
 GEM["P46"]=("""Two panels side by side. In each, an identical slab of soft grey modelling clay lies on a table, drawn as a cut-away cross-section so the depth of the imprint is visible. Above each slab, a football boot is shown lifted just after being pressed into the clay, sole facing down, side view. Panel 1: a boot with a completely flat rubber sole; the clay shows a wide, very shallow sole-shaped imprint. Panel 2: a boot of the same size with six short conical studs under the sole; the clay shows six narrow, clearly deep holes and no imprint of the flat part of the sole. No people, no text, no numbers.""",["1","2"])
 q("hipotez_sinama","görselli","orta",
@@ -614,11 +638,11 @@ o("deney_yorumlama","orta",
 CIZ["P53"]=cizgi2([10,20,30,40],[[4,8,12,16],[2,4,6,8],[1,2,3,4]],["1. taban","2. taban","3. taban"],"Cismin ağırlığı (N)","Batma derinliği (cm)",stil=("-o","-s","-^"),ylim=(0,17))
 o("grafik_yorumlama","zor",
 "Bir öğrenci, aynı cismin altına üç farklı taban takıp cismin üzerine yük ekleyerek her ağırlıkta kuma batma derinliğini ölçüyor ve grafiği çiziyor.",
-[("Hangi tabanın alanı en küçüktür? Grafikten bir veriyle gerekçelendiriniz.","1. taban; örneğin 20 N'da 1. taban 8 cm, 2. taban 4 cm, 3. taban 2 cm batmıştır. Aynı ağırlıkta en çok batan tabanın alanı en küçüktür.",2,
+[("Alanı en küçük olan tabanı bulunuz ve grafikten bir veriyle gerekçelendiriniz.","1. taban; örneğin 20 N'da 1. taban 8 cm, 2. taban 4 cm, 3. taban 2 cm batmıştır. Aynı ağırlıkta en çok batan tabanın alanı en küçüktür.",2,
   "\"1. taban\" cevabını verip grafikten değer okumadan yalnız \"en dik çizgi\" diyen cevap 1 puan."),
- ("2. tabanın alanı 50 cm² ise 1. ve 3. tabanların alanları kaç cm²'dir? Açıklayınız.","1. taban 25 cm², 3. taban 100 cm². Aynı ağırlıkta 1. taban 2. tabanın iki katı derine battığı için alanı yarısıdır; 3. taban yarısı kadar battığı için alanı iki katıdır.",3,
+ ("2. tabanın alanı 50 cm² olduğuna göre 1. ve 3. tabanların alanlarını nasıl bulduğunuzu göstererek yazınız.","1. taban 25 cm², 3. taban 100 cm². Aynı ağırlıkta 1. taban 2. tabanın iki katı derine battığı için alanı yarısıdır; 3. taban yarısı kadar battığı için alanı iki katıdır.",3,
   "İki alanı da doğru bulup gerekçe yazmayan cevap 2 puan; alanlardan yalnız birini doğru bulan ya da ilişkiyi ters kurup 100 ve 25 cm² diyen cevap 1 puan."),
- ("3. tabanlı cismin, 10 N'luk 1. tabanlı cisimle aynı derinlikte batması için ağırlığı kaç N olmalıdır?","40 N. 10 N'luk cisim 1. tabanla 4 cm batar; grafikte 3. tabanın 4 cm'lik batması 40 N'a karşılık gelir.",2,
+ ("3. tabanlı cismin, 10 N'luk 1. tabanlı cisimle aynı derinlikte batması için gereken ağırlığını grafikten bulunuz.","40 N. 10 N'luk cisim 1. tabanla 4 cm batar; grafikte 3. tabanın 4 cm'lik batması 40 N'a karşılık gelir.",2,
   "Grafikten 1. tabanın 10 N'daki derinliğini (4 cm) doğru okuyup 3. taban için yanlış değer bulan cevap 1 puan.")],"P53")
 # O4
 GEM["P54"]=("""Three panels side by side showing the same mountain hiker (same person, same clothes, same large backpack) standing still on deep fresh snow; the snow is drawn as a cut-away cross-section so the sinking depth is visible. Panel 1: wearing ordinary hiking boots, he has sunk into the snow up to the knees. Panel 2: wearing wide oval snowshoes, he has sunk only to the ankles. Panel 3: wearing long cross-country skis, he has sunk only a few centimetres, the skis barely below the snow surface. The undisturbed snow surface is at the same height in all panels. No text, no numbers.""",["1","2","3"])
@@ -626,36 +650,37 @@ o("gunluk_yasam","kolay",
 "Görselde aynı dağcının karda üç farklı ekipmanla dururken bıraktığı izler gösterilmiştir.",
 [("Dağcının kara uyguladığı basınçları büyükten küçüğe sıralayınız ve sıralamayı neye göre yaptığınızı yazınız.","1 > 2 > 3. Sıralama, görseldeki batma derinliğine göre yapılır; en çok 1'de (dizlerine kadar), en az 3'te (kayaklarla) batmıştır.",2,
   "Sıralamayı doğru verip ölçütü (batma derinliği) belirtmeyen cevap 1 puan."),
- ("Üç durumda dağcının kara uyguladığı kuvvet için ne söylenebilir? Neden?","Eşittir; çünkü aynı kişi aynı çantayla durmaktadır, kara uygulanan kuvvet dağcının (ve yükünün) ağırlığıdır ve ekipman bu ağırlığı değiştirmez.",2,
+ ("Üç durumda dağcının kara uyguladığı kuvvetleri karşılaştırınız ve gerekçenizi yazınız.","Eşittir; çünkü aynı kişi aynı çantayla durmaktadır, kara uygulanan kuvvet dağcının (ve yükünün) ağırlığıdır ve ekipman bu ağırlığı değiştirmez.",2,
   "\"Eşittir\" deyip gerekçe yazmayan cevap 1 puan; kayakla kuvvetin azaldığını söyleyen cevap 0 puan."),
- ("Dağcı sırt çantasını bırakıp 1. durumdaki botlarla yürüseydi batma derinliği nasıl değişirdi? Açıklayınız.","Azalırdı; çantayı bırakınca kara uygulanan ağırlık azalır, botların kara değen yüzeyi ise aynı kalır, bu nedenle basınç küçülür.",2,
+ ("Dağcı sırt çantasını bırakıp 1. durumdaki botlarla yürüseydi batma derinliğinin nasıl değişeceğini nedeniyle açıklayınız.","Azalırdı; çantayı bırakınca kara uygulanan ağırlık azalır, botların kara değen yüzeyi ise aynı kalır, bu nedenle basınç küçülür.",2,
   "\"Azalır\" deyip yalnız ağırlığın azaldığını ya da yalnız yüzeyin aynı kaldığını belirten cevap 1 puan.")],"P54")
 # O5
 CIZ["P55"]=tablo(["Deneme","Ağırlık (N)","Kuma değen yüz (cm²)","Kumun durumu","Batma (cm)"],[["1","20","100","ıslak","2,0"],["2","40","100","kuru","1,5"],["3","60","150","ıslak","4,0"]],gen=(6,1.7))
 o("hata_bulma","zor",
 "Ağırlığın katı basıncına etkisini incelemek isteyen bir öğrencinin yaptığı ölçümler tabloda verilmiştir. Öğrenci sonuçlara bakarak \"Ağırlık ile basınç arasında düzenli bir ilişki yoktur.\" yorumunu yapıyor.",
-[("Öğrencinin amacına göre tablodaki hangi denemeler hatalı kurulmuştur? Her birinin hatasını yazınız.","2. deneme: kum kuru, diğerlerinde ıslak; zemin değişmiştir. 3. deneme: kuma değen yüz 150 cm², diğerlerinde 100 cm²; yüzey alanı değişmiştir.",3,
+[("Öğrencinin amacına göre tabloda hatalı kurulan denemeleri bulunuz ve her birinin hatasını yazınız.","2. deneme: kum kuru, diğerlerinde ıslak; zemin değişmiştir. 3. deneme: kuma değen yüz 150 cm², diğerlerinde 100 cm²; yüzey alanı değişmiştir.",3,
   "İki hatalı denemeyi de belirleyip yalnız birinin hatasını doğru açıklayan cevap 2 puan; yalnız bir hatalı denemeyi hatasıyla birlikte bulan cevap 1 puan."),
- ("Bu deneyin doğru yapılabilmesi için 2 ve 3. denemelerde hangi değişiklikler yapılmalıdır?","2. denemede ıslak kum kullanılmalı; 3. denemede blok 100 cm²'lik yüzü kuma değecek biçimde konmalıdır.",2,
+ ("Bu deneyin doğru yapılabilmesi için 2 ve 3. denemelerde yapılması gereken değişiklikleri yazınız.","2. denemede ıslak kum kullanılmalı; 3. denemede blok 100 cm²'lik yüzü kuma değecek biçimde konmalıdır.",2,
   "Değişikliklerden yalnız birini doğru yazan cevap 1 puan."),
- ("Düzeltilmiş deneyde 3. denemenin batma derinliği yaklaşık kaç cm beklenir? Gerekçesiyle yazınız.","6 cm. 1. denemede 20 N 100 cm²'de 2 cm batma oluşturur; yüz aynı kalıp ağırlık 3 katına (60 N) çıkınca batma da 3 katına çıkar.",2,
+ ("Düzeltilmiş deneyde 3. denemede beklenen batma derinliğini gerekçesiyle hesaplayınız.","6 cm. 1. denemede 20 N 100 cm²'de 2 cm batma oluşturur; yüz aynı kalıp ağırlık 3 katına (60 N) çıkınca batma da 3 katına çıkar.",2,
   "6 cm sonucunu gerekçesiz veren ya da ağırlıkla batmanın doğru orantılı olduğunu yazıp hesabı yanlış yapan cevap 1 puan.")],"P55")
 # O6 — deney tasarlatan
 o("deney_tasarimi","zor",
-"Bir spor malzemesi firması, farklı taban genişliklerinde kar ayakkabısı üretmeyi planlıyor. Firmanın mühendisi, taban alanının karda batmaya etkisini laboratuvarda yapay kar dolu bir kapla test etmek istiyor.",
-[("Bu deney için bir araştırma sorusu ve buna uygun bir hipotez yazınız.","Araştırma sorusu: Kar ayakkabısının taban alanı, karda batma derinliğini nasıl etkiler? Hipotez: Aynı ağırlıkta, taban alanı büyük olan ayakkabı karda daha az batar.",2,
-  "Yalnız araştırma sorusunu ya da yalnız hipotezi doğru yazan cevap 1 puan; hipotezde ağırlığın sabit olduğu belirtilmemişse de 1 puan verilir."),
- ("Deneyde hangi değişkenleri nasıl sabit tutacağınızı yazınız.","Ayakkabılara aynı ağırlıkta yük konur (ör. aynı kum torbası); aynı kap ve aynı yoğunlukta yapay kar kullanılır; her denemeden önce kar düzlenir; ayakkabılar aynı süre bekletilir.",3,
-  "Ağırlığın sabit tutulmasını ve karın aynı olmasını yazan cevap 2 puan; yalnız birini yazan cevap 1 puan; ağırlığın sabit tutulması hiç belirtilmemişse en fazla 1 puan."),
- ("Sonuçları göstermek için nasıl bir grafik çizersiniz? Eksenlerin adlarını ve beklediğiniz grafiğin biçimini yazınız.","Yatay eksen: taban alanı (cm²), dikey eksen: batma derinliği (cm). Taban alanı arttıkça batma derinliği azalan bir grafik beklenir.",2,
-  "Eksenleri doğru adlandırıp grafiğin biçimini yazmayan ya da eksenleri ters veren ama azalan ilişkiyi doğru tanımlayan cevap 1 puan.")])
+"Bir halı üreticisi, üzerine konan eşyaların ağırlığı arttıkça halıda kalan izin nasıl değiştiğini araştırmak istiyor. Laboratuvarda aynı halıdan kesilmiş parçalar, özdeş boş kavanozlar, pirinç, terazi, cetvel ve kronometre bulunuyor.",
+[("Üreticinin amacına uygun bir deneyin adımlarını sırasıyla yazınız.","1) Özdeş kavanozlara terazide tartarak farklı miktarlarda pirinç koymak. 2) Kavanozları aynı halının parçaları üzerine dik olarak yerleştirmek. 3) Kronometreyle eşit süre beklemek. 4) Kavanozları kaldırıp izlerin derinliğini cetvelle ölçmek ve karşılaştırmak.",3,
+  "Kavanozlara farklı miktarda pirinç koymayı yazan 1 puan, kavanozları aynı biçimde yerleştirip eşit süre beklemeyi yazan 1 puan, iz derinliğini ölçmeyi yazan 1 puan alır."),
+ ("Bu deneyde değiştirilen ve ölçülen değişkenleri yazınız.","Değiştirilen: kavanozun toplam ağırlığı (pirinç miktarı). Ölçülen: halıdaki izin derinliği.",2,
+  "Değişkenlerden yalnız birini doğru yazan ya da ikisini ters yazan cevap 1 puan."),
+ ("Bir çalışan, pirinç dolu kavanozlardan birini halıya dar kapağı üzerinde ters koymuştur. Bu ölçümün diğerleriyle neden karşılaştırılamayacağını açıklayınız.","Kapağın halıya değen yüzeyi kavanozun tabanından küçüktür; ağırlıkla birlikte halıya değen yüzey de değişmiştir. İzin derinleşmesinin ağırlıktan mı yüzeyden mi kaynaklandığı anlaşılamaz.",2,
+  "Halıya değen yüzeyin değiştiğini yazıp iki değişkenin etkisinin ayrılamayacağını belirtmeyen cevap 1 puan.")])
+
 # O7
 GEM["P56"]=("""Two panels side by side showing a mobile crane truck lifting the same heavy grey concrete block, parked on soft grassy ground drawn as a cut-away cross-section. The crane has four extended outrigger legs. Panel 1: each outrigger leg ends in a small foot standing directly on the soil; the feet have sunk deep into the ground and the crane leans slightly. Panel 2: the identical crane lifts the identical block, but under each outrigger foot there is a large, thick square wooden pad, clearly about four times wider than the foot; the pads sink only slightly and the crane stands level. No people, no text, no numbers.""",["1","2"])
 o("gunluk_yasam","orta",
 "Görselde aynı vincin aynı beton bloğu yumuşak zeminde kaldırdığı iki durum gösterilmiştir.",
 [("2. durumda ayakların altına konan tahta altlıkların görevini basınç kavramıyla açıklayınız.","Altlıklar vincin ve yükün ağırlığını daha büyük bir yüzeye dağıtır; zemine değen alan büyüdüğü için basınç azalır ve ayaklar zemine gömülmez.",2,
   "\"Basıncı azaltır\" deyip bunu yüzey alanının büyümesine bağlamayan cevap 1 puan."),
- ("1. durumda vinç kaldırdığı bloğu yere bırakırsa ayakların zemine uyguladığı basınç nasıl değişir? Neden?","Azalır; blok bırakılınca ayaklara binen ağırlık azalır, ayakların zemine değen yüzeyi ise değişmez.",2,
+ ("1. durumda vinç kaldırdığı bloğu yere bırakırsa ayakların zemine uyguladığı basıncın nasıl değişeceğini nedeniyle yazınız.","Azalır; blok bırakılınca ayaklara binen ağırlık azalır, ayakların zemine değen yüzeyi ise değişmez.",2,
   "\"Azalır\" deyip yalnız ağırlığın azaldığını ya da yalnız yüzeyin değişmediğini belirten cevap 1 puan."),
  ("Operatörün yanında altlık yoksa, ayakların zemine gömülmesini önlemek için başka hangi önlemi alabileceğini bilimsel gerekçesiyle yazınız.","Yükü daha küçük parçalar hâlinde kaldırmak (ağırlığı azaltarak basıncı düşürmek) ya da ayakların altına geniş metal plaka gibi başka geniş bir malzeme koymak (yüzeyi büyütmek).",2,
   "Geçerli bir önlem yazıp gerekçesini ağırlık ya da yüzey alanıyla ilişkilendirmeyen cevap 1 puan.")],"P56")
@@ -666,9 +691,9 @@ o("oran_karsilastirma","zor",
 "Bir depo görevlisi, raflara yerleştireceği R, S, T ve U kutularının zemine oturan tabanlarını eşit karelere bölünmüş plana çiziyor ve her kutunun ağırlığını yazıyor.",
 [("Kutuları zemine uyguladıkları basınca göre büyükten küçüğe sıralayınız ve karşılaştırmayı nasıl yaptığınızı gösteriniz.","R = T > U > S. Bir kareye düşen kuvvet: R 40/2 = 20 N, S 40/4 = 10 N, T 80/4 = 20 N, U 120/8 = 15 N.",3,
   "Kare başına düşen kuvvetleri doğru bulup sıralamada R ile T'nin eşitliğini göstermeyen cevap 2 puan; yalnız ağırlığa göre sıralama yapan cevap 0 puan, yalnız kare sayısına göre sıralama yapan cevap 0 puan."),
- ("S kutusunun basıncını R'ninkine eşitlemek için S'nin içine kaç N'luk yük eklenmelidir?","40 N. S'nin bir karesine 20 N düşmesi için toplam ağırlığı 4 × 20 = 80 N olmalı; 80 − 40 = 40 N eklenir.",2,
+ ("S kutusunun basıncını R'ninkine eşitlemek için S'nin içine eklenmesi gereken yükü hesaplayınız.","40 N. S'nin bir karesine 20 N düşmesi için toplam ağırlığı 4 × 20 = 80 N olmalı; 80 − 40 = 40 N eklenir.",2,
   "S'nin toplam ağırlığının 80 N olması gerektiğini bulup eklenecek yükü hesaplamayan cevap 1 puan."),
- ("U kutusu ağırlığı değişmeden tabanı 6 kare olacak biçimde yeniden şekillendirilseydi, basıncı hangi kutularınkine eşit olurdu?","R ve T'ninkine; 120/6 = 20 N kare başına düşer, bu R ve T'nin değeriyle aynıdır.",2,
+ ("U kutusu ağırlığı değişmeden tabanı 6 kare olacak biçimde yeniden şekillendirilseydi, basıncının hangi kutularınkine eşit olacağını bulunuz.","R ve T'ninkine; 120/6 = 20 N kare başına düşer, bu R ve T'nin değeriyle aynıdır.",2,
   "Kare başına 20 N'u doğru bulup yalnız R'yi ya da yalnız T'yi yazan cevap 1 puan.")],"P57")
 # O9
 GEM["P58"]=("""Two panels side by side, side view on a white background. Panel 1: a red balloon is pressed down by a flat wooden board with a stack of five books on it onto a SINGLE upright steel nail fixed in a wooden base; the balloon is bursting at the contact point (small burst lines). Panel 2: an identical red balloon is pressed down by the same board and the same stack of five books onto a bed of about forty closely spaced, identical upright steel nails; the balloon is only slightly flattened and remains intact. No people, no text, no numbers.""",["1","2"])
@@ -686,19 +711,19 @@ o("grafik_yorumlama","orta",
 "Bir veteriner hekim, çiftlikteki ıslak çamurlu alanda hayvanların ayak izi derinliklerini ölçüp grafiğe geçiriyor. Hayvanların yaklaşık ağırlıkları şöyledir: ördek 15 N, tavuk 20 N, keçi 400 N, at 5000 N.",
 [("Ördek ile tavuğun ağırlıkları birbirine yakın olduğu hâlde ördeğin izinin daha sığ olmasını açıklayınız.","Ördeğin perdeli ayakları çamura değen yüzeyi büyütür; ağırlık büyük alana yayıldığı için basınç küçük olur ve iz sığ kalır (0,5 cm), tavuğun ince parmakları ise 2 cm iz bırakır.",2,
   "Perdeli ayağı ya da geniş ayak yüzeyini belirtip bunu basınçla ilişkilendirmeyen cevap 1 puan."),
- ("Atın ağırlığı keçininkinin yaklaşık on iki katı olduğu hâlde izlerinin derinlikleri arasındaki farkın küçük olmasının nedeni nedir?","Atın toynaklarının çamura değen toplam alanı keçinin ayaklarınınkinden çok büyüktür; ağırlık daha geniş alana dağıldığı için basıncı keçininkinden çok fazla büyük olmaz.",2,
+ ("Atın ağırlığı keçininkinin yaklaşık on iki katı olduğu hâlde izlerinin derinlikleri arasındaki farkın küçük olmasının nedenini açıklayınız.","Atın toynaklarının çamura değen toplam alanı keçinin ayaklarınınkinden çok büyüktür; ağırlık daha geniş alana dağıldığı için basıncı keçininkinden çok fazla büyük olmaz.",2,
   "Yalnız \"atın ayakları büyük\" diyip basınç ya da ağırlığın dağılmasından söz etmeyen cevap 1 puan."),
- ("Grafiğe göre çamura en küçük basıncı uygulayan hayvan hangisidir? Gerekçesini yazınız.","Ördek; grafikte en sığ izi (0,5 cm) ördek bırakmıştır ve iz derinliği basıncın göstergesidir.",1,
+ ("Grafiğe göre çamura en küçük basıncı uygulayan hayvanı gerekçesiyle yazınız.","Ördek; grafikte en sığ izi (0,5 cm) ördek bırakmıştır ve iz derinliği basıncın göstergesidir.",1,
   "Bu madde tam ya da sıfır puanlanır; \"ördek\" cevabı gerekçesiz verilirse puan verilmez.")],"P59")
 # O11 — deney tasarlatan
 GEM["P60"]=("""One panel: materials laid out on a classroom table, seen from slightly above. From left to right: a thick rectangular yellow foam sponge block; a small square wooden board about the size of a book; four identical short round wooden pegs lying next to the board (they can be fitted under the board as legs); three identical small metal weights; a plastic ruler. Nothing else. No people, no text, no numbers.""",[])
 o("deney_tasarimi","zor",
 "Görseldeki malzemeleri kullanan bir öğrenci, \"Bir cismin yüzeye değen alanı, yüzeye uyguladığı basıncı nasıl etkiler?\" sorusunu araştıran bir deney tasarlayacaktır. Tahta plakanın altına çubuklar ayak olarak takılabilmektedir.",
-[("Görseldeki malzemelerle değiştireceğiniz, ölçeceğiniz ve sabit tutacağınız değişkenleri yazınız.","Değiştirilen: plakanın süngere değen yüzeyi (plakanın düz konması ya da dört ayak üzerinde durması). Ölçülen: süngerin çökme derinliği (cetvelle). Sabit: plakanın üzerine konan metal ağırlık sayısı, aynı sünger, bekleme süresi.",3,
+[("Görseldeki malzemelerle yapılacak deneyde değiştirilecek, ölçülecek ve sabit tutulacak değişkenleri yazınız.","Değiştirilen: plakanın süngere değen yüzeyi (plakanın düz konması ya da dört ayak üzerinde durması). Ölçülen: süngerin çökme derinliği (cetvelle). Sabit: plakanın üzerine konan metal ağırlık sayısı, aynı sünger, bekleme süresi.",3,
   "Değiştirilen değişkeni plakanın düz/ayaklı durması olarak veren 1 puan, ölçülen değişkeni cetvelle ölçülen çökme olarak veren 1 puan, sabit tutulanlar arasında metal ağırlık sayısını yazan 1 puan alır."),
  ("Deneyin adımlarını yazınız.","1) Plakayı süngerin üzerine düz koyup üzerine üç metal ağırlığı yerleştirmek ve çökmeyi ölçmek. 2) Ağırlıkları kaldırıp süngerin eski hâline dönmesini beklemek. 3) Dört çubuğu plakanın altına ayak olarak takıp aynı üç ağırlıkla süngerin üzerine koymak ve çökmeyi ölçmek. 4) İki ölçümü karşılaştırmak.",3,
   "İki düzenek doğru kurulup ölçüm yapılmış ama ağırlıkların iki denemede aynı tutulduğu belirtilmemişse 2 puan; yalnız bir düzeneği anlatan cevap 1 puan."),
- ("Beklediğiniz sonucu ve bu sonucun hipotezi hangi gözlemle destekleyeceğini yazınız.","Ayaklı plaka süngeri daha derin çökertir; çünkü aynı ağırlık dört küçük ayağın yüzeyine biner, basınç büyür. Ayaklı düzenekte çökmenin daha derin olması, yüzey küçüldükçe basıncın arttığını gösterir.",2,
+ ("Beklenen sonucu ve bu sonucu gösterecek gözlemi yazınız.","Ayaklı plaka süngeri daha derin çökertir; çünkü aynı ağırlık dört küçük ayağın yüzeyine biner, basınç büyür. Ayaklı düzenekte çökmenin daha derin olması, yüzey küçüldükçe basıncın arttığını gösterir.",2,
   "Beklenen sonucu doğru yazıp hangi gözlemin (çökme derinliği farkı) bunu göstereceğini belirtmeyen cevap 1 puan.")],"P60")
 # O12
 CIZ["P61"]=duzenek([dict(w=.6,kupler=[(0,0),(1,0)],d=1,et="K",c="#4db6ac"),dict(w=.6,kupler=[(0,0),(0,1)],d=2,et="L",c="#4db6ac"),dict(w=.6,kupler=[(0,0),(1,0),(0,1),(1,1)],d=2,et="M",c="#4db6ac")],zemin="sünger",D=4,s=.3,gen=(6.2,3.0))
@@ -735,7 +760,7 @@ o("karar_tasarim","zor",
 "Bir tarım kooperatifi, aynı traktöre takılabilecek üç lastik tipini ıslak tarlada deniyor. Traktörün ağırlığı her denemede aynıdır ve ölçüm sonuçları tabloda verilmiştir.",
 [("Tablodaki verilerden lastiklerin toprağa değen toplam alanı ile iz derinliği arasındaki ilişkiyi yazınız.","Toplam alan arttıkça iz derinliği azalır; toplam alan 2400, 4800 ve 9600 cm² iken iz 12, 6 ve 3 cm'dir, alan iki katına çıkınca iz yarıya iner.",2,
   "İlişkiyi doğru yazıp toplam alanı (bir lastiğin alanı × lastik sayısı) hesaplamadan yalnız bir lastiğin alanını kullanan cevap 1 puan."),
- ("Kooperatif toprakta 5 cm'den derin iz oluşmasını istemiyorsa hangi lastik tipini seçmelidir? Gerekçesiyle yazınız.","İkiz geniş lastik; tabloda 5 cm'nin altında iz bırakan tek tip odur (3 cm).",1,
+ ("Kooperatif toprakta 5 cm'den derin iz oluşmasını istemiyorsa seçmesi gereken lastik tipini gerekçesiyle yazınız.","İkiz geniş lastik; tabloda 5 cm'nin altında iz bırakan tek tip odur (3 cm).",1,
   "Bu madde tam ya da sıfır puanlanır; \"geniş\" lastiği seçen cevap 0 puandır, çünkü 6 cm iz bırakır."),
- ("Traktöre ağır bir römork bağlanıp lastiklere binen ağırlık iki katına çıkarsa ikiz geniş lastikle iz derinliği kaç cm olur? Bu durumda kooperatife ne önerirsiniz?","6 cm olur; yüzey aynıyken ağırlık iki katına çıkınca basınç ve iz de iki katına çıkar. 5 cm sınırı aşılacağı için römorkun yükü azaltılmalı ya da römorka da geniş lastikler takılarak toplam yüzey artırılmalıdır.",3,
+ ("Traktöre ağır bir römork bağlanıp lastiklere binen ağırlık iki katına çıkarsa ikiz geniş lastikle oluşacak iz derinliğini bulunuz ve kooperatife bir öneri yazınız.","6 cm olur; yüzey aynıyken ağırlık iki katına çıkınca basınç ve iz de iki katına çıkar. 5 cm sınırı aşılacağı için römorkun yükü azaltılmalı ya da römorka da geniş lastikler takılarak toplam yüzey artırılmalıdır.",3,
   "6 cm'yi doğru bulup öneri yazmayan cevap 2 puan; öneriyi doğru yazıp derinliği yanlış hesaplayan cevap 1 puan.")],"P63")

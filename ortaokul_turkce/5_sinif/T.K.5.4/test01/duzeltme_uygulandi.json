@@ -1,0 +1,667 @@
+{
+ "sorular": [
+  {
+   "no": 1,
+   "karar": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "pazar arabası",
+   "kok": "Sümeyye, pazarcı Hikmet Bey'le konuşmaktadır.\n\n<b>Sümeyye'nin hangi sorusu, Hikmet Bey'in anlattıklarını <u>sürdürmesini</u> sağlar?</b>",
+   "dogru": "“Dedeniz neden bisiklet tekerleri takmış?”",
+   "yanlis": {
+    "“Bu arabayı siz mi yaptınız?”": "Soru sormayı yeterli sayar; Hikmet Bey arabayı dedesinin yaptığını zaten söylemiştir.",
+    "“Domatesin kilosu bugün ne kadar?”": "Pazarcıya sorulacak sıradan soruyu seçer; konu arabanın öyküsünden uzaklaşır.",
+    "“Arabanın tekerleri var mı?”": "Arabayla ilgili olmasına bakar; tekerlerden söz edilmiştir ve soru tek sözcükle biter."
+   },
+   "ilke": "Konuşmayı sürdüren soru, karşıdakinin söylediğinden yola çıkar ve yeni bir şey anlatmasına kapı açar.",
+   "sonuc": "Hikmet Bey arabayı dedesinin yaptığını ve tekerlerin bisikletten söküldüğünü anlatmıştır. Bunun nedeni henüz bilinmemektedir. “Neden?” sorusu öykünün devamını getirir.",
+   "belge": {
+    "tur": "diyalog",
+    "konusmalar": [
+     [
+      "Sümeyye",
+      "Arabanız çok ilginç, hiç böylesini görmedim."
+     ],
+     [
+      "Hikmet Bey",
+      "Dedem yaptı. Tekerlerini eski bir bisikletten sökmüş."
+     ],
+     [
+      "Sümeyye",
+      "……………"
+     ]
+    ]
+   },
+   "gorsel_islev": "Hikmet Bey'in anlattıkları yalnız konuşmadadır."
+  },
+  {
+   "no": 2,
+   "karar": "yenile",
+   "kurgu": "KG4",
+   "baglam_alani": "yaşlı çınar",
+   "kok": "Bir muhabir, orman mühendisiyle yaşlı bir çınarın altında konuşmuştur.\n\n<b>Muhabirin hangi sorusu, verilen yanıtları <u>dinlemediğini</u> göstermektedir?</b>",
+   "secenekler": [
+    "I",
+    "II",
+    "III",
+    "IV"
+   ],
+   "cevap": "D",
+   "celdiriciler": {
+    "A": "İlk sorunun kısa yanıtlı olmasını kusur sayar; konuşmaya başlamak için uygun bir sorudur.",
+    "B": "Yaşla ilgili ikinci soruyu tekrar sanır; bu soru yaşı değil, yaşın nasıl bulunduğunu sorar.",
+    "C": "Sorunun kuşku bildirmesini kabalık sayar; bu soru, mühendisin örnek alma sözünden doğmuştur."
+   },
+   "ilke": "Karşıdakini dinleyen kişi, yanıtı verilmiş bir soruyu yeniden sormaz.",
+   "sonuc": "Mühendis ilk yanıtında çınarın yaklaşık altı yüz yaşında olduğunu söylemiştir. Muhabir son sorusunda ağacın yaşını yeniden sormuştur. Bu, ilk yanıtı dinlemediğini gösterir.",
+   "belge": {
+    "tur": "diyalog",
+    "konusmalar": [
+     [
+      "Muhabir",
+      "<b>(I)</b> Bu çınar kaç yaşında?"
+     ],
+     [
+      "Uzman",
+      "Yaklaşık altı yüz yaşında."
+     ],
+     [
+      "Muhabir",
+      "<b>(II)</b> Yaşını nasıl buldunuz?"
+     ],
+     [
+      "Uzman",
+      "Gövdesinden ince bir örnek aldık."
+     ],
+     [
+      "Muhabir",
+      "<b>(III)</b> Bu, ağaca zarar vermez mi?"
+     ],
+     [
+      "Uzman",
+      "Hayır, delik hemen kapatılır."
+     ],
+     [
+      "Muhabir",
+      "<b>(IV)</b> Peki, ağaç ne kadar yaşlı?"
+     ]
+    ]
+   },
+   "gorsel_islev": "Soruların sırası ve yanıtlar yalnız görseldedir."
+  },
+  {
+   "no": 3,
+   "karar": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "kâğıt gemi",
+   "kok": "Resimdeki kız, küçük kardeşinin yanına çömelmiştir.\n\n<b>Kızın hangi sorusu kardeşinin <u>duygusunu anladığını</u> gösterir ve onu konuşturur?</b>",
+   "dogru": "“Gemin batınca üzüldün mü, ne oldu anlat bakalım?”",
+   "yanlis": {
+    "“Gemin ne güzel yüzüyor, nereye gidiyor böyle?”": "Suya ve gemiye bakar ama durumu yanlış okur; gemi suda dağılmış, çocuk üzülmüştür.",
+    "“Kâğıdın suda dağılacağını nasıl bilmezsin sen?”": "Olayla ilgili olmasını yeterli bulur; bu soru suçlayıcıdır, üzgün çocuğu susturur.",
+    "“Bugün kaç tane kâğıt gemi yaptın, söyler misin?”": "Oyunla ilgili bir soru seçer; çocuğun üzüntüsünü fark ettiğini göstermez."
+   },
+   "ilke": "İlgi gösteren soru, karşıdakinin duygusunu fark eder ve onu anlatmaya çağırır.",
+   "sonuc": "Resimde kâğıt gemi suda dağılmıştır, küçük çocuk ağlamaklıdır. Ablası bu duyguyu söyleyip ne olduğunu sorarsa çocuk anlaşıldığını hisseder ve anlatır.",
+   "istem": "A garden path after rain with a wide puddle. In the puddle a paper boat lies on its side, soaked and falling apart. A boy about 5 in a red raincoat crouches at the edge, lower lip trembling, tears in his eyes, looking at the boat. His sister, about 11, in a purple jacket, kneels beside him with a hand on his shoulder and a gentle, caring face, looking at him. No other people, no other boats, no text.",
+   "gorsel_islev": "Geminin durumu ve çocuğun duygusu yalnız resimdedir."
+  },
+  {
+   "no": 4,
+   "karar": "yenile",
+   "kurgu": "KG6",
+   "baglam_alani": "sincap",
+   "kok": "Çağan, orman bekçisiyle yaptığı söyleşiyi yazıya geçirirken bir sorusunu unutmuştur.\n\n<b>Boş bırakılan yerde Çağan ne sormuş olabilir?</b>",
+   "dogru": "“Sincap, palamutların hepsini bulabilir mi?”",
+   "yanlis": {
+    "“Sincap, palamutları nerede saklıyor?”": "İlk yanıta uyan soruyu seçer; palamutların yere gömüldüğü daha önce söylenmiştir.",
+    "“Meşe ağacı kaç yaşında palamut vermeye başlar?”": "Yanıttaki meşe sözüne takılır; bekçi bir süre söylememiş, unutulan palamutları anlatmıştır.",
+    "“Sincap, kışın meşe yaprağı mı yer?”": "Kış ve meşe sözcüklerini birleştirir; yanıtta sincabın ne yediğinden söz edilmez."
+   },
+   "ilke": "Bir yanıtın hangi sorudan doğduğu, yanıtta açıklanan bilgiye bakılarak bulunur.",
+   "sonuc": "Bekçi “Bulamaz” diye başlamış, unutulan palamutların filizlendiğini söylemiştir. Bu yanıt, sincabın bütün palamutları bulup bulamadığını soran bir soruya verilir.",
+   "belge": {
+    "tur": "diyalog",
+    "konusmalar": [
+     [
+      "Çağan",
+      "Sincap palamutları ne yapıyor?"
+     ],
+     [
+      "Bekçi",
+      "Kış için yere gömüyor."
+     ],
+     [
+      "Çağan",
+      "……………"
+     ],
+     [
+      "Bekçi",
+      "Bulamaz. Unuttukları ilkbaharda filizlenir, meşe olur."
+     ]
+    ]
+   },
+   "gorsel_islev": "Eksik sorudan önceki ve sonraki sözler yalnız görseldedir."
+  },
+  {
+   "no": 5,
+   "karar": "yenile",
+   "kurgu": "KG9",
+   "baglam_alani": "asansörde kalma",
+   "kok": "Asansörde kalan İsmail, görevliyle mesajlaşmaktadır.\n\n<b>İsmail, mesajlarda <u>yer almayan</u> hangi bilgiyi sormalıdır?</b>",
+   "dogru": "“Beklerken yapmamamız gereken bir şey var mı?”",
+   "yanlis": {
+    "“Bizi asansörden kurtarmaya birileri gelecek mi?”": "En çok merak edilen soruyu seçer; görevli ekibin yola çıktığını yazmıştır.",
+    "“Ekip buraya kaç dakikada ulaşır?”": "Süreyi sormayı gerekli görür; mesajda yirmi dakika bilgisi verilmiştir.",
+    "“Asansör hangi katlar arasında durdu?”": "Yerin bilinmediğini sanır; görevli asansörün ikinci ile üçüncü kat arasında durduğunu bildirmiştir."
+   },
+   "ilke": "Konuşmayı ilerleten soru, verilmiş bilgiyi yinelemez; eksik olanı tamamlar.",
+   "sonuc": "Görevli asansörün yerini, ekibin geldiğini ve süreyi yazmıştır. Beklerken nasıl davranılacağı ise söylenmemiştir. İsmail'in bunu sorması hem gerekli hem yenidir.",
+   "belge": {
+    "tur": "mesaj",
+    "kisi": "Site Görevlisi",
+    "mesajlar": [
+     [
+      "ben",
+      "Asansörde kaldık!",
+      "17.02"
+     ],
+     [
+      "Görevli",
+      "Gördüm. İkinci ile üçüncü kat arasındasınız.",
+      "17.03"
+     ],
+     [
+      "Görevli",
+      "Ekip yola çıktı, yirmi dakikaya burada.",
+      "17.04"
+     ],
+     [
+      "ben",
+      "……………",
+      "17.05"
+     ]
+    ]
+   },
+   "gorsel_islev": "Verilmiş bilgiler yalnız mesajlardadır."
+  },
+  {
+   "no": 6,
+   "karar": "yenile",
+   "kurgu": "KG14",
+   "baglam_alani": "hamur yoğurma",
+   "kok": "Bir öğrenci, fırıncıya soracağı kısa yanıtlı soruları daha çok şey öğrenmesini sağlayacak biçimde değiştirmiştir.\n\n<b>Üçüncü soruyu <u>aynı yolla</u> değiştirirse hangi soruyu elde eder?</b>",
+   "dogru": "“Ekmeğin iyi kabarması için nelere dikkat edersiniz?”",
+   "yanlis": {
+    "“Ekmek bugün çok güzel kabardı, değil mi?”": "Sözcükleri değiştirmeyi yeterli sayar; “değil mi” yalnız onay ister ve yanıt yine kısadır.",
+    "“Ekmek mi daha çok kabarır, yoksa çörek mi?”": "İki seçenek sunmayı ayrıntı sanır; fırıncı tek sözcükle yanıt verebilir.",
+    "“Ekmek kaç dakikada kabarır, söyler misiniz?”": "Soru sözcüğü bulunmasına bakar; yanıt bir sayıdan oluşur, açıklama gerekmez."
+   },
+   "ilke": "“Evet” ya da tek sözcükle bitmeyen açık uçlu sorular, karşıdakini açıklama yapmaya yöneltir.",
+   "sonuc": "İlk iki örnekte “mı” sorusu “neden” ve “nerede zorlanıyorsunuz” gibi açıklama isteyen soruya dönüşmüştür. Üçüncü soruda da açıklama istenmelidir. “Nelere dikkat edersiniz?” bunu sağlar.",
+   "belge": {
+    "tur": "tablo",
+    "baslik": "Fırıncıya sorularım",
+    "basliklar": [
+     "İlk soru",
+     "Değiştirilmiş soru"
+    ],
+    "satirlar": [
+     [
+      "Hamur yoğurmak zor mu?",
+      "Hamur yoğururken en çok nerede zorlanıyorsunuz?"
+     ],
+     [
+      "Mayayı ılık suya mı katıyorsunuz?",
+      "Mayayı neden ılık suya katıyorsunuz?"
+     ],
+     [
+      "Ekmek kabardı mı?",
+      "?"
+     ]
+    ]
+   },
+   "gorsel_islev": "Değişikliğin nasıl yapıldığı yalnız tablodaki örneklerden anlaşılır."
+  },
+  {
+   "no": 7,
+   "karar": "yenile",
+   "kurgu": "KG9",
+   "baglam_alani": "fener alayı",
+   "kok": "Kaya, afişi okuduktan sonra belediyeyi arayacaktır.\n\n<b>Kaya'nın hangi sorusunun yanıtı afişte <u>yoktur</u>?</b>",
+   "dogru": "“Yağmur yağarsa yürüyüş yapılacak mı?”",
+   "yanlis": {
+    "“Fenerimi evden mi getirmeliyim?”": "Fenerle ilgili notu okumaz; afişte fenerlerin meydanda dağıtılacağı yazar.",
+    "“Yürüyüşe başlamak için nerede toplanacağız?”": "Yer bilgisinin eksik olduğunu sanır; toplanma yeri Çarşı Meydanı olarak verilmiştir.",
+    "“Yürüyüş akşam saat kaçta başlayacak?”": "Yalnız tarihe bakar; afişte toplanma 18.30, yürüyüş 19.00 olarak yazılıdır."
+   },
+   "ilke": "Soru sormadan önce eldeki kaynak okunur; yalnız orada bulunmayan bilgi sorulur.",
+   "sonuc": "Afişte tarih, toplanma yeri, saatler ve fenerlerin nereden alınacağı yazılıdır. Hava kötü olursa ne yapılacağı ise belirtilmemiştir. Bu yüzden yağmur sorusu sorulmalıdır.",
+   "belge": {
+    "tur": "afis",
+    "baslik": "FENER ALAYI",
+    "alt": "29 Ekim akşamı",
+    "satirlar": [
+     "Toplanma: 18.30, Çarşı Meydanı",
+     "Yürüyüş: 19.00",
+     "Fenerler meydanda dağıtılacaktır."
+    ],
+    "dip": "Bilgi: Belediye Kültür Birimi"
+   },
+   "gorsel_islev": "Verilen bilgiler yalnız afiştedir."
+  },
+  {
+   "no": 8,
+   "karar": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "yağmurluk",
+   "kok": "Satıcı, Gülşen'e bir yağmurluk gösterip şöyle demiştir: “Bu yağmurluk su geçirmez, üstelik nefes alır.” Gülşen son sözü anlamamıştır.\n\n<b>Gülşen hangi soruyla konuşmayı <u>kesmeden</u> anlamadığı yeri öğrenebilir?</b>",
+   "dogru": "“Nefes alması ne anlama geliyor, açıklar mısınız?”",
+   "yanlis": {
+    "“Su geçirip geçirmediğini söyler misiniz acaba?”": "Nazik söyleyişe bakar; satıcı yağmurluğun su geçirmediğini söylemiştir, anlaşılmayan yer bu değildir.",
+    "“Yağmurluk canlı mı ki nefes alsın, olur mu öyle?”": "Anlamadığı sözü sormasını yeterli bulur; alaycı söyleyiş konuşmayı bozar.",
+    "“Peki, bunun mavi renkli olanı da var mı acaba?”": "Alışverişi sürdüren soruyu seçer; anlaşılmayan söz açıklanmadan konu değişir."
+   },
+   "ilke": "Anlaşılmayan söz, o söz belirtilerek ve nazikçe sorulduğunda konuşma kopmadan sürer.",
+   "sonuc": "Gülşen'in anlamadığı söz “nefes alır” sözüdür. Bu sözü söyleyip açıklama istemesi, satıcının tam o noktayı anlatmasını sağlar. Öteki sorular ya yanlış yere ya da alaya yönelir."
+  },
+  {
+   "no": 9,
+   "karar": "yenile",
+   "kurgu": "KG7",
+   "baglam_alani": "köprü altı",
+   "kok": "Muhabir Yeliz, köprünün altında keman çalan bir müzisyenle konuşmadan önce defterine merak ettiklerini yazmıştır.\n\n<b>Hangi soru, Yeliz'in notundaki merakı <u>gidermeye</u> yöneliktir?</b>",
+   "dogru": "“Çalmak için neden köprünün altını seçtiniz?”",
+   "yanlis": {
+    "“Bu köprünün ne zaman yapıldığını biliyor musunuz?”": "Köprü sözcüğüne takılır; Yeliz köprünün yaşını değil, müzisyenin seçimini merak etmektedir.",
+    "“Kemanınızı hangi mağazadan satın aldınız?”": "Kemanla ilgili olmasına bakar; notta çalgının nereden alındığı geçmez.",
+    "“Haftanın her günü buraya geliyor musunuz?”": "Yerle ilgili soruyu yeterli sayar; geliş sıklığı, neden orayı seçtiğini açıklamaz."
+   },
+   "ilke": "Hazırlanan soru, öğrenilmek istenen bilgiyi doğrudan istemelidir.",
+   "sonuc": "Yeliz'in notunda çarşı ve park dururken müzisyenin sessiz bir köprü altında çalmasına şaşırdığı anlaşılır. Öğrenmek istediği şey bu seçimin nedenidir. Nedeni soran soru notla örtüşür.",
+   "belge": {
+    "tur": "defter",
+    "baslik": "Yarınki söyleşi",
+    "satirlar": [
+     "Çarşı kalabalık, park da yakın.",
+     "O ise her akşam kimsenin geçmediği",
+     "köprü altında keman çalıyor.",
+     "Bunun bir sebebi olmalı!"
+    ]
+   },
+   "gorsel_islev": "Yeliz'in merak ettiği nokta yalnız defterdedir."
+  },
+  {
+   "no": 10,
+   "karar": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "çiftlik ziyareti",
+   "kok": "Öğrencilerin çiftçi Cemal Bey'e sorduğu sorular konularına göre sayılmıştır. Cemal Bey gülerek, “En az sorduğunuz konu, işimin yarısı!” demiştir.\n\n<b>Cemal Bey'in bu sözünden sonra konuşmayı sürdürmek için hangi soru sorulmalıdır?</b>",
+   "dogru": "“Tarlayı ekime nasıl hazırlıyorsunuz?”",
+   "yanlis": {
+    "“İneklere günde kaç kez yem veriyorsunuz?”": "En uzun sütundaki konuyu seçer; hayvanların beslenmesi zaten en çok sorulan konudur.",
+    "“Süt sağma işini kim öğretti size?”": "Çiftçinin işiyle ilgili olmasına bakar; süt sağma en az sorulan konu değildir.",
+    "“Traktörünüz saatte kaç kilometre gidiyor?”": "Tarlada kullanılan makineyi düşünür; makineler dört soruyla sondan ikinci sıradadır."
+   },
+   "ilke": "Konuşmacının verdiği ipucu ile eldeki veri birleştirilerek yeni sorunun konusu bulunur.",
+   "sonuc": "Grafikte en az sorulan konu bir soruyla tarla ve ekimdir. Cemal Bey bu konunun işinin yarısı olduğunu söylemiştir. Tarlanın hazırlanmasını sormak onun anlatmak istediği konuyu açar.",
+   "belge": {
+    "tur": "grafik",
+    "cins": "yatay",
+    "baslik": "Sorulan soruların konuları",
+    "etiketler": [
+     "Hayvanların beslenmesi",
+     "Süt sağma",
+     "Makineler",
+     "Tarla ve ekim"
+    ],
+    "seriler": [
+     [
+      "",
+      [
+       9,
+       7,
+       4,
+       1
+      ]
+     ]
+    ]
+   },
+   "uyaran": "grafik",
+   "gorsel_islev": "En az sorulan konu yalnız grafikten bulunur."
+  },
+  {
+   "no": 11,
+   "karar": "yenile",
+   "kurgu": "KG17",
+   "baglam_alani": "yaralı kirpi",
+   "kok": "Hilal ile Berat'ın konuşmasındaki sözler karışık verilmiştir.\n\n<b>Konuşmanın doğru sırası hangisidir?</b>",
+   "secenekler": [
+    "1 – 2 – 4 – 3",
+    "2 – 1 – 3 – 4",
+    "2 – 4 – 3 – 1",
+    "3 – 4 – 2 – 1"
+   ],
+   "cevap": "B",
+   "celdiriciler": {
+    "A": "Soruyla başlaması gerektiğini düşünür; kirpiden henüz söz edilmeden nerede bulunduğu sorulamaz.",
+    "C": "Yaprakların altını yerin söylenmesinden önce sorar; bu bilgi 3 numaralı yanıtta verilmiştir.",
+    "D": "Yanıtı başa alır; “Odunluğun arkasında” sözü ancak bir soruya karşılık söylenebilir."
+   },
+   "ilke": "Konuşmada her soru, kendisinden önce söylenen sözden doğar.",
+   "sonuc": "Önce Hilal haberi verir (2). Berat yerini sorar (1). Hilal yaprakların içinde bulduğunu söyler (3). Berat bu yanıttan yola çıkıp onu yaprakların altında nasıl fark ettiğini sorar (4).",
+   "belge": {
+    "tur": "kartlar",
+    "numara": "1",
+    "kartlar": [
+     [
+      "",
+      "Nerede buldun onu?"
+     ],
+     [
+      "",
+      "Dün yaralı bir kirpi buldum."
+     ],
+     [
+      "",
+      "Odunluğun arkasında, yaprakların içinde."
+     ],
+     [
+      "",
+      "Yaprakların altında onu nasıl fark ettin?"
+     ]
+    ]
+   },
+   "gorsel_islev": "Karışık verilen sözler yalnız kartlardadır."
+  },
+  {
+   "no": 12,
+   "karar": "yenile",
+   "kurgu": "KG7",
+   "baglam_alani": "dalgıç söyleşisi",
+   "kok": "Bir dalgıca dört soru sorulmuş, her yanıtın kaç saniye sürdüğü grafikle gösterilmiştir.\n\n<b><u>İkinci soru</u> hangisi olabilir?</b>",
+   "dogru": "“Balinayla karşılaşmanızı anlatır mısınız?”",
+   "yanlis": {
+    "“Kaç yıldır denizin altına dalıyorsunuz?”": "Merak uyandıran bir soru seçer; yanıtı bir sayıdır, 35 saniye sürmez.",
+    "“Sırtınızdaki tüp yirmi kilodan ağır mı?”": "Sorunun uzunluğuna bakar; yanıtı “evet” ya da “hayır”dır.",
+    "“Bugün hava güzel, yine dalacak mısınız?”": "Günlük bir soruyu seçer; bu da tek sözcükle yanıtlanabilir."
+   },
+   "ilke": "Açıklama ya da anlatma isteyen soru uzun, bilgisi tek sözcük olan soru kısa yanıt alır.",
+   "sonuc": "Grafikte ikinci yanıt 35 saniyeyle en uzundur. Uzun yanıt için sorunun bir olayı anlattırması gerekir. Balinayla ilk karşılaşmayı anlatmasını istemek bunu sağlar.",
+   "belge": {
+    "tur": "grafik",
+    "cins": "sutun",
+    "baslik": "Yanıtların süresi",
+    "etiketler": [
+     "1. soru",
+     "2. soru",
+     "3. soru",
+     "4. soru"
+    ],
+    "seriler": [
+     [
+      "",
+      [
+       4,
+       35,
+       3,
+       6
+      ]
+     ]
+    ],
+    "eksen": "Saniye"
+   },
+   "uyaran": "grafik",
+   "gorsel_islev": "Yanıtların süresi yalnız grafiktedir."
+  },
+  {
+   "no": 13,
+   "karar": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "bale seçmesi",
+   "kok": "İlke ile Rüzgâr mesajlaşmıştır.\n\n<b>Buna göre</b>\n\nI. Rüzgâr'ın “Nasıl geçti?” sorusu İlke'nin anlatmasına fırsat vermiştir.\nII. İlke'nin “Eh işte” sözü, sorulabilecek yeni bir sorunun ipucudur.\nIII. Rüzgâr'ın son sorusu, seçme konusunu sürdürmüştür.\n\n<b>ifadelerinden hangileri doğrudur?</b>",
+   "secenekler": [
+    "Yalnız I",
+    "I ve II",
+    "I ve III",
+    "II ve III"
+   ],
+   "cevap": "B",
+   "celdiriciler": {
+    "A": "“Eh işte” sözünü sıradan bir yanıt sayar; bu söz, seçmenin tam istediği gibi geçmediğini sezdirir.",
+    "C": "Son iletinin de soru olmasını yeterli bulur; ödev sorusu konuyu değiştirmiştir.",
+    "D": "İpucunu görür ama ilk sorunun konuyu açtığını atlar, ödevi de seçmeyle ilgili sanır."
+   },
+   "ilke": "Konuşmayı sürdüren kişi, karşısındakinin sözündeki ipuçlarını fark edip onlarla ilgili soru sorar.",
+   "sonuc": "I doğrudur: “Nasıl geçti?” açık uçlu bir sorudur. II doğrudur: “Eh işte” sözü “Ne oldu, zorlandın mı?” gibi bir soruyu bekler. III yanlıştır: Rüzgâr ödeve geçerek konuyu değiştirmiştir.",
+   "belge": {
+    "tur": "mesaj",
+    "kisi": "Rüzgâr",
+    "mesajlar": [
+     [
+      "ben",
+      "Dün bale seçmesi vardı.",
+      "18.40"
+     ],
+     [
+      "Rüzgâr",
+      "Nasıl geçti?",
+      "18.41"
+     ],
+     [
+      "ben",
+      "Eh işte… Sonuçlar cuma günü.",
+      "18.43"
+     ],
+     [
+      "Rüzgâr",
+      "Tamam. Matematik ödevini yaptın mı?",
+      "18.44"
+     ]
+    ]
+   },
+   "gorsel_islev": "Mesajlaşma yalnız görseldedir."
+  },
+  {
+   "no": 14,
+   "karar": "yenile",
+   "kurgu": "KG1",
+   "baglam_alani": "kaptanla söyleşi",
+   "kok": "Dilan ile Koray aynı kaptanla ayrı ayrı konuşmuş, kaptan ikisine de aynı sözü söylemiştir.\n\n<b>Kaptan, fırtınanın devamını kime ve <u>neden</u> anlatmış olabilir?</b>",
+   "dogru": "Dilan'a; çünkü sorusu kaptanın son sözünden doğmuştur.",
+   "yanlis": {
+    "Dilan'a; çünkü sorusunu önceden kâğıdına hazırlamıştır.": "Kişiyi doğru seçer ama nedeni yanlış bulur; dümen kırılmadan önce bu soru hazırlanamazdı.",
+    "Koray'a; çünkü her soruda yeni bir konu açmıştır.": "Konu çeşitliliğini üstün sayar; yemek sorusu fırtınanın öyküsünü yarıda bırakır.",
+    "Koray'a; çünkü kısa yanıtlı bir soru seçmiştir.": "Kısa yanıtın konuşmayı kolaylaştırdığını düşünür; bu yanıt öykünün devamını getirmez."
+   },
+   "ilke": "Karşıdakinin son sözünden doğan soru, anlatının kaldığı yerden sürmesini sağlar.",
+   "sonuc": "Kaptan dümenin kırıldığını söylemiştir. Dilan dümensiz nasıl kurtulduklarını sormuş, Koray yemeğe geçmiştir. Olayın devamını isteyen Dilan olduğu için kaptan öyküyü ona sürdürür.",
+   "belge": {
+    "tur": "kartlar",
+    "numara": "",
+    "baslik": "Kaptan: “Fırtınada dümenimiz kırıldı!”",
+    "kartlar": [
+     [
+      "Dilan'ın sorusu",
+      "“Dümen olmadan kıyıya nasıl ulaştınız?”"
+     ],
+     [
+      "Koray'ın sorusu",
+      "“Gemide en sevdiğiniz yemek hangisi?”"
+     ]
+    ]
+   },
+   "gorsel_islev": "Kaptanın sözü ve iki soru yalnız kartlardadır."
+  },
+  {
+   "no": 15,
+   "karar": "yenile",
+   "kurgu": "KG10",
+   "baglam_alani": "akşam sofrası",
+   "kok": "Bir öğrenci, “‘Neden’ diye başlayan her soru konuşmayı sürdürür.” demiştir.\n\n<b>Hangi soru bu düşüncenin <u>her zaman</u> doğru olmadığını gösterir?</b>",
+   "dogru": "“Neden hep böyle sıkıcı şeyler anlatıyorsun?”",
+   "yanlis": {
+    "“Neden o gün eve yürüyerek dönmüştünüz?”": "Geçmişle ilgili sorunun gereksiz olduğunu düşünür; bu soru bir olayın anlatılmasını sağlar.",
+    "“Neden en çok kış aylarını seviyorsun?”": "Kişisel bir soruyu konuşmayı kesen soru sayar; karşıdaki nedenlerini rahatça anlatabilir.",
+    "“Neden çorbaya limonu en son ekliyoruz?”": "Basit bir merakı önemsiz bulur; bu soru bir açıklama ister ve konuşma sürer."
+   },
+   "ilke": "Bir sorunun konuşmayı sürdürmesi yalnız ilk sözcüğüne değil, karşıdakini kırıp kırmadığına da bağlıdır.",
+   "sonuc": "“Hep böyle sıkıcı şeyler” sözü karşıdakini yargılar. Kırılan kişi anlatmayı bırakabilir. Soru “neden” ile başladığı hâlde konuşmayı bitirdiği için düşünceyi çürütür."
+  },
+  {
+   "no": 16,
+   "karar": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "fırında yoğun saat",
+   "kok": "Bir öğrenci, okul gazetesi için fırıncıyla konuşmaya gelmiştir.\n\n<b>Bu durumda öğrencinin <u>ilk sorusu</u> hangisi olmalıdır?</b>",
+   "dogru": "“İşiniz azalınca size birkaç soru sorabilir miyim?”",
+   "yanlis": {
+    "“Ekmeğin nasıl yapıldığını baştan sona anlatır mısınız?”": "Açık uçlu olduğu için seçer; elleri dolu ve müşterisi bekleyen fırıncı bunu yanıtlayamaz.",
+    "“Dükkânınız boşken burada canınız sıkılmıyor mu?”": "Dükkânla ilgili olmasına bakar; önünde sıra bekleyen bir fırına boş demek duruma aykırıdır.",
+    "“Müşterileri neden bu kadar çok bekletiyorsunuz?”": "Gördüğü sırayı sorar; suçlayan bu soru, konuşmayı başlamadan bitirebilir."
+   },
+   "ilke": "Soru sormadan önce karşıdakinin durumu gözlenir; uygun zaman için izin istemek iletişimi başlatır.",
+   "sonuc": "Resimde fırıncının elleri doludur, ter içindedir ve tezgâhın önünde müşteriler beklemektedir. Şu an uzun bir söyleşi yapılamaz. İzin isteyip uygun zamanı sormak doğru başlangıçtır.",
+   "istem": "Inside a busy neighbourhood bakery: a sweating baker in a white apron and cap hurries from a glowing stone oven carrying a long wooden peel loaded with loaves, more loaves piled on the counter. Four customers of different ages wait in a line in front of the counter, one checking his wristwatch. At the side a girl about 11 with a notebook and pencil, wearing a yellow sweater, stands on tiptoe trying to catch the baker's eye. No signs, no prices, no text.",
+   "gorsel_islev": "Fırıncının yoğun olduğu yalnız resimden anlaşılır."
+  },
+  {
+   "no": 17,
+   "karar": "yenile",
+   "kurgu": "KG9",
+   "baglam_alani": "telefonda hışırtı",
+   "kok": "Dedesi telefonda Songül'e şöyle demiştir: “Çarşamba günü bize gelirken … (hışırtı) … getirmeyi unutma, kızım.”\n\n<b>Songül, konuşmayı sürdürmek için hangi soruyu sormalıdır?</b>",
+   "dogru": "“Dedeciğim, ne getireceğimi duyamadım, yineler misin?”",
+   "yanlis": {
+    "“Dedeciğim, size hangi gün geleceğimi söyler misin?”": "Duyulmayan yerin gün olduğunu sanır; dede çarşamba gününü söylemiştir.",
+    "“Dedeciğim, telefonun neden hep hışırdıyor senin?”": "Hışırtının nedenine takılır; getirilecek eşya yine öğrenilemez.",
+    "“Dedeciğim, tamam, unutmam, görüşürüz, olur mu?”": "Konuşmayı nazikçe bitirmeyi seçer; neyi unutmaması gerektiğini bilmemektedir."
+   },
+   "ilke": "Duyulmayan bölüm, neyin eksik kaldığı belirtilerek yeniden sorulur.",
+   "sonuc": "Songül günü ve gideceği yeri duymuştur. Hışırtı yüzünden yalnız getirilecek şeyi kaçırmıştır. Eksik kalan bilgiyi söyleyip yinelemesini istemesi gerekir."
+  },
+  {
+   "no": 18,
+   "karar": "yenile",
+   "kurgu": "KG4",
+   "baglam_alani": "soruyu düzeltme",
+   "kok": "Bir öğrenci, yargı içeren soruları <u>tarafsız</u> hâle getirmeye çalışmıştır.\n\n<b>Hangi satırda soru hâlâ bir yargı içermektedir?</b>",
+   "secenekler": [
+    "I",
+    "II",
+    "III",
+    "IV"
+   ],
+   "cevap": "C",
+   "celdiriciler": {
+    "A": "Değiştirmek sözünü beğenmemek sayar; yeni soru resmin çirkin olduğunu söylemez, düşünce ister.",
+    "B": "Zorlanmayı yenilgi sayar; yeni soru oyunculara kötü oynadıklarını söylemeden ne yaşandığını sorar.",
+    "D": "Gecikme sözünü suçlama sanır; geç kalındığı bilinmektedir, yeni soru yalnız nedenini öğrenmek ister."
+   },
+   "ilke": "Tarafsız soru, yanıtı ya da kendi düşüncesini sorunun içine koymaz.",
+   "sonuc": "Üçüncü satırda soru değişmiş ama “sıkıcı” sözü kalmıştır. Bu söz, filmi izleyen kişiye soru soranın yargısını dayatır. Öteki satırlarda “çirkin, kötü, uyudun” gibi yargılar kaldırılmıştır.",
+   "belge": {
+    "tur": "tablo",
+    "baslik": "Soruları düzeltiyorum",
+    "basliklar": [
+     "No",
+     "İlk soru",
+     "Düzeltilmiş soru"
+    ],
+    "satirlar": [
+     [
+      "I",
+      "Bu resim çirkin olmamış mı?",
+      "Resimde neyi değiştirmek isterdin?"
+     ],
+     [
+      "II",
+      "Maçta neden kötü oynadınız?",
+      "Maçta sizi en çok ne zorladı?"
+     ],
+     [
+      "III",
+      "Film sıkıcıydı, değil mi?",
+      "Bu sıkıcı filmi nasıl buldun?"
+     ],
+     [
+      "IV",
+      "Geç kaldın, uyudun mu?",
+      "Gecikmene ne sebep oldu?"
+     ]
+    ]
+   },
+   "gorsel_islev": "Soruların iki hâli yalnız tablodadır."
+  },
+  {
+   "no": 19,
+   "karar": "yenile",
+   "kurgu": "KG18",
+   "baglam_alani": "kayıp papağan",
+   "kok": "Gazeteci, bu haberden sonra Bahar Hanım'ı arayıp şu soruyu sormuştur: “Kuşunuz evin yolunu nasıl bulmuş olabilir?”\n\n<b>Gazetecinin sorusu, haberdeki hangi cümleden doğmuştur?</b>",
+   "dogru": "“Üç gün sonra aynı pencereye kondu.”",
+   "yanlis": {
+    "“Bahar Hanım ona sekiz yıldır bakıyor.”": "Kuşun eve alışkın olmasını düşünür; bu cümle dönüşü değil, bakım süresini bildirir.",
+    "“Kanadında küçük bir çizik vardı.”": "Yolculukla ilgili ayrıntıya takılır; çizik kuşun başına geleni gösterir, yolu bulduğunu değil.",
+    "“Komşular kuş için kek yaptı.”": "Sevindirici sonu seçer; kekin kuşun yolunu bulmasıyla ilgisi yoktur."
+   },
+   "ilke": "Takip sorusu, metindeki belirli bir bilginin merak uyandıran yanından doğar.",
+   "sonuc": "Soru, kuşun evin yolunu bulmasını merak etmektedir. Haberde papağanın üç gün sonra aynı pencereye konduğu yazılıdır. Yolunu bulduğunu gösteren cümle budur.",
+   "belge": {
+    "tur": "gazete",
+    "gazete": "MAHALLE GAZETESİ",
+    "tarih": "6 Nisan 2026, Pazartesi",
+    "sayfa": "Sayfa 1",
+    "baslik": "Papağan geri döndü",
+    "metin": [
+     "Fırtınada pencereden kaçan papağan, üç gün sonra aynı pencereye kondu. Kanadında küçük bir çizik vardı.",
+     "Bahar Hanım ona sekiz yıldır bakıyor. Komşular kuş için kek yaptı."
+    ]
+   },
+   "gorsel_islev": "Haberdeki cümleler yalnız görseldedir."
+  },
+  {
+   "no": 20,
+   "karar": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "mağara söyleşisi",
+   "kok": "Bir radyo sunucusu, mağara araştırmacısıyla yapacağı söyleşinin akışını hazırlamıştır.\n\n<b>Buna göre</b>\n\nI. İlk soru, mağarayla ilgili ayrıntılı bilgi almak içindir.\nII. Üçüncü adım, sunucunun konuğu dikkatle dinlemesini gerektirir.\nIII. Son soru, konuğun düşüncesini açıklamasına fırsat verir.\n\n<b>ifadelerinden hangileri doğrudur?</b>",
+   "secenekler": [
+    "Yalnız II",
+    "I ve II",
+    "I ve III",
+    "II ve III"
+   ],
+   "cevap": "D",
+   "celdiriciler": {
+    "A": "Son soruyu yalnız veda sözü sayar; “ne önerirsiniz” sorusu konuğa açıklama yaptırır.",
+    "B": "İlk soruyu mağara yolculuğu sanır; bu soru konuğu rahatlatan bir hâl hatır sorusudur.",
+    "C": "Üçüncü adımın boş bırakıldığını düşünür; oysa soru, konuğun yanıtından doğacaktır."
+   },
+   "ilke": "Söyleşide her sorunun ayrı bir işi vardır: rahatlatmak, bilgi almak, yanıtı derinleştirmek ve bitirmek.",
+   "sonuc": "I yanlıştır: “Yolculuğunuz nasıl geçti?” konuğu rahatlatır. II doğrudur: Takip sorusu yanıta göre kurulacağı için dinlemek gerekir. III doğrudur: Öneri istemek konuğa düşüncesini açıklatır.",
+   "belge": {
+    "tur": "akis",
+    "baslik": "Söyleşi akışı",
+    "adimlar": [
+     [
+      "1. Başlangıç:",
+      "“Hoş geldiniz, buraya yolculuğunuz nasıl geçti?”"
+     ],
+     [
+      "2. Ana soru:",
+      "“Mağarada sizi en çok ne şaşırttı?”"
+     ],
+     [
+      "3. Takip sorusu:",
+      "(Verdiği yanıta göre sorulacak.)"
+     ],
+     [
+      "4. Bitiş:",
+      "“Mağara gezmek isteyenlere ne önerirsiniz?”"
+     ]
+    ]
+   },
+   "gorsel_islev": "Soruların sırası ve içeriği yalnız akıştadır."
+  }
+ ]
+}

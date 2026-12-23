@@ -13,40 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sınıf panosuna asılan afiş, tartışmada uyulacak kuralları anlatmaktadır. Kareler üst sırada soldan sağa el kaldırarak söz istemeyi, aynı anda bağırmayı, dinleyip not almayı; alt sırada soldan sağa arkadaşını parmakla gösterip suçlamayı, grafik göstermeyi ve kum saati bittiği hâlde konuşmayı anlatmaktadır.",
+   "kok": "“Parkın bir köşesi otopark olsun mu?” konusunu tartışan iki komşunun sözleri kartlara yazılmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Afişteki üç doğru ve üç yanlış davranışı yazınız.",
-     "beklenen": "Doğru: el kaldırma, dinleyip not alma, kanıt gösterme · Yanlış: aynı anda konuşma, parmakla suçlama, süreyi aşma",
-     "puan": 6
+     "kok": "<b>Her konuşmacının görüşünü ve gerekçesini yazınız.</b>",
+     "beklenen": "Nurten Hanım: Otopark olmasın; çocukların gölgede oynayacağı tek yer orasıdır. Halil Bey: Otopark olsun; araçlar kaldırıma çıkınca yayalar yola inmektedir. Kısmi puan: Her doğru görüş 1 puan, her doğru gerekçe 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Nurten Hanım: Otopark olmasın; çocukların gölgede oynayacağı tek yer orasıdır. Halil Bey: Otopark olsun; araçlar kaldırıma çıkınca yayalar yola inmektedir.",
+      "kismi": "Her doğru görüş 1 puan, her doğru gerekçe 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Yanlış davranışlardan birinin tartışmaya zararını açıklayınız.",
-     "beklenen": "Örnek: Aynı anda konuşulursa kimse anlaşılmaz ve tartışma kavgaya döner.",
-     "puan": 6
+     "kok": "<b>Hangi konuşmacının gerekçesini yaşanmış bir olayla desteklediğini, olayı da belirterek yazınız.</b>",
+     "beklenen": "Halil Bey. Geçen hafta bir annenin bebek arabasıyla yola inmek zorunda kaldığını anlatmıştır. Kısmi puan: Yalnız konuşmacının adını yazan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Halil Bey. Geçen hafta bir annenin bebek arabasıyla yola inmek zorunda kaldığını anlatmıştır.",
+      "kismi": "Yalnız konuşmacının adını yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Doğru: el kaldırma, dinleyip not alma, kanıt gösterme · Yanlış: aynı anda konuşma, parmakla suçlama, süreyi aşma; b) Örnek: Aynı anda konuşulursa kimse anlaşılmaz ve tartışma kavgaya döner.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her davranış 1; b 6 puan.",
-    "sifir": "Kurallar belirlenememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Altı kare: üst sıra söz isteyen el (tik), aynı anda konuşan iki kişi (çarpı), dinleyip not alan (tik); alt sıra parmakla gösteren (çarpı), grafik gösteren (tik), kum saati bitmiş ama konuşan (çarpı).",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T6_K17_OYSS_01",
    "ogrenme_ciktisi": "T.K.6.17. Sözlü olarak tartışmaya katılabilme",
    "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · tartışmaya katılma",
    "no": 1,
-   "gorsel": "gorseller/T6_K17_V02.png"
+   "gorsel": "gorseller/T6_K17_OYSS_01_v2.png",
+   "gorsel_islev": "Çözüm için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,40 +100,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Öğretmen, bir sınıf tartışmasında beş öğrencinin katılımını tabloya işlemiştir.",
+   "kok": "Bir mahalle grubunda bisiklet yolu tartışılmaktadır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Tabloya göre en çok söz alan ve hiç söz almayan öğrencileri yazınız.",
-     "beklenen": "En çok: Toprak (7) · Hiç: Alp (0)",
-     "puan": 6
+     "kok": "<b>Turgut’un sözlerindeki iki tartışma hatasını, sözlerinden örnek göstererek yazınız.</b>",
+     "beklenen": "Görüş yerine kişiyi hedef almıştır: “Sen zaten bisiklete binemiyorsun.” Kanıtsız genelleme yapmıştır: “Herkes benim gibi düşünüyor.” (Gerekçe göstermediğini “Bisiklet yolu gereksiz.” sözüyle belirten cevap da kabul edilir.) Kısmi puan: Her hata 2 puan, her doğru örnek 1 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Görüş yerine kişiyi hedef almıştır: “Sen zaten bisiklete binemiyorsun.” Kanıtsız genelleme yapmıştır: “Herkes benim gibi düşünüyor.” (Gerekçe göstermediğini “Bisiklet yolu gereksiz.” sözüyle belirten cevap da kabul edilir.)",
+      "kismi": "Her hata 2 puan, her doğru örnek 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Toprak ve Alp için tartışmaya katılımlarını iyileştirecek birer öneri yazınız.",
-     "beklenen": "Örnek: Toprak söz kesmemeli ve görüşlerini kanıtla desteklemeli · Alp'ten tartışmadan önce bir kanıt hazırlaması istenebilir ya da söz sırası herkese eşit dağıtılabilir.",
-     "puan": 6
+     "kok": "<b>Turgut’un görüşünü saygılı ve gerekçeli iki cümleyle yeniden yazınız.</b>",
+     "beklenen": "Bisiklet yolunu istemediğini saygıyla söyleyen ve bir neden belirten iki cümle. Örnek: “Önerinizi anlıyorum ama ben yolun yapılmasını doğru bulmuyorum. Cadde çok dar, yol ayrılırsa otobüs geçemez.” Kısmi puan: Saygılı ama gerekçesiz cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Bisiklet yolunu istemediğini saygıyla söyleyen ve bir neden belirten iki cümle. Örnek: “Önerinizi anlıyorum ama ben yolun yapılmasını doğru bulmuyorum. Cadde çok dar, yol ayrılırsa otobüs geçemez.”",
+      "kismi": "Saygılı ama gerekçesiz cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) En çok: Toprak (7) · Hiç: Alp (0); b) Örnek: Toprak söz kesmemeli ve görüşlerini kanıtla desteklemeli · Alp'ten tartışmadan önce bir kanıt hazırlaması istenebilir ya da söz sırası herkese eşit dağıtılabilir.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her öğrenci 3; b'de her öneri 3 puan.",
-    "sifir": "Tablo okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Tablo: Ece 2/0/2, Toprak 7/4/1, Yaren 3/0/3, Alp 0/0/0, Su 4/1/2 (söz alma/söz kesme/kanıt sunma).",
+    "tur": "mesaj",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "belge.py"
    },
    "kod": "T6_K17_OYSS_03",
    "ogrenme_ciktisi": "T.K.6.17. Sözlü olarak tartışmaya katılabilme",
    "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · tartışmaya katılma",
    "no": 3,
-   "gorsel": "gorseller/T6_K17_OYSS_03.png"
+   "gorsel": "gorseller/T6_K17_OYSS_03_v2.png",
+   "gorsel_islev": "Çözüm için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +146,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Ödevler kaldırılmalı mı?\" tartışmasının sonunda 30 öğrenciye hangi görüşe vardıkları sorulmuş, cevaplar daire grafiğe dökülmüştür.",
+   "kok": "Kütüphanenin haftada bir gün geç saate kadar açık kalması için 40 kişiye görüşü sorulmuştur. Sonuçlar bir tartışmada kullanılacaktır.",
    "parts": [
     {
      "label": "a",
-     "kok": "En çok benimsenen görüşü ve öğrenci sayısını yazınız.",
-     "beklenen": "Ödevler azaltılmalı: 15",
-     "puan": 5
+     "kok": "<b>“Çarşamba akşamı açık olsun.” diyen bir konuşmacının söyleyeceği, grafikteki iki sayıya dayanan bir cümle yazınız.</b>",
+     "beklenen": "Örnek: “40 kişiden 18’i çarşambayı istiyor; bu, cumartesiyi isteyen 14 kişiden daha çok.” Kısmi puan: Yalnız bir sayı kullanan cevap 3 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Örnek: “40 kişiden 18’i çarşambayı istiyor; bu, cumartesiyi isteyen 14 kişiden daha çok.”",
+      "kismi": "Yalnız bir sayı kullanan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "En çok benimsenen görüşü bir örnekle destekleyiniz.",
-     "beklenen": "Örnek: Her gün her dersten ödev yerine haftada bir proje verilirse öğrenciler hem tekrar yapar hem de spora ve okumaya zaman ayırabilir.",
-     "puan": 6
+     "kok": "<b>Pazar gününü savunan birinin gerekçesini ve bu gerekçeye verilecek saygılı bir yanıtı yazınız.</b>",
+     "beklenen": "Örnek: Gerekçe: “Pazar günü çalışanlar da gelebilir.” Yanıt: “Bu önemli bir nokta. Yine de en az istek pazara geldi; çalışanlar için çarşamba akşamı saati uzatabiliriz.” Kısmi puan: Yalnız gerekçeyi ya da yalnız yanıtı yazan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Gerekçe: “Pazar günü çalışanlar da gelebilir.” Yanıt: “Bu önemli bir nokta. Yine de en az istek pazara geldi; çalışanlar için çarşamba akşamı saati uzatabiliriz.”",
+      "kismi": "Yalnız gerekçeyi ya da yalnız yanıtı yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Ödevler azaltılmalı: 15; b) Örnek: Her gün her dersten ödev yerine haftada bir proje verilirse öğrenciler hem tekrar yapar hem de spora ve okumaya zaman ayırabilir.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da görüş 3, sayı 3; b 6 puan.",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Daire grafik (30 öğrenci): kaldırılmalı 7, azaltılmalı 15, aynı kalmalı 8.",
+    "tur": "grafik",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "belge.py"
    },
    "kod": "T6_K17_OYSS_04",
    "ogrenme_ciktisi": "T.K.6.17. Sözlü olarak tartışmaya katılabilme",
    "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · tartışmaya katılma",
    "no": 4,
-   "gorsel": "gorseller/T6_K17_OYSS_04.png"
+   "gorsel": "gorseller/T6_K17_OYSS_04_v2.png",
+   "gorsel_islev": "Çözüm için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +192,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Farklı ülkelerin yemeklerini tanımak için o ülkeye gitmek gerekir mi?\" konulu bir sınıf tartışmasına katıldığınızı düşününüz. Tartışmada söyleyeceklerinizi yazınız. Yazınızda görüşünüzü açıkça belirtiniz, en az iki kanıtla destekleyiniz, karşı görüşteki bir arkadaşınızın söyleyebileceği bir düşünceyi saygılı bir dille ele alıp cevaplayınız ve sözünüzü bir öneriyle bitiriniz. Yazınız en az 8 cümle olsun.",
+   "kok": "“Köpekler parkta tasmasız dolaşabilir mi?” konulu bir tartışmada yapacağınız konuşmayı yazınız. <b>Görüşünüzü açıkça belirtiniz ve iki gerekçeyle destekleyiniz. Karşı görüşteki birinin söyleyebileceği bir düşünceyi yazıp saygılı bir dille yanıtlayınız.</b> Konuşmanızı iki tarafı da gözeten bir öneriyle bitiriniz. Metniniz en az sekiz cümle olsun.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Görüş, iki kanıt, karşı görüşe saygılı cevap ve öneri içeren en az 8 cümlelik tartışma konuşması.",
+   "beklenen": "Açık bir görüş; birbirinden farklı iki gerekçe (güvenlik, köpeğin hareket ihtiyacı, korkan çocuklar gibi); karşı görüşten bir düşünce ve ona kırıcı olmayan bir yanıt; “Parkın bir bölümü köpeklere ayrılsın.” gibi uzlaştırıcı bir öneri.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Görüşün açıkça belirtilmesi 8; iki kanıt (her biri 7) 14; karşı görüşü saygıyla ele alma 12; öneri 8; tartışma diline uygunluk 3; en az 8 cümle 3; yazım-noktalama 5.",
-    "sifir": "Yazı yazılmamış."
+    "tam": "Görüş 7, iki gerekçe 16, karşı görüş ve yanıtı 14, öneri 8, yazım ve noktalama 8 puan; toplam 53 puan.",
+    "kismi": "Her gerekçe 8 puandır. Karşı görüşü yazıp yanıtlamayan metin bu ölçütten 7 puan, kırıcı dil kullanan metin en çok 4 puan alır.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 120,
    "kod": "T6_K17_OYSS_05",
    "ogrenme_ciktisi": "T.K.6.17. Sözlü olarak tartışmaya katılabilme",
    "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · tartışmaya katılma",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

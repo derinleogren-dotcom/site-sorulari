@@ -10,43 +10,49 @@
   {
    "tur": "açık uçlu",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Mert, Kapadokya'daki bir köy ile Karadeniz'deki bir köyü karşılaştıracağı yazısı için bir tablo hazırlamıştır.",
+   "kok": "İzci lideri, iki kamp yerini karşılaştıracağı duyuru yazısı için bir tablo hazırlamıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Tablodaki farklılık ve benzerlik satırlarını yazınız.",
-     "beklenen": "Farklılık: iklim, konut, geçim · benzerlik: misafirperverlik",
-     "puan": 6
+     "kok": "<b>Tablodan bir benzerlik satırı ile bir farklılık satırı bularak bu satırların ölçütlerini yazınız.</b>",
+     "beklenen": "Benzerlik: içme suyu (ikisinde de çeşme var). Farklılık: zemin, gölge ya da uzaklık satırlarından biri. Kısmi puan: Benzerlik ölçütü 3 puan, farklılık ölçütü 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Benzerlik: içme suyu (ikisinde de çeşme var). Farklılık: zemin, gölge ya da uzaklık satırlarından biri.",
+      "kismi": "Benzerlik ölçütü 3 puan, farklılık ölçütü 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Konut satırına dayanan bir karşılaştırma cümlesi yazınız.",
-     "beklenen": "Örnek: Kapadokya'da evler yumuşak kayalara oyulurken Karadeniz'de bol yağış nedeniyle ahşaptan, dik çatılı yapılır.",
-     "puan": 6
+     "kok": "<b>Bulduğunuz farklılığı “ise” sözcüğünü kullanarak bir karşılaştırma cümlesine dönüştürünüz.</b>",
+     "beklenen": "Örnek: “Göl kampının zemini kumluktur, dere kampının zemini ise taşlıktır.” Tabloya uygun başka farklar da kabul edilir. Kısmi puan: İki yeri aynı ölçütte anlatıp “ise” kullanmayan cevap 4 puan; yalnız bir yeri anlatan cevap 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Göl kampının zemini kumluktur, dere kampının zemini ise taşlıktır.” Tabloya uygun başka farklar da kabul edilir.",
+      "kismi": "İki yeri aynı ölçütte anlatıp “ise” kullanmayan cevap 4 puan; yalnız bir yeri anlatan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Farklılık: iklim, konut, geçim · benzerlik: misafirperverlik; b) Örnek: Kapadokya'da evler yumuşak kayalara oyulurken Karadeniz'de bol yağış nedeniyle ahşaptan, dik çatılı yapılır.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her satır 1,5; b 6 puan.",
-    "sifir": "Tablo okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Tablo: ölçüt / Kapadokya köyü / Karadeniz köyü: iklim karasal, yazlar kurak / ılıman, her mevsim yağışlı; konut kayaya oyulmuş taş evler / ahşap dik çatılı evler; geçim halıcılık, bağcılık / çay, fındık tarımı; misafirperverlik çok önemli / çok önemli.",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "belge.py"
    },
    "kod": "T6_Y9_OYSS_01",
    "ogrenme_ciktisi": "T.Y.6.9. Yazısında karşılaştırma yapabilme",
    "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · yazıda karşılaştırma",
    "no": 1,
-   "gorsel": "gorseller/T6_Y9_OYSS_01.png"
+   "gorsel": "gorseller/T6_Y9_OYSS_01_v2.png",
+   "baglam_alani": "kamp yeri seçimi",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız bu belgededir; kökte yinelenmez.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,81 +101,93 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "İspanya ve Norveç'in iklimine ilişkin yuvarlatılmış, temsilî veriler iki grafikte gösterilmiştir.",
+   "kok": "Doğa kulübü, aynı gün dikilen iki fidanın boyunu dört yıl boyunca ölçmüştür.",
    "parts": [
     {
      "label": "a",
-     "kok": "Grafiklerdeki iki farkı sayılarla yazınız.",
-     "beklenen": "Yaz sıcaklığı farkı 15 °C (31-16) · güneşli gün farkı 180 (270-90)",
-     "puan": 6
+     "kok": "<b>Grafikteki sayıları kullanarak fidanlarla ilgili bir benzerlik ve bir farklılık cümlesi yazınız.</b>",
+     "beklenen": "Benzerlik: İki fidan da 1. yıl 20 cm’dir (ikisi de her yıl uzamıştır). Farklılık: 4. yıl kavak 65 cm, çınar 30 cm’dir; ara yıllardan sayı veren farklar da kabul edilir. Kısmi puan: Benzerlik 3 puan, sayılarla yazılan farklılık 3 puandır; sayı kullanmayan farklılık cümlesi 1 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Benzerlik: İki fidan da 1. yıl 20 cm’dir (ikisi de her yıl uzamıştır). Farklılık: 4. yıl kavak 65 cm, çınar 30 cm’dir; ara yıllardan sayı veren farklar da kabul edilir.",
+      "kismi": "Benzerlik 3 puan, sayılarla yazılan farklılık 3 puandır; sayı kullanmayan farklılık cümlesi 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu verilerden yararlanarak iki cümlelik bir karşılaştırma paragrafı yazınız.",
-     "beklenen": "Verileri doğru kullanan, karşılaştırma ifadeli iki cümle",
-     "puan": 6
+     "kok": "<b>Kısa sürede gölge isteyen birine hangi fidanı önereceğinizi karşılaştırma yaparak yazınız.</b>",
+     "beklenen": "Kavak önerilir; çünkü aynı sürede kavak 45 cm uzamış, çınar yalnız 10 cm uzamıştır. Kısmi puan: Yalnız “kavak” yazan cevap 2 puan; çınarla karşılaştırmadan “hızlı uzuyor” diyen cevap 4 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Kavak önerilir; çünkü aynı sürede kavak 45 cm uzamış, çınar yalnız 10 cm uzamıştır.",
+      "kismi": "Yalnız “kavak” yazan cevap 2 puan; çınarla karşılaştırmadan “hızlı uzuyor” diyen cevap 4 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Yaz sıcaklığı farkı 15 °C (31-16) · güneşli gün farkı 180 (270-90); b) Verileri doğru kullanan, karşılaştırma ifadeli iki cümle",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her fark 3; b'de her cümle 3 puan.",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "İki sütun grafik (temsilî): ortalama yaz sıcaklığı İspanya 31, Norveç 16 °C; yıllık güneşli gün İspanya 270, Norveç 90.",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "belge.py"
    },
    "kod": "T6_Y9_OYSS_03",
    "ogrenme_ciktisi": "T.Y.6.9. Yazısında karşılaştırma yapabilme",
    "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · yazıda karşılaştırma",
    "no": 3,
-   "gorsel": "gorseller/T6_Y9_OYSS_03.png"
+   "gorsel": "gorseller/T6_Y9_OYSS_03_v2.png",
+   "baglam_alani": "fidan gözlemi",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız bu belgededir; kökte yinelenmez.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "zor",
-   "uyaran": "resim",
+   "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Nehir'in Türkiye ile Fas'ı karşılaştırdığı paragraftaki iki cümlenin yanına öğretmeni notlar yazmıştır.",
+   "kok": "Gizem, fırın ekmeği ile yufka ekmeğini karşılaştırdığı bir paragraf yazmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Öğretmenin notlarının gösterdiği iki sorunu yazınız.",
-     "beklenen": "1: yalnızca bir ülke anlatılmış, karşılaştırma yok · 2: ölçüt belirsiz",
-     "puan": 6
+     "kok": "<b>Paragrafta iki ekmeğin ayrı ölçütlerle anlatıldığı cümleyi bulup nedenini açıklayınız.</b>",
+     "beklenen": "“Fırın ekmeği kabarıktır, yufka ekmeğini ise ninem pişirir.” cümlesidir. Birinde ekmeğin biçimi, ötekinde kimin pişirdiği anlatılmıştır. Kısmi puan: Yalnız cümleyi doğru bulan cevap 2 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "“Fırın ekmeği kabarıktır, yufka ekmeğini ise ninem pişirir.” cümlesidir. Birinde ekmeğin biçimi, ötekinde kimin pişirdiği anlatılmıştır.",
+      "kismi": "Yalnız cümleyi doğru bulan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "İki cümlenin düzeltilmiş hâlini yazınız.",
-     "beklenen": "İki ülkeyi aynı ölçütte karşılaştıran iki cümle. Örnek: Fas'ta çay naneli ve şekerli içilirken Türkiye'de demli ve ince belli bardakta içilir.",
-     "puan": 6
+     "kok": "<b>Bulduğunuz cümleyi ve yalnız fırın ekmeğini anlatan cümleyi, iki ekmek aynı ölçütte karşılaştırılacak biçimde yeniden yazınız.</b>",
+     "beklenen": "Örnek: “Fırın ekmeği kabarıktır, yufka ekmeği ise incedir.” “Fırın ekmeği iki günde bayatlar, yufka ekmeği ise aylarca dayanır.” Kısmi puan: Doğru düzeltilen her cümle 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Fırın ekmeği kabarıktır, yufka ekmeği ise incedir.” “Fırın ekmeği iki günde bayatlar, yufka ekmeği ise aylarca dayanır.”",
+      "kismi": "Doğru düzeltilen her cümle 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) 1: yalnızca bir ülke anlatılmış, karşılaştırma yok · 2: ölçüt belirsiz; b) İki ülkeyi aynı ölçütte karşılaştıran iki cümle. Örnek: Fas'ta çay naneli ve şekerli içilirken Türkiye'de demli ve ince belli bardakta içilir.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her sorun 3; b'de her cümle 3 puan.",
-    "sifir": "Sorunlar belirlenememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "kart",
-    "tarif": "İki kart: 1 Fas'ta çay şekerli ve naneli içilir. (Öğretmen: Peki ya Türkiye?) 2 Türkiye'nin de Fas'ın da yemekleri güzel. (Hangi bakımdan?)",
+    "tur": "defter",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "kod": "T6_Y9_OYSS_04",
    "ogrenme_ciktisi": "T.Y.6.9. Yazısında karşılaştırma yapabilme",
    "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · yazıda karşılaştırma",
    "no": 4,
-   "gorsel": "gorseller/T6_Y9_OYSS_04.png"
+   "gorsel": "gorseller/T6_Y9_OYSS_04_v2.png",
+   "baglam_alani": "ekmek çeşitleri",
+   "gorsel_islev": "Soruyu çözmek için gereken bilgi yalnız bu belgededir; kökte yinelenmez.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +195,23 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Yaşadığınız yer ile Norveç ya da Mısır'dan birini karşılaştıran bir yazı yazınız. Yazmadan önce en az üç ölçüt belirleyiniz (iklim, konut, ulaşım, giyim, yemek vb.). Yazınızda nokta nokta düzeni kullanınız, en az bir benzerlik ve iki farklılık belirtiniz, benzerlik ve farklılık bildiren ifadeler (gibi, her ikisinde de, oysa, ise vb.) kullanınız. Yazınız en az 8 cümle olsun.",
+   "kok": "Bildiğiniz bir sokağı ya da köy meydanını düşününüz. <b>Buranın sabah erken saatteki hâli ile akşamüstü hâlini en az üç ölçüt bakımından karşılaştıran bir yazı yazınız.</b> Yazınızda en az bir benzerlik ve iki farklılık bulunsun; farklılıkları “ise, oysa, ancak” gibi sözcüklerle bağlayınız.",
    "parts": [],
    "puan": 53,
-   "beklenen": "En az üç ölçütle, nokta nokta düzende, benzerlik ve farklılık ifadeleri kullanılarak yazılmış en az 8 cümlelik karşılaştırma yazısı.",
+   "beklenen": "Sesler, insanlar, ışık, koku gibi en az üç ölçütün iki saat için de anlatıldığı; bir benzerlik ve iki farklılık içeren; giriş, gelişme ve sonucu olan yazı. Örnek cümle: “Sabah yalnız kuş sesi duyulur, akşamüstü ise çocuk sesleri sokağı doldurur.” Puanlama: ölçütlerin iki saat için de anlatılması 18, bir benzerlik ve iki farklılık 15, bağlama sözcükleri 8, bütünlük ile yazım ve noktalama 12 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Üç ölçüt 9; nokta nokta düzen 10; bir benzerlik 6; iki farklılık 10; karşılaştırma ifadeleri 7; en az 8 cümle 3; yazım-noktalama 8.",
-    "sifir": "Yazı yazılmamış."
+    "tam": "Dört ölçütün tamamı: 53 puan.",
+    "kismi": "İki saat için de anlatılan her ölçüt 6 puandır. Benzerlik 5, her farklılık 5 puandır. Yalnız bir bağlama sözcüğü kullanılmışsa o ölçütten 4 puan; bölümleri olmayan ama anlaşılır yazıya bütünlük ölçütünden 6 puan verilir.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 120,
    "kod": "T6_Y9_OYSS_05",
    "ogrenme_ciktisi": "T.Y.6.9. Yazısında karşılaştırma yapabilme",
    "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · yazıda karşılaştırma",
-   "no": 5
+   "no": 5,
+   "baglam_alani": "aynı sokağın iki saati",
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

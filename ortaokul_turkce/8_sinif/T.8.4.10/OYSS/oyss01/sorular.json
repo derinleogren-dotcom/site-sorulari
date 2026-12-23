@@ -13,40 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Emre, mahallesindeki parkın girişinde yön tabelasını ve kurallar panosunu okuyor. Belediye, tabeladaki yabancı ifadeleri Türkçeleştirmeye karar vermiştir.",
+   "kok": "Bir köy pansiyonunun kapısına asılan bilgi kartı, yabancı sözcükler kullanılarak hazırlanmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Yön tabelasındaki iki ifadenin Türkçesini yazınız.",
-     "beklenen": "Bisiklet parkı; çocuk oyun alanı",
-     "puan": 6
+     "kok": "<b>Karttaki yabancı sözcüklerden üçünü Türkçeleriyle yazınız.</b>",
+     "beklenen": "check-in → giriş; room → oda; breakfast → kahvaltı; free → ücretsiz (üçü yeterlidir). Kısmi puan: Her doğru sözcük ve karşılığı 2 puandır; “free” için “boş” yazan cevap o sözcükten puan alamaz.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "check-in → giriş; room → oda; breakfast → kahvaltı; free → ücretsiz (üçü yeterlidir).",
+      "kismi": "Her doğru sözcük ve karşılığı 2 puandır; “free” için “boş” yazan cevap o sözcükten puan alamaz.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Kurallar panosundaki üç kuralı Türkçe ve tam cümle olarak yazınız.",
-     "beklenen": "Parka köpekle girilmez. Ateş yakmak yasaktır. Parkı temiz tutunuz. (Anlamca uygun Türkçe cümleler kabul edilir.)",
-     "puan": 6
+     "kok": "<b>Karttaki bilgileri, köye ilk kez gelen bir konuğa yazılmış iki cümleyle Türkçe olarak veriniz.</b>",
+     "beklenen": "Örnek: “Odalarımıza giriş saat 14.00’te başlar. Sekiz odamızda kalan bütün konuklara kahvaltı ücretsizdir.” Kısmi puan: Yabancı sözcük kalmaması 3, bilgilerin eksiksiz verilmesi 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Odalarımıza giriş saat 14.00’te başlar. Sekiz odamızda kalan bütün konuklara kahvaltı ücretsizdir.”",
+      "kismi": "Yabancı sözcük kalmaması 3, bilgilerin eksiksiz verilmesi 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Bisiklet parkı; çocuk oyun alanı; b) Parka köpekle girilmez. Ateş yakmak yasaktır. Parkı temiz tutunuz. (Anlamca uygun Türkçe cümleler kabul edilir.)",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b 6.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 2,
+   "surum": 3,
    "cizim": {
-    "tur": "kart",
-    "tarif": "Park girişi: yön tabelası (Bike Park, Kids Playground) ve kurallar panosu (No Dogs, No Fire, Keep Clean).",
+    "tur": "kunye",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "kod": "T8_4_10_OYSS_01",
    "ogrenme_ciktisi": "T.8.4.10. Yazdıklarında yabancı dillerden alınmış, dilimize henüz yerleşmemiş kelimelerin Türkçelerini kullanır.",
    "hafta": "Yazma · yabancı sözcüklerin Türkçesi",
    "no": 1,
-   "gorsel": "gorseller/T8_4_10_OYSS_01.png"
+   "gorsel": "gorseller/T8_4_10_OYSS_01_v2.png",
+   "gorsel_islev": "Bilgiler yalnız kartın üzerindedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -54,40 +59,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okulun mezuniyet töreni için hazırlanan davetiye taslağı aşağıdadır. Hazırlık ekibi, davetiyede yabancı sözcük kullanmamaya karar vermiştir.",
+   "kok": "Bir öğrenci, okul gazetesine koyacağı bu karenin altına şunları yazmıştır: “Sunday market’te live müzik var. Handmade testiler kapış kapış; delivery ücretsiz.”",
    "parts": [
     {
      "label": "a",
-     "kok": "Taslaktaki dört yabancı ifadeyi bulup her birinin Türkçesini yazınız.",
-     "beklenen": "Save the date → bu tarihi ayırın / not edin; party → tören, kutlama; dress code → kıyafet kuralı; RSVP → katılım bildirimi",
-     "puan": 8
+     "kok": "<b>Yazıdaki dört yabancı ifadeyi bulup Türkçelerini yazınız.</b>",
+     "beklenen": "Sunday market → pazar günü çarşısı (pazar günü kurulan pazar); live → canlı; handmade → el yapımı; delivery → teslimat. Kısmi puan: Her doğru ifade 1 puan, her doğru karşılık 1 puandır.",
+     "puan": 8,
+     "puanlama": {
+      "tam_cevap": "Sunday market → pazar günü çarşısı (pazar günü kurulan pazar); live → canlı; handmade → el yapımı; delivery → teslimat.",
+      "kismi": "Her doğru ifade 1 puan, her doğru karşılık 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Davetiyeyi yabancı sözcük kullanmadan yeniden yazınız.",
-     "beklenen": "Tarih, saat, yer korunarak tüm satırları Türkçe yazan davetiye metni.",
-     "puan": 4
+     "kok": "<b>Kareden seçtiğiniz bir ayrıntıyı da ekleyerek kare altı yazısını bir cümleyle Türkçe olarak yeniden yazınız.</b>",
+     "beklenen": "Örnek: “Pazar günü çarşısında canlı bağlama eşliğinde el yapımı testiler satılıyor, küçük bir kız beğendiği testiyi kucaklıyor.” Kısmi puan: Yabancı sözcük bulunmayan cümle 2, kareden alınan doğru ayrıntı 2 puandır.",
+     "puan": 4,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Pazar günü çarşısında canlı bağlama eşliğinde el yapımı testiler satılıyor, küçük bir kız beğendiği testiyi kucaklıyor.”",
+      "kismi": "Yabancı sözcük bulunmayan cümle 2, kareden alınan doğru ayrıntı 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Save the date → bu tarihi ayırın / not edin; party → tören, kutlama; dress code → kıyafet kuralı; RSVP → katılım bildirimi; b) Tarih, saat, yer korunarak tüm satırları Türkçe yazan davetiye metni.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 8; b 4.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 2,
+   "surum": 3,
    "cizim": {
-    "tur": "kart",
-    "tarif": "Mezuniyet davetiyesi taslağı kartı: Save the date, Party, Dress code, RSVP ifadeleri.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T8_4_10_OYSS_02",
    "ogrenme_ciktisi": "T.8.4.10. Yazdıklarında yabancı dillerden alınmış, dilimize henüz yerleşmemiş kelimelerin Türkçelerini kullanır.",
    "hafta": "Yazma · yabancı sözcüklerin Türkçesi",
    "no": 2,
-   "gorsel": "gorseller/T8_4_10_OYSS_02.png"
+   "gorsel": "gorseller/T8_4_10_OYSS_02_v2.png",
+   "gorsel_islev": "Eklenecek ayrıntı yalnız karededir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,40 +105,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ayşe ve arkadaşları proje ödevi için sınıf grubunda mesajlaşıyor.",
+   "kok": "Bir öğrenci, yazarı okuluna davet etmek için e-posta yazmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Mesajlardaki dört yabancı sözcüğü bulup Türkçelerini yazınız.",
-     "beklenen": "deadline → son teslim tarihi; link → bağlantı; feedback → geri bildirim; online → çevrim içi",
-     "puan": 4
+     "kok": "<b>E-postadaki dört yabancı sözcüğü bulunuz.</b>",
+     "beklenen": "event, fair, speaker, confirm (okey ile verilen “confirm etmek” biçimi de kabul edilir). Kısmi puan: Her doğru sözcük 1 puandır.",
+     "puan": 4,
+     "puanlama": {
+      "tam_cevap": "event, fair, speaker, confirm (okey ile verilen “confirm etmek” biçimi de kabul edilir).",
+      "kismi": "Her doğru sözcük 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Öğretmeninize ödevle ilgili, yabancı sözcük içermeyen iki cümlelik bir mesaj yazınız.",
-     "beklenen": "Yabancı sözcük içermeyen, kurallı iki cümle.",
-     "puan": 8
+     "kok": "<b>E-postayı, bir yazara gönderilecek saygılı bir dille ve yabancı sözcük kullanmadan yeniden yazınız.</b>",
+     "beklenen": "Örnek: “Sayın Ferhan Uysal, okulumuzda düzenlenecek kitap fuarında bir etkinliğimiz var. Sizi konuşmacı olarak aramızda görmek isteriz. Katılabilecekseniz cuma gününe kadar bildirmenizi rica ederiz.” Kısmi puan: Dört sözcüğün doğru karşılanması 4, saygılı seslenme ve kapanış 2, bilgilerin korunması 2 puandır.",
+     "puan": 8,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Sayın Ferhan Uysal, okulumuzda düzenlenecek kitap fuarında bir etkinliğimiz var. Sizi konuşmacı olarak aramızda görmek isteriz. Katılabilecekseniz cuma gününe kadar bildirmenizi rica ederiz.”",
+      "kismi": "Dört sözcüğün doğru karşılanması 4, saygılı seslenme ve kapanış 2, bilgilerin korunması 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) deadline → son teslim tarihi; link → bağlantı; feedback → geri bildirim; online → çevrim içi; b) Yabancı sözcük içermeyen, kurallı iki cümle.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 4; b 8.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 2,
+   "surum": 3,
    "cizim": {
-    "tur": "kart",
-    "tarif": "Sınıf mesaj grubu kartı: deadline, link, feedback, online sözcükleri geçen dört mesaj.",
+    "tur": "eposta",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "kod": "T8_4_10_OYSS_03",
    "ogrenme_ciktisi": "T.8.4.10. Yazdıklarında yabancı dillerden alınmış, dilimize henüz yerleşmemiş kelimelerin Türkçelerini kullanır.",
    "hafta": "Yazma · yabancı sözcüklerin Türkçesi",
    "no": 3,
-   "gorsel": "gorseller/T8_4_10_OYSS_03.png"
+   "gorsel": "gorseller/T8_4_10_OYSS_03_v2.png",
+   "gorsel_islev": "E-postanın metni yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +151,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okul gazetesi ekibi \"Türkçemize sahip çıkalım\" kampanyası düzenlemiş; kampanyadan önceki ve sonraki sayılarda bazı yabancı sözcüklerin kaç kez kullanıldığını grafikte göstermiştir.",
+   "kok": "Bir balıkçı barınağının internet sayfasını okuyan 60 kişiye, sayfadaki sözcüklerin anlamını bilip bilmedikleri sorulmuştur.",
    "parts": [
     {
      "label": "a",
-     "kok": "Grafiğe göre kampanyadan sonra kullanımı en çok azalan sözcüğü ve azalma miktarını yazınız.",
-     "beklenen": "like; 40'tan 12'ye, 28 azalmış.",
-     "puan": 5
+     "kok": "<b>En az kişinin bildiği sözcüğü, bilenlerin sayısını ve sözcüğün Türkçesini yazınız.</b>",
+     "beklenen": "“outlet”i yalnız 9 kişi bilmektedir; Türkçesi “indirimli satış yeri”dir. (“Fabrika satış mağazası” gibi açıklayıcı karşılıklar kabul edilir.) Kısmi puan: Sözcük 2, sayı 1, karşılık 2 puandır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "“outlet”i yalnız 9 kişi bilmektedir; Türkçesi “indirimli satış yeri”dir. (“Fabrika satış mağazası” gibi açıklayıcı karşılıklar kabul edilir.)",
+      "kismi": "Sözcük 2, sayı 1, karşılık 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Kampanyadan sonra en çok kullanılmaya devam eden sözcüğün Türkçesini yazınız ve bu sözcüğün azalması için bir öneride bulununuz.",
-     "beklenen": "link → bağlantı; ör. gazetede \"bağlantı\" sözcüğünü kullanan bir köşe açmak.",
-     "puan": 6
+     "kok": "<b>Sayfada “menü” sözcüğünün değiştirilmesinin gerekip gerekmediğini, grafikteki veriyi kullanarak açıklayınız.</b>",
+     "beklenen": "Gerekmez; 60 kişiden 58’i sözcüğü bilmektedir, yani “menü” dilimize yerleşmiştir. Kısmi puan: “Gerekmez.” 2, veriyi kullanma 2, yerleşme gerekçesi 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Gerekmez; 60 kişiden 58’i sözcüğü bilmektedir, yani “menü” dilimize yerleşmiştir.",
+      "kismi": "“Gerekmez.” 2, veriyi kullanma 2, yerleşme gerekçesi 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) like; 40'tan 12'ye, 28 azalmış.; b) link → bağlantı; ör. gazetede \"bağlantı\" sözcüğünü kullanan bir köşe açmak.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 11 puan.",
-    "kismi": "a 5; b 6.",
-    "sifir": "Yanıt yok."
-   },
-   "surum": 2,
+   "surum": 3,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Gruplu sütun grafiği: kampanyadan önce/sonra okul gazetesinde like 40/12, follower 25/18, link 30/26, online 35/9.",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "belge.py"
    },
    "kod": "T8_4_10_OYSS_04",
    "ogrenme_ciktisi": "T.8.4.10. Yazdıklarında yabancı dillerden alınmış, dilimize henüz yerleşmemiş kelimelerin Türkçelerini kullanır.",
    "hafta": "Yazma · yabancı sözcüklerin Türkçesi",
    "no": 4,
-   "gorsel": "gorseller/T8_4_10_OYSS_04.png"
+   "gorsel": "gorseller/T8_4_10_OYSS_04_v2.png",
+   "gorsel_islev": "Bilenlerin sayısı yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +197,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okul gazetesi için \"Teknoloji ve günlük hayat\" konulu bir yazı yazınız. Yazınızda e-posta, çevrim içi, bildirim, parola ve öz çekim sözcüklerini kullanınız; hiçbir yerde dilimize yerleşmemiş yabancı sözcük kullanmayınız.",
+   "kok": "Dedenizin gençliğinden bugüne gelen bir zaman yolcusu olduğunu düşününüz. Ona bugünün bir gününü anlatan bir mektup yazacaksınız. <b>Mektubunuzda “online, e-mail, password, story, follow” sözcüklerinden en az dördünün anlattığı işlerden, yalnız Türkçe karşılıklarını kullanarak söz ediniz ve dedenizin bilmeyeceği iki işi günlük bir benzetmeyle açıklayınız.</b>",
    "parts": [],
    "puan": 53,
-   "beklenen": "Türkçe karşılıklarla yazılmış gazete yazısı.",
+   "beklenen": "Mektup düzeni (tarih, seslenme, kapanış); karşılıklar: çevrim içi, e-posta, parola, (kısa süreli) paylaşım ya da öykü, takip etmek (en az dördü); iki benzetmeli açıklama (ör. “Parola, sandığının yalnız senin bildiğin kilidi gibidir.”). Puanlama: dört karşılık 20, iki açıklama 14, mektup düzeni ve seslenme 10, yazım ve noktalama 9 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Beş sözcüğün yerinde kullanımı (20); yabancı sözcük kullanmama (12); konu bütünlüğü (9); yazım ve akıcılık (12).",
-    "sifir": "Metin yok."
+    "tam": "Dört ölçütün tamamı: 53 puan.",
+    "kismi": "Her doğru karşılık 5, her anlaşılır benzetme 7 puandır; metinde yerleşmemiş yabancı sözcük kalmışsa mektup düzeni ölçütünden 3 puan düşülür.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 140,
    "kod": "T8_4_10_OYSS_05",
    "ogrenme_ciktisi": "T.8.4.10. Yazdıklarında yabancı dillerden alınmış, dilimize henüz yerleşmemiş kelimelerin Türkçelerini kullanır.",
    "hafta": "Yazma · yabancı sözcüklerin Türkçesi",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

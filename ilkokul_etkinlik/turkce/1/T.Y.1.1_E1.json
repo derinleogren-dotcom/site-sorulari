@@ -8,132 +8,73 @@
   [
    {
     "tip": "gorsel",
-    "ikon": "isaretle",
-    "yonerge": "Hangi resimde Ayşe yazı yazmaya hazır? Altına ✓ koy.",
+    "ikon": "gozle",
+    "yonerge": "Ayşe bir resimde yazmaya hazır değil. Üstüne çarpı koy. Doğrusunu sıranda göster.",
     "gorsel": "/mnt/project-files/gorseller/turkce/1/T.Y.1.1/T.Y.1.1_V01.png",
-    "gyuk": 38,
-    "genislik": "yarim",
-    "alt": [
-     {
-      "tip": "isaretle",
-      "secenekler": [
-       {
-        "metin": "1. resim: dik oturuyor",
-        "dogru": true
-       },
-       {
-        "metin": "2. resim: ayakta eğilmiş"
-       }
-      ]
-     }
-    ],
-    "cevap": "1. resim (sandalyede dik oturan Ayşe)"
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "isaretle",
-    "yonerge": "Hangi elma güzel boyanmış? Altına ✓ koy.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/1/T.Y.1.1/T.Y.1.1_V10.png",
-    "gyuk": 38,
-    "genislik": "yarim",
-    "alt": [
-     {
-      "tip": "isaretle",
-      "secenekler": [
-       {
-        "metin": "1. elma: çizginin içinde",
-        "dogru": true
-       },
-       {
-        "metin": "2. elma: çizgiden taşmış"
-       }
-      ]
-     }
-    ],
-    "cevap": "1. elma (çizginin içinde boyanmış)"
-   },
-   {
-    "tip": "gorsel",
-    "ikon": "yaz",
-    "yonerge": "Yeşil noktadan başla. Kesik çizgilerin üstünden kalemle geç.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/1/T.Y.1.1/T.Y.1.1_V02.png",
-    "gyuk": 62,
-    "cevap": "Gözlem: soldan sağa, yeşil noktadan başlayarak çizgileri izler."
+    "gyuk": 36,
+    "cevap": "2. resim: ayakta, masaya eğilmiş. Doğrusu: sandalyede dik oturmak."
    },
    {
     "tip": "gorsel",
     "ikon": "ciz",
-    "yonerge": "Hayvanları ve Ece’yi yollarından götür. Sonra soruyu cevapla: Zikzak yol kimin?",
+    "yonerge": "Yolları önce parmağınla izle. Sonra kesik çizgilerin üstünden kalemle geç.",
     "gorsel": "/mnt/project-files/gorseller/turkce/1/T.Y.1.1/T.Y.1.1_V03.png",
-    "gyuk": 48,
-    "alt": [
-     {
-      "tip": "isaretle",
-      "secenekler": [
-       {
-        "metin": "Kedinin yolu"
-       },
-       {
-        "metin": "Tavuğun yolu",
-        "dogru": true
-       },
-       {
-        "metin": "Ece’nin yolu"
-       }
-      ]
-     }
-    ],
-    "cevap": "Tavuğun yolu zikzak."
+    "gyuk": 52,
+    "cevap": "Kedi dalgalı, tavuk zikzak, Ece kavisli yoldan gider."
+   },
+   {
+    "tip": "gorsel",
+    "ikon": "yaz",
+    "yonerge": "Yeşil noktadan başla. Kesik çizgilerin üstünden geç.",
+    "gorsel": "/mnt/project-files/gorseller/turkce/1/T.Y.1.1/T.Y.1.1_V02.png",
+    "gyuk": 62,
+    "cevap": "Gözlem: soldan sağa, yeşil noktadan başlayarak çizer."
    }
   ],
   [
    {
+    "tip": "adimlar",
+    "ikon": "grup",
+    "yonerge": "Sırtımdaki çizgi",
+    "adimlar": [
+     "Arkadaşının sırtına parmağınla bir çizgi çiz: düz, dalgalı, zikzak ya da yuvarlak.",
+     "O, hissettiği çizgiyi havaya çizsin. Sonra yer değiştirin."
+    ],
+    "cevap": "Gözlem: çizgi türünü hissedip aynısını çizer.",
+    "rozet": "Oyun"
+   },
+   {
     "tip": "gorsel",
     "ikon": "yaz",
-    "yonerge": "Şekillerin üstünden geç. Yeşil noktadan başla.",
+    "yonerge": "Şekillerin üstünden geç. Sonra altına sen çiz. En zoru hangisiydi, neden?",
     "gorsel": "/mnt/project-files/gorseller/turkce/1/T.Y.1.1/T.Y.1.1_V06.png",
-    "gyuk": 30,
+    "gyuk": 34,
+    "cevap": "Öğrenciye özgü; her şekle yeşil noktadan başlar.",
     "alt": [
      {
       "tip": "cizim",
-      "ikon": "ciz",
-      "yonerge": "",
-      "yuk": 22,
-      "etiket": "Şimdi şekilleri sen çiz."
+      "yuk": 26,
+      "etiket": "Ben çiziyorum"
      }
-    ],
-    "cevap": "Gözlem: başlangıç noktasından başlayıp şekli kopmadan tamamlar."
+    ]
    },
    {
     "tip": "gorsel",
     "ikon": "ciz",
-    "yonerge": "Ece’yi okula götür. Yolu kalemle çiz.",
+    "yonerge": "Ece’yi okula götür. Duvarlara değmeden çiz.",
     "gorsel": "/mnt/project-files/gorseller/turkce/1/T.Y.1.1/T.Y.1.1_V09.png",
-    "gyuk": 50,
-    "genislik": "yarim",
-    "cevap": "Labirentte tek çözüm yolu çizilir."
+    "gyuk": 52,
+    "cevap": "Sol üstten girilir, sağ alttaki kapıdan çıkılır.",
+    "genislik": "yarim"
    },
    {
     "tip": "gorsel",
-    "ikon": "boya",
-    "yonerge": "Noktaları birleştir. Ne çıktı? Boya.",
+    "ikon": "ciz",
+    "yonerge": "Çizgileri tamamla. Ne çıktı? İçine süs çiz.",
     "gorsel": "/mnt/project-files/gorseller/turkce/1/T.Y.1.1/T.Y.1.1_V08.png",
-    "gyuk": 50,
-    "genislik": "yarim",
-    "cevap": "Ev ve balon"
-   },
-   {
-    "tip": "adimlar",
-    "ikon": "grup",
-    "yonerge": "Havada çizgi oyunu",
-    "adimlar": [
-     "Ayağa kalk. Kolunu uzat.",
-     "Havaya büyük bir yuvarlak çiz.",
-     "Şimdi dalga çiz, sonra zikzak çiz.",
-     "Arkadaşın gözünü kapatsın, sırtına bir çizgi çiz. Hangisi olduğunu bulsun."
-    ],
-    "rozet": "Oyun",
-    "cevap": "Gözlem: çizgi türlerini hareketle gösterir."
+    "gyuk": 52,
+    "cevap": "Ev ve balon",
+    "genislik": "yarim"
    }
   ]
  ],
@@ -143,25 +84,35 @@
   "Soldan sağa doğru çiziyorum."
  ],
  "ogretmen": {
-  "amac": "Öğrenci yazmaya uygun oturur, kalemi kontrol eder; dik, yatay, eğik, yuvarlak ve dalgalı çizgileri soldan sağa doğru çizer.",
+  "amac": "Öğrenci yazmaya uygun oturur, kalemini kontrol eder; dik, yatay, eğik, yuvarlak ve dalgalı çizgileri doğru yönde çizer.",
   "materyal": [
-   "Kurşun kalem, boya kalemleri",
-   "Silgi"
+   "Kurşun kalem, silgi"
   ],
   "uygulama": [
-   "Yönergeleri siz okuyun; öğrenci resme bakarak cevaplar.",
-   "Önce 1. görevde doğru oturuşu sınıfça canlandırın: sırt dik, ayaklar yerde, defter karşıda.",
-   "3. görevde her satıra yeşil noktadan başlandığını gösterin; acele etmeden, kalemi kaldırmadan çizilmesini isteyin.",
-   "4 ve 6. görevde parmakla önce yolu izletin, sonra kalemle çizdirin.",
-   "8. görev hareketli: sıraların arasında yapılabilir; yorulan eli dinlendirir."
+   "Yönergeleri siz okuyun; öğrenci resme bakarak ve konuşarak yanıtlar.",
+   "1. görevde doğru oturuşu canlandırın: sırt dik, ayaklar yerde, defter karşıda.",
+   "2. görevde yolların nasıl farklı olduğunu öğrenciye söyletin; adlarını (dalgalı, zikzak) sonra siz verin.",
+   "3. görevde acele ettirmeyin; yorulan eli dinlendirmek için araya 4. görevi alabilirsiniz.",
+   "6. görevde önce parmakla yol bulunur, sonra kalemle çizilir."
+  ],
+  "yanilgilar": [
+   {
+    "yanilgi": "Çizgiye sondan ya da sağdan başlar.",
+    "soru": "Yeşil nokta nerede? Kalemin oraya konunca hangi yöne gider?"
+   },
+   {
+    "yanilgi": "Kalemi çok bastırır, eli çabuk yorulur.",
+    "soru": "Kalemi kuş tutar gibi tutarsan çizgi nasıl çıkar?"
+   }
   ],
   "farklilastirma": {
-   "destek": "Kesik çizgileri kalın kalemle belirginleştirin; elini tutarak birlikte çizin. 3. görevde ilk üç satır yeterli.",
-   "zengin": "Öğrenci kendi labirentini çizsin, arkadaşı çözsün."
+   "destek": "Kesik çizgileri kalın kalemle belirginleştirin; 3. görevde ilk üç satır yeterlidir.",
+   "zengin": "Kendi labirentini çizsin, arkadaşı çözsün."
   },
-  "olcme": "Kalemi doğru tutuyor mu? Çizgiye başlangıç noktasından başlıyor mu? Soldan sağa yönü koruyor mu? Boyarken çizgide kalabiliyor mu?"
+  "olcme": "Kalemi doğru tutuyor mu? Çizgiye başlangıç noktasından başlıyor mu? Soldan sağa yönü koruyor mu?"
  },
  "ders_kod": "turkce",
  "sure": "2 ders saati",
- "bicim": "bireysel"
+ "bicim": "bireysel",
+ "etk_sinifi": "E3"
 }

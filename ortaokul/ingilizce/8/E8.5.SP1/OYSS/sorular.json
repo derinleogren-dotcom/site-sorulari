@@ -26,28 +26,32 @@
      "kok": "Write a polite reply that refuses the invitation with an excuse.",
      "beklenen": "Thank you for the invitation, but I can't come. I have a piano concert that day.",
      "puan": 3,
+     "oy_no": "1.1.",
      "puanlama": {
-      "tam": "Teşekkür + ret + bahane: 3 puan.",
-      "kismi": "Bir öğe eksik: 2 puan; iki öğe eksik: 1 puan.",
-      "sifir": "Kaba/ilgisiz: 0 puan."
+      "tam": "1.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Thank you for the invitation, but I can't come. I have a piano concert that day.",
+      "kismi": "1.1. KISMİ PUAN (1 PUAN)\nYalnız \"I can't come\" yazıp teşekkür ve bahane eklemeyen cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Suggest another time to meet.",
-     "beklenen": "Maybe we can meet next weekend?",
+     "kok": "Suggest another day and an activity to do with Kerem.",
+     "beklenen": "Shall we go to the cinema next Sunday?",
      "puan": 2,
+     "oy_no": "1.2.",
      "puanlama": {
-      "tam": "Uygun öneri: 2 puan.",
-      "kismi": "Anlaşılır ama hatalı: 1 puan.",
-      "sifir": "Yok: 0 puan."
+      "tam": "1.2. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Shall we go to the cinema next Sunday?",
+      "kismi": "1.2. KISMİ PUAN (1 PUAN)\nYalnız günü ya da yalnız etkinliği yazan cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 5,
    "ilke": "Kibar ret + öneri.",
    "sonuc": "Bkz. alt maddelerin beklenen yanıtları ve puanlama.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/01.png",
    "cizim": {
     "tur": "belge",
@@ -55,7 +59,9 @@
     "tarif": "Pizza partisi davetiyesi: cumartesi 15.00, Kerem'in evi.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar",
+   "kurgu": "KG9"
   },
   {
    "no": 2,
@@ -73,31 +79,37 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Write THREE replies.",
+     "kok": "Write a reply for each offer.",
      "beklenen": "1. Yes, please! I love cake. / 2. No, thanks. It isn't heavy. / 3. Sorry, I can't. I get scared easily.",
      "puan": 3,
+     "oy_no": "2.1.",
      "puanlama": {
-      "tam": "Üç uygun yanıt: 3 puan.",
-      "kismi": "Her uygun yanıt 1 puan.",
-      "sifir": "Yok: 0 puan."
+      "tam": "2.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "1. Yes, please! I love cake. / 2. No, thanks. It isn't heavy. / 3. Sorry, I can't. I get scared easily.",
+      "kismi": "2.1. KISMİ PUAN (1 PUAN)\nYalnız bir teklife uygun yanıt yazan cevap 1 puan alır; iki yanıt 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Underline the excuse in reply 3 and explain why it is polite.",
-     "beklenen": "I get scared easily — it gives a reason, so it is polite.",
-     "puan": 2,
+     "kok": "Someone answers offer 2 with only \"No.\" Explain why this isn't polite, and write a better answer.",
+     "beklenen": "It is too short and has no \"thank you\". A better answer: No, thanks. I can carry it.",
+     "puan": 3,
+     "oy_no": "2.2.",
      "puanlama": {
-      "tam": "Bahane + açıklama: 2 puan.",
-      "kismi": "Biri: 1 puan.",
-      "sifir": "Yok: 0 puan."
+      "tam": "2.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "It is too short and has no \"thank you\". A better answer: No, thanks. I can carry it.",
+      "kismi": "2.2. KISMİ PUAN (1 PUAN)\nDaha kibar bir yanıt yazıp sorunun ne olduğunu açıklamayan cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "puan": 5,
+   "puan": 6,
    "ilke": "Kabul/ret/bahane.",
    "sonuc": "Bkz. alt maddelerin beklenen yanıtları ve puanlama.",
-   "surum": 2
+   "surum": 3,
+   "duzeltme": "onar",
+   "kurgu": "KG17"
   },
   {
    "no": 3,
@@ -115,31 +127,35 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Elif: \"Can you come to the cinema on Tuesday?\" Write Can's answer using the graph.",
-     "beklenen": "Sorry, I can't. I'm very busy on Tuesday.",
-     "puan": 2,
+     "kok": "Elif: \"Can you come to the cinema on Tuesday?\" Write Can's answer. Use the information in the graph.",
+     "beklenen": "Sorry, I can't. I'm busy for six hours on Tuesday.",
+     "puan": 3,
+     "oy_no": "3.1.",
      "puanlama": {
-      "tam": "Grafiğe uygun ret: 2 puan.",
-      "kismi": "Bahane eksik: 1 puan.",
-      "sifir": "Yanlış: 0 puan."
+      "tam": "3.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Sorry, I can't. I'm busy for six hours on Tuesday.",
+      "kismi": "3.1. KISMİ PUAN (1 PUAN)\nReddedip grafikten neden vermeyen cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Write which day is best for Can and suggest it to Elif.",
-     "beklenen": "How about Thursday? I'm free that day.",
+     "kok": "Choose the best day for Can and write his suggestion to Elif. Explain the choice.",
+     "beklenen": "How about Thursday? I'm not busy at all that day.",
      "puan": 3,
+     "oy_no": "3.2.",
      "puanlama": {
-      "tam": "Doğru gün + öneri: 3 puan.",
-      "kismi": "Gün doğru, öneri eksik: 2 puan.",
-      "sifir": "Yanlış: 0 puan."
+      "tam": "3.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "How about Thursday? I'm not busy at all that day.",
+      "kismi": "3.2. KISMİ PUAN (1 PUAN)\nGünü doğru yazıp öneri cümlesi ya da neden eklemeyen cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "puan": 5,
+   "puan": 6,
    "ilke": "Grafiğe dayalı ret ve öneri.",
    "sonuc": "Bkz. alt maddelerin beklenen yanıtları ve puanlama.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/03.png",
    "cizim": {
     "tur": "grafik",
@@ -147,7 +163,9 @@
     "tarif": "Başlıklı grafik (meşgul saat): Pzt 3, Sal 6, Çrş 4, Per 0.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar",
+   "kurgu": "KG5"
   },
   {
    "no": 4,
@@ -168,39 +186,45 @@
      "kok": "Yusuf refuses the first offer with an excuse. Write his first line.",
      "beklenen": "Sorry, I can't. I have to help my dad in the shop.",
      "puan": 2,
+     "oy_no": "4.1.",
      "puanlama": {
-      "tam": "Ret + bahane: 2 puan.",
-      "kismi": "Biri: 1 puan.",
-      "sifir": "Yok: 0 puan."
+      "tam": "4.1. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Sorry, I can't. I have to help my dad in the shop.",
+      "kismi": "4.1. KISMİ PUAN (1 PUAN)\nReddedip bahane yazmayan cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Yusuf accepts the second offer. Write his second line.",
-     "beklenen": "Sounds great! See you on Sunday.",
-     "puan": 2,
+     "kok": "Yusuf accepts the second offer. Write his second line. Ask a question about the plan, too.",
+     "beklenen": "Sounds great! Where shall we meet?",
+     "puan": 3,
+     "oy_no": "4.2.",
      "puanlama": {
-      "tam": "Uygun kabul: 2 puan.",
-      "kismi": "Kısmen: 1 puan.",
-      "sifir": "Yok: 0 puan."
+      "tam": "4.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Sounds great! Where shall we meet?",
+      "kismi": "4.2. KISMİ PUAN (1 PUAN)\nKabul edip plan hakkında soru sormayan cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Write the phrase Defne uses to make an offer.",
+     "kok": "Write TWO phrases that Defne uses to make an offer.",
      "beklenen": "Do you want to…? / What about…?",
-     "puan": 1,
+     "puan": 2,
+     "oy_no": "4.3.",
      "puanlama": {
-      "tam": "Doğru: 1 puan.",
-      "kismi": "—",
-      "sifir": "Yok: 0 puan."
+      "tam": "4.3. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Do you want to…? / What about…?",
+      "kismi": "4.3. KISMİ PUAN (1 PUAN)\nYalnız bir kalıp yazan cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "puan": 5,
+   "puan": 7,
    "ilke": "Ret ve kabul.",
    "sonuc": "Bkz. alt maddelerin beklenen yanıtları ve puanlama.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/04.png",
    "cizim": {
     "tur": "ekran",
@@ -208,7 +232,9 @@
     "tarif": "Yusuf'un telefonunda Defne'nin iki teklifi; Yusuf'un satırları boş.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar",
+   "kurgu": "KG6"
   },
   {
    "no": 5,
@@ -226,31 +252,35 @@
    "parts": [
     {
      "label": "a",
-     "kok": "Write a short conversation (FOUR lines). Ali makes an excuse first, then accepts.",
-     "beklenen": "Mum: Ali, can you help me in the kitchen? / Ali: Just a minute, Mum. I'm finishing my homework. / Mum: OK, but come quickly. / Ali: All right, I'm coming!",
+     "kok": "Write a short conversation (FOUR lines). Ali makes an excuse first, and then he accepts.",
+     "beklenen": "Mum: Ali, can you help me in the kitchen? / Ali: Just a minute, Mum. I'm finishing my homework. / Mum: OK, but dinner is almost ready. / Ali: All right, I'm coming!",
      "puan": 4,
+     "oy_no": "5.1.",
      "puanlama": {
-      "tam": "Bahane + kabul + dört satır: 4 puan.",
-      "kismi": "Bir öğe eksik: 2-3 puan.",
-      "sifir": "İlgisiz: 0 puan."
+      "tam": "5.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Mum: Ali, can you help me in the kitchen? / Ali: Just a minute, Mum. I'm finishing my homework. / Mum: OK, but dinner is almost ready. / Ali: All right, I'm coming!",
+      "kismi": "5.1. KISMİ PUAN (2 PUAN)\nBahaneyi yazıp konuşmayı kabulle bitirmeyen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Write another excuse Ali could use.",
-     "beklenen": "I'm on a video call with my teacher.",
-     "puan": 1,
+     "kok": "Ali says, \"I can't. I'm playing a game.\" Explain why his mother doesn't like this excuse, and write a better one.",
+     "beklenen": "A game isn't important. Better: I'm on a video call with my teacher.",
+     "puan": 3,
+     "oy_no": "5.2.",
      "puanlama": {
-      "tam": "Uygun bahane: 1 puan.",
-      "kismi": "—",
-      "sifir": "Yok: 0 puan."
+      "tam": "5.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "A game isn't important. Better: I'm on a video call with my teacher.",
+      "kismi": "5.2. KISMİ PUAN (1 PUAN)\nYalnız yeni bir bahane yazıp ilkinin sorununu açıklamayan cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
-   "puan": 5,
+   "puan": 7,
    "ilke": "Bahane + kabul.",
    "sonuc": "Bkz. alt maddelerin beklenen yanıtları ve puanlama.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "gorseller/05.png",
    "cizim": {
     "tur": "resim",
@@ -258,7 +288,9 @@
     "tarif": "Salonda anne ve Ali, bilgisayar; annenin çağrısı, Ali'nin balonu boş.",
     "sizdirma": "Görselde cevap yazmaz.",
     "durum": "cizildi"
-   }
+   },
+   "duzeltme": "onar",
+   "kurgu": "KG17"
   }
  ]
 }

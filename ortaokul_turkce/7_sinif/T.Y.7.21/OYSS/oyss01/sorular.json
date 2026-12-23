@@ -10,118 +10,140 @@
   {
    "tur": "açık uçlu",
    "zorluk": "kolay",
-   "uyaran": "metin",
+   "uyaran": "afis",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Can bir mesaj yazmıştır: 'yarın saat 10 da kütüphane de buluşalımmı. bende kitap getiricem'\"",
+   "kok": "Bir fırıncı, camına asacağı duyuruyu aceleyle yazmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Mesajdaki dört yazım ya da noktalama yanlışını yazınız.",
-     "beklenen": "10'da, kütüphanede, mi ayrı, ben de, büyük harf, soru işareti, getireceğim",
-     "puan": 6
+     "kok": "<b>Duyurudaki altı yazım yanlışını bulup doğrularını yazınız.</b>",
+     "beklenen": "“bu günden” → “bugünden”; “hergün” → “her gün”; “fırınımız da” → “fırınımızda”; “sıcakmı” → “sıcak mı”; “bir kaç” → “birkaç”; “sizde” → “siz de”. Kısmi puan: Bulunup doğrusu yazılan her yanlış 1 puandır; yalnız yeri gösterilen yanlış puan almaz.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "“bu günden” → “bugünden”; “hergün” → “her gün”; “fırınımız da” → “fırınımızda”; “sıcakmı” → “sıcak mı”; “bir kaç” → “birkaç”; “sizde” → “siz de”.",
+      "kismi": "Bulunup doğrusu yazılan her yanlış 1 puandır; yalnız yeri gösterilen yanlış puan almaz.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Mesajı kurallara uygun biçimde yeniden yazınız.",
-     "beklenen": "Yarın saat 10'da kütüphanede buluşalım mı? Ben de kitap getireceğim.",
-     "puan": 6
+     "kok": "<b>“Fırınımızda” ve “siz de” sözlerindeki “-da” ile “de”nin yazım farkını açıklayınız.</b>",
+     "beklenen": "“Fırınımızda” sözünde “-da” yer bildiren ektir, çıkarılınca cümle bozulur; bitişik yazılır. “Siz de” sözünde “de” bağlaçtır, “başkaları gibi” anlamı katar; ayrı yazılır. Kısmi puan: İkisinden yalnız birinin görevini doğru açıklayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "“Fırınımızda” sözünde “-da” yer bildiren ektir, çıkarılınca cümle bozulur; bitişik yazılır. “Siz de” sözünde “de” bağlaçtır, “başkaları gibi” anlamı katar; ayrı yazılır.",
+      "kismi": "İkisinden yalnız birinin görevini doğru açıklayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 10'da, kütüphanede, mi ayrı, ben de, büyük harf, soru işareti, getireceğim; b) Yarın saat 10'da kütüphanede buluşalım mı? Ben de kitap getireceğim.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a her yanlış 1,5; b 6.",
-    "sifir": "Yanlış bulunmamış."
-   },
-   "surum": 1,
+   "surum": 3,
    "kod": "T7_Y21_OYSS_01",
    "ogrenme_ciktisi": "T.Y.7.21. Yazım kuralları ve noktalama işaretlerini uygulayabilme",
    "hafta": "1. Tema · 1-6. hafta · yazım ve noktalama",
-   "no": 1
+   "no": 1,
+   "gorsel_islev": "Yanlış yazılan sözcükler yalnız duyurudadır.",
+   "duzeltme": "yenile",
+   "gorsel": "gorseller/T7_Y21_OYSS_01_v2.png",
+   "cizim": {
+    "tur": "afis",
+    "durum": "cizildi",
+    "cizen": "belge.py"
+   }
   },
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "sahne",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ozan'ın arkadaşına gönderdiği mesajda düzeltme işaretiyle ilgili yanlışlar vardır.",
+   "kok": "Bir fotoğraf yarışmasında, bu kareye konuşma içeren kısa bir öykü yazılması istenmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Mesajda düzeltme işareti yanlış kullanılan dört sözcüğü bulup doğru yazınız.",
-     "beklenen": "Halâ → hâlâ; Hâlam → halam; kar (kazanç) → kâr; kâr (yağış) → kar",
-     "puan": 6
+     "kok": "<b>Karedeki iki kişinin söyleyebileceği birer cümle yazınız; birini ünlem, birini soru işaretiyle bitiriniz.</b>",
+     "beklenen": "Örnek: Tezgâhtaki kadın: “Aman, rüzgâr hepsini götürüyor!” Koşan çocuk: “Bunları nereye bırakayım?” Kareye ve işaretin görevine uygun başka cümleler kabul edilir. Kısmi puan: İşareti doğru kullanılan her cümle 3 puandır; kareyle ilgisiz cümle 1 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Tezgâhtaki kadın: “Aman, rüzgâr hepsini götürüyor!” Koşan çocuk: “Bunları nereye bırakayım?” Kareye ve işaretin görevine uygun başka cümleler kabul edilir.",
+      "kismi": "İşareti doğru kullanılan her cümle 3 puandır; kareyle ilgisiz cümle 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Düzeltme işaretinin bu mesajdaki sözcüklerde nasıl bir görev üstlendiğini bir örnekle açıklayınız.",
-     "beklenen": "Yazılışları aynı, anlamları farklı sözcükleri ayırır: kâr (kazanç) - kar (yağış).",
-     "puan": 6
+     "kok": "<b>Bu cümlelerden birini tırnak işareti ve iki nokta kullanarak bir öykü cümlesi içinde aktarınız.</b>",
+     "beklenen": "Örnek: Kadın, uçuşan sayfaların ardından bağırdı: “Aman, rüzgâr hepsini götürüyor!” Kısmi puan: İki noktayı doğru kullanıp tırnağı unutan ya da tersini yapan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Kadın, uçuşan sayfaların ardından bağırdı: “Aman, rüzgâr hepsini götürüyor!”",
+      "kismi": "İki noktayı doğru kullanıp tırnağı unutan ya da tersini yapan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Halâ → hâlâ; Hâlam → halam; kar (kazanç) → kâr; kâr (yağış) → kar; b) Yazılışları aynı, anlamları farklı sözcükleri ayırır: kâr (kazanç) - kar (yağış).",
-   "puanlama_anahtari": {
-    "tam": "a'da dört sözcük doğru, b'de işlev ve uygun örnek: 12 puan.",
-    "kismi": "a'da iki-üç sözcük 3; b'de örneksiz açıklama 3.",
-    "sifir": "Yanlış sözcük bulunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Telefon mesajı: Ozan'ın düzeltme işaretini yanlış kullandığı mesajı: \"Halâ seni bekliyorum. Hâlam da geldi. Kermesten pek kar etmedik ama dışarıda kâr yağıyor!\"",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T7_Y21_OYSS_02",
    "ogrenme_ciktisi": "T.Y.7.21. Yazım kuralları ve noktalama işaretlerini uygulayabilme",
    "hafta": "1. Tema · 1-6. hafta · yazım ve noktalama",
    "no": 2,
-   "gorsel": "gorseller/T7_Y21_OYSS_02.png"
+   "gorsel": "gorseller/T7_Y21_OYSS_02_v2.png",
+   "gorsel_islev": "Konuşmaların yazılacağı olay yalnız karededir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "kunye",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Öğretmen, müze gezisinden önce öğrencilere iki gruptan oluşan bir ihtiyaç listesi vermiştir.",
+   "kok": "Müze broşürüne girecek bir paragrafın noktalama işaretleri, dizgi sırasında silinmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Listedeki altı ihtiyacı, grupları koruyarak tek bir cümlede sıralayınız ve gerekli noktalama işaretlerini kullanınız.",
-     "beklenen": "Ör. Geziye su, sandviç, elma; şapka, mont, yedek çorap getirmeliyiz.",
-     "puan": 6
+     "kok": "<b>Paragrafı, gerekli noktalama işaretlerini koyarak ve büyük harfleri düzelterek yeniden yazınız.</b>",
+     "beklenen": "“Salonda üç bölüm vardır: Halılar, kilimler; testiler, küpler; kılıçlar, kalkanlar. Ziyaretçiler en çok neye bakar? Elbette altın tasa!” Son cümlede nokta, örneklerin küçük harfle başlaması da kabul edilir. Kısmi puan: İki nokta, noktalı virgüller, soru işareti, virgüller, cümle sonları ve büyük harflerin her biri 1 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "“Salonda üç bölüm vardır: Halılar, kilimler; testiler, küpler; kılıçlar, kalkanlar. Ziyaretçiler en çok neye bakar? Elbette altın tasa!” Son cümlede nokta, örneklerin küçük harfle başlaması da kabul edilir.",
+      "kismi": "İki nokta, noktalı virgüller, soru işareti, virgüller, cümle sonları ve büyük harflerin her biri 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Cümlenizde kullandığınız noktalı virgülün işlevini açıklayınız.",
-     "beklenen": "Virgülle ayrılmış öğe gruplarını (yiyecekler ve giyecekler) birbirinden ayırır.",
-     "puan": 6
+     "kok": "<b>Bu paragrafta noktalı virgül kullanılmasaydı okurun neyi karıştırabileceğini açıklayınız.</b>",
+     "beklenen": "Altı eşya virgülle art arda sıralanınca hangilerinin aynı bölümde olduğu anlaşılmaz; üç bölüm yerine altı ayrı bölüm varmış gibi okunabilir. Kısmi puan: “Karışık olurdu.” diyerek neyin karışacağını belirtmeyen cevap 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Altı eşya virgülle art arda sıralanınca hangilerinin aynı bölümde olduğu anlaşılmaz; üç bölüm yerine altı ayrı bölüm varmış gibi okunabilir.",
+      "kismi": "“Karışık olurdu.” diyerek neyin karışacağını belirtmeyen cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Ör. Geziye su, sandviç, elma; şapka, mont, yedek çorap getirmeliyiz.; b) Virgülle ayrılmış öğe gruplarını (yiyecekler ve giyecekler) birbirinden ayırır.",
-   "puanlama_anahtari": {
-    "tam": "a'da virgül ve noktalı virgül doğru yerde, b'de işlev doğru: 12 puan.",
-    "kismi": "a'da yalnız virgüller doğru 3; b'de eksik açıklama 3.",
-    "sifir": "Liste cümleye dönüştürülmemiş."
-   },
-   "surum": 1,
+   "surum": 3,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Gezi ihtiyaç listesi: \"Yiyecekler: su, sandviç, elma\" ve \"Giyecekler: şapka, mont, yedek çorap\" iki grup hâlinde.",
+    "tur": "kunye",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "belge.py"
    },
    "kod": "T7_Y21_OYSS_03",
    "ogrenme_ciktisi": "T.Y.7.21. Yazım kuralları ve noktalama işaretlerini uygulayabilme",
    "hafta": "1. Tema · 1-6. hafta · yazım ve noktalama",
    "no": 3,
-   "gorsel": "gorseller/T7_Y21_OYSS_03.png"
+   "gorsel": "gorseller/T7_Y21_OYSS_03_v2.png",
+   "gorsel_islev": "Paragraf ve bölümleme bilgisi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -129,40 +151,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Türkçe öğretmeni, sınıfın deneme yazılarındaki noktalama yanlışlarını türlerine göre grafiğe dökmüştür.",
+   "kok": "Bir radyo, dinleyicilerden gelen kısa öykülerdeki yanlışları türlerine göre saymıştır. Editör, en sık yapılan iki yanlış için birer uyarı kartı hazırlayacaktır.",
    "parts": [
     {
      "label": "a",
-     "kok": "En sık yapılan yanlışı ve ilgili kuralı yazınız.",
-     "beklenen": "Hitaptan sonra virgül konmaması; seslenme sözcüğünden sonra virgül konur.",
-     "puan": 5
+     "kok": "<b>En sık yapılan iki yanlışı yazınız ve toplamlarının bütün yanlışların yarısını geçip geçmediğini gösteriniz.</b>",
+     "beklenen": "Tırnak işaretini unutma (24) ve “ki”nin yazımı (18). 24 + 18 = 42; bütün yanlışlar 24 + 18 + 11 + 7 = 60’tır. 42, 30’dan büyük olduğu için yarıyı geçer. Kısmi puan: İki yanlışı doğru yazan 2, toplamları karşılaştıran 3 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Tırnak işaretini unutma (24) ve “ki”nin yazımı (18). 24 + 18 = 42; bütün yanlışlar 24 + 18 + 11 + 7 = 60’tır. 42, 30’dan büyük olduğu için yarıyı geçer.",
+      "kismi": "İki yanlışı doğru yazan 2, toplamları karşılaştıran 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "En sık ve en seyrek yapılan yanlış arasındaki farkı hesaplayınız; en sık yapılan yanlışı içeren bir cümleyi doğru noktalayarak yazınız.",
-     "beklenen": "12 - 3 = 9; ör. Sevgili arkadaşlarım, yarın gezi var.",
-     "puan": 6
+     "kok": "<b>Bu iki yanlış için, içinde kural ve doğru yazılmış bir örnek cümle bulunan birer uyarı kartı yazınız.</b>",
+     "beklenen": "Tırnak: Aktarılan söz tırnak içine alınır; Bekçi, “Kapı kapandı.” dedi. “Ki”: Bağlaç olan “ki” ayrı yazılır; Duydum ki tren kalkmış. Kısmi puan: Her kartta kural 1,5, örnek 1,5 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Tırnak: Aktarılan söz tırnak içine alınır; Bekçi, “Kapı kapandı.” dedi. “Ki”: Bağlaç olan “ki” ayrı yazılır; Duydum ki tren kalkmış.",
+      "kismi": "Her kartta kural 1,5, örnek 1,5 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Hitaptan sonra virgül konmaması; seslenme sözcüğünden sonra virgül konur.; b) 12 - 3 = 9; ör. Sevgili arkadaşlarım, yarın gezi var.",
-   "puanlama_anahtari": {
-    "tam": "a'da doğru yanlış türü ve kural, b'de doğru fark ve doğru noktalanmış cümle: 11 puan.",
-    "kismi": "a'da yalnız yanlış türü 3; b'de yalnız fark ya da yalnız cümle 3.",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 3,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Sütun grafik: deneme yazılarındaki noktalama yanlışları: hitaptan sonra virgül eksik 12, cümle sonunda nokta eksik 7, soru işareti unutulmuş 5, gereksiz ünlem 3.",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "belge.py"
    },
    "kod": "T7_Y21_OYSS_04",
    "ogrenme_ciktisi": "T.Y.7.21. Yazım kuralları ve noktalama işaretlerini uygulayabilme",
    "hafta": "1. Tema · 1-6. hafta · yazım ve noktalama",
    "no": 4,
-   "gorsel": "gorseller/T7_Y21_OYSS_04.png"
+   "gorsel": "gorseller/T7_Y21_OYSS_04_v2.png",
+   "gorsel_islev": "Yanlışların sayısı yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -170,21 +197,24 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir arkadaşınıza tatil planınızı anlatan kısa bir mektup yazınız. Mektubunuzda en az bir kez şu ögeleri kurallara uygun biçimde kullanınız: bağlaç olan \"de\", bağlaç olan \"ki\", soru eki \"mi\", bir ikileme, düzeltme işaretli bir sözcük, iki nokta, noktalı virgül ve ünlem. Yazdıktan sonra mektubunuzu yazım ve noktalama bakımından gözden geçirip kullandığınız ögelerin altını çiziniz.",
+   "kok": "Eski bir handa bulunan, sahibi bilinmeyen bir anahtarla ilgili kısa bir öykü yazınız. <b>Öykünüzde iki kişinin karşılıklı konuşmasına yer veriniz ve şu ögelerin her birini en az bir kez kurallara uygun kullanınız:</b> bağlaç olan “de”, bağlaç olan “ki”, soru eki, bir ikileme, düzeltme işaretli bir sözcük, iki nokta, noktalı virgül, özel ada gelen ve kesmeyle ayrılan bir ek. Kullandığınız ögelerin altını çiziniz.",
    "parts": [],
    "puan": 53,
-   "beklenen": "İstenen yazım ve noktalama ögelerinin doğru kullanıldığı ve işaretlendiği mektup.",
+   "beklenen": "Anahtarın çevresinde gelişen, başı ve sonu olan kısa bir öykü; konuşmaların doğru noktalanması; altı çizili sekiz ögenin kurala uygun kullanımı (ör. “ben de”, “öyle paslıydı ki”, “açar mı”, “ağır ağır”, “hâlâ”, “Edirne’den”). Puanlama: sekiz öge 32, konuşmaların noktalanması 7, öykünün bütünlüğü 14 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Sekiz ögenin doğru kullanımı (her biri 4) 32; mektup biçimi 5; gözden geçirme ve işaretleme 6; anlam bütünlüğü 4; genel yazım-noktalama doğruluğu 6.",
-    "sifir": "Mektup yazılmamış."
+    "tam": "Üç ölçütün tamamı: 53 puan.",
+    "kismi": "Doğru kullanılan her öge 4 puandır; altı çizilmiş ama yanlış yazılmış öge puan almaz. Konuşma bulunmayan öykü ikinci ölçütten puan alamaz.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 3,
    "cevap_mm": 140,
    "kod": "T7_Y21_OYSS_05",
    "ogrenme_ciktisi": "T.Y.7.21. Yazım kuralları ve noktalama işaretlerini uygulayabilme",
    "hafta": "1. Tema · 1-6. hafta · yazım ve noktalama",
-   "no": 5
+   "no": 5,
+   "gorsel_islev": "",
+   "duzeltme": "yenile",
+   "gorsel": null
   }
  ],
  "set_no": "01"

@@ -13,40 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Defne ile annesi çarşıda gezerken bu tezgâhın önünde durmuşlardır. Defne, akşam babasına gördüklerini anlatacaktır.",
+   "kok": "Turizm bürosunda çalışan Neriman, bu yeri telefonda anlatacaktır. Karşısındaki kişi burayı hiç görmemiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Tezgâhı anlatmak için iki sıfat ve bir ikileme yazınız.",
-     "beklenen": "Örnek: göz alıcı, rengârenk · renk renk",
-     "puan": 6
+     "kok": "<b>Manzarayı anlatmak için bir benzetme ve bir ikileme yazınız.</b>",
+     "beklenen": "Sahneye uygun bir benzetme (\"Balonlar gökyüzüne asılmış renkli fenerler gibi.\") ve bir ikileme (\"renk renk\", \"sıra sıra\", \"usul usul\"). Kısmi puan: Uygun benzetme 3, uygun ikileme 3 puandır; sahneyle uyuşmayan öge 1 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Sahneye uygun bir benzetme (\"Balonlar gökyüzüne asılmış renkli fenerler gibi.\") ve bir ikileme (\"renk renk\", \"sıra sıra\", \"usul usul\").",
+      "kismi": "Uygun benzetme 3, uygun ikileme 3 puandır; sahneyle uyuşmayan öge 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu sözcükleri kullanarak tezgâhı anlatan bir cümle kurunuz.",
-     "beklenen": "Örnek: \"Renk renk kilimler ve göz alıcı çinilerle dolu tezgâh, çarşının en güzel köşesiydi.\"",
-     "puan": 6
+     "kok": "<b>Bu iki ögeyi kullanarak dinleyeni oraya gelmeye isteklendirecek iki cümle kurunuz.</b>",
+     "beklenen": "Benzetme ve ikilemeyi doğru kullanan, çağrı ya da istek uyandıran iki cümle. Örnek: \"Usul usul yükselen balonlar gökyüzüne asılmış fenerlere benziyor. Bir sabah siz de bu fenerlerin arasına karışın.\" Kısmi puan: İki ögenin cümlede doğru kullanımı 4, isteklendirme 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Benzetme ve ikilemeyi doğru kullanan, çağrı ya da istek uyandıran iki cümle. Örnek: \"Usul usul yükselen balonlar gökyüzüne asılmış fenerlere benziyor. Bir sabah siz de bu fenerlerin arasına karışın.\"",
+      "kismi": "İki ögenin cümlede doğru kullanımı 4, isteklendirme 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Örnek: göz alıcı, rengârenk · renk renk; b) Örnek: \"Renk renk kilimler ve göz alıcı çinilerle dolu tezgâh, çarşının en güzel köşesiydi.\"",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her öge 2; b 6 puan.",
-    "sifir": "Sözcükler yazılmamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Çarşı tezgâhında kırmızı, mavi, sarı, yeşil desenli kilimler ve altında çini tabaklar; yanda hayranlıkla bakan anne ve kızı.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "Claude (kodla çizim) + belge.py"
    },
    "kod": "T6_K22_OYSS_01",
    "ogrenme_ciktisi": "T.K.6.22. Konuşmasını zenginleştirecek biçimde söz varlığını kullanabilme",
    "hafta": "1. Tema Dilimizin Zenginliği · 1-6. hafta · söz varlığıyla zenginleştirme",
    "no": 1,
-   "gorsel": "gorseller/T6_K22_V01.png"
+   "gorsel": "gorseller/T6_K22_OYSS_01_v2.png",
+   "gorsel_islev": "Betimlenecek manzara yalnız sahnededir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -54,40 +59,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Can, yaşadığı iki durumu arkadaşlarına benzetme kullanarak anlatacaktır.",
+   "kok": "Öğrenci meclisi için hazırlanan iki konuşmanın giriş bölümleri kartlardadır. İkisi de susam yağı üreten köyü tanıtmaktadır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Panellerdeki durumları birer benzetmeyle anlatınız.",
-     "beklenen": "1: dağ gibi ağır bir çanta · 2: buz gibi soğuk bir hava",
-     "puan": 6
+     "kok": "<b>Hangi girişin daha etkili olduğunu, kullanılan iki söz varlığı ögesini göstererek açıklayınız.</b>",
+     "beklenen": "2. giriş daha etkilidir. \"Altın gibi\" benzetmesi, \"şıp şıp\" ikilemesi, \"burnunda tütmek\" deyimi (iki öge yeterlidir) dinleyenin gözünde görüntü ve duygu uyandırır. Kısmi puan: Doğru girişi seçme 2, her öge 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "2. giriş daha etkilidir. \"Altın gibi\" benzetmesi, \"şıp şıp\" ikilemesi, \"burnunda tütmek\" deyimi (iki öge yeterlidir) dinleyenin gözünde görüntü ve duygu uyandırır.",
+      "kismi": "Doğru girişi seçme 2, her öge 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Benzetme kullanmanın konuşmaya katkısını açıklayınız.",
-     "beklenen": "Anlatılanı dinleyicinin zihninde canlandırır, anlatımı etkili ve akılda kalıcı kılar.",
-     "puan": 6
+     "kok": "<b>1. girişe bir deyim ya da atasözü ekleyerek onu yeniden yazınız.</b>",
+     "beklenen": "Bilgiyi koruyan ve konuya uygun bir deyim ya da atasözü içeren cümle. Örnek: \"Köyümüzde susam yağı üretilir; köylüler bu işe dört elle sarılır.\" Kısmi puan: Uygun deyim ya da atasözü 4, bilginin korunması 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Bilgiyi koruyan ve konuya uygun bir deyim ya da atasözü içeren cümle. Örnek: \"Köyümüzde susam yağı üretilir; köylüler bu işe dört elle sarılır.\"",
+      "kismi": "Uygun deyim ya da atasözü 4, bilginin korunması 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 1: dağ gibi ağır bir çanta · 2: buz gibi soğuk bir hava; b) Anlatılanı dinleyicinin zihninde canlandırır, anlatımı etkili ve akılda kalıcı kılar.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her benzetme 3; b 6 puan.",
-    "sifir": "Benzetmeler yazılmamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "İki numaralı panel: 1'de çantası çok ağır, iki büklüm çocuk, çantanın üstünde küçük dağ; 2'de kar taneleri arasında ağzından buhar çıkan çocuk.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "belge.py"
    },
    "kod": "T6_K22_OYSS_02",
    "ogrenme_ciktisi": "T.K.6.22. Konuşmasını zenginleştirecek biçimde söz varlığını kullanabilme",
    "hafta": "1. Tema Dilimizin Zenginliği · 1-6. hafta · söz varlığıyla zenginleştirme",
    "no": 2,
-   "gorsel": "gorseller/T6_K22_V02.png"
+   "gorsel": "gorseller/T6_K22_OYSS_02_v2.png",
+   "gorsel_islev": "İki giriş yalnız kartlardadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,40 +105,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir okul radyosunun bir haftalık yayınlarında sunucuların kullandığı söz varlığı ögeleri sayılmış ve grafiğe aktarılmıştır.",
+   "kok": "Bir yabancı dil öğrencisi, Türkçedeki kalıp sözleri hangi durumda söyleyeceğini tabloya yazmıştır. Sözlerden biri durumuna uymamaktadır.",
    "parts": [
     {
      "label": "a",
-     "kok": "En çok ve en az kullanılan ögeleri sayılarıyla yazınız.",
-     "beklenen": "En çok: deyim (18) · En az: atasözü (3)",
-     "puan": 6
+     "kok": "<b>Durumuna uymayan kalıp sözü bulunuz ve nedenini açıklayınız.</b>",
+     "beklenen": "3. durumdaki \"Gözünüz aydın.\" uymaz. Bu söz, sevindirici bir haber ya da kavuşma için söylenir; hasta birine söylenmez. Kısmi puan: Yalnız sözü bulan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "3. durumdaki \"Gözünüz aydın.\" uymaz. Bu söz, sevindirici bir haber ya da kavuşma için söylenir; hasta birine söylenmez.",
+      "kismi": "Yalnız sözü bulan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Sunuculara, en az kullanılan ögeyi içeren ve \"dilimizin zenginliği\" konusuna uygun bir konuşma cümlesi yazınız.",
-     "beklenen": "Örnek: \"Tatlı dil yılanı deliğinden çıkarır; güzel Türkçemizi özenle kullanalım.\"",
-     "puan": 6
+     "kok": "<b>O durum için uygun bir kalıp söz yazınız ve bu sözü içeren iki cümlelik bir konuşma kurunuz.</b>",
+     "beklenen": "\"Geçmiş olsun.\" ya da \"Acil şifalar dilerim.\" sözü ve duruma uygun iki cümle. Örnek: \"Geçmiş olsun, sizi iyi gördüm. Bir isteğiniz olursa hemen gelirim.\" Kısmi puan: Uygun söz 3, duruma uygun iki cümle 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "\"Geçmiş olsun.\" ya da \"Acil şifalar dilerim.\" sözü ve duruma uygun iki cümle. Örnek: \"Geçmiş olsun, sizi iyi gördüm. Bir isteğiniz olursa hemen gelirim.\"",
+      "kismi": "Uygun söz 3, duruma uygun iki cümle 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) En çok: deyim (18) · En az: atasözü (3); b) Örnek: \"Tatlı dil yılanı deliğinden çıkarır; güzel Türkçemizi özenle kullanalım.\"",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her öge 3; b 6 puan.",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Sütun grafik: okul radyosu bir hafta; deyim 18, benzetme 7, ikileme 12, atasözü 3.",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "belge.py"
    },
    "kod": "T6_K22_OYSS_03",
    "ogrenme_ciktisi": "T.K.6.22. Konuşmasını zenginleştirecek biçimde söz varlığını kullanabilme",
    "hafta": "1. Tema Dilimizin Zenginliği · 1-6. hafta · söz varlığıyla zenginleştirme",
    "no": 3,
-   "gorsel": "gorseller/T6_K22_OYSS_03.png"
+   "gorsel": "gorseller/T6_K22_OYSS_03_v2.png",
+   "gorsel_islev": "Durumlar ve kalıp sözler yalnız tablodadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +151,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ada, yağmurlu bir günü arkadaşlarına iki farklı biçimde anlatmıştır.",
+   "kok": "Bir spor sayfasındaki haber, akşam radyoda okunacaktır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Kartlardaki iki anlatımın farkını söz varlığı ögelerini belirterek yazınız.",
-     "beklenen": "1: yalın, kısa, betimlemesiz · 2: \"şakır şakır\" ikilemesi ve \"ırmak gibi\" benzetmesiyle canlı ve zengin",
-     "puan": 5
+     "kok": "<b>Haberdeki iki deyimi bulunuz ve anlamlarını yazınız.</b>",
+     "beklenen": "Göz doldurmak: Çok beğenilmek. Ter dökmek: Çok çalışmak, emek vermek. Kısmi puan: Her doğru deyim 1, her doğru anlam 1,5 puandır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Göz doldurmak: Çok beğenilmek. Ter dökmek: Çok çalışmak, emek vermek.",
+      "kismi": "Her doğru deyim 1, her doğru anlam 1,5 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Kar yağışını en az bir benzetme ve bir ikileme kullanarak anlatan bir cümle yazınız.",
-     "beklenen": "Örnek: \"Pamuk gibi kar taneleri lapa lapa yağarak bahçeyi beyaza bürüdü.\"",
-     "puan": 6
+     "kok": "<b>Haberin son cümlesini, dinleyende sevinç uyandıracak biçimde bir deyim ya da benzetme kullanarak yeniden kurunuz ve neden bu sözü seçtiğinizi belirtiniz.</b>",
+     "beklenen": "Bilgiyi koruyan zengin bir cümle ve nedeni. Örnek: \"Son topta bütün salon havalara uçtu.\" Çünkü bu deyim herkesin birlikte sevindiğini gösterir. Kısmi puan: Uygun öge 2, bilginin korunması 2, neden 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Bilgiyi koruyan zengin bir cümle ve nedeni. Örnek: \"Son topta bütün salon havalara uçtu.\" Çünkü bu deyim herkesin birlikte sevindiğini gösterir.",
+      "kismi": "Uygun öge 2, bilginin korunması 2, neden 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) 1: yalın, kısa, betimlemesiz · 2: \"şakır şakır\" ikilemesi ve \"ırmak gibi\" benzetmesiyle canlı ve zengin; b) Örnek: \"Pamuk gibi kar taneleri lapa lapa yağarak bahçeyi beyaza bürüdü.\"",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b'de benzetme 3, ikileme 3 puan.",
-    "sifir": "Fark belirtilememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "İki kart: Ada'nın yalın ve zengin söz varlıklı yağmur anlatımları.",
+    "tur": "gazete",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "kod": "T6_K22_OYSS_04",
    "ogrenme_ciktisi": "T.K.6.22. Konuşmasını zenginleştirecek biçimde söz varlığını kullanabilme",
    "hafta": "1. Tema Dilimizin Zenginliği · 1-6. hafta · söz varlığıyla zenginleştirme",
    "no": 4,
-   "gorsel": "gorseller/T6_K22_OYSS_04.png"
+   "gorsel": "gorseller/T6_K22_OYSS_04_v2.png",
+   "gorsel_islev": "Haber metni yalnız gazete sayfasındadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +197,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Türkçemiz, duygularımızın en güzel tercümanıdır.\" konulu kısa bir konuşma metni yazınız. Metninizde en az iki deyim, bir atasözü, bir ikileme ve bir benzetme kullanınız; bunları konuya ve dinleyiciye uygun, ölçülü biçimde yerleştiriniz. Metnin altına kullandığınız ögeleri türleriyle birlikte yazınız. Yazınız en az 8 cümle olsun.",
+   "kok": "Mahallenizdeki bir ustayı, bir yeri ya da bir sesi konuklara tanıtacağınız iki dakikalık bir konuşma metni yazınız. <b>Metninizde bir atasözü, iki deyim, bir ikileme ve bir benzetme kullanınız; bunların altını çiziniz.</b> Metnin sonunda bu ögelerden birini neden seçtiğinizi dinleyenleri düşünerek açıklayınız.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Deyim, atasözü, ikileme ve benzetmeyi konuya uygun ve ölçülü kullanan, ögeleri türleriyle listeleyen en az 8 cümlelik konuşma metni.",
+   "beklenen": "Dinleyene seslenen, tanıtılan kişi ya da yeri canlandıran bir konuşma metni; anlamına uygun beş söz varlığı ögesi; birinin seçim nedeni. Puanlama: beş öge 5'er puandan 25, dinleyene sesleniş ve bütünlük 12, seçim nedeni 8, yazım ve noktalama 8 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "İki deyim (her biri 6) 12; atasözü 8; ikileme 6; benzetme 6; ögelerin yerinde ve ölçülü kullanımı 8; ögelerin türleriyle listelenmesi 5; en az 8 cümle 3; yazım-noktalama 5.",
-    "sifir": "Metin yazılmamış."
+    "tam": "Dört ölçütün tamamı: 53 puan.",
+    "kismi": "Anlamı metne uymayan her öge 2 puan; \"Güzel olduğu için seçtim.\" gibi dinleyene değinmeyen neden 3 puan alır.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 120,
    "kod": "T6_K22_OYSS_05",
    "ogrenme_ciktisi": "T.K.6.22. Konuşmasını zenginleştirecek biçimde söz varlığını kullanabilme",
    "hafta": "1. Tema Dilimizin Zenginliği · 1-6. hafta · söz varlığıyla zenginleştirme",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

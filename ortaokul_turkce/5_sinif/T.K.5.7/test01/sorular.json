@@ -14,41 +14,42 @@
     "metin",
     "tür"
    ],
-   "uyaran": "resim",
+   "uyaran": "sahne",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Zeynep, öğretmeninin destesinden çektiği kartta gördüğü konu hakkında kum saati bitene kadar konuşacak.\n\n<b>Zeynep'in yapacağı konuşma hangi türdendir?</b>",
+   "kok": "Radyo muhabiri, yarışı izleyen Sinan'a mikrofonu birden uzatıp “Dinleyicilerimize şu anda gördüklerini anlatır mısın?” diye sormuştur.\n\n<b>Sinan'ın gördüklerini doğru anlatan söz hangisidir?</b>",
    "secenekler": [
-    "Yazılı metni sesli okuma",
-    "Günler öncesinden hazırlanmış sunum",
-    "Ezberlenmiş şiir okuma",
-    "Hazırlıksız konuşma"
+    "“Mavi noktalı önde gidiyor, biri de marula takıldı!”",
+    "“Mavi noktalı en arkada kaldı, ötekiler çizgiye yaklaşıyor!”",
+    "“Üç salyangoz yan yana gidiyor, kimin kazanacağı belli değil!”",
+    "“Biri marula takıldı, ötekiler de onun yanında yemek yiyor!”"
    ],
-   "cevap": "D",
-   "ilke": "Hazırlıksız konuşmada konu o anda öğrenilir ve kısa sürede konuşulur.",
-   "veri": "Konu karttan o an çıkmıştır; kum saati süre sınırını gösterir.",
-   "sonuc": "Doğru cevap D'dir.",
+   "cevap": "A",
+   "ilke": "Hazırlıksız anlatımda konuşan kişi, o anda gördüklerini doğru ve sıralı biçimde aktarmalıdır.",
+   "sonuc": "Resimde mavi noktalı salyangoz öndedir, biri marul yaprağının başındadır, biri de ters yöne dönmüştür. Bunlardan ikisini doğru aktaran söz seçilir. Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Ters ilişki: önceden hazırlık yoktur.",
-    "C": "Karıştırılan kavram: ezber okumadır.",
-    "A": "Karıştırılan kavram: okuma becerisidir."
+    "B": "Mavi noktalının tahtadaki yerini ters anlatır; resimde öteki iki salyangozdan ileridedir.",
+    "C": "Heyecan katmak için gördüğünü değiştirir; salyangozlar aynı hizada değildir.",
+    "D": "Marulu fark eder ama genelleme yapar; yemek yiyen yalnız bir salyangozdur."
    },
    "beceri": "konuşma türünü belirleme",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K2 belirleme",
-   "gorsel": "gorseller/T5_K7_V01.png",
+   "gorsel": "gorseller/T5_K7_001_v2.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sınıfta Zeynep'in üstünde roket resimli bir kart; yanında masada kum saati; öğretmenin elinde kart destesi.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.K.5.7/T5_K7_V01.png"
+    "cizen": "Claude (kodla çizim) + belge.py"
    },
    "no": 1,
    "kod": "T5_K7_001",
    "ogrenme_ciktisi": "T.K.5.7. Hazırlıksız konuşma yapabilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma",
+   "kurgu": "KG7",
+   "baglam_alani": "salyangoz yarışı",
+   "gorsel_islev": "Salyangozların durumu yalnız resimdedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "orta",
@@ -57,40 +58,42 @@
     "metin",
     "giriş"
    ],
-   "uyaran": "resim",
+   "uyaran": "kartlar",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Barış, öğretmeninin destesinden bir konu kartı çekti ve hemen konuşmaya başlayacak.\n\n<b>Barış'ın kartındaki konuyla doğrudan bağlantı kuran en uygun ilk cümle hangisidir?</b>",
+   "kok": "“Köy meydanındaki sakız ağacı kesilsin mi?” sorusuna hazırlıksız yanıt verecek olan Nehir'in aklına dört cümle gelmiştir. Nehir önce görüşünü, sonra nedenini, ardından örneğini söyleyip sözünü bağlayacaktır.\n\n<b>Nehir cümleleri hangi sırayla söylemelidir?</b>",
    "secenekler": [
-    "\"Şey... yani... fil işte.\"",
-    "\"Bu konuyu bilmiyorum, başka bir kart çekebilir miyim?\"",
-    "\"Bir sabah okul bahçesine girdiğimde basketbol potasının yanında hortumunu sallayan kocaman bir fil görseydim, önce gözlerime inanamazdım.\"",
-    "\"Dün akşam bütün ödevlerimi bitirdim.\""
+    "3 - 4 - 1 - 2",
+    "1 - 3 - 4 - 2",
+    "4 - 3 - 1 - 2",
+    "3 - 1 - 4 - 2"
    ],
-   "cevap": "C",
-   "ilke": "Hazırlıksız konuşmada ilk cümle konuyu açıkça ortaya koymalı ve dinleyiciyi konuya bağlamalıdır.",
-   "veri": "C, karttaki \"okul bahçesinde fil\" konusunu doğrudan ve canlı bir cümleyle açıyor.",
-   "sonuc": "Doğru cevap C'dir.",
+   "cevap": "D",
+   "ilke": "Kısa sürede konuşurken görüş, neden, örnek ve bitiriş sırası düşünceyi düzenli tutar.",
+   "sonuc": "3. kart görüşü, 1. kart “çünkü” ile nedeni, 4. kart yaşanmış örneği verir. 2. karttaki “bu yüzden” sözü konuşmayı bağlar. Doğru cevap D'dir.",
    "celdiriciler": {
-    "A": "Dolgu sözcükleri: konuyu açmaz, kararsızlık gösterir.",
-    "B": "Kaçınma: hazırlıksız konuşmanın amacına aykırıdır.",
-    "D": "Konu dışı: kartla bağlantısı yoktur."
+    "A": "Görüş ile bitişi doğru yere koyar; örneği nedenden önce söyler.",
+    "B": "“Çünkü” ile başlayan nedeni öne alır; dinleyici neyin nedeni olduğunu anlayamaz.",
+    "C": "İlgi çekmek için örnekle başlar; Nehir ise önce görüşünü söylemeye karar vermiştir."
    },
    "beceri": "ilk cümle kurma",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K5 giriş",
-   "gorsel": "gorseller/T5_K7_002.png",
+   "gorsel": "gorseller/T5_K7_002_v2.png",
    "cizim": {
-    "tur": "kart",
-    "tarif": "Konu kartı: okul bahçesinde fil",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "no": 2,
    "kod": "T5_K7_002",
    "ogrenme_ciktisi": "T.K.5.7. Hazırlıksız konuşma yapabilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma",
+   "kurgu": "KG17",
+   "baglam_alani": "sakız ağacı",
+   "gorsel_islev": "Çözümde kullanılacak metin yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "kolay",
@@ -99,41 +102,42 @@
     "metin",
     "çıkış noktası"
    ],
-   "uyaran": "resim",
+   "uyaran": "web",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Türkçe dersinde öğretmen konu çarkını çevirdi; ok, ağaç simgeli dilimde durdu.\n\n<b>Can'ın hazırlıksız konuşmasının konusu en uygun biçimde hangisi olur?</b>",
+   "kok": "Okul radyosunun canlı yayınında Beril'e “En sevdiğin yer neresi?” sorusu yöneltilmiştir.\n\n<b>Beril, dökümdeki hangi cümlede konudan uzaklaşmıştır?</b>",
    "secenekler": [
-    "Uzay yolculuğu",
-    "Sevdiğim müzik",
-    "Ormanların önemi",
-    "En sevdiğim kitap"
+    "I",
+    "II",
+    "III",
+    "IV"
    ],
    "cevap": "C",
-   "ilke": "Hazırlıksız konuşmanın çıkış noktası, o an verilen uyarandır.",
-   "veri": "Ok ağaç dilimindedir; konu orman olmalıdır.",
-   "sonuc": "Doğru cevap C'dir.",
+   "ilke": "Hazırlıksız konuşmada söylenen her cümle, sorulan konuyla bağlantılı olmalıdır.",
+   "sonuc": "I, II ve IV dükkânı ve orada hissedilenleri anlatır. III'te teyzenin arabasından söz edilir; bu bilgi dükkânın neden sevildiğiyle ilgili değildir. Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Grafik okuma hatası: nota dilimidir.",
-    "A": "Grafik okuma hatası: roket dilimidir.",
-    "D": "Grafik okuma hatası: kitap dilimidir."
+    "A": "Teyzeden söz edilmesini konu dışı sayar; cümle sevilen yerin neresi olduğunu bildirir.",
+    "B": "Kumaş ayrıntısını gereksiz bulur; bu ayrıntı dükkânın niçin sevildiğini gösterir.",
+    "D": "Makine sesini ilgisiz bulur; cümle Beril'in o yerdeki duygusunu anlatır."
    },
    "beceri": "çıkış noktasını belirleme",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K4c görsel ipucu",
-   "gorsel": "gorseller/T5_K7_V02.png",
+   "gorsel": "gorseller/T5_K7_003_v2.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sınıfta altı dilimli konu çarkı (müzik notası, roket, dalga, ağaç, top, kitap); çarkın yanında Can.",
+    "tur": "web",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.K.5.7/T5_K7_V02.png"
+    "cizen": "belge.py"
    },
    "no": 3,
    "kod": "T5_K7_003",
    "ogrenme_ciktisi": "T.K.5.7. Hazırlıksız konuşma yapabilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma",
+   "kurgu": "KG4",
+   "baglam_alani": "terzi dükkânı",
+   "gorsel_islev": "Çözümde kullanılacak metin yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "orta",
@@ -142,40 +146,42 @@
     "metin",
     "neden"
    ],
-   "uyaran": "resim",
+   "uyaran": "diyalog",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Öğretmen, Türkçe dersinde oynanacak oyunun yönergesini tahtaya astı.\n\n<b>Yönergeye göre nesnelerin önceden gösterilmemesinin amacı en çok hangisidir?</b>",
+   "kok": "Kayra, hazırlıksız konuşmasının kaydını dinlemiş ve gereksiz sözlerini fark etmiştir.\n\n<b>Kayra aynı bilgileri eksiltmeden, gereksiz sözler kullanmadan nasıl konuşmalıydı?</b>",
    "secenekler": [
-    "Öğrencilerin konuşmalarını evde uzun uzun hazırlamasını sağlamak",
-    "Öğrencilerin beklemedikleri bir konuda kısa sürede düşünüp konuşabilmesini sağlamak",
-    "Konuşmaların yazılı olarak yapılmasını sağlamak",
-    "Derste yalnızca öğretmenin konuşmasını sağlamak"
+    "“Şey, dün dereye gittik. Hani su soğuktu, kurbağa gördük.”",
+    "“Dün dereye gittik. Orada iki tane kurbağa gördük.”",
+    "“Dün dereye gittik. Su çok derindi ama iki balık gördük.”",
+    "“Dün dereye gittik. Su soğuktu ama iki kurbağa gördük.”"
    ],
-   "cevap": "B",
-   "ilke": "Hazırlıksız konuşma, önceden bilinmeyen bir konuda kısa sürede düşünüp konuşma becerisidir.",
-   "veri": "Yönergede nesneler önceden gösterilmiyor ve yalnızca 30 saniye düşünme süresi veriliyor.",
-   "sonuc": "Doğru cevap B'dir.",
+   "cevap": "D",
+   "ilke": "“Şey, yani, hani” gibi dolgu sözler bilgi taşımaz; çıkarılınca anlam değişmez.",
+   "sonuc": "Kayıtta üç bilgi vardır: dün dereye gidilmiştir, su soğuktur, iki kurbağa görülmüştür. Üç bilgiyi de koruyup dolgu sözleri atan söyleyiş seçilir. Doğru cevap D'dir.",
    "celdiriciler": {
-    "A": "Ters ilişki: konu önceden bilinmediği için hazırlık yapılamaz.",
-    "C": "Yönergeyle çelişir: etkinlik sözlüdür.",
-    "D": "Yönergeyle çelişir: öğrenciler konuşur."
+    "A": "Dolgu sözlerin birkaçını siler; “şey” ve “hani” hâlâ durmaktadır, kurbağa sayısı da eksilmiştir.",
+    "B": "Dolgu sözleri temizlerken suyun soğuk olduğu bilgisini de çıkarır.",
+    "C": "Akıcı konuşur ama bilgileri değiştirir; kayıtta derinlik ve balık yoktur."
    },
    "beceri": "amaç belirleme",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K6 neden",
-   "gorsel": "gorseller/T5_K7_004.png",
+   "gorsel": "gorseller/T5_K7_004_v2.png",
    "cizim": {
-    "tur": "kart",
-    "tarif": "Hazırlıksız konuşma oyunu yönergesi kartı",
+    "tur": "diyalog",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "no": 4,
    "kod": "T5_K7_004",
    "ogrenme_ciktisi": "T.K.5.7. Hazırlıksız konuşma yapabilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma",
+   "kurgu": "KG2",
+   "baglam_alani": "ses kaydı",
+   "gorsel_islev": "Çözümde kullanılacak metin yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "orta",
@@ -184,40 +190,42 @@
     "metin",
     "uygulama"
    ],
-   "uyaran": "resim",
+   "uyaran": "diyalog",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Parkta yürüyen Defne'ye bir muhabir beklemediği bir soru soruyor.\n\n<b>Muhabirin sorusuna göre Defne'nin vereceği en uygun cevap hangisidir?</b>",
+   "kok": "Öğrenciler, okula mektup getiren postacıyla hazırlıksız bir söyleşi yapmıştır.\n\n<b>Postacı hangi soruya, sorulandan <u>farklı</u> bir bilgi vererek yanıt vermiştir?</b>",
    "secenekler": [
-    "\"Parklar, parklar... çok güzel, yani işte.\"",
-    "\"Bilmiyorum.\"",
-    "\"Bunu annem bilir, ona sorun.\"",
-    "\"Parkımızda çok az oyun alanı var; bence küçük çocuklar için bir kaydırak ve salıncak eklenmeli, böylece daha çok çocuk burada vakit geçirebilir.\""
+    "1. soru",
+    "2. soru",
+    "3. soru",
+    "4. soru"
    ],
-   "cevap": "D",
-   "ilke": "Hazırlıksız konuşmada görüş açıkça söylenir ve gerekçelendirilir.",
-   "veri": "D, soruya doğrudan cevap veriyor, bir gerekçe ve öneri sunuyor.",
-   "sonuc": "Doğru cevap D'dir.",
+   "cevap": "B",
+   "ilke": "Hazırlıksız söyleşide yanıtın, soru sözcüğünün istediği bilgiyi vermesi gerekir.",
+   "sonuc": "2. soruda “neden” diye sorulmuş, postacı ise kaç yıldır çalıştığını söylemiştir. Neden postacı olduğu yanıtsız kalmıştır; öteki yanıtlar sorularına uymaktadır. Doğru cevap B'dir.",
    "celdiriciler": {
-    "A": "Dolgu sözcükleri: düşünce aktarılmıyor.",
-    "B": "Kaçınma: soruya cevap verilmiyor.",
-    "C": "Sorumluluğu başkasına atma: kendi görüşü yok."
+    "A": "Yanıtta sokak sayısı geçmediği için eksik bulur; “sabah yedide” sözü “kaçta” sorusunu karşılar.",
+    "C": "Köpek yanıtını şaka sanır; en zor yanın ne olduğu sorulmuş, o söylenmiştir.",
+    "D": "Yanıtı kısa bulur; “Evet” sözü ve mektup ayrıntısı soruyu karşılamaktadır."
    },
    "beceri": "anlık cevap",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K7 uygulama",
-   "gorsel": "gorseller/T5_K7_005.png",
+   "gorsel": "gorseller/T5_K7_005_v2.png",
    "cizim": {
-    "tur": "kart",
-    "tarif": "Park sahnesi + muhabirin sorusu kartı",
+    "tur": "diyalog",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "no": 5,
    "kod": "T5_K7_005",
    "ogrenme_ciktisi": "T.K.5.7. Hazırlıksız konuşma yapabilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma",
+   "kurgu": "KG4",
+   "baglam_alani": "postacıyla söyleşi",
+   "gorsel_islev": "Çözümde kullanılacak metin yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "kolay",
@@ -226,30 +234,29 @@
     "metin",
     "sembol"
    ],
-   "uyaran": "resim",
+   "uyaran": "metin",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Muhabirin sorusu Defne'yi hazırlıksız yakalamıştır.\n\n<b>Defne'nin başının üstündeki ampul neyi anlatmaktadır?</b>",
+   "kok": "Dört yaşındaki kuzeni, Volkan'a birden “Gece feneri nasıl yanıyor?” diye sormuştur.\n\n<b>Hangi yanıt hem soruyu karşılar hem de küçük çocuğun anlayacağı biçimdedir?</b>",
    "secenekler": [
-    "Parkın akşam ışıklandırıldığını",
-    "Defne'nin soruya kısa sürede bir fikir bulduğunu",
-    "Defne'nin soruyu anlamadığını",
-    "Muhabirin Defne'ye kızdığını"
+    "“İçinde pil var. Düğmeye basınca pil, lambayı yakıyor.”",
+    "“Devre tamamlanınca akım, yarı iletken parçadan geçiyor.”",
+    "“Bu feneri geçen hafta dayım bana hediye getirdi.”",
+    "“Kutusunun içindeki kullanma kılavuzunda yazıyor.”"
    ],
-   "cevap": "B",
-   "ilke": "Ampul, aklına bir fikir gelmesini simgeler.",
-   "veri": "Ampul Defne'nin başının üstündedir.",
-   "sonuc": "Doğru cevap B'dir.",
+   "cevap": "A",
+   "ilke": "Konuşan kişi, sözünü hem soruya hem de dinleyicinin yaşına göre seçer.",
+   "sonuc": "Soru, fenerin nasıl yandığıdır. Pil, düğme ve lamba küçük bir çocuğun tanıdığı şeylerdir; bu sözcüklerle kurulan kısa yanıt soruyu da karşılar. Doğru cevap A'dır.",
    "celdiriciler": {
-    "A": "Doğru ama ilgisiz: gerçek lamba değildir.",
-    "C": "Ters ilişki: ampul fikir bulmayı gösterir.",
-    "D": "Doğru ama ilgisiz: resimde ipucu yoktur."
+    "B": "Doğru bilgi vermeyi yeterli bulur; bu sözcükler dört yaşındaki bir çocuğa yabancıdır.",
+    "C": "Fenerle ilgili kolay bir söz söyler; nasıl yandığı sorusu yanıtsız kalır.",
+    "D": "Soruyu başka kaynağa bırakır; okuma bilmeyen çocuk yanıta ulaşamaz."
    },
    "beceri": "görsel sembol",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K4 çıkarım",
-   "gorsel": "gorseller/T5_K7_V03.png",
+   "gorsel": null,
    "cizim": {
     "tur": "resim",
     "tarif": "Parkta bir adam Defne'ye mikrofon uzatıyor; Defne'nin başının üstünde yanan bir ampul.",
@@ -260,7 +267,10 @@
    "no": 6,
    "kod": "T5_K7_006",
    "ogrenme_ciktisi": "T.K.5.7. Hazırlıksız konuşma yapabilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma",
+   "kurgu": "KG8",
+   "baglam_alani": "gece feneri",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "orta",
@@ -269,41 +279,42 @@
     "metin",
     "süreç"
    ],
-   "uyaran": "resim",
+   "uyaran": "grafik",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ali, ninesinin beklemediği bir sorusuna cevap veriyor.\n\n<b>Ali'nin 1. ve 2. resim arasında yaptığı en doğru davranış hangisidir?</b>",
+   "kok": "Hazırlıksız konuşma oyununda herkes <u>en çok 60 saniye</u> konuşabilir ve bu sürenin <u>en az 45 saniyesinde</u> konuda kalmalıdır.\n\n<b>Grafiğe göre bu iki kurala da uyan konuşmacı hangisidir?</b>",
    "secenekler": [
-    "Kısa bir süre düşünüp söyleyeceklerini zihninde sıraladı.",
-    "Soruyu duymazdan gelip odadan çıktı.",
-    "Ninesinden soruyu yazılı olarak vermesini istedi.",
-    "Cevabı ertesi güne erteledi."
+    "Asu",
+    "Lale",
+    "Cenk",
+    "Murat"
    ],
-   "cevap": "A",
-   "ilke": "Hazırlıksız konuşmada kısa bir düşünme anı konuşmayı düzenler.",
-   "veri": "2. resimdeki ampul Ali'nin kısa sürede fikir bulduğunu gösterir.",
-   "sonuc": "Doğru cevap A'dır.",
+   "cevap": "C",
+   "ilke": "Toplam süre, iki sütunun toplamıdır; her koşul ayrı ayrı denetlenir.",
+   "sonuc": "Cenk konuda 50, konu dışında 5 saniye konuşmuştur; toplam 55 saniyedir. 50 sayısı 45'ten büyük, 55 sayısı 60'tan küçüktür. Ötekiler iki kuraldan birine uymaz. Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Ters ilişki: iletişim kesilmiştir.",
-    "C": "Karıştırılan kavram: yazılı iletişimdir.",
-    "D": "Ters ilişki: konuşma anlıktır."
+    "A": "Toplam süreye bakar; 55 saniye uygundur ama konuda yalnız 40 saniye kalmıştır.",
+    "B": "Toplamın tam 60 saniye olmasına bakar; bu sürenin yarısı konu dışıdır.",
+    "D": "Konuda en uzun kalanı seçer; 55 ile 25 toplanınca 80 saniye eder ve süre aşılır."
    },
    "beceri": "kısa düşünme",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K7b süreç",
-   "gorsel": "gorseller/T5_K7_V04.png",
+   "gorsel": "gorseller/T5_K7_007_v2.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "İki panel: 1. panelde oturan nine ev ve soru işareti balonuyla soru soruyor, Ali dinliyor; 2. panelde Ali'nin başında ampul ve konuşma balonu.",
+    "tur": "grafik",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.K.5.7/T5_K7_V04.png"
+    "cizen": "belge.py"
    },
    "no": 7,
    "kod": "T5_K7_007",
    "ogrenme_ciktisi": "T.K.5.7. Hazırlıksız konuşma yapabilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma",
+   "kurgu": "KG15",
+   "baglam_alani": "konuşma süreleri",
+   "gorsel_islev": "Sayısal veriler yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "zor",
@@ -312,30 +323,29 @@
     "metin",
     "uygun cevap"
    ],
-   "uyaran": "resim",
+   "uyaran": "metin",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Öğretmen, Melis'e \"Hafta sonu en çok ne yapmaktan hoşlanırsın?\" diye sordu.\n\n<b>Sınıf panosundaki ölçütlerin <u>hepsini</u> karşılayan cevap hangisidir?</b>",
+   "kok": "Kermes açılırken müdür, hiç beklemeyen Orçun'a söz vermiştir. Orçun kısa bir an susar, sonra konuşur: “Dün bu masaları kurarken elim boyandı, bakın hâlâ mavi! Ama değdi; çünkü bu mavi, köy okulunun yeni kapısının rengi. Haydi, tezgâhlar sizi bekliyor!”\n\n<b>Buna göre</b>\n\nI. Orçun, yaşadığı bir olaydan yola çıkarak söze başlamıştır.\nII. Orçun, kermesin hangi amaçla yapıldığını sezdirmiştir.\nIII. Orçun, konuşmasını dinleyenlerden özür dileyerek bitirmiştir.\n\n<b>ifadelerinden hangileri doğrudur?</b>",
    "secenekler": [
-    "\"Hafta sonu.\"",
-    "\"Hafta sonu en çok bisiklet sürmekten hoşlanırım. Geçen pazar babamla sahil yolunda on kilometre pedal çevirdik. Rüzgârı yüzümde hissetmek beni çok mutlu ediyor.\"",
-    "\"Bilmem, sonra söylesem olur mu?\"",
-    "\"Bisiklet, iki tekerlekli ve pedallı bir taşıttır.\""
+    "Yalnız I",
+    "I ve II",
+    "II ve III",
+    "I, II ve III"
    ],
    "cevap": "B",
-   "ilke": "Hazırlıksız konuşmada cevap doğrudan, örnekli ve düşünce ya da duyguyla tamamlanmış olmalıdır.",
-   "veri": "B'de doğrudan cevap (bisiklet), örnek (sahil yolu) ve duygu (mutlu ediyor) vardır.",
-   "sonuc": "Doğru cevap B'dir.",
+   "ilke": "Hazırlıksız konuşmada yakın bir yaşantı, konuya hızlı ve doğal bir giriş sağlayabilir.",
+   "sonuc": "I doğrudur: Söze dünkü masa kurma olayıyla başlar. II doğrudur: Mavi boya köy okulunun kapısına bağlanır. III yanlıştır: Konuşma bir çağrıyla biter. Doğru cevap B'dir.",
    "celdiriciler": {
-    "A": "Eksik cevap: soruya tam cevap verilmemiş.",
-    "C": "Kaçınma: cevap ertelenmiş.",
-    "D": "Bilgi cümlesi: soruyla bağlantısı zayıf, duygu yok."
+    "A": "Köy okulunun kapısının neden anıldığını fark etmez; kapı, toplanacak paranın nereye gideceğini sezdirir.",
+    "C": "Boyalı eli özür sebebi sanır; Orçun bu ayrıntıyla konuşmasına ilgi çekici bir giriş yapmıştır.",
+    "D": "Son cümledeki çağrıyı özür gibi yorumlar; Orçun dinleyenleri tezgâhlara davet etmektedir."
    },
    "beceri": "soruya uygun cevap",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K13 içerik üretme",
-   "gorsel": "gorseller/T5_K7_008.png",
+   "gorsel": null,
    "cizim": {
     "tur": "kart",
     "tarif": "Sınıf panosu: hazırlıksız konuşma ölçütleri",
@@ -345,7 +355,10 @@
    "no": 8,
    "kod": "T5_K7_008",
    "ogrenme_ciktisi": "T.K.5.7. Hazırlıksız konuşma yapabilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma",
+   "kurgu": "KG3",
+   "baglam_alani": "kermes açılışı",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "kolay",
@@ -354,30 +367,29 @@
     "şema",
     "plan"
    ],
-   "uyaran": "resim",
+   "uyaran": "metin",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Emre, hazırlıksız konuşmaya başlamadan önce zihnindeki planı üç kutuya not etti.\n\n<b>Plandaki kutuların sırasıyla gösterdiği bölümler hangisidir?</b>",
+   "kok": "Hayvanat parkı gezisinden dönen Ceyda'ya sınıf kapısında “Gezi nasıldı?” diye sorulur. Ceyda şöyle konuşur: “En çok baykuşu sevdim. Gündüz uyuyor diye üzülmüştüm ama tek gözünü açıp bize baktı.”\n\n<b>Ceyda konuşmasını hangi cümleyle bitirirse sorulan soruyu da yanıtlayıp sözünü toparlamış olur?</b>",
    "secenekler": [
-    "Giriş - gelişme - sonuç",
-    "Sonuç - giriş - gelişme",
-    "Gelişme - sonuç - giriş",
-    "Sonuç - gelişme - giriş"
+    "“O tek göz bile geziyi unutulmaz yaptı.”",
+    "“Baykuşlar gece avlanan kuşlardandır.”",
+    "“Bir de otobüsün camı buğulanmıştı.”",
+    "“Sana biraz önce baykuşu anlatmıştım.”"
    ],
    "cevap": "A",
-   "ilke": "Bir konuşma, konunun tanıtıldığı giriş, ayrıntıların anlatıldığı gelişme ve düşüncenin bağlandığı sonuç bölümlerinden oluşur.",
-   "veri": "1. kutu konuyu tanıtıyor (giriş), 2. kutu oyunun oynanışını anlatıyor (gelişme), 3. kutu oyundan çıkarılan dersi söylüyor (sonuç).",
-   "sonuc": "Doğru cevap A'dır.",
+   "ilke": "Bitiriş cümlesi, anlatılanı soruya bağlayan bir yargı içerir.",
+   "sonuc": "Soru gezinin nasıl geçtiğidir. “Unutulmaz yaptı” sözü hem geziyi değerlendirir hem de anlatılan baykuş ayrıntısına bağlanır; konuşma böylece tamamlanır. Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Bölüm karıştırma: konuyu tanıtan 1. kutu sonuç sanılmış.",
-    "C": "Bölüm karıştırma: ayrıntı ile tanıtım yer değiştirmiş.",
-    "D": "Ters sıralama: bölümler sondan başa okunmuş."
+    "B": "Baykuşla ilgili yeni bir bilgi ekler; gezinin nasıl geçtiğini söylemez.",
+    "C": "Aklına gelen başka bir ayrıntıyı ekler; söz toparlanmaz, yeni bir konu açılır.",
+    "D": "Söylediğini hatırlatmayı bitirmek sayar; soruya yanıt olacak bir değerlendirme yapmaz."
    },
    "beceri": "zihinsel plan",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K12b şema",
-   "gorsel": "gorseller/T5_K7_009.png",
+   "gorsel": null,
    "cizim": {
     "tur": "kart",
     "tarif": "Emre'nin üç kutulu konuşma planı",
@@ -387,7 +399,10 @@
    "no": 9,
    "kod": "T5_K7_009",
    "ogrenme_ciktisi": "T.K.5.7. Hazırlıksız konuşma yapabilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma",
+   "kurgu": "KG5",
+   "baglam_alani": "hayvanat parkı",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "orta",
@@ -438,41 +453,42 @@
     "metin",
     "betimleme"
    ],
-   "uyaran": "resim",
+   "uyaran": "kunye",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Elif, öğretmeninin tahtaya yansıttığı fotoğraf hakkında hazırlıksız konuşuyor.\n\n<b>Elif'in fotoğrafa dayanarak söyleyebileceği en uygun cümle hangisidir?</b>",
+   "kok": "İkinci katta oturan Melek kapıyı açar. Postacı elindeki zarfı gösterip “Bu mektup size mi?” diye sorar.\n\n<b>Zarftaki bilgilere göre Melek'in vermesi gereken yanıt hangisidir?</b>",
    "secenekler": [
-    "\"Kediler genellikle balık sever.\"",
-    "\"Yazın denizde yüzen bir köpek görüyoruz.\"",
-    "\"Karlı bir bahçede turuncu bir kedi oturmuş; belki de sıcak bir yuva arıyordur.\"",
-    "\"Bu fotoğrafı ben çekmedim.\""
+    "“Bize, çünkü zarfta bizim sokağımızın adı yazıyor.”",
+    "“Bize değil, Şükran Hanım bir alt katta oturuyor.”",
+    "“Bilmiyorum, zarfta kime geldiği yazmıyor.”",
+    "“Bize değil, Şükran Hanım bir üst katta oturuyor.”"
    ],
-   "cevap": "C",
-   "ilke": "Resimden konuşmada önce görülen anlatılır, sonra yorum eklenir.",
-   "veri": "Fotoğrafta karlı bahçe ve turuncu kedi vardır.",
-   "sonuc": "Doğru cevap C'dir.",
+   "cevap": "D",
+   "ilke": "Beklenmedik bir soruya, eldeki bilgi hızla değerlendirilerek açık ve kısa yanıt verilir.",
+   "sonuc": "Zarfta alıcı Şükran Bulut, kat 3'tür. Melek ikinci katta oturduğuna göre mektup ona ait değildir; alıcı bir üst kattadır. Doğru cevap D'dir.",
    "celdiriciler": {
-    "B": "Grafik okuma hatası: resimle çelişir.",
-    "A": "Doğru ama ilgisiz: resme dayanmaz.",
-    "D": "Doğru ama ilgisiz: içerik yoktur."
+    "A": "Sokak ve bina numarasının aynı olmasına bakar; alıcının adını ve katını okumaz.",
+    "B": "Alıcının başka biri olduğunu anlar; üçüncü katın ikinci katın üstünde olduğunu karıştırır.",
+    "C": "Zarfın yalnız gönderen bölümüne bakar; alıcının adı ve katı açıkça yazılıdır."
    },
    "beceri": "resimden konuşma",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K4b ipucu",
-   "gorsel": "gorseller/T5_K7_V06.png",
+   "gorsel": "gorseller/T5_K7_011_v2.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Tahtada karlı bir bahçede oturan turuncu kedi fotoğrafı; Elif fotoğrafı gösterip konuşuyor, iki arkadaşı dinliyor.",
+    "tur": "kunye",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.K.5.7/T5_K7_V06.png"
+    "cizen": "belge.py"
    },
    "no": 11,
    "kod": "T5_K7_011",
    "ogrenme_ciktisi": "T.K.5.7. Hazırlıksız konuşma yapabilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma",
+   "kurgu": "KG15",
+   "baglam_alani": "kapıdaki zarf",
+   "gorsel_islev": "Çözümde kullanılacak metin yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "zor",
@@ -481,30 +497,29 @@
     "metin",
     "olumsuz"
    ],
-   "uyaran": "resim",
+   "uyaran": "metin",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumsuz",
-   "kok": "Elif'in konuşması iki dakika sürecek.\n\n<b>Elif'in bu konuşma sırasında yapması <u>uygun olmayan</u> davranış hangisidir?</b>",
+   "kok": "Çocuk meclisinde, önceden haber verilmeden “Teneffüsler uzasın mı?” sorusu sorulmuştur. Başkan her konuşmacıdan <u>görüşünü, bir nedenini ve bir örneğini</u> söylemesini istemiştir.\n\n<b>Hangi konuşmacı başkanın istediği üç şeyi de söylemiştir?</b>",
    "secenekler": [
-    "Kedinin karda üşüyüp üşümediğine dair tahminini söylemek",
-    "Fotoğrafı göstererek dinleyicilerle göz teması kurmak",
-    "Fotoğraftaki kediyle ilgisi olmayan bir futbol maçını uzun uzun anlatmak",
-    "Konuşmasını kısa bir dilekle bitirmek"
+    "“Uzasın; çünkü kantine yetişemiyoruz. Dün simidimi alamadan zil çaldı.”",
+    "“Uzasın; çünkü kısa geliyor. Bütün arkadaşlarım da böyle düşünüyor.”",
+    "“Dün teneffüste top oynadık. Zil çaldı, oyunumuz yarıda kaldı.”",
+    "“Uzamasın. Dersler geç bitiyor, geçen hafta servisi kaçıranlar oldu mu?”"
    ],
-   "cevap": "C",
-   "ilke": "Hazırlıksız konuşmada çıkış noktasından uzaklaşılmamalıdır.",
-   "veri": "Futbol maçı fotoğrafla ilgisizdir.",
-   "sonuc": "Doğru cevap C'dir.",
+   "cevap": "A",
+   "ilke": "Görüş ne düşünüldüğünü, neden niçin düşünüldüğünü, örnek ise yaşanmış bir durumu bildirir.",
+   "sonuc": "“Uzasın” görüş, “kantine yetişemiyoruz” neden, “dün simidimi alamadan zil çaldı” yaşanmış örnektir. Öteki konuşmalarda bu üç ögeden en az biri eksiktir. Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Ters ilişki: uygundur.",
-    "A": "Ters ilişki: uygundur.",
-    "D": "Ters ilişki: uygundur."
+    "B": "Çoğunluğun düşüncesini örnek sayar; görüş ve neden vardır ama yaşanmış bir örnek yoktur.",
+    "C": "Güzel bir örnek anlatır; teneffüsün uzamasını isteyip istemediğini ve nedenini söylemez.",
+    "D": "Görüş ve neden belirtir; örnek vermek yerine dinleyenlere soru sorar."
    },
    "beceri": "konu dışına çıkmama",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K3 olumsuz",
-   "gorsel": "gorseller/T5_K7_V06.png",
+   "gorsel": null,
    "cizim": {
     "tur": "resim",
     "tarif": "Tahtada karlı bir bahçede oturan turuncu kedi fotoğrafı; Elif fotoğrafı gösterip konuşuyor, iki arkadaşı dinliyor.",
@@ -515,7 +530,10 @@
    "no": 12,
    "kod": "T5_K7_012",
    "ogrenme_ciktisi": "T.K.5.7. Hazırlıksız konuşma yapabilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma",
+   "kurgu": "KG8",
+   "baglam_alani": "görüş bildirme",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "orta",
@@ -524,40 +542,42 @@
     "metin",
     "iletişim"
    ],
-   "uyaran": "resim",
+   "uyaran": "ag",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Zeynep evde yalnızken telefon çaldı; arayan, komşuları Ayşe Teyze'dir.\n\n<b>Ayşe Teyze'nin sorusuna ve buzdolabındaki nota göre Zeynep'in vereceği en uygun cevap hangisidir?</b>",
+   "kok": "Konuşma sırası gelmeden yarım dakikası olan Uras, aklındakileri bir kâğıda hızla dökmüştür.\n\n<b>Uras'ın planına uygun konuşma hangisidir?</b>",
    "secenekler": [
-    "\"Yok.\"",
-    "\"Merhaba Ayşe Teyze, annem markete gitti; gelince sizi aramasını söyleyeyim mi?\"",
-    "\"Kimsiniz, neden soruyorsunuz?\"",
-    "\"Annem her sabah yedide kalkar.\""
+    "Dedesinin sandığını anlatır, radyoyu çöpe attığını söyler, dinleyenlere evlerindeki eski eşyayı sorar.",
+    "Dedesinin sandığını anlatır, içinden çıkan radyoyu nasıl onardığını söyler, dinleyenlere evlerindeki eski eşyayı sorar.",
+    "Dinleyenlere en sevdikleri şarkıyı sorar, dedesinin sandığını anlatır, radyoyu nasıl onardığını söyler.",
+    "Eski radyoların nasıl çalıştığını açıklar, dedesinin sandığını anlatır, dinleyenlere teşekkür eder."
    ],
    "cevap": "B",
-   "ilke": "Telefonda hazırlıksız konuşmada nazik, açık ve soruya uygun cevap verilir.",
-   "veri": "Not, annenin markete gittiğini ve yarım saate döneceğini gösteriyor; B bu bilgiyi nazikçe aktarıyor ve yardım öneriyor.",
-   "sonuc": "Doğru cevap B'dir.",
+   "ilke": "Kısa anahtar sözler, konuşmanın sırasını ve içeriğini hatırlatan bir plandır.",
+   "sonuc": "Kâğıtta sırasıyla dedenin sandığı, onarılan radyo ve dinleyene yöneltilecek soru vardır. Üç notu da bu sırayla karşılayan konuşma tektir. Doğru cevap B'dir.",
    "celdiriciler": {
-    "A": "Kısa ve kaba: bilgi vermez, konuşmayı keser.",
-    "C": "Saygısız: soruya soruyla karşılık verir.",
-    "D": "Konu dışı: soruyla ilgisizdir."
+    "A": "Başlangıç ve bitişi doğru izler; plandaki “onardım” notunun tersini söyler.",
+    "C": "Radyo sözünden şarkıya geçer; planda soru sondadır ve eski eşyayla ilgilidir.",
+    "D": "“Radyo” notunu teknik bilgiye çevirir; onarma ve soru bölümlerini atlar."
    },
    "beceri": "telefonda konuşma",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K9 nezaket",
-   "gorsel": "gorseller/T5_K7_013.png",
+   "gorsel": "gorseller/T5_K7_013_v2.png",
    "cizim": {
-    "tur": "kart",
-    "tarif": "Telefon sahnesi + komşunun sorusu ve buzdolabı notu kartları",
+    "tur": "ag",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "belge.py"
    },
    "no": 13,
    "kod": "T5_K7_013",
    "ogrenme_ciktisi": "T.K.5.7. Hazırlıksız konuşma yapabilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma",
+   "kurgu": "KG7",
+   "baglam_alani": "eski sandık",
+   "gorsel_islev": "Çözümde kullanılacak metin yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "kolay",
@@ -566,41 +586,42 @@
     "metin",
     "veri"
    ],
-   "uyaran": "grafik",
+   "uyaran": "kartlar",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "5-B sınıfındaki her öğrenci, hazırlıksız konuşma etkinliğinde bir konu kartı çekti.\n\n<b>Grafiğe göre en çok çekilen kart konusu hangisidir?</b>",
+   "kok": "“İki Söz, Bir Konuşma” oyununda öğrenciler, çektikleri iki kartı <u>aynı cümlede birbirine bağlayarak</u> söze başlamaktadır.\n\n<b>Kartlara göre kurala uyan başlangıç hangisidir?</b>",
    "secenekler": [
-    "Uzay",
-    "Hayvanlar",
-    "Spor",
-    "Oyunlar"
+    "“Şemsiyemi evde unuttum, okula sırılsıklam geldim.”",
+    "“Karıncalar yaz boyunca çalışır, kışa hazırlanır.”",
+    "“Şemsiyemi açtım, içinden uykulu bir karınca düştü.”",
+    "“Yağmur yağınca bütün böcekler yuvasına kaçar.”"
    ],
-   "cevap": "D",
-   "ilke": "En uzun sütun en çok değeri gösterir.",
-   "veri": "Oyunlar 9 ile en uzundur.",
-   "sonuc": "Doğru cevap D'dir.",
+   "cevap": "C",
+   "ilke": "Kurallı bir konuşma oyununda cümle, istenen koşulun bütün parçalarını sağlamalıdır.",
+   "sonuc": "Kartlarda şemsiye ve karınca vardır. İkisini tek olayda buluşturan cümle, karıncanın şemsiyeden düştüğünü anlatan cümledir. Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Grafik okuma hatası: 6'dır.",
-    "C": "Grafik okuma hatası: 5'tir.",
-    "A": "Ters ilişki: en az çekilendir."
+    "A": "Yalnız ilk karta uyar; karıncadan hiç söz edilmemiştir.",
+    "B": "Yalnız ikinci kartı kullanır; şemsiye konuşmaya girmemiştir.",
+    "D": "Kartların çağrıştırdığı konuyu anlatır; iki sözcükten hiçbiri cümlede geçmez."
    },
    "beceri": "grafik okuma",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K12 grafik",
-   "gorsel": "gorseller/T5_K7_G01.png",
+   "gorsel": "gorseller/T5_K7_014_v2.png",
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Sütun grafik: 5-B sınıfında hazırlıksız konuşma için çekilen kartların konusu: oyunlar 9, hayvanlar 6, spor 5, uzay 4.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "matplotlib",
-    "kaynak": "gorseller/turkce/5/T.K.5.7/T5_K7_G01.png"
+    "cizen": "belge.py"
    },
    "no": 14,
    "kod": "T5_K7_014",
    "ogrenme_ciktisi": "T.K.5.7. Hazırlıksız konuşma yapabilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma",
+   "kurgu": "KG15",
+   "baglam_alani": "sözcük oyunu",
+   "gorsel_islev": "Çözümde kullanılacak metin yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "orta",
@@ -609,30 +630,29 @@
     "metin",
     "hesap"
    ],
-   "uyaran": "grafik",
+   "uyaran": "metin",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "5-E sınıfındaki öğrenciler hazırlıksız konuşma için birer konu kartı çekti. Öğretmen, doğa ve teknoloji kartlarını çekenleri karşılaştırmak istiyor.\n\n<b>Grafikteki verilere göre doğa kartını çekenler, teknoloji kartını çekenlerden kaç kişi fazladır?</b>",
+   "kok": "Hazırlıksız konuşmadan sonra bir öğrenciye şu geri bildirim verilmiştir: “Ne düşündüğünü hemen anladık, konudan da ayrılmadın. Ama neden böyle düşündüğünü söylemedin.” Konu “Yağmurlu günler”dir.\n\n<b>Bu geri bildirim hangi konuşma için yapılmıştır?</b>",
    "secenekler": [
-    "2",
-    "3",
-    "5",
-    "6"
+    "“Yağmurlu günleri severim, çünkü su birikintilerinde gemi yüzdürürüm.”",
+    "“Yağmurlu günler var, güneşli günler var. Hava her gün değişir.”",
+    "“Yağmurlu günleri severim. Kardeşimin de yeni bir bisikleti oldu.”",
+    "“Yağmurlu günleri çok severim. Keşke her gün yağsa.”"
    ],
-   "cevap": "C",
-   "ilke": "İki sütunun farkı, büyük değerden küçük değer çıkarılarak bulunur.",
-   "veri": "Doğa 8, teknoloji 3; 8 − 3 = 5.",
-   "sonuc": "Doğru cevap C'dir.",
+   "cevap": "D",
+   "ilke": "Geri bildirimdeki her yargı, konuşmada ayrı ayrı aranır.",
+   "sonuc": "Aranan konuşmada görüş açık olmalı, konu değişmemeli, neden bulunmamalıdır. Yağmurlu günleri sevdiğini yineleyen ama nedenini söylemeyen konuşma üç özelliği de taşır. Doğru cevap D'dir.",
    "celdiriciler": {
-    "A": "Yanlış sütun: aile ile doğa karşılaştırılmış (8 − 6).",
-    "B": "Yanlış sütun: yemek ile doğa karşılaştırılmış (8 − 5).",
-    "D": "Yanlış sütun: aile sütunu okunmuş."
+    "A": "Kısa olmasını eksiklik sayar; konuşmada görüşün nedeni “çünkü” ile verilmiştir.",
+    "B": "Neden bulunmadığını görür; konuşanın ne düşündüğü de belli değildir, oysa geri bildirim bunu övmektedir.",
+    "C": "Neden bulunmadığını görür; bisiklet konusuna geçildiği için konudan ayrılmıştır."
    },
    "beceri": "grafik hesap",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K15 hesap",
-   "gorsel": "gorseller/T5_K7_015.png",
+   "gorsel": null,
    "cizim": {
     "tur": "grafik",
     "tarif": "Sütun grafik: 5-E sınıfında çekilen konu kartları (doğa 8, teknoloji 3, aile 6, yemek 5)",
@@ -642,7 +662,10 @@
    "no": 15,
    "kod": "T5_K7_015",
    "ogrenme_ciktisi": "T.K.5.7. Hazırlıksız konuşma yapabilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma",
+   "kurgu": "KG6",
+   "baglam_alani": "geri bildirim",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "zor",
@@ -651,40 +674,42 @@
     "metin",
     "öncüllü"
    ],
-   "uyaran": "grafik",
+   "uyaran": "tablo",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Öğretmen, hazırlıksız konuşma etkinliğinde altı öğrencinin konuşma süresini tabloya yazdı. Sınıf başkanı tabloya bakarak şu notları aldı:\n\nI. Tam bir dakika konuşan iki öğrenci vardır.\nII. En uzun konuşan öğrencinin süresi, en kısa konuşanınkinin üç katıdır.\nIII. Öğrencilerin yarısı bir dakikadan uzun konuşmuştur.\n\n<b>Tablodaki sürelere göre sınıf başkanının notlarından hangileri doğrudur?</b>",
+   "kok": "Hazırlıksız konuşan üç öğrencinin konuşmaları bir çizelgede değerlendirilmiştir. Konuşma süresi en çok 60 saniyedir.\n\n<b>Buna göre</b>\n\nI. Süreyi aşan tek konuşmacı İlke'dir.\nII. En çok örnek veren konuşmacı, konudan hiç uzaklaşmamıştır.\nIII. En kısa konuşan kişi, konu dışı en çok cümleyi kurmuştur.\n\n<b>ifadelerinden hangileri doğrudur?</b>",
    "secenekler": [
-    "I ve II",
     "Yalnız I",
-    "II ve III",
-    "I, II ve III"
+    "I ve II",
+    "I ve III",
+    "II ve III"
    ],
-   "cevap": "A",
-   "ilke": "Notlar, tablodaki değerlerle tek tek karşılaştırılarak doğrulanır.",
-   "veri": "I: Arda ve Dila 60 saniye (doğru). II: 90 = 3 × 30 (doğru). III: 60 saniyeden uzun konuşan yalnızca Cem ve Feyza var; 6 öğrencinin yarısı değil (yanlış).",
-   "sonuc": "Doğru cevap A'dır.",
+   "cevap": "C",
+   "ilke": "Tabloda her yargı için ilgili sütundaki değerler karşılaştırılır; “en çok 60” ifadesine 60 da girer.",
+   "sonuc": "I doğrudur: 75 saniye yalnız İlke'dedir. II yanlıştır: 3 örnek veren Pars'ın 1 konu dışı cümlesi vardır. III doğrudur: En kısa süre 35 saniyeyle Yaren'indir ve 4 konu dışı cümle kurmuştur. Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Eksik doğrulama: II de tabloyla desteklenir.",
-    "C": "Yanlış sayma: 60 saniye \"bir dakikadan uzun\" sayılmış.",
-    "D": "Aşırı genelleme: III tabloyla çelişir."
+    "A": "Son sütunu “konuda kalınan cümle” diye okur ve III. ifadenin doğru olduğunu göremez.",
+    "B": "En çok örneği Pars'ta görür ama konu dışı cümle sayısını İlke'nin satırından okur.",
+    "D": "60 saniyelik sınıra tam ulaşan Pars'ı da süreyi aşmış sayar ve I. ifadeyi eler."
    },
    "beceri": "grafik yorumu",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K1 öncüllü",
-   "gorsel": "gorseller/T5_K7_016.png",
+   "gorsel": "gorseller/T5_K7_016_v2.png",
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Tablo: altı öğrencinin hazırlıksız konuşma süreleri (saniye)",
+    "tur": "tablo",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "belge.py"
    },
    "no": 16,
    "kod": "T5_K7_016",
    "ogrenme_ciktisi": "T.K.5.7. Hazırlıksız konuşma yapabilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma",
+   "kurgu": "KG1",
+   "baglam_alani": "konuşma tablosu",
+   "gorsel_islev": "Karşılaştırılacak bilgiler yalnız tablodadır.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "zor",
@@ -693,33 +718,42 @@
     "bağlam",
     "uzun şıklı"
    ],
-   "uyaran": "metin",
+   "uyaran": "defter",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okul gezisinde bir müze görevlisi beklenmedik bir anda Arda'ya \"Bugün en çok neyi merak ettin?\" diye soruyor.\n\n<b>Arda'nın davranışlarından hangisi hazırlıksız konuşmanın gerekleriyle en uyumludur?</b>",
+   "kok": "Hazırlıksız konuşan Toprak'a bir dinleyici, “Söylediğin iki cümle birbirini tutmuyor.” demiştir.\n\n<b>Dinleyicinin sözünü ettiği cümleler hangileridir?</b>",
    "secenekler": [
-    "Birkaç saniye düşünüp önce merak ettiği eseri söylemek, ardından neden merak ettiğini bir örnekle açıklamak ve sözünü kısa bir soruyla bitirmek",
-    "Görevliden kendisine bir gün süre vermesini isteyip cevabı ertesi gün yazılı olarak getirmek",
-    "Merak ettiği şeyi söylemek yerine arkadaşlarının ne düşündüğünü sırayla anlatmak",
-    "Soruyla ilgisi olmayan bir konudan uzun uzun söz edip görevlinin sorusunu cevapsız bırakmak"
+    "1 ve 4",
+    "1 ve 2",
+    "2 ve 3",
+    "3 ve 4"
    ],
    "cevap": "A",
-   "ilke": "Hazırlıksız konuşmada kısa düşünülür; görüş açık söylenir ve gerekçelendirilir.",
-   "veri": "A, kısa plan, açık görüş ve gerekçe içerir.",
-   "sonuc": "Doğru cevap A'dır.",
+   "ilke": "Bir konuşmada iki yargı aynı anda doğru olamıyorsa konuşan kişi kendisiyle çelişmiştir.",
+   "sonuc": "Toprak 1. cümlede yarışların yapılmasını istemediğini söyler. 4. cümlede kendi salyangozunu yarışa sokacağını bildirir. Bu iki tutum bir arada bulunamaz. Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Ters ilişki: konuşma anlıktır.",
-    "C": "Doğru ama ilgisiz: kendi görüşü yoktur.",
-    "D": "Ters ilişki: konu dışına çıkılmıştır."
+    "B": "Yarıştan sonra “izlemek” sözünün gelmesini çelişki sanır; ikisi de hayvanların yarıştırılmasına karşıdır.",
+    "C": "İzleme ile seyretmeyi ayrı görüş sanır; 3. cümle 2. cümlenin örneğidir.",
+    "D": "Son cümlenin aykırı olduğunu sezer; salyangozu ot yerken seyretmek, onu yarışa sokmaya engel değildir."
    },
    "beceri": "anlık konuşma davranışı",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K5b gerekçe",
    "no": 17,
    "kod": "T5_K7_017",
    "ogrenme_ciktisi": "T.K.5.7. Hazırlıksız konuşma yapabilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma",
+   "kurgu": "KG10",
+   "baglam_alani": "çelişen sözler",
+   "gorsel_islev": "Çözümde kullanılacak metin yalnız görseldedir.",
+   "duzeltme": "yenile",
+   "gorsel": "gorseller/T5_K7_017_v2.png",
+   "cizim": {
+    "tur": "defter",
+    "durum": "cizildi",
+    "cizen": "belge.py"
+   }
   },
   {
    "zorluk": "orta",
@@ -728,33 +762,42 @@
     "olumsuz",
     "yanlış seçim"
    ],
-   "uyaran": "metin",
+   "uyaran": "diyalog",
    "uyaranlar": [],
    "baglam": false,
    "kok_tipi": "olumsuz",
-   "kok": "Dört öğrenci hazırlıksız konuşma etkinliğinde şöyle davrandı:\n\nEge: Konusunu duyunca birkaç saniye düşünüp konuşmaya başladı.\nNil: Konuşurken konudan uzaklaşmamaya dikkat etti.\nBerk: Konuyu beğenmediği için hiç konuşmadan yerine oturdu.\nAda: Arkadaşlarının sorularını dinleyip kısa cevaplar verdi.\n\n<b>Hangi öğrencinin davranışı hazırlıksız konuşmaya <u>uygun değildir</u>?</b>",
+   "kok": "Canlı yayına konuk olan Süreyya, konuşurken bir an ne söyleyeceğini unutmuştur.\n\n<b>Süreyya bu durumda sözünü nasıl sürdürmüştür?</b>",
    "secenekler": [
-    "Ada",
-    "Ege",
-    "Nil",
-    "Berk"
+    "Sunucudan soruyu baştan sormasını istemiştir.",
+    "Söylediklerini kısaca özetleyip kaldığı yeri bulmuştur.",
+    "İlk nedenini değiştirip yerine yenisini söylemiştir.",
+    "Konuyu bırakıp dinleyenlere başka bir olay anlatmıştır."
    ],
-   "cevap": "D",
-   "ilke": "Hazırlıksız konuşmada beklenmedik konuya da açık fikirli yaklaşılır.",
-   "veri": "Berk konuşmaktan kaçmıştır.",
-   "sonuc": "Doğru cevap D'dir.",
+   "cevap": "B",
+   "ilke": "Unutma anında söylenenleri özetlemek, hem konuşana zaman kazandırır hem konudan kopmayı önler.",
+   "sonuc": "Süreyya “iki nedenim var demiştim” diyerek planını, “ilki, ışığı sevmem” diyerek söylediğini hatırlar. Böylece ikinci nedene kendisi ulaşır. Doğru cevap B'dir.",
    "celdiriciler": {
-    "B": "Ters ilişki: uygundur.",
-    "C": "Ters ilişki: uygundur.",
-    "A": "Ters ilişki: uygundur."
+    "A": "“Nerede kalmıştım” sözünü sunucuya yöneltilmiş istek sanır; yanıtı Süreyya kendisi verir.",
+    "C": "Yinelenen ilk nedeni düzeltme sanır; aynı neden yeniden anılmış, değiştirilmemiştir.",
+    "D": "Balkonun yeni konu olduğunu düşünür; balkon, fener yapmanın ikinci nedenidir."
    },
    "beceri": "uygunsuz davranış",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K3b yanlış seçim",
    "no": 18,
    "kod": "T5_K7_018",
    "ogrenme_ciktisi": "T.K.5.7. Hazırlıksız konuşma yapabilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma",
+   "kurgu": "KG3",
+   "baglam_alani": "canlı yayında duraklama",
+   "gorsel_islev": "Çözümde kullanılacak metin yalnız görseldedir.",
+   "duzeltme": "yenile",
+   "gorsel": "gorseller/T5_K7_018_v2.png",
+   "cizim": {
+    "tur": "diyalog",
+    "durum": "cizildi",
+    "cizen": "belge.py"
+   }
   },
   {
    "zorluk": "kolay",
@@ -763,33 +806,42 @@
     "düzeltme",
     "yanlış düşünce"
    ],
-   "uyaran": "metin",
+   "uyaran": "afis",
    "uyaranlar": [],
    "baglam": false,
    "kok_tipi": "olumlu",
-   "kok": "Selin şöyle diyor: \"Hazırlıksız konuşmada düşünmeye hiç gerek yok, aklıma ilk gelen sözleri sırasız söylerim.\"\n\n<b>Selin'in düşüncesi hangi biçimde düzeltilirse doğru olur?</b>",
+   "kok": "Bir belediye, mahallede yürüyenlere afişteki soruyu sorup yanıtlarını kaydetmektedir.\n\n<b>Afişteki isteğin <u>iki bölümüne</u> de uyan yanıt hangisidir?</b>",
    "secenekler": [
-    "\"Hazırlıksız konuşmadan önce birkaç gün hazırlanırım.\"",
-    "\"Hazırlıksız konuşmada kısa bir an düşünüp söyleyeceklerimi zihnimde sıralarım.\"",
-    "\"Hazırlıksız konuşmada yalnızca ezberlediğim sözleri söylerim.\"",
-    "\"Hazırlıksız konuşmada hiç konuşmam.\""
+    "“Bence bir havuz olsun, hem de hemen bu yaz yapılsın!”",
+    "“Mahallemizi severim, çünkü bütün komşularımızı tanıyoruz.”",
+    "“Bence bir çeşme olsun, çünkü koşudan sonra su bulamıyoruz.”",
+    "“Bence iki şey olsun: biri salıncak, öteki büyük bir ağaç.”"
    ],
-   "cevap": "B",
-   "ilke": "Hazırlıksız konuşmada da kısa bir zihinsel plan yapılır.",
-   "veri": "A, anlık düşünme ve sıralamayı anlatır.",
-   "sonuc": "Doğru cevap B'dir.",
+   "cevap": "C",
+   "ilke": "Bir görüş, nedeniyle birlikte söylendiğinde dinleyen için inandırıcı olur.",
+   "sonuc": "Afiş hem eklenecek şeyi hem nedenini sormaktadır. Çeşme isteği ilk bölümü, koşudan sonra su bulunamaması ikinci bölümü karşılar. Doğru cevap C'dir.",
    "celdiriciler": {
-    "A": "Ters ilişki: hazırlıklı konuşmadır.",
-    "C": "Karıştırılan kavram: ezber konuşmadır.",
-    "D": "Ters ilişki: konuşma yoktur."
+    "A": "Zaman bildirmeyi neden göstermek sanır; havuzun niçin istendiği söylenmemiştir.",
+    "B": "“Çünkü” sözünü görünce yeterli bulur; mahalleye eklenecek bir şey söylenmemiştir.",
+    "D": "Çok istek saymayı üstün bulur; afiş bir şey ve onun nedenini istemektedir."
    },
    "beceri": "kısa zihinsel plan",
-   "surum": 1,
+   "surum": 2,
    "mantik": "Tip3d düzeltme",
    "no": 19,
    "kod": "T5_K7_019",
    "ogrenme_ciktisi": "T.K.5.7. Hazırlıksız konuşma yapabilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma",
+   "kurgu": "KG18",
+   "baglam_alani": "sokak söyleşisi",
+   "gorsel_islev": "Çözümde kullanılacak metin yalnız görseldedir.",
+   "duzeltme": "yenile",
+   "gorsel": "gorseller/T5_K7_019_v2.png",
+   "cizim": {
+    "tur": "afis",
+    "durum": "cizildi",
+    "cizen": "belge.py"
+   }
   },
   {
    "zorluk": "orta",
@@ -798,33 +850,42 @@
     "öncüllü",
     "kural"
    ],
-   "uyaran": "metin",
+   "uyaran": "grafik",
    "uyaranlar": [],
    "baglam": false,
    "kok_tipi": "öncüllü",
-   "kok": "I. Hazırlıksız konuşmada konu, konuşmadan hemen önce öğrenilir.\nII. Hazırlıksız konuşmada da giriş, gelişme ve sonuç düzenine dikkat edilir.\nIII. Hazırlıksız konuşmada konudan uzaklaşmak konuşmayı güçlendirir.\n\n<b>Hazırlıksız konuşmayla ilgili bu yargılardan hangileri doğrudur?</b>",
+   "kok": "Selcen, bir ay arayla yaptığı iki hazırlıksız konuşmanın kayıtlarını karşılaştırmıştır.\n\n<b>Grafikten hangi sonuç çıkar?</b>",
    "secenekler": [
-    "I ve II",
-    "Yalnız I",
-    "I ve III",
-    "II ve III"
+    "Dolgu sözleri azalmış, konudan da daha az uzaklaşmıştır.",
+    "Dolgu sözleri artmış ama konudan daha az uzaklaşmıştır.",
+    "İkinci konuşmasında hiç dolgu sözü kullanmamıştır.",
+    "Dolgu sözleri azalmış ama konudan daha çok uzaklaşmıştır."
    ],
-   "cevap": "A",
-   "ilke": "Hazırlıksız konuşma anlık ama düzenlidir.",
-   "veri": "I ve II doğrudur; konudan uzaklaşmak konuşmayı zayıflatır (III yanlış).",
-   "sonuc": "Doğru olanlar I ve II'dir.",
+   "cevap": "D",
+   "ilke": "İki kaydı karşılaştırırken her özellik kendi içinde değerlendirilir; biri düzelirken öteki kötüleşebilir.",
+   "sonuc": "Dolgu sözü 9'dan 3'e inmiştir, bu bir gelişmedir. Konu dışı cümle ise 1'den 4'e çıkmıştır; Selcen ikinci konuşmada konuda daha az kalmıştır. Doğru cevap D'dir.",
    "celdiriciler": {
-    "B": "Eksik adım: II de doğrudur.",
-    "C": "Karıştırılan kavram: III yanlıştır.",
-    "D": "Karıştırılan kavram: III yanlıştır."
+    "A": "Dolgu sözlerindeki düşüşü bütün konuşmaya geneller; konu dışı cümle 1'den 4'e çıkmıştır.",
+    "B": "İki kaydın sütunlarını karıştırır; ilk kayıttaki değeri ikincinin değeri sanır.",
+    "C": "Büyük azalmayı “hiç” diye abartır; ikinci kayıtta 3 dolgu sözü vardır."
    },
    "beceri": "hazırlıksız konuşma bilgisi",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K1b öncüllü",
    "no": 20,
    "kod": "T5_K7_020",
    "ogrenme_ciktisi": "T.K.5.7. Hazırlıksız konuşma yapabilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma",
+   "kurgu": "KG3",
+   "baglam_alani": "iki kayıt",
+   "gorsel_islev": "Sayısal veriler yalnız grafiktedir.",
+   "duzeltme": "yenile",
+   "gorsel": "gorseller/T5_K7_020_v2.png",
+   "cizim": {
+    "tur": "grafik",
+    "durum": "cizildi",
+    "cizen": "belge.py"
+   }
   }
  ],
  "set_no": "01"

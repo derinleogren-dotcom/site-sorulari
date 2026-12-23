@@ -1,0 +1,3 @@
+const {kos,s,G,T,n3,D}=require('./b.js');
+kos({_n3:()=>{let z='',i=0;for(const k of Object.keys(n3)){let v='';try{v=typeof n3[k]=='function'?n3[k]():n3[k]}catch(e){continue}if(typeof v!='string'||v.length<60||/NaN|undefined/.test(v))continue;z+=G(100+(i%9)*180,120+(i/9|0)*180,.9,v)+T(100+(i%9)*180,205+(i/9|0)*180,k,16);i++}return[1640,180*Math.ceil(i/9)+30,z]},
+_s:()=>[1640,560,G(300,300,.9,s.otobus())+G(700,300,.9,s.inek())+G(900,300,1,s.koyun())+s.sira(1100,300)+s.ev(1400,300,200,130)+s.apart(150,540,200,3,3,{balkon:1})+s.sanOn(400,540)+s.masa(700,440,300,60,60)+s.raf(1000,540,160,200,3)+s.koltuk(1300,540,180,'#4F8FCB')]})

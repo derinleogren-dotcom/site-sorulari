@@ -4,166 +4,116 @@
  "kod": "T.4.3.10",
  "no": "24",
  "kazanim": "Okuduğu metindeki gerçek, mecaz ve terim anlamlı sözcükleri belirler",
- "baslik": "Gerçek, Mecaz, Terim",
- "sure": "2 ders saati",
+ "etk_sinifi": "E3",
+ "baslik": "Maçın Kelimeleri",
+ "sure": "1 ders saati",
  "bicim": "bireysel",
  "sayfalar": [
   [
    {
-    "tip": "gorsel",
-    "yonerge": "“Ağır” kelimesi iki cümlede farklı anlamda. Resimleri cümlelerle eşleştir.",
-    "gorseller": [
-     {
-      "yol": "/mnt/project-files/gorseller/turkce/4/T.4.3.7/T.4.3.7_V09.png",
-      "etiket": "",
-      "bos": true,
-      "cevap": "Gerçek",
-      "kirp": [
-       0,
-       0,
-       0.5,
-       1
-      ]
-     },
-     {
-      "yol": "/mnt/project-files/gorseller/turkce/4/T.4.3.17/T.4.3.17_V09.png",
-      "etiket": "",
-      "bos": true,
-      "cevap": "Mecaz"
-     }
-    ],
-    "gyuk": 22,
-    "gsutun": 50,
-    "bos_en": 24,
+    "tip": "metin",
+    "yonerge": "Metni oku. Altı çizili kelimeleri hangi anlamda kullanıldığına göre tabloya yerleştir.",
+    "metin": "Hava <u>soğuk</u>tu ama seyirciler bizi <u>sıcak</u> bir alkışla karşıladı. Kerem <u>sert</u> zemine düştü, dizi acıdı. Hakem <u>tatlı</u> bir sesle “İyi misin?” diye sordu. Rakip takım bir <u>korner</u> kullandı, gol olmadı. Son dakikada <u>penaltı</u> kazandık. Yusuf vurdu, <u>top</u> kaleye girdi. Kerem sevinçten <u>uçtu</u>.",
+    "cevap": "Gerçek: soğuk, sert, top · Mecaz: sıcak, tatlı, uçtu · Terim: korner, penaltı",
+    "ikon": "oku",
+    "gorsel": "gorseller/turkce/4/T.4.3.16/T.4.3.16_V12.png",
+    "gyuk": 62,
     "alt": [
      {
-      "tip": "metin",
-      "metin": "A. Bu çanta çok ağır.  B. Ağır bir hastalık geçirdi."
+      "tip": "siniflandir",
+      "gruplar": [
+       {
+        "ad": "Gerçek anlam",
+        "cevap": "soğuk, sert, top"
+       },
+       {
+        "ad": "Mecaz anlam",
+        "cevap": "sıcak, tatlı, uçtu"
+       },
+       {
+        "ad": "Terim (spor)",
+        "cevap": "korner, penaltı"
+       }
+      ],
+      "yuk": 28
      }
-    ],
-    "cevap": "Ağırlık resmi: A (gerçek) · Hüzünlü çocuk: B (mecaz)",
-    "ikon": "gozle"
+    ]
    },
    {
-    "tip": "tablo",
-    "baslik": [
-     "Cümle",
-     "Gerçek / Mecaz"
-    ],
-    "satirlar": [
-     [
-      "Kedinin <u>tatlı</u> bir yüzü var.",
-      {
-       "cevap": "Mecaz"
-      }
-     ],
-     [
-      "Bu kek çok <u>tatlı</u>.",
-      {
-       "cevap": "Gerçek"
-      }
-     ],
-     [
-      "Ece <u>soğuk</u> davrandı.",
-      {
-       "cevap": "Mecaz"
-      }
-     ],
-     [
-      "Kışın hava <u>soğuk</u>.",
-      {
-       "cevap": "Gerçek"
-      }
-     ]
-    ],
-    "satir_yuk": 9,
-    "yonerge": "Altı çizili kelimeler gerçek mi, mecaz mı?",
+    "tip": "yazi",
+    "yonerge": "Ayşe, “Seyircilerin elleri ısınmış, alkış o yüzden sıcak.” dedi. Ayşe'nin yanlışını açıkla.",
+    "satir": 3,
+    "cevap": "Burada “sıcak”, ısıyı değil içtenliği, sevgiyi anlatıyor. Kelime mecaz anlamda kullanılmış.",
     "ikon": "dusun"
-   },
-   {
-    "tip": "eslestir",
-    "yonerge": "Terim anlamlı kelimeleri ait oldukları alanla eşleştir.",
-    "sol": [
-     "mikroskop",
-     "kesir",
-     "cümle",
-     "pas (futbol)"
-    ],
-    "sag": [
-     "Matematik",
-     "Türkçe",
-     "Spor",
-     "Fen"
-    ],
-    "cevap": "mikroskop → fen · kesir → matematik · cümle → Türkçe · pas → spor",
-    "gorsel": "/mnt/project-files/gorseller/turkce/4/T.4.3.16/T.4.3.16_V14.png",
-    "gyuk": 18,
-    "ikon": "eslestir"
    }
   ],
   [
    {
-    "tip": "isaretle",
-    "yonerge": "Hangi cümlelerde altı çizili kelime mecaz anlamdadır?",
-    "secenekler": [
-     {
-      "metin": "Kerem <u>taş</u> kalpli değildir.",
-      "dogru": true
-     },
-     {
-      "metin": "Bahçede büyük bir <u>taş</u> var.",
-      "dogru": false
-     },
-     {
-      "metin": "Dedemin <u>eli açık</u>tır.",
-      "dogru": true
-     },
-     {
-      "metin": "Kapı <u>açık</u> kalmış.",
-      "dogru": false
-     }
-    ],
-    "ikon": "isaretle"
-   },
-   {
-    "tip": "yazi",
-    "yonerge": "“Keskin” kelimesini gerçek ve mecaz anlamda iki cümlede kullan.",
-    "satir": 2,
-    "cevap": "Gerçek: Bıçak çok keskin. Mecaz: Kartalın keskin gözleri var.",
-    "ikon": "yaz"
+    "tip": "cizim",
+    "yonerge": "“Kerem sevinçten uçtu.” cümlesini iki kez çiz. Soluna kelimelerin ilk akla gelen anlamını, sağına cümlenin anlatmak istediğini çiz.",
+    "yuk": 75,
+    "cevap": "Sol: Kerem havada uçuyor. Sağ: Kerem yerde, çok sevinçli.",
+    "ikon": "ciz"
    },
    {
     "tip": "adimlar",
-    "yonerge": "Gerçek-mecaz oyunu: Öğretmen cümle okusun; gerçekse ayağa kalk, mecazsa otur.",
+    "yonerge": "Terim avına çık.",
     "adimlar": [
-     "Dikkatle dinle.",
-     "Hızlı karar ver."
+     "Matematik ya da fen kitabından üç terim bul.",
+     "Her terimi ve ait olduğu dersi aşağıya yaz.",
+     "Birinin anlamını kitaba bakmadan arkadaşına anlat."
     ],
-    "cevap": "Gözlem.",
-    "gorsel": "/mnt/project-files/gorseller/turkce/3/T.K.3.3/T.K.3.3_V07.png",
-    "gyuk": 16,
-    "ikon": "grup",
-    "rozet": "Hareketli"
+    "cevap": "Örnek: kesir (matematik), kuvvet (fen), mıknatıs (fen)",
+    "ikon": "gozle",
+    "alt": [
+     {
+      "tip": "yazi",
+      "satir": 4
+     }
+    ]
    }
   ]
  ],
  "oz_degerlendirme": [
-  "Kelimenin gerçek anlamını biliyorum.",
-  "Mecaz anlamı cümleden anlayabiliyorum.",
-  "Terim anlamlı kelimeleri tanıyorum."
+  "Metindeki gerçek ve mecaz anlamlı kelimeleri belirleyebiliyorum.",
+  "Terimleri ve ait oldukları alanı bulabiliyorum.",
+  "Bir sözün gerçek ve mecaz anlamını çizerek gösterebiliyorum."
  ],
  "ogretmen": {
-  "amac": "Öğrenci okuduğu metindeki gerçek, mecaz ve terim anlamlı sözcükleri belirler.",
+  "amac": "Öğrenci okuduğu metindeki gerçek, mecaz ve terim anlamlı kelimeleri belirler, seçimini gerekçelendirir.",
   "materyal": [
-   "Etkinlik sayfası"
+   "Etkinlik sayfası",
+   "Matematik ve fen ders kitabı"
   ],
   "uygulama": [
-   "Gerçek anlamın ilk akla gelen anlam olduğunu, mecazın yeni anlam kazandığını örneklerle gösterin."
+   "1. görevde kelimeyi cümlesiyle birlikte okutun.",
+   "2. görevde “Alkışa dokunabilir miyiz?” diye sorarak düşündürün.",
+   "3. görevde iki çizim arasındaki farkı anlattırın.",
+   "4. görevde bulunan terimleri tahtada derslere göre toplayın."
   ],
   "farklilastirma": {
-   "destek": "Gerçek-mecaz çiftlerini resimle eşleştirsin.",
-   "zengin": "Mecaz anlamlı söz öbekleri listesi yapsın."
+   "destek": "1. görevde dört kelimeyle başlasın: soğuk, sıcak, korner, tatlı.",
+   "zengin": "Kendi oyun anısını en az iki mecaz ve iki terim kullanarak yazsın."
   },
-  "olcme": "Mecaz anlamı bağlamdan çıkarıyor mu?"
+  "olcme": "Anlamı cümleye bakarak mı belirliyor?",
+  "yanilgilar": [
+   {
+    "yanilgi": "Bir kelimenin hep aynı anlamda olduğunu düşünür.",
+    "soru": "“Tatlı karpuz” ile “tatlı ses” aynı şeyi mi anlatıyor?"
+   },
+   {
+    "yanilgi": "Bilmediği her kelimeyi terim sayar.",
+    "soru": "Bu kelime hangi dersin ya da işin özel kelimesi?"
+   }
+  ],
+  "kabul": [
+   "“Top”, sporun kendi aracı olduğu için terim denirse gerekçesi sorularak kabul edilir."
+  ],
+  "cevaplar": [
+   "Gerçek: soğuk, sert, top · Mecaz: sıcak, tatlı, uçtu · Terim: korner, penaltı",
+   "Burada “sıcak”, ısıyı değil içtenliği, sevgiyi anlatıyor. Kelime mecaz anlamda kullanılmış.",
+   "Sol: Kerem havada uçuyor. Sağ: Kerem yerde, çok sevinçli.",
+   "Örnek: kesir (matematik), kuvvet (fen), mıknatıs (fen)"
+  ]
  }
 }

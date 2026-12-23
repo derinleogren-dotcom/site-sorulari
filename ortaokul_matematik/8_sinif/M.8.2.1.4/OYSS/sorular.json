@@ -10,203 +10,199 @@
   {
    "no": 1,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
+   "surum": 2,
+   "eski_no": 1,
+   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K14 model çizdir",
-   "zorluk": "kolay",
-   "uyaran": "şema",
-   "baglam": true,
+   "kurgu": "KG12",
+   "zorluk": "orta",
+   "uyaran": "metin",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Görselde mavi kareler x², yeşil dikdörtgenler x birimkareyi gösteren cebir karolarıdır. 2 mavi kare ve 6 yeşil dikdörtgen, iki eş sıra hâlinde bir dikdörtgen oluşturmuştur; dikdörtgenin kenar uzunlukları \"?\" ile gösterilmiştir.",
+   "kok": "Elinde 1 tane x², 7 tane x ve 10 tane birim karo bulunan Sarp, karoların tamamıyla bir dikdörtgen kuracaktır.",
+   "ilke": "Birim karoların kenarları, x karolarının sayısını belirler.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Dikdörtgenin kenar uzunluklarını yazınız.",
-     "beklenen": "2x ve x + 3",
-     "puan": 3,
+     "kok": "**Dikdörtgeni çizerek kenarlarını yazınız.**",
+     "beklenen": "Kenarları x + 2 ve x + 5 olan dikdörtgen",
+     "puan": 4,
      "oy_no": "1.1.",
      "puanlama": {
-      "tam": "1.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "2x ve x + 3",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («2x ve x + 3») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "1.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Kenarları x + 2 ve x + 5 olan dikdörtgen",
+      "kismi": "KISMİ PUAN (2 PUAN): Çizimi doğru yapıp kenarlardan birini yanlış yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "3x² + 6x ifadesini cebir karolarıyla dikdörtgen biçiminde modelleyiniz; kenar uzunluklarını yazınız.",
-     "beklenen": "3 eş sıra, her sırada 1 x² ve 2 x karosu; kenarlar 3x ve x + 2",
-     "puan": 4,
+     "kok": "**Modelin gösterdiği çarpanlara ayırmayı yazınız.**",
+     "beklenen": "x² + 7x + 10 = (x + 2)(x + 5)",
+     "puan": 3,
      "oy_no": "1.2.",
      "puanlama": {
-      "tam": "1.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "3 eş sıra, her sırada 1 x² ve 2 x karosu; kenarlar 3x ve x + 2",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («3 eş sıra, her sırada 1 x² ve 2 x karosu; kenarlar 3x ve x…») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "1.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "x² + 7x + 10 = (x + 2)(x + 5)",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız x² + 7x + 10 yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Çizdiğiniz modele göre 3x² + 6x ifadesini çarpanlarına ayırınız.",
-     "beklenen": "3x(x + 2)",
+     "kok": "**10 birim karonun neden 1 × 10 biçiminde dizilemeyeceğini açıklayınız.**",
+     "beklenen": "O zaman x karosu sayısı 1 + 10 = 11 olmalıdır; 7 tane vardır.",
      "puan": 3,
      "oy_no": "1.3.",
      "puanlama": {
       "tam": "1.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "3x(x + 2)",
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam_cevap": "O zaman x karosu sayısı 1 + 10 = 11 olmalıdır; 7 tane vardır.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"x karosu yetmez\" yazıp kaç tane gerektiğini belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 2x ve x + 3; b) 3 eş sıra, her sırada 1 x² ve 2 x karosu; kenarlar 3x ve x + 2; c) 3x(x + 2)",
-   "ilke": "Alan modelinde kenarlar, ifadenin çarpanlarıdır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.4/M8214_G01.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8214_G01",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 1,
-   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak"
+   "beklenen": "a) Kenarları x + 2 ve x + 5 olan dikdörtgen; b) x² + 7x + 10 = (x + 2)(x + 5); c) O zaman x karosu sayısı 1 + 10 = 11 olmalıdır; 7 tane vardır."
   },
   {
    "no": 2,
    "tur": "açık uçlu",
-   "oyss_kalip": "K15 görsel üzerinde işaretle",
-   "zorluk": "kolay",
-   "uyaran": "şema",
-   "baglam": true,
+   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
+   "surum": 2,
+   "eski_no": 2,
+   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K10 en çok / en az koşulu",
+   "kurgu": "KG13",
+   "zorluk": "zor",
+   "uyaran": "metin",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki alan modelinde bir dikdörtgen dört bölgeye ayrılmıştır: sol üstte x², sağ üstte 4x, sol altta 3x, sağ altta 12 yazmaktadır. Üst ve sol kenarların parçaları \"?\" ile gösterilmiştir.",
+   "kok": "x² + bx + 18 ifadesi, b tam sayı olmak üzere (x + m)(x + n) biçiminde yazılacaktır (m ve n tam sayı).",
+   "ilke": "b, çarpımı 18 olan iki tam sayının toplamıdır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Kenar parçalarının uzunluklarını görsel üzerine yazınız.",
-     "beklenen": "Üst: x ve 4; sol: x ve 3",
-     "puan": 3,
+     "kok": "**b'nin alabileceği pozitif değerleri bulunuz.**",
+     "beklenen": "1 ve 18: 19; 2 ve 9: 11; 3 ve 6: 9",
+     "puan": 4,
      "oy_no": "2.1.",
      "puanlama": {
-      "tam": "2.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Üst: x ve 4; sol: x ve 3",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («Üst») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "2.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "1 ve 18: 19; 2 ve 9: 11; 3 ve 6: 9",
+      "kismi": "KISMİ PUAN (2 PUAN): Değerlerden ikisini bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Dikdörtgenin alanını gösteren x² + 7x + 12 ifadesini çarpanlarına ayırınız.",
-     "beklenen": "(x + 4)(x + 3)",
+     "kok": "**b'nin alabileceği en küçük değeri bularak ifadeyi çarpanlarına ayırınız.**",
+     "beklenen": "b = −19; (x − 1)(x − 18)",
      "puan": 3,
      "oy_no": "2.2.",
      "puanlama": {
       "tam": "2.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "(x + 4)(x + 3)",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («(x + 4)(x + 3)») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "b = −19; (x − 1)(x − 18)",
+      "kismi": "KISMİ PUAN (1 PUAN): En küçük değeri 9 yazan, negatif sayıları düşünmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "İfadedeki x'li terimi veren bölgeleri görsel üzerinde işaretleyip alanları toplamını yazınız.",
-     "beklenen": "Sağ üst ve sol alt bölgeler; 4x + 3x = 7x",
-     "puan": 4,
+     "kok": "**b = 8 için ifadenin neden bu biçimde ayrılamadığını açıklayınız.**",
+     "beklenen": "Çarpımı 18 olan tam sayı çiftlerinden hiçbirinin toplamı 8 değildir.",
+     "puan": 3,
      "oy_no": "2.3.",
      "puanlama": {
-      "tam": "2.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Sağ üst ve sol alt bölgeler; 4x + 3x = 7x",
-      "kismi": "KISMİ PUAN (2 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 2 puan verilir.",
+      "tam": "2.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Çarpımı 18 olan tam sayı çiftlerinden hiçbirinin toplamı 8 değildir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız bir çift deneyip karar veren cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Üst: x ve 4; sol: x ve 3; b) (x + 4)(x + 3); c) Sağ üst ve sol alt bölgeler; 4x + 3x = 7x",
-   "ilke": "Bölgenin alanı, üstündeki ve solundaki kenar parçalarının çarpımıdır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.4/M8214_G03.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8214_G03",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 2,
-   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak"
+   "beklenen": "a) 1 ve 18: 19; 2 ve 9: 11; 3 ve 6: 9; b) b = −19; (x − 1)(x − 18); c) Çarpımı 18 olan tam sayı çiftlerinden hiçbirinin toplamı 8 değildir."
   },
   {
    "no": 3,
    "tur": "açık uçlu",
-   "oyss_kalip": "K3 metinden tabloya",
+   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
+   "surum": 2,
+   "eski_no": 3,
+   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K1 hatalı tablo/eşleştirmeyi düzelt",
+   "kurgu": "KG4",
    "zorluk": "kolay",
-   "uyaran": "şema",
-   "baglam": true,
+   "uyaran": "tablo",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki tabloda İfade, Ortak çarpan ve Kalan çarpan sütunları vardır. 1. satır: 10x² − 15x, 5x, ?; 2. satır: 6a³ + 9a², ?, 2a + 3; 3. satır: 8y − 4xy, ?, ?.",
+   "kok": "Bir öğrenci, dört ifadeyi ortak çarpan parantezine alıp tabloya yazmıştır. Tabloda iki hata vardır.",
+   "ilke": "Bir terimin kendisine bölümü 1'dir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/003_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/003_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "1. satırdaki kalan çarpanı yazınız.",
-     "beklenen": "2x − 3",
-     "puan": 3,
+     "kok": "**Hatalı satırları belirleyiniz.**",
+     "beklenen": "2. ve 4. satır",
+     "puan": 2,
      "oy_no": "3.1.",
      "puanlama": {
-      "tam": "3.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "2x − 3",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («2x − 3») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "3.1. TAM PUAN (2 PUAN)",
+      "tam_cevap": "2. ve 4. satır",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "2. satırdaki ortak çarpanı yazınız.",
-     "beklenen": "3a²",
-     "puan": 3,
+     "kok": "**Hatalı satırları düzelterek yazınız.**",
+     "beklenen": "9y² − 3y = 3y(3y − 1); 8ab + 4b = 4b(2a + 1)",
+     "puan": 5,
      "oy_no": "3.2.",
      "puanlama": {
-      "tam": "3.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "3a²",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam": "3.2. TAM PUAN (5 PUAN)",
+      "tam_cevap": "9y² − 3y = 3y(3y − 1); 8ab + 4b = 4b(2a + 1)",
+      "kismi": "KISMİ PUAN (3 PUAN): Satırlardan yalnız birini düzelten cevap 3 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "3. satırdaki ortak çarpanı (en büyük ortak çarpan) ve kalan çarpanı yazınız.",
-     "beklenen": "4y ve 2 − x",
-     "puan": 4,
+     "kok": "**İki hatanın ortak nedenini açıklayınız.**",
+     "beklenen": "Terim ortak çarpana eşit olduğunda parantezde 1 kalmalıdır; öğrenci 0 kaldığını düşünüp terimi yazmamıştır.",
+     "puan": 3,
      "oy_no": "3.3.",
      "puanlama": {
-      "tam": "3.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "4y ve 2 − x",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («4y ve 2 − x») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "3.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Terim ortak çarpana eşit olduğunda parantezde 1 kalmalıdır; öğrenci 0 kaldığını düşünüp terimi yazmamıştır.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız \"terim eksik\" yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 2x − 3; b) 3a²; c) 4y ve 2 − x",
-   "ilke": "İfade = ortak çarpan · kalan çarpan.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.4/M8214_G23.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8214_G23",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 3,
-   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak"
+   "beklenen": "a) 2. ve 4. satır; b) 9y² − 3y = 3y(3y − 1); 8ab + 4b = 4b(2a + 1); c) Terim ortak çarpana eşit olduğunda parantezde 1 kalmalıdır; öğrenci 0 kaldığını düşünüp terimi yazmamıştır."
   },
   {
    "no": 4,
@@ -216,55 +212,55 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görselde kenar uzunluğu 37 cm olan kare biçimindeki bir kartonun köşesinden kenar uzunluğu 13 cm olan bir kare kesilmiştir. Ece: \"Kalan kartonun alanı 1200 cm²'dir.\" diyor.",
+   "kok": "Kenarı 37 cm olan kare kartonun köşesinden, kenarı 13 cm olan bir kare kesilmiştir. Ece, kalan alanı kareleri tek tek hesaplamadan bulmak istiyor.",
    "parts": [
     {
      "label": "a",
-     "kok": "Çarpanlarına ayırma kullanarak Ece'nin yorumunu destekleyiniz.",
-     "beklenen": "37² − 13² = (37 − 13)(37 + 13) = 24 · 50 = 1200",
+     "kok": "**Kalan alanı çarpanlara ayırma kullanarak hesaplayınız.**",
+     "beklenen": "37² − 13² = (37 − 13)(37 + 13) = 24 · 50 = 1200 cm²",
      "puan": 4,
      "oy_no": "4.1.",
      "puanlama": {
       "tam": "4.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "37² − 13² = (37 − 13)(37 + 13) = 24 · 50 = 1200",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («37² − 13² = (37 − 13)(37 + 13) = 24 · 50 = 1200») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam_cevap": "37² − 13² = (37 − 13)(37 + 13) = 24 · 50 = 1200 cm²",
+      "kismi": "KISMİ PUAN (2 PUAN): Çarpanlardan yalnız birini doğru bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Kenarı 25 cm olan kare biçimindeki bir kartonun köşesinden kenarı 15 cm olan kare kesilirse kalan alanı aynı yöntemle bulunuz.",
-     "beklenen": "10 · 40 = 400 cm²",
+     "kok": "**Bu yolun Ece'nin işini neden kolaylaştırdığını açıklayınız.**",
+     "beklenen": "37 + 13 = 50 olduğundan iki kare almak yerine 50 ile bir çarpma yapılır.",
      "puan": 3,
      "oy_no": "4.2.",
      "puanlama": {
       "tam": "4.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "10 · 40 = 400 cm²",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («10 · 40 = 400 cm²») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam_cevap": "37 + 13 = 50 olduğundan iki kare almak yerine 50 ile bir çarpma yapılır.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız \"daha kısa\" yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Görseldeki kalan karton kesilip yeniden dizilerek bir dikdörtgen yapılırsa bu dikdörtgenin kenar uzunlukları ne olur?",
-     "beklenen": "24 cm ve 50 cm",
+     "kok": "**Kesilen karenin kenarı değiştirilerek kalan alanın yine kolay hesaplandığı başka bir örnek yazınız.**",
+     "beklenen": "Örnek: kenar 23 cm olursa 14 · 60 = 840 cm²",
      "puan": 3,
      "oy_no": "4.3.",
      "puanlama": {
       "tam": "4.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "24 cm ve 50 cm",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («24 cm ve 50 cm») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "Örnek: kenar 23 cm olursa 14 · 60 = 840 cm²",
+      "kismi": "KISMİ PUAN (1 PUAN): Örneği yazıp alanı hesaplamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 37² − 13² = (37 − 13)(37 + 13) = 24 · 50 = 1200; b) 10 · 40 = 400 cm²; c) 24 cm ve 50 cm",
+   "beklenen": "a) 37² − 13² = (37 − 13)(37 + 13) = 24 · 50 = 1200 cm²; b) 37 + 13 = 50 olduğundan iki kare almak yerine 50 ile bir çarpma yapılır.; c) Örnek: kenar 23 cm olursa 14 · 60 = 840 cm²",
    "ilke": "a² − b² = (a − b)(a + b).",
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.4/M8214_G11.png",
    "cizim": {
     "tur": "şema",
@@ -273,7 +269,9 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "eski_no": 4,
-   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak"
+   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG8"
   },
   {
    "no": 5,
@@ -283,55 +281,55 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görselde alanı 3x² + 12x birimkare olan dikdörtgen biçimindeki bir duyuru panosu verilmiştir; panonun yüksekliği 3x birim, genişliği \"?\" ile gösterilmiştir (şekil ölçekli çizilmemiştir).",
+   "kok": "Bir sınıf panosunun alanı ve yüksekliği harfli ifadelerle verilmiştir; genişliği bilinmemektedir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Panonun genişliğini bulmak için izlenecek adımları sırayla yazınız.",
-     "beklenen": "1. 3x² ve 12x'in en büyük ortak çarpanı 3x'tir. 2. 3x² + 12x = 3x(x + 4). 3. Yükseklik 3x olduğundan genişlik x + 4'tür.",
-     "puan": 4,
+     "kok": "**Panonun genişliğini alanı çarpanlarına ayırarak bulunuz.**",
+     "beklenen": "3x² + 12x = 3x(x + 4); genişlik x + 4 birim",
+     "puan": 3,
      "oy_no": "5.1.",
      "puanlama": {
-      "tam": "5.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "1. 3x² ve 12x'in en büyük ortak çarpanı 3x'tir. 2. 3x² + 12x = 3x(x + 4). 3. Yükseklik 3x olduğundan genişlik x + 4'tür.",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («1. 3x² ve 12x'in en büyük ortak çarpanı 3x'tir. 2. 3x² +…») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "5.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "3x² + 12x = 3x(x + 4); genişlik x + 4 birim",
+      "kismi": "KISMİ PUAN (1 PUAN): Ortak çarpanı yalnız 3 ya da yalnız x alan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "x = 1 için panonun genişliğini ve çevresini bulunuz.",
-     "beklenen": "Genişlik 5, yükseklik 3; çevre 2(5 + 3) = 16 birim",
+     "kok": "**Panonun çevresini veren ifadeyi en sade biçimde yazınız.**",
+     "beklenen": "2(3x + x + 4) = 8x + 8",
      "puan": 3,
      "oy_no": "5.2.",
      "puanlama": {
       "tam": "5.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Genişlik 5, yükseklik 3; çevre 2(5 + 3) = 16 birim",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Genişlik 5, yükseklik 3; çevre 2(5 + 3) = 16 birim») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "2(3x + x + 4) = 8x + 8",
+      "kismi": "KISMİ PUAN (1 PUAN): İki komşu kenarı toplayıp 2 ile çarpmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Panonun alanı 3x² + 15x olsaydı genişliği ne olurdu?",
-     "beklenen": "x + 5",
-     "puan": 3,
+     "kok": "**Panonun kare olması için x'in kaç olması gerektiğini bulup alanını hesaplayınız.**",
+     "beklenen": "3x = x + 4, x = 2; alan 6 · 6 = 36 birimkare",
+     "puan": 4,
      "oy_no": "5.3.",
      "puanlama": {
-      "tam": "5.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "x + 5",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («x + 5») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "5.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "3x = x + 4, x = 2; alan 6 · 6 = 36 birimkare",
+      "kismi": "KISMİ PUAN (2 PUAN): x = 2 bulup alanı hesaplamayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 1. 3x² ve 12x'in en büyük ortak çarpanı 3x'tir. 2. 3x² + 12x = 3x(x + 4). 3. Yükseklik 3x olduğundan genişlik x + 4'tür.; b) Genişlik 5, yükseklik 3; çevre 2(5 + 3) = 16 birim; c) x + 5",
-   "ilke": "Ortak çarpan parantezine alma.",
+   "beklenen": "a) 3x² + 12x = 3x(x + 4); genişlik x + 4 birim; b) 2(3x + x + 4) = 8x + 8; c) 3x = x + 4, x = 2; alan 6 · 6 = 36 birimkare",
+   "ilke": "Alan, yükseklik parantezine alınınca öteki kenar ortaya çıkar.",
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.4/M8214_G34.png",
    "cizim": {
     "tur": "şema",
@@ -340,141 +338,143 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "eski_no": 5,
-   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak"
+   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG6"
   },
   {
    "no": 6,
    "tur": "açık uçlu",
-   "oyss_kalip": "K4 seç + gerekçelendir",
-   "zorluk": "zor",
-   "uyaran": "şema",
-   "baglam": true,
+   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
+   "surum": 2,
+   "eski_no": 6,
+   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K5 koşulu değiştir",
+   "kurgu": "KG5",
+   "zorluk": "orta",
+   "uyaran": "metin",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Görselde alanı x² − 9 birimkare olan dikdörtgenin üst kenarı x + 3 birim, sol kenarı \"?\" ile gösterilmiştir (x > 3). Sol kenar için üç ifade öneriliyor: A) x − 3, B) x − 9, C) (x² − 9) : (x + 3).",
+   "kok": "x ve y pozitif sayılar olmak üzere x² − y² = 72 ve x + y = 12'dir.",
+   "ilke": "Çarpanlardan biri sabitse çarpım ile öteki çarpan aynı oranda değişir.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Sol kenarı doğru gösteren ifadeleri seçiniz.",
-     "beklenen": "A ve C",
+     "kok": "**x − y farkını çarpanlara ayırma kullanarak bulunuz.**",
+     "beklenen": "72 : 12 = 6",
      "puan": 3,
      "oy_no": "6.1.",
      "puanlama": {
       "tam": "6.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "A ve C",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («A ve C») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "72 : 12 = 6",
+      "kismi": "KISMİ PUAN (1 PUAN): İki kare farkını yazıp bölmeyi yapmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Seçiminizi gerekçelendiriniz.",
-     "beklenen": "x² − 9 = (x − 3)(x + 3) olduğundan alan x + 3'e bölünürse x − 3 kalır; A ile C aynıdır. B'de 9'un karekökü alınmamıştır.",
+     "kok": "**x ile y'yi bularak x² − 2xy + y² ifadesinin değerini hesaplayınız.**",
+     "beklenen": "x = 9, y = 3; (x − y)² = 36",
      "puan": 4,
      "oy_no": "6.2.",
      "puanlama": {
       "tam": "6.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "x² − 9 = (x − 3)(x + 3) olduğundan alan x + 3'e bölünürse x − 3 kalır; A ile C aynıdır. B'de 9'un karekökü alınmamıştır.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («x² − 9 = (x − 3)(x + 3) olduğundan alan x + 3'e bölünürse x…») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam_cevap": "x = 9, y = 3; (x − y)² = 36",
+      "kismi": "KISMİ PUAN (2 PUAN): Sayıları bulup ifadeyi hesaplamayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "x = 7 için sol kenarı ve dikdörtgenin alanını bulunuz.",
-     "beklenen": "Sol kenar 4, alan 40 birimkare",
+     "kok": "**x + y aynı kalıp x² − y² yarıya inerse x − y'nin nasıl değişeceğini açıklayınız.**",
+     "beklenen": "36 = 12 · (x − y); fark 3 olur, o da yarıya iner.",
      "puan": 3,
      "oy_no": "6.3.",
      "puanlama": {
       "tam": "6.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Sol kenar 4, alan 40 birimkare",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («Sol kenar 4, alan 40 birimkare») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "36 = 12 · (x − y); fark 3 olur, o da yarıya iner.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yeni farkı 3 bulup değişimi açıklamayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) A ve C; b) x² − 9 = (x − 3)(x + 3) olduğundan alan x + 3'e bölünürse x − 3 kalır; A ile C aynıdır. B'de 9'un karekökü alınmamıştır.; c) Sol kenar 4, alan 40 birimkare",
-   "ilke": "a² − b² = (a − b)(a + b).",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.4/M8214_G05.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8214_G05",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 6,
-   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak"
+   "beklenen": "a) 72 : 12 = 6; b) x = 9, y = 3; (x − y)² = 36; c) 36 = 12 · (x − y); fark 3 olur, o da yarıya iner."
   },
   {
    "no": 7,
    "tur": "açık uçlu",
-   "oyss_kalip": "K2 öğrenci hatası",
+   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
+   "surum": 2,
+   "eski_no": 7,
+   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K2 öğrenci hatası + gerekçe",
+   "kurgu": "KG18",
    "zorluk": "orta",
-   "uyaran": "şema",
-   "baglam": true,
+   "uyaran": "belge",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Görselde Emre'nin 6x² + 9x ifadesini çarpanlarına ayırırken yazdığı satırlar verilmiştir: 1. 6x² + 9x, 2. = 3x · 2x + 3x · 3, 3. = 3x(2x + 9).",
+   "kok": "Rüzgâr'ın x² − x − 20 ifadesini ayırırken yazdıkları verilmiştir.",
+   "ilke": "Toplamı −1, çarpımı −20 olan sayılar 4 ve −5'tir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/007_belge.svg",
+   "cizim": {
+    "tur": "belge",
+    "tarif": "gorseller/007_belge.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Emre'nin bulduğu sonuç doğru mudur?",
-     "beklenen": "Hayır",
-     "puan": 3,
+     "kok": "**Rüzgâr'ın bulduğu çarpımı açarak hatasını gösteriniz.**",
+     "beklenen": "(x − 4)(x + 5) = x² + x − 20; x'li terimin işareti yanlıştır.",
+     "puan": 4,
      "oy_no": "7.1.",
      "puanlama": {
-      "tam": "7.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Hayır",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam": "7.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "(x − 4)(x + 5) = x² + x − 20; x'li terimin işareti yanlıştır.",
+      "kismi": "KISMİ PUAN (2 PUAN): Çarpımı açıp ilk ifadeyle karşılaştırmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Emre'nin hatasını açıklayıp doğru sonucu yazınız.",
-     "beklenen": "3. satırda parantez içine 3 yerine 9 yazmıştır; doğrusu 3x(2x + 3)",
-     "puan": 4,
+     "kok": "**İfadenin doğru ayırmasını yazınız.**",
+     "beklenen": "(x + 4)(x − 5)",
+     "puan": 3,
      "oy_no": "7.2.",
      "puanlama": {
-      "tam": "7.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "3. satırda parantez içine 3 yerine 9 yazmıştır; doğrusu 3x(2x + 3)",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («3. satırda parantez içine 3 yerine 9 yazmıştır») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam": "7.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "(x + 4)(x − 5)",
+      "kismi": "KISMİ PUAN (1 PUAN): Sayıları doğru bulup işaretleri yanlış yerleştiren cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "x = 1 için ifadenin ve bulduğunuz çarpımın değerlerini karşılaştırarak sonucunuzu doğrulayınız.",
-     "beklenen": "6 + 9 = 15 ve 3 · 5 = 15",
+     "kok": "**İfadenin x'in hangi değerlerinde 0 olduğunu bulunuz.**",
+     "beklenen": "x = −4 ve x = 5",
      "puan": 3,
      "oy_no": "7.3.",
      "puanlama": {
       "tam": "7.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "6 + 9 = 15 ve 3 · 5 = 15",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («6 + 9 = 15 ve 3 · 5 = 15») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "x = −4 ve x = 5",
+      "kismi": "KISMİ PUAN (1 PUAN): Değerlerden yalnız birini bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Hayır; b) 3. satırda parantez içine 3 yerine 9 yazmıştır; doğrusu 3x(2x + 3); c) 6 + 9 = 15 ve 3 · 5 = 15",
-   "ilke": "Parantez içine her terimin ortak çarpana bölümü yazılır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.4/M8214_G20.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8214_G20",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 7,
-   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak"
+   "beklenen": "a) (x − 4)(x + 5) = x² + x − 20; x'li terimin işareti yanlıştır.; b) (x + 4)(x − 5); c) x = −4 ve x = 5"
   },
   {
    "no": 8,
@@ -484,55 +484,55 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki tabloda dört eşitlik verilmiştir: 1. x² + 3x = x(x + 3), 2. 9x² − 4 = (9x − 2)(9x + 2), 3. x² + 2x + 1 = (x + 1)², 4. x² − 7x + 10 = (x + 2)(x − 5). Deniz, eşitliklerin doğru (D) ya da yanlış (Y) olduğunu aşağıdaki tabloya işaretlemiştir.",
+   "kok": "Tablodaki dört eşitlik, çarpanlara ayırmanın doğru yapılıp yapılmadığına göre işaretlenecektir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Deniz'in hatalı işaretlediği satırları bulunuz.",
-     "beklenen": "2. ve 3. satırlar",
-     "puan": 3,
+     "kok": "**Y ile işaretlenecek eşitlikleri çarpımları açarak belirleyiniz.**",
+     "beklenen": "2. eşitlik: (9x − 2)(9x + 2) = 81x² − 4; 4. eşitlik: (x + 2)(x − 5) = x² − 3x − 10",
+     "puan": 4,
      "oy_no": "8.1.",
      "puanlama": {
-      "tam": "8.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "2. ve 3. satırlar",
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam": "8.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "2. eşitlik: (9x − 2)(9x + 2) = 81x² − 4; 4. eşitlik: (x + 2)(x − 5) = x² − 3x − 10",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız bir yanlış eşitliği belirleyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Hatalı işaretleri düzeltiniz.",
-     "beklenen": "2. satır Y, 3. satır D",
-     "puan": 3,
+     "kok": "**Yanlış eşitliklerin sağ taraflarını düzeltiniz.**",
+     "beklenen": "(3x − 2)(3x + 2) ve (x − 2)(x − 5)",
+     "puan": 4,
      "oy_no": "8.2.",
      "puanlama": {
-      "tam": "8.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "2. satır Y, 3. satır D",
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam": "8.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "(3x − 2)(3x + 2) ve (x − 2)(x − 5)",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız bir eşitliği düzelten cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "2. ve 4. satırdaki eşitlikleri doğru biçimde yazınız.",
-     "beklenen": "9x² − 4 = (3x − 2)(3x + 2); x² − 7x + 10 = (x − 2)(x − 5)",
-     "puan": 4,
+     "kok": "**1. eşitlikte hangi yöntemin kullanıldığını yazınız.**",
+     "beklenen": "Ortak çarpan parantezine alma",
+     "puan": 2,
      "oy_no": "8.3.",
      "puanlama": {
-      "tam": "8.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "9x² − 4 = (3x − 2)(3x + 2); x² − 7x + 10 = (x − 2)(x − 5)",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («9x² − 4 = (3x − 2)(3x + 2); x² − 7x + 10 = (x − 2)(x − 5)») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "8.3. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Ortak çarpan parantezine alma",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 2. ve 3. satırlar; b) 2. satır Y, 3. satır D; c) 9x² − 4 = (3x − 2)(3x + 2); x² − 7x + 10 = (x − 2)(x − 5)",
-   "ilke": "Çarpanlara ayırma, çarpım yapılarak kontrol edilir.",
+   "beklenen": "a) 2. eşitlik: (9x − 2)(9x + 2) = 81x² − 4; 4. eşitlik: (x + 2)(x − 5) = x² − 3x − 10; b) (3x − 2)(3x + 2) ve (x − 2)(x − 5); c) Ortak çarpan parantezine alma",
+   "ilke": "Ayırmanın sağlaması, çarpımın açılmasıdır.",
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.4/M8214_G25.png",
    "cizim": {
     "tur": "şema",
@@ -540,32 +540,10 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "tablo": {
-    "baslik": [
-     "Eşitlik",
-     "Deniz'in işareti"
-    ],
-    "satirlar": [
-     [
-      "1",
-      "D"
-     ],
-     [
-      "2",
-      "D"
-     ],
-     [
-      "3",
-      "Y"
-     ],
-     [
-      "4",
-      "Y"
-     ]
-    ]
-   },
    "eski_no": 8,
-   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak"
+   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG4"
   },
   {
    "no": 9,
@@ -575,55 +553,55 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki tabloda çarpımı 20 olan sayı çiftleri yazılmaktadır: 1 ve 20 (toplam 21, çarpım 20), 2 ve 10 (toplam ?, çarpım 20), 4 ve 5 (toplam ?, çarpım ?). Tablonun altında x² + 9x + 20 = (x + ?)(x + ?) yazılıdır.",
+   "kok": "Tarık, tablonun altındaki eşitliği tamamlamak için çarpımı 20 olan sayı çiftlerini inceliyor.",
    "parts": [
     {
      "label": "a",
-     "kok": "Tablodaki \"?\" yerine gelecek değerleri yazınız.",
-     "beklenen": "12; 9; 20",
-     "puan": 3,
+     "kok": "**Tablodaki soru işaretlerinin yerine gelecek sayıları bularak eşitliği tamamlayınız.**",
+     "beklenen": "12, 9 ve 20; (x + 4)(x + 5)",
+     "puan": 4,
      "oy_no": "9.1.",
      "puanlama": {
-      "tam": "9.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "12; 9; 20",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («12») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "9.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "12, 9 ve 20; (x + 4)(x + 5)",
+      "kismi": "KISMİ PUAN (2 PUAN): Tabloyu doldurup eşitliği tamamlamayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Tabloya çarpımı 20, toplamı −9 olan bir satır ekleyiniz.",
-     "beklenen": "−4 ve −5",
+     "kok": "**Tablodaki öteki iki çiftin hangi üç terimli ifadelere karşılık geldiğini yazınız.**",
+     "beklenen": "1 ve 20: x² + 21x + 20; 2 ve 10: x² + 12x + 20",
      "puan": 3,
      "oy_no": "9.2.",
      "puanlama": {
       "tam": "9.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "−4 ve −5",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («−4 ve −5») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "1 ve 20: x² + 21x + 20; 2 ve 10: x² + 12x + 20",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız bir ifadeyi doğru yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "x² − 9x + 20 ifadesini çarpanlarına ayırınız.",
-     "beklenen": "(x − 4)(x − 5)",
-     "puan": 4,
+     "kok": "**x² − 9x + 20 ifadesinin nasıl ayrılacağını tablodan yararlanarak açıklayınız.**",
+     "beklenen": "Çarpım yine 20, toplam −9 olmalı: −4 ve −5; (x − 4)(x − 5)",
+     "puan": 3,
      "oy_no": "9.3.",
      "puanlama": {
-      "tam": "9.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "(x − 4)(x − 5)",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («(x − 4)(x − 5)») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "9.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Çarpım yine 20, toplam −9 olmalı: −4 ve −5; (x − 4)(x − 5)",
+      "kismi": "KISMİ PUAN (1 PUAN): Sayıları bulup çarpanları yazmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 12; 9; 20; b) −4 ve −5; c) (x − 4)(x − 5)",
-   "ilke": "x² + bx + c'de çarpımı c, toplamı b olan sayılar aranır.",
+   "beklenen": "a) 12, 9 ve 20; (x + 4)(x + 5); b) 1 ve 20: x² + 21x + 20; 2 ve 10: x² + 12x + 20; c) Çarpım yine 20, toplam −9 olmalı: −4 ve −5; (x − 4)(x − 5)",
+   "ilke": "Sayıların çarpımı sabit terimi, toplamı x'in katsayısını verir.",
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.4/M8214_G32.png",
    "cizim": {
     "tur": "şema",
@@ -632,65 +610,67 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "eski_no": 9,
-   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak"
+   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG15"
   },
   {
    "no": 10,
    "tur": "açık uçlu",
    "oyss_kalip": "K7 sayısı belirtilmiş üretim",
-   "zorluk": "zor",
+   "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görselde A) x − 2, B) x + 2, C) x − 4, D) x + 4, E) x yazan beş kart verilmiştir.",
+   "kok": "Beş çarpan kartından ikişer tanesi seçilip çarpılacaktır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Çarpımı x² − 16 olan iki kartı yazınız.",
-     "beklenen": "C ve D",
-     "puan": 3,
+     "kok": "**Çarpımı iki terimli olan kart çiftlerinden üçünü çarpımlarıyla yazınız.**",
+     "beklenen": "Örnek: A ve B: x² − 4; C ve D: x² − 16; A ve E: x² − 2x",
+     "puan": 4,
      "oy_no": "10.1.",
      "puanlama": {
-      "tam": "10.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "C ve D",
-      "kismi": "KISMİ PUAN (1,5 PUAN): İstenen 2 öğeden her doğru öğe için 1,5 puan verilir (beklenen öğeler «C ve D»).",
+      "tam": "10.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "Örnek: A ve B: x² − 4; C ve D: x² − 16; A ve E: x² − 2x",
+      "kismi": "KISMİ PUAN (2 PUAN): Bir ya da iki çifti doğru yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Kartlardan farklı iki çift seçip çarpımlarını yazınız.",
-     "beklenen": "Örnek: A · B = x² − 4; E · A = x² − 2x",
-     "puan": 4,
+     "kok": "**Çarpımı x² + 2x − 8 olan çifti bulunuz.**",
+     "beklenen": "A ve D: (x − 2)(x + 4)",
+     "puan": 3,
      "oy_no": "10.2.",
      "puanlama": {
-      "tam": "10.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Örnek: A · B = x² − 4; E · A = x² − 2x",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («A · B = x² − 4; E · A = x² − 2x») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "10.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "A ve D: (x − 2)(x + 4)",
+      "kismi": "KISMİ PUAN (1 PUAN): B ve C'yi seçip x² − 2x − 8 bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Kartlardan biriyle çarpımı x² + x − 12 olacak yeni bir kart yazınız ve hangi kartla çarpılacağını belirtiniz.",
-     "beklenen": "x − 3 kartı, D (x + 4) ile",
+     "kok": "**Kartlardan farklı ikisiyle x² + 6x + 9 elde edilememesinin nedenini açıklayınız.**",
+     "beklenen": "x² + 6x + 9 = (x + 3)²; x + 3 kartı yoktur, üstelik iki tane gerekir.",
      "puan": 3,
      "oy_no": "10.3.",
      "puanlama": {
       "tam": "10.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "x − 3 kartı, D (x + 4) ile",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («x − 3 kartı, D (x + 4) ile») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "x² + 6x + 9 = (x + 3)²; x + 3 kartı yoktur, üstelik iki tane gerekir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Ayırmayı doğru yazıp kartlarla ilişkilendirmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) C ve D; b) Örnek: A · B = x² − 4; E · A = x² − 2x; c) x − 3 kartı, D (x + 4) ile",
-   "ilke": "Çarpanlara ayırma, çarpım yapılarak kontrol edilir.",
+   "beklenen": "a) Örnek: A ve B: x² − 4; C ve D: x² − 16; A ve E: x² − 2x; b) A ve D: (x − 2)(x + 4); c) x² + 6x + 9 = (x + 3)²; x + 3 kartı yoktur, üstelik iki tane gerekir.",
+   "ilke": "İstenen çarpım önce çarpanlarına ayrılır, sonra kartlar aranır.",
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.4/M8214_G33.png",
    "cizim": {
     "tur": "şema",
@@ -699,65 +679,67 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "eski_no": 10,
-   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak"
+   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG8"
   },
   {
    "no": 11,
    "tur": "açık uçlu",
    "oyss_kalip": "K14 model çizdir",
-   "zorluk": "kolay",
+   "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görselde 2 mavi x² karosu ve 8 yeşil x karosu, iki eş sıra hâlinde bir dikdörtgen oluşturmuştur. Dikdörtgenin sol kenarı 2x, üst kenarı \"?\" ile gösterilmiştir.",
+   "kok": "2 mavi ve 8 yeşil karoyla, sol kenarı 2x olan bir dikdörtgen kurulmuştur.",
    "parts": [
     {
      "label": "a",
-     "kok": "Dikdörtgenin üst kenar uzunluğunu yazınız.",
-     "beklenen": "x + 4",
+     "kok": "**Dikdörtgenin üst kenarını bularak alanını çarpanlarına ayrılmış biçimde yazınız.**",
+     "beklenen": "2x² + 8x = 2x(x + 4)",
      "puan": 3,
      "oy_no": "11.1.",
      "puanlama": {
       "tam": "11.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "x + 4",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («x + 4») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "2x² + 8x = 2x(x + 4)",
+      "kismi": "KISMİ PUAN (1 PUAN): Alanı 2x² + 8x yazıp çarpanlara ayırmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "x² + 4x ifadesini cebir karolarıyla dikdörtgen biçiminde modelleyiniz; kenar uzunluklarını yazınız.",
-     "beklenen": "Tek sıra: 1 x² ve 4 x karosu; kenarlar x ve x + 4",
+     "kok": "**Aynı karolarla yüksekliği x olan bir dikdörtgen çizerek kenarını yazınız.**",
+     "beklenen": "2 mavi ve 8 yeşil yan yana: x(2x + 8)",
      "puan": 4,
      "oy_no": "11.2.",
      "puanlama": {
       "tam": "11.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Tek sıra: 1 x² ve 4 x karosu; kenarlar x ve x + 4",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («Tek sıra – 1 x² ve 4 x karosu; kenarlar x ve x + 4») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam_cevap": "2 mavi ve 8 yeşil yan yana: x(2x + 8)",
+      "kismi": "KISMİ PUAN (2 PUAN): Çizimi yapıp kenarı yanlış yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "2x² + 8x ile x² + 4x ifadeleri arasındaki ilişkiyi çarpanlara ayırarak yazınız.",
-     "beklenen": "2x² + 8x = 2(x² + 4x) = 2x(x + 4)",
+     "kok": "**İki dikdörtgenin çevrelerinin eşit olup olmadığını x = 5 için gösteriniz.**",
+     "beklenen": "2(10 + 9) = 38 ve 2(5 + 18) = 46; eşit değildir.",
      "puan": 3,
      "oy_no": "11.3.",
      "puanlama": {
       "tam": "11.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "2x² + 8x = 2(x² + 4x) = 2x(x + 4)",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («2x² + 8x = 2(x² + 4x) = 2x(x + 4)») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "2(10 + 9) = 38 ve 2(5 + 18) = 46; eşit değildir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Çevrelerden yalnız birini doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) x + 4; b) Tek sıra: 1 x² ve 4 x karosu; kenarlar x ve x + 4; c) 2x² + 8x = 2(x² + 4x) = 2x(x + 4)",
-   "ilke": "Ortak çarpan parantezine alma.",
+   "beklenen": "a) 2x² + 8x = 2x(x + 4); b) 2 mavi ve 8 yeşil yan yana: x(2x + 8); c) 2(10 + 9) = 38 ve 2(5 + 18) = 46; eşit değildir.",
+   "ilke": "Aynı alan farklı çarpan çiftleriyle yazılabilir.",
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.4/M8214_G14.png",
    "cizim": {
     "tur": "şema",
@@ -766,65 +748,67 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "eski_no": 11,
-   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak"
+   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG16"
   },
   {
    "no": 12,
    "tur": "açık uçlu",
    "oyss_kalip": "K16 adım listesi",
-   "zorluk": "zor",
+   "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki tabloda çarpımı 6 olan tam sayı çiftleri ve toplamları yazılmaktadır: 1 ve 6 (7), −1 ve −6 (−7), 2 ve 3 (?), −2 ve −3 (?). Tablonun altında x² − 5x + 6 = ? yazılıdır.",
+   "kok": "Tabloda, çarpımı 6 olan tam sayı çiftleri ve toplamları vardır; altta ayrılacak ifade yazılıdır.",
    "parts": [
     {
      "label": "a",
-     "kok": "x² − 5x + 6 ifadesini tablo yardımıyla çarpanlarına ayırmak için izlenecek adımları sırayla yazınız.",
-     "beklenen": "1. Çarpımı 6 olan çiftleri yaz. 2. Toplamı −5 olan çifti seç: −2 ve −3. 3. (x − 2)(x − 3) yaz.",
-     "puan": 4,
+     "kok": "**Tablodaki eksik toplamları yazarak ifadeye uyan çifti belirleyiniz.**",
+     "beklenen": "5 ve −5; uyan çift −2 ve −3'tür.",
+     "puan": 3,
      "oy_no": "12.1.",
      "puanlama": {
-      "tam": "12.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "1. Çarpımı 6 olan çiftleri yaz. 2. Toplamı −5 olan çifti seç: −2 ve −3. 3. (x − 2)(x − 3) yaz.",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («1. Çarpımı 6 olan çiftleri yaz. 2. Toplamı −5 olan çifti…») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "12.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "5 ve −5; uyan çift −2 ve −3'tür.",
+      "kismi": "KISMİ PUAN (1 PUAN): Toplamları yazıp çifti belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Tablodaki \"?\" yerine gelecek toplamları yazınız.",
-     "beklenen": "5 ve −5",
+     "kok": "**x² − 5x + 6 ifadesini çarpanlarına ayırınız.**",
+     "beklenen": "(x − 2)(x − 3)",
      "puan": 3,
      "oy_no": "12.2.",
      "puanlama": {
       "tam": "12.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "5 ve −5",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («5 ve −5») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "(x − 2)(x − 3)",
+      "kismi": "KISMİ PUAN (1 PUAN): Sayıları doğru bulup işaretlerini artı yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Aynı tabloyu kullanarak x² + 5x + 6 ifadesini çarpanlarına ayırınız.",
-     "beklenen": "(x + 2)(x + 3)",
-     "puan": 3,
+     "kok": "**Pozitif çiftlerin bu ifade için neden denenmesine gerek olmadığını açıklayınız.**",
+     "beklenen": "İki pozitif sayının toplamı pozitiftir; x'li terimin katsayısı ise −5'tir.",
+     "puan": 4,
      "oy_no": "12.3.",
      "puanlama": {
-      "tam": "12.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "(x + 2)(x + 3)",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («(x + 2)(x + 3)») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "12.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "İki pozitif sayının toplamı pozitiftir; x'li terimin katsayısı ise −5'tir.",
+      "kismi": "KISMİ PUAN (2 PUAN): \"Toplam −5 olmalı\" yazıp pozitif çiftlerle ilişkilendirmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 1. Çarpımı 6 olan çiftleri yaz. 2. Toplamı −5 olan çifti seç: −2 ve −3. 3. (x − 2)(x − 3) yaz.; b) 5 ve −5; c) (x + 2)(x + 3)",
-   "ilke": "x² + bx + c'de çarpımı c, toplamı b olan sayılar aranır.",
+   "beklenen": "a) 5 ve −5; uyan çift −2 ve −3'tür.; b) (x − 2)(x − 3); c) İki pozitif sayının toplamı pozitiftir; x'li terimin katsayısı ise −5'tir.",
+   "ilke": "Çarpım pozitif, toplam negatifse sayıların ikisi de negatiftir.",
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.4/M8214_G36.png",
    "cizim": {
     "tur": "şema",
@@ -833,65 +817,67 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "eski_no": 12,
-   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak"
+   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG17"
   },
   {
    "no": 13,
    "tur": "açık uçlu",
    "oyss_kalip": "K10 en çok/en az",
-   "zorluk": "orta",
+   "zorluk": "kolay",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görselde toplam alanı 4x + 12 birimkare olan dikdörtgen biçimindeki bir arazi, kesikli çizgilerle 4 eş parsele ayrılmıştır.",
+   "kok": "Toplam alanı üzerinde yazılı olan arazi, kesikli çizgilerle eş parsellere ayrılmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Bir parselin alanını gösteren ifadeyi yazınız.",
-     "beklenen": "x + 3",
+     "kok": "**Bir parselin alanını, toplam alanı çarpanlarına ayırarak bulunuz.**",
+     "beklenen": "4x + 12 = 4(x + 3); bir parsel x + 3 birimkare",
      "puan": 3,
      "oy_no": "13.1.",
      "puanlama": {
       "tam": "13.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "x + 3",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («x + 3») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "4x + 12 = 4(x + 3); bir parsel x + 3 birimkare",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız x'li terimi 4'e bölen (x + 12) cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "x, 1'den 5'e kadar (1 ve 5 dâhil) bir doğal sayı ise bir parselin alanının alabileceği en küçük ve en büyük değerleri bulunuz.",
-     "beklenen": "En küçük 4, en büyük 8",
-     "puan": 4,
+     "kok": "**Parsellerden üçü satılınca satılan alanı veren ifadeyi yazınız.**",
+     "beklenen": "3(x + 3) = 3x + 9",
+     "puan": 3,
      "oy_no": "13.2.",
      "puanlama": {
-      "tam": "13.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "En küçük 4, en büyük 8",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («En küçük 4, en büyük 8») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "13.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "3(x + 3) = 3x + 9",
+      "kismi": "KISMİ PUAN (1 PUAN): 3x + 3 yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "x, 1'den 5'e kadar bir doğal sayıdır. Bir parselin alanı en az 7 birimkare olacaksa x en az kaç olur?",
-     "beklenen": "4",
-     "puan": 3,
+     "kok": "**Arazi 4 yerine 2 eş parsele ayrılsaydı bir parselin alanının nasıl değişeceğini gerekçesiyle açıklayınız.**",
+     "beklenen": "4x + 12 = 2(2x + 6); bir parsel 2x + 6 olur, x + 3'ün 2 katıdır.",
+     "puan": 4,
      "oy_no": "13.3.",
      "puanlama": {
-      "tam": "13.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "4",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («4») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "13.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "4x + 12 = 2(2x + 6); bir parsel 2x + 6 olur, x + 3'ün 2 katıdır.",
+      "kismi": "KISMİ PUAN (2 PUAN): 2x + 6 bulup karşılaştırma yapmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) x + 3; b) En küçük 4, en büyük 8; c) 4",
-   "ilke": "4x + 12 = 4(x + 3).",
+   "beklenen": "a) 4x + 12 = 4(x + 3); bir parsel x + 3 birimkare; b) 3(x + 3) = 3x + 9; c) 4x + 12 = 2(2x + 6); bir parsel 2x + 6 olur, x + 3'ün 2 katıdır.",
+   "ilke": "Toplam = parsel sayısı · bir parselin alanı.",
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.4/M8214_G35.png",
    "cizim": {
     "tur": "şema",
@@ -900,65 +886,67 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "eski_no": 13,
-   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak"
+   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG5"
   },
   {
    "no": 14,
    "tur": "açık uçlu",
    "oyss_kalip": "K9 kural verilen kodlama",
-   "zorluk": "orta",
+   "zorluk": "zor",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görselde mavi kartlarda I. x² − 16, II. x² + 8x + 16, III. x² − 8x + 16, IV. x² − 4x; turuncu kartlarda a) x(x − 4), b) (x − 4)², c) (x − 4)(x + 4), d) (x + 4)² yazmaktadır. Kural: Her mavi kart, eşit olduğu turuncu kartın harfiyle kodlanır.",
+   "kok": "Mavi kartlardaki ifadeler, turuncu kartlardaki çarpanlarına ayrılmış biçimlerle eşleştirilecektir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Mavi kartları kurala göre kodlayınız.",
+     "kok": "**Dört eşleştirmeyi yazınız.**",
      "beklenen": "I-c, II-d, III-b, IV-a",
-     "puan": 3,
+     "puan": 4,
      "oy_no": "14.1.",
      "puanlama": {
-      "tam": "14.1. TAM PUAN (3 PUAN)",
+      "tam": "14.1. TAM PUAN (4 PUAN)",
       "tam_cevap": "I-c, II-d, III-b, IV-a",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («I-c, II-d, III-b, IV-a») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "kismi": "KISMİ PUAN (2 PUAN): İki ya da üç eşleştirmeyi doğru yapan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "x² + 4x yazan yeni bir mavi kart için uygun turuncu kartı yazınız.",
-     "beklenen": "x(x + 4)",
+     "kok": "**x − 4 çarpanı bulunmayan mavi kartı belirleyerek nedenini yazınız.**",
+     "beklenen": "II; x² + 8x + 16 = (x + 4)², x = 4 için 64 olur, 0 olmaz.",
      "puan": 3,
      "oy_no": "14.2.",
      "puanlama": {
       "tam": "14.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "x(x + 4)",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («x(x + 4)») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "II; x² + 8x + 16 = (x + 4)², x = 4 için 64 olur, 0 olmaz.",
+      "kismi": "KISMİ PUAN (1 PUAN): Kartı doğru bulup nedenini yazmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "c kodlu karttaki ifadenin x = 5 için değerini çarpanlara ayrılmış biçimden hesaplayınız.",
-     "beklenen": "1 · 9 = 9",
-     "puan": 4,
+     "kok": "**III ve IV numaralı ifadelerin toplamını çarpanlarına ayırınız.**",
+     "beklenen": "(x − 4)² + x(x − 4) = (x − 4)(2x − 4) = 2(x − 4)(x − 2)",
+     "puan": 3,
      "oy_no": "14.3.",
      "puanlama": {
-      "tam": "14.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "1 · 9 = 9",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («1 · 9 = 9») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "14.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "(x − 4)² + x(x − 4) = (x − 4)(2x − 4) = 2(x − 4)(x − 2)",
+      "kismi": "KISMİ PUAN (1 PUAN): Toplamı 2x² − 12x + 16 bulup ayırmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) I-c, II-d, III-b, IV-a; b) x(x + 4); c) 1 · 9 = 9",
-   "ilke": "İki kare farkı, tam kare ve ortak çarpan.",
+   "beklenen": "a) I-c, II-d, III-b, IV-a; b) II; x² + 8x + 16 = (x + 4)², x = 4 için 64 olur, 0 olmaz.; c) (x − 4)² + x(x − 4) = (x − 4)(2x − 4) = 2(x − 4)(x − 2)",
+   "ilke": "Ortak bir çarpan, toplamda da parantez dışına alınabilir.",
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.4/M8214_G18.png",
    "cizim": {
     "tur": "şema",
@@ -967,65 +955,67 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "eski_no": 14,
-   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak"
+   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG7"
   },
   {
    "no": 15,
    "tur": "açık uçlu",
    "oyss_kalip": "K4 seç + gerekçelendir",
-   "zorluk": "zor",
+   "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görselde kenar uzunluğu a birim olan mor bir karenin ortasında kenar uzunluğu b birim olan beyaz bir kare vardır. Bilgi kartında \"Mor bölgenin alanı: 64\" ve \"a + b = 16\" yazmaktadır. a − b için üç öneri yapılıyor: A) a − b = 4, B) a − b = 8, C) a − b = 64 : 16.",
+   "kok": "Mor karenin ortasında beyaz bir kare vardır; mor bölgeyle ilgili iki bilgi kartta yazılıdır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Doğru önerileri seçiniz.",
-     "beklenen": "A ve C",
-     "puan": 3,
+     "kok": "**a − b farkını çarpanlara ayırma kullanarak bulunuz.**",
+     "beklenen": "a² − b² = 64 ve a + b = 16 ise 16(a − b) = 64, a − b = 4",
+     "puan": 4,
      "oy_no": "15.1.",
      "puanlama": {
-      "tam": "15.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "A ve C",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («A ve C») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "15.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "a² − b² = 64 ve a + b = 16 ise 16(a − b) = 64, a − b = 4",
+      "kismi": "KISMİ PUAN (2 PUAN): a² − b² = (a − b)(a + b) yazıp farkı bulmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Seçiminizi gerekçelendiriniz.",
-     "beklenen": "Mor alan a² − b² = (a − b)(a + b) = 64; a + b = 16 olduğundan a − b = 64 : 16 = 4. B, 64'ün karekökünü almıştır.",
-     "puan": 4,
+     "kok": "**İki karenin kenarlarını bulunuz.**",
+     "beklenen": "a = 10, b = 6",
+     "puan": 3,
      "oy_no": "15.2.",
      "puanlama": {
-      "tam": "15.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Mor alan a² − b² = (a − b)(a + b) = 64; a + b = 16 olduğundan a − b = 64 : 16 = 4. B, 64'ün karekökünü almıştır.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Mor alan a² − b² = (a − b)(a + b) = 64») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam": "15.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "a = 10, b = 6",
+      "kismi": "KISMİ PUAN (1 PUAN): Kenarlardan yalnız birini doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "a ve b değerlerini bulunuz.",
-     "beklenen": "a = 10, b = 6",
+     "kok": "**Beyaz kare ortadan alınıp bir köşeye çizilseydi mor bölgenin alanının değişip değişmeyeceğini açıklayınız.**",
+     "beklenen": "Değişmez; iki karenin alanları aynı kaldığı için fark yine 64'tür.",
      "puan": 3,
      "oy_no": "15.3.",
      "puanlama": {
       "tam": "15.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "a = 10, b = 6",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («a = 10, b = 6») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Değişmez; iki karenin alanları aynı kaldığı için fark yine 64'tür.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Değişmez\" yazıp nedenini belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) A ve C; b) Mor alan a² − b² = (a − b)(a + b) = 64; a + b = 16 olduğundan a − b = 64 : 16 = 4. B, 64'ün karekökünü almıştır.; c) a = 10, b = 6",
-   "ilke": "a² − b² = (a − b)(a + b).",
+   "beklenen": "a) a² − b² = 64 ve a + b = 16 ise 16(a − b) = 64, a − b = 4; b) a = 10, b = 6; c) Değişmez; iki karenin alanları aynı kaldığı için fark yine 64'tür.",
+   "ilke": "Kalan alan yalnız iki karenin alanına bağlıdır.",
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.4/M8214_G38.png",
    "cizim": {
     "tur": "şema",
@@ -1034,199 +1024,201 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "eski_no": 15,
-   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak"
+   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG2"
   },
   {
    "no": 16,
    "tur": "açık uçlu",
-   "oyss_kalip": "K13 yorumu destekle",
-   "zorluk": "orta",
-   "uyaran": "şema",
+   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
+   "surum": 2,
+   "eski_no": 16,
+   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K12 yöntem karşılaştır",
+   "kurgu": "KG1",
+   "zorluk": "kolay",
+   "uyaran": "belge",
    "baglam": true,
+   "baglam_alani": "okul kantini",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki tahtada 13 · 27 + 13 · 73 = ? işlemi yazılıdır. Elif: \"Bu işlemin sonucu 1300'dür.\" diyor.",
+   "kok": "Bir okul kantini, 35 TL'lik tosttan pazartesi 48, salı 52 tane satmıştır. İki görevli toplam geliri farklı yollarla hesaplıyor.",
+   "ilke": "ab + ac = a(b + c).",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/016_belge.svg",
+   "cizim": {
+    "tur": "belge",
+    "tarif": "gorseller/016_belge.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Ortak çarpan parantezine alarak Elif'in yorumunu destekleyiniz.",
-     "beklenen": "13 · (27 + 73) = 13 · 100 = 1300",
+     "kok": "**İki yolu da tamamlayarak sonucu bulunuz.**",
+     "beklenen": "1. yol: 1680 + 1820 = 3500; 2. yol: 35 · 100 = 3500 TL",
      "puan": 4,
      "oy_no": "16.1.",
      "puanlama": {
       "tam": "16.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "13 · (27 + 73) = 13 · 100 = 1300",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («13 · (27 + 73) = 13 · 100 = 1300») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam_cevap": "1. yol: 1680 + 1820 = 3500; 2. yol: 35 · 100 = 3500 TL",
+      "kismi": "KISMİ PUAN (2 PUAN): Yollardan yalnız birini tamamlayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Aynı yöntemle 8 · 46 + 8 · 54 işleminin sonucunu bulunuz.",
-     "beklenen": "8 · 100 = 800",
+     "kok": "**2. yolda hangi çarpanlara ayırma yönteminin kullanıldığını açıklayınız.**",
+     "beklenen": "35 iki çarpımda da ortak olduğu için ortak çarpan parantezine alınmıştır.",
      "puan": 3,
      "oy_no": "16.2.",
      "puanlama": {
       "tam": "16.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "8 · 100 = 800",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («8 · 100 = 800») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "35 iki çarpımda da ortak olduğu için ortak çarpan parantezine alınmıştır.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yöntemin adını yazıp ortak çarpanı belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Aynı yöntemle 19 · 58 − 19 · 48 işleminin sonucunu bulunuz.",
-     "beklenen": "19 · 10 = 190",
+     "kok": "**İki günün gelirleri arasındaki farkı da 2. yola benzer biçimde hesaplayınız.**",
+     "beklenen": "35 · (52 − 48) = 35 · 4 = 140 TL",
      "puan": 3,
      "oy_no": "16.3.",
      "puanlama": {
       "tam": "16.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "19 · 10 = 190",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («19 · 10 = 190») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "35 · (52 − 48) = 35 · 4 = 140 TL",
+      "kismi": "KISMİ PUAN (1 PUAN): 1820 − 1680 işlemiyle bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 13 · (27 + 73) = 13 · 100 = 1300; b) 8 · 100 = 800; c) 19 · 10 = 190",
-   "ilke": "ab + ac = a(b + c).",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.4/M8214_G37.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8214_G37",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 16,
-   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak"
+   "beklenen": "a) 1. yol: 1680 + 1820 = 3500; 2. yol: 35 · 100 = 3500 TL; b) 35 iki çarpımda da ortak olduğu için ortak çarpan parantezine alınmıştır.; c) 35 · (52 − 48) = 35 · 4 = 140 TL"
   },
   {
    "no": 17,
    "tur": "açık uçlu",
-   "oyss_kalip": "K2 öğrenci hatası",
-   "zorluk": "orta",
-   "uyaran": "şema",
-   "baglam": true,
+   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
+   "surum": 2,
+   "eski_no": 17,
+   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K13 yorumu destekle + gerekçe",
+   "kurgu": "KG10",
+   "zorluk": "zor",
+   "uyaran": "metin",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Görselde soldan sağa Ali, Elif ve Can'ın konuşma balonları verilmiştir. Ali: x² + 9 = (x + 3)(x − 3), Elif: 4x² − 1 = (2x − 1)(2x + 1), Can: x² − 6x + 9 = (x − 3)² yazmıştır.",
+   "kok": "Zehra, \"Üç basamaklı bir sayıdan rakamlarının ters sırada yazılmasıyla oluşan sayı çıkarılırsa sonuç 99'a bölünür.\" diyor. Sayı 100a + 10b + c biçimindedir (a > c, c ≠ 0).",
+   "ilke": "Bir sayı 99 çarpanıyla yazılabiliyorsa 99'a bölünür.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Ali'nin yazdığı eşitlik doğru mudur?",
-     "beklenen": "Hayır",
+     "kok": "**Zehra'nın sözünü 742 sayısıyla sınayınız.**",
+     "beklenen": "742 − 247 = 495 = 99 · 5",
      "puan": 3,
      "oy_no": "17.1.",
      "puanlama": {
       "tam": "17.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Hayır",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam_cevap": "742 − 247 = 495 = 99 · 5",
+      "kismi": "KISMİ PUAN (1 PUAN): Farkı 495 bulup 99'a bölmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Ali'nin hatasını açıklayınız.",
-     "beklenen": "(x + 3)(x − 3) = x² − 9'dur; x² + 9 iki kare farkı değildir, bu biçimde ayrılamaz.",
+     "kok": "**Farkı harflerle yazıp ortak çarpan parantezine alınız.**",
+     "beklenen": "100a + 10b + c − (100c + 10b + a) = 99a − 99c = 99(a − c)",
      "puan": 4,
      "oy_no": "17.2.",
      "puanlama": {
       "tam": "17.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "(x + 3)(x − 3) = x² − 9'dur; x² + 9 iki kare farkı değildir, bu biçimde ayrılamaz.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («(x + 3)(x − 3) = x² − 9'dur») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam_cevap": "100a + 10b + c − (100c + 10b + a) = 99a − 99c = 99(a − c)",
+      "kismi": "KISMİ PUAN (2 PUAN): 99a − 99c bulup paranteze almayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Ali'nin eşitliğinin sağ tarafı hangi ifadeye eşittir?",
-     "beklenen": "x² − 9",
+     "kok": "**Farkın 297 olması için a − c'nin kaç olması gerektiğini bularak bir örnek sayı yazınız.**",
+     "beklenen": "a − c = 3; örnek 461; 461 − 164 = 297",
      "puan": 3,
      "oy_no": "17.3.",
      "puanlama": {
       "tam": "17.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "x² − 9",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («x² − 9») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "a − c = 3; örnek 461; 461 − 164 = 297",
+      "kismi": "KISMİ PUAN (1 PUAN): a − c = 3 bulup örnek yazmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Hayır; b) (x + 3)(x − 3) = x² − 9'dur; x² + 9 iki kare farkı değildir, bu biçimde ayrılamaz.; c) x² − 9",
-   "ilke": "a² − b² = (a − b)(a + b).",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.4/M8214_G19.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8214_G19",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 17,
-   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak"
+   "beklenen": "a) 742 − 247 = 495 = 99 · 5; b) 100a + 10b + c − (100c + 10b + a) = 99a − 99c = 99(a − c); c) a − c = 3; örnek 461; 461 − 164 = 297"
   },
   {
    "no": 18,
    "tur": "açık uçlu",
    "oyss_kalip": "K15 görsel üzerinde işaretle",
-   "zorluk": "orta",
+   "zorluk": "kolay",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görselde 12x²y = 2 · 2 · 3 · x · x · y ve 18xy² = 2 · 3 · 3 · x · y · y biçiminde çarpan kartları verilmiştir; iki ifadede ortak olan çarpanlar (2, 3, x, y) sarı daire içine alınmıştır.",
+   "kok": "İki ifadenin çarpanları kartlara tek tek yazılmış, ortak olanlar sarıya boyanmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "12x²y ifadesinin kartlarından sarı daire içinde olmayanları görsel üzerinde işaretleyip çarpımlarını yazınız.",
-     "beklenen": "2 ve x; 2x",
+     "kok": "**Sarı kartlardan yararlanarak iki ifadenin en büyük ortak çarpanını yazınız.**",
+     "beklenen": "2 · 3 · x · y = 6xy",
      "puan": 3,
      "oy_no": "18.1.",
      "puanlama": {
       "tam": "18.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "2 ve x; 2x",
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam_cevap": "2 · 3 · x · y = 6xy",
+      "kismi": "KISMİ PUAN (1 PUAN): Harf çarpanlarından birini unutan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "18xy² ifadesinin kartlarından sarı daire içinde olmayanları işaretleyip çarpımlarını yazınız.",
-     "beklenen": "3 ve y; 3y",
+     "kok": "**12x²y + 18xy² ifadesini çarpanlarına ayırınız.**",
+     "beklenen": "6xy(2x + 3y)",
      "puan": 3,
      "oy_no": "18.2.",
      "puanlama": {
       "tam": "18.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "3 ve y; 3y",
-      "kismi": "KISMİ PUAN (1 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 1 puan verilir.",
+      "tam_cevap": "6xy(2x + 3y)",
+      "kismi": "KISMİ PUAN (1 PUAN): Doğru ama eksik bir ortak çarpan (örneğin 2xy) alan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Bulduklarınızı kullanarak 12x²y + 18xy² ifadesini çarpanlarına ayırınız.",
-     "beklenen": "6xy(2x + 3y)",
+     "kok": "**Beyaz kalan kartların, ayırmanın hangi bölümünde ortaya çıktığını açıklayınız.**",
+     "beklenen": "İlk satırda beyaz kalan 2 ve x parantezdeki 2x'i, ikinci satırdaki 3 ve y ise 3y'yi verir.",
      "puan": 4,
      "oy_no": "18.3.",
      "puanlama": {
       "tam": "18.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "6xy(2x + 3y)",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («6xy(2x + 3y)») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam_cevap": "İlk satırda beyaz kalan 2 ve x parantezdeki 2x'i, ikinci satırdaki 3 ve y ise 3y'yi verir.",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız bir satırın beyaz kartlarını açıklayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 2 ve x; 2x; b) 3 ve y; 3y; c) 6xy(2x + 3y)",
-   "ilke": "Ortak çarpanlar en küçük kuvvetleriyle alınır.",
+   "beklenen": "a) 2 · 3 · x · y = 6xy; b) 6xy(2x + 3y); c) İlk satırda beyaz kalan 2 ve x parantezdeki 2x'i, ikinci satırdaki 3 ve y ise 3y'yi verir.",
+   "ilke": "Ortak kartlar parantez dışını, kalan kartlar parantez içini oluşturur.",
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.4/M8214_G29.png",
    "cizim": {
     "tur": "şema",
@@ -1235,65 +1227,67 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "eski_no": 18,
-   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak"
+   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG12"
   },
   {
    "no": 19,
    "tur": "açık uçlu",
    "oyss_kalip": "K15 görsel üzerinde işaretle",
-   "zorluk": "zor",
+   "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki ağaçta başlangıç kutusunda x² − 9 = (x − 3)(x + 3) yazmaktadır. Bu kutudan D okuyla 2x + 6 = 2(x + 6) kutusuna, Y okuyla x² + 4x = x(x + 4) kutusuna gidilir. 2x + 6 = 2(x + 6) kutusundan D okuyla a² − 1 = (a − 1)², Y okuyla x² + 2x + 1 = (x + 1)² kutusuna; x² + 4x = x(x + 4) kutusundan D okuyla 5x − 10 = 5(x − 2), Y okuyla 4x² − 9 = (2x − 3)(2x + 3) kutusuna gidilir. Son kutulardan D ve Y oklarıyla soldan sağa 1'den 8'e kadar numaralı çıkışlara ulaşılır. Her kutudaki eşitlik doğruysa D, yanlışsa Y oku izlenmektedir.",
+   "kok": "Ağacın en üstündeki eşitlikten başlanır; çarpanlara ayırma doğruysa D, yanlışsa Y yolu izlenir.",
    "parts": [
     {
      "label": "a",
-     "kok": "İzlenen yolu görsel üzerinde işaretleyip ulaşılan çıkışın numarasını yazınız.",
-     "beklenen": "Başlangıç D → 2x + 6 = 2(x + 6) Y → x² + 2x + 1 = (x + 1)² D → 3",
+     "kok": "**Doğru kararlarla varılan çıkışı, izlenen harfleri yazarak bulunuz.**",
+     "beklenen": "D, Y, D; 3. çıkış",
      "puan": 4,
      "oy_no": "19.1.",
      "puanlama": {
       "tam": "19.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Başlangıç D → 2x + 6 = 2(x + 6) Y → x² + 2x + 1 = (x + 1)² D → 3",
-      "kismi": "KISMİ PUAN (2 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 2 puan verilir.",
+      "tam_cevap": "D, Y, D; 3. çıkış",
+      "kismi": "KISMİ PUAN (2 PUAN): İlk iki kararı doğru verip son kararda yanılan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Ağaçtaki yanlış eşitlikleri doğru biçimde yazınız.",
-     "beklenen": "2x + 6 = 2(x + 3); a² − 1 = (a − 1)(a + 1)",
-     "puan": 3,
+     "kok": "**Yolda karşılaşılan yanlış eşitliği düzeltiniz.**",
+     "beklenen": "2x + 6 = 2(x + 3)",
+     "puan": 2,
      "oy_no": "19.2.",
      "puanlama": {
-      "tam": "19.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "2x + 6 = 2(x + 3); a² − 1 = (a − 1)(a + 1)",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («2x + 6 = 2(x + 3); a² − 1 = (a − 1)(a + 1)») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "19.2. TAM PUAN (2 PUAN)",
+      "tam_cevap": "2x + 6 = 2(x + 3)",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Ağaçtaki yedi eşitlikten kaçının doğru olduğunu yazınız.",
-     "beklenen": "5",
-     "puan": 3,
+     "kok": "**İlk kararını Y veren bir öğrencinin, sonraki kararları doğruysa hangi çıkışa varacağını eşitlikleri inceleyerek bulunuz.**",
+     "beklenen": "x² + 4x = x(x + 4) doğru (D), 5x − 10 = 5(x − 2) doğru (D); 5. çıkış",
+     "puan": 4,
      "oy_no": "19.3.",
      "puanlama": {
-      "tam": "19.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "5",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («5») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "19.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "x² + 4x = x(x + 4) doğru (D), 5x − 10 = 5(x − 2) doğru (D); 5. çıkış",
+      "kismi": "KISMİ PUAN (2 PUAN): Eşitliklerden birini doğru değerlendiren cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Başlangıç D → 2x + 6 = 2(x + 6) Y → x² + 2x + 1 = (x + 1)² D → 3; b) 2x + 6 = 2(x + 3); a² − 1 = (a − 1)(a + 1); c) 5",
-   "ilke": "Her kutudaki eşitlik çarpım yapılarak kontrol edilir.",
+   "beklenen": "a) D, Y, D; 3. çıkış; b) 2x + 6 = 2(x + 3); c) x² + 4x = x(x + 4) doğru (D), 5x − 10 = 5(x − 2) doğru (D); 5. çıkış",
+   "ilke": "Her adımda çarpım açılarak karar verilir.",
    "veri": "",
    "sonuc": "",
    "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.4/M8214_G31.png",
    "cizim": {
     "tur": "şema",
@@ -1302,1075 +1296,1076 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "eski_no": 19,
-   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak"
+   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
+   "duzeltme": "onar",
+   "kurgu": "KG14"
   },
   {
    "no": 20,
    "tur": "açık uçlu",
-   "oyss_kalip": "K14 model çizdir",
+   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
+   "surum": 2,
+   "eski_no": 20,
+   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K16 adım listesi",
+   "kurgu": "KG17",
    "zorluk": "orta",
-   "uyaran": "şema",
-   "baglam": true,
+   "uyaran": "metin",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Görselde kenar uzunluğu x birim olan kare biçimindeki bir kâğıdın köşesinden kenar uzunluğu 6 birim olan bir kare kesilmiştir (x > 6; şekil ölçekli çizilmemiştir).",
+   "kok": "5x² − 45 ifadesini çarpanlarına ayırmak için bir adım listesi hazırlanacaktır.",
+   "ilke": "Önce ortak çarpan ayrılır, sonra özdeşlik aranır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Kalan parçayı iki parçaya ayırıp bu parçaları yan yana getirerek bir dikdörtgen oluşturan modeli çiziniz; dikdörtgenin kenar uzunluklarını yazınız.",
-     "beklenen": "x + 6 ve x − 6",
-     "puan": 4,
+     "kok": "**1. adımda ortak çarpanı belirleyerek ifadeyi parantezli yazınız.**",
+     "beklenen": "Ortak çarpan 5; 5(x² − 9)",
+     "puan": 3,
      "oy_no": "20.1.",
      "puanlama": {
-      "tam": "20.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "x + 6 ve x − 6",
-      "kismi": "KISMİ PUAN (2 PUAN): Çizimi/işaretlemesi büyük ölçüde doğru olup bir bölümü eksik ya da hatalı olan cevaba 2 puan verilir.",
+      "tam": "20.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Ortak çarpan 5; 5(x² − 9)",
+      "kismi": "KISMİ PUAN (1 PUAN): Ortak çarpanı bulup 45'i 5'e bölmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Modelin gösterdiği çarpanlara ayırmayı yazınız.",
-     "beklenen": "x² − 36 = (x − 6)(x + 6)",
+     "kok": "**2. adımda parantezin içini çarpanlarına ayırınız.**",
+     "beklenen": "5(x − 3)(x + 3)",
      "puan": 3,
      "oy_no": "20.2.",
      "puanlama": {
       "tam": "20.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "x² − 36 = (x − 6)(x + 6)",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («x² − 36 = (x − 6)(x + 6)») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "5(x − 3)(x + 3)",
+      "kismi": "KISMİ PUAN (1 PUAN): x² − 9'u (x − 3)² yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "x = 10 için kalan parçanın alanını bulunuz.",
-     "beklenen": "4 · 16 = 64 birimkare",
-     "puan": 3,
+     "kok": "**3. adımda sonucu x = 4 için denetleyerek adımların sırası değişirse ne zorluk çıkacağını açıklayınız.**",
+     "beklenen": "80 − 45 = 35 ve 5 · 1 · 7 = 35. 5 ve 45 tam kare olmadığından ilk adımda iki kare farkı kullanılamaz.",
+     "puan": 4,
      "oy_no": "20.3.",
      "puanlama": {
-      "tam": "20.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "4 · 16 = 64 birimkare",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («4 · 16 = 64 birimkare») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "20.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "80 − 45 = 35 ve 5 · 1 · 7 = 35. 5 ve 45 tam kare olmadığından ilk adımda iki kare farkı kullanılamaz.",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız denetlemeyi doğru yapan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) x + 6 ve x − 6; b) x² − 36 = (x − 6)(x + 6); c) 4 · 16 = 64 birimkare",
-   "ilke": "a² − b² = (a − b)(a + b).",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.4/M8214_G30.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8214_G30",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 20,
-   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak"
+   "beklenen": "a) Ortak çarpan 5; 5(x² − 9); b) 5(x − 3)(x + 3); c) 80 − 45 = 35 ve 5 · 1 · 7 = 35. 5 ve 45 tam kare olmadığından ilk adımda iki kare farkı kullanılamaz."
   },
   {
    "no": 21,
    "tur": "açık uçlu",
-   "oyss_kalip": "K10 en çok/en az",
-   "zorluk": "zor",
-   "uyaran": "şema",
+   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
+   "surum": 2,
+   "eski_no": 21,
+   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K8 gerçek hayat belgesi",
+   "kurgu": "KG15",
+   "zorluk": "orta",
+   "uyaran": "belge",
    "baglam": true,
+   "baglam_alani": "sandal kiralama",
    "kok_tipi": "olumlu",
-   "kok": "Görselde okul bahçesinde konuşan Ali ile Elif verilmiştir. Ali ile Elif, okul bahçesinde alanı (x² − 16) m² olan dikdörtgen biçimindeki bir oyun alanı planlamaktadır (oyun alanı görselde gösterilmemiştir; x > 4).",
+   "kok": "Bir göl kıyısında sandal kiralayan işletme, günlük geliri veren ifadeyi panosuna yazmıştır. Kiralanan her sandaldan aynı ücret alınır.",
+   "ilke": "Gelir = sandal sayısı · bir sandalın ücreti.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/021_belge.svg",
+   "cizim": {
+    "tur": "belge",
+    "tarif": "gorseller/021_belge.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Oyun alanının kenar uzunluklarını ve çevresini gösteren ifadeleri yazınız.",
-     "beklenen": "x − 4 ve x + 4; çevre 4x",
-     "puan": 3,
+     "kok": "**Günlük geliri çarpanlarına ayırarak bir sandalın ücretini bulunuz.**",
+     "beklenen": "6x² + 48x = 6x(x + 8); ücret x + 8 TL",
+     "puan": 4,
      "oy_no": "21.1.",
      "puanlama": {
-      "tam": "21.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "x − 4 ve x + 4; çevre 4x",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («x − 4 ve x + 4») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "21.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "6x² + 48x = 6x(x + 8); ücret x + 8 TL",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız 6 ya da x çarpanını ayıran cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "x, 5 ile 9 arasında (5 ve 9 dâhil) bir doğal sayı ise oyun alanının alanının alabileceği en küçük ve en büyük değerleri bulunuz.",
-     "beklenen": "En küçük 9 m², en büyük 65 m²",
-     "puan": 4,
+     "kok": "**x = 42 için bir sandalın ücretini ve kiralanan sandal sayısını bulunuz.**",
+     "beklenen": "50 TL ve 252 sandal",
+     "puan": 3,
      "oy_no": "21.2.",
      "puanlama": {
-      "tam": "21.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "En küçük 9 m², en büyük 65 m²",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («En küçük 9 m², en büyük 65 m²») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 2 puan verilir.",
+      "tam": "21.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "50 TL ve 252 sandal",
+      "kismi": "KISMİ PUAN (1 PUAN): Değerlerden yalnız birini doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "x, 5 ile 9 arasında bir doğal sayıdır. Kısa kenar en az 3 m olacaksa x en az kaç olur?",
-     "beklenen": "7",
+     "kok": "**Ücret 5 TL artıp sandal sayısı değişmezse gelirin ne kadar artacağını veren ifadeyi yazınız.**",
+     "beklenen": "6x · 5 = 30x TL",
      "puan": 3,
      "oy_no": "21.3.",
      "puanlama": {
       "tam": "21.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "7",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («7») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "6x · 5 = 30x TL",
+      "kismi": "KISMİ PUAN (1 PUAN): Yeni geliri 6x(x + 13) yazıp artışı bulmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) x − 4 ve x + 4; çevre 4x; b) En küçük 9 m², en büyük 65 m²; c) 7",
-   "ilke": "x² − 16 = (x − 4)(x + 4).",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.4/M8214_G40.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8214_G40",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 21,
-   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak"
+   "beklenen": "a) 6x² + 48x = 6x(x + 8); ücret x + 8 TL; b) 50 TL ve 252 sandal; c) 6x · 5 = 30x TL"
   },
   {
    "no": 22,
    "tur": "açık uçlu",
-   "oyss_kalip": "K1 hatalı tabloyu düzelt",
-   "zorluk": "zor",
-   "uyaran": "şema",
+   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
+   "surum": 2,
+   "eski_no": 22,
+   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K6 karşılaştır + gerekçe",
+   "kurgu": "KG1",
+   "zorluk": "orta",
+   "uyaran": "tablo",
    "baglam": true,
+   "baglam_alani": "etiket ölçüsü",
    "kok_tipi": "olumlu",
-   "kok": "Görselde aynı yükseklikte yan yana duran üç dikdörtgen verilmiştir; dikdörtgenlerin alanları soldan sağa 3x, 6 ve 3y birimkaredir ve ortak yükseklik 3 birimdir. Can, dikdörtgenlerin taban uzunluklarını aşağıdaki tabloya yazmıştır.",
+   "kok": "Üç dikdörtgen etiketin alanı ve bir kenarı cm cinsinden verilmiştir (x > 2).",
+   "ilke": "Alan, bilinen kenar çarpanı ayrılarak yazılır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/022_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/022_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Tablodaki hatalı değerleri bulunuz.",
-     "beklenen": "2. dikdörtgen (3) ve büyük dikdörtgen (x + 3 + y)",
+     "kok": "**Etiketlerin öteki kenarlarını bulunuz.**",
+     "beklenen": "P: x + 6, R: x + 2, S: x + 4",
      "puan": 3,
      "oy_no": "22.1.",
      "puanlama": {
       "tam": "22.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "2. dikdörtgen (3) ve büyük dikdörtgen (x + 3 + y)",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («2. dikdörtgen (3) ve büyük dikdörtgen (x + 3 + y)») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "P: x + 6, R: x + 2, S: x + 4",
+      "kismi": "KISMİ PUAN (1 PUAN): Kenarlardan bir ya da ikisini doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Hatalı değerleri düzeltiniz.",
-     "beklenen": "2. dikdörtgen 2; büyük dikdörtgen x + 2 + y",
+     "kok": "**Etiketleri çevrelerine göre küçükten büyüğe sıralayınız.**",
+     "beklenen": "P: 4x + 12, R: 4x, S: 4x + 8. Sıra R, S, P",
      "puan": 4,
      "oy_no": "22.2.",
      "puanlama": {
       "tam": "22.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "2. dikdörtgen 2; büyük dikdörtgen x + 2 + y",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («2. dikdörtgen 2; büyük dikdörtgen x + 2 + y») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam_cevap": "P: 4x + 12, R: 4x, S: 4x + 8. Sıra R, S, P",
+      "kismi": "KISMİ PUAN (2 PUAN): Çevrelerden ikisini doğru bulan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Büyük dikdörtgenin alanını çarpanlarına ayrılmış biçimde yazınız.",
-     "beklenen": "3(x + 2 + y)",
+     "kok": "**Bu sıralamanın x'e bağlı olup olmadığını açıklayınız.**",
+     "beklenen": "Bağlı değildir; hepsinde 4x vardır, yalnız sabit terimler farklıdır.",
      "puan": 3,
      "oy_no": "22.3.",
      "puanlama": {
       "tam": "22.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "3(x + 2 + y)",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («3(x + 2 + y)») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Bağlı değildir; hepsinde 4x vardır, yalnız sabit terimler farklıdır.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Bağlı değildir\" yazıp nedenini belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 2. dikdörtgen (3) ve büyük dikdörtgen (x + 3 + y); b) 2. dikdörtgen 2; büyük dikdörtgen x + 2 + y; c) 3(x + 2 + y)",
-   "ilke": "Taban = alan : yükseklik.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.4/M8214_G09.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8214_G09",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "tablo": {
-    "baslik": [
-     "Dikdörtgen",
-     "Can'ın yazdığı taban"
-    ],
-    "satirlar": [
-     [
-      "1. (alan 3x)",
-      "x"
-     ],
-     [
-      "2. (alan 6)",
-      "3"
-     ],
-     [
-      "3. (alan 3y)",
-      "y"
-     ],
-     [
-      "Büyük dikdörtgen",
-      "x + 3 + y"
-     ]
-    ]
-   },
-   "eski_no": 22,
-   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak"
+   "beklenen": "a) P: x + 6, R: x + 2, S: x + 4; b) P: 4x + 12, R: 4x, S: 4x + 8. Sıra R, S, P; c) Bağlı değildir; hepsinde 4x vardır, yalnız sabit terimler farklıdır."
   },
   {
    "no": 23,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
+   "surum": 2,
+   "eski_no": 23,
+   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K9 kural verilen kodlama",
+   "kurgu": "KG9",
    "zorluk": "orta",
-   "uyaran": "şema",
-   "baglam": true,
+   "uyaran": "tablo",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Görselde mavi kartlarda 1. x² − 16, 2. x² + 8x + 16, 3. x² − 8x + 16; turuncu kartlarda A) (x − 4)², B) (x − 4)(x + 4), C) (x + 4)² yazmaktadır. Kural: Her mavi kart, eşit olduğu turuncu kartın harfiyle kodlanır.",
+   "kok": "İfadeler, çarpanlarına ayrılırken gereken yola göre kodlanacaktır: yalnız ortak çarpan O, yalnız iki kare farkı F, yalnız tam kare T, önce ortak çarpan sonra özdeşlik OÖ.",
+   "ilke": "Ortak çarpan ayrıldıktan sonra kalan ifadeye yeniden bakılır.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/023_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/023_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Mavi kartları kurala göre kodlayınız.",
-     "beklenen": "1-B, 2-C, 3-A",
-     "puan": 3,
+     "kok": "**Tablodaki ifadeleri kodlayınız.**",
+     "beklenen": "1: F, 2: OÖ, 3: O, 4: T",
+     "puan": 4,
      "oy_no": "23.1.",
      "puanlama": {
-      "tam": "23.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "1-B, 2-C, 3-A",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («1-B, 2-C, 3-A») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "23.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "1: F, 2: OÖ, 3: O, 4: T",
+      "kismi": "KISMİ PUAN (2 PUAN): İki ya da üç ifadeyi doğru kodlayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "(x + 4)(x + 4) yazan bir turuncu kart eklenirse 2 numaralı kart bu kartla da eşleşir mi? Açıklayınız.",
-     "beklenen": "Evet; (x + 4)(x + 4) = (x + 4)² = x² + 8x + 16",
+     "kok": "**OÖ kodlu ifadeyi tam olarak çarpanlarına ayırınız.**",
+     "beklenen": "2x² + 12x + 18 = 2(x² + 6x + 9) = 2(x + 3)²",
      "puan": 3,
      "oy_no": "23.2.",
      "puanlama": {
       "tam": "23.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Evet; (x + 4)(x + 4) = (x + 4)² = x² + 8x + 16",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Evet») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam_cevap": "2x² + 12x + 18 = 2(x² + 6x + 9) = 2(x + 3)²",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız 2 parantezine alan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "x² − 25 yazan yeni bir mavi kart için uygun turuncu kartı yazınız.",
-     "beklenen": "(x − 5)(x + 5)",
-     "puan": 4,
+     "kok": "**OÖ ile kodlanacak yeni bir ifade yazarak ayırınız.**",
+     "beklenen": "Örnek: 3x² − 12 = 3(x − 2)(x + 2)",
+     "puan": 3,
      "oy_no": "23.3.",
      "puanlama": {
-      "tam": "23.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "(x − 5)(x + 5)",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («(x − 5)(x + 5)») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "23.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Örnek: 3x² − 12 = 3(x − 2)(x + 2)",
+      "kismi": "KISMİ PUAN (1 PUAN): İfadeyi yazıp ayırmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 1-B, 2-C, 3-A; b) Evet; (x + 4)(x + 4) = (x + 4)² = x² + 8x + 16; c) (x − 5)(x + 5)",
-   "ilke": "İki kare farkı ve tam kare özdeşlikleri.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.4/M8214_G08.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8214_G08",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 23,
-   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak"
+   "beklenen": "a) 1: F, 2: OÖ, 3: O, 4: T; b) 2x² + 12x + 18 = 2(x² + 6x + 9) = 2(x + 3)²; c) Örnek: 3x² − 12 = 3(x − 2)(x + 2)"
   },
   {
    "no": 24,
    "tur": "açık uçlu",
-   "oyss_kalip": "K7 sayısı belirtilmiş üretim",
+   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
+   "surum": 2,
+   "eski_no": 24,
+   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K17 kuralı bul + genelle",
+   "kurgu": "KG14",
    "zorluk": "orta",
-   "uyaran": "şema",
+   "uyaran": "grafik",
    "baglam": true,
+   "baglam_alani": "taş mozaik",
    "kok_tipi": "olumlu",
-   "kok": "Görseldeki kartta x² − 49 = (x − [?])(x + [?]) eşitliği yazılıdır; iki kutu boştur.",
+   "kok": "Taş mozaikte n. sıradaki taş sayısı n² + 2n'dir. İlk dört sıra grafikte gösterilmiştir.",
+   "ilke": "n(n + 2) çarpımında çarpanlar arasındaki fark 2'dir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/024_sutun.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/024_sutun.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Kutulara yazılması gereken sayıları bulunuz.",
-     "beklenen": "7 ve 7",
+     "kok": "**Grafikteki her değeri, aralarındaki fark 2 olan iki sayının çarpımı olarak yazınız.**",
+     "beklenen": "1 · 3, 2 · 4, 3 · 5, 4 · 6",
      "puan": 3,
      "oy_no": "24.1.",
      "puanlama": {
       "tam": "24.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "7 ve 7",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («7 ve 7») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "1 · 3, 2 · 4, 3 · 5, 4 · 6",
+      "kismi": "KISMİ PUAN (1 PUAN): Değerlerden ikisini doğru yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "x² − □ = (x − □)(x + □) biçiminde iki farklı eşitlik yazınız.",
-     "beklenen": "Örnek: x² − 4 = (x − 2)(x + 2); x² − 81 = (x − 9)(x + 9)",
-     "puan": 4,
+     "kok": "**Kuralı ifadeyi çarpanlarına ayırarak gösteriniz.**",
+     "beklenen": "n² + 2n = n(n + 2)",
+     "puan": 3,
      "oy_no": "24.2.",
      "puanlama": {
-      "tam": "24.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Örnek: x² − 4 = (x − 2)(x + 2); x² − 81 = (x − 9)(x + 9)",
-      "kismi": "KISMİ PUAN (2 PUAN): İstenen 2 öğeden her doğru öğe için 2 puan verilir (beklenen öğeler «x² − 4 = (x − 2)(x + 2); x² − 81 = (x − 9)(x + 9)»).",
+      "tam": "24.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "n² + 2n = n(n + 2)",
+      "kismi": "KISMİ PUAN (1 PUAN): Kuralı sözle anlatıp harfli yazmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "4x² − □ = (2x − 3)(2x + 3) eşitliğinde □ yerine gelecek sayıyı bulunuz.",
-     "beklenen": "9",
-     "puan": 3,
+     "kok": "**120 taş bulunan sıranın numarasını çarpanlardan yararlanarak bulunuz.**",
+     "beklenen": "120 = 10 · 12 olduğundan 10. sıra",
+     "puan": 4,
      "oy_no": "24.3.",
      "puanlama": {
-      "tam": "24.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "9",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («9») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "24.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "120 = 10 · 12 olduğundan 10. sıra",
+      "kismi": "KISMİ PUAN (2 PUAN): 10 · 12'yi yazıp sıra numarasını belirtmeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 7 ve 7; b) Örnek: x² − 4 = (x − 2)(x + 2); x² − 81 = (x − 9)(x + 9); c) 9",
-   "ilke": "a² − b² = (a − b)(a + b).",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 1,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.4/M8214_G10.png",
-   "cizim": {
-    "tur": "şema",
-    "tarif": "M8214_G10",
-    "etiketler": [],
-    "sizdirma": "Cevabı veren işaret yok."
-   },
-   "eski_no": 24,
-   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak"
+   "beklenen": "a) 1 · 3, 2 · 4, 3 · 5, 4 · 6; b) n² + 2n = n(n + 2); c) 120 = 10 · 12 olduğundan 10. sıra"
   },
   {
    "no": 25,
    "tur": "açık uçlu",
+   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
+   "surum": 2,
+   "eski_no": 25,
+   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
+   "duzeltme": "yenile",
    "oyss_kalip": "K8 gerçek hayat belgesi",
+   "kurgu": "KG15",
    "zorluk": "kolay",
    "uyaran": "belge",
    "baglam": true,
+   "baglam_alani": "çay seti",
    "kok_tipi": "olumlu",
-   "kok": "Aşağıda bir arazi satış ilanı verilmiştir.",
+   "kok": "Bir çay fabrikası, üç çeşit çayı karıştırmadan eş sayıda paket içeren hediye setlerine ayıracaktır. Stok kaydı verilmiştir.",
+   "ilke": "Ortak çarpan set sayısını, parantez bir seti gösterir.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/025_belge.svg",
+   "cizim": {
+    "tur": "belge",
+    "tarif": "gorseller/025_belge.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Arazinin uzun kenarını gösteren ifadeyi bulunuz.",
-     "beklenen": "x + 6",
+     "kok": "**En çok kaç set hazırlanabileceğini bulunuz.**",
+     "beklenen": "45, 60 ve 30'un en büyük ortak böleni 15'tir; 15 set",
      "puan": 3,
      "oy_no": "25.1.",
      "puanlama": {
       "tam": "25.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "x + 6",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («x + 6») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "45, 60 ve 30'un en büyük ortak böleni 15'tir; 15 set",
+      "kismi": "KISMİ PUAN (1 PUAN): 5 ya da 3 gibi daha küçük bir ortak bölen bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Arazinin çevresini gösteren ifadeyi yazınız.",
-     "beklenen": "2(x + 4 + x + 6) = 4x + 20",
-     "puan": 3,
+     "kok": "**Toplam kütleyi set sayısının parantezine alarak yazınız.**",
+     "beklenen": "45a + 60b + 30c = 15(3a + 4b + 2c)",
+     "puan": 4,
      "oy_no": "25.2.",
      "puanlama": {
-      "tam": "25.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "2(x + 4 + x + 6) = 4x + 20",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («2(x + 4 + x + 6) = 4x + 20») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "25.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "45a + 60b + 30c = 15(3a + 4b + 2c)",
+      "kismi": "KISMİ PUAN (2 PUAN): Parantezdeki terimlerden ikisini doğru yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "x = 6 için arazinin çevresine çekilecek çitin maliyetini bulunuz.",
-     "beklenen": "44 m · 50 TL = 2200 TL",
-     "puan": 4,
+     "kok": "**Parantezin içindeki ifadenin ne anlama geldiğini açıklayınız.**",
+     "beklenen": "Bir setin kütlesidir: 3 siyah, 4 yeşil ve 2 meyve çayı paketi.",
+     "puan": 3,
      "oy_no": "25.3.",
      "puanlama": {
-      "tam": "25.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "44 m · 50 TL = 2200 TL",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («44 m · 50 TL = 2200 TL») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 2 puan verilir.",
+      "tam": "25.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Bir setin kütlesidir: 3 siyah, 4 yeşil ve 2 meyve çayı paketi.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız \"bir set\" yazıp içeriğini belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) x + 6; b) 2(x + 4 + x + 6) = 4x + 20; c) 44 m · 50 TL = 2200 TL",
-   "ilke": "x² + 10x + 24 = (x + 4)(x + 6).",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 1,
-   "belge": {
-    "baslik": "ARAZİ SATIŞ İLANI",
-    "satirlar": [
-     "Arazi biçimi: dikdörtgen",
-     "Alan: (x² + 10x + 24) m²",
-     "Kısa kenar: (x + 4) m",
-     "Çit fiyatı: metresi 50 TL"
-    ]
-   },
-   "eski_no": 25,
-   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak"
+   "beklenen": "a) 45, 60 ve 30'un en büyük ortak böleni 15'tir; 15 set; b) 45a + 60b + 30c = 15(3a + 4b + 2c); c) Bir setin kütlesidir: 3 siyah, 4 yeşil ve 2 meyve çayı paketi."
   },
   {
    "no": 26,
    "tur": "açık uçlu",
-   "oyss_kalip": "K8 gerçek hayat belgesi",
+   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
+   "surum": 2,
+   "eski_no": 26,
+   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K11 örnek bul + sına",
+   "kurgu": "KG10",
    "zorluk": "orta",
-   "uyaran": "belge",
-   "baglam": true,
+   "uyaran": "metin",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Aşağıda bir okul kermesinin satış fişi verilmiştir.",
+   "kok": "Bir öğrenci, \"n² − 4 ifadesi çarpanlarına ayrıldığı için n'nin hiçbir doğal sayı değerinde asal sayı vermez.\" diyor (n > 2).",
+   "ilke": "Çarpanlardan biri 1 ise çarpım asal olabilir.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Toplam tutarı gösteren ifadeyi en sade biçimde yazınız.",
-     "beklenen": "6(x + 2) + 6(2x − 1) = 18x + 6",
-     "puan": 3,
+     "kok": "**n² − 4 ifadesini çarpanlarına ayırınız.**",
+     "beklenen": "(n − 2)(n + 2)",
+     "puan": 2,
      "oy_no": "26.1.",
      "puanlama": {
-      "tam": "26.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "6(x + 2) + 6(2x − 1) = 18x + 6",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («6(x + 2) + 6(2x − 1) = 18x + 6») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "26.1. TAM PUAN (2 PUAN)",
+      "tam_cevap": "(n − 2)(n + 2)",
+      "kismi": "Kısmi puan yoktur.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Toplam tutarı ortak çarpan parantezine alarak yazınız.",
-     "beklenen": "6(3x + 1)",
+     "kok": "**Öğrencinin sözünü çürüten bir n değeri bulunuz.**",
+     "beklenen": "n = 3 için 1 · 5 = 5, asaldır.",
      "puan": 4,
      "oy_no": "26.2.",
      "puanlama": {
       "tam": "26.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "6(3x + 1)",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («6(3x + 1)») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam_cevap": "n = 3 için 1 · 5 = 5, asaldır.",
+      "kismi": "KISMİ PUAN (2 PUAN): n = 4 ya da 5 gibi değerler deneyip çürüten örneğe ulaşamayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "x = 5 için toplam tutarı bulunuz.",
-     "beklenen": "96 TL",
-     "puan": 3,
+     "kok": "**Sözün hangi n değerlerinden sonra doğru olduğunu gerekçesiyle yazınız.**",
+     "beklenen": "n > 3 için n − 2 > 1 olur; iki çarpan da 1'den büyük olduğundan sonuç asal olmaz.",
+     "puan": 4,
      "oy_no": "26.3.",
      "puanlama": {
-      "tam": "26.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "96 TL",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («96 TL») hesaplama hatası yapan ya da doğru sonucu birimsiz yazan cevaba 1 puan verilir.",
+      "tam": "26.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "n > 3 için n − 2 > 1 olur; iki çarpan da 1'den büyük olduğundan sonuç asal olmaz.",
+      "kismi": "KISMİ PUAN (2 PUAN): \"n > 3\" yazıp gerekçe göstermeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 6(x + 2) + 6(2x − 1) = 18x + 6; b) 6(3x + 1); c) 96 TL",
-   "ilke": "Ortak çarpan parantezine alma.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 1,
-   "belge": {
-    "baslik": "KERMES SATIŞ FİŞİ",
-    "satirlar": [
-     "Kek: 6 adet, tanesi (x + 2) TL",
-     "Kurabiye paketi: 6 adet, tanesi (2x − 1) TL",
-     "Toplam: ?"
-    ]
-   },
-   "eski_no": 26,
-   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak"
+   "beklenen": "a) (n − 2)(n + 2); b) n = 3 için 1 · 5 = 5, asaldır.; c) n > 3 için n − 2 > 1 olur; iki çarpan da 1'den büyük olduğundan sonuç asal olmaz."
   },
   {
    "no": 27,
    "tur": "açık uçlu",
-   "oyss_kalip": "K8 gerçek hayat belgesi",
-   "zorluk": "orta",
-   "uyaran": "belge",
-   "baglam": true,
+   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
+   "surum": 2,
+   "eski_no": 27,
+   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K3 metinden tabloya",
+   "kurgu": "KG6",
+   "zorluk": "kolay",
+   "uyaran": "tablo",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Aşağıda bir sınıf panosu hazırlama planı verilmiştir.",
+   "kok": "Asude, bazı ifadelerin iki çarpanından birini tabloya yazmıştır.",
+   "ilke": "Eksik çarpan, ilk ve son terimlerin bölünmesiyle bulunur.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/027_tablo.svg",
+   "cizim": {
+    "tur": "tablo",
+    "tarif": "gorseller/027_tablo.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "Panonun kenar uzunluğunu gösteren ifadeyi bulunuz.",
-     "beklenen": "2x − 1",
-     "puan": 3,
+     "kok": "**Tablodaki eksik çarpanları yazınız.**",
+     "beklenen": "x − 11; x + 6; 2x + 5",
+     "puan": 4,
      "oy_no": "27.1.",
      "puanlama": {
-      "tam": "27.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "2x − 1",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («2x − 1») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "27.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "x − 11; x + 6; 2x + 5",
+      "kismi": "KISMİ PUAN (2 PUAN): Çarpanlardan ikisini doğru yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Panonun çevresine yapıştırılacak şeridin uzunluğunu gösteren ifadeyi yazınız.",
-     "beklenen": "4(2x − 1) = 8x − 4",
+     "kok": "**Bulduğunuz çarpanlardan birini seçip çarpımı açarak denetleyiniz.**",
+     "beklenen": "Örnek: (x + 6)(x + 6) = x² + 12x + 36",
      "puan": 3,
      "oy_no": "27.2.",
      "puanlama": {
       "tam": "27.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "4(2x − 1) = 8x − 4",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («4(2x − 1) = 8x − 4») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Örnek: (x + 6)(x + 6) = x² + 12x + 36",
+      "kismi": "KISMİ PUAN (1 PUAN): Çarpımı yazıp açmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "x = 3 için panonun alanını ve gereken şerit uzunluğunu bulunuz.",
-     "beklenen": "25 dm² ve 20 dm",
-     "puan": 4,
+     "kok": "**Hangi satırdaki ifadenin karekökünün harfli bir ifade olarak yazılabileceğini açıklayınız.**",
+     "beklenen": "2. satır; iki çarpan eşit olduğundan ifade (x + 6)²'dir.",
+     "puan": 3,
      "oy_no": "27.3.",
      "puanlama": {
-      "tam": "27.3. TAM PUAN (4 PUAN)",
-      "tam_cevap": "25 dm² ve 20 dm",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («25 dm² ve 20 dm») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "27.3. TAM PUAN (3 PUAN)",
+      "tam_cevap": "2. satır; iki çarpan eşit olduğundan ifade (x + 6)²'dir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Satırı bulup çarpanların eşitliğinden söz etmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 2x − 1; b) 4(2x − 1) = 8x − 4; c) 25 dm² ve 20 dm",
-   "ilke": "a² − 2ab + b² = (a − b)².",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 1,
-   "belge": {
-    "baslik": "SINIF PANOSU PLANI",
-    "satirlar": [
-     "Pano biçimi: kare",
-     "Alan: (4x² − 4x + 1) dm²",
-     "Panonun çevresine bir kat süs şeridi yapıştırılacak"
-    ]
-   },
-   "eski_no": 27,
-   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak"
+   "beklenen": "a) x − 11; x + 6; 2x + 5; b) Örnek: (x + 6)(x + 6) = x² + 12x + 36; c) 2. satır; iki çarpan eşit olduğundan ifade (x + 6)²'dir."
   },
   {
    "no": 28,
    "tur": "açık uçlu",
-   "oyss_kalip": "K10 en çok/en az",
-   "zorluk": "zor",
-   "uyaran": "yok",
-   "baglam": true,
+   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
+   "surum": 2,
+   "eski_no": 28,
+   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K7 sayısı belirtilmiş üretim",
+   "kurgu": "KG11",
+   "zorluk": "orta",
+   "uyaran": "metin",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Çarpımı 12 olan pozitif tam sayı çiftleri a ve b kullanılarak (x + a)(x + b) biçiminde ifadeler yazılacaktır.",
+   "kok": "Sınıf için bir çarpanlara ayırma alıştırması hazırlanacaktır.",
+   "ilke": "Alıştırma, çarpımdan başlanarak kurulur.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Çarpımı 12 olan pozitif tam sayı çiftlerini ve her çift için (x + a)(x + b) çarpımının sonucunu yazınız.",
-     "beklenen": "1 ve 12: x² + 13x + 12; 2 ve 6: x² + 8x + 12; 3 ve 4: x² + 7x + 12",
+     "kok": "**Terimlerinin en büyük ortak çarpanı 6x olan iki farklı ifade yazarak ayırınız.**",
+     "beklenen": "Örnek: 6x² + 12x = 6x(x + 2); 18x² − 6x = 6x(3x − 1)",
      "puan": 4,
      "oy_no": "28.1.",
      "puanlama": {
       "tam": "28.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "1 ve 12: x² + 13x + 12; 2 ve 6: x² + 8x + 12; 3 ve 4: x² + 7x + 12",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («1 ve 12 – x² + 13x + 12; 2 ve 6 – x² + 8x + 12; 3 ve 4 – x²…») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam_cevap": "Örnek: 6x² + 12x = 6x(x + 2); 18x² − 6x = 6x(3x − 1)",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız bir ifadeyi doğru yazan ya da ortak çarpanı 6x'ten büyük olan örnek veren cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Sonuçlardan x'in katsayısı en büyük olanın çarpanlarına ayrılmış biçimini yazınız.",
-     "beklenen": "(x + 1)(x + 12)",
-     "puan": 3,
+     "kok": "**Çarpanlarından biri x − 7 olan iki kare farkı ve tam kare birer ifade yazınız.**",
+     "beklenen": "x² − 49 ve x² − 14x + 49",
+     "puan": 4,
      "oy_no": "28.2.",
      "puanlama": {
-      "tam": "28.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "(x + 1)(x + 12)",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («(x + 1)(x + 12)») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "28.2. TAM PUAN (4 PUAN)",
+      "tam_cevap": "x² − 49 ve x² − 14x + 49",
+      "kismi": "KISMİ PUAN (2 PUAN): İfadelerden yalnız birini yazan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Sonuçlardan x'in katsayısı en küçük olanın çarpanlarına ayrılmış biçimini yazınız.",
-     "beklenen": "(x + 3)(x + 4)",
-     "puan": 3,
+     "kok": "**x² + 9 ifadesinin alıştırmaya neden konamayacağını açıklayınız.**",
+     "beklenen": "Ortak çarpanı yoktur; iki kare farkı ya da tam kare de değildir.",
+     "puan": 2,
      "oy_no": "28.3.",
      "puanlama": {
-      "tam": "28.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "(x + 3)(x + 4)",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («(x + 3)(x + 4)») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "28.3. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Ortak çarpanı yoktur; iki kare farkı ya da tam kare de değildir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız \"ayrılmaz\" yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 1 ve 12: x² + 13x + 12; 2 ve 6: x² + 8x + 12; 3 ve 4: x² + 7x + 12; b) (x + 1)(x + 12); c) (x + 3)(x + 4)",
-   "ilke": "x² + bx + c'de b, c'yi veren iki sayının toplamıdır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 1,
-   "eski_no": 28,
-   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak"
+   "beklenen": "a) Örnek: 6x² + 12x = 6x(x + 2); 18x² − 6x = 6x(3x − 1); b) x² − 49 ve x² − 14x + 49; c) Ortak çarpanı yoktur; iki kare farkı ya da tam kare de değildir."
   },
   {
    "no": 29,
    "tur": "açık uçlu",
-   "oyss_kalip": "K1 hatalı tabloyu düzelt",
-   "zorluk": "orta",
-   "uyaran": "tablo",
-   "baglam": true,
+   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
+   "surum": 2,
+   "eski_no": 29,
+   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K2 öğrenci hatası + gerekçe",
+   "kurgu": "KG4",
+   "zorluk": "kolay",
+   "uyaran": "metin",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Selin bazı ifadeleri çarpanlarına ayırıp aşağıdaki tabloya yazmıştır.",
+   "kok": "Ilgın, 10a²b − 15ab² ifadesini 5a(2ab − 3b²) biçiminde yazmış ve ayırmanın bittiğini söylemiştir.",
+   "ilke": "Parantez içinde ortak çarpan kalmayana kadar devam edilir.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Tablodaki hatalı ya da eksik ayrılışları bulunuz.",
-     "beklenen": "x² − 49 ve 2x² − 10x satırları",
+     "kok": "**Ilgın'ın yazdığı eşitliğin doğru olup olmadığını parantezi açarak gösteriniz.**",
+     "beklenen": "5a · 2ab − 5a · 3b² = 10a²b − 15ab²; eşitlik doğrudur.",
      "puan": 3,
      "oy_no": "29.1.",
      "puanlama": {
       "tam": "29.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "x² − 49 ve 2x² − 10x satırları",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («x² − 49 ve 2x² − 10x satırları») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "5a · 2ab − 5a · 3b² = 10a²b − 15ab²; eşitlik doğrudur.",
+      "kismi": "KISMİ PUAN (1 PUAN): Terimlerden yalnız birini açan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Bu satırları düzeltiniz.",
-     "beklenen": "(x − 7)(x + 7); 2x(x − 5)",
-     "puan": 4,
+     "kok": "**Ayırmanın neden bitmediğini açıklayınız.**",
+     "beklenen": "Parantezdeki iki terimde de b ortak çarpandır.",
+     "puan": 3,
      "oy_no": "29.2.",
      "puanlama": {
-      "tam": "29.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "(x − 7)(x + 7); 2x(x − 5)",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («(x − 7)(x + 7); 2x(x − 5)») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "29.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "Parantezdeki iki terimde de b ortak çarpandır.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Ortak çarpan kalmış\" yazıp hangisi olduğunu belirtmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "2x² − 10x satırındaki ayrılışın neden tamamlanmamış olduğunu açıklayınız.",
-     "beklenen": "Parantez içinde x ortak çarpanı kalmıştır; en büyük ortak çarpan 2x'tir.",
-     "puan": 3,
+     "kok": "**İfadeyi tam olarak ayırarak a = 3, b = 2 için değerini hesaplayınız.**",
+     "beklenen": "5ab(2a − 3b) = 30 · 0 = 0",
+     "puan": 4,
      "oy_no": "29.3.",
      "puanlama": {
-      "tam": "29.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Parantez içinde x ortak çarpanı kalmıştır; en büyük ortak çarpan 2x'tir.",
-      "kismi": "KISMİ PUAN (1 PUAN): Yargıyı/sonucu doğru verip («Parantez içinde x ortak çarpanı kalmıştır») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 1 puan verilir.",
+      "tam": "29.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "5ab(2a − 3b) = 30 · 0 = 0",
+      "kismi": "KISMİ PUAN (2 PUAN): Ayırmayı doğru yapıp değeri hesaplamayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) x² − 49 ve 2x² − 10x satırları; b) (x − 7)(x + 7); 2x(x − 5); c) Parantez içinde x ortak çarpanı kalmıştır; en büyük ortak çarpan 2x'tir.",
-   "ilke": "Önce en büyük ortak çarpan, sonra özdeşlik.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 1,
-   "tablo": {
-    "baslik": [
-     "İfade",
-     "Selin'in ayırması"
-    ],
-    "satirlar": [
-     [
-      "4x + 20",
-      "4(x + 5)"
-     ],
-     [
-      "x² − 49",
-      "(x − 7)²"
-     ],
-     [
-      "x² + 6x + 9",
-      "(x + 3)²"
-     ],
-     [
-      "2x² − 10x",
-      "2(x² − 5x)"
-     ]
-    ]
-   },
-   "eski_no": 29,
-   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak"
+   "beklenen": "a) 5a · 2ab − 5a · 3b² = 10a²b − 15ab²; eşitlik doğrudur.; b) Parantezdeki iki terimde de b ortak çarpandır.; c) 5ab(2a − 3b) = 30 · 0 = 0"
   },
   {
    "no": 30,
    "tur": "açık uçlu",
-   "oyss_kalip": "K2 öğrenci hatası",
+   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
+   "surum": 2,
+   "eski_no": 30,
+   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K5 koşulu değiştir",
+   "kurgu": "KG16",
    "zorluk": "orta",
-   "uyaran": "yok",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "depo zemini",
    "kok_tipi": "olumlu",
-   "kok": "Kaan, x² + 2x − 8 ifadesini x² + 2x − 8 = (x + 4)(x + 2) biçiminde çarpanlarına ayırmıştır.",
+   "kok": "Alanı x² + 16x + 64 m² olan kare bir depo zemini, yanlardan birine paralel bir duvarla iki dikdörtgene bölünecektir. Küçük dikdörtgenin eni 3 m olacaktır.",
+   "ilke": "Kare bölününce kenarlardan yalnız biri değişir.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Kaan'ın ayırması doğru mudur?",
-     "beklenen": "Hayır",
+     "kok": "**Deponun bir kenarını bulunuz.**",
+     "beklenen": "(x + 8)²; kenar x + 8 m",
      "puan": 3,
      "oy_no": "30.1.",
      "puanlama": {
       "tam": "30.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Hayır",
-      "kismi": "KISMİ PUAN: Tek ve kesin cevaplı maddedir; kısmi puan verilmez.",
+      "tam_cevap": "(x + 8)²; kenar x + 8 m",
+      "kismi": "KISMİ PUAN (1 PUAN): Tam kare olduğunu yazıp kenarı x + 64 bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Kaan'ın hatasını açıklayıp doğru ayrılışı yazınız.",
-     "beklenen": "Çarpımı −8, toplamı 2 olan sayılar 4 ve −2'dir; doğrusu (x + 4)(x − 2)",
+     "kok": "**Büyük dikdörtgenin alanını çarpanlarına ayrılmış biçimde yazınız.**",
+     "beklenen": "(x + 8)(x + 5)",
      "puan": 4,
      "oy_no": "30.2.",
      "puanlama": {
       "tam": "30.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Çarpımı −8, toplamı 2 olan sayılar 4 ve −2'dir; doğrusu (x + 4)(x − 2)",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («Çarpımı −8, toplamı 2 olan sayılar 4 ve −2'dir») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam_cevap": "(x + 8)(x + 5)",
+      "kismi": "KISMİ PUAN (2 PUAN): Eni x + 5 bulup çarpımı yazmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "x = 2 için ifadenin değerini çarpanlara ayrılmış biçimden bulunuz.",
-     "beklenen": "6 · 0 = 0",
+     "kok": "**Duvar 3 m yerine tam ortadan yapılsaydı bir bölümün alanının nasıl yazılacağını gösteriniz.**",
+     "beklenen": "(x + 8)²/2",
      "puan": 3,
      "oy_no": "30.3.",
      "puanlama": {
       "tam": "30.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "6 · 0 = 0",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («6 · 0 = 0») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "(x + 8)²/2",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız bir kenarı ikiye bölüp alanı yazmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Hayır; b) Çarpımı −8, toplamı 2 olan sayılar 4 ve −2'dir; doğrusu (x + 4)(x − 2); c) 6 · 0 = 0",
-   "ilke": "x² + bx + c'de çarpım c, toplam b'dir.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 1,
-   "eski_no": 30,
-   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak"
+   "beklenen": "a) (x + 8)²; kenar x + 8 m; b) (x + 8)(x + 5); c) (x + 8)²/2"
   },
   {
    "no": 31,
    "tur": "açık uçlu",
-   "oyss_kalip": "K3 metinden tabloya",
+   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
+   "surum": 2,
+   "eski_no": 31,
+   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K6 karşılaştır + gerekçe",
+   "kurgu": "KG3",
    "zorluk": "orta",
-   "uyaran": "yok",
-   "baglam": true,
+   "uyaran": "grafik",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Defne, x² − 7x + 12 ifadesini çarpanlarına ayırmak için çarpımı 12 olan negatif tam sayı çiftlerini ve toplamlarını bir tabloya yazacaktır.",
+   "kok": "Grafikte x² − 7x + 10 ifadesinin x = 1'den 6'ya kadar aldığı değerlerden 0 ve pozitif olanlar sütunla gösterilmiştir.",
+   "ilke": "Çarpımın işareti ve 0 olması çarpanlarından okunur.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel": "gorseller/031_sutun.svg",
+   "cizim": {
+    "tur": "grafik",
+    "tarif": "gorseller/031_sutun.svg",
+    "etiketler": [],
+    "sizdirma": "Cevabı veren işaret yok."
+   },
    "parts": [
     {
      "label": "a",
-     "kok": "1. sayı, 2. sayı ve toplam sütunlarından oluşan tabloyu doldurunuz.",
-     "beklenen": "−1, −12, −13; −2, −6, −8; −3, −4, −7",
-     "puan": 4,
+     "kok": "**İfadeyi çarpanlarına ayırınız.**",
+     "beklenen": "(x − 2)(x − 5)",
+     "puan": 3,
      "oy_no": "31.1.",
      "puanlama": {
-      "tam": "31.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "−1, −12, −13; −2, −6, −8; −3, −4, −7",
-      "kismi": "KISMİ PUAN (2 PUAN): İşlemi doğru kurup («−1, −12, −13; −2, −6, −8; −3, −4, −7») hesaplama hatası yapan cevaba 2 puan verilir.",
+      "tam": "31.1. TAM PUAN (3 PUAN)",
+      "tam_cevap": "(x − 2)(x − 5)",
+      "kismi": "KISMİ PUAN (1 PUAN): Sayıları bulup işaretlerini artı yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Tablodan uygun çifti seçiniz.",
-     "beklenen": "−3 ve −4",
+     "kok": "**x = 2 ve x = 5'te değerin neden 0 olduğunu açıklayınız.**",
+     "beklenen": "Bu değerlerde çarpanlardan biri 0 olur, çarpım da 0 olur.",
      "puan": 3,
      "oy_no": "31.2.",
      "puanlama": {
       "tam": "31.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "−3 ve −4",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («−3 ve −4») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Bu değerlerde çarpanlardan biri 0 olur, çarpım da 0 olur.",
+      "kismi": "KISMİ PUAN (1 PUAN): Değerleri yerine yazıp 0 bulan ama çarpanlardan söz etmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "İfadeyi çarpanlarına ayırınız.",
-     "beklenen": "(x − 3)(x − 4)",
-     "puan": 3,
+     "kok": "**x = 3 ve x = 4'ün neden grafikte bulunmadığını çarpanların işaretine bakarak gösteriniz.**",
+     "beklenen": "x − 2 pozitif, x − 5 negatiftir; çarpım negatif (−2) olur.",
+     "puan": 4,
      "oy_no": "31.3.",
      "puanlama": {
-      "tam": "31.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "(x − 3)(x − 4)",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («(x − 3)(x − 4)») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "31.3. TAM PUAN (4 PUAN)",
+      "tam_cevap": "x − 2 pozitif, x − 5 negatiftir; çarpım negatif (−2) olur.",
+      "kismi": "KISMİ PUAN (2 PUAN): Değerleri −2 hesaplayıp çarpanların işaretini açıklamayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) −1, −12, −13; −2, −6, −8; −3, −4, −7; b) −3 ve −4; c) (x − 3)(x − 4)",
-   "ilke": "x² + bx + c'de çarpımı c, toplamı b olan sayılar aranır.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 1,
-   "eski_no": 31,
-   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak"
+   "beklenen": "a) (x − 2)(x − 5); b) Bu değerlerde çarpanlardan biri 0 olur, çarpım da 0 olur.; c) x − 2 pozitif, x − 5 negatiftir; çarpım negatif (−2) olur."
   },
   {
    "no": 32,
    "tur": "açık uçlu",
-   "oyss_kalip": "K7 sayısı belirtilmiş üretim",
+   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
+   "surum": 2,
+   "eski_no": 32,
+   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K15 veriyi yorumla",
+   "kurgu": "KG15",
    "zorluk": "orta",
-   "uyaran": "yok",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "su arıtma",
    "kok_tipi": "olumlu",
-   "kok": "Aşağıdaki koşullara uyan ifadeler yazılacaktır.",
+   "kok": "Bir su arıtma tesisinde aynı hızla çalışan pompalar, x + 2 saatte toplam 4x² + 16x + 16 ton su arıtıyor.",
+   "ilke": "Toplam, süre çarpanı ayrılarak yazılırsa saatlik miktar görünür.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "En büyük ortak çarpanı 4x olan iki farklı iki terimli yazıp çarpanlarına ayırınız.",
-     "beklenen": "Örnek: 4x² + 8x = 4x(x + 2); 12x − 4x² = 4x(3 − x)",
+     "kok": "**Toplam miktarı tam olarak çarpanlarına ayırınız.**",
+     "beklenen": "4(x² + 4x + 4) = 4(x + 2)²",
      "puan": 4,
      "oy_no": "32.1.",
      "puanlama": {
       "tam": "32.1. TAM PUAN (4 PUAN)",
-      "tam_cevap": "Örnek: 4x² + 8x = 4x(x + 2); 12x − 4x² = 4x(3 − x)",
-      "kismi": "KISMİ PUAN (2 PUAN): İstenen 2 öğeden her doğru öğe için 2 puan verilir (beklenen öğeler «4x² + 8x = 4x(x + 2); 12x − 4x² = 4x(3 − x)»).",
+      "tam_cevap": "4(x² + 4x + 4) = 4(x + 2)²",
+      "kismi": "KISMİ PUAN (2 PUAN): Yalnız 4 parantezine alan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "(x − a)(x + a) biçiminde ayrılabilen iki farklı ifade yazınız.",
-     "beklenen": "Örnek: x² − 1; x² − 25",
+     "kok": "**Pompaların bir saatte arıttığı su miktarını veren ifadeyi bulunuz.**",
+     "beklenen": "4(x + 2)² : (x + 2) = 4(x + 2) ton",
      "puan": 3,
      "oy_no": "32.2.",
      "puanlama": {
       "tam": "32.2. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örnek: x² − 1; x² − 25",
-      "kismi": "KISMİ PUAN (1,5 PUAN): İstenen 2 öğeden her doğru öğe için 1,5 puan verilir (beklenen öğeler «x² − 1; x² − 25»).",
+      "tam_cevap": "4(x + 2)² : (x + 2) = 4(x + 2) ton",
+      "kismi": "KISMİ PUAN (1 PUAN): 4(x + 2)² yazıp süreye bölmeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "Tam kare olan bir üç terimli yazıp çarpanlarına ayırınız.",
-     "beklenen": "Örnek: x² + 6x + 9 = (x + 3)²",
+     "kok": "**x = 6 için iki sonucu denetleyiniz.**",
+     "beklenen": "8 saatte 256 ton; saatte 32 ton; 8 · 32 = 256",
      "puan": 3,
      "oy_no": "32.3.",
      "puanlama": {
       "tam": "32.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örnek: x² + 6x + 9 = (x + 3)²",
-      "kismi": "KISMİ PUAN (1 PUAN): İstenen 3 öğeden her doğru öğe için 1 puan verilir (beklenen öğeler «x² + 6x + 9 = (x + 3)²»).",
+      "tam_cevap": "8 saatte 256 ton; saatte 32 ton; 8 · 32 = 256",
+      "kismi": "KISMİ PUAN (1 PUAN): Değerlerden yalnız birini doğru bulan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) Örnek: 4x² + 8x = 4x(x + 2); 12x − 4x² = 4x(3 − x); b) Örnek: x² − 1; x² − 25; c) Örnek: x² + 6x + 9 = (x + 3)²",
-   "ilke": "Ortak çarpan, iki kare farkı ve tam kare.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 1,
-   "eski_no": 32,
-   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak"
+   "beklenen": "a) 4(x² + 4x + 4) = 4(x + 2)²; b) 4(x + 2)² : (x + 2) = 4(x + 2) ton; c) 8 saatte 256 ton; saatte 32 ton; 8 · 32 = 256"
   },
   {
    "no": 33,
    "tur": "açık uçlu",
-   "oyss_kalip": "K13 yorumu destekle",
-   "zorluk": "kolay",
-   "uyaran": "yok",
-   "baglam": true,
+   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
+   "surum": 2,
+   "eski_no": 33,
+   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K13 yorumu destekle + gerekçe",
+   "kurgu": "KG18",
+   "zorluk": "orta",
+   "uyaran": "metin",
+   "baglam": false,
+   "baglam_alani": "",
    "kok_tipi": "olumlu",
-   "kok": "Kerem: \"x² + 5x ifadesinin değeri, x'in her doğal sayı değeri için çift sayıdır.\" diyor.",
+   "kok": "Kerem, \"n doğal sayı olduğunda n² + 7n her zaman çift sayıdır.\" diyor.",
+   "ilke": "İki çarpandan biri hep çiftse çarpım çifttir.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "x² + 5x ifadesini çarpanlarına ayırınız.",
-     "beklenen": "x(x + 5)",
+     "kok": "**Kerem'in sözünü biri tek, biri çift iki n değeriyle sınayınız.**",
+     "beklenen": "Örnek: n = 3 için 30, n = 4 için 44; ikisi de çifttir.",
      "puan": 3,
      "oy_no": "33.1.",
      "puanlama": {
       "tam": "33.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "x(x + 5)",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («x(x + 5)») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Örnek: n = 3 için 30, n = 4 için 44; ikisi de çifttir.",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız bir değer deneyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Çarpanlara ayrılmış biçimi kullanarak Kerem'in yorumunu destekleyiniz.",
-     "beklenen": "x çift ise x çarpanı, x tek ise x + 5 çarpanı çifttir; çarpım her durumda çifttir.",
-     "puan": 4,
+     "kok": "**Sözün her n için doğru olduğunu çarpanlara ayırarak açıklayınız.**",
+     "beklenen": "n(n + 7); n tekse n + 7 çift, n çiftse n çifttir. Çarpanlardan biri hep çifttir.",
+     "puan": 5,
      "oy_no": "33.2.",
      "puanlama": {
-      "tam": "33.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "x çift ise x çarpanı, x tek ise x + 5 çarpanı çifttir; çarpım her durumda çifttir.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («x çift ise x çarpanı, x tek ise x + 5 çarpanı çifttir») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam": "33.2. TAM PUAN (5 PUAN)",
+      "tam_cevap": "n(n + 7); n tekse n + 7 çift, n çiftse n çifttir. Çarpanlardan biri hep çifttir.",
+      "kismi": "KISMİ PUAN (2 PUAN): Ayırmayı yapıp tek-çift durumlarını incelemeyen cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "x = 3 için ifadenin değerini bulunuz.",
-     "beklenen": "3 · 8 = 24",
-     "puan": 3,
+     "kok": "**7 yerine hangi tür sayılar yazılırsa sözün bozulacağını bir örnekle gösteriniz.**",
+     "beklenen": "Çift sayılar; n² + 2n, n = 1 için 3'tür.",
+     "puan": 2,
      "oy_no": "33.3.",
      "puanlama": {
-      "tam": "33.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "3 · 8 = 24",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («3 · 8 = 24») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam": "33.3. TAM PUAN (2 PUAN)",
+      "tam_cevap": "Çift sayılar; n² + 2n, n = 1 için 3'tür.",
+      "kismi": "KISMİ PUAN (1 PUAN): \"Çift sayılar\" yazıp örnek vermeyen cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) x(x + 5); b) x çift ise x çarpanı, x tek ise x + 5 çarpanı çifttir; çarpım her durumda çifttir.; c) 3 · 8 = 24",
-   "ilke": "Ortak çarpan parantezine alma.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 1,
-   "eski_no": 33,
-   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak"
+   "beklenen": "a) Örnek: n = 3 için 30, n = 4 için 44; ikisi de çifttir.; b) n(n + 7); n tekse n + 7 çift, n çiftse n çifttir. Çarpanlardan biri hep çifttir.; c) Çift sayılar; n² + 2n, n = 1 için 3'tür."
   },
   {
    "no": 34,
    "tur": "açık uçlu",
-   "oyss_kalip": "K9 kural verilen kodlama",
-   "zorluk": "kolay",
-   "uyaran": "yok",
+   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
+   "surum": 2,
+   "eski_no": 34,
+   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K8 gerçek hayat belgesi",
+   "kurgu": "KG7",
+   "zorluk": "orta",
+   "uyaran": "görsel",
    "baglam": true,
+   "baglam_alani": "seramik zemin",
    "kok_tipi": "olumlu",
-   "kok": "Kural: Yalnız ortak çarpan parantezine alınarak ayrılan ifade O, iki kare farkı ile ayrılan ifade F, tam kare olarak ayrılan ifade T ile kodlanır. İfadeler: 1. 6x + 12, 2. x² − 4, 3. x² + 4x + 4.",
+   "kok": "Fotoğraftaki kare tabanlı seramik zemin, eş kare karolarla tam kaplanmıştır. Zeminin alanı 16x² + 32x + 16 dm²'dir; derzler önemsizdir.",
+   "ilke": "Toplam alan = karo sayısı · bir karonun alanı.",
+   "veri": "",
+   "sonuc": "",
+   "gorsel_islev": "Öğrenci karo sayısını yalnız görselden alır.",
+   "gorsel": "gorseller/M8214_O034.png",
+   "gorsel_istem": "Top-down view of a small square floor completely covered by exactly 16 identical plain beige square tiles in 4 rows and 4 columns with thin dark joints. Nothing else.",
    "parts": [
     {
      "label": "a",
-     "kok": "İfadeleri kurala göre kodlayınız.",
-     "beklenen": "1 O, 2 F, 3 T",
-     "puan": 3,
+     "kok": "**Fotoğraftaki karo sayısından yararlanarak bir karonun alanını bulunuz.**",
+     "beklenen": "16 karo; (16x² + 32x + 16) : 16 = x² + 2x + 1 dm²",
+     "puan": 4,
      "oy_no": "34.1.",
      "puanlama": {
-      "tam": "34.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "1 O, 2 F, 3 T",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («1 O, 2 F, 3 T») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam": "34.1. TAM PUAN (4 PUAN)",
+      "tam_cevap": "16 karo; (16x² + 32x + 16) : 16 = x² + 2x + 1 dm²",
+      "kismi": "KISMİ PUAN (2 PUAN): Karo sayısını bulup bölmeyi yalnız ilk terimde yapan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Her ifadeyi çarpanlarına ayırınız.",
-     "beklenen": "6(x + 2); (x − 2)(x + 2); (x + 2)²",
-     "puan": 4,
+     "kok": "**Bir karonun kenarını veren ifadeyi yazınız.**",
+     "beklenen": "x² + 2x + 1 = (x + 1)²; kenar x + 1 dm",
+     "puan": 3,
      "oy_no": "34.2.",
      "puanlama": {
-      "tam": "34.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "6(x + 2); (x − 2)(x + 2); (x + 2)²",
-      "kismi": "KISMİ PUAN (2 PUAN): İstenen 3 öğeden bir kısmını doğru yazan cevaba 2 puan verilir (beklenen öğeler «6(x + 2); (x − 2)(x + 2); (x + 2)²»).",
+      "tam": "34.2. TAM PUAN (3 PUAN)",
+      "tam_cevap": "x² + 2x + 1 = (x + 1)²; kenar x + 1 dm",
+      "kismi": "KISMİ PUAN (1 PUAN): Tam kare olduğunu görüp kenarı yazmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "T ile kodlanacak yeni bir ifade yazıp çarpanlarına ayırınız.",
-     "beklenen": "Örnek: x² − 10x + 25 = (x − 5)²",
+     "kok": "**Zeminin çevresini veren ifadeyi bulunuz.**",
+     "beklenen": "Kenar 4(x + 1) dm; çevre 16(x + 1) = 16x + 16 dm",
      "puan": 3,
      "oy_no": "34.3.",
      "puanlama": {
       "tam": "34.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "Örnek: x² − 10x + 25 = (x − 5)²",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («x² − 10x + 25 = (x − 5)²») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "Kenar 4(x + 1) dm; çevre 16(x + 1) = 16x + 16 dm",
+      "kismi": "KISMİ PUAN (1 PUAN): Zeminin bir kenarını bulup çevreyi yazmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) 1 O, 2 F, 3 T; b) 6(x + 2); (x − 2)(x + 2); (x + 2)²; c) Örnek: x² − 10x + 25 = (x − 5)²",
-   "ilke": "Ortak çarpan, iki kare farkı ve tam kare.",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 1,
-   "eski_no": 34,
-   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak"
+   "beklenen": "a) 16 karo; (16x² + 32x + 16) : 16 = x² + 2x + 1 dm²; b) x² + 2x + 1 = (x + 1)²; kenar x + 1 dm; c) Kenar 4(x + 1) dm; çevre 16(x + 1) = 16x + 16 dm"
   },
   {
    "no": 35,
    "tur": "açık uçlu",
-   "oyss_kalip": "K4 seç + gerekçelendir",
+   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
+   "surum": 2,
+   "eski_no": 35,
+   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
+   "duzeltme": "yenile",
+   "oyss_kalip": "K10 en çok / en az koşulu",
+   "kurgu": "KG13",
    "zorluk": "orta",
-   "uyaran": "yok",
+   "uyaran": "metin",
    "baglam": true,
+   "baglam_alani": "halk oyunları",
    "kok_tipi": "olumlu",
-   "kok": "x² − 8x + 16 ifadesinin çarpanlarına ayrılmış biçimi için üç öneri yapılıyor: A) (x − 4)², B) (x − 4)(x + 4), C) (4 − x)².",
+   "kok": "Bir halk oyunları ekibindeki 72 kişi, her sırada eşit sayıda kişi olacak biçimde dizilecektir. Sıra sayısı x − 1, bir sıradaki kişi sayısı x + 1 biçiminde yazılmak isteniyor.",
+   "ilke": "Toplam kişi sayısı bir tam karenin 1 eksiği olmalıdır.",
+   "veri": "",
+   "sonuc": "",
    "parts": [
     {
      "label": "a",
-     "kok": "Doğru önerileri seçiniz.",
-     "beklenen": "A ve C",
+     "kok": "**Toplam kişi sayısını x ile, çarpım ve açılmış biçimde yazınız.**",
+     "beklenen": "(x − 1)(x + 1) = x² − 1",
      "puan": 3,
      "oy_no": "35.1.",
      "puanlama": {
       "tam": "35.1. TAM PUAN (3 PUAN)",
-      "tam_cevap": "A ve C",
-      "kismi": "KISMİ PUAN (1 PUAN): Beklenen cevabın ana fikrini («A ve C») içerip öğelerin bir kısmını eksik bırakan cevaba 1 puan verilir.",
+      "tam_cevap": "(x − 1)(x + 1) = x² − 1",
+      "kismi": "KISMİ PUAN (1 PUAN): Yalnız çarpımı yazan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "b",
-     "kok": "Seçiminizi gerekçelendiriniz.",
-     "beklenen": "x² − 8x + 16 = (x − 4)²; (4 − x)² = (x − 4)² olduğundan C de doğrudur. B'nin sonucu x² − 16'dır.",
+     "kok": "**72 kişiyle bu düzenin kurulup kurulamayacağını gösteriniz.**",
+     "beklenen": "x² − 1 = 72, x² = 73; 73 tam kare değildir, kurulamaz.",
      "puan": 4,
      "oy_no": "35.2.",
      "puanlama": {
       "tam": "35.2. TAM PUAN (4 PUAN)",
-      "tam_cevap": "x² − 8x + 16 = (x − 4)²; (4 − x)² = (x − 4)² olduğundan C de doğrudur. B'nin sonucu x² − 16'dır.",
-      "kismi": "KISMİ PUAN (2 PUAN): Yargıyı/sonucu doğru verip («x² − 8x + 16 = (x − 4)²») gerekçesini ya da açıklamasını eksik veya hatalı yazan cevaba 2 puan verilir.",
+      "tam_cevap": "x² − 1 = 72, x² = 73; 73 tam kare değildir, kurulamaz.",
+      "kismi": "KISMİ PUAN (2 PUAN): x² = 73 bulup karar yazmayan cevap 2 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     },
     {
      "label": "c",
-     "kok": "x = 7 için ifadenin değerini bulunuz.",
-     "beklenen": "9",
+     "kok": "**Ekibe en az kaç kişi katılırsa düzenin kurulabileceğini bulunuz.**",
+     "beklenen": "80 = 9² − 1 = 8 · 10; 8 kişi",
      "puan": 3,
      "oy_no": "35.3.",
      "puanlama": {
       "tam": "35.3. TAM PUAN (3 PUAN)",
-      "tam_cevap": "9",
-      "kismi": "KISMİ PUAN (1 PUAN): İşlemi doğru kurup («9») hesaplama hatası yapan cevaba 1 puan verilir.",
+      "tam_cevap": "80 = 9² − 1 = 8 · 10; 8 kişi",
+      "kismi": "KISMİ PUAN (1 PUAN): 80'i bulup katılacak kişi sayısını yazmayan cevap 1 puan alır.",
       "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
      }
     }
    ],
    "puan": 10,
-   "beklenen": "a) A ve C; b) x² − 8x + 16 = (x − 4)²; (4 − x)² = (x − 4)² olduğundan C de doğrudur. B'nin sonucu x² − 16'dır.; c) 9",
-   "ilke": "a² − 2ab + b² = (a − b)².",
-   "veri": "",
-   "sonuc": "",
-   "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 1,
-   "eski_no": 35,
-   "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak"
+   "beklenen": "a) (x − 1)(x + 1) = x² − 1; b) x² − 1 = 72, x² = 73; 73 tam kare değildir, kurulamaz.; c) 80 = 9² − 1 = 8 · 10; 8 kişi"
   }
  ]
 }

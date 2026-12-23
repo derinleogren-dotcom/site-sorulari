@@ -13,40 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Öğretmen, Selin'in \"Şehirde Bir Park\" konulu yazısını dereceli puanlama anahtarıyla değerlendirmiştir.",
+   "kok": "Zühre, dedesinin bağ evini anlattığı yazının girişini bir kez değiştirmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Selin'in en güçlü ve en zayıf yönünü puanlama anahtarına dayanarak yazınız.",
-     "beklenen": "Güçlü: gelişme (4 yıldız); zayıf: sonuç (2 yıldız)",
-     "puan": 6
+     "kok": "<b>Zühre'nin ikinci hâlde yaptığı iki değişikliği yazınız.</b>",
+     "beklenen": "Genel yargıyı (“çok güzeldi”) çıkarmıştır; yerine koku, ses gibi duyulara seslenen ayrıntılar koymuştur; “size anlatacağım” duyurusunu kaldırıp doğrudan olayla başlamıştır. (İkisi yeterlidir.) Kısmi puan: Her doğru değişiklik 3 puandır; yalnız “Uzatmıştır.” yazan cevap 1 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Genel yargıyı (“çok güzeldi”) çıkarmıştır; yerine koku, ses gibi duyulara seslenen ayrıntılar koymuştur; “size anlatacağım” duyurusunu kaldırıp doğrudan olayla başlamıştır. (İkisi yeterlidir.)",
+      "kismi": "Her doğru değişiklik 3 puandır; yalnız “Uzatmıştır.” yazan cevap 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Selin'in zayıf yönünü geliştirmesi için iki somut öneri yazınız.",
-     "beklenen": "Sonuçta ana düşünceyi özetleme, okura bir öneri ya da soru bırakma, girişle bağ kurma vb.",
-     "puan": 6
+     "kok": "<b>Bu değişikliklerin okur üzerindeki etkisini açıklayınız ve Zühre'nin sonraki yazıları için çıkarabileceği bir kural yazınız.</b>",
+     "beklenen": "Okur evi gözünde canlandırır, ne olacağını merak eder. Kural: “Güzel demek yerine, güzel olduğunu gösteren ayrıntıyı yazmalıyım.” Kısmi puan: Etkiyi ya da kuralı yalnız biri yazılmışsa 3 puan verilir.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Okur evi gözünde canlandırır, ne olacağını merak eder. Kural: “Güzel demek yerine, güzel olduğunu gösteren ayrıntıyı yazmalıyım.”",
+      "kismi": "Etkiyi ya da kuralı yalnız biri yazılmışsa 3 puan verilir.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Güçlü: gelişme (4 yıldız); zayıf: sonuç (2 yıldız); b) Sonuçta ana düşünceyi özetleme, okura bir öneri ya da soru bırakma, girişle bağ kurma vb.",
-   "puanlama_anahtari": {
-    "tam": "a'da doğru güçlü ve zayıf yön, b'de sonuç bölümüne yönelik iki somut öneri: 12 puan.",
-    "kismi": "a'da yalnız biri 3; b'de tek ya da genel öneri 3.",
-    "sifir": "Anahtar okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Dereceli puanlama anahtarı: Selin'in yazısı: Giriş ★★★, Gelişme ★★★★, Sonuç ★★, Yazım-noktalama ★★★.",
+    "tur": "kartlar",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "belge.py"
    },
    "kod": "T7_Y22_OYSS_01",
    "ogrenme_ciktisi": "T.Y.7.22. Yazma sürecine yönelik öz yansıtma yapabilme/kendini uyarlayabilme",
    "hafta": "1. Tema · 1-6. hafta · yazmada öz yansıtma",
    "no": 1,
-   "gorsel": "gorseller/T7_Y22_OYSS_01.png"
+   "gorsel": "gorseller/T7_Y22_OYSS_01_v2.png",
+   "gorsel_islev": "Girişin iki hâli yalnız kartlardadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -54,40 +59,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Selin, aynı yazının dört taslağında yaptığı hataları ve kullandığı farklı kelime sayısını grafiğe işlemiştir.",
+   "kok": "Vural, son yazısındaki yazım ve noktalama yanlışlarını türlerine göre saymıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Birinci ve dördüncü taslak arasında hata sayısı ve farklı kelime sayısı kaç değişmiştir?",
-     "beklenen": "Hata 11 azalmış (15→4); farklı kelime 18 artmış (22→40).",
-     "puan": 6
+     "kok": "<b>Vural'ın önce hangi yanlış türüyle ilgilenmesi gerektiğini, bu türün bütün yanlışlar içindeki yerini hesaplayarak yazınız.</b>",
+     "beklenen": "“de/da”nın yazımı; 18 yanlışın 9'u, yani yarısı bu türdendir. Kısmi puan: Türü doğru yazıp hesap yapmayan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "“de/da”nın yazımı; 18 yanlışın 9'u, yani yarısı bu türdendir.",
+      "kismi": "Türü doğru yazıp hesap yapmayan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu değişimi sağlamış olabilecek iki yazma davranışı yazınız.",
-     "beklenen": "Taslağı gözden geçirme, sözlük ya da eş anlamlılar listesi kullanma, kontrol listesi kullanma vb.",
-     "puan": 6
+     "kok": "<b>Vural'ın bir sonraki yazısı için denetlenebilir bir hedef ve bu hedefe ulaşmak için kullanacağı bir yol yazınız.</b>",
+     "beklenen": "Örnek hedef: “de/da” yanlışlarını 9'dan en çok 2'ye indirmek. Yol: Yazısını bitirince bütün “de/da”ların altını çizip cümleden çıkararak sınamak; anlam bozulmuyorsa ayrı yazmak. Kısmi puan: Ölçülebilir olmayan hedef (“Daha az yanlış yapacağım.”) 1 puan, uygun yol 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek hedef: “de/da” yanlışlarını 9'dan en çok 2'ye indirmek. Yol: Yazısını bitirince bütün “de/da”ların altını çizip cümleden çıkararak sınamak; anlam bozulmuyorsa ayrı yazmak.",
+      "kismi": "Ölçülebilir olmayan hedef (“Daha az yanlış yapacağım.”) 1 puan, uygun yol 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Hata 11 azalmış (15→4); farklı kelime 18 artmış (22→40).; b) Taslağı gözden geçirme, sözlük ya da eş anlamlılar listesi kullanma, kontrol listesi kullanma vb.",
-   "puanlama_anahtari": {
-    "tam": "a'da iki doğru fark, b'de iki uygun davranış: 12 puan.",
-    "kismi": "a'da tek doğru fark 3; b'de tek davranış 3.",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
     "tur": "grafik",
-    "tarif": "Çizgi grafik: Selin'in dört taslağında yazım-noktalama hatası (15, 11, 8, 4) ve farklı kelime sayısı (22, 25, 33, 40).",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "belge.py"
    },
    "kod": "T7_Y22_OYSS_02",
    "ogrenme_ciktisi": "T.Y.7.22. Yazma sürecine yönelik öz yansıtma yapabilme/kendini uyarlayabilme",
    "hafta": "1. Tema · 1-6. hafta · yazmada öz yansıtma",
    "no": 2,
-   "gorsel": "gorseller/T7_Y22_OYSS_02.png"
+   "gorsel": "gorseller/T7_Y22_OYSS_02_v2.png",
+   "gorsel_islev": "Yanlış sayıları yalnız grafiktedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -95,40 +105,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Türkçe dersinde Ali'nin yazısını üç arkadaşı okumuş ve birer geri bildirim yazmıştır.",
+   "kok": "Fotoğraftaki İlyas, bir öyküsünün dört taslağını serada bir ipe sırayla asmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Hangi geri bildirimin akran değerlendirmesi kurallarına uygun olduğunu belirleyip iki gerekçe yazınız.",
-     "beklenen": "Mert'inki; önce güçlü yönü belirtmiş, somut ve kırıcı olmayan bir öneri vermiştir.",
-     "puan": 6
+     "kok": "<b>Taslaklar arasındaki değişimi ve bunun İlyas'ın yazma süreci hakkında ne gösterdiğini yazınız.</b>",
+     "beklenen": "İlk taslakta çok sayıda kırmızı işaret vardır, sonraki taslaklarda azalmakta, sonuncuda hiç kalmamaktadır. İlyas yazısını her seferinde gözden geçirip düzeltmiş, geliştirmiştir. Kısmi puan: Yalnız işaretlerin azaldığını yazan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "İlk taslakta çok sayıda kırmızı işaret vardır, sonraki taslaklarda azalmakta, sonuncuda hiç kalmamaktadır. İlyas yazısını her seferinde gözden geçirip düzeltmiş, geliştirmiştir.",
+      "kismi": "Yalnız işaretlerin azaldığını yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Kurallara uymayan geri bildirimlerden birini kurallara uygun biçimde yeniden yazınız.",
-     "beklenen": "Ör. Ece: Konun güzel; paragraflarını ana düşüncelere göre ayırırsan yazın daha kolay okunur.",
-     "puan": 6
+     "kok": "<b>İlyas'ın bu çalışmanın sonunda yazı defterine düşebileceği iki cümlelik bir öz yansıtma notu yazınız.</b>",
+     "beklenen": "Notta süreçle ilgili bir saptama ve sonraki yazı için bir karar bulunmalıdır. Örnek: “İlk taslağım bitmiş bir yazı değil, bir başlangıçmış. Sonraki öykümde de en az üç kez gözden geçirme yapacağım.” Kısmi puan: Yalnız saptama ya da yalnız karar içeren not 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Notta süreçle ilgili bir saptama ve sonraki yazı için bir karar bulunmalıdır. Örnek: “İlk taslağım bitmiş bir yazı değil, bir başlangıçmış. Sonraki öykümde de en az üç kez gözden geçirme yapacağım.”",
+      "kismi": "Yalnız saptama ya da yalnız karar içeren not 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Mert'inki; önce güçlü yönü belirtmiş, somut ve kırıcı olmayan bir öneri vermiştir.; b) Ör. Ece: Konun güzel; paragraflarını ana düşüncelere göre ayırırsan yazın daha kolay okunur.",
-   "puanlama_anahtari": {
-    "tam": "a'da doğru seçim ve iki gerekçe, b'de güçlü yön + somut öneri içeren nazik geri bildirim: 12 puan.",
-    "kismi": "a'da tek gerekçe 3; b'de yalnız övgü ya da yalnız öneri 3.",
-    "sifir": "Geri bildirimler değerlendirilmemiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Ali'nin yazısına üç arkadaşından gelen geri bildirim kartları: Ece \"Berbat olmuş, baştan yaz.\"; Mert \"Girişin çok ilgi çekici; sonuçta ana düşünceyi bir cümleyle toparlarsan yazın tamamlanır.\"; Su \"Güzel.\"",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T7_Y22_OYSS_03",
    "ogrenme_ciktisi": "T.Y.7.22. Yazma sürecine yönelik öz yansıtma yapabilme/kendini uyarlayabilme",
    "hafta": "1. Tema · 1-6. hafta · yazmada öz yansıtma",
    "no": 3,
-   "gorsel": "gorseller/T7_Y22_OYSS_03.png"
+   "gorsel": "gorseller/T7_Y22_OYSS_03_v2.png",
+   "gorsel_islev": "Taslaklar arasındaki değişim yalnız fotoğraftadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -136,40 +151,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Emre, dönem boyunca yazdığı üç yazıyı bir dosyada biriktirmiş ve öğretmeninin puanlarını bir tabloya geçirmiştir.",
+   "kok": "Bir öğrenci, bitirdiği yazının altına bu öz yansıtma notunu yazmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Emre'nin yazılarındaki değişimi tablodaki puanlara dayanarak açıklayınız.",
-     "beklenen": "İçerik ve dil-anlatım puanları her yazıda artmış (2→4, 1→3); düzen puanı hiç değişmemiş (2).",
-     "puan": 5
+     "kok": "<b>Notun yazarına neden yol göstermediğini açıklayınız.</b>",
+     "beklenen": "Yazının hangi yönünün iyi ya da eksik olduğu belirtilmemiştir; “fena olmadı” ve “daha iyi” gibi genel sözler, neyin nasıl değiştirileceğini göstermez. Kısmi puan: “Kısa yazılmış.” gibi içerikle ilgili olmayan açıklama 1 puan alır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Yazının hangi yönünün iyi ya da eksik olduğu belirtilmemiştir; “fena olmadı” ve “daha iyi” gibi genel sözler, neyin nasıl değiştirileceğini göstermez.",
+      "kismi": "“Kısa yazılmış.” gibi içerikle ilgili olmayan açıklama 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Tablodan yararlanarak Emre için bir sonraki yazıya yönelik bir hedef ve yazı dosyası tutmanın ona sağladığı bir yararı yazınız.",
-     "beklenen": "Hedef: paragraf düzeni (her paragrafta tek ana düşünce); yarar: gelişimini ve değişmeyen yönünü görebilmesi.",
-     "puan": 6
+     "kok": "<b>Notu; bir güçlü yön, bir eksik yön ve bir hedef içerecek biçimde yeniden yazınız.</b>",
+     "beklenen": "Örnek: “Kişilerin konuşmaları doğaldı. Ancak olayın nerede geçtiği anlaşılmıyor. Sonraki öykümde ilk paragrafta yeri en az iki ayrıntıyla tanıtacağım.” Kısmi puan: Güçlü yön, eksik yön ve hedefin her biri 2 puandır; genel sözler puan almaz.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Kişilerin konuşmaları doğaldı. Ancak olayın nerede geçtiği anlaşılmıyor. Sonraki öykümde ilk paragrafta yeri en az iki ayrıntıyla tanıtacağım.”",
+      "kismi": "Güçlü yön, eksik yön ve hedefin her biri 2 puandır; genel sözler puan almaz.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) İçerik ve dil-anlatım puanları her yazıda artmış (2→4, 1→3); düzen puanı hiç değişmemiş (2).; b) Hedef: paragraf düzeni (her paragrafta tek ana düşünce); yarar: gelişimini ve değişmeyen yönünü görebilmesi.",
-   "puanlama_anahtari": {
-    "tam": "a'da artan ve değişmeyen ölçütler, b'de düzene yönelik hedef ve bir yarar: 11 puan.",
-    "kismi": "a'da yalnız artış 3; b'de hedef ya da yarar 3.",
-    "sifir": "Tablo okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Tablo: Emre'nin yazı dosyası; Ekim, Kasım, Aralık yazıları için İçerik (2, 3, 4), Düzen (2, 2, 2), Dil ve anlatım (1, 2, 3) puanları (4 üzerinden).",
+    "tur": "defter",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "belge.py"
    },
    "kod": "T7_Y22_OYSS_04",
    "ogrenme_ciktisi": "T.Y.7.22. Yazma sürecine yönelik öz yansıtma yapabilme/kendini uyarlayabilme",
    "hafta": "1. Tema · 1-6. hafta · yazmada öz yansıtma",
    "no": 4,
-   "gorsel": "gorseller/T7_Y22_OYSS_04.png"
+   "gorsel": "gorseller/T7_Y22_OYSS_04_v2.png",
+   "gorsel_islev": "Not yalnız defter sayfasındadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
@@ -177,21 +197,22 @@
    "uyaran": "metin",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Son yazdığınız bir kompozisyonu ya da hikâyeyi düşününüz. Bu yazınız için bir öz yansıtma yazısı yazınız. Yazınızda yazının güçlü iki yönünü, gelişmeye açık iki yönünü örneklerle belirtiniz; yazma sürecinde (planlama, taslak, gözden geçirme) yaşadığınız bir zorluğu anlatınız ve bir sonraki yazınız için ölçülebilir üç hedef koyunuz.",
+   "kok": "Yıl sonunda açılacak bir zarfa koymak üzere, yazar hâlinize bir mektup yazacaksınız. <b>Bu yıl yazdığınız bir metni düşünerek nasıl yazdığınızı anlatan bir mektup yazınız.</b> Mektubunuzda metninizin bir güçlü ve bir eksik yönünü örnekle gösteriniz; yazarken karşılaştığınız bir zorluğu ve onu nasıl aştığınızı anlatınız; yıl sonuna kadar ulaşmak istediğiniz, denetlenebilir iki hedef belirleyiniz.",
    "parts": [],
    "puan": 53,
-   "beklenen": "Güçlü ve zayıf yönleri örnekleyen, süreci değerlendiren ve somut hedef koyan öz yansıtma yazısı.",
+   "beklenen": "Kendine seslenen bir mektup; adı ya da konusu belirtilen bir metin; örnekle gösterilen bir güçlü, bir eksik yön; zorluk ve çözümü (ör. “Girişi yazamadım, önce ortasını yazdım.”); metne bakılarak denetlenebilecek iki hedef (ör. “Her öykümde en az bir konuşma bölümü olacak.”). Puanlama: güçlü ve eksik yön 16, zorluk ve çözüm 11, iki hedef 16, mektup düzeni ile yazım ve noktalama 10 puan.",
    "puanlama_anahtari": {
-    "tam": "Ölçütlerin tamamı: 53 puan.",
-    "kismi": "Güçlü yönler örnekli (10); gelişmeye açık yönler örnekli (10); süreç zorluğu (8); üç ölçülebilir hedef (15); düzen ve yazım-noktalama (10).",
-    "sifir": "Yazı yazılmamış."
+    "tam": "Dört ölçütün tamamı: 53 puan.",
+    "kismi": "Güçlü ve eksik yönün her biri 8 puandır; örnek gösterilmemişse 4 puan verilir. Her hedef 8 puandır; denetlenemeyen hedef (“İyi bir yazar olacağım.”) 3 puan alır.",
+    "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
    },
-   "surum": 1,
+   "surum": 2,
    "cevap_mm": 140,
    "kod": "T7_Y22_OYSS_05",
    "ogrenme_ciktisi": "T.Y.7.22. Yazma sürecine yönelik öz yansıtma yapabilme/kendini uyarlayabilme",
    "hafta": "1. Tema · 1-6. hafta · yazmada öz yansıtma",
-   "no": 5
+   "no": 5,
+   "duzeltme": "yenile"
   }
  ],
  "set_no": "01"

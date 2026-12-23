@@ -1,0 +1,31 @@
+const D0='/home/user/site-sorulari/ilkokul_havuz/_betikler/cizim/';const Q=require(D0+'kisi.js'),A=require(D0+'arkaplan.js');
+const{K,D,R,E,O,G,T,ln,rot,mir,koy,clip,S,rr,el,RS,ES}=Q;const P={};
+P.go=(x,y,a,b=a*.14)=>E(x,y,a,b,'#000',0,'opacity=".14"');
+// sigara: 0,0 parmak arası, uç +x yönünde
+P.sig=(a=0,k=1,yan=1)=>rot(a,RS(-9,-3.6,11,7.2,'#E09A4E',1,0,-2,1.8)+R(2,-3.6,22,7.2,'#fff',0,1.8)+(yan?R(24,-3.6,5,7.2,'#E5502E',1,1.8):''),0,0,k);
+// duman bulutları: noktalar [x,y,r]
+const kb=(x,y,r,i)=>rot(i*47,Q.scal?D(Q.scal([[-r*.8,r*.1],[-r*.5,-r*.6],[r*.2,-r*.75],[r*.8,-r*.2],[r*.6,r*.5],[-r*.1,r*.7]],r*.5),'#B9C0C6',2,'#8F989F'):'',x,y);
+P.duman=(p,op=.8)=>`<g opacity="${op}">`+p.map(([x,y,r],i)=>kb(x,y,r,i)).join('')+p.map(([x,y,r])=>ln(`M${x-r*.35},${y}q${r*.2},${-r*.45} ${r*.6},${-r*.15}`,1.8,'#8F989F')).join('')+'</g>';
+P.puf=(p,op=.8,f='#CDD2D6')=>`<g opacity="${op}">`+p.map(([x,y,r])=>O(x,y,r+2.2,'#7E878E',0)).join('')+p.map(([x,y,r])=>O(x,y,r,f,0)).join('')+p.filter((_,i)=>i%2==0).map(([x,y,r])=>r>7?ln(`M${x-r*.5},${y+r*.1}a${r*.5},${r*.5} 0 0 1 ${r*.8},${-r*.35}`,1.8,'#9BA4AB'):'').join('')+'</g>';
+// bezier boyunca büyüyen duman izi
+P.yol=(b,r0=3,r1=20,n=16,op=.8)=>{const q=[];for(let i=0;i<=n;i++){const t=i/n,[x,y]=P.bz(b,t),r=r0+(r1-r0)*t;q.push([x+(i%2?1:-1)*r*.35,y+(i%3-1)*r*.45,r*(i%2?1:.82)])}return P.puf(q,op)};
+const bl=(x,y,k)=>[[-88,4,20],[-62,-8,28],[-30,6,30],[-26,-20,24],[4,-14,34],[14,12,28],[42,-6,32],[70,6,26],[96,2,17]].map(([a,b,r])=>[x+a*k,y+b*k,r*k]);
+P.sis=(w,h,l,op=.55)=>R(0,0,w,h,'#8F989F',0,0,'opacity=".2"')+l.map(([x,y,k])=>P.puf(bl(x,y,k),op)).join('');
+P.yasak=(x,y,r)=>O(x,y,r,'#fff',2.4)+O(x,y,r-r*.13,'none',r*.2,'')+ `<circle cx="${x}" cy="${y}" r="${r-r*.13}" fill="none" stroke="#D6403A" stroke-width="${r*.17}"/>`+G(x,y,r/50,R(-28,-4,14,12,'#E09A4E',1,2)+R(-14,-4,36,12,'#fff',0,2)+R(22,-4,6,12,'#333',0,2)+ln('M24,-10q-6,-6 0,-11t0,-10M14,-10q-6,-5 0,-9',3,'#555'))+`<path d="M${x-r*.6},${y-r*.6}L${x+r*.6},${y+r*.6}" stroke="#3b3b3b" stroke-width="${r*.22}"/><path d="M${x-r*.61},${y-r*.61}L${x+r*.61},${y+r*.61}" stroke="#D6403A" stroke-width="${r*.15}"/>`;
+P.kul=(x,y,k=1,dolu=1)=>G(x,y,k,(dolu?[-14,-3,9].map((a,i)=>rot(-70+i*28,R(0,-3,15,6,i%2?'#fff':'#E9A35A',1,1.6),a,-9)).join(''):'')+S('M-28,-10H28L20,6H-20Z','#9CC5D6',-3,-2,2.2)+E(0,-10,28,6,dolu?'#8A9298':'#C6E0EA',2.2)+(dolu?'':E(0,-9,17,3.4,'#9CC5D6',1.4)+D('M-22,-14h9v6h-9ZM13,-14h9v6h-9Z','#7FAFC2',1.8))+(dolu?[-14,-2,10].map((a,i)=>rot(-60+i*25,R(0,-3,18,6,i%2?'#fff':'#E9A35A',1,1.6),a,-9)).join(''):''));
+// yan yana paneller: fns w,h alır
+P.sira=(fns,W,H,{ad=10,et,y=0,ust=0}={})=>{const n=fns.length,w=(W-ad*(n+1))/n;return R(0,0,W,H+(et?56:0)+20,'#fff',0,0)+fns.map((f,i)=>A.panel(ad+i*(w+ad),10,w,H,f(w,H))+(et?T(ad+i*(w+ad)+w/2,H+48,et[i],P.ets||28):'')).join('')};
+P.dag=(x,y,w,h,f='#9AA7A0',kar=1)=>S(`M${x-w/2},${y}L${x-w*.2},${y-h*.62}L${x-w*.12},${y-h*.56}L${x},${y-h}L${x+w*.14},${y-h*.6}L${x+w*.22},${y-h*.66}L${x+w/2},${y}Z`,f,-14,0)+(kar?D(`M${x},${y-h}L${x-w*.07},${y-h*.74}L${x-w*.03},${y-h*.78}L${x+w*.01},${y-h*.7}L${x+w*.05},${y-h*.78}L${x+w*.09},${y-h*.74}Z`,'#fff',2):'');
+// kemik
+const KM='#F3E4C0';P.KM=KM;
+P.kemik=(a,b,w=10,f=KM)=>{const L=Math.hypot(b[0]-a[0],b[1]-a[1]),t=Math.atan2(b[1]-a[1],b[0]-a[0])*57.3-90;return rot(t,S(`M${-w*.36},${w*.8}C${-w*1.1},${w*.8} ${-w*1.1},${-w*.5} ${-w*.3},${-w*.3}Q0,0 ${w*.3},${-w*.3}C${w*1.1},${-w*.5} ${w*1.1},${w*.8} ${w*.36},${w*.8}L${w*.36},${L-w*.8}C${w*1.1},${L-w*.8} ${w*1.1},${L+w*.5} ${w*.3},${L+w*.3}Q0,${L} ${-w*.3},${L+w*.3}C${-w*1.1},${L+w*.5} ${-w*1.1},${L-w*.8} ${-w*.36},${L-w*.8}Z`,f,-w*.25,0,2.2),a[0],a[1])};
+P.bz=(p,t)=>{let q=p;while(q.length>1)q=q.slice(1).map((v,i)=>[q[i][0]+(v[0]-q[i][0])*t,q[i][1]+(v[1]-q[i][1])*t]);return q[0]};
+P.omurga=(p,n,boy,dik)=>{let q='';for(let i=0;i<n;i++){const t=(i+.5)/n,[x,y]=P.bz(p,t),u=P.bz(p,Math.min(1,t+.01)),v=P.bz(p,Math.max(0,t-.01));const a=Math.atan2(u[1]-v[1],u[0]-v[0])*57.3,b=boy(t),d=dik(t);q+=rot(a,(d?S(`M${-b*.3},0L${-b*.12},${-d-b*.3}H${b*.3}L${b*.34},0Z`,KM,-1,0,2):'')+RS(-b*.5,-b*.42,b,b*.84,KM,b*.24,-2,-2,2),x,y)}return q};
+P.tas=(x,y,w,h,f,t=1)=>{const r=A.rast(t),j=()=>(r()-.5)*Math.min(w,h)*.22;return S(`M${x+w*.12},${y+j()*.4}Q${x+w*.5},${y+j()*.5} ${x+w*.88},${y+j()*.3}Q${x+w},${y+h*.12} ${x+w+j()*.3},${y+h*.5}Q${x+w},${y+h*.9} ${x+w*.86},${y+h}Q${x+w*.5},${y+h+j()*.4} ${x+w*.12},${y+h}Q${x},${y+h*.9} ${x+j()*.3},${y+h*.5}Q${x},${y+h*.12} ${x+w*.12},${y}Z`,f,-5,-4,2.4)};
+P.elma=(x,y,k=1,f='#D94B45')=>G(x,y,k,S('M0,-22C-8,-30 -26,-28 -26,-8C-26,12 -12,22 0,18C12,22 26,12 26,-8C26,-28 8,-30 0,-22Z',f,-5,-4,2.4)+ln('M0,-22Q0,-32 6,-36',3)+D('M4,-30q12,-10 18,-2q-8,8 -18,2Z','#6DB35A',1.8));
+P.domates=(x,y,k=1)=>G(x,y,k,S('M0,-19C-14,-26 -27,-16 -26,0C-25,16 -10,21 0,20C10,21 25,16 26,0C27,-16 14,-26 0,-19Z','#DE4A3C',-5,-4,2.4)+D('M0,-19L-13,-22L-6,-15L-9,-7L0,-13L9,-7L6,-15L13,-22Z','#5FA552',1.8)+ln('M0,-19V-26',3,'#4C8F3F'));
+P.top=(x,y,r=22)=>ES(x,y,r,r,'#EE8F3F',-4,-4)+ln(`M${x-r},${y}H${x+r}M${x},${y-r}V${y+r}M${x-r*.72},${y-r*.7}Q${x-r*.1},${y} ${x-r*.72},${y+r*.7}M${x+r*.72},${y-r*.7}Q${x+r*.1},${y} ${x+r*.72},${y+r*.7}`,2);
+P.sise=(x,y,k=1,dolu=1)=>G(x,y,k,D('M-16,0V-62Q-16,-74 -8,-78V-88H8V-78Q16,-74 16,-62V0Q0,5 -16,0Z',dolu?'#A9DAF2':'#EFF7FB',2.4)+(dolu?'':'')+ln('M-10,-58V-12',3,'#fff')+RS(-10,-100,20,13,'#3F7FB8',2,-3,0,2.2));
+P.araba=(x,y,k,f='#4F8FCB',yon=1,ic='',cam='#CBE8F6')=>`<g transform="translate(${x},${y}) scale(${k*yon},${k})">`+P.go(0,0,190,10)+S('M-190,-34C-196,-78 -180,-92 -138,-98L-92,-156Q-84,-166 -66,-166H48Q64,-166 74,-154L116,-102C166,-96 188,-84 188,-34Z',f,-6,-8)+D('M-118,-100L-82,-148H-10V-100ZM2,-100V-148H44Q54,-148 60,-140L92,-100Z',cam,2.4)+ln('M-4,-100V-34M-112,-34C-112,-70 -104,-88 -112,-100M96,-100V-60',2.2)+RS(-34,-84,20,6,'#E8EBEE',3)+RS(60,-84,20,6,'#E8EBEE',3)+D('M172,-80q14,4 15,20h-16Z','#FBE28A',2)+D('M-186,-78h12v18h-14Z','#D94B45',2)+RS(-196,-40,392,14,'#C9CDD1',5)+[-112,108].map(a=>O(a,-30,30,'#33393e')+O(a,-30,15,'#C9CDD1',2.2)+ln(`M${a-13},-30h26M${a},-43v26`,2)).join('')+ic+'</g>';
+P.damla=(x,y,k=1)=>G(x,y,k,D('M0,-9C5,-2 6,2 6,5A6,6 0 0 1 -6,5C-6,2 -5,-2 0,-9Z','#8CCBEE',2,'#3F8DBB'));
+module.exports={...Q,A,P,L:{}};
