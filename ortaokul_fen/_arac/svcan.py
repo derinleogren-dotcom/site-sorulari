@@ -76,3 +76,27 @@ def kok(x, y, h=120, n=6, w=70, t=1, renk="#f3e6cc", c="#a98f62", k=5):
 def pencere(x, y, w, h, ic="", c="#ffffff"): 
     i = yid(); return f'<clipPath id="{i}"><rect x="{x}" y="{y}" width="{w}" height="{h}"/></clipPath><g clip-path="url(#{i})">{ic}</g>' + dik(x, y, w, h, "none", 4, K, 20) + dik(x, y, w, h, "none", 4, c, 13)
 def kose(W, H, bol=.68, duvar_="#f3ead9", yer="#d8b48a"): return duvar(W, H, duvar_) + dik(0, H * bol, W, H * (1 - bol), yer, c="none", k=0) + cizgi(0, H * bol, W, H * bol, K, 3)
+def tutel(x, y, don=0, b=1, renk="#5b8fd0", kol=170):
+    """Parmak uçları (x,y)'de birleşen tutan el; kol +x yönüne (don derece) uzanır."""
+    s = kn(f"M120 6L{120+kol} 6", renk, 62, 4) + kn("M96 6L132 6", TEN, 44, 3.5) + yol("M52-20Q84-36 112-20V32Q84 44 54 32Q42 6 52-20z", TEN, k=3.5)
+    s += "".join(kn(f"M{70+i*5} {-14+i*9}Q{34+i*7} {-26+i*13} {18+i*13} {4+i*8}", TEN, 15, 2.8) for i in (2, 1)) + kn("M66-14Q34-32 4-3", TEN, 16, 2.8) + kn("M74 30Q38 36 6 6", TEN, 16, 2.8)
+    return g(s, x, y, b, don)
+def yp_(x, y, l, w, don=0, c="#5fa653", k="#2f6b2a", damar=True, dis=0):
+    """Yaprak: dibi (x,y), ucu yukarı; dis>0 ise dişli kenar."""
+    if dis:
+        P = []
+        for t in (-1, 1):
+            L = [(t * w / 2 * math.sin(math.pi * (i / dis) ** .8) * (1 if j else .84), -l * (i + (0 if j else .25)) / dis) for i in range(dis) for j in (1, 0)]
+            P += L if t < 0 else [(0, -l)] + L[::-1]
+        p = "M" + "L".join(f"{a:.1f} {b_:.1f}" for a, b_ in P) + "z"
+    else: p = f"M0 0C{-w*.7:.0f} {-l*.25:.0f} {-w*.55:.0f} {-l*.75:.0f} 0 {-l}C{w*.55:.0f} {-l*.75:.0f} {w*.7:.0f} {-l*.25:.0f} 0 0z"
+    s = yol(p, c, k, max(2, min(4, l / 28)))
+    if damar: s += yol(f"M0 0V{-l*.9:.0f}" + "".join(f"M0 {-l*f:.0f}L{t*w*.3:.0f} {-l*(f+.16):.0f}" for f in (.2, .4, .6) for t in (-1, 1)), c=k, k=max(1.5, l / 60), op=.55)
+    return g(s, x, y, 1, don)
+def cic(x, y, r, renk="#d9443a", n=6, orta="#f2c53d", kenar=None, don=0, c=K, ic=.3, w=.62):
+    """Önden çiçek; n taç yaprak. kenar: yaprak ucundaki ikinci renk."""
+    s = ""
+    for i in range(n):
+        p = lambda q: f"M0 0C{-r*w*q:.0f} {-r*.35*q:.0f} {-r*w*.8*q:.0f} {-r*q:.0f} 0 {-r*q:.0f}C{r*w*.8*q:.0f} {-r*q:.0f} {r*w*q:.0f} {-r*.35*q:.0f} 0 0z"
+        s += g(yol(p(1), kenar or renk, c, max(2, r / 18)) + (yol(p(.8), renk, "none", 0) if kenar else "") + yol(f"M0 {-r*.25:.0f}V{-r*.7:.0f}", c="#000", k=max(1, r / 30), op=.2), 0, 0, 1, i * 360 / n)
+    return g(s + (el(0, 0, r * ic, renk=orta, c=c, k=max(2, r / 20)) if orta else ""), x, y, 1, don)
