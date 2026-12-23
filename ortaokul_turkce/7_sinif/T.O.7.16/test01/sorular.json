@@ -278,37 +278,38 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Öğretmen, Can'ın kompozisyon planını bir yolculuğa benzetmiş; 1. kutuyu yolun başlangıcı, 5. kutuyu da varış noktası olarak göstermiştir.\n\n<b>Plandaki 1. ve 5. kutuların metindeki bölümleri ve 5. kutunun işlevi hangisinde doğru verilmiştir?</b>",
+   "kok": "Bir öykünün serimi şöyledir: “Hayalî Rasim Usta, panayırın son gecesi için tasvirlerini tek tek yağladı. Çırağı İshak sandalyeleri dizdi.” Bir ressam, öykünün bundan sonraki bölümünü resimlemiştir.\n\n<b>Resimlenen bölüm ve bu bölümde anlatılan durum aşağıdakilerden hangisidir?</b>",
    "secenekler": [
-    "Giriş – sonuç; 5. kutu yazıyı bir yargıyla bağlar.",
-    "Gelişme – giriş; 5. kutu konuyu ilk kez tanıtır.",
-    "Giriş – gelişme; 5. kutu yeni bir olay başlatır.",
-    "Sonuç – giriş; 1. kutu yazının özetidir."
+    "Serim; usta çırağına perdeyi tanıtmaktadır.",
+    "Çözüm; onarılan perdeyle oyun başlamıştır.",
+    "Düğüm; seyirci beklerken perde yırtılmıştır.",
+    "Düğüm; gelen seyirci oyunu beğenmemiştir."
    ],
-   "cevap": "A",
-   "ilke": "Metin; giriş (serim), gelişme (düğüm) ve sonuç (çözüm) bölümlerinden oluşur; her bölümün kendine özgü işlevi vardır.",
-   "veri": "1. kutu konuyu tanıtıyor; 2–4 olayları sıralıyor; 5. kutu günün anlamını bir yargıyla veriyor.",
-   "sonuc": "Başlangıç giriş, varış sonuç bölümüdür; sonuç yazıyı bağlar. Doğru cevap A'dır.",
+   "cevap": "C",
+   "ilke": "Serimden sonra gelen ve çözülmesi gereken sorunu gösteren bölüm düğümdür.",
+   "sonuc": "Resimde perdenin ortasında kocaman bir yırtık vardır, usta başını tutmaktadır, çırak iğne iplik getirmektedir, seyirci beklemektedir. Sorun çıkmış ama çözülmemiştir: düğüm. Doğru cevap C'dir.",
    "celdiriciler": {
-    "B": "Bölümler ters eşlenmiş; 5. kutu konuyu tanıtmaz.",
-    "C": "5. kutuda yeni olay yoktur, değerlendirme vardır.",
-    "D": "1. kutu özet değil, konuya giriştir."
+    "A": "Ustanın ve çırağın görünmesini tanıtım sayar; kişiler tanıtılmış, resimde yeni bir sorun çıkmıştır.",
+    "B": "İğne ipliğe bakıp işin bittiğini sanır; yırtık hâlâ açıktır ve oyun başlamamıştır.",
+    "D": "Bölümü doğru bulur ama sorunu yanlış okur; seyirciler gitmiyor, bekleyerek perdeye bakıyor."
    },
    "beceri": "metnin bölümleri",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K7 metafor",
-   "gorsel": "gorseller/T7_O16_007.png",
+   "gorsel": "gorseller/T7_O16_007_v2.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Can'ın kompozisyon planı: beş numaralı kutu (giriş, üç olay, sonuç yargısı) okla bağlı.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL",
-    "kaynak": "gorseller/T7_O16_007.png"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "no": 7,
    "kod": "T7_O16_007",
    "ogrenme_ciktisi": "T.O.7.16. Metnin bölümlerini belirlemeye yönelik çözümleme yapabilme",
-   "hafta": "1. Tema · 1-6. hafta · metnin bölümleri"
+   "hafta": "1. Tema · 1-6. hafta · metnin bölümleri",
+   "kurgu": "KG15",
+   "baglam_alani": "gölge oyunu öyküsü",
+   "gorsel_islev": "Sorunun ne olduğu ve çözülmediği yalnız resimden anlaşılır.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "orta",
@@ -783,29 +784,38 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "\"Kumbaramda biriken paralarla en sevdiğim kitap setini almak istiyordum. Altı ay boyunca harçlığımın yarısını biriktirdim. Kumbaramı açtığımda param yetmişti ama kitapçıda sınıf arkadaşım Can'ın aynı seti alamadığı için üzgün durduğunu gördüm.\"\n\n<b>Bu öyküye eklenecek en uygun sonuç bölümü hangisidir?</b>",
+   "kok": "“Derenin iki yanındaki köyler, tahta köprünün onarımını birbirinden beklerdi. Bir gece sel köprüyü götürdü.” diye başlayan öykünün çözümü için bir resim seçilmiştir.\n\n<b>Bu resme göre öykünün çözüm bölümü nasıl yazılmalıdır?</b>",
    "secenekler": [
-    "Kitapçı, okulumuzun karşısındaydı.",
-    "Kumbaram kırmızı renkli ve çok güzeldi.",
-    "Seti aldım ve okuduktan sonra Can'a ödünç verdim; birlikte okumak yalnız okumaktan güzeldi.",
-    "Harçlığımı annem her pazartesi verirdi."
+    "İki köy köprüden vazgeçip dereyi sallarla geçmeye başladı.",
+    "Köylerden biri köprüyü yaptı, öteki de kıyıdan onu izledi.",
+    "Sel dinince eski köprünün sağlam kaldığı ortaya çıktı.",
+    "İki köy kendi yakasından başlayıp köprüyü ortada birleştirdi."
    ],
-   "cevap": "C",
-   "ilke": "Metin; giriş (serim), gelişme (düğüm) ve sonuç (çözüm) bölümlerinden oluşur; her bölümün kendine özgü işlevi vardır.",
-   "veri": "Düğümü (Can'ın üzüntüsü) çözen bitiş.",
-   "sonuc": "Doğru cevap C'dir.",
+   "cevap": "D",
+   "ilke": "Çözüm, düğümdeki sorunu gidermeli ve serimde verilen durumla bağ kurmalıdır.",
+   "sonuc": "Serimde köyler işi birbirinden bekliyor, düğümde köprü yıkılıyor. Resimde iki yakadan uzanan yeni tahtalar ortada buluşmak üzeredir. Çözüm, iki köyün birlikte çalışmasıdır. Doğru cevap D'dir.",
    "celdiriciler": {
-    "B": "Ayrıntı: çözüm değil.",
-    "A": "Ayrıntı.",
-    "D": "Ayrıntı."
+    "A": "Suyun üstündeki kalasları sal sanır; kalaslar iki kıyıdaki ayaklara bağlanıyor.",
+    "B": "Tek yakadaki ustalara bakar; resimde iki kıyıda da çalışan insanlar var.",
+    "C": "Köprüyü eski köprü sayar; tahtaların yeni ve açık renkli olduğu, arada boşluk kaldığı görülüyor."
    },
    "beceri": "metnin bölümleri",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K19 sonuç ekleme",
    "no": 19,
    "kod": "T7_O16_019",
    "ogrenme_ciktisi": "T.O.7.16. Metnin bölümlerini belirlemeye yönelik çözümleme yapabilme",
-   "hafta": "1. Tema · 1-6. hafta · metnin bölümleri"
+   "hafta": "1. Tema · 1-6. hafta · metnin bölümleri",
+   "kurgu": "KG5",
+   "baglam_alani": "köprü öyküsü",
+   "gorsel_islev": "Sorunun nasıl çözüldüğü yalnız resimdedir.",
+   "duzeltme": "yenile",
+   "gorsel": "gorseller/T7_O16_019_v2.png",
+   "cizim": {
+    "tur": "sahne",
+    "durum": "cizildi",
+    "cizen": "Gemini/ChatGPT + belge.py"
+   }
   },
   {
    "zorluk": "kolay",

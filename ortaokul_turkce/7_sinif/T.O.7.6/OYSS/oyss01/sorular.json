@@ -10,43 +10,48 @@
   {
    "tur": "açık uçlu",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "sahne",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir ailenin akşam yemeği alışkanlığındaki değişim iki karelik bir karikatürle anlatılmıştır.",
+   "kok": "Bir dergide “Yarış” adıyla yayımlanan bu çizimde söz kullanılmamıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "İki kare arasındaki üç farkı yazınız.",
-     "beklenen": "Telefon var/yok; yemek soğuk/sıcak; aile birbirine dönük değil/dönük (meyve sepeti)",
-     "puan": 6
+     "kok": "<b>Çizimde yarışçıların koşulları arasındaki iki farkı yazınız.</b>",
+     "beklenen": "Birinci kulvarda engeller ve çukur vardır, ikinci kulvar dümdüzdür. Bir çocuk ağır bir çuval taşımaktadır, öbürü yüksüzdür. Ayakkabı farkı da kabul edilir. Kısmi puan: Her doğru fark 3 puandır; yalnız kişilerin görünüşünü anlatan farklar puan almaz.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Birinci kulvarda engeller ve çukur vardır, ikinci kulvar dümdüzdür. Bir çocuk ağır bir çuval taşımaktadır, öbürü yüksüzdür. Ayakkabı farkı da kabul edilir.",
+      "kismi": "Her doğru fark 3 puandır; yalnız kişilerin görünüşünü anlatan farklar puan almaz.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Karikatürün iletisini bir cümleyle yazınız ve ona bir başlık koyunuz.",
-     "beklenen": "Telefonsuz sofra aileyi birleştirir; örnek başlık: Sofradaki Misafir",
-     "puan": 6
+     "kok": "<b>Çizimin iletisini bir cümleyle yazınız ve onu destekleyen ayrıntıyı belirtiniz.</b>",
+     "beklenen": "Eşit olmayan koşullarda yapılan yarış adil değildir. Destekleyen ayrıntı: iki çocuğun aynı çizgiden başlaması ama birinin yük taşıyıp engellerle karşılaşması. Kısmi puan: “Çocuklar yarışıyor.” gibi yalnız olayı söyleyen cevap 1 puan; iletiyi yazıp ayrıntı göstermeyen cevap 4 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Eşit olmayan koşullarda yapılan yarış adil değildir. Destekleyen ayrıntı: iki çocuğun aynı çizgiden başlaması ama birinin yük taşıyıp engellerle karşılaşması.",
+      "kismi": "“Çocuklar yarışıyor.” gibi yalnız olayı söyleyen cevap 1 puan; iletiyi yazıp ayrıntı göstermeyen cevap 4 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Telefon var/yok; yemek soğuk/sıcak; aile birbirine dönük değil/dönük (meyve sepeti); b) Telefonsuz sofra aileyi birleştirir; örnek başlık: Sofradaki Misafir",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a her fark 2; b ileti 3, başlık 3.",
-    "sifir": "Farklar belirlenmemiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "İki kare sofra: 1'de herkesin önünde telefon, yemekten buhar çıkmıyor; 2'de telefon yok, yemek tütüyor, meyve sepeti var, aile birbirine dönük.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T7_O6_OYSS_01",
    "ogrenme_ciktisi": "T.O.7.6. Görselle iletilen anlamı belirleyebilme",
    "hafta": "1. Tema · 1-6. hafta · görselle iletilen anlam",
    "no": 1,
-   "gorsel": "gorseller/T7_O6_V02.png"
+   "gorsel": "gorseller/T7_O6_OYSS_01_v2.png",
+   "gorsel_islev": "Koşul farkları yalnız çizimdedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
