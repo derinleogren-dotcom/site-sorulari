@@ -9,22 +9,22 @@
  "sorular": [
   {
    "mantik": "K2",
-   "zorluk": "kolay",
-   "kok": "Görselde 60 sayısının çarpan ağacı verilmiştir.<br><b>60'ın asal çarpanları aşağıdakilerin hangisinde verilmiştir?</b>",
+   "zorluk": "orta",
+   "kok": "60 sayısının çarpan ağacında asal çarpanlar yeşil dairelerdedir. Nil 60'ı 7 ile çarpıyor ve bulduğu yeni sayının çarpan ağacını da çiziyor.\n\nYeni sayının farklı asal çarpanlarının toplamı kaçtır?",
    "secenekler": [
-    "2, 3 ve 5",
-    "2, 3, 5 ve 15",
-    "1, 2, 3 ve 5",
-    "2, 15 ve 30"
+    "10",
+    "12",
+    "17",
+    "19"
    ],
-   "cevap": "A",
-   "ilke": "Ağacın yapraklarındaki asal sayılar asal çarpanlardır; her biri bir kez yazılır.",
-   "veri": "Yapraklar 2, 2, 3, 5.",
-   "sonuc": "2, 3 ve 5.",
+   "cevap": "C",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "60 = 2<sup>2</sup> × 3 × 5'tir. 7 ile çarpılınca farklı asal çarpanlar 2, 3, 5 ve 7 olur. 2 + 3 + 5 + 7 = 17.",
    "celdiriciler": {
-    "B": "15 asal değildir.",
-    "C": "1 asal değildir.",
-    "D": "15 ve 30 asal değildir."
+    "A": "7 ile çarpmanın yeni bir asal çarpan eklediğini unutur.",
+    "B": "60'ın yeşil dairelerini toplar, 7'yi eklemez.",
+    "D": "Tekrar eden 2'yi iki kez toplar: 2 + 2 + 3 + 5 + 7."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -33,28 +33,33 @@
    "bilesen": "a",
    "no": 1,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · kolay · K2 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K2 · MAT.6.1.3",
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "çarpan ağacı",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K8",
-   "zorluk": "kolay",
-   "kok": "Görselde 84 sayısının çarpan ağacı verilmiş, iki dal soru işaretiyle gösterilmiştir.<br><b>Soru işaretli yerlere yukarıdan aşağıya sırasıyla hangi sayılar gelmelidir?</b>",
+   "zorluk": "orta",
+   "kok": "84 sayısının çarpan ağacında iki daire boş bırakılmıştır. Sude boş daireleri tamamlıyor, sonra ağacın dal uçlarındaki bütün asal sayıları topluyor.\n\nSude'nin bulduğu toplam kaçtır?",
    "secenekler": [
-    "2 ve 3",
-    "2 ve 7",
-    "4 ve 7",
-    "3 ve 7"
+    "5",
+    "9",
+    "12",
+    "14"
    ],
-   "cevap": "B",
-   "ilke": "Her dalda çarpımı üstteki sayıyı veren iki sayı bulunur.",
-   "veri": "42 = 2 × 21; 21 = 3 × 7.",
-   "sonuc": "2 ve 7.",
+   "cevap": "D",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "42 = 2 × 21 ve 21 = 3 × 7 olduğundan boş dairelere 2 ve 7 gelir. Dal uçları 2, 2, 3, 7'dir: 2 + 2 + 3 + 7 = 14.",
    "celdiriciler": {
-    "A": "21 = 3 × 7'yi görmemek.",
-    "C": "4 × 21 = 84 sanmak.",
-    "D": "42 = 3 × 14 sanmak."
+    "A": "Yalnız yazılı olan yeşil daireleri toplar: 2 + 3.",
+    "B": "Yalnız boş dairelere gelen sayıları toplar: 2 + 7.",
+    "C": "Tekrar eden 2'yi yalnız bir kez toplar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -63,28 +68,33 @@
    "bilesen": "a",
    "no": 2,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · kolay · K8 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K8 · MAT.6.1.3",
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "çarpan ağacı",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K8",
    "zorluk": "orta",
-   "kok": "Görselde 90 sayısı bölen merdiveniyle asal çarpanlarına ayrılmaktadır.<br><b>Soldaki ve sağdaki soru işaretli yerlere sırasıyla hangi sayılar gelmelidir?</b>",
+   "kok": "90 sayısı bölen merdiveniyle asal çarpanlarına ayrılmıştır. Ata aynı yöntemle 90'ın iki katı olan sayının merdivenini kuruyor ve çizginin sağına bölenleri yazıyor.\n\nAta çizginin sağına kaç sayı yazar?",
    "secenekler": [
-    "15 ve 3",
-    "9 ve 5",
-    "15 ve 5",
-    "45 ve 5"
+    "3",
+    "4",
+    "5",
+    "6"
    ],
    "cevap": "C",
-   "ilke": "Her satırda sayı, sağdaki asal sayıya bölünerek alt satıra yazılır.",
-   "veri": "45 ÷ 3 = 15; 15 ÷ 3 = 5; 5 ÷ 5 = 1.",
-   "sonuc": "15 ve 5.",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "90 = 2 × 3 × 3 × 5 için sağda 4 sayı vardır. 180 = 2 × 2 × 3 × 3 × 5 olduğundan bir tane 2 eklenir; 5 sayı yazılır.",
    "celdiriciler": {
-    "A": "Son böleni 3 sanmak.",
-    "B": "45'i 5'e bölmek.",
-    "D": "Bölmeyi yapmamak."
+    "A": "Yalnız farklı asal çarpanları sayar: 2, 3, 5.",
+    "B": "Yeni sayının değil, 90'ın bölenlerini sayar.",
+    "D": "İki katı alınca iki yeni bölen geldiğini sanır."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -93,9 +103,14 @@
    "bilesen": "a",
    "no": 3,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K8 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "bölen merdiveni",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K13",
@@ -131,21 +146,21 @@
   {
    "mantik": "K4",
    "zorluk": "orta",
-   "kok": "Görseldeki 1–50 tablosunda eleme işlemi tamamlanırsa çizilmeden kalan sayıların hepsi asal olacaktır.<br><b>1 ile 50 arasında kaç asal sayı vardır?</b>",
+   "kok": "Ece 1–50 tablosunda asal olmayan sayıları çizmeye başlamış, 25, 35 ve 49'u unutmuştur. Bunları da çizdikten sonra tabloya 51–60 satırını ekliyor ve asal olmayanları yine çiziyor.\n\nSonunda tabloda çizilmemiş kaç sayı kalır?",
    "secenekler": [
-    "14",
     "15",
-    "16",
-    "18"
+    "17",
+    "18",
+    "19"
    ],
    "cevap": "B",
-   "ilke": "Eleme 5 ve 7'nin katlarıyla tamamlanır.",
-   "veri": "2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47.",
-   "sonuc": "15.",
+   "ilke": "Asal sayının 1 ve kendisi olmak üzere tam iki böleni vardır; 1 asal değildir.",
+   "veri": "",
+   "sonuc": "1–50 arasında 15 asal sayı kalır. 51–60 arasında yalnız 53 ve 59 asaldır. 15 + 2 = 17 sayı çizilmemiş kalır.",
    "celdiriciler": {
-    "A": "Bir asalı atlamak.",
-    "C": "1'i de saymak.",
-    "D": "25, 35, 49'u da saymak."
+    "A": "Yalnız 1–50 arasındaki asal sayıları sayar.",
+    "C": "57'yi asal sanır; 57 = 3 × 19'dur.",
+    "D": "51 ve 57'yi asal sanır, ikisini de çizmez."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -154,9 +169,14 @@
    "bilesen": "a",
    "no": 5,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K4 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "asal sayı tablosu",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K2",
@@ -190,22 +210,22 @@
   },
   {
    "mantik": "K4",
-   "zorluk": "kolay",
-   "kok": "Görselde sekiz sayı kartı verilmiştir.<br><b>Bu kartlardan kaç tanesinde asal sayı yazılıdır?</b>",
+   "zorluk": "orta",
+   "kok": "Doruk sekiz kartı ikiye ayırıyor: asal sayı yazan kartlar ve bileşik sayı yazan kartlar. Bileşik sayıların hepsinde ortak olan bir asal çarpan bulunduğunu fark ediyor.\n\nBu asal çarpan kaçtır?",
    "secenekler": [
     "3",
-    "4",
     "5",
-    "6"
+    "7",
+    "9"
    ],
-   "cevap": "B",
-   "ilke": "Yalnız iki böleni olan sayılar asaldır.",
-   "veri": "2, 17, 23, 29 asal; 9, 15, 21, 27 bileşik.",
-   "sonuc": "4.",
+   "cevap": "A",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "Bileşik kartlar 9, 15, 21 ve 27'dir. 9 = 3 × 3, 15 = 3 × 5, 21 = 3 × 7, 27 = 3 × 9 olduğundan ortak asal çarpan 3'tür.",
    "celdiriciler": {
-    "A": "2'yi saymamak.",
-    "C": "Bir tek bileşiği asal sanmak.",
-    "D": "Tek sayıları asal sanmak."
+    "B": "Yalnız 15'in çarpanlarına bakar.",
+    "C": "Yalnız 21'in çarpanlarına bakar.",
+    "D": "9'u asal sanır; 15 ve 21, 9'a bölünmez."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -214,39 +234,49 @@
    "bilesen": "a",
    "no": 7,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · kolay · K4 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K4 · MAT.6.1.3",
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG14",
+   "baglam_alani": "sayı kartları",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K3",
    "zorluk": "orta",
-   "kok": "Görselde sekiz sayı kartı verilmiştir.<br><b>Aşağıdaki kartlardan hangisindeki sayı asal <u>değildir</u>?</b>",
+   "kok": "Asya sekiz karttan asal sayı yazanları ayırıyor. Bunlardan ikisini seçip topluyor ve toplamın da asal sayı olmasını istiyor.\n\nAsya bu koşula uyan kaç farklı kart ikilisi bulur?",
    "secenekler": [
-    "17",
-    "21",
-    "23",
-    "29"
+    "1",
+    "2",
+    "3",
+    "6"
    ],
    "cevap": "B",
-   "ilke": "Bileşik sayının 1 ve kendisinden başka böleni vardır.",
-   "veri": "21 = 3 × 7.",
-   "sonuc": "21.",
+   "ilke": "Asal sayının 1 ve kendisi olmak üzere tam iki böleni vardır; 1 asal değildir.",
+   "veri": "",
+   "sonuc": "Asal kartlar 2, 17, 23, 29'dur. İki tek asalın toplamı çift olur. 2 + 17 = 19 ve 2 + 29 = 31 asaldır, 2 + 23 = 25 değildir. 2 ikili vardır.",
    "celdiriciler": {
-    "A": "Asal.",
-    "C": "Asal.",
-    "D": "Asal."
+    "A": "2 + 29 toplamının asal olduğunu gözden kaçırır.",
+    "C": "2 ile her asal sayının toplamını asal sanır; 25 bileşiktir.",
+    "D": "Toplama bakmadan bütün ikilileri sayar."
    },
-   "kok_tipi": "olumsuz",
+   "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.1.3/M613_G06.png",
    "bilesen": "a",
    "no": 8,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K3 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "kart ikilileri",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K13",
@@ -281,22 +311,22 @@
   },
   {
    "mantik": "K4",
-   "zorluk": "kolay",
-   "kok": "<b>Görseldeki çarpma işleminde soru işareti yerine hangi sayı gelmelidir?</b>",
+   "zorluk": "orta",
+   "kok": "Kartlardaki asal sayılar çarpılıp sonuç yazılacaktır. Oyunun kuralına göre oyuncu çarpma yapmadan önce kartlardan birini çıkarıyor ve kalanları çarpıyor.\n\nOyuncu en çok kaç bulabilir?",
    "secenekler": [
     "12",
+    "20",
     "30",
-    "60",
-    "120"
+    "60"
    ],
    "cevap": "C",
-   "ilke": "Asal çarpanlar çarpılarak sayı bulunur.",
-   "veri": "2 × 2 × 3 × 5.",
-   "sonuc": "60.",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "Sonucun en büyük olması için en küçük sayı, yani 2 çıkarılır. Kalanlar 2 × 3 × 5 = 30 eder.",
    "celdiriciler": {
-    "A": "Toplamı almak (2 + 2 + 3 + 5).",
-    "B": "Bir 2'yi unutmak.",
-    "D": "Bir 2 fazla almak."
+    "A": "En büyük kart olan 5'i çıkarır.",
+    "B": "3 yazan kartı çıkarıp kalanları çarpar.",
+    "D": "Kart çıkarmadan dört sayıyı da çarpar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -305,9 +335,14 @@
    "bilesen": "a",
    "no": 10,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · kolay · K4 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K4 · MAT.6.1.3",
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG13",
+   "baglam_alani": "çarpma kartları",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K5",
@@ -343,21 +378,21 @@
   {
    "mantik": "K4",
    "zorluk": "orta",
-   "kok": "<b>Görselde verilen ifadenin değeri kaçtır?</b>",
+   "kok": "Bir sayının asal çarpanlarına ayrılmış biçimi karttadır. Poyraz kartı defterine geçirirken 2'nin üssünü yanlışlıkla bir eksik yazıyor ve bu hatalı biçimin değerini hesaplıyor.\n\nPoyraz'ın bulduğu değer doğru değerden kaç eksiktir?",
    "secenekler": [
     "30",
     "60",
     "90",
     "120"
    ],
-   "cevap": "D",
-   "ilke": "Üslü ifade önce hesaplanır: 2³ = 8.",
-   "veri": "8 × 3 × 5.",
-   "sonuc": "120.",
+   "cevap": "B",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "2<sup>3</sup> × 3 × 5 = 8 × 15 = 120'dir. Üs 2 olunca 2<sup>2</sup> × 3 × 5 = 60 bulunur. 120 − 60 = 60 eksiktir.",
    "celdiriciler": {
-    "A": "Üssü yok saymak.",
-    "B": "2³'ü 4 almak.",
-    "C": "2³'ü 6 almak (2 × 3)."
+    "A": "2<sup>3</sup>'ü 2 × 3 = 6 olarak hesaplar: 90 − 60.",
+    "C": "2<sup>3</sup>'ü 6 alıp yalnız ilk değeri yazar.",
+    "D": "Farkı değil, karttaki sayının değerini yazar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -366,28 +401,33 @@
    "bilesen": "a",
    "no": 12,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K4 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "üslü yazım",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K8",
    "zorluk": "orta",
-   "kok": "Görseldeki sayı doğrusunda 0 ile 30 arasındaki asal sayılar işaretlenmiş, ikisi soru işaretiyle gösterilmiştir.<br><b>Soru işaretli sayılar hangileridir?</b>",
+   "kok": "0–30 sayı doğrusunda asal sayılar noktalarla işaretlenmiş, iki noktanın üstüne soru işareti konmuştur. Ulaş bu iki sayıyı buluyor ve ikisinin tam ortasındaki sayıyı asal çarpanlarına ayırıyor.\n\nUlaş aşağıdakilerden hangisini yazar?",
    "secenekler": [
-    "13 ve 23",
-    "13 ve 21",
-    "15 ve 23",
-    "11 ve 23"
+    "2 × 3<sup>2</sup>",
+    "2<sup>2</sup> × 3",
+    "2 × 9",
+    "2<sup>2</sup> × 5"
    ],
    "cevap": "A",
-   "ilke": "Asal sayılar sırayla yazılır.",
-   "veri": "11'den sonra 13; 19'dan sonra 23.",
-   "sonuc": "13 ve 23.",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "Soru işaretli sayılar 13 ve 23'tür; tam ortalarında 18 vardır. 18 = 2 × 3 × 3 = 2 × 3<sup>2</sup> olur.",
    "celdiriciler": {
-    "B": "21 = 3 × 7.",
-    "C": "15 = 3 × 5.",
-    "D": "11 zaten işaretli."
+    "B": "Üssü yanlış çarpanın üstüne yazar; bu çarpım 12 eder.",
+    "C": "9'un asal olmadığını, 3 × 3 olduğunu görmez.",
+    "D": "İkinci sayıyı 27 sanıp ortadaki sayıyı 20 bulur."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -396,71 +436,84 @@
    "bilesen": "a",
    "no": 13,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K8 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "sayı doğrusunda asallar",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K7",
    "zorluk": "orta",
-   "kok": "Görseldeki grafikte 1–50 arasındaki sayıların onluk aralıklarındaki asal sayı adetleri verilmiştir.<br><b>Asal sayı adedi en az olan aralıklar hangileridir?</b>",
+   "kok": "Grafik, 1–50 arasındaki onluk aralıklarda kaç asal sayı bulunduğunu gösteriyor. Öykü grafiğe 51–60 aralığının sütununu da ekliyor.\n\nYeni grafikte en kısa boydaki sütunların sayısı kaç olur?",
    "secenekler": [
-    "21–30 ve 31–40",
-    "Yalnız 21–30",
-    "1–10 ve 11–20",
-    "Yalnız 41–50"
+    "1",
+    "2",
+    "3",
+    "4"
    ],
-   "cevap": "A",
-   "ilke": "Sütunlar karşılaştırılır.",
-   "veri": "4, 4, 2, 2, 3.",
-   "sonuc": "21–30 ve 31–40.",
+   "cevap": "C",
+   "ilke": "Asal sayının 1 ve kendisi olmak üzere tam iki böleni vardır; 1 asal değildir.",
+   "veri": "",
+   "sonuc": "51–60 arasında 53 ve 59 asaldır; yeni sütun 2 birimdir. 21–30 ve 31–40 sütunları da 2 birimdir. En kısa 3 sütun vardır.",
    "celdiriciler": {
-    "B": "Eşit sütunu görmemek.",
-    "C": "En çok olanları seçmek.",
-    "D": "Yanlış okuma."
+    "A": "Yalnız yeni eklenen sütunu en kısa sanır.",
+    "B": "Yeni sütunu katmadan ilk grafiğe bakar.",
+    "D": "41–50 aralığının sütununu da en kısalara katar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
-   "kalip": "grafikli",
+   "kalip": "bağlam+grafikli",
    "uyaran": "grafik",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.1.3/M613_G12.png",
    "bilesen": "a",
    "no": 14,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · grafik · orta · K7 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "asal sayı grafiği",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K2",
    "zorluk": "orta",
-   "kok": "Görseldeki grafikte 1–50 arasındaki sayıların onluk aralıklarındaki asal sayı adetleri verilmiştir.<br><b>41–50 aralığındaki asal sayılar aşağıdakilerin hangisinde verilmiştir?</b>",
+   "kok": "Grafikte 1–50 arasındaki sayıların onluk aralıklarında kaç asal sayı olduğu gösterilmiştir. Kaan bu grafiği kullanarak 1'den 50'ye kadar kaç bileşik sayı bulunduğunu hesaplıyor.\n\nKaan'ın bulması gereken sayı kaçtır?",
    "secenekler": [
-    "41, 43 ve 49",
-    "43, 47 ve 49",
-    "41, 43 ve 47",
-    "41, 47 ve 49"
+    "15",
+    "33",
+    "34",
+    "35"
    ],
    "cevap": "C",
-   "ilke": "Grafikte bu aralıkta 3 asal sayı vardır.",
-   "veri": "49 = 7 × 7.",
-   "sonuc": "41, 43, 47.",
+   "ilke": "Asal sayının 1 ve kendisi olmak üzere tam iki böleni vardır; 1 asal değildir.",
+   "veri": "",
+   "sonuc": "Asal sayı adedi 4 + 4 + 2 + 2 + 3 = 15'tir. 1 ne asal ne bileşiktir. 50 − 15 − 1 = 34 bileşik sayı vardır.",
    "celdiriciler": {
-    "A": "49 bileşik.",
-    "B": "49 bileşik.",
-    "D": "49 bileşik."
+    "A": "Bileşik değil, asal sayıların sayısını yazar.",
+    "B": "2'yi de bileşik ya da asal saymayıp çıkarır.",
+    "D": "1'i bileşik sayı kabul eder: 50 − 15."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
-   "kalip": "grafikli",
+   "kalip": "bağlam+grafikli",
    "uyaran": "grafik",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.1.3/M613_G12.png",
    "bilesen": "a",
    "no": 15,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · grafik · orta · K2 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG3",
+   "baglam_alani": "asal sayı grafiği",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K4",
@@ -494,22 +547,22 @@
   },
   {
    "mantik": "K10",
-   "zorluk": "kolay",
-   "kok": "Görselde iki öğrencinin 10'a kadar olan asal sayıları yazdığı defterler verilmiştir.<br><b>Hangi öğrenci asal sayıları doğru yazmıştır?</b>",
+   "zorluk": "orta",
+   "kok": "İki öğrenci 10'a kadar olan asal sayıları defterine yazmıştır; defterlerden birinde hata vardır. Hatayı yapan öğrenci, aynı yanılgıyla 1'den 20'ye kadar olan asal sayıları listeliyor.\n\nBu öğrencinin listesinde kaç sayı bulunur?",
    "secenekler": [
-    "II; 1 asal sayı değildir.",
-    "I; 1 de asal sayıdır.",
-    "İkisi de doğrudur.",
-    "İkisi de yanlıştır; 9 da asaldır."
+    "5",
+    "8",
+    "9",
+    "10"
    ],
-   "cevap": "A",
-   "ilke": "Asal sayının tam iki böleni vardır; 1'in tek böleni vardır.",
-   "veri": "2, 3, 5, 7.",
-   "sonuc": "II.",
+   "cevap": "C",
+   "ilke": "Asal sayının 1 ve kendisi olmak üzere tam iki böleni vardır; 1 asal değildir.",
+   "veri": "",
+   "sonuc": "I. defterde 1 asal sayılmıştır. 20'ye kadar 2, 3, 5, 7, 11, 13, 17, 19 olmak üzere 8 asal vardır; 1 de yazılınca 9 sayı olur.",
    "celdiriciler": {
-    "B": "1 asal değildir.",
-    "C": "I'de 1 fazladır.",
-    "D": "9 = 3 × 3."
+    "A": "Yalnız defterdeki 10'a kadar olan sayıları sayar.",
+    "B": "Yanılgıyı uygulamaz, asal sayıları hatasız sayar.",
+    "D": "1'in yanında 9'un da listeye girdiğini sanır."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -518,28 +571,33 @@
    "bilesen": "b",
    "no": 17,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · kolay · K10 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K10 · MAT.6.1.3",
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG4",
+   "baglam_alani": "defterdeki yanılgı",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K2",
-   "zorluk": "kolay",
-   "kok": "Görselde 72 sayısının çarpan ağacı verilmiştir.<br><b>72'nin asal çarpanlarına ayrılmış biçimi aşağıdakilerden hangisidir?</b>",
+   "zorluk": "orta",
+   "kok": "72 sayısının çarpan ağacı turuncu dairelerdeki asal sayılarla sona eriyor. Rüzgâr 72'nin iki katı olan sayıyı, yeni bir ağaç çizmeden asal çarpanlarına ayırmak istiyor.\n\nRüzgâr hangi sonuca ulaşmalıdır?",
    "secenekler": [
-    "2² × 3³",
-    "2³ × 3²",
-    "2 × 3²",
-    "2³ × 3"
+    "2<sup>4</sup> × 3<sup>2</sup>",
+    "2<sup>6</sup> × 3<sup>4</sup>",
+    "4<sup>3</sup> × 3<sup>2</sup>",
+    "2<sup>3</sup> × 3<sup>3</sup>"
    ],
-   "cevap": "B",
-   "ilke": "Aynı asal çarpanlar üslü yazılır.",
-   "veri": "2, 2, 2, 3, 3.",
-   "sonuc": "2³ × 3².",
+   "cevap": "A",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "Ağaca göre 72 = 2 × 2 × 2 × 3 × 3 = 2<sup>3</sup> × 3<sup>2</sup>'dir. İki katı alınınca bir tane daha 2 gelir: 2<sup>4</sup> × 3<sup>2</sup> = 144.",
    "celdiriciler": {
-    "A": "Üsleri karıştırmak.",
-    "C": "2'leri tek saymak.",
-    "D": "Bir 3'ü unutmak."
+    "B": "İki katını almak için bütün üsleri iki katına çıkarır.",
+    "C": "2 ile çarparken tabandaki 2'yi 4 yapar.",
+    "D": "Yeni çarpanı 2'ye değil, 3'e ekler."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -548,28 +606,33 @@
    "bilesen": "a",
    "no": 18,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · kolay · K2 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K2 · MAT.6.1.3",
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "çarpan ağacı",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K8",
    "zorluk": "orta",
-   "kok": "Görselde 150 sayısının çarpan ağacı verilmiş, üç yer soru işaretiyle gösterilmiştir.<br><b>Soru işaretli yerlere soldan sağa sırasıyla hangi sayılar gelmelidir?</b>",
+   "kok": "150 sayısının çarpan ağacında üç daire boştur. Lina daireleri tamamlıyor ve yalnız asal sayı yazan daireleri boyuyor. Sonra boyadığı dairelerdeki sayıları topluyor.\n\nLina'nın bulduğu toplam kaçtır?",
    "secenekler": [
-    "2, 5 ve 15",
-    "3, 5 ve 25",
-    "2, 3 ve 25",
-    "2, 3 ve 15"
+    "10",
+    "15",
+    "30",
+    "40"
    ],
-   "cevap": "C",
-   "ilke": "Her dalın çarpımı üstteki sayıdır.",
-   "veri": "150 = 2 × 75; 75 = 3 × 25; 25 = 5 × 5.",
-   "sonuc": "2, 3, 25.",
+   "cevap": "B",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "150 = 2 × 75, 75 = 3 × 25, 25 = 5 × 5'tir. Asal olanlar 2, 3, 5, 5'tir: 2 + 3 + 5 + 5 = 15.",
    "celdiriciler": {
-    "A": "75 = 5 × 15 sanmak; ama alt dallar 5 ve 5.",
-    "B": "150 = 3 × 50 almak.",
-    "D": "25 yerine 15."
+    "A": "Tekrar eden 5'i yalnız bir kez toplar.",
+    "C": "Yalnız boş dairelere gelen sayıları toplar: 2 + 3 + 25.",
+    "D": "Asal olmayan 25'i de toplama katar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -578,28 +641,33 @@
    "bilesen": "a",
    "no": 19,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K8 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "çarpan ağacı",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K4",
    "zorluk": "orta",
-   "kok": "Görselde 126 sayısı bölen merdiveniyle asal çarpanlarına ayrılmıştır.<br><b>126'nın farklı asal çarpanlarının toplamı kaçtır?</b>",
+   "kok": "126 sayısı bölen merdiveniyle asal çarpanlarına ayrılmıştır. Toprak, çizginin sağındaki dört sayıdan ikisini seçip çarpıyor ve 126'nın yeni çarpanlarını buluyor.\n\nToprak bu yolla iki basamaklı kaç farklı çarpan bulabilir?",
    "secenekler": [
-    "7",
-    "12",
-    "14",
-    "15"
+    "2",
+    "3",
+    "4",
+    "6"
    ],
-   "cevap": "B",
-   "ilke": "Farklı asal çarpanlar birer kez toplanır.",
-   "veri": "2, 3, 7.",
-   "sonuc": "12.",
+   "cevap": "A",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "Sağdaki sayılar 2, 3, 3, 7'dir. Çarpımlar 2 × 3 = 6, 3 × 3 = 9, 2 × 7 = 14, 3 × 7 = 21'dir. İki basamaklı olanlar 14 ve 21'dir.",
    "celdiriciler": {
-    "A": "Yalnız en büyüğü almak.",
-    "C": "İşlem hatası.",
-    "D": "3'ü iki kez toplamak (2 + 3 + 3 + 7)."
+    "B": "3 × 7 çarpımını iki 3 için ayrı ayrı sayar.",
+    "C": "Tek basamaklı olan 6 ve 9'u da sayar.",
+    "D": "Dört sayının bütün ikililerini çarpıma bakmadan sayar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -608,28 +676,33 @@
    "bilesen": "a",
    "no": 20,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K4 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "bölen merdiveni",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K8",
    "zorluk": "orta",
-   "kok": "Görselde 220 sayısı bölen merdiveniyle asal çarpanlarına ayrılmaktadır.<br><b>110'un yanındaki ve 5'in solundaki soru işaretli yerlere sırasıyla hangi sayılar gelmelidir?</b>",
+   "kok": "220 sayısı bölen merdiveniyle asal çarpanlarına ayrılmış, iki yer boş bırakılmıştır. Alp boşlukları dolduruyor ve çizginin solundaki sayılardan 5'in katı olanları daire içine alıyor.\n\nAlp kaç sayıyı daire içine alır?",
    "secenekler": [
-    "5 ve 22",
-    "2 ve 11",
-    "10 ve 55",
-    "2 ve 55"
+    "2",
+    "3",
+    "4",
+    "5"
    ],
-   "cevap": "D",
-   "ilke": "Her satırda sayı sağdaki asala bölünür.",
-   "veri": "110 ÷ 2 = 55; 55 ÷ 5 = 11.",
-   "sonuc": "2 ve 55.",
+   "cevap": "B",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "110 ÷ 2 = 55 olduğundan soldaki sayılar 220, 110, 55, 11 ve 1'dir. 5'in katı olanlar 220, 110 ve 55'tir; 3 sayı.",
    "celdiriciler": {
-    "A": "Sırayı karıştırmak.",
-    "B": "55 yerine 11.",
-    "C": "10 asal değildir."
+    "A": "Boş yere gelen 55'i hesaba katmaz.",
+    "C": "11'i de 5'in katı sayar.",
+    "D": "Soldaki bütün sayıları daire içine alır."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -638,28 +711,33 @@
    "bilesen": "a",
    "no": 21,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K8 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "bölen merdiveni",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K2",
-   "zorluk": "kolay",
-   "kok": "Görselde 31 sayaç (I) ve 32 sayacın iki farklı dizilişi (II ve III) verilmiştir.<br><b>Buna göre aşağıdakilerden hangisi doğrudur?</b>",
+   "zorluk": "orta",
+   "kok": "31 sayaç yalnız tek sıra hâlinde dizilebilmiş, 32 sayaç ise başka dikdörtgenler de oluşturmuştur. Demir, 31 sayacın yanına birkaç sayaç ekliyor ve yeni sayının da yalnız tek sıra hâlinde dizilebildiğini görüyor.\n\nDemir kaç sayaç eklemiş olabilir?",
    "secenekler": [
-    "31 asaldır, 32 bileşiktir.",
-    "31 ve 32 asaldır.",
-    "31 bileşik, 32 asaldır.",
-    "İkisi de bileşiktir."
+    "2",
+    "4",
+    "5",
+    "6"
    ],
-   "cevap": "A",
-   "ilke": "Tek sıralı dikdörtgen dışında dizilemeyen sayı asaldır.",
-   "veri": "32 = 4 × 8 = 2 × 16.",
-   "sonuc": "31 asal, 32 bileşik.",
+   "cevap": "D",
+   "ilke": "Asal sayının 1 ve kendisi olmak üzere tam iki böleni vardır; 1 asal değildir.",
+   "veri": "",
+   "sonuc": "Yalnız tek sıra dizilebilen sayı asaldır. 33, 35 ve 36 bileşiktir. 31 + 6 = 37 asaldır; 6 sayaç eklenmiştir.",
    "celdiriciler": {
-    "B": "32 farklı dizilebilir.",
-    "C": "Ters okuma.",
-    "D": "31 yalnız tek sıra."
+    "A": "33 = 3 × 11 olduğunu gözden kaçırır.",
+    "B": "35 = 5 × 7 olduğunu gözden kaçırır.",
+    "C": "36'nın pek çok dikdörtgene dizilebildiğini görmez."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -668,9 +746,14 @@
    "bilesen": "b",
    "no": 22,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · kolay · K2 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K2 · MAT.6.1.3",
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG10",
+   "baglam_alani": "sayaç dizme",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K13",
@@ -706,21 +789,21 @@
   {
    "mantik": "K2",
    "zorluk": "orta",
-   "kok": "Görselde dört kapının numarası verilmiştir.<br><b>Hangi kapının numarası asal sayıdır?</b>",
+   "kok": "Dört kapıdan yalnız birinin numarası asal sayıdır. Bekçi öteki üç kapının üstüne, kapı numarasının en küçük asal çarpanını yazıyor.\n\nBekçinin yazdığı üç sayının toplamı kaçtır?",
    "secenekler": [
-    "51",
-    "53",
-    "57",
-    "91"
+    "9",
+    "10",
+    "13",
+    "66"
    ],
-   "cevap": "B",
-   "ilke": "Bölünebilme kurallarıyla küçük asallara bölünme denetlenir.",
-   "veri": "51 = 3 × 17; 57 = 3 × 19; 91 = 7 × 13.",
-   "sonuc": "53.",
+   "cevap": "C",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "51 = 3 × 17, 57 = 3 × 19, 91 = 7 × 13'tür; 53 asaldır. En küçük asal çarpanlar 3, 3 ve 7'dir: 3 + 3 + 7 = 13.",
    "celdiriciler": {
-    "A": "5 + 1 = 6 → 3'e bölünür.",
-    "C": "5 + 7 = 12 → 3'e bölünür.",
-    "D": "91 = 7 × 13."
+    "A": "91'in de 3'e bölündüğünü sanır: 3 + 3 + 3.",
+    "B": "İki kapıda da 3 yazdığını görmeyip bir kez toplar.",
+    "D": "Asal olan 53'ü de toplama katar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -729,14 +812,19 @@
    "bilesen": "a",
    "no": 24,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K2 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "kapı numaraları",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K7",
-   "zorluk": "zor",
-   "kok": "Görseldeki kartlarda dört çarpma işlemi verilmiştir.<br><b>Sonucu en büyük olan kart hangisidir?</b>",
+   "zorluk": "orta",
+   "kok": "Dört kartta asal sayıların çarpımları yazılıdır. Defne, içinde 5 bulunan her kartta 5'i silip yerine 7 yazıyor ve sonuçların ne kadar arttığını karşılaştırıyor.\n\nHangi kartın sonucu en çok artar?",
    "secenekler": [
     "A kartı",
     "B kartı",
@@ -744,13 +832,13 @@
     "C kartı"
    ],
    "cevap": "D",
-   "ilke": "Çarpımlar hesaplanıp karşılaştırılır.",
-   "veri": "A 90, B 84, C 105, D 40.",
-   "sonuc": "C.",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "5 yerine 7 gelince sonuç, öbür çarpanların 2 katı kadar artar. A: 2 × 18 = 36, C: 2 × 21 = 42, D: 2 × 8 = 16 artar; B değişmez. En çok C artar.",
    "celdiriciler": {
-    "A": "90.",
-    "B": "84.",
-    "C": "Çarpan sayısı en çok olanı seçmek."
+    "A": "En çok sayıda çarpan bulunan kartlardan birini seçer.",
+    "B": "Üzerinde zaten 7 yazan kartı seçer; bu kart değişmez.",
+    "C": "En küçük sonucun en çok artacağını sanır."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -759,9 +847,14 @@
    "bilesen": "b",
    "no": 25,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · zor · K7 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K7 · MAT.6.1.3",
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "çarpım kartları",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K6",
@@ -795,22 +888,22 @@
   },
   {
    "mantik": "K8",
-   "zorluk": "kolay",
-   "kok": "Görseldeki sayı doğrusunda 40 ile 60 arasındaki asal sayılar işaretlenmiş, ikisi soru işaretiyle gösterilmiştir.<br><b>Soru işaretli sayılar hangileridir?</b>",
+   "zorluk": "orta",
+   "kok": "40–60 sayı doğrusunda asal sayılar noktalarla gösterilmiş, ikisinin yerine soru işareti konmuştur. Mira, aralarındaki fark 6 olan işaretli sayıları yaylarla birleştiriyor.\n\nMira kaç yay çizer?",
    "secenekler": [
-    "43 ve 51",
-    "45 ve 53",
-    "43 ve 53",
-    "41 ve 53"
+    "1",
+    "3",
+    "4",
+    "5"
    ],
-   "cevap": "C",
-   "ilke": "Asal sayılar sırayla bulunur.",
-   "veri": "41'den sonra 43; 47'den sonra 53.",
-   "sonuc": "43 ve 53.",
+   "cevap": "B",
+   "ilke": "Asal sayının 1 ve kendisi olmak üzere tam iki böleni vardır; 1 asal değildir.",
+   "veri": "",
+   "sonuc": "İşaretli sayılar 41, 43, 47, 53 ve 59'dur. Farkı 6 olanlar 41–47, 47–53 ve 53–59'dur; 3 yay çizilir.",
    "celdiriciler": {
-    "A": "51 = 3 × 17.",
-    "B": "45 = 5 × 9.",
-    "D": "41 işaretli."
+    "A": "Soru işaretli sayıları kullanmaz, yalnız 41–47'yi birleştirir.",
+    "C": "43 ile 49'u da birleştirir, 49'u asal sanır.",
+    "D": "Yay sayısı yerine işaretli sayı adedini yazar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -819,59 +912,68 @@
    "bilesen": "a",
    "no": 27,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · kolay · K8 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K8 · MAT.6.1.3",
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "sayı doğrusunda asallar",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K8",
    "zorluk": "orta",
-   "kok": "Görseldeki grafikte 1–50 arasındaki onluk aralıklarda bulunan asal sayı adetleri verilmiş, bir sütun soru işaretiyle gösterilmiştir.<br><b>Soru işaretli sütunun değeri kaçtır?</b>",
+   "kok": "Grafikte 1–50 arasındaki onluk aralıkların asal sayı adetleri gösterilmiş, bir sütun çizilmemiştir. Baran önce eksik sütunu tamamlıyor, sonra bütün sütunların değerlerini topluyor.\n\nBaran kaç bulur?",
    "secenekler": [
-    "1",
-    "2",
-    "3",
-    "4"
+    "13",
+    "15",
+    "16",
+    "17"
    ],
    "cevap": "B",
-   "ilke": "21–30 arasındaki asal sayılar sayılır.",
-   "veri": "23 ve 29.",
-   "sonuc": "2.",
+   "ilke": "Asal sayının 1 ve kendisi olmak üzere tam iki böleni vardır; 1 asal değildir.",
+   "veri": "",
+   "sonuc": "21–30 arasında 23 ve 29 asaldır; eksik sütun 2'dir. 4 + 4 + 2 + 2 + 3 = 15 bulunur.",
    "celdiriciler": {
-    "A": "Birini atlamak.",
-    "C": "27'yi asal sanmak.",
-    "D": "21 ve 27'yi de saymak."
+    "A": "Çizilmemiş sütunu tamamlamadan toplar.",
+    "C": "Eksik aralıkta 27'yi de asal sayar.",
+    "D": "Eksik aralıkta 21 ve 27'yi de asal sayar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
-   "kalip": "grafikli",
+   "kalip": "bağlam+grafikli",
    "uyaran": "grafik",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.1.3/M613_G25.png",
    "bilesen": "a",
    "no": 28,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · grafik · orta · K8 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "asal sayı grafiği",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K4",
    "zorluk": "orta",
-   "kok": "Görseldeki lambalardan sarı olanlar yanmaktadır.<br><b>Yanan lambalardaki sayıların çarpımı kaçtır?</b>",
+   "kok": "Üzerinde asal sayı yazan beş lambadan sarı renkli olanlar yanmaktadır. Işıkçı sönük lambalardan birini daha yakıyor ve yanan bütün lambalardaki sayıları çarpıyor.\n\nIşıkçı en az kaç bulabilir?",
    "secenekler": [
-    "14",
-    "30",
+    "17",
     "70",
-    "210"
+    "210",
+    "770"
    ],
    "cevap": "C",
-   "ilke": "Yanan lambalar 2, 5, 7.",
-   "veri": "2 × 5 × 7.",
-   "sonuc": "70.",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "Yanan lambalar 2, 5 ve 7'dir. En küçük çarpım için 3 yazan lamba yakılır: 2 × 3 × 5 × 7 = 210.",
    "celdiriciler": {
-    "A": "Yalnız 2 ve 7.",
-    "B": "2, 3, 5 almak.",
-    "D": "Bütün tek basamaklı lambalar."
+    "A": "Yanan lambalardaki sayıları çarpmak yerine toplar.",
+    "B": "Yeni bir lamba yakmadan çarpma yapar.",
+    "D": "Sönük lambalardan büyük sayı yazanı yakar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -880,9 +982,14 @@
    "bilesen": "a",
    "no": 29,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K4 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG13",
+   "baglam_alani": "lamba oyunu",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K5",
@@ -946,53 +1053,57 @@
   },
   {
    "mantik": "K13",
-   "zorluk": "kolay",
-   "kok": "Görselde Emre ve Defne'nin asal sayılarla ilgili görüşleri verilmiştir.<br><b>Bu görüşlerle ilgili aşağıdakilerden hangisi doğrudur?</b>",
+   "zorluk": "orta",
+   "kok": "Emre ile Defne asal sayılar hakkında birer görüş yazmıştır. Öğretmen, yanlış görüşü yazan öğrenciye doğru gerekçeyi açıklamak istiyor.\n\nÖğretmenin açıklaması aşağıdakilerden hangisi olmalıdır?",
    "secenekler": [
-    "Yalnız Emre haklıdır.",
-    "İkisi de haklıdır.",
-    "İkisi de yanılmaktadır; en küçük asal sayı 1'dir.",
-    "Yalnız Defne haklıdır; asal sayıların tam iki böleni vardır, 1'in ise tek böleni vardır."
+    "1 tek sayı olduğu için asal değildir; en küçük asal sayı çift olmalıdır.",
+    "1 bileşik sayıdır; bileşik sayılar asal olamaz ve bölenleri çoktur.",
+    "1'in hiç böleni yoktur; asal sayının en az bir böleni olmalıdır.",
+    "1'in yalnız bir böleni vardır; asal sayının ise tam iki böleni olur."
    ],
    "cevap": "D",
-   "ilke": "Asal sayı: 1'den büyük, yalnız 1'e ve kendisine bölünen doğal sayı.",
-   "veri": "1'in tek böleni var → asal değil.",
-   "sonuc": "Defne haklı.",
+   "ilke": "Asal sayının 1 ve kendisi olmak üzere tam iki böleni vardır; 1 asal değildir.",
+   "veri": "",
+   "sonuc": "Yanlış görüş Emre'nindir. 1 yalnız kendisine bölünür, bir böleni vardır. Asal sayının 1 ve kendisi olmak üzere iki böleni olur; en küçüğü 2'dir.",
    "celdiriciler": {
-    "A": "1'i asal sanmak.",
-    "B": "İki görüşü birden kabul etmek.",
-    "C": "1'i asal sanmak."
+    "A": "Asal olmayı tek ya da çift olmaya bağlar.",
+    "B": "Asal olmayan her sayının bileşik olduğunu sanır.",
+    "C": "1'in kendisine bölündüğünü göz ardı eder."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
-   "kalip": "uzun şıklı",
+   "kalip": "bağlam+uzun şıklı",
    "uyaran": "şema",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.1.3/M613_G29.png",
    "bilesen": "b",
    "no": 32,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · kolay · K13 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K13 · MAT.6.1.3",
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG4",
+   "baglam_alani": "karşıt görüşler",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K4",
-   "zorluk": "kolay",
-   "kok": "<b>Görseldeki yapbozda soru işareti yerine hangi sayı gelmelidir?</b>",
+   "zorluk": "orta",
+   "kok": "Yapboz parçalarındaki sayılar çarpılınca sonuç kutusundaki sayı bulunuyor. Nazlı yeşil parçayı, üzerinde bir önceki asal sayının yazdığı parçayla değiştiriyor.\n\nSonuç kutusundaki sayı kaç azalır?",
    "secenekler": [
+    "2",
     "12",
-    "21",
-    "36",
+    "30",
     "42"
    ],
-   "cevap": "D",
-   "ilke": "Asal çarpanlar çarpılır.",
-   "veri": "2 × 3 × 7.",
-   "sonuc": "42.",
+   "cevap": "B",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "İlk sonuç 2 × 3 × 7 = 42'dir. 7'den önceki asal sayı 5'tir: 2 × 3 × 5 = 30. 42 − 30 = 12 azalır.",
    "celdiriciler": {
-    "A": "Toplam (2 + 3 + 7).",
-    "B": "2'yi unutmak.",
-    "C": "7 yerine 6 almak."
+    "A": "Yalnız değişen parçadaki azalmayı yazar: 7 − 5.",
+    "C": "Azalma yerine yeni sonucu yazar.",
+    "D": "Azalma yerine ilk sonucu yazar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -1001,28 +1112,33 @@
    "bilesen": "a",
    "no": 33,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · kolay · K4 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K4 · MAT.6.1.3",
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "asal yapboz",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K4",
    "zorluk": "orta",
-   "kok": "Görseldeki çarkta sekiz dilim vardır.<br><b>Kaç dilimde asal sayı yazılıdır?</b>",
+   "kok": "Çarkta asal sayı gelirse oyuncu 10 puan kazanıyor, asal olmayan sayı gelirse 4 puan kaybediyor. Kuzey çarkı sekiz kez çeviriyor ve her dilim bir kez geliyor.\n\nKuzey oyunu kaç puanla bitirir?",
    "secenekler": [
-    "3",
-    "4",
-    "5",
-    "6"
+    "16",
+    "24",
+    "38",
+    "40"
    ],
    "cevap": "B",
-   "ilke": "Her sayı küçük asallara bölünerek denetlenir.",
-   "veri": "11, 17, 23, 29 asal; 9, 15, 21, 27 bileşik.",
-   "sonuc": "4.",
+   "ilke": "Asal sayının 1 ve kendisi olmak üzere tam iki böleni vardır; 1 asal değildir.",
+   "veri": "",
+   "sonuc": "Asal dilimler 11, 17, 23, 29 (4 dilim), asal olmayanlar 9, 15, 21, 27 (4 dilim). 4 · 10 − 4 · 4 = 24 puan.",
    "celdiriciler": {
-    "A": "Birini atlamak.",
-    "C": "21 ya da 27'yi asal sanmak.",
-    "D": "Tek sayıları asal sanmak."
+    "A": "Kazanılan puan yerine kaybedilen puanı yazar.",
+    "C": "Dilimlerden beşinde asal sayı olduğunu sanır: 50 − 12.",
+    "D": "Asal olmayan dilimlerde kaybedilen puanı düşmez."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -1031,39 +1147,49 @@
    "bilesen": "a",
    "no": 34,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K4 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "çarkıfelek",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K3",
    "zorluk": "orta",
-   "kok": "Görseldeki çark çevrilmektedir.<br><b>Çark aşağıdaki dilimlerden hangisinde durursa gelen sayı asal <u>olmaz</u>?</b>",
+   "kok": "Masal, çarktaki sekiz sayının her birini 2 azaltarak yeni bir çark hazırlıyor. Yeni çarkta asal sayı yazan dilimleri maviye boyuyor.\n\nMasal kaç dilimi maviye boyar?",
    "secenekler": [
-    "11",
-    "17",
-    "21",
-    "29"
+    "3",
+    "4",
+    "5",
+    "8"
    ],
-   "cevap": "C",
-   "ilke": "Bileşik sayının 1 ve kendisinden başka böleni vardır.",
-   "veri": "21 = 3 × 7.",
-   "sonuc": "21.",
+   "cevap": "A",
+   "ilke": "Asal sayının 1 ve kendisi olmak üzere tam iki böleni vardır; 1 asal değildir.",
+   "veri": "",
+   "sonuc": "Yeni sayılar 7, 9, 13, 15, 19, 21, 25 ve 27'dir. Asal olanlar 7, 13 ve 19'dur; 3 dilim boyanır.",
    "celdiriciler": {
-    "A": "Asal.",
-    "B": "Asal.",
-    "D": "Asal."
+    "B": "Sayıları azaltmadan ilk çarktaki asalları sayar.",
+    "C": "25 ve 27'yi de asal sayar.",
+    "D": "Tek sayıların hepsini asal sayar."
    },
-   "kok_tipi": "olumsuz",
+   "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.1.3/M613_G31.png",
    "bilesen": "a",
    "no": 35,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K3 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "çarkıfelek",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K13",
@@ -1099,21 +1225,21 @@
   {
    "mantik": "K8",
    "zorluk": "orta",
-   "kok": "Görseldeki tabloda ürünlerin fiyatları verilmiştir. Fiyatların farklı asal çarpan sayıları soru işaretli yerlere yazılacaktır.<br><b>Soru işaretli yerlere yukarıdan aşağıya sırasıyla ne yazılmalıdır?</b>",
+   "kok": "Bir kırtasiye, fiyatın her farklı asal çarpanı için üründe 2 TL indirim yapıyor. Ela tablodaki üç üründen birer tane alıyor.\n\nEla toplam kaç TL indirim kazanır?",
    "secenekler": [
-    "3, 1, 4",
-    "3, 2, 4",
-    "2, 1, 3",
-    "3, 1, 3"
+    "8 TL",
+    "14 TL",
+    "16 TL",
+    "18 TL"
    ],
-   "cevap": "A",
-   "ilke": "Fiyatlar asal çarpanlarına ayrılır.",
-   "veri": "30 = 2 × 3 × 5; 49 = 7²; 210 = 2 × 3 × 5 × 7.",
-   "sonuc": "3, 1, 4.",
+   "cevap": "C",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "30 = 2 × 3 × 5 (3 tane), 49 = 7<sup>2</sup> (1 tane), 210 = 2 × 3 × 5 × 7 (4 tane). 3 + 1 + 4 = 8 ve 8 · 2 = 16 TL.",
    "celdiriciler": {
-    "B": "49'un iki çarpanını farklı saymak.",
-    "C": "30'da birini atlamak.",
-    "D": "210'da 7'yi atlamak."
+    "A": "Farklı asal çarpanları sayar, 2 TL ile çarpmaz.",
+    "B": "210'un asal çarpanlarından birini saymaz.",
+    "D": "49 = 7 × 7'deki 7'yi iki farklı çarpan sayar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -1122,28 +1248,33 @@
    "bilesen": "b",
    "no": 37,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K8 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "kırtasiye indirimi",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K2",
    "zorluk": "orta",
-   "kok": "Görseldeki sayı doğrusunda aralarındaki fark 2 olan asal sayı çiftleri yaylarla birleştirilmiştir.<br><b>32'den büyük, aralarındaki fark 2 olan ilk asal sayı çifti hangisidir?</b>",
+   "kok": "Aralarındaki fark 2 olan asal sayılar sayı doğrusunda yaylarla birleştirilmiştir. Çınar sayı doğrusunu uzatıyor ve 40 ile 75 arasındaki bu tür çiftleri de yaylarla gösteriyor.\n\nÇınar 40 ile 75 arasında kaç yay çizer?",
    "secenekler": [
-    "37 ve 39",
-    "41 ve 43",
-    "33 ve 35",
-    "35 ve 37"
+    "2",
+    "3",
+    "4",
+    "5"
    ],
    "cevap": "B",
-   "ilke": "Çiftteki iki sayının da asal olması gerekir.",
-   "veri": "33, 35, 39 bileşik; 41 ve 43 asal.",
-   "sonuc": "41 ve 43.",
+   "ilke": "Asal sayının 1 ve kendisi olmak üzere tam iki böleni vardır; 1 asal değildir.",
+   "veri": "",
+   "sonuc": "40–75 arasındaki asallar 41, 43, 47, 53, 59, 61, 67, 71, 73'tür. Farkı 2 olanlar 41–43, 59–61 ve 71–73'tür.",
    "celdiriciler": {
-    "A": "39 = 3 × 13.",
-    "C": "İki sayı da bileşik.",
-    "D": "35 = 5 × 7."
+    "A": "71 ile 73 çiftini gözden kaçırır.",
+    "C": "47 ile 49'u da çift sayar; 49 = 7 × 7'dir.",
+    "D": "Yeni bölüm yerine çizimdeki yayları sayar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -1152,28 +1283,33 @@
    "bilesen": "b",
    "no": 38,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K2 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG14",
+   "baglam_alani": "ikiz asallar",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K2",
-   "zorluk": "kolay",
-   "kok": "Görseldeki kutu birim küplerle doldurulmuştur.<br><b>Kutudaki birim küp sayısının asal çarpanları aşağıdakilerden hangisidir?</b>",
+   "zorluk": "orta",
+   "kok": "Bir kutu, birim küplerle iki kat hâlinde tam doldurulmuştur. Üstüne aynı büyüklükte bir kat daha konuyor ve toplam küp sayısı asal çarpanlarına ayrılıyor.\n\nDoğru yazım hangisidir?",
    "secenekler": [
-    "2, 3, 5 ve 6",
-    "3, 5 ve 6",
-    "2, 3 ve 5",
-    "2 ve 15"
+    "3<sup>2</sup> × 5",
+    "2 × 3 × 5",
+    "5 × 9",
+    "3 × 5<sup>2</sup>"
    ],
-   "cevap": "C",
-   "ilke": "Önce küp sayısı bulunur, sonra asal çarpanlara ayrılır.",
-   "veri": "5 × 3 × 2 = 30 = 2 × 3 × 5.",
-   "sonuc": "2, 3, 5.",
+   "cevap": "A",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "Bir katta 5 · 3 = 15 küp vardır. Üç katta 45 küp olur. 45 = 3 × 3 × 5 = 3<sup>2</sup> × 5 yazılır.",
    "celdiriciler": {
-    "A": "6 asal değil.",
-    "B": "6 asal değil.",
-    "D": "15 asal değil."
+    "B": "Eklenen katı saymadan ilk küp sayısını ayırır.",
+    "C": "9'un asal olmadığını, 3 × 3 olduğunu görmez.",
+    "D": "Tekrar eden asal çarpanın 5 olduğunu sanır."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -1183,28 +1319,32 @@
    "bilesen": "a",
    "no": 39,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · kolay · K2 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K2 · MAT.6.1.3",
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "birim küpler",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K8",
    "zorluk": "orta",
-   "kok": "Görseldeki tahtada bazı sayıların bölen sayıları ve asal olup olmadıkları verilmiştir.<br><b>25 satırındaki soru işaretli yerlere sırasıyla ne yazılmalıdır?</b>",
+   "kok": "Tahtadaki tabloda dört sayının bölen sayısı ve asal olup olmadığı yazılacaktır; bazı kutular boştur. İdil boş kutuları doldurup \"Bölen sayısı\" sütunundaki dört sayıyı topluyor.\n\nİdil'in bulduğu toplam kaçtır?",
    "secenekler": [
-    "2 — Evet",
-    "3 — Evet",
-    "4 — Hayır",
-    "3 — Hayır"
+    "10",
+    "11",
+    "12",
+    "13"
    ],
-   "cevap": "D",
-   "ilke": "25'in bölenleri: 1, 5, 25.",
-   "veri": "3 bölen → asal değil.",
-   "sonuc": "3, Hayır.",
+   "cevap": "B",
+   "ilke": "Asal sayının 1 ve kendisi olmak üzere tam iki böleni vardır; 1 asal değildir.",
+   "veri": "",
+   "sonuc": "25'in bölenleri 1, 5, 25 (3 tane), 31'in bölenleri 1 ve 31'dir (2 tane). 2 + 4 + 3 + 2 = 11 olur.",
    "celdiriciler": {
-    "A": "5'i atlamak ve asal sanmak.",
-    "B": "Bölen sayısı 3 olan sayıyı asal sanmak.",
-    "C": "Fazla bölen saymak."
+    "A": "25'in kendisiyle eşleşen böleni 5'i saymaz.",
+    "C": "25'in 5 bölenini iki kez sayar.",
+    "D": "31'in de 21 gibi 4 böleni olduğunu sanır."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -1213,28 +1353,33 @@
    "bilesen": "b",
    "no": 40,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K8 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "tahtadaki tablo",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K2",
-   "zorluk": "zor",
-   "kok": "Görseldeki bilmece kartında bir sayı anlatılmaktadır.<br><b>Kartta anlatılan sayılar aşağıdakilerin hangisinde verilmiştir?</b>",
+   "zorluk": "orta",
+   "kok": "Bilmece kartında bir sayının özellikleri dört satırda verilmiştir. Kartın üçüncü satırı yırtılıyor ve bu ipucu okunamıyor. Öteki ipuçları değişmeden kalıyor.\n\nKalan ipuçlarına kaç farklı sayı uyar?",
    "secenekler": [
-    "19 ve 37",
-    "19, 37 ve 73",
-    "28 ve 37",
-    "19 ve 73"
+    "3",
+    "4",
+    "6",
+    "9"
    ],
    "cevap": "A",
-   "ilke": "Koşullar sırayla uygulanır.",
-   "veri": "Rakam toplamı 10 ve onlar < birler: 19, 28, 37, 46; asal olanlar 19 ve 37.",
-   "sonuc": "19 ve 37.",
+   "ilke": "Asal sayının 1 ve kendisi olmak üzere tam iki böleni vardır; 1 asal değildir.",
+   "veri": "",
+   "sonuc": "Rakamları toplamı 10 olan iki basamaklı sayılardan 19, 37 ve 73 asaldır. 28, 46, 55, 64, 82 ve 91 bileşiktir. 3 sayı uyar.",
    "celdiriciler": {
-    "B": "73'te onlar basamağı büyük.",
-    "C": "28 asal değil.",
-    "D": "73 koşulu sağlamaz."
+    "B": "91'i asal sanır; 91 = 7 × 13'tür.",
+    "C": "Asal olanları değil, bileşik olanları sayar.",
+    "D": "Asal olma ipucunu göz ardı eder."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -1243,9 +1388,14 @@
    "bilesen": "b",
    "no": 41,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · zor · K2 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K2 · MAT.6.1.3",
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "bilmece kartı",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K13",
@@ -1281,32 +1431,36 @@
   {
    "mantik": "K1",
    "zorluk": "orta",
-   "kok": "I. 2, çift olan tek asal sayıdır.<br>II. Her tek sayı asaldır.<br>III. 1 asal sayı değildir.<br><b>Yukarıdaki ifadelerden hangileri doğrudur?</b>",
+   "kok": "Asal sayılar konusunu bitiren üç öğrenci tahtaya birer genelleme yazıyor:\nI. 2, çift olan tek asal sayıdır.\nII. 1'den büyük bütün tek sayılar asaldır.\nIII. İki asal sayının çarpımı bileşik sayıdır.\n\nBu genellemelerden hangileri doğrudur?",
    "secenekler": [
     "Yalnız I",
     "I ve II",
     "I ve III",
-    "I, II ve III"
+    "II ve III"
    ],
    "cevap": "C",
-   "ilke": "Önermeler tanımla ve karşı örnekle sınanır.",
-   "veri": "9 tek ama asal değil.",
-   "sonuc": "I ve III.",
+   "ilke": "Asal sayının 1 ve kendisi olmak üzere tam iki böleni vardır; 1 asal değildir.",
+   "veri": "",
+   "sonuc": "2'den büyük çift sayılar 2'ye bölünür; I doğrudur. 9 = 3 × 3 tektir ama asal değildir; II yanlıştır. İki asalın çarpımı bu asallara bölünür; III doğrudur.",
    "celdiriciler": {
-    "A": "III'ü unutmak.",
-    "B": "Tek sayıları asal sanmak.",
-    "D": "Karşı örnek aramamak."
+    "A": "İki asalın çarpımının en az üç böleni olduğunu görmez.",
+    "B": "9 ve 15 gibi tek bileşik sayıları unutur.",
+    "D": "2'den başka çift asal bulunabileceğini sanır."
    },
-   "kok_tipi": "öncüllü",
-   "baglam": false,
-   "kalip": "öncüllü",
+   "kok_tipi": "olumlu",
+   "baglam": true,
+   "kalip": "bağlam+öncüllü",
    "uyaran": "yok",
    "bilesen": "b",
    "no": 43,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · yok · orta · K1 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG10",
+   "baglam_alani": "tahtadaki genellemeler",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K1",
@@ -1341,147 +1495,172 @@
   {
    "mantik": "K3",
    "zorluk": "orta",
-   "kok": "<b>Aşağıdaki sayılardan hangisi asal sayı <u>değildir</u>?</b>",
+   "kok": "Bir izci kulübünün üye sayısı 2023'te 83, 2024'te 87, 2025'te 89, 2026'da 97'dir. Kulüp yalnız bir yıl üyelerini, her birinde birden çok kişi bulunan eşit oymaklara ayırabilmiştir.\n\nBu yıl hangisidir?",
    "secenekler": [
-    "83",
-    "87",
-    "89",
-    "97"
+    "2023",
+    "2024",
+    "2025",
+    "2026"
    ],
    "cevap": "B",
-   "ilke": "Küçük asallara bölünme denetlenir.",
-   "veri": "8 + 7 = 15 → 87 = 3 × 29.",
-   "sonuc": "87.",
+   "ilke": "Asal sayının 1 ve kendisi olmak üzere tam iki böleni vardır; 1 asal değildir.",
+   "veri": "",
+   "sonuc": "83, 89 ve 97 asaldır; eşit oymaklara ayrılamaz. 87 = 3 × 29 olduğundan 2024'te örneğin 29'ar kişilik 3 oymak kurulabilir.",
    "celdiriciler": {
-    "A": "Asal.",
-    "C": "Asal.",
-    "D": "Asal."
+    "A": "83'ün 3'e bölündüğünü sanır; rakamları toplamı 11'dir.",
+    "C": "9 ile biten sayıyı 3'e bölünür sanır.",
+    "D": "97'nin 7'ye tam bölündüğünü sanır."
    },
-   "kok_tipi": "olumsuz",
-   "baglam": false,
+   "kok_tipi": "olumlu",
+   "baglam": true,
    "uyaran": "yok",
    "bilesen": "a",
    "no": 45,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · yok · orta · K3 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "izci kulübü",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K3",
-   "zorluk": "zor",
-   "kok": "<b>Aşağıdakilerden hangisi 2 × 3² × 5 sayısının bir çarpanı <u>değildir</u>?</b>",
+   "zorluk": "orta",
+   "kok": "Bir sayının asal çarpanlarına ayrılmış biçimi 2 × 3<sup>2</sup> × 5'tir. Naz sayının değerini hesaplamadan, bu çarpımdaki asal sayılardan bazılarını seçip çarparak sayının çarpanlarını buluyor.\n\nNaz aşağıdakilerden hangisini <u>bulamaz</u>?",
    "secenekler": [
-    "4",
-    "9",
+    "6",
     "10",
-    "15"
+    "12",
+    "18"
    ],
-   "cevap": "A",
-   "ilke": "Çarpan, asal çarpanlardan seçilen bir çarpım olmalıdır.",
-   "veri": "Sayıda yalnız bir tane 2 vardır; 4 = 2 × 2.",
-   "sonuc": "4.",
+   "cevap": "C",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "6 = 2 × 3, 10 = 2 × 5, 18 = 2 × 3 × 3 elde edilir. 12 = 2 × 2 × 3 için iki tane 2 gerekir; çarpımda yalnız bir tane vardır.",
    "celdiriciler": {
-    "B": "9 = 3 × 3 vardır.",
-    "C": "10 = 2 × 5 vardır.",
-    "D": "15 = 3 × 5 vardır."
+    "A": "2 ile bir tane 3'ün seçilebildiğini görmez.",
+    "B": "2 ile 5'in birlikte seçilebildiğini görmez.",
+    "D": "2 ile iki tane 3'ün seçilebildiğini görmez."
    },
    "kok_tipi": "olumsuz",
-   "baglam": false,
+   "baglam": true,
    "uyaran": "yok",
    "bilesen": "b",
    "no": 46,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · yok · zor · K3 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · yok · orta · K3 · MAT.6.1.3",
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG3",
+   "baglam_alani": "çarpan kurma",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K4",
    "zorluk": "orta",
-   "kok": "<b>2² × 3 × 5² ifadesinin değeri kaçtır?</b>",
+   "kok": "2<sup>2</sup> × 3 × 5<sup>2</sup> ifadesinin değerini bulmak isteyen Kaya, üsleri tabanla çarpıyor: 2<sup>2</sup> yerine 4, 5<sup>2</sup> yerine 10 yazıyor. Zeynep ise ifadeyi hatasız hesaplıyor.\n\nİki öğrencinin sonuçları arasındaki fark kaçtır?",
    "secenekler": [
-    "60",
-    "150",
+    "120",
+    "180",
     "300",
-    "600"
+    "420"
    ],
-   "cevap": "C",
-   "ilke": "Üsler hesaplanıp çarpılır.",
-   "veri": "4 × 3 × 25.",
-   "sonuc": "300.",
+   "cevap": "B",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "Kaya 4 × 3 × 10 = 120 bulur. Doğrusu 4 × 3 × 25 = 300'dür. 300 − 120 = 180 olur.",
    "celdiriciler": {
-    "A": "Üsleri yok saymak (2 × 3 × 5 × 2).",
-    "B": "Bir 2'yi unutmak.",
-    "D": "Bir 2 fazla almak."
+    "A": "Farkı değil, Kaya'nın bulduğu sonucu yazar.",
+    "C": "Farkı değil, Zeynep'in bulduğu sonucu yazar.",
+    "D": "Sonuçları çıkarmak yerine toplar."
    },
    "kok_tipi": "olumlu",
-   "baglam": false,
+   "baglam": true,
    "uyaran": "yok",
    "bilesen": "a",
    "no": 47,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · yok · orta · K4 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG4",
+   "baglam_alani": "üslü ifade",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K7",
    "zorluk": "orta",
-   "kok": "<b>Aşağıdaki sayılardan hangisinin farklı asal çarpan sayısı en fazladır?</b>",
+   "kok": "Bir oyunda sayı seçen oyuncu, sayısının farklı asal çarpanı kadar taş alıyor. 30 seçen oyuncu 2, 3 ve 5 için 3 taş almıştır. Umay tam 4 taş almak istiyor.\n\nUmay'ın seçebileceği en küçük sayı kaçtır?",
    "secenekler": [
-    "16",
-    "27",
-    "30",
-    "49"
+    "42",
+    "105",
+    "120",
+    "210"
    ],
-   "cevap": "C",
-   "ilke": "Sayılar asal çarpanlarına ayrılır.",
-   "veri": "30: 2, 3, 5; 16: 2; 27: 3; 49: 7.",
-   "sonuc": "30.",
+   "cevap": "D",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "En küçük dört asal sayı 2, 3, 5 ve 7'dir. 2 × 3 × 5 × 7 = 210 sayısı 4 taş kazandırır.",
    "celdiriciler": {
-    "A": "Tek asal çarpan.",
-    "B": "Tek asal çarpan.",
-    "D": "Tek asal çarpan."
+    "A": "42'nin yalnız 2, 3 ve 7 çarpanları olduğunu görmez.",
+    "B": "2'yi kullanmaz; 3, 5 ve 7 üç taş verir.",
+    "C": "Tekrar eden 2'yi ayrı bir asal çarpan sayar."
    },
    "kok_tipi": "olumlu",
-   "baglam": false,
+   "baglam": true,
    "uyaran": "yok",
    "bilesen": "b",
    "no": 48,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · yok · orta · K7 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG13",
+   "baglam_alani": "taş oyunu",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K2",
    "zorluk": "orta",
-   "kok": "<b>Asal çarpanları yalnız 2 ve 5 olan sayı aşağıdakilerden hangisidir?</b>",
+   "kok": "Ekin, asal çarpanları yalnız 2 ve 5 olan sayıları arıyor. İkisinin de çarpanlar arasında bulunmasını istiyor ve 100'den küçük bütün uygun sayıları listeliyor.\n\nListede kaç sayı vardır?",
    "secenekler": [
-    "30",
-    "40",
-    "45",
-    "70"
+    "4",
+    "5",
+    "6",
+    "9"
    ],
    "cevap": "B",
-   "ilke": "Sayı asal çarpanlarına ayrılır.",
-   "veri": "40 = 2³ × 5.",
-   "sonuc": "40.",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "10 = 2 × 5, 20 = 2<sup>2</sup> × 5, 40 = 2<sup>3</sup> × 5, 50 = 2 × 5<sup>2</sup>, 80 = 2<sup>4</sup> × 5'tir. 30, 60, 70 ve 90'da başka asal çarpan vardır.",
    "celdiriciler": {
-    "A": "3 de var.",
-    "C": "2 yok, 3 var.",
-    "D": "7 de var."
+    "A": "50 = 2 × 5<sup>2</sup> sayısını gözden kaçırır.",
+    "C": "100'den küçük olma koşulunu atlar, 100'ü de yazar.",
+    "D": "10'un 100'den küçük bütün katlarını yazar."
    },
    "kok_tipi": "olumlu",
-   "baglam": false,
+   "baglam": true,
    "uyaran": "yok",
    "bilesen": "b",
    "no": 49,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · yok · orta · K2 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "sayı listesi",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K9",
@@ -1605,21 +1784,21 @@
   {
    "mantik": "K2",
    "zorluk": "orta",
-   "kok": "Parkta Emre ile Zeynep bir satranç turnuvası düzenlemektedir (görsel). Turnuvaya 23 oyuncu katılmıştır.<br><b>Buna göre aşağıdakilerden hangisi doğrudur?</b>",
+   "kok": "Emre ile Zeynep parkta satranç turnuvası düzenliyor. Turnuvaya 23 oyuncu yazılıyor. Oyuncuların, her birinde birden çok kişi bulunan eşit gruplara ayrılması gerekiyor.\n\nBunun için turnuvaya en az kaç oyuncu daha katılmalıdır?",
    "secenekler": [
-    "Oyuncular 3 eşit gruba ayrılabilir.",
-    "Oyuncular, her grupta birden fazla oyuncu olacak biçimde, eşit sayıda kişiden oluşan birden fazla gruba ayrılamaz.",
-    "Oyuncular 2 eşit gruba ayrılabilir.",
-    "23 bileşik sayı olduğundan oyuncular eşit gruplara ayrılabilir."
+    "0",
+    "1",
+    "2",
+    "4"
    ],
    "cevap": "B",
-   "ilke": "Asal sayı kadar nesne yalnız 1'li gruplara ya da tek gruba ayrılabilir.",
-   "veri": "23'ün bölenleri 1 ve 23.",
-   "sonuc": "Ayrılamaz.",
+   "ilke": "Asal sayının 1 ve kendisi olmak üzere tam iki böleni vardır; 1 asal değildir.",
+   "veri": "",
+   "sonuc": "23 asaldır; yalnız tek grup ya da tek kişilik gruplar olur. 1 oyuncu gelince 24 = 2 · 12 olur ve eşit gruplar kurulabilir.",
    "celdiriciler": {
-    "A": "23 ÷ 3 kalanlı.",
-    "C": "23 tek.",
-    "D": "23 asaldır."
+    "A": "23'ün asal olduğunu, gruplara ayrılamadığını görmez.",
+    "C": "24'ü atlayıp 25 = 5 · 5 sayısını düşünür.",
+    "D": "Tek sayı arayıp 27 = 3 · 9 sayısını seçer."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -1629,28 +1808,32 @@
    "bilesen": "a",
    "no": 54,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · metin · orta · K2 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG13",
+   "baglam_alani": "satranç turnuvası",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K4",
    "zorluk": "orta",
-   "kok": "Bir sınıftaki öğrenci sayısı, 30'dan küçük en büyük asal sayıya eşittir.<br><b>Bu sınıfta kaç öğrenci vardır?</b>",
+   "kok": "Bir sınıftaki öğrenci sayısı, 30'dan küçük en büyük asal sayıya eşittir. İkinci dönem sınıfa 5 öğrenci daha geliyor.\n\nSınıfın yeni mevcudunun asal çarpanları hangileridir?",
    "secenekler": [
-    "23",
-    "27",
-    "29",
-    "31"
+    "2 ve 17",
+    "5 ve 29",
+    "2 ve 14",
+    "2, 3 ve 5"
    ],
-   "cevap": "C",
-   "ilke": "30'dan geriye doğru asallık denetlenir.",
-   "veri": "29 asal.",
-   "sonuc": "29.",
+   "cevap": "A",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "30'dan küçük en büyük asal sayı 29'dur. Yeni mevcut 29 + 5 = 34 olur. 34 = 2 × 17 olduğundan asal çarpanlar 2 ve 17'dir.",
    "celdiriciler": {
-    "A": "Daha küçük asal.",
-    "B": "27 = 3 × 9.",
-    "D": "31, 30'dan büyük."
+    "B": "Yeni mevcudu bulmak yerine toplanan sayıları yazar.",
+    "C": "İlk mevcudu 23 alır, 14'ü de asal sanır.",
+    "D": "İlk mevcudu 25 alıp 30'u asal çarpanlarına ayırır."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -1659,125 +1842,149 @@
    "bilesen": "a",
    "no": 55,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · yok · orta · K4 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "sınıf mevcudu",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K8",
    "zorluk": "orta",
-   "kok": "48 sayısı asal çarpanlarına 2<sup>?</sup> × 3 biçiminde ayrılmıştır.<br><b>Soru işareti yerine hangi sayı gelmelidir?</b>",
+   "kok": "48 sayısı, 2'nin bir kuvveti ile 3'ün çarpımı olarak yazılabilmektedir. Bora 48'in 4 katını da aynı biçimde yazmak istiyor.\n\nBora'nın yazdığı ifadede 2'nin üssü kaçtır?",
    "secenekler": [
-    "2",
-    "3",
     "4",
-    "5"
+    "5",
+    "6",
+    "8"
    ],
    "cevap": "C",
-   "ilke": "48 = 16 × 3.",
-   "veri": "16 = 2⁴.",
-   "sonuc": "4.",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "48 = 2<sup>4</sup> × 3'tür. 4 = 2 × 2 olduğundan iki tane daha 2 gelir: 48 · 4 = 192 = 2<sup>6</sup> × 3. Üs 6 olur.",
    "celdiriciler": {
-    "A": "2² = 4 sanmak.",
-    "B": "2³ = 8 sanmak.",
-    "D": "Bir fazla saymak."
+    "A": "48'in 4 katını almadan üssü yazar.",
+    "B": "4 ile çarpınca yalnız bir tane 2 eklendiğini sanır.",
+    "D": "4 kat için üsse 4 ekler: 4 + 4."
    },
    "kok_tipi": "olumlu",
-   "baglam": false,
+   "baglam": true,
    "uyaran": "yok",
    "bilesen": "a",
    "no": 56,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · yok · orta · K8 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "üslü yazım",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K5",
-   "zorluk": "zor",
-   "kok": "Bir sayının asal çarpanlarına ayrılmış biçimi 2³ × 5'tir.<br><b>Bu sayı ve farklı asal çarpan sayısı aşağıdakilerin hangisinde birlikte doğru verilmiştir?</b>",
+   "zorluk": "orta",
+   "kok": "Asal çarpanlarına ayrılmış biçimi 2<sup>3</sup> × 5 olan sayı 3 ile çarpılıyor. Arel yeni sayının değerini ve kaç farklı asal çarpanı olduğunu yazıyor.\n\nArel'in doğru yazımı hangisidir?",
    "secenekler": [
-    "40 — 4 farklı asal çarpan",
-    "30 — 2 farklı asal çarpan",
-    "80 — 2 farklı asal çarpan",
-    "40 — 2 farklı asal çarpan"
+    "120 — 5 farklı asal çarpan",
+    "90 — 3 farklı asal çarpan",
+    "40 — 2 farklı asal çarpan",
+    "120 — 3 farklı asal çarpan"
    ],
    "cevap": "D",
-   "ilke": "Değer hesaplanır, farklı asallar sayılır.",
-   "veri": "8 × 5 = 40; asallar 2 ve 5.",
-   "sonuc": "40; 2.",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "2<sup>3</sup> × 5 = 8 × 5 = 40'tır. 3 katı 120 = 2<sup>3</sup> × 3 × 5 olur. Farklı asal çarpanlar 2, 3 ve 5'tir: 3 tane.",
    "celdiriciler": {
-    "A": "Tekrarları saymak.",
-    "B": "2³'ü 6 almak.",
-    "C": "2³'ü 16 almak."
+    "A": "Tekrar eden 2'leri ayrı ayrı sayar.",
+    "B": "2<sup>3</sup>'ü 6 alarak sayıyı 30 bulur.",
+    "C": "3 ile çarpmadan ilk sayıyı inceler."
    },
    "kok_tipi": "olumlu",
-   "baglam": false,
+   "baglam": true,
    "uyaran": "yok",
    "bilesen": "b",
    "no": 57,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · yok · zor · K5 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · yok · orta · K5 · MAT.6.1.3",
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "üslü yazım",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K3",
-   "zorluk": "kolay",
-   "kok": "<b>Aşağıdaki sayılardan hangisi bileşik sayı <u>değildir</u>?</b>",
+   "zorluk": "orta",
+   "kok": "Tibet 30'dan büyük sayıları sırayla yazıp yanlarına asal ya da bileşik notunu düşüyor. Art arda gelen üç sayının da bileşik olduğu ilk yeri arıyor.\n\nBu üç sayının en küçüğü kaçtır?",
    "secenekler": [
     "31",
+    "32",
     "33",
-    "35",
-    "39"
+    "38"
    ],
-   "cevap": "A",
-   "ilke": "Asal sayının yalnız iki böleni vardır.",
-   "veri": "33 = 3 × 11; 35 = 5 × 7; 39 = 3 × 13.",
-   "sonuc": "31.",
+   "cevap": "B",
+   "ilke": "Asal sayının 1 ve kendisi olmak üzere tam iki böleni vardır; 1 asal değildir.",
+   "veri": "",
+   "sonuc": "31 asaldır. 32 = 2 × 16, 33 = 3 × 11, 34 = 2 × 17 bileşiktir ve art ardadır. En küçükleri 32'dir.",
    "celdiriciler": {
-    "B": "Bileşik.",
-    "C": "Bileşik.",
-    "D": "Bileşik."
+    "A": "31'i bileşik sanıp saymaya oradan başlar.",
+    "C": "32'nin de bileşik olduğunu gözden kaçırır.",
+    "D": "32, 33, 34 üçlüsünü atlayıp sonraki yeri bulur."
    },
-   "kok_tipi": "olumsuz",
-   "baglam": false,
+   "kok_tipi": "olumlu",
+   "baglam": true,
    "uyaran": "yok",
    "bilesen": "a",
    "no": 58,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · yok · kolay · K3 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · yok · orta · K3 · MAT.6.1.3",
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "ardışık sayılar",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K2",
-   "zorluk": "kolay",
-   "kok": "<b>Aşağıdaki sayılardan hangisi asal sayıdır?</b>",
+   "zorluk": "orta",
+   "kok": "Bir sokakta yalnız asal numaralı evlerin kapısında çiçek vardır. Posta görevlisi 40 numaradan başlayıp her iki yönde de ilk çiçekli evi arıyor.\n\nBulduğu iki evin numaraları arasındaki fark kaçtır?",
    "secenekler": [
-    "21",
-    "39",
-    "41",
-    "51"
+    "4",
+    "6",
+    "10",
+    "78"
    ],
-   "cevap": "C",
-   "ilke": "Küçük asallara bölünme denetlenir.",
-   "veri": "21 = 3 × 7; 39 = 3 × 13; 51 = 3 × 17.",
-   "sonuc": "41.",
+   "cevap": "A",
+   "ilke": "Asal sayının 1 ve kendisi olmak üzere tam iki böleni vardır; 1 asal değildir.",
+   "veri": "",
+   "sonuc": "40'tan sonraki ilk asal sayı 41'dir. 39 = 3 × 13 ve 38 bileşiktir; 40'tan önceki ilk asal 37'dir. 41 − 37 = 4.",
    "celdiriciler": {
-    "A": "3'e bölünür.",
-    "B": "3'e bölünür.",
-    "D": "3'e bölünür."
+    "B": "41'i asal saymayıp 43 numaralı eve gider.",
+    "C": "37'yi asal saymayıp 31 numaralı eve gider.",
+    "D": "Numaraları çıkarmak yerine toplar: 37 + 41."
    },
    "kok_tipi": "olumlu",
-   "baglam": false,
+   "baglam": true,
    "uyaran": "yok",
    "bilesen": "a",
    "no": 59,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · yok · kolay · K2 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · yok · orta · K2 · MAT.6.1.3",
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "çiçekli kapılar",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K6",
@@ -2122,113 +2329,126 @@
   {
    "mantik": "K4",
    "zorluk": "orta",
-   "kok": "Görseldeki grafikte 1–50 arasındaki onluk aralıklarda bulunan asal sayı adetleri verilmiştir.<br><b>1–20 arasındaki asal sayıların sayısı, 21–50 arasındaki asal sayıların sayısından kaç fazladır?</b>",
+   "kok": "Grafik 1–50 arasındaki asal sayıların aralıklara dağılımını gösteriyor. Ali'nin torbasında 1–20, Naz'ın torbasında 21–50 numaralı toplar vardır. Torbasındaki her asal numaralı top sahibine 5 puan kazandırıyor.\n\nAli'nin puanı Naz'ınkinden kaç fazladır?",
    "secenekler": [
-    "0",
     "1",
-    "2",
-    "3"
+    "5",
+    "35",
+    "40"
    ],
    "cevap": "B",
-   "ilke": "Sütunlar toplanıp karşılaştırılır.",
-   "veri": "4 + 4 = 8; 2 + 2 + 3 = 7.",
-   "sonuc": "1.",
+   "ilke": "Asal sayının 1 ve kendisi olmak üzere tam iki böleni vardır; 1 asal değildir.",
+   "veri": "",
+   "sonuc": "Ali'de 4 + 4 = 8, Naz'da 2 + 2 + 3 = 7 asal numaralı top vardır. 8 · 5 − 7 · 5 = 5 puan fazladır.",
    "celdiriciler": {
-    "A": "Eşit sanmak.",
-    "C": "Bir sütunu yanlış okumak.",
-    "D": "41–50'yi atlamak."
+    "A": "Asal sayı adetlerinin farkını bulur, puana çevirmez.",
+    "C": "Fark yerine Naz'ın puanını yazar.",
+    "D": "Fark yerine Ali'nin puanını yazar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
-   "kalip": "grafikli",
+   "kalip": "bağlam+grafikli",
    "uyaran": "grafik",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.1.3/M613_G12.png",
    "bilesen": "a",
    "no": 68,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · grafik · orta · K4 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "numaralı toplar",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K10",
    "zorluk": "orta",
-   "kok": "Görselde 126'nın bölen merdiveni verilmiştir. Defne bu merdivene bakarak \"126 = 2 × 3 × 7\" yazmıştır.<br><b>Defne'nin yazdığı ile ilgili aşağıdakilerden hangisi doğrudur?</b>",
+   "kok": "126'nın bölen merdivenine bakan Defne, defterine 126 = 2 × 3 × 7 yazıyor. Öğretmen bu çarpımın 126 etmediğini söylüyor ve Defne'den sonucu kontrol etmesini istiyor.\n\nDefne'nin yazdığı çarpım 126'dan kaç eksiktir?",
    "secenekler": [
-    "Bir tane 3 çarpanını eksik yazmıştır; 126 = 2 × 3² × 7'dir.",
-    "Merdiven hatalıdır; 63, 3'e bölünmez.",
-    "7 asal değildir.",
-    "Hata yoktur."
+    "3",
+    "42",
+    "63",
+    "84"
    ],
-   "cevap": "A",
-   "ilke": "Merdivenin sağındaki bütün asallar çarpıma katılır.",
-   "veri": "2 × 3 × 7 = 42 ≠ 126.",
-   "sonuc": "3² olmalı.",
+   "cevap": "D",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "Merdivende 3 iki kez vardır: 126 = 2 × 3<sup>2</sup> × 7. Defne'nin çarpımı 2 × 3 × 7 = 42'dir. 126 − 42 = 84 eksiktir.",
    "celdiriciler": {
-    "B": "63 = 3 × 21.",
-    "C": "7 asaldır.",
-    "D": "Çarpımı denetlememek."
+    "A": "Farkı değil, unutulan çarpanı yazar.",
+    "B": "Farkı değil, Defne'nin çarpımının sonucunu yazar.",
+    "C": "Defne'nin 2 çarpanını unuttuğunu sanır."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
-   "kalip": "uzun şıklı",
+   "kalip": "bağlam",
    "uyaran": "şema",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.1.3/M613_G18.png",
    "bilesen": "a",
    "no": 69,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K10 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG4",
+   "baglam_alani": "bölen merdiveni",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K3",
    "zorluk": "orta",
-   "kok": "Görseldeki sayı doğrusunda 40 ile 60 arasındaki asal sayılar işaretlenmiştir.<br><b>Aşağıdakilerden hangisi 40 ile 60 arasındaki asal sayılardan biri <u>değildir</u>?</b>",
+   "kok": "40 ile 60 arasındaki asal sayılar sayı doğrusunda işaretlenmiştir. Ezgi aynı aralıktaki tek sayılardan işaretli olmayanları, yani asal olmayanları defterine yazıyor.\n\nEzgi kaç sayı yazar?",
    "secenekler": [
-    "41",
-    "47",
-    "51",
-    "59"
+    "3",
+    "4",
+    "5",
+    "10"
    ],
    "cevap": "C",
-   "ilke": "Küçük asallara bölünme denetlenir.",
-   "veri": "51 = 3 × 17.",
-   "sonuc": "51.",
+   "ilke": "Asal sayının 1 ve kendisi olmak üzere tam iki böleni vardır; 1 asal değildir.",
+   "veri": "",
+   "sonuc": "Aralıkta 10 tek sayı vardır. 41, 43, 47, 53, 59 asaldır. Geriye 45, 49, 51, 55 ve 57 kalır: 5 sayı.",
    "celdiriciler": {
-    "A": "Asal.",
-    "B": "Asal.",
-    "D": "Asal."
+    "A": "5'in katı olan 45 ve 55'i unutur.",
+    "B": "49'u asal sanıp listeye almaz.",
+    "D": "Aralıktaki tek sayıların hepsini yazar."
    },
-   "kok_tipi": "olumsuz",
+   "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.1.3/M613_G24.png",
    "bilesen": "a",
    "no": 70,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K3 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG3",
+   "baglam_alani": "sayı doğrusunda asallar",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K7",
-   "zorluk": "zor",
-   "kok": "Görselde dört kapının numarası verilmiştir.<br><b>Asal olmayan kapı numaralarından hangisinin en büyük asal çarpanı en büyüktür?</b>",
+   "zorluk": "orta",
+   "kok": "Asal numaralı kapı boş bırakılıyor. Öteki üç kapının anahtarlığına, kapı numarasının en büyük asal çarpanı yazılıyor.\n\nAnahtarlıklarda yazan sayıların toplamı kaçtır?",
    "secenekler": [
-    "51",
-    "53",
-    "57",
-    "91"
+    "30",
+    "36",
+    "49",
+    "102"
    ],
    "cevap": "C",
-   "ilke": "Numaralar asal çarpanlarına ayrılır.",
-   "veri": "51 = 3 × 17; 57 = 3 × 19; 91 = 7 × 13.",
-   "sonuc": "57 (19).",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "51 = 3 × 17, 57 = 3 × 19, 91 = 7 × 13'tür; 53 asaldır. En büyük asal çarpanlar 17, 19 ve 13'tür: 17 + 19 + 13 = 49.",
    "celdiriciler": {
-    "A": "17.",
-    "D": "13.",
-    "B": "53 asaldır, soru dışı."
+    "A": "57'yi asal sanıp yalnız 17 ile 13'ü toplar.",
+    "B": "91'i asal sanıp yalnız 17 ile 19'u toplar.",
+    "D": "Asal olan 53'ü de toplama katar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -2237,28 +2457,33 @@
    "bilesen": "b",
    "no": 71,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · zor · K7 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K7 · MAT.6.1.3",
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "kapı anahtarları",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K4",
    "zorluk": "orta",
-   "kok": "Görselde 84 sayısının çarpan ağacı verilmiştir.<br><b>84'ün farklı asal çarpanlarının çarpımı kaçtır?</b>",
+   "kok": "84 sayısının çarpan ağacını tamamlayan Deren, birbirinden farklı asal çarpanları birer kez alıp çarpıyor. Bulduğu sonucu 84 ile karşılaştırıyor.\n\n84, Deren'in bulduğu sonucun kaç katıdır?",
    "secenekler": [
-    "12",
-    "21",
+    "2",
+    "4",
     "42",
     "84"
    ],
-   "cevap": "C",
-   "ilke": "Her asal çarpan bir kez alınır.",
-   "veri": "2 × 3 × 7.",
-   "sonuc": "42.",
+   "cevap": "A",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "84 = 2 × 2 × 3 × 7'dir. Farklı asal çarpanların çarpımı 2 × 3 × 7 = 42 olur. 84 ÷ 42 = 2.",
    "celdiriciler": {
-    "A": "7'yi unutmak (2 × 2 × 3).",
-    "B": "2'yi unutmak.",
-    "D": "Tekrarları da çarpmak."
+    "B": "2'yi hiç almadan 3 × 7 = 21 bulur.",
+    "C": "Kat sayısı yerine farklı asal çarpanların çarpımını yazar.",
+    "D": "2'yi iki kez alıp sonucu 84 bulur."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -2267,145 +2492,169 @@
    "bilesen": "b",
    "no": 72,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K4 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "çarpan ağacı",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K13",
-   "zorluk": "zor",
-   "kok": "Kerem: \"Ardışık iki doğal sayının ikisi de asal olabilir.\"<br>Ece: \"Olamaz, çünkü ardışık iki sayıdan biri çifttir.\"<br><b>Buna göre aşağıdakilerden hangisi doğrudur?</b>",
+   "zorluk": "orta",
+   "kok": "Ece \"Ardışık iki doğal sayıdan biri çifttir. Bu yüzden ardışık iki sayının ikisi birden asal olamaz.\" diyor. Kerem bu görüşün yanlış olduğunu tek bir örnekle gösteriyor.\n\nKerem'in verdiği örnek hangisidir?",
    "secenekler": [
-    "Kerem haklıdır; 2 ve 3 ardışık iki asal sayıdır.",
-    "İkisi de haklıdır.",
-    "İkisi de yanılmaktadır; 1 ve 2 ardışık asal sayılardır.",
-    "Ece haklıdır; çift sayılar asal olamaz."
+    "1 ve 2",
+    "8 ve 9",
+    "11 ve 13",
+    "2 ve 3"
    ],
-   "cevap": "A",
-   "ilke": "Tek bir örnek varlığı gösterir.",
-   "veri": "2 çift asal; 3 asal.",
-   "sonuc": "Kerem haklı.",
+   "cevap": "D",
+   "ilke": "Asal sayının 1 ve kendisi olmak üzere tam iki böleni vardır; 1 asal değildir.",
+   "veri": "",
+   "sonuc": "2 çifttir ama asaldır; 3 de asaldır. 2 ve 3 ardışık olduğundan Ece'nin görüşünü çürütür. 1 asal değildir, 11 ile 13 ardışık değildir.",
    "celdiriciler": {
-    "B": "Çelişkiyi görmemek.",
-    "C": "1 asal değil.",
-    "D": "2'yi unutmak."
+    "A": "1'i asal sayı kabul eder.",
+    "B": "9'u asal sanır, 8'in çift bileşik olduğuna bakmaz.",
+    "C": "Sayıların ardışık olması gerektiğini unutur."
    },
    "kok_tipi": "olumlu",
-   "baglam": false,
-   "kalip": "uzun şıklı",
+   "baglam": true,
+   "kalip": "bağlam",
    "uyaran": "yok",
    "bilesen": "b",
    "no": 73,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · yok · zor · K13 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · yok · orta · K13 · MAT.6.1.3",
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG10",
+   "baglam_alani": "görüş çürütme",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K3",
    "zorluk": "orta",
-   "kok": "<b>Aşağıdaki sayılardan hangisi iki farklı asal sayının çarpımı olarak <u>yazılamaz</u>?</b>",
+   "kok": "Bir kasanın kodu, iki farklı asal sayının çarpımına eşittir. Kasanın sahibi kodun 30'dan büyük, 40'tan küçük olduğunu hatırlıyor ve olabilecek bütün kodları listeliyor.\n\nListede kaç kod bulunur?",
    "secenekler": [
-    "15",
-    "22",
-    "35",
-    "49"
+    "4",
+    "5",
+    "7",
+    "9"
    ],
-   "cevap": "D",
-   "ilke": "Sayı asal çarpanlarına ayrılır.",
-   "veri": "49 = 7 × 7 (aynı asal).",
-   "sonuc": "49.",
+   "cevap": "B",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "33 = 3 × 11, 34 = 2 × 17, 35 = 5 × 7, 38 = 2 × 19, 39 = 3 × 13 uygundur. 31 ve 37 asal; 32 = 2<sup>5</sup>, 36 = 2<sup>2</sup> × 3<sup>2</sup>'dir.",
    "celdiriciler": {
-    "C": "5 × 7.",
-    "B": "2 × 11.",
-    "A": "3 × 5."
+    "A": "38 = 2 × 19 kodunu gözden kaçırır.",
+    "C": "Asal olan 31 ve 37'yi de kod sayar.",
+    "D": "Aralıktaki bütün sayıları kod sayar."
    },
-   "kok_tipi": "olumsuz",
-   "baglam": false,
+   "kok_tipi": "olumlu",
+   "baglam": true,
    "uyaran": "yok",
    "bilesen": "b",
    "no": 74,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · yok · orta · K3 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "kasa kodu",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K8",
    "zorluk": "orta",
-   "kok": "3 × ? × 5 = 105 eşitliğinde soru işareti bir asal sayıdır.<br><b>Soru işareti yerine hangi sayı gelmelidir?</b>",
+   "kok": "Bir kütüphanede 105 kitap, 3 dolaba eşit dağıtılmıştır. Her rafta 5 kitap vardır ve bir dolaptaki raf sayısı asal bir sayıdır. Her dolaba birer raf daha eklenip bu raflara da 5'er kitap konuyor.\n\nKütüphanede kaç kitap olur?",
    "secenekler": [
-    "5",
     "7",
-    "9",
-    "21"
+    "110",
+    "120",
+    "210"
    ],
-   "cevap": "B",
-   "ilke": "105 ÷ 15 = 7.",
-   "veri": "7 asal.",
-   "sonuc": "7.",
+   "cevap": "C",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "3 × ? × 5 = 105 olduğundan bir dolapta 7 raf vardır. Raf sayısı 8 olur: 3 × 8 × 5 = 120 kitap.",
    "celdiriciler": {
-    "A": "Tekrar eden 5.",
-    "C": "9 asal değil, sonuç 135.",
-    "D": "21 asal değil."
+    "A": "Kitap sayısı yerine ilk raf sayısını yazar.",
+    "B": "Yalnız bir dolaba raf eklendiğini sanır.",
+    "D": "Raf sayısı yerine dolap sayısını iki katına çıkarır."
    },
    "kok_tipi": "olumlu",
-   "baglam": false,
+   "baglam": true,
    "uyaran": "yok",
    "bilesen": "a",
    "no": 75,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · yok · orta · K8 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG6",
+   "baglam_alani": "kütüphane rafları",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K4",
-   "zorluk": "zor",
-   "kok": "<b>1 ile 30 arasındaki asal sayıların toplamı kaçtır?</b>",
+   "zorluk": "orta",
+   "kok": "Batu en küçük asal sayıdan başlayarak ilk altı asal sayıyı sırayla yazıyor ve topluyor. Sonra bulduğu toplamın da asal olup olmadığını inceliyor.\n\nBatu'nun toplamı için hangisi doğrudur?",
    "secenekler": [
-    "100",
-    "127",
-    "129",
-    "130"
+    "41'dir ve asaldır.",
+    "41'dir ve bileşiktir.",
+    "37'dir ve asaldır.",
+    "29'dur ve asaldır."
    ],
-   "cevap": "C",
-   "ilke": "Asallar listelenip toplanır.",
-   "veri": "2 + 3 + 5 + 7 + 11 + 13 + 17 + 19 + 23 + 29.",
-   "sonuc": "129.",
+   "cevap": "A",
+   "ilke": "Asal sayının 1 ve kendisi olmak üzere tam iki böleni vardır; 1 asal değildir.",
+   "veri": "",
+   "sonuc": "İlk altı asal sayı 2, 3, 5, 7, 11, 13'tür. 2 + 3 + 5 + 7 + 11 + 13 = 41 olur. 41; 2, 3 ve 5'e bölünmez, asaldır.",
    "celdiriciler": {
-    "A": "İşlem hatası.",
-    "B": "2'yi unutmak.",
-    "D": "1'i de eklemek."
+    "B": "Toplamı bulur ama 41'in başka böleni olduğunu sanır.",
+    "C": "9'u asal sayıp 13'ü listeye almaz.",
+    "D": "1'i asal sayıp 13'ü listeye almaz."
    },
    "kok_tipi": "olumlu",
-   "baglam": false,
+   "baglam": true,
    "uyaran": "yok",
    "bilesen": "a",
    "no": 76,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · yok · zor · K4 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · yok · orta · K4 · MAT.6.1.3",
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "ilk asallar",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K7",
    "zorluk": "orta",
-   "kok": "Dört öğrencinin seçtiği sayılar tabloda verilmiştir.<br><b>Seçtiği sayının farklı asal çarpan sayısı en fazla olan öğrenci kimdir?</b>",
+   "kok": "Dört öğrenci tablodaki sayıları seçiyor. Her öğrenci, sayısının birbirinden farklı her asal çarpanı için 3 puan alıyor.\n\nBirinci olan öğrenci, ikinci olanlardan kaç puan fazla alır?",
    "secenekler": [
-    "Elif",
-    "Ali",
-    "Can",
-    "Ece"
+    "2",
+    "3",
+    "6",
+    "12"
    ],
-   "cevap": "A",
-   "ilke": "Sayılar asal çarpanlarına ayrılır.",
-   "veri": "36: 2, 3; 50: 2, 5; 77: 7, 11; 210: 2, 3, 5, 7.",
-   "sonuc": "Elif.",
+   "cevap": "C",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "36 = 2<sup>2</sup> × 3<sup>2</sup>, 50 = 2 × 5<sup>2</sup>, 77 = 7 × 11 ikişer; 210 = 2 × 3 × 5 × 7 dört farklı asal çarpanlıdır. 4 · 3 − 2 · 3 = 6 puan.",
    "celdiriciler": {
-    "B": "2 farklı.",
-    "C": "2 farklı.",
-    "D": "2 farklı."
+    "A": "Çarpan sayılarının farkını bulur, puana çevirmez.",
+    "B": "210'un üç farklı asal çarpanı olduğunu sanır.",
+    "D": "Fark yerine birincinin puanını yazar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -2437,31 +2686,36 @@
    "bilesen": "b",
    "no": 77,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · tablo · orta · K7 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG1",
+   "baglam_alani": "puan tablosu",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K10",
-   "zorluk": "zor",
-   "kok": "Bir öğrencinin hazırladığı tabloda sayılar asal çarpanlarına ayrılmıştır. Satırlardan birinde hata vardır.<br><b>Hata hangi sayının satırındadır?</b>",
+   "zorluk": "orta",
+   "kok": "Bir öğrenci dört sayıyı asal çarpanlarına ayırıp tabloya yazmış, bir satırda hata yapmıştır. Öğretmen her satırdaki çarpımın sonucunu hesaplayarak hatayı buluyor.\n\nHatalı satırdaki çarpımın sonucu kaçtır?",
    "secenekler": [
-    "24",
-    "45",
-    "66",
-    "98"
+    "18",
+    "28",
+    "30",
+    "78"
    ],
-   "cevap": "C",
-   "ilke": "Her satırın çarpımı denetlenir.",
-   "veri": "2³ × 3 = 24; 3² × 5 = 45; 2 × 7² = 98; 2 × 3 × 13 = 78 ≠ 66.",
-   "sonuc": "66 (doğrusu 2 × 3 × 11).",
+   "cevap": "D",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "2<sup>3</sup> × 3 = 24, 3<sup>2</sup> × 5 = 45 ve 2 × 7<sup>2</sup> = 98 doğrudur. 2 × 3 × 13 = 78 eder; 66 için 2 × 3 × 11 yazılmalıydı.",
    "celdiriciler": {
-    "A": "Doğru.",
-    "B": "Doğru.",
-    "D": "Doğru."
+    "A": "2<sup>3</sup>'ü 6 alıp 24 satırını hatalı sanır.",
+    "B": "7<sup>2</sup>'yi 14 alıp 98 satırını hatalı sanır.",
+    "C": "3<sup>2</sup>'yi 6 alıp 45 satırını hatalı sanır."
    },
    "kok_tipi": "olumlu",
-   "baglam": false,
+   "baglam": true,
    "uyaran": "tablo",
    "tablo": {
     "baslik": [
@@ -2490,38 +2744,48 @@
    "bilesen": "a",
    "no": 78,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · tablo · zor · K10 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · tablo · orta · K10 · MAT.6.1.3",
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG4",
+   "baglam_alani": "hatalı tablo",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K3",
-   "zorluk": "kolay",
-   "kok": "<b>Aşağıdakilerden hangisi 2³ × 3 × 7 sayısının asal çarpanlarından biri <u>değildir</u>?</b>",
+   "zorluk": "orta",
+   "kok": "Asal çarpanlarına ayrılmış biçimi 2<sup>3</sup> × 3 × 7 olan bir sayı 10'a tam bölünmemektedir. Lara sayıyı en küçük uygun doğal sayıyla çarparak 10'a tam bölünen bir sayı elde ediyor.\n\nLara sayıyı kaç ile çarpar?",
    "secenekler": [
     "2",
     "3",
     "5",
-    "7"
+    "10"
    ],
    "cevap": "C",
-   "ilke": "Asal çarpanlar biçimde görünen asallardır.",
-   "veri": "2, 3, 7.",
-   "sonuc": "5.",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "10 = 2 × 5'tir. Sayının çarpanlarında 2 vardır, 5 yoktur. Eksik olan 5 ile çarpmak yeterlidir.",
    "celdiriciler": {
-    "A": "Var.",
-    "B": "Var.",
-    "D": "Var."
+    "A": "Sayıda zaten 2 çarpanı bulunduğunu görmez.",
+    "B": "10'un asal çarpanları arasında 3 olduğunu sanır.",
+    "D": "Eksik çarpanı değil, 10'un kendisini kullanır."
    },
-   "kok_tipi": "olumsuz",
-   "baglam": false,
+   "kok_tipi": "olumlu",
+   "baglam": true,
    "uyaran": "yok",
    "bilesen": "b",
    "no": 79,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · yok · kolay · K3 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · yok · orta · K3 · MAT.6.1.3",
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG9",
+   "baglam_alani": "eksik çarpan",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K9",
@@ -2585,32 +2849,37 @@
   },
   {
    "mantik": "K2",
-   "zorluk": "kolay",
-   "kok": "<b>Yalnız iki farklı böleni olan bir doğal sayı için aşağıdakilerden hangisi doğrudur?</b>",
+   "zorluk": "orta",
+   "kok": "Bir bilgisayar programı, girilen sayının kaç böleni olduğunu ekrana yazıyor. Yaman 1'den 20'ye kadar bütün sayıları sırayla programa giriyor.\n\nEkranda kaç kez 2 görünür?",
    "secenekler": [
-    "Bileşik sayıdır.",
-    "Çift sayıdır.",
-    "1'dir.",
-    "Asal sayıdır."
+    "7",
+    "8",
+    "9",
+    "10"
    ],
-   "cevap": "D",
-   "ilke": "Asal sayının tanımı.",
-   "veri": "Bölenleri 1 ve kendisi.",
-   "sonuc": "Asal.",
+   "cevap": "B",
+   "ilke": "Asal sayının 1 ve kendisi olmak üzere tam iki böleni vardır; 1 asal değildir.",
+   "veri": "",
+   "sonuc": "Tam iki böleni olan sayılar asaldır. 1–20 arasında 2, 3, 5, 7, 11, 13, 17, 19 vardır: 8 kez görünür. 1 girilince ekranda 1 yazar.",
    "celdiriciler": {
-    "A": "Bileşiklerin en az üç böleni vardır.",
-    "B": "3, 5 gibi tek asallar vardır.",
-    "C": "1'in tek böleni vardır."
+    "A": "2'nin çift olduğu için asal olmadığını sanır.",
+    "C": "1 için de ekranda 2 görüneceğini sanır.",
+    "D": "Bütün tek sayılar için 2 görüneceğini sanır."
    },
    "kok_tipi": "olumlu",
-   "baglam": false,
+   "baglam": true,
    "uyaran": "yok",
    "bilesen": "b",
    "no": 82,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · yok · kolay · K2 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · yok · orta · K2 · MAT.6.1.3",
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG7",
+   "baglam_alani": "bölen programı",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K5",
@@ -2674,7 +2943,7 @@
   {
    "mantik": "K7",
    "zorluk": "orta",
-   "kok": "Görseldeki sayı doğrusunda 0 ile 30 arasındaki asal sayılar işaretlenmiştir.<br><b>Ardışık iki asal sayı arasındaki en büyük fark kaçtır?</b>",
+   "kok": "Bir bisiklet parkurunun başlangıcı 0, bitişi 30. kilometredir. Sayı doğrusundaki asal noktaların her birine su istasyonu kurulmuştur. Ardışık iki istasyon arasındaki yol \"su molasız yol\" sayılıyor.\n\nEn uzun su molasız yol kaç kilometredir?",
    "secenekler": [
     "2",
     "4",
@@ -2682,13 +2951,13 @@
     "6"
    ],
    "cevap": "D",
-   "ilke": "Ardışık asallar arasındaki farklar karşılaştırılır.",
-   "veri": "23 ile 29 arasında 6.",
-   "sonuc": "6.",
+   "ilke": "Asal sayının 1 ve kendisi olmak üzere tam iki böleni vardır; 1 asal değildir.",
+   "veri": "",
+   "sonuc": "Soru işaretli istasyonlar 13 ve 23'tür. Ardışık istasyonlar arasındaki en büyük fark 23 ile 29 arasındadır: 29 − 23 = 6 km.",
    "celdiriciler": {
-    "A": "En küçük fark.",
-    "B": "7–11 ya da 13–17 farkı.",
-    "C": "İşlem hatası."
+    "A": "En uzun değil, en sık görülen aralığı yazar.",
+    "B": "23. kilometredeki istasyondan sonrasına bakmaz.",
+    "C": "Uzaklık yerine aradaki kilometre noktalarını sayar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -2697,90 +2966,103 @@
    "bilesen": "b",
    "no": 85,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K7 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG3",
+   "baglam_alani": "bisiklet parkuru",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K2",
-   "zorluk": "kolay",
-   "kok": "Görselde sekiz sayı kartı verilmiştir.<br><b>Kartlardaki tek çift sayı için aşağıdakilerden hangisi doğrudur?</b>",
+   "zorluk": "orta",
+   "kok": "Ece sekiz karttan birini gizlice seçiyor ve şunları söylüyor: \"Sayımın tam dört böleni var. Bölenlerinin toplamı 32.\"\n\nEce'nin kartında hangi sayı yazılıdır?",
    "secenekler": [
-    "Çift olan tek asal sayıdır.",
-    "Bileşik bir sayıdır.",
-    "Üç böleni vardır.",
-    "Ne asal ne bileşiktir."
+    "9",
+    "15",
+    "21",
+    "27"
    ],
-   "cevap": "A",
-   "ilke": "2'nin bölenleri 1 ve 2.",
-   "veri": "2 asal.",
-   "sonuc": "Çift asal.",
+   "cevap": "C",
+   "ilke": "Asal sayının 1 ve kendisi olmak üzere tam iki böleni vardır; 1 asal değildir.",
+   "veri": "",
+   "sonuc": "Dört böleni olan kartlar 15, 21 ve 27'dir. Bölen toplamları 24, 1 + 3 + 7 + 21 = 32 ve 40'tır. Kart 21'dir.",
    "celdiriciler": {
-    "B": "2 asaldır.",
-    "C": "İki böleni var.",
-    "D": "Bu 1 için doğrudur."
+    "A": "Üç böleni olduğunu, dördüncüsünü bulamayacağını görmez.",
+    "B": "Dört böleni vardır ama toplamları 24 eder.",
+    "D": "Dört böleni vardır ama toplamları 40 eder."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "uyaran": "şema",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.1.3/M613_G06.png",
    "bilesen": "b",
    "no": 86,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · kolay · K2 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K2 · MAT.6.1.3",
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "gizli kart",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K2",
    "zorluk": "orta",
-   "kok": "Görselde 60 sayısının çarpan ağacı verilmiştir.<br><b>60'ın asal çarpanlarına ayrılmış biçimi aşağıdakilerden hangisidir?</b>",
+   "kok": "60 sayısının çarpan ağacında asal çarpanlar yeşille gösterilmiştir. Pelin 60'ı bir sayıyla çarpıp sonucun 9'a tam bölünmesini istiyor ve bunun için ağaçtaki asal çarpanlara bakıyor.\n\nPelin 60'ı en az kaç ile çarpmalıdır?",
    "secenekler": [
-    "2 × 3 × 5",
-    "2² × 3 × 5",
-    "2² × 15",
-    "4 × 3 × 5"
+    "3",
+    "6",
+    "9",
+    "15"
    ],
-   "cevap": "B",
-   "ilke": "Aynı asallar üslü yazılır, bütün çarpanlar asal olmalıdır.",
-   "veri": "2, 2, 3, 5.",
-   "sonuc": "2² × 3 × 5.",
+   "cevap": "A",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "9 = 3 × 3'tür. 60 = 2<sup>2</sup> × 3 × 5 içinde bir tane 3 vardır; bir tane daha gerekir. 60 · 3 = 180, 9'a bölünür.",
    "celdiriciler": {
-    "A": "Bir 2'yi unutmak.",
-    "C": "15 asal değil.",
-    "D": "4 asal değil."
+    "B": "Ağaçta zaten bulunan 2'yi de çarpana katar.",
+    "C": "60'ta hazır bir 3 bulunduğunu görmez.",
+    "D": "Ağaçtaki 5'in yeniden gerektiğini sanır."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "uyaran": "şema",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.1.3/M613_G01.png",
    "bilesen": "a",
    "no": 87,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K2 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG9",
+   "baglam_alani": "çarpan ağacı",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K4",
    "zorluk": "orta",
-   "kok": "Görselde 220 sayısı bölen merdiveniyle asal çarpanlarına ayrılmaktadır.<br><b>220'nin asal çarpanlarının, tekrar edenler de dâhil, toplamı kaçtır?</b>",
+   "kok": "220'nin bölen merdivenindeki boşlukları dolduran Toprak, çizginin sağındaki bütün sayıları topluyor. Tekrar eden sayıları da ayrı ayrı topluyor. Sonra bulduğu toplamı asal çarpanlarına ayırıyor.\n\nBu toplamın asal çarpanları hangileridir?",
    "secenekler": [
-    "11",
-    "18",
-    "20",
-    "22"
+    "2 ve 3",
+    "4 ve 5",
+    "2 ve 5",
+    "2, 5 ve 11"
    ],
    "cevap": "C",
-   "ilke": "Merdivenin sağındaki bütün sayılar toplanır.",
-   "veri": "2 + 2 + 5 + 11.",
-   "sonuc": "20.",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "Sağdaki sayılar 2, 2, 5, 11'dir; toplamları 20 eder. 20 = 2 × 2 × 5 olduğundan asal çarpanlar 2 ve 5'tir.",
    "celdiriciler": {
-    "A": "Yalnız en büyük asal.",
-    "B": "Farklı asalları toplamak.",
-    "D": "İşlem hatası."
+    "A": "Tekrar eden 2'yi bir kez alıp toplamı 18 bulur.",
+    "B": "4'ün asal olmadığını, 2 × 2 olduğunu görmez.",
+    "D": "Toplamın değil, 220'nin asal çarpanlarını yazar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -2789,9 +3071,14 @@
    "bilesen": "a",
    "no": 88,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K4 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "bölen merdiveni",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K10",
@@ -2825,33 +3112,37 @@
   },
   {
    "mantik": "K1",
-   "zorluk": "kolay",
-   "kok": "I. 13 asal sayıdır.<br>II. 27 asal sayıdır.<br>III. 39 bileşik sayıdır.<br><b>Yukarıdaki ifadelerden hangileri doğrudur?</b>",
+   "zorluk": "orta",
+   "kok": "Arda üç sayının asal olup olmadığını inceleyip gerekçesiyle not alıyor:\nI. 51 bileşiktir, çünkü 3'e tam bölünür.\nII. 61 asaldır, çünkü 2'ye, 3'e, 5'e ve 7'ye bölünmez.\nIII. 77 asaldır, çünkü 2'ye, 3'e ve 5'e bölünmez.\n\nArda'nın notlarından hangileri doğrudur?",
    "secenekler": [
-    "I ve III",
     "Yalnız I",
     "I ve II",
-    "I, II ve III"
+    "I ve III",
+    "II ve III"
    ],
-   "cevap": "A",
-   "ilke": "Küçük asallara bölünme denetlenir.",
-   "veri": "27 = 3 × 9; 39 = 3 × 13.",
-   "sonuc": "I ve III.",
+   "cevap": "B",
+   "ilke": "Asal sayının 1 ve kendisi olmak üzere tam iki böleni vardır; 1 asal değildir.",
+   "veri": "",
+   "sonuc": "51 = 3 × 17 bileşiktir. 61'in 1 ve 61'den başka böleni yoktur, asaldır. 77 = 7 × 11 bileşiktir; Arda 7'yi denememiştir.",
    "celdiriciler": {
-    "B": "III'ü görmemek.",
-    "C": "27'yi asal sanmak.",
-    "D": "Tek sayıları asal sanmak."
+    "A": "61'in başka bir böleni olabileceğini sanır.",
+    "C": "77'nin 7'ye bölündüğünü denemeyi unutur.",
+    "D": "51'in 3'e bölündüğünü gözden kaçırır."
    },
-   "kok_tipi": "öncüllü",
-   "baglam": false,
-   "kalip": "öncüllü",
+   "kok_tipi": "olumlu",
+   "baglam": true,
+   "kalip": "bağlam+öncüllü",
    "uyaran": "yok",
    "bilesen": "a",
    "no": 90,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · yok · kolay · K1 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · yok · orta · K1 · MAT.6.1.3",
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG4",
+   "baglam_alani": "inceleme notları",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K1",
@@ -3010,22 +3301,22 @@
   },
   {
    "mantik": "K3",
-   "zorluk": "zor",
-   "kok": "Görselde 72 sayısının çarpan ağacı verilmiştir.<br><b>Aşağıdakilerden hangisi 72'nin bir çarpanı <u>değildir</u>?</b>",
+   "zorluk": "orta",
+   "kok": "Rüya, 72'nin çarpan ağacındaki turuncu dairelerden bazılarını seçip çarpıyor. Her daireyi bir çarpımda en çok bir kez kullanabiliyor.\n\nRüya aşağıdaki sayılardan hangisini <u>elde edemez</u>?",
    "secenekler": [
     "8",
-    "9",
     "16",
+    "18",
     "24"
    ],
-   "cevap": "C",
-   "ilke": "Çarpan, asal çarpanlardan seçilerek oluşturulur.",
-   "veri": "72 = 2³ × 3²; 16 = 2⁴ için dört 2 gerekir.",
-   "sonuc": "16.",
+   "cevap": "B",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "Turuncu dairelerde 2, 2, 2, 3, 3 vardır. 8 = 2 × 2 × 2, 18 = 2 × 3 × 3, 24 = 2 × 2 × 2 × 3'tür. 16 için dört tane 2 gerekir.",
    "celdiriciler": {
-    "A": "2³.",
-    "B": "3².",
-    "D": "2³ × 3."
+    "A": "Üç tane 2'nin birlikte seçilebildiğini görmez.",
+    "C": "Bir 2 ile iki 3'ün seçilebildiğini görmez.",
+    "D": "Üç 2 ile bir 3'ün seçilebildiğini görmez."
    },
    "kok_tipi": "olumsuz",
    "baglam": true,
@@ -3034,39 +3325,49 @@
    "bilesen": "b",
    "no": 96,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · zor · K3 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K3 · MAT.6.1.3",
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG3",
+   "baglam_alani": "çarpan ağacı",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K3",
    "zorluk": "orta",
-   "kok": "Görseldeki lambalardan sarı olanlar yanmaktadır. Yanan lambalardaki sayılar çarpılmıştır.<br><b>Elde edilen sayı aşağıdakilerden hangisine tam <u>bölünmez</u>?</b>",
+   "kok": "Sarı lambalar yanmakta, gri lambalar sönük durmaktadır. Yanan lambalardaki sayılar çarpılıyor. Sonra düğmeye basılıyor; yananlar sönüyor, sönükler yanıyor ve çarpma yeniden yapılıyor.\n\nİki çarpım arasındaki fark için hangisi doğrudur?",
    "secenekler": [
-    "2",
-    "3",
-    "5",
-    "7"
+    "37'dir ve bileşiktir.",
+    "56'dır ve bileşiktir.",
+    "37'dir ve asaldır.",
+    "103'tür ve asaldır."
    ],
-   "cevap": "B",
-   "ilke": "Çarpım yalnız kendi asal çarpanlarına bölünür.",
-   "veri": "2 × 5 × 7 = 70.",
-   "sonuc": "3.",
+   "cevap": "C",
+   "ilke": "Asal sayının 1 ve kendisi olmak üzere tam iki böleni vardır; 1 asal değildir.",
+   "veri": "",
+   "sonuc": "İlk çarpım 2 × 5 × 7 = 70, ikinci çarpım 3 × 11 = 33'tür. 70 − 33 = 37 olur; 37'nin yalnız iki böleni vardır.",
    "celdiriciler": {
-    "A": "Çarpan.",
-    "C": "Çarpan.",
-    "D": "Çarpan."
+    "A": "37'nin 3'e ya da 7'ye bölündüğünü sanır.",
+    "B": "Sönük lambalardaki 3 ile 11'i çarpmak yerine toplar.",
+    "D": "Çarpımların farkını almak yerine toplar."
    },
-   "kok_tipi": "olumsuz",
+   "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.1.3/M613_G26.png",
    "bilesen": "b",
    "no": 97,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K3 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "lamba oyunu",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K13",
@@ -3101,22 +3402,22 @@
   },
   {
    "mantik": "K4",
-   "zorluk": "kolay",
-   "kok": "Görseldeki çarpma işlemine bir de 7 çarpanı eklenmiştir.<br><b>Yeni işlemin sonucu kaçtır?</b>",
+   "zorluk": "orta",
+   "kok": "Çarpma işlemindeki kartların yanına bir de 7 yazan kart konuyor. Ardından 2 yazan kartlardan yalnız biri, üzerinde 3 yazan bir kartla değiştiriliyor.\n\nKartların son çarpımı kaçtır?",
    "secenekler": [
-    "67",
-    "210",
+    "90",
     "420",
-    "840"
+    "630",
+    "945"
    ],
    "cevap": "C",
-   "ilke": "Önceki sonuç 7 ile çarpılır.",
-   "veri": "60 × 7.",
-   "sonuc": "420.",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "Kartlar 2, 3, 3, 5 ve 7 olur. 2 × 3 × 3 × 5 × 7 = 90 × 7 = 630 bulunur.",
    "celdiriciler": {
-    "A": "Toplamak.",
-    "B": "Bir 2'yi unutmak.",
-    "D": "Bir 2 fazla almak."
+    "A": "7 yazan kartı çarpıma katmayı unutur.",
+    "B": "Kart değişikliğini yapmadan çarpar.",
+    "D": "2 yazan kartların ikisini de değiştirir."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -3125,28 +3426,33 @@
    "bilesen": "a",
    "no": 99,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · kolay · K4 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K4 · MAT.6.1.3",
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "çarpma kartları",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K4",
    "zorluk": "orta",
-   "kok": "Görseldeki tabloda ürünlerin fiyatları verilmiştir.<br><b>Çantanın fiyatının asal çarpanlarının toplamı kaçtır?</b>",
+   "kok": "Tabloda üç ürünün fiyatı verilmiştir. Çantanın fiyatına 10 TL zam yapılıyor. Mağaza sahibi yeni fiyatı asal çarpanlarına ayırıyor.\n\nYeni fiyatın farklı asal çarpanlarının toplamı kaçtır?",
    "secenekler": [
-    "10",
-    "12",
-    "15",
-    "17"
+    "17",
+    "18",
+    "20",
+    "27"
    ],
-   "cevap": "D",
-   "ilke": "210 asal çarpanlarına ayrılır.",
-   "veri": "210 = 2 × 3 × 5 × 7.",
-   "sonuc": "17.",
+   "cevap": "B",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "Yeni fiyat 210 + 10 = 220 TL'dir. 220 = 2<sup>2</sup> × 5 × 11 olduğundan 2 + 5 + 11 = 18 bulunur.",
    "celdiriciler": {
-    "A": "7'yi unutmak.",
-    "B": "3 ve 2'yi unutmak (5 + 7).",
-    "C": "2'yi unutmak."
+    "A": "Zam yapılmadan önceki fiyatın çarpanlarını toplar.",
+    "C": "Tekrar eden 2'yi iki kez toplar.",
+    "D": "Eski çarpan toplamına 10 ekler: 17 + 10."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -3155,28 +3461,33 @@
    "bilesen": "a",
    "no": 100,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K4 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "zamlı fiyat",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K2",
    "zorluk": "orta",
-   "kok": "Görseldeki tabloda bazı sayılar ve asal çarpanları verilmiştir.<br><b>Asal çarpanları 2 ve 7 olan satırdaki soru işareti yerine aşağıdakilerden hangisi yazılabilir?</b>",
+   "kok": "Tabloda sayılar ve asal çarpanları eşleştirilmiştir. Eylül, asal çarpanları 2 ve 7 olan satıra yazılabilecek 100'den küçük en büyük sayıyı arıyor.\n\nEylül'ün bulması gereken sayı kaçtır?",
    "secenekler": [
-    "21",
-    "35",
-    "42",
-    "56"
+    "14",
+    "56",
+    "84",
+    "98"
    ],
    "cevap": "D",
-   "ilke": "Sayı yalnız 2 ve 7'yi içermelidir; ikisini de içermelidir.",
-   "veri": "56 = 2³ × 7.",
-   "sonuc": "56.",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "2 ve 7'den oluşan sayılar 14, 28, 56 ve 98 = 2 × 7<sup>2</sup>'dir. 84 = 2<sup>2</sup> × 3 × 7'de 3 de vardır. En büyüğü 98'dir.",
    "celdiriciler": {
-    "C": "3 de var.",
-    "A": "2 yok.",
-    "B": "2 yok, 5 var."
+    "A": "En büyüğü değil, en küçük uygun sayıyı yazar.",
+    "B": "2'nin kuvvetlerini dener, 7'yi iki kez kullanmayı düşünmez.",
+    "C": "84'ün 3 asal çarpanını da taşıdığını görmez."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -3185,28 +3496,33 @@
    "bilesen": "b",
    "no": 101,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K2 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG13",
+   "baglam_alani": "eşleştirme tablosu",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K4",
-   "zorluk": "kolay",
-   "kok": "<b>Görselde verilen sayının kaç farklı asal çarpanı vardır?</b>",
+   "zorluk": "orta",
+   "kok": "Kartta bir sayının asal çarpanlarına ayrılmış biçimi vardır. Ege bu sayıyı 7 ile çarpıyor, sonra sonucu 3'e bölüyor.\n\nSon sayının asal çarpanları hangileridir?",
    "secenekler": [
-    "2",
-    "3",
-    "4",
-    "5"
+    "2, 5 ve 7",
+    "2, 3, 5 ve 7",
+    "2, 3 ve 5",
+    "5 ve 7"
    ],
-   "cevap": "B",
-   "ilke": "Farklı asallar sayılır.",
-   "veri": "2, 3, 5.",
-   "sonuc": "3.",
+   "cevap": "A",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "2<sup>3</sup> × 3 × 5 sayısı 7 ile çarpılınca 7 eklenir, 3'e bölününce 3 çıkar. 2<sup>3</sup> × 5 × 7 kalır; asal çarpanlar 2, 5 ve 7'dir.",
    "celdiriciler": {
-    "A": "Birini atlamak.",
-    "C": "Fazla saymak.",
-    "D": "2'leri tek tek saymak (2, 2, 2, 3, 5)."
+    "B": "3'e bölünce 3 çarpanının yok olduğunu görmez.",
+    "C": "İşlemlerin asal çarpanları değiştirmediğini sanır.",
+    "D": "Üssü olan 2'yi asal çarpan saymaz."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -3215,99 +3531,117 @@
    "bilesen": "a",
    "no": 102,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · kolay · K4 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K4 · MAT.6.1.3",
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "üslü yazım",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K2",
    "zorluk": "orta",
-   "kok": "Görseldeki kartlarda dört çarpma işlemi verilmiştir.<br><b>Hangi kartın sonucu tek sayıdır?</b>",
+   "kok": "Dört karttaki çarpımların her birine bir tane daha 2 çarpanı ekleniyor. Öğretmen çarpımları hesaplatmadan, yalnız çarpanlara bakılarak yorum yapılmasını istiyor.\n\nHangi kartın yeni sonucu 4'e tam <u>bölünmez</u>?",
    "secenekler": [
-    "C kartı",
     "A kartı",
     "B kartı",
+    "C kartı",
     "D kartı"
    ],
-   "cevap": "A",
-   "ilke": "Asal çarpanları arasında 2 bulunan sayı çifttir.",
-   "veri": "Yalnız C'de 2 yok.",
-   "sonuc": "C.",
+   "cevap": "C",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "4 = 2 × 2 olduğundan çarpımda en az iki tane 2 bulunmalıdır. C kartı 3 × 5 × 7'dir; 2 eklenince yalnız bir tane 2 olur ve 4'e bölünmez.",
    "celdiriciler": {
-    "B": "2 var.",
-    "C": "2 var.",
-    "D": "2 var."
+    "A": "Karttaki 2 ile eklenen 2'nin 4 ettiğini görmez.",
+    "B": "Kartta önceden iki tane 2 bulunduğunu görmez.",
+    "D": "En küçük sonucun bölünmeyeceğini sanır."
    },
-   "kok_tipi": "olumlu",
+   "kok_tipi": "olumsuz",
    "baglam": true,
    "uyaran": "şema",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.1.3/M613_G23.png",
    "bilesen": "b",
    "no": 103,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K2 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG9",
+   "baglam_alani": "çarpım kartları",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K13",
-   "zorluk": "zor",
-   "kok": "Elif: \"Asal çarpanları yalnız 2 ve 3 olan her sayı 6'nın katıdır.\"<br>Kerem: \"Bu sayılar 12'nin de katıdır.\"<br><b>Buna göre aşağıdakilerden hangisi doğrudur?</b>",
+   "zorluk": "orta",
+   "kok": "Elif, asal çarpanları yalnız 2 ve 3 olan sayıların 6'nın katı olduğunu fark ediyor. Kerem ise \"Bu sayılar 12'nin de katıdır.\" diyor. Elif bir örnekle Kerem'in yanıldığını gösteriyor.\n\nElif'in örneği aşağıdakilerden hangisidir?",
    "secenekler": [
-    "Yalnız Elif haklıdır; 6 ve 18 bu özelliktedir ama 12'nin katı değildir.",
-    "Yalnız Kerem haklıdır.",
-    "İkisi de haklıdır.",
-    "İkisi de yanılmaktadır."
+    "18",
+    "24",
+    "30",
+    "36"
    ],
    "cevap": "A",
-   "ilke": "Sayı 2 × 3'ün katıdır; 2² içermek zorunda değildir.",
-   "veri": "6 = 2 × 3; 18 = 2 × 3².",
-   "sonuc": "Yalnız Elif.",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "18 = 2 × 3<sup>2</sup> sayısının asal çarpanları yalnız 2 ve 3'tür. 18, 6'nın katıdır ama 12'nin katı değildir; Kerem'in görüşünü çürütür.",
    "celdiriciler": {
-    "B": "Kerem'in karşı örneğini görmemek.",
-    "C": "Örnek denemeden kabul etmek.",
-    "D": "Elif'in görüşünü reddetmek."
+    "B": "24 = 12 · 2 olduğundan Kerem'i destekler.",
+    "C": "5 çarpanını görmez, sayı istenen özellikte değildir.",
+    "D": "36 = 12 · 3 olduğundan Kerem'i destekler."
    },
    "kok_tipi": "olumlu",
-   "baglam": false,
-   "kalip": "uzun şıklı",
+   "baglam": true,
+   "kalip": "bağlam",
    "uyaran": "yok",
    "bilesen": "b",
    "no": 104,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · yok · zor · K13 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · yok · orta · K13 · MAT.6.1.3",
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG10",
+   "baglam_alani": "görüş çürütme",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K10",
-   "zorluk": "zor",
-   "kok": "Bir öğrenci: \"57 asaldır, çünkü 2'ye, 5'e ve 7'ye bölünmez.\" demiştir.<br><b>Öğrencinin görüşüyle ilgili aşağıdakilerden hangisi doğrudur?</b>",
+   "zorluk": "orta",
+   "kok": "Bir öğrenci 57'yi 2'ye, 5'e ve 7'ye bölmeyi deniyor. Üçünde de kalan olduğu için \"57 asaldır.\" sonucuna varıyor. Öğretmen, denenmeyen bir asal sayıyla bölmesini istiyor.\n\nBu bölmede kalan sıfır olduğuna göre bölüm kaçtır?",
    "secenekler": [
-    "Öğrenci haklıdır; 57 asaldır.",
-    "57, 3'e bölünür (5 + 7 = 12); 57 = 3 × 19 olduğundan asal değildir.",
-    "57, 7'ye bölünür.",
-    "57, 2'ye bölünür."
+    "3",
+    "12",
+    "19",
+    "57"
    ],
-   "cevap": "B",
-   "ilke": "3'e bölünme denetimi atlanmıştır.",
-   "veri": "57 ÷ 3 = 19.",
-   "sonuc": "Asal değil.",
+   "cevap": "C",
+   "ilke": "Asal sayının 1 ve kendisi olmak üzere tam iki böleni vardır; 1 asal değildir.",
+   "veri": "",
+   "sonuc": "5 + 7 = 12 olduğundan 57, 3'e bölünür. 57 ÷ 3 = 19 bulunur; 57 = 3 × 19 bileşik sayıdır.",
    "celdiriciler": {
-    "A": "3'ü denetlememek.",
-    "C": "57 ÷ 7 kalanlı.",
-    "D": "57 tek."
+    "A": "Bölüm yerine denenmeyen asal böleni yazar.",
+    "B": "Bölüm yerine 57'nin rakamlarını toplar.",
+    "D": "57'nin yalnız 1'e bölündüğünü sanır."
    },
    "kok_tipi": "olumlu",
-   "baglam": false,
-   "kalip": "uzun şıklı",
+   "baglam": true,
+   "kalip": "bağlam",
    "uyaran": "yok",
    "bilesen": "a",
    "no": 105,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · yok · zor · K10 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · yok · orta · K10 · MAT.6.1.3",
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG4",
+   "baglam_alani": "asallık denemesi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K6",
@@ -3370,32 +3704,37 @@
   },
   {
    "mantik": "K2",
-   "zorluk": "kolay",
-   "kok": "<b>Aşağıdaki sayılardan hangisi bileşik sayıdır?</b>",
+   "zorluk": "orta",
+   "kok": "Alin iki basamaklı sayıları, en küçük asal çarpanlarına göre gruplara ayırıyor. Örneğin 21'i, en küçük asal çarpanı 3 olduğu için \"3 grubu\"na koyuyor.\n\n\"5 grubu\"ndaki en küçük sayı kaçtır?",
    "secenekler": [
-    "23",
-    "27",
-    "29",
-    "31"
+    "10",
+    "15",
+    "20",
+    "25"
    ],
-   "cevap": "B",
-   "ilke": "Bileşik sayının ikiden fazla böleni vardır.",
-   "veri": "27 = 3 × 9.",
-   "sonuc": "27.",
+   "cevap": "D",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "Sayı 5'e bölünmeli, 2'ye ve 3'e bölünmemelidir. 10 ve 20 2'ye, 15 3'e bölünür. İlk uygun sayı 25'tir.",
    "celdiriciler": {
-    "A": "Asal.",
-    "C": "Asal.",
-    "D": "Asal."
+    "A": "10'un en küçük asal çarpanının 2 olduğunu görmez.",
+    "B": "15'in en küçük asal çarpanının 3 olduğunu görmez.",
+    "C": "20'nin 2'ye de bölündüğünü gözden kaçırır."
    },
    "kok_tipi": "olumlu",
-   "baglam": false,
+   "baglam": true,
    "uyaran": "yok",
    "bilesen": "a",
    "no": 108,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · yok · kolay · K2 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · yok · orta · K2 · MAT.6.1.3",
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG14",
+   "baglam_alani": "sayı grupları",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K9",
@@ -3429,114 +3768,127 @@
   },
   {
    "mantik": "K5",
-   "zorluk": "orta",
-   "kok": "Görseldeki grafikte bir sütun soru işaretiyle gösterilmiştir.<br><b>Soru işaretli sütunun değeri ve o aralıktaki asal sayılar aşağıdakilerin hangisinde birlikte doğru verilmiştir?</b>",
+   "zorluk": "kolay",
+   "kok": "Grafikteki eksik sütunu tamamlayan Barış, 21–30 aralığı için 4 birimlik bir sütun çiziyor. Bu aralıkta asal saydığı sayılar 21, 23, 27 ve 29'dur.\n\nBarış sütunu düzeltmek için listesinden hangi sayıları silmelidir?",
    "secenekler": [
-    "2 — 23 ve 29",
-    "2 — 23 ve 27",
-    "3 — 23, 27 ve 29",
-    "2 — 21 ve 29"
+    "21 ve 27",
+    "23 ve 29",
+    "21 ve 29",
+    "27 ve 29"
    ],
    "cevap": "A",
-   "ilke": "21–30 arasındaki asallar.",
-   "veri": "21 = 3 × 7; 27 = 3 × 9.",
-   "sonuc": "2; 23 ve 29.",
+   "ilke": "Asal sayının 1 ve kendisi olmak üzere tam iki böleni vardır; 1 asal değildir.",
+   "veri": "",
+   "sonuc": "21 = 3 × 7 ve 27 = 3 × 9 bileşiktir. 23 ve 29 asaldır; sütun 2 birim olmalıdır.",
    "celdiriciler": {
-    "B": "27 bileşik.",
-    "C": "27 bileşik.",
-    "D": "21 bileşik."
+    "B": "Bileşik olanları değil, asal olanları siler.",
+    "C": "27'nin 3'e bölündüğünü görmez.",
+    "D": "21'in 3'e ve 7'ye bölündüğünü görmez."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
-   "kalip": "grafikli",
+   "kalip": "bağlam+grafikli",
    "uyaran": "grafik",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.1.3/M613_G25.png",
    "bilesen": "a",
    "no": 110,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · grafik · orta · K5 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · grafik · kolay · K5 · MAT.6.1.3",
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG4",
+   "baglam_alani": "hatalı grafik",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K4",
-   "zorluk": "zor",
-   "kok": "Görseldeki grafiğe 51–60 aralığı için yeni bir sütun eklenecektir.<br><b>Yeni sütunun yüksekliği kaç olmalıdır?</b>",
+   "zorluk": "orta",
+   "kok": "Onluk aralıklardaki asal sayı adetlerini gösteren grafiğe 51–60 ve 61–70 aralıkları için iki sütun daha ekleniyor.\n\nEklenen iki sütunun yükseklikleri toplamı kaç birimdir?",
    "secenekler": [
-    "1",
-    "2",
-    "3",
-    "4"
+    "4",
+    "5",
+    "6",
+    "7"
    ],
-   "cevap": "B",
-   "ilke": "51–60 arasındaki asallar bulunur.",
-   "veri": "51 = 3 × 17; 53 asal; 57 = 3 × 19; 59 asal.",
-   "sonuc": "2.",
+   "cevap": "A",
+   "ilke": "Asal sayının 1 ve kendisi olmak üzere tam iki böleni vardır; 1 asal değildir.",
+   "veri": "",
+   "sonuc": "51–60 arasında 53 ve 59, 61–70 arasında 61 ve 67 asaldır. 2 + 2 = 4 birim olur.",
    "celdiriciler": {
-    "A": "Birini atlamak.",
-    "C": "51 ya da 57'yi asal sanmak.",
-    "D": "Tek sayıları saymak."
+    "B": "57'yi de asal sayar; 57 = 3 × 19'dur.",
+    "C": "Hem 57'yi hem 63'ü asal sayar.",
+    "D": "51, 57 ve 63'ü de asal sayar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
-   "kalip": "grafikli",
+   "kalip": "bağlam+grafikli",
    "uyaran": "grafik",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.1.3/M613_G12.png",
    "bilesen": "a",
    "no": 111,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · grafik · zor · K4 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · grafik · orta · K4 · MAT.6.1.3",
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "asal sayı grafiği",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K3",
    "zorluk": "orta",
-   "kok": "Görseldeki Venn şemasında yeşil daire asal sayıları, turuncu daire tek sayıları göstermektedir.<br><b>Aşağıdaki sayılardan hangisi yalnız turuncu bölgeye (kesişim dışına) <u>yazılamaz</u>?</b>",
+   "kok": "Şemada yeşil daire asal sayıları, turuncu daire tek sayıları göstermektedir. Aren, 1'den 20'ye kadar bütün sayıları şemadaki yerlerine yazıyor.\n\nTuruncu dairenin yeşille kesişmeyen bölümünde kaç sayı bulunur?",
    "secenekler": [
-    "11",
-    "21",
-    "25",
-    "27"
+    "2",
+    "3",
+    "7",
+    "10"
    ],
-   "cevap": "A",
-   "ilke": "Yalnız turuncu bölge: tek ama asal olmayan sayılar.",
-   "veri": "11 tek ve asal → kesişime yazılır.",
-   "sonuc": "11.",
+   "cevap": "B",
+   "ilke": "Asal sayının 1 ve kendisi olmak üzere tam iki böleni vardır; 1 asal değildir.",
+   "veri": "",
+   "sonuc": "Bu bölümde tek olup asal olmayan sayılar vardır: 1, 9 ve 15. Öbür tek sayılar 3, 5, 7, 11, 13, 17, 19 asaldır.",
    "celdiriciler": {
-    "B": "Tek, bileşik.",
-    "C": "Tek, bileşik.",
-    "D": "Tek, bileşik."
+    "A": "1'in tek olup asal olmadığını unutur.",
+    "C": "Kesişim bölgesindeki tek asal sayıları sayar.",
+    "D": "1–20 arasındaki bütün tek sayıları sayar."
    },
-   "kok_tipi": "olumsuz",
+   "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.1.3/M613_G09.png",
    "bilesen": "b",
    "no": 112,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K3 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG3",
+   "baglam_alani": "sayı şeması",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K7",
-   "zorluk": "zor",
-   "kok": "Görseldeki lambalardan yalnız üçü yakılacak ve yanan lambalardaki sayılar çarpılacaktır.<br><b>Elde edilebilecek en küçük çarpım kaçtır?</b>",
+   "zorluk": "orta",
+   "kok": "Beş lambadan yalnız üçü yakılacak ve yanan lambalardaki sayılar çarpılacaktır. Görevliden, çarpımın tek sayı olması isteniyor.\n\nElde edilebilecek en küçük çarpım kaçtır?",
    "secenekler": [
     "30",
-    "42",
-    "70",
-    "105"
+    "105",
+    "165",
+    "385"
    ],
-   "cevap": "A",
-   "ilke": "En küçük üç asal seçilir.",
-   "veri": "2 × 3 × 5.",
-   "sonuc": "30.",
+   "cevap": "B",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "2 yazan lamba yanarsa çarpım çift olur. Kalanlardan en küçük üçü seçilir: 3 × 5 × 7 = 105.",
    "celdiriciler": {
-    "B": "2 × 3 × 7.",
-    "C": "Sarı lambalar (2 × 5 × 7).",
-    "D": "3 × 5 × 7."
+    "A": "2 yazan lambayı da yakar, çarpım çift olur.",
+    "C": "7 yerine 11 yazan lambayı yakar.",
+    "D": "Tek sayılardan en büyük üçünü seçer."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -3545,28 +3897,33 @@
    "bilesen": "b",
    "no": 113,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · zor · K7 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K7 · MAT.6.1.3",
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG13",
+   "baglam_alani": "lamba oyunu",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K2",
    "zorluk": "orta",
-   "kok": "Sınıfta Defne ile Ali, sınıftaki 28 öğrenciyi eşit gruplara ayırmayı konuşmaktadır (görsel). Grup sayısı 2'den büyük bir asal sayı olacaktır.<br><b>Kaç grup oluşturulmalıdır?</b>",
+   "kok": "Defne ile Ali 28 kişilik sınıflarını eşit gruplara ayırmayı planlarken sınıfa 2 yeni öğrenci geliyor. Grup sayısının asal bir sayı olmasını istiyorlar.\n\nYeni mevcutla kaç farklı grup sayısı seçebilirler?",
    "secenekler": [
+    "1",
     "2",
-    "4",
-    "7",
-    "14"
+    "3",
+    "8"
    ],
    "cevap": "C",
-   "ilke": "Grup sayısı 28'in asal çarpanı olmalıdır.",
-   "veri": "28 = 2² × 7.",
-   "sonuc": "7.",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "Yeni mevcut 28 + 2 = 30'dur. 30 = 2 × 3 × 5 olduğundan grup sayısı 2, 3 ya da 5 olabilir: 3 seçenek vardır.",
    "celdiriciler": {
-    "A": "2'den büyük olmalı.",
-    "B": "4 asal değil.",
-    "D": "14 asal değil."
+    "A": "Asal çarpanlardan yalnız en büyüğünü seçer.",
+    "B": "Yeni öğrencileri katmadan 28'in asal çarpanlarını sayar.",
+    "D": "Asal olmayan çarpanları da grup sayısı sayar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -3576,38 +3933,47 @@
    "bilesen": "b",
    "no": 114,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · metin · orta · K2 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "sınıf grupları",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K8",
    "zorluk": "orta",
-   "kok": "2 × 3 × ? = 66 eşitliğinde soru işareti bir asal sayıdır.<br><b>Soru işareti yerine hangi sayı gelmelidir?</b>",
+   "kok": "2 × 3 × ▲ = 66 eşitliğinde ▲ bir asal sayıdır. Mina sonucu 78 yapıyor ve eşitliğin yine doğru olması için ▲ yerine başka bir asal sayı yazıyor.\n\n▲ yerine yazılan sayı kaç artar?",
    "secenekler": [
-    "6",
+    "2",
     "11",
-    "13",
-    "33"
+    "12",
+    "13"
    ],
-   "cevap": "B",
-   "ilke": "66 ÷ 6 = 11.",
-   "veri": "11 asal.",
-   "sonuc": "11.",
+   "cevap": "A",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "66 ÷ 6 = 11 ve 78 ÷ 6 = 13'tür. 13 − 11 = 2 artar.",
    "celdiriciler": {
-    "A": "6 asal değil.",
-    "C": "6 × 13 = 78.",
-    "D": "33 asal değil."
+    "B": "Artış yerine ilk eşitlikteki asal sayıyı yazar.",
+    "C": "Çarpanın değil, sonucun artışını yazar.",
+    "D": "Artış yerine yeni asal sayıyı yazar."
    },
    "kok_tipi": "olumlu",
-   "baglam": false,
+   "baglam": true,
    "uyaran": "yok",
    "bilesen": "a",
    "no": 115,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · yok · orta · K8 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "eksik çarpan",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K13",
@@ -3642,21 +4008,21 @@
   {
    "mantik": "K2",
    "zorluk": "orta",
-   "kok": "Görseldeki çarkta sekiz sayı vardır.<br><b>Çarktaki bileşik sayılardan hangisinin asal çarpanları arasında 5 vardır?</b>",
+   "kok": "Çarktaki sayılardan bileşik olanlar asal çarpanlarına ayrılıyor. Bulunan asal çarpanların hepsi tahtaya yazılıyor, ancak aynı sayı ikinci kez yazılmıyor.\n\nTahtadaki sayıların toplamı kaçtır?",
    "secenekler": [
-    "9",
-    "15",
-    "21",
-    "27"
+    "3",
+    "8",
+    "10",
+    "15"
    ],
-   "cevap": "B",
-   "ilke": "Bileşik sayılar asal çarpanlarına ayrılır.",
-   "veri": "15 = 3 × 5; 9 = 3²; 21 = 3 × 7; 27 = 3³.",
-   "sonuc": "15.",
+   "cevap": "D",
+   "ilke": "Her bileşik sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılır.",
+   "veri": "",
+   "sonuc": "Bileşik sayılar 9 = 3<sup>2</sup>, 15 = 3 × 5, 21 = 3 × 7, 27 = 3<sup>3</sup>'tür. Tahtada 3, 5 ve 7 yazar: 3 + 5 + 7 = 15.",
    "celdiriciler": {
-    "A": "Yalnız 3.",
-    "C": "3 ve 7.",
-    "D": "Yalnız 3."
+    "A": "Yalnız hepsinde ortak olan 3'ü yazar.",
+    "B": "21'in 7 çarpanını tahtaya yazmaz.",
+    "C": "15'in 5 çarpanını tahtaya yazmaz."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -3665,9 +4031,14 @@
    "bilesen": "b",
    "no": 117,
    "ogrenme_ciktisi": "MAT.6.1.3 Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K2 · MAT.6.1.3",
-   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak"
+   "kaynak": "Program MAT.6.1.3 · Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "çarkıfelek",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   }
  ]
 }

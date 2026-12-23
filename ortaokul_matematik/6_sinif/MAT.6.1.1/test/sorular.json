@@ -40,22 +40,22 @@
   },
   {
    "mantik": "K4",
-   "zorluk": "kolay",
-   "kok": "Sayı doğrusunda 0'dan başlayan bir kurbağa, her sıçrayışta eşit uzunlukta ilerlemektedir.<br><b>Kurbağanın 9. sıçrayıştan sonra bulunduğu nokta kaçtır?</b>",
+   "zorluk": "orta",
+   "kok": "Çizimdeki kurbağa 0'dan başlayıp eşit sıçrayışlarla ilerliyor ve 9. sıçrayışından sonra duruyor. İkinci bir kurbağa da 0'dan başlayıp 6'şar birim sıçrayarak aynı noktaya geliyor.\n\nİkinci kurbağa bu noktaya kaçıncı sıçrayışında ulaşır?",
    "secenekler": [
-    "27",
-    "32",
-    "36",
-    "40"
+    "6",
+    "7",
+    "9",
+    "30"
    ],
-   "cevap": "C",
-   "ilke": "Eşit sıçrayışlarla varılan noktalar sıçrayış uzunluğunun katlarıdır.",
-   "veri": "Görselde her sıçrayış 4 birim.",
-   "sonuc": "9 × 4 = 36.",
+   "cevap": "A",
+   "ilke": "Bir sayının katları, o sayının sayma sayılarıyla çarpılmasıyla bulunur.",
+   "veri": "",
+   "sonuc": "İlk kurbağa 4'er sıçrar; 9 · 4 = 36 noktasında durur. İkinci kurbağa için 36 ÷ 6 = 6 bulunur.",
    "celdiriciler": {
-    "A": "Veri okuma hatası: sıçrayış uzunluğunu 3 almak.",
-    "B": "Eksik adım: 8 sıçrayış saymak (8 × 4).",
-    "D": "Bir sıçrayış fazla saymak (10 × 4)."
+    "B": "Her sıçrayış 2 birim uzun diye 9'dan 2 çıkarır.",
+    "C": "İki kurbağanın sıçrayış sayısını eşit sanır.",
+    "D": "Bölme yerine çıkarma yapar: 36 − 6."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -64,9 +64,14 @@
    "bilesen": "a",
    "no": 2,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · kolay · K4 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K4 · MAT.6.1.1",
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "sayı doğrusunda kurbağalar",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K1",
@@ -101,22 +106,22 @@
   },
   {
    "mantik": "K4",
-   "zorluk": "kolay",
-   "kok": "Görselde 36 sayısının çarpanları küçükten büyüğe dizilmiş, aynı renkli yaylar çarpımı 36 olan sayı çiftlerini birleştirmiştir.<br><b>Soru işareti yerine hangi sayı gelmelidir?</b>",
+   "zorluk": "orta",
+   "kok": "Ece, 36'nın çarpanlarını küçükten büyüğe dizip çarpımı 36 olan çiftleri yaylarla birleştirmiştir. Önce soru işareti yerine gelecek sayıyı buluyor, sonra bu sayıyı hiçbir yayın bağlanmadığı sayıyla topluyor.\n\nEce'nin bulduğu toplam kaçtır?",
    "secenekler": [
-    "7",
-    "8",
-    "9",
-    "10"
+    "15",
+    "16",
+    "18",
+    "21"
    ],
-   "cevap": "C",
-   "ilke": "Çarpan çiftleri: a × b = 36.",
-   "veri": "? ile 4 aynı yayla eşleşiyor; 6 ortada kendisiyle eşleşir (6 × 6).",
-   "sonuc": "36 ÷ 4 = 9.",
+   "cevap": "A",
+   "ilke": "Bir sayıyı kalansız bölen her sayı o sayının çarpanıdır; çarpanlar ikişer ikişer eşleşir.",
+   "veri": "",
+   "sonuc": "4 ile soru işareti aynı yaydadır: 36 ÷ 4 = 9. Yaysız sayı 6'dır, çünkü 6 · 6 = 36. Toplam 9 + 6 = 15 olur.",
    "celdiriciler": {
-    "B": "Kavram yanılgısı: 8'i 36'nın çarpanı sanmak.",
-    "A": "Örüntü hatası: dizide 6'dan sonra 7 gelir sanmak.",
-    "D": "Bölme hatası."
+    "B": "6 ile 12 arasındaki en büyük çift sayı olan 10'u seçer.",
+    "C": "Soru işareti yerine sağındaki 12'yi kullanır.",
+    "D": "Yaysız sayı yerine yandaki 12'yi ekler: 9 + 12."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -125,40 +130,49 @@
    "bilesen": "a",
    "no": 4,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · kolay · K4 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K4 · MAT.6.1.1",
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "çarpan yayları",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K2",
    "zorluk": "orta",
-   "kok": "Görseldeki 1–50 sayı tablosunda 6'nın katları mavi boyanmış, 4'ün katları kırmızı halkayla işaretlenmiştir.<br><b>Hem mavi boyalı hem halkalı olan sayılar için aşağıdakilerden hangisi doğrudur?</b>",
+   "kok": "Melis, 1–50 tablosunda 6'nın katlarını maviye boyamış, 4'ün katlarını kırmızı halkaya almıştır. Tabloya 51'den 100'e kadar olan sayıları da ekleyip aynı kuralla işaretlemeyi sürdürüyor.\n\nYeni eklenen sayılardan kaç tanesi hem mavi hem halkalı olur?",
    "secenekler": [
-    "Hepsi 24'ün katıdır.",
-    "Hepsi 10'un katıdır.",
-    "Hepsi 8'in katıdır.",
-    "Hepsi 12'nin katıdır."
+    "4",
+    "5",
+    "8",
+    "12"
    ],
-   "cevap": "D",
-   "ilke": "Hem 6'nın hem 4'ün katı olan sayılar ortak katlardır; en küçüğü 12'dir.",
-   "veri": "Tabloda 12, 24, 36, 48.",
-   "sonuc": "Hepsi 12'nin katıdır.",
+   "cevap": "A",
+   "ilke": "Bir sayının katları, o sayının sayma sayılarıyla çarpılmasıyla bulunur.",
+   "veri": "",
+   "sonuc": "Tabloda ikisi birden işaretli sayılar 12, 24, 36, 48'dir; 12'şer artar. 51–100 arasında 60, 72, 84, 96 olmak üzere 4 sayı vardır.",
    "celdiriciler": {
-    "A": "Kapsam hatası: 12 ve 36, 24'ün katı değil.",
-    "B": "Veri okuma hatası.",
-    "C": "Kapsam hatası: 12 ve 36, 8'in katı değil."
+    "B": "100'ü geçen 108 sayısını da hesaba katar.",
+    "C": "Yalnız eklenenleri değil, 1–100 arasının tamamını sayar.",
+    "D": "Sayı adedini değil, ortak katlar arasındaki artışı yazar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "uyaran": "şema",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.1.1/M611_G05.png",
    "bilesen": "b",
    "no": 5,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K2 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG14",
+   "baglam_alani": "sayı tablosu",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K4",
@@ -223,51 +237,56 @@
   {
    "mantik": "K3",
    "zorluk": "orta",
-   "kok": "Bir kırtasiyede kalemler görseldeki gibi 8'li paketlerle satılmaktadır. Kasada 5 paket ve 3 tek kalem vardır.<br><b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok": "Kırtasiyeci, paketlerdeki ve dışarıdaki bütün kalemleri birleştirip 7'li yeni paketler hazırlayacaktır. Hiç kalem artmaması için depodan birkaç kalem daha getiriyor.\n\nKırtasiyeci depodan en az kaç kalem getirmelidir?",
    "secenekler": [
-    "Kasada 43 kalem vardır.",
-    "5 tek kalem daha gelirse kalem sayısı 8'in katı olur.",
-    "Paketlerdeki kalem sayısı 40'tır.",
-    "Kasadaki kalem sayısı 8'in katıdır."
+    "1",
+    "4",
+    "5",
+    "6"
    ],
    "cevap": "D",
-   "ilke": "8'in katları 8 ile bölünüp kalansız kalan sayılardır.",
-   "veri": "5 × 8 + 3 = 43; 43 = 5 × 8 + 3.",
-   "sonuc": "43, 8'in katı değildir.",
+   "ilke": "Bir sayının katları, o sayının sayma sayılarıyla çarpılmasıyla bulunur.",
+   "veri": "",
+   "sonuc": "Kalem sayısı 5 · 8 + 3 = 43'tür. 43'ten büyük ilk 7'nin katı 49'dur. 49 − 43 = 6 kalem gerekir.",
    "celdiriciler": {
-    "A": "Doğru: 40 + 3 = 43.",
-    "B": "Doğru: 48 = 6 × 8.",
-    "C": "Doğru: 5 × 8 = 40."
+    "A": "Eklenecek kalem yerine 43 ÷ 7 işleminin kalanını yazar.",
+    "B": "Yalnız dışarıdaki 3 kalemi 7'ye tamamlar.",
+    "C": "Dışarıdaki 3 kalemi yine 8'e tamamlar."
    },
-   "kok_tipi": "olumsuz",
+   "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.1.1/M611_G08.png",
    "bilesen": "a",
    "no": 8,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K3 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG13",
+   "baglam_alani": "kırtasiye",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K4",
-   "zorluk": "kolay",
-   "kok": "Görseldeki çarpım tablosunun 7 sütununda iki hücre soru işaretiyle kapatılmıştır.<br><b>Kapatılan sayıların toplamı kaçtır?</b>",
+   "zorluk": "orta",
+   "kok": "Öğretmen, çarpım tablosunun sarı boyalı sütunundaki iki sayıyı soru işaretiyle kapatmıştır. Bora bu sayıları bulup topluyor ve toplamın da 7'nin bir katı olduğunu fark ediyor.\n\nBu toplam 7'nin kaç katıdır?",
    "secenekler": [
-    "63",
-    "77",
-    "84",
-    "91"
+    "4",
+    "8",
+    "12",
+    "32"
    ],
    "cevap": "C",
-   "ilke": "7 sütununda 7'nin katları vardır.",
-   "veri": "Kapalı hücreler 7 × 4 ve 7 × 8.",
-   "sonuc": "28 + 56 = 84.",
+   "ilke": "Bir sayının katları, o sayının sayma sayılarıyla çarpılmasıyla bulunur.",
+   "veri": "",
+   "sonuc": "Kapatılan sayılar 4 · 7 = 28 ve 8 · 7 = 56'dır. Toplam 28 + 56 = 84 olur; 84 ÷ 7 = 12.",
    "celdiriciler": {
-    "B": "Satır hatası: 7 × 3 ve 7 × 8 almak.",
-    "A": "Satır hatası: 7 × 3 ve 7 × 6.",
-    "D": "Satır hatası: 7 × 5 ve 7 × 8."
+    "A": "Kapatılan sayılardan yalnız birincisini kullanır.",
+    "B": "Kapatılan sayılardan yalnız ikincisini kullanır.",
+    "D": "Satır numaralarını toplamak yerine çarpar: 4 · 8."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -276,9 +295,14 @@
    "bilesen": "a",
    "no": 9,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · kolay · K4 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K4 · MAT.6.1.1",
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG14",
+   "baglam_alani": "çarpım tablosu",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K4",
@@ -372,22 +396,22 @@
   },
   {
    "mantik": "K4",
-   "zorluk": "kolay",
-   "kok": "Görseldeki kartlarda 24 sayısının bütün çarpanları küçükten büyüğe yazılmıştır.<br><b>Soru işaretli kartta hangi sayı yazmalıdır?</b>",
+   "zorluk": "orta",
+   "kok": "Baran, 24'ün bütün çarpanlarını kartların ön yüzüne yazıyor. Her kartın arkasına da öndeki sayıyla çarpılınca 24 eden sayıyı yazıyor. Kartlardan birinin ön yüzü soru işaretiyle kapatılmıştır.\n\nBu kartın ön ve arka yüzündeki sayıların toplamı kaçtır?",
    "secenekler": [
-    "5",
-    "6",
-    "7",
-    "9"
+    "9",
+    "10",
+    "11",
+    "12"
    ],
    "cevap": "B",
-   "ilke": "Çarpan çiftleri: 1·24, 2·12, 3·8, 4·6.",
-   "veri": "4 ile 8 arasında 6 vardır.",
-   "sonuc": "6.",
+   "ilke": "Bir sayıyı kalansız bölen her sayı o sayının çarpanıdır; çarpanlar ikişer ikişer eşleşir.",
+   "veri": "",
+   "sonuc": "4 ile 8 arasındaki çarpan 6'dır. 24 ÷ 6 = 4 olduğundan kartın arkasında 4 yazar. 6 + 4 = 10 bulunur.",
    "celdiriciler": {
-    "A": "Kavram yanılgısı: ardışık sayı tahmini.",
-    "C": "5 ve 7 24'ü bölmez.",
-    "D": "9 24'ü bölmez."
+    "A": "4'ten sonra 5 geldiğini düşünür: 5 + 4.",
+    "C": "Komşu karttaki 8 ile arkasındaki 3'ü toplar.",
+    "D": "Kartın arkasında da 6 yazdığını sanır."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -396,40 +420,49 @@
    "bilesen": "a",
    "no": 13,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · kolay · K4 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K4 · MAT.6.1.1",
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "çarpan kartları",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K10",
    "zorluk": "orta",
-   "kok": "Görseldeki iki defterde 20'nin çarpanları yazılmıştır.<br><b>II. defterdeki hata aşağıdakilerden hangisidir?</b>",
+   "kok": "İki öğrenci 20'nin çarpanlarını defterine yazıyor. I. defterdeki liste tam, II. defterdeki liste eksiktir. II. defterin sahibi, aynı hatayı yaparak 28'in çarpanlarını da listeliyor.\n\nBu öğrencinin 28 için yazdığı liste hangisidir?",
    "secenekler": [
-    "4 sayısı 20'nin çarpanı değildir.",
-    "3 sayısı listeye eklenmemiştir.",
-    "10 sayısı iki kez yazılmalıdır.",
-    "1 ve 20 çarpanlar arasına yazılmamıştır."
+    "1, 2, 4, 7, 14",
+    "2, 4, 7, 14, 28",
+    "2, 4, 7, 14",
+    "1, 2, 4, 7, 14, 28"
    ],
-   "cevap": "D",
-   "ilke": "Her sayının 1 ve kendisi de çarpanıdır.",
-   "veri": "Doğru liste: 1, 2, 4, 5, 10, 20.",
-   "sonuc": "1 ve 20 eksik.",
+   "cevap": "C",
+   "ilke": "Bir sayıyı kalansız bölen her sayı o sayının çarpanıdır; çarpanlar ikişer ikişer eşleşir.",
+   "veri": "",
+   "sonuc": "II. defterde 1 ve 20 yoktur; öğrenci 1'i ve sayının kendisini yazmıyor. 28'in çarpanları 1, 2, 4, 7, 14, 28'dir; öğrenci 2, 4, 7, 14 yazar.",
    "celdiriciler": {
-    "A": "Kavram yanılgısı: 4 × 5 = 20 olduğundan 4 çarpandır.",
-    "B": "3, 20'yi bölmez.",
-    "C": "Bir çarpan listede bir kez yazılır."
+    "A": "Yalnız sayının kendisinin unutulduğunu sanır.",
+    "B": "Yalnız 1'in unutulduğunu sanır.",
+    "D": "Aynı hatayı uygulamaz, listeyi eksiksiz yazar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
-   "kalip": "uzun şıklı",
+   "kalip": "bağlam",
    "uyaran": "şema",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.1.1/M611_G14.png",
    "bilesen": "a",
    "no": 14,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K10 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG4",
+   "baglam_alani": "iki defter",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K13",
@@ -493,22 +526,22 @@
   },
   {
    "mantik": "K4",
-   "zorluk": "kolay",
-   "kok": "Görseldeki merdivenin basamaklarına 6'nın katları küçükten büyüğe yazılmış, iki basamak soru işaretiyle kapatılmıştır.<br><b>Kapatılan sayıların farkı kaçtır?</b>",
+   "zorluk": "orta",
+   "kok": "Merdivenin basamaklarına aşağıdan yukarıya 6'nın katları yazılmış, iki sayı soru işaretiyle kapatılmıştır. Arda, kapatılan iki sayıyı toplayıp merdiveni aynı kuralla yukarı doğru uzatıyor.\n\nArda'nın bulduğu toplam kaçıncı basamakta yazar?",
    "secenekler": [
+    "3",
     "6",
-    "12",
-    "18",
-    "24"
+    "9",
+    "18"
    ],
    "cevap": "C",
-   "ilke": "6'nın katları 6'şar artar.",
-   "veri": "Kapalı sayılar 18 ve 36.",
-   "sonuc": "36 − 18 = 18.",
+   "ilke": "Bir sayının katları, o sayının sayma sayılarıyla çarpılmasıyla bulunur.",
+   "veri": "",
+   "sonuc": "Kapatılan sayılar 3 · 6 = 18 ve 6 · 6 = 36'dır. Toplam 54 olur. 54 ÷ 6 = 9 olduğundan 9. basamakta yazar.",
    "celdiriciler": {
-    "B": "Eksik adım: aradaki basamak sayısını 2 sanmak (2 × 6).",
-    "A": "Ardışık iki kat arasındaki fark.",
-    "D": "Sıra hatası: ? yerine 12 ve 36 almak."
+    "A": "Yalnız kapatılan ilk sayının basamağını söyler.",
+    "B": "Yalnız kapatılan ikinci sayının basamağını söyler.",
+    "D": "Basamak sıralarını toplamak yerine çarpar: 3 · 6."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -517,9 +550,14 @@
    "bilesen": "a",
    "no": 17,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · kolay · K4 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K4 · MAT.6.1.1",
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG14",
+   "baglam_alani": "numaralı merdiven",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K4",
@@ -554,33 +592,37 @@
   {
    "mantik": "K7",
    "zorluk": "orta",
-   "kok": "Bir çiftlikte yumurtalar 6'lık (I) ve 10'luk (II) kolilere konmuştur. Görselde dolu koliler verilmiştir.<br><b>Buna göre aşağıdakilerden hangisi doğrudur?</b>",
+   "kok": "Bir çiftçi yumurtalarını 6'lık (I) ve 10'luk (II) kolilere doldurmuştur. Pazardan önce iki gruptaki bütün yumurtaları 12'lik kolilere aktaracak ve her koliyi tam dolduracaktır.\n\nSon kolinin de dolması için en az kaç yumurta eklemelidir?",
    "secenekler": [
-    "II'deki yumurta sayısı I'dekinden 2 fazladır.",
-    "İki koli grubundaki yumurta sayısı eşittir.",
-    "I'deki yumurta sayısı II'dekinden 3 fazladır.",
-    "I'deki yumurta sayısı II'dekinden 2 fazladır."
+    "2",
+    "6",
+    "8",
+    "10"
    ],
-   "cevap": "D",
-   "ilke": "Koli sayısı × koli büyüklüğü.",
-   "veri": "I: 7 × 6 = 42, II: 4 × 10 = 40.",
-   "sonuc": "I, 2 fazla.",
+   "cevap": "A",
+   "ilke": "Bir sayının katları, o sayının sayma sayılarıyla çarpılmasıyla bulunur.",
+   "veri": "",
+   "sonuc": "I. grupta 7 · 6 = 42, II. grupta 4 · 10 = 40 yumurta vardır. Toplam 82'dir. 82'den büyük ilk 12'nin katı 84'tür; 84 − 82 = 2.",
    "celdiriciler": {
-    "A": "Ters ilişki.",
-    "B": "Kavram yanılgısı: koli sayısı farkını görmemek.",
-    "C": "Koli sayılarının farkı."
+    "B": "Yalnız I. gruptaki 42 yumurtayı 48'e tamamlar.",
+    "C": "Yalnız II. gruptaki 40 yumurtayı 48'e tamamlar.",
+    "D": "Eklenecek sayı yerine artan yumurta sayısını yazar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
-   "kalip": "uzun şıklı",
+   "kalip": "bağlam",
    "uyaran": "şema",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.1.1/M611_G19.png",
    "bilesen": "a",
    "no": 19,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K7 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG13",
+   "baglam_alani": "yumurta kolileri",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K1",
@@ -616,21 +658,21 @@
   {
    "mantik": "K10",
    "zorluk": "orta",
-   "kok": "Elif, görseldeki 1–100 tablosunda 9'un katlarını boyamak isterken bir sayıyı yanlışlıkla boyamıştır.<br><b>Yanlış boyanan sayı aşağıdakilerden hangisidir?</b>",
+   "kok": "Elif 1–100 tablosunda 9'un katlarını boyarken bir sayıyı yanlış boyamıştır. Hatasını silip tabloyu 150'ye kadar uzatıyor ve 9'un katlarını hatasız boyamayı sürdürüyor.\n\nSonunda tabloda boyalı kaç sayı bulunur?",
    "secenekler": [
-    "54",
-    "56",
-    "63",
-    "81"
+    "5",
+    "11",
+    "16",
+    "17"
    ],
-   "cevap": "B",
-   "ilke": "9'un katları 9 ile kalansız bölünür.",
-   "veri": "Boyalı sayılar: 9, 18, …, 99 ve 56.",
-   "sonuc": "56 ÷ 9 = 6 kalan 2.",
+   "cevap": "C",
+   "ilke": "Bir sayının katları, o sayının sayma sayılarıyla çarpılmasıyla bulunur.",
+   "veri": "",
+   "sonuc": "9'un katı olmayan 56 silinir, 1–100 arasında 11 boyalı sayı kalır. 101–150 arasında 108, 117, 126, 135, 144 vardır. 11 + 5 = 16.",
    "celdiriciler": {
-    "A": "54 = 9 × 6.",
-    "C": "63 = 9 × 7.",
-    "D": "81 = 9 × 9."
+    "A": "Yalnız 101–150 arasındaki boyalı sayıları sayar.",
+    "B": "Yalnız 1–100 arasındaki doğru boyalı sayıları sayar.",
+    "D": "Yanlış boyanan 56'yı silmeyi unutur."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -639,39 +681,49 @@
    "bilesen": "a",
    "no": 21,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K10 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "yüzlük tablo",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K1",
    "zorluk": "orta",
-   "kok": "Görseldeki bölme kartlarında 72 sayısı dört farklı sayıya bölünmektedir.<br><b>Hangi kartlardaki bölen 72'nin çarpanıdır?</b>",
+   "kok": "Dört kartta 72 sayısı farklı sayılara bölünmektedir. Efe, bölen 72'nin çarpanıysa kartı yeşil kutuya, değilse kırmızı kutuya koyuyor. Sonra kırmızı kutudaki işlemlerin kalanlarını topluyor.\n\nEfe'nin bulduğu toplam kaçtır?",
    "secenekler": [
-    "I ve III",
-    "Yalnız I",
-    "II ve IV",
-    "I, II ve III"
+    "2",
+    "4",
+    "12",
+    "24"
    ],
-   "cevap": "A",
-   "ilke": "Bir sayı 72'yi kalansız bölüyorsa 72'nin çarpanıdır.",
-   "veri": "72 ÷ 8 = 9, 72 ÷ 9 = 8; 72 ÷ 7 ve 72 ÷ 5 kalanlıdır.",
-   "sonuc": "I ve III.",
+   "cevap": "B",
+   "ilke": "Bir sayıyı kalansız bölen her sayı o sayının çarpanıdır; çarpanlar ikişer ikişer eşleşir.",
+   "veri": "",
+   "sonuc": "72, 8 ve 9'a kalansız bölünür. 72 ÷ 7 işleminde kalan 2, 72 ÷ 5 işleminde kalan 2'dir. 2 + 2 = 4 olur.",
    "celdiriciler": {
-    "B": "III'ü denetlememek.",
-    "C": "Ters seçim.",
-    "D": "7'yi çarpan sanmak."
+    "A": "Kırmızı kutudaki kartlardan yalnız birinin kalanını yazar.",
+    "C": "Kalanlar yerine bölenleri toplar: 7 + 5.",
+    "D": "Kalanlar yerine bölümleri toplar: 10 + 14."
    },
-   "kok_tipi": "öncüllü",
+   "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.1.1/M611_G22.png",
    "bilesen": "a",
    "no": 22,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K1 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "bölme kartları",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K2",
@@ -767,21 +819,21 @@
   {
    "mantik": "K4",
    "zorluk": "orta",
-   "kok": "Görseldeki tabloda kalem kutusu sayısı ile toplam kalem sayısı verilmiştir. Her kutuda eşit sayıda kalem vardır.<br><b>Soru işaretli hücrelere yazılması gereken sayıların toplamı kaçtır?</b>",
+   "kok": "Kırtasiyenin sipariş tablosunda her kutuda eşit sayıda kalem vardır; iki hücre boş kalmıştır. Bir okul, tablonun son iki sütunundaki siparişleri birlikte verip kalemleri 4 şubeye eşit paylaştırıyor.\n\nHer şubeye kaç kalem düşer?",
    "secenekler": [
-    "60",
-    "64",
-    "68",
-    "70"
+    "14",
+    "17",
+    "21",
+    "35"
    ],
-   "cevap": "C",
-   "ilke": "Kalem sayısı, kutudaki kalem sayısının (7) katıdır.",
-   "veri": "8 kutu → 56 kalem; 84 kalem → 12 kutu.",
-   "sonuc": "56 + 12 = 68.",
+   "cevap": "D",
+   "ilke": "Bir sayının katları, o sayının sayma sayılarıyla çarpılmasıyla bulunur.",
+   "veri": "",
+   "sonuc": "Bir kutuda 21 ÷ 3 = 7 kalem vardır. 8 kutuda 56 kalem olur. 56 + 84 = 140 kalem 4 şubeye bölünür: 140 ÷ 4 = 35.",
    "celdiriciler": {
-    "A": "56 + 4 (84 ÷ 21 hatası).",
-    "B": "Kutu başına 8 kalem sanmak.",
-    "D": "Toplama hatası."
+    "A": "Yalnız 8 kutuluk siparişteki kalemleri paylaştırır.",
+    "B": "Boş hücrelerdeki 56 ile 12'yi toplayıp 4'e böler.",
+    "C": "Yalnız 84 kalemlik siparişi paylaştırır."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -790,40 +842,49 @@
    "bilesen": "a",
    "no": 26,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · tablo · orta · K4 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "okul siparişi",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K6",
    "zorluk": "orta",
-   "kok": "Görselde altı sayı kartı ile iki boş kutu verilmiştir. I. kutuya 36'nın çarpanları, II. kutuya 36'nın katları yerleştirilecektir.<br><b>Buna göre kartların yerleşimi aşağıdakilerden hangisidir?</b>",
+   "kok": "Kerem, altı sayı kartından 36'nın çarpanı olanları I. kutuya, 36'nın katı olanları II. kutuya yerleştiriyor. Sonra I. kutudaki sayıların toplamını II. kutudaki en küçük sayıyla karşılaştırıyor.\n\nI. kutunun toplamı bu sayıdan kaç eksiktir?",
    "secenekler": [
-    "I: 4, 9, 12 — II: 18, 72, 108",
-    "I: 4, 9 — II: 12, 18, 72, 108",
-    "I: 4, 9, 12, 18, 72 — II: 108",
-    "I: 4, 9, 12, 18 — II: 72, 108"
+    "29",
+    "38",
+    "41",
+    "65"
    ],
-   "cevap": "D",
-   "ilke": "Çarpan 36'yı böler; kat 36 ile bölünür.",
-   "veri": "36 ÷ 4, 9, 12, 18 tamdır; 72 = 2·36, 108 = 3·36.",
-   "sonuc": "İlk seçenek.",
+   "cevap": "A",
+   "ilke": "Bir sayıyı kalansız bölen her sayı o sayının çarpanıdır; çarpanlar ikişer ikişer eşleşir.",
+   "veri": "",
+   "sonuc": "I. kutuda 4, 9, 12, 18 bulunur; toplamları 43'tür. II. kutuda 72 ve 108 vardır. 72 − 43 = 29.",
    "celdiriciler": {
-    "A": "18'i kat sanmak.",
-    "B": "12 ve 18'i kat sanmak.",
-    "C": "72'yi çarpan sanmak."
+    "B": "9'un 36'nın çarpanı olduğunu gözden kaçırır.",
+    "C": "12'nin 36'nın çarpanı olduğunu gözden kaçırır.",
+    "D": "II. kutudaki en küçük değil, en büyük sayıyı alır."
    },
-   "kok_tipi": "eşleştirme",
+   "kok_tipi": "olumlu",
    "baglam": true,
-   "kalip": "uzun şıklı",
+   "kalip": "bağlam+öncüllü",
    "uyaran": "şema",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.1.1/M611_G27.png",
    "bilesen": "a",
    "no": 27,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K6 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "kart yerleştirme",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K4",
@@ -857,22 +918,22 @@
   },
   {
    "mantik": "K4",
-   "zorluk": "kolay",
-   "kok": "Görseldeki kartlarda 48'in bütün çarpanları küçükten büyüğe yazılmış, iki kart kapatılmıştır.<br><b>Kapatılan kartlardaki sayıların çarpımı kaçtır?</b>",
+   "zorluk": "orta",
+   "kok": "Kartlara 48'in bütün çarpanları küçükten büyüğe yazılmış, sonra iki kart kapatılmıştır. Derin, kapatılan sayıların farkını yeni bir karta yazıyor ve bu yeni sayının çarpanlarını sayıyor.\n\nDerin kaç çarpan bulur?",
    "secenekler": [
-    "48",
-    "60",
-    "64",
-    "80"
+    "4",
+    "5",
+    "6",
+    "12"
    ],
    "cevap": "C",
-   "ilke": "Çarpan çiftleri 1·48, 2·24, 3·16, 4·12, 6·8.",
-   "veri": "Kapalı: 4 ve 16.",
-   "sonuc": "4 × 16 = 64.",
+   "ilke": "Bir sayıyı kalansız bölen her sayı o sayının çarpanıdır; çarpanlar ikişer ikişer eşleşir.",
+   "veri": "",
+   "sonuc": "Kapatılan sayılar 48 ÷ 12 = 4 ve 48 ÷ 3 = 16'dır. Farkları 12'dir. 12'nin çarpanları 1, 2, 3, 4, 6, 12 olmak üzere 6 tanedir.",
    "celdiriciler": {
-    "A": "Çarpanların çarpımını hep 48 sanmak.",
-    "B": "4 × 15.",
-    "D": "5 × 16."
+    "A": "1'i ve sayının kendisini çarpan saymaz.",
+    "B": "Yalnız sayının kendisini çarpan saymayı unutur.",
+    "D": "Çarpan sayısı yerine kapatılan sayıların farkını yazar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -881,9 +942,14 @@
    "bilesen": "a",
    "no": 29,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · kolay · K4 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K4 · MAT.6.1.1",
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "kapalı kartlar",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K2",
@@ -919,33 +985,37 @@
   {
    "mantik": "K3",
    "zorluk": "orta",
-   "kok": "Grafikteki her nokta, 40 öğrencinin eşit gruplara ayrılmasının bir yolunu göstermektedir.<br><b>Aşağıdaki grup büyüklüklerinden hangisi grafikte <u>yer almaz</u>?</b>",
+   "kok": "Grafikteki her nokta, 40 öğrencinin eşit gruplara ayrılmasının bir yolunu gösterir. Gezi günü 8 öğrenci daha katılıyor ve gruplar yeniden, yine eşit sayıda kişiyle kuruluyor.\n\nGrafikteki grup büyüklüklerinden hangisi artık <u>kullanılamaz</u>?",
    "secenekler": [
+    "2",
+    "4",
     "5",
-    "6",
-    "8",
-    "10"
+    "8"
    ],
-   "cevap": "B",
-   "ilke": "Grup büyüklüğü 40'ın çarpanı olmalıdır.",
-   "veri": "40 ÷ 6 = 6 kalan 4.",
-   "sonuc": "6 yer almaz.",
+   "cevap": "C",
+   "ilke": "Bir sayıyı kalansız bölen her sayı o sayının çarpanıdır; çarpanlar ikişer ikişer eşleşir.",
+   "veri": "",
+   "sonuc": "Öğrenci sayısı 40 + 8 = 48 olur. 48; 2, 4 ve 8'e kalansız bölünür, 5'e bölününce 3 kalır. 5 kişilik grup kurulamaz.",
    "celdiriciler": {
-    "A": "5 · 8 = 40.",
-    "C": "8 · 5 = 40.",
-    "D": "10 · 4 = 40."
+    "A": "48 = 2 · 24 olduğunu fark etmez.",
+    "B": "48 = 4 · 12 olduğunu fark etmez.",
+    "D": "8 kişi eklenince 8'li grubun bozulacağını sanır."
    },
    "kok_tipi": "olumsuz",
    "baglam": true,
-   "kalip": "grafikli",
+   "kalip": "bağlam+grafikli",
    "uyaran": "grafik",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.1.1/M611_G30.png",
    "bilesen": "a",
    "no": 31,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · grafik · orta · K3 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "gezi grupları",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K7",
@@ -1010,22 +1080,22 @@
   },
   {
    "mantik": "K4",
-   "zorluk": "kolay",
-   "kok": "Görselde 1'den 35'e kadar numaralı halkalar vardır. 7'nin katı olan halkalar kırmızıya boyanmıştır.<br><b>Kırmızı halkaların numaralarının toplamı kaçtır?</b>",
+   "zorluk": "orta",
+   "kok": "1'den 35'e kadar numaralanan halkalardan 7'nin katı olanlar kırmızıya boyanmıştır. Nil, 4'ün katı olan bütün halkaların üstüne birer nokta koyuyor; kırmızı halkaları da atlamıyor.\n\nKaç halka hem boyasız hem noktasız kalır?",
    "secenekler": [
-    "70",
-    "84",
-    "105",
-    "140"
+    "22",
+    "23",
+    "27",
+    "30"
    ],
-   "cevap": "C",
-   "ilke": "7'nin katları 7, 14, 21, 28, 35.",
-   "veri": "Toplam 7 × (1 + 2 + 3 + 4 + 5).",
-   "sonuc": "105.",
+   "cevap": "B",
+   "ilke": "Bir sayının katları, o sayının sayma sayılarıyla çarpılmasıyla bulunur.",
+   "veri": "",
+   "sonuc": "5 kırmızı, 8 noktalı halka vardır; 28 ikisinde de sayılır. İşaretli halka 5 + 8 − 1 = 12'dir. 35 − 12 = 23 bulunur.",
    "celdiriciler": {
-    "A": "Yalnız 35 ve 35 gibi eksik toplama.",
-    "B": "35'i saymamak.",
-    "D": "Yanlış toplama."
+    "A": "Hem kırmızı hem noktalı olan 28'i iki kez düşer.",
+    "C": "Yalnız noktalı halkaları düşer, kırmızıları düşmez.",
+    "D": "Yalnız kırmızı halkaları düşer, noktalıları düşmez."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -1034,28 +1104,33 @@
    "bilesen": "a",
    "no": 34,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · kolay · K4 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K4 · MAT.6.1.1",
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "numaralı halkalar",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K4",
-   "zorluk": "zor",
-   "kok": "Görseldeki bilmece kartını okuyan Defne, kartta anlatılan sayıyı bulmuştur.<br><b>Defne'nin bulduğu sayının çarpanlarının toplamı kaçtır?</b>",
+   "zorluk": "orta",
+   "kok": "Defne bilmece kartındaki sayıyı buluyor. Ege aynı kartı kopyalayıp yalnız üçüncü ipucunu değiştiriyor: \"Rakamlarımın toplamı 12'dir.\" Böylece yeni bir bilmece oluşuyor.\n\nİki bilmecenin cevapları arasındaki fark kaçtır?",
    "secenekler": [
-    "48",
-    "56",
-    "60",
-    "63"
+    "7",
+    "8",
+    "16",
+    "24"
    ],
-   "cevap": "D",
-   "ilke": "50'den küçük 8'in katları: 8, 16, 24, 32, 40, 48; rakam toplamı 5 olan 32.",
-   "veri": "32'nin çarpanları 1, 2, 4, 8, 16, 32.",
-   "sonuc": "1 + 2 + 4 + 8 + 16 + 32 = 63.",
+   "cevap": "C",
+   "ilke": "Bir sayının katları, o sayının sayma sayılarıyla çarpılmasıyla bulunur.",
+   "veri": "",
+   "sonuc": "8'in 50'den küçük katları 8, 16, 24, 32, 40, 48'dir. Rakamları toplamı 5 olan 32, 12 olan 48'dir. 48 − 32 = 16.",
    "celdiriciler": {
-    "A": "Bulunan sayıyı yanlış (48) almak.",
-    "B": "Toplama hatası.",
-    "C": "1'i unutmak ve 32'ye 29 eklemek gibi eksik."
+    "A": "Cevapların değil, rakam toplamlarının farkını alır: 12 − 5.",
+    "B": "Yeni bilmecenin cevabını 40 sanır: 40 − 32.",
+    "D": "İlk bilmecenin cevabını 24 sanır: 48 − 24."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -1064,9 +1139,14 @@
    "bilesen": "a",
    "no": 35,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · zor · K4 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K4 · MAT.6.1.1",
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "bilmece kartı",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K4",
@@ -1281,32 +1361,37 @@
   },
   {
    "mantik": "K3",
-   "zorluk": "kolay",
-   "kok": "<b>Aşağıdaki sayılardan hangisi 9'un katı <u>değildir</u>?</b>",
+   "zorluk": "orta",
+   "kok": "Bir depoda şişeler 9'lu kasalara yerleştirilecektir. Depoda 45 şişe limonata, 72 şişe gazoz, 94 şişe ayran ve 108 şişe su vardır. Her içecek yalnız kendi kasalarına konacaktır.\n\nHangi içecekten kaç şişe kasalara sığmayıp artar?",
    "secenekler": [
-    "45",
-    "72",
-    "94",
-    "108"
+    "Ayran, 4 şişe",
+    "Ayran, 5 şişe",
+    "Su, 8 şişe",
+    "Gazoz, 2 şişe"
    ],
-   "cevap": "C",
-   "ilke": "9'un katı 9'a kalansız bölünür.",
-   "veri": "94 = 9 × 10 + 4.",
-   "sonuc": "94.",
+   "cevap": "A",
+   "ilke": "Bir sayının katları, o sayının sayma sayılarıyla çarpılmasıyla bulunur.",
+   "veri": "",
+   "sonuc": "45, 72 ve 108 sayıları 9'un katıdır. 94 = 9 · 10 + 4 olduğundan ayrandan 4 şişe artar.",
    "celdiriciler": {
-    "A": "9 × 5.",
-    "B": "9 × 8.",
-    "D": "9 × 12."
+    "B": "Artanı değil, son kasayı dolduracak şişe sayısını yazar.",
+    "C": "108'in birler basamağındaki rakamı kalan sanır.",
+    "D": "72'nin birler basamağındaki rakamı kalan sanır."
    },
-   "kok_tipi": "olumsuz",
-   "baglam": false,
+   "kok_tipi": "olumlu",
+   "baglam": true,
    "uyaran": "yok",
    "bilesen": "a",
    "no": 43,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · yok · kolay · K3 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · yok · orta · K3 · MAT.6.1.1",
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "içecek deposu",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K10",
@@ -1399,33 +1484,37 @@
   },
   {
    "mantik": "K2",
-   "zorluk": "kolay",
-   "kok": "<b>Bir doğal sayının katları ile ilgili aşağıdakilerden hangisi her zaman doğrudur?</b>",
+   "zorluk": "orta",
+   "kok": "Selin 0'dan farklı bir doğal sayı seçip katlarını listeliyor: sayıyı 1 ile, 2 ile, 3 ile çarpıyor ve böyle sürdürüyor. Arkadaşları, seçtiği sayıyı görmeden liste hakkında yorum yapıyor.\n\nHangi yorum, Selin hangi sayıyı seçerse seçsin doğrudur?",
    "secenekler": [
-    "Sayının kendisi, katlarından biridir.",
-    "Katlarının sayısı çarpanlarının sayısına eşittir.",
-    "Katları her zaman çift sayıdır.",
-    "Katlarından en büyüğü kendisinin iki katıdır."
+    "Liste bir yerde biter, çünkü çarpan sayısı da bellidir.",
+    "Listedeki sayılar çifttir, çünkü kat almak ikiye katlamaktır.",
+    "Listenin en büyüğü 10 katıdır, çünkü tablo 10'da biter.",
+    "Sayının kendisi listededir, çünkü 1 ile çarpımıdır."
    ],
-   "cevap": "A",
-   "ilke": "n = n × 1 olduğundan n, n'nin katıdır; katlar sonsuz tanedir.",
-   "veri": "Tanım.",
-   "sonuc": "İlk seçenek.",
+   "cevap": "D",
+   "ilke": "Bir sayının katları, o sayının sayma sayılarıyla çarpılmasıyla bulunur.",
+   "veri": "",
+   "sonuc": "Her sayının 1 ile çarpımı kendisidir; bu yüzden sayı kendi katıdır. Katlar sonsuzdur ve tek sayıların tek katları da vardır.",
    "celdiriciler": {
-    "B": "Katlar sonsuz, çarpanlar sınırlı.",
-    "C": "3'ün katı 9 tektir.",
-    "D": "En büyük kat yoktur."
+    "A": "Katların da çarpanlar gibi sınırlı olduğunu sanır.",
+    "B": "Bir sayının katını yalnız iki katı sanır.",
+    "C": "Çarpım tablosunun sınırını katların sınırı sanır."
    },
    "kok_tipi": "olumlu",
-   "baglam": false,
-   "kalip": "uzun şıklı",
+   "baglam": true,
+   "kalip": "bağlam+uzun şıklı",
    "uyaran": "yok",
    "bilesen": "a",
    "no": 47,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · yok · kolay · K2 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · yok · orta · K2 · MAT.6.1.1",
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG10",
+   "baglam_alani": "kat listesi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K5",
@@ -1700,32 +1789,37 @@
   },
   {
    "mantik": "K1",
-   "zorluk": "kolay",
-   "kok": "<b>I. 15, 45'in çarpanıdır.<br>II. 45, 15'in katıdır.<br>III. 15, 45'in katıdır.<br>İfadelerinden hangileri doğrudur?</b>",
+   "zorluk": "orta",
+   "kok": "Öğretmen tahtaya 45 = 3 · 15 eşitliğini yazıyor ve bu eşitlikten çarpan ve kat cümleleri kurulmasını istiyor. Üç öğrenci şu cümleleri kuruyor:\nI. 15, 45'in çarpanıdır.\nII. 15, 45'in katıdır.\nIII. 45, 3'ün katıdır.\n\nBu cümlelerden hangileri doğrudur?",
    "secenekler": [
     "Yalnız I",
     "I ve II",
     "I ve III",
     "II ve III"
    ],
-   "cevap": "B",
-   "ilke": "45 = 15 × 3: 15, 45'in çarpanı; 45, 15'in katıdır.",
-   "veri": "Küçük sayı büyüğün katı olamaz.",
-   "sonuc": "I ve II.",
+   "cevap": "C",
+   "ilke": "Bir sayıyı kalansız bölen her sayı o sayının çarpanıdır; çarpanlar ikişer ikişer eşleşir.",
+   "veri": "",
+   "sonuc": "3 ve 15, 45'in çarpanlarıdır; 45 de 3'ün ve 15'in katıdır. I ve III doğrudur. 15, 45'ten küçük olduğundan 45'in katı olamaz.",
    "celdiriciler": {
-    "A": "II'yi atlamak.",
-    "C": "Kat-çarpan yönünü karıştırmak.",
-    "D": "Kat-çarpan yönünü karıştırmak."
+    "A": "45'in yalnız 15'in katı olabileceğini sanır.",
+    "B": "Çarpan ile katı aynı anlamda kullanır.",
+    "D": "Küçük sayının büyük sayının katı olduğunu düşünür."
    },
-   "kok_tipi": "öncüllü",
-   "baglam": false,
+   "kok_tipi": "olumlu",
+   "baglam": true,
    "uyaran": "yok",
    "bilesen": "a",
    "no": 57,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · yok · kolay · K1 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · yok · orta · K1 · MAT.6.1.1",
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG3",
+   "baglam_alani": "tahtadaki eşitlik",
+   "kalip": "bağlam+öncüllü",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K1",
@@ -1790,182 +1884,211 @@
   {
    "mantik": "K3",
    "zorluk": "orta",
-   "kok": "Görseldeki pul albümleri 30 ve 45 puldan oluşmaktadır.<br><b>Aşağıdaki satır uzunluklarından hangisi <u>iki albüm için birlikte</u> kullanılamaz?</b> (Her albümdeki pullar eşit uzunlukta satırlara dizilecektir.)",
+   "kok": "Bir koleksiyoncu, iki albümdeki bütün pulları tek bir büyük albüme aktarıyor. Pulları her satırda eşit sayıda pul olacak biçimde dizecek; bir satırda 10'dan fazla, 30'dan az pul bulunacaktır.\n\nBir satırdaki pul sayısı aşağıdakilerden hangisi olabilir?",
    "secenekler": [
-    "3",
-    "5",
-    "9",
-    "15"
+    "Yalnız 15",
+    "15 ya da 18",
+    "25 ya da 30",
+    "15 ya da 25"
    ],
-   "cevap": "C",
-   "ilke": "Satır uzunluğu iki sayının da çarpanı olmalıdır.",
-   "veri": "30 ÷ 9 kalanlıdır.",
-   "sonuc": "9.",
+   "cevap": "D",
+   "ilke": "Bir sayıyı kalansız bölen her sayı o sayının çarpanıdır; çarpanlar ikişer ikişer eşleşir.",
+   "veri": "",
+   "sonuc": "Albümlerde 5 · 6 = 30 ve 5 · 9 = 45 pul vardır; toplam 75'tir. 75'in çarpanları 1, 3, 5, 15, 25, 75'tir. 10 ile 30 arasında 15 ve 25 vardır.",
    "celdiriciler": {
-    "A": "3 ortak çarpan.",
-    "B": "5 ortak çarpan.",
-    "D": "15 ortak çarpan."
+    "A": "75 = 3 · 25 çarpımını gözden kaçırır.",
+    "B": "Rakamlar toplamına bakıp 18'i de çarpan sanır.",
+    "C": "30'dan az olma koşulunu atlar, 75'i 30'a bölünür sanır."
    },
-   "kok_tipi": "olumsuz",
+   "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.1.1/M611_G31.png",
    "bilesen": "a",
    "no": 60,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K3 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "pul albümü",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K3",
-   "zorluk": "kolay",
-   "kok": "Görseldeki merdivenin basamaklarında 6'nın katları yazılıdır.<br><b>Merdiven aynı kuralla yukarı doğru uzatılırsa aşağıdaki sayılardan hangisi basamaklardan birinde <u>yazılmaz</u>?</b>",
+   "zorluk": "orta",
+   "kok": "6'nın katlarının yazıldığı merdiven, okul duvarına 20 basamaklı olarak çizilecektir. Sayılar aynı kuralla sürecek, 90'dan büyük sayıların yazıldığı basamaklar yıldızla süslenecektir.\n\nKaç basamak yıldızla süslenir?",
    "secenekler": [
-    "48",
-    "54",
-    "60",
-    "64"
+    "4",
+    "5",
+    "6",
+    "30"
    ],
-   "cevap": "D",
-   "ilke": "Basamaklarda 6'nın katları vardır.",
-   "veri": "64 ÷ 6 = 10 kalan 4.",
-   "sonuc": "64.",
+   "cevap": "B",
+   "ilke": "Bir sayının katları, o sayının sayma sayılarıyla çarpılmasıyla bulunur.",
+   "veri": "",
+   "sonuc": "20. basamakta 20 · 6 = 120 yazar. 90, 15. basamaktadır. Süslenen basamak sayısı 20 − 15 = 5 olur.",
    "celdiriciler": {
-    "A": "6 × 8.",
-    "B": "6 × 9.",
-    "C": "6 × 10."
+    "A": "20. basamaktaki 120 sayısını saymayı unutur.",
+    "C": "90 yazan basamağı da büyük sayılara katar.",
+    "D": "Basamak sayısı yerine 120 − 90 farkını yazar."
    },
-   "kok_tipi": "olumsuz",
+   "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.1.1/M611_G17.png",
    "bilesen": "a",
    "no": 61,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · kolay · K3 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K3 · MAT.6.1.1",
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG14",
+   "baglam_alani": "duvar merdiveni",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K3",
    "zorluk": "orta",
-   "kok": "Görselde 12 sayacın dizilişleri verilmiştir. Zeynep aynı yöntemle 20 sayacı dizecektir.<br><b>Zeynep aşağıdaki dizilişlerden hangisini <u>yapamaz</u>?</b>",
+   "kok": "12 sayacın dikdörtgen biçimindeki bütün dizilişleri üç renkle gösterilmiştir; 3 × 4 ile 4 × 3 aynı diziliş sayılmıştır. Zeynep aynı kuralla 36 sayacı bütün yollarla dizecektir.\n\nZeynep kaç farklı diziliş bulur?",
    "secenekler": [
-    "3 satır",
-    "2 satır",
-    "4 satır",
-    "5 satır"
+    "3",
+    "4",
+    "5",
+    "9"
    ],
-   "cevap": "A",
-   "ilke": "Satır sayısı 20'nin çarpanı olmalıdır.",
-   "veri": "20 ÷ 3 kalanlıdır.",
-   "sonuc": "3 satır yapılamaz.",
+   "cevap": "C",
+   "ilke": "Bir sayıyı kalansız bölen her sayı o sayının çarpanıdır; çarpanlar ikişer ikişer eşleşir.",
+   "veri": "",
+   "sonuc": "Dizilişler 1 × 36, 2 × 18, 3 × 12, 4 × 9 ve 6 × 6'dır. Zeynep 5 diziliş bulur.",
    "celdiriciler": {
-    "B": "2 × 10.",
-    "C": "4 × 5.",
-    "D": "5 × 4."
+    "A": "12 sayaçtaki diziliş sayısının değişmediğini sanır.",
+    "B": "6 × 6 biçimindeki kare dizilişi unutur.",
+    "D": "Diziliş sayısı yerine çarpan sayısını yazar."
    },
-   "kok_tipi": "olumsuz",
+   "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.1.1/M611_G01.png",
    "bilesen": "c",
    "no": 62,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K3 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
-  },
-  {
-   "mantik": "K3",
-   "zorluk": "zor",
-   "kok": "Bir sayı kartının arkasında 60'ın bir çarpanı yazılıdır. Kartın arkasındaki sayı 4'ten büyük, 20'den küçüktür.<br><b>Bu kartın arkasında aşağıdakilerden hangisi <u>yazamaz</u>?</b>",
-   "secenekler": [
-    "5",
-    "6",
-    "8",
-    "15"
-   ],
-   "cevap": "C",
-   "ilke": "60'ın 4 ile 20 arasındaki çarpanları 5, 6, 10, 12, 15.",
-   "veri": "60 ÷ 8 = 7 kalan 4.",
-   "sonuc": "8 yazamaz.",
-   "celdiriciler": {
-    "A": "5 çarpan.",
-    "B": "6 çarpan.",
-    "D": "15 çarpan."
-   },
-   "kok_tipi": "olumsuz",
-   "baglam": false,
-   "uyaran": "yok",
-   "bilesen": "a",
-   "no": 63,
-   "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · yok · zor · K3 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG14",
+   "baglam_alani": "sayaç dizilişi",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K3",
    "zorluk": "orta",
-   "kok": "Görselde 40 öğrencinin eşit gruplara ayrılma yolları grafikle gösterilmiştir.<br><b>Grafiğe göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok": "Nehir bir kartın arkasına sayı yazıp iki ipucu veriyor: \"Sayım 60'ın çarpanıdır. Sayım 4'ten büyük, 20'den küçüktür.\" Arkadaşları ipuçlarına uyan bütün sayıları listeliyor.\n\nListede kaç sayı bulunur?",
    "secenekler": [
-    "Öğrenciler 6 grup hâlinde eşit dağıtılabilir.",
-    "Öğrenciler 8 kişilik 5 grup olabilir.",
-    "Öğrenciler 2'şer kişilik 20 grup olabilir.",
-    "Öğrenciler 4 kişilik 10 grup olabilir."
+    "4",
+    "5",
+    "7",
+    "12"
    ],
-   "cevap": "A",
-   "ilke": "Grafikteki noktalar 40'ın çarpan çiftleridir.",
-   "veri": "6 grup için 40 ÷ 6 kalanlıdır; grafikte grup sayısı 6 yok.",
-   "sonuc": "İlk seçenek yanlıştır.",
+   "cevap": "B",
+   "ilke": "Bir sayıyı kalansız bölen her sayı o sayının çarpanıdır; çarpanlar ikişer ikişer eşleşir.",
+   "veri": "",
+   "sonuc": "60'ın çarpanları 1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60'tır. 4 ile 20 arasında 5, 6, 10, 12, 15 vardır; 5 sayıdır.",
    "celdiriciler": {
-    "B": "(8, 5) noktası var.",
-    "C": "(2, 20) noktası var.",
-    "D": "(4, 10) noktası var."
+    "A": "Çarpanlardan birini, örneğin 12'yi, listeye yazmayı unutur.",
+    "C": "Sınırlardaki 4 ve 20 sayılarını da alır.",
+    "D": "Aralığa bakmadan 60'ın bütün çarpanlarını sayar."
    },
-   "kok_tipi": "olumsuz",
+   "kok_tipi": "olumlu",
    "baglam": true,
-   "kalip": "uzun şıklı",
+   "uyaran": "yok",
+   "bilesen": "a",
+   "no": 63,
+   "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
+   "surum": 2,
+   "etiket": "6 · Matematik · yok · orta · K3 · MAT.6.1.1",
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "gizli kart",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
+  },
+  {
+   "mantik": "K3",
+   "zorluk": "orta",
+   "kok": "Beden eğitimi öğretmeni 40 öğrenciyi önce 8 kişilik gruplara ayırıp her gruba bir top veriyor. Sonra aynı öğrencilerle 4 kişilik gruplar kuruyor ve yine her gruba bir top veriyor. Grup sayıları grafikte gösterilmiştir.\n\nİkinci düzende ilkinden kaç fazla top gerekir?",
+   "secenekler": [
+    "2",
+    "4",
+    "5",
+    "10"
+   ],
+   "cevap": "C",
+   "ilke": "Bir sayıyı kalansız bölen her sayı o sayının çarpanıdır; çarpanlar ikişer ikişer eşleşir.",
+   "veri": "",
+   "sonuc": "Grafikte 8 kişilik gruplarda 5, 4 kişilik gruplarda 10 grup vardır. 10 − 5 = 5 top fazla gerekir.",
+   "celdiriciler": {
+    "A": "Grup sayısının kaç katına çıktığını yazar.",
+    "B": "Grup sayılarının değil, grup büyüklüklerinin farkını alır.",
+    "D": "Yalnız ikinci düzendeki top sayısını yazar."
+   },
+   "kok_tipi": "olumlu",
+   "baglam": true,
+   "kalip": "bağlam",
    "uyaran": "grafik",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.1.1/M611_G30.png",
    "bilesen": "a",
    "no": 64,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · grafik · orta · K3 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG3",
+   "baglam_alani": "top dağıtımı",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K3",
-   "zorluk": "kolay",
-   "kok": "<b>Aşağıdakilerden hangisi 36'nın çarpanı <u>değildir</u>?</b>",
+   "zorluk": "orta",
+   "kok": "Ali, 36'nın çarpanlarını yaylarla eşleştirdiği çizimi 72 için yeniden yapacaktır. 36'nın bütün çarpanları 72'nin de çarpanı olduğundan eski sayıları koruyor, yalnız eksik olanları ekliyor.\n\nAli çizime kaç yeni sayı ekler?",
    "secenekler": [
-    "4",
-    "8",
+    "1",
+    "3",
     "9",
     "12"
    ],
    "cevap": "B",
-   "ilke": "36'yı kalansız bölen sayılar çarpandır.",
-   "veri": "36 ÷ 8 = 4 kalan 4.",
-   "sonuc": "8.",
+   "ilke": "Bir sayıyı kalansız bölen her sayı o sayının çarpanıdır; çarpanlar ikişer ikişer eşleşir.",
+   "veri": "",
+   "sonuc": "36'nın 9 çarpanı vardır. 72'nin çarpanları bunlara ek olarak 8, 24 ve 72'dir. 3 yeni sayı eklenir.",
    "celdiriciler": {
-    "A": "4 × 9.",
-    "C": "9 × 4.",
-    "D": "12 × 3."
+    "A": "Yalnız 72'nin eklenmesi gerektiğini sanır.",
+    "C": "Eklenenleri değil, eski çizimdeki sayıları sayar.",
+    "D": "Eklenenleri değil, 72'nin bütün çarpanlarını sayar."
    },
-   "kok_tipi": "olumsuz",
+   "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.1.1/M611_G04.png",
    "bilesen": "a",
    "no": 65,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · kolay · K3 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K3 · MAT.6.1.1",
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "çarpan yayları",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K3",
@@ -1999,63 +2122,72 @@
   {
    "mantik": "K3",
    "zorluk": "orta",
-   "kok": "Görselde dört bölme kartı vardır.<br><b>Hangi karttaki işlemin sonucunda kalan <u>sıfır değildir</u>?</b>",
+   "kok": "Bora, dört bölme kartında 72 yazan yerlere 70 yazıyor, bölenleri değiştirmiyor. Sonra bütün işlemleri yeniden yapıp kalanlarını kontrol ediyor.\n\nYeni kartların hangilerinde kalan sıfırdır?",
    "secenekler": [
     "Yalnız II",
-    "I ve III",
     "Yalnız IV",
+    "I ve III",
     "II ve IV"
    ],
    "cevap": "D",
-   "ilke": "Bölen 72'nin çarpanı değilse kalan sıfır olmaz.",
-   "veri": "72 ÷ 7 kalan 2, 72 ÷ 5 kalan 2.",
-   "sonuc": "II ve IV.",
+   "ilke": "Bir sayıyı kalansız bölen her sayı o sayının çarpanıdır; çarpanlar ikişer ikişer eşleşir.",
+   "veri": "",
+   "sonuc": "70 ÷ 7 = 10 ve 70 ÷ 5 = 14'te kalan sıfırdır. 70'in 8'e bölümünden 6, 9'a bölümünden 7 kalır.",
    "celdiriciler": {
-    "A": "IV'ü atlamak.",
-    "B": "Kalansız olanları seçmek.",
-    "C": "II'yi atlamak."
+    "A": "70'in 5'e de kalansız bölündüğünü görmez.",
+    "B": "70'in 7'ye de kalansız bölündüğünü görmez.",
+    "C": "Sayı değişse de eski kalanların süreceğini sanır."
    },
-   "kok_tipi": "olumsuz",
+   "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.1.1/M611_G22.png",
    "bilesen": "a",
    "no": 67,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K3 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "bölme kartları",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K3",
    "zorluk": "orta",
-   "kok": "Görselde 1–35 arasındaki halkalardan 7'nin katı olanlar kırmızıdır.<br><b>Kırmızı halkalarla ilgili aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok": "Üzerinde 1'den 35'e kadar numara bulunan halkalardan 7'nin katı olanlar kırmızıdır. Oyuna 36'dan 70'e kadar numaralı halkalar da ekleniyor ve aynı kuralla boyanıyor.\n\nBütün halkalar içinde numarası çift olan kaç kırmızı halka vardır?",
    "secenekler": [
-    "Hepsinin numarası tek sayıdır.",
-    "Beş tanedir.",
-    "En büyüğünün numarası 35'tir.",
-    "İkişer numara arayla dizilmemişlerdir."
+    "2",
+    "3",
+    "5",
+    "10"
    ],
-   "cevap": "A",
-   "ilke": "7'nin katları 7, 14, 21, 28, 35.",
-   "veri": "14 ve 28 çifttir.",
-   "sonuc": "\"Hepsi tek\" yanlıştır.",
+   "cevap": "C",
+   "ilke": "Bir sayının katları, o sayının sayma sayılarıyla çarpılmasıyla bulunur.",
+   "veri": "",
+   "sonuc": "7'nin çift olan katları 14, 28, 42, 56 ve 70'tir. Toplam 5 halka bulunur.",
    "celdiriciler": {
-    "B": "Doğru: 5 halka.",
-    "C": "Doğru: 35 = 7 × 5.",
-    "D": "Doğru: aralar 7'şerdir."
+    "A": "Yalnız ilk 35 halkadaki 14 ve 28'i sayar.",
+    "B": "Yalnız eklenen halkalardaki 42, 56 ve 70'i sayar.",
+    "D": "Tek numaralı kırmızı halkaları da sayar."
    },
-   "kok_tipi": "olumsuz",
+   "kok_tipi": "olumlu",
    "baglam": true,
-   "kalip": "uzun şıklı",
+   "kalip": "bağlam",
    "uyaran": "şema",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.1.1/M611_G33.png",
    "bilesen": "a",
    "no": 68,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K3 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "halka oyunu",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K13",
@@ -2334,32 +2466,37 @@
   },
   {
    "mantik": "K2",
-   "zorluk": "kolay",
-   "kok": "<b>Aşağıdakilerden hangisi hem 3'ün hem 5'in katıdır?</b>",
+   "zorluk": "orta",
+   "kok": "Bir takı ustası boncuklarını 3'erli de 5'erli de saydığında hiç boncuk artmıyor. Boncuk sayısının 50'den fazla, 100'den az olduğunu biliyor ama tam sayısını hatırlamıyor.\n\nBoncuk sayısı kaç farklı değer alabilir?",
    "secenekler": [
-    "33",
-    "35",
-    "45",
-    "50"
+    "2",
+    "3",
+    "9",
+    "17"
    ],
-   "cevap": "C",
-   "ilke": "Hem 3'ün hem 5'in katı olan sayılar 15'in katıdır.",
-   "veri": "45 = 15 × 3.",
-   "sonuc": "45.",
+   "cevap": "B",
+   "ilke": "Bir sayının katları, o sayının sayma sayılarıyla çarpılmasıyla bulunur.",
+   "veri": "",
+   "sonuc": "Sayı hem 3'ün hem 5'in katı olduğundan 15'in katıdır. 50 ile 100 arasında 60, 75 ve 90 vardır; 3 değer alabilir.",
    "celdiriciler": {
-    "B": "Yalnız 5'in katı.",
-    "A": "Yalnız 3'ün katı.",
-    "D": "Yalnız 5'in katı."
+    "A": "Yalnız çift olan 60 ve 90'ı sayar.",
+    "C": "Yalnız 5'in katlarını sayar, 3'e bakmaz.",
+    "D": "Yalnız 3'ün katlarını sayar, 5'e bakmaz."
    },
    "kok_tipi": "olumlu",
-   "baglam": false,
+   "baglam": true,
    "uyaran": "yok",
    "bilesen": "a",
    "no": 78,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · yok · kolay · K2 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · yok · orta · K2 · MAT.6.1.1",
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "takı atölyesi",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K2",
@@ -2393,52 +2530,56 @@
   {
    "mantik": "K2",
    "zorluk": "orta",
-   "kok": "Görseldeki merdiveni Ali 3'er, Zeynep 4'er basamak atlayarak çıkmaktadır. Merdiven 24 basamaklıdır.<br><b>Hiçbirinin basmadığı basamaklar için aşağıdakilerden hangisi doğrudur?</b>",
+   "kok": "Ali 3'er basamak (mavi), Zeynep 4'er basamak (kırmızı) atlayarak 24 basamaklı merdiveni çıkıyor. Aynı merdiven 12 basamak daha uzatılıyor ve ikisi aynı biçimde en üste kadar yeniden çıkıyor.\n\nİkisinin de bastığı kaç basamak vardır?",
    "secenekler": [
-    "Sayıları 12'dir.",
-    "Sayıları 6'dır.",
-    "Sayıları 10'dur.",
-    "Sayıları 14'tür."
+    "2",
+    "3",
+    "7",
+    "12"
    ],
-   "cevap": "A",
-   "ilke": "Basılan: 3'ün katları (8 tane) ve 4'ün katları (6 tane), ortak 2 tane.",
-   "veri": "Basılan farklı basamak 8 + 6 − 2 = 12.",
-   "sonuc": "Basılmayan 24 − 12 = 12.",
+   "cevap": "B",
+   "ilke": "Bir sayının katları, o sayının sayma sayılarıyla çarpılmasıyla bulunur.",
+   "veri": "",
+   "sonuc": "Çizimde ortak basamaklar 12 ve 24'tür; 12'de bir yinelenir. Merdiven 36 basamak olunca 12, 24, 36 olmak üzere 3 ortak basamak olur.",
    "celdiriciler": {
-    "B": "Yalnız Zeynep'in bastığı basamak sayısını yazmak.",
-    "C": "Ortak basamakları geri eklememek: 24 − 8 − 6.",
-    "D": "Basılan basamakları ortakları düşmeden saymak: 8 + 6."
+    "A": "Yalnız ilk 24 basamaktaki ortak noktaları sayar.",
+    "C": "Basamak sayısı yerine 3 ile 4'ü toplar.",
+    "D": "Ortak basamakların sayısını değil, aralığını yazar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
-   "kalip": "uzun şıklı",
+   "kalip": "bağlam",
    "uyaran": "şema",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.1.1/M611_G06.png",
    "bilesen": "a",
    "no": 80,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K2 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG14",
+   "baglam_alani": "merdiven çıkma",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K2",
-   "zorluk": "kolay",
-   "kok": "Görseldeki sayı doğrusunda kurbağa 0'dan başlayıp 4'er birim sıçramaktadır.<br><b>Kurbağanın bastığı sayılardan biri aşağıdakilerden hangisidir?</b>",
+   "zorluk": "orta",
+   "kok": "Sayı doğrusu 60'a kadar uzatılıyor ve 5'in katı olan her noktaya bir çiçek konuyor; 0'a çiçek konmuyor. Kurbağa çizimdeki gibi 0'dan başlayıp eşit sıçrayışlarla 60'a kadar gidiyor.\n\nKurbağa kaç çiçekli noktaya basar?",
    "secenekler": [
-    "18",
-    "22",
-    "28",
-    "30"
+    "1",
+    "3",
+    "12",
+    "15"
    ],
-   "cevap": "C",
-   "ilke": "Basılan sayılar 4'ün katlarıdır.",
-   "veri": "28 = 4 × 7.",
-   "sonuc": "28.",
+   "cevap": "B",
+   "ilke": "Bir sayının katları, o sayının sayma sayılarıyla çarpılmasıyla bulunur.",
+   "veri": "",
+   "sonuc": "Kurbağa 4'er sıçrar. Hem 4'ün hem 5'in katı olan noktalar 20, 40 ve 60'tır; 3 çiçekli noktaya basar.",
    "celdiriciler": {
-    "A": "18 ÷ 4 kalanlı.",
-    "B": "22 ÷ 4 kalanlı.",
-    "D": "30 ÷ 4 kalanlı."
+    "A": "Yalnız çizimin gösterdiği bölümdeki 20'yi sayar.",
+    "C": "Kurbağanın atladığı çiçekleri de sayar.",
+    "D": "Çiçekleri değil, bütün sıçrayışları sayar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -2447,28 +2588,33 @@
    "bilesen": "a",
    "no": 81,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · kolay · K2 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K2 · MAT.6.1.1",
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "çiçekli sayı doğrusu",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K2",
    "zorluk": "orta",
-   "kok": "Görselde kırmızı, sarı ve mavi boncukların tekrar ettiği bir kolye vardır.<br><b>Kolyeye aynı kuralla devam edilirse 40. boncuk hangi renkte olur?</b>",
+   "kok": "Bir kolyenin ilk 24 boncuğu çizimdeki gibi üç rengin sırayla tekrarıyla dizilmiştir. Kolye aynı kuralla uzatılıp toplam 40 boncukla tamamlanacaktır.\n\nKolyede kaç kırmızı boncuk bulunur?",
    "secenekler": [
-    "Sarı",
-    "Mavi",
-    "Yeşil",
-    "Kırmızı"
+    "8",
+    "13",
+    "14",
+    "16"
    ],
-   "cevap": "D",
-   "ilke": "3'lü tekrarda 3'ün katı sıradakiler mavi, 3'ün katından bir fazlası kırmızıdır.",
-   "veri": "39 = 3 × 13 → mavi; 40 kırmızı.",
-   "sonuc": "Kırmızı.",
+   "cevap": "C",
+   "ilke": "Bir sayının katları, o sayının sayma sayılarıyla çarpılmasıyla bulunur.",
+   "veri": "",
+   "sonuc": "Üçlü renk grubu tekrar eder. 40 = 3 · 13 + 1 olduğundan 13 tam gruptan sonra bir kırmızı boncuk daha gelir: 13 + 1 = 14.",
    "celdiriciler": {
-    "A": "Bir sıra ileri kaymak.",
-    "B": "40'ı 3'ün katı sanmak.",
-    "C": "Kolyede yeşil yok."
+    "A": "Yalnız çizimdeki 24 boncuğun kırmızılarını sayar.",
+    "B": "Tam gruplardan sonra gelen 40. boncuğu unutur.",
+    "D": "Eklenen boncuk sayısını kırmızı boncuk sayısı sanır."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -2477,38 +2623,48 @@
    "bilesen": "a",
    "no": 82,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K2 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG14",
+   "baglam_alani": "boncuk kolye",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K2",
-   "zorluk": "zor",
-   "kok": "Bir sayının bütün çarpanları küçükten büyüğe 1, 2, 3, 4, 6, 8, 12, 16, A, 48 biçiminde yazılmıştır.<br><b>A sayısı aşağıdakilerden hangisidir?</b>",
+   "zorluk": "orta",
+   "kok": "Yağız bir sayının bütün çarpanlarını küçükten büyüğe yazıyor: 1, 2, 3, 4, 6, 8, 12, 16, A, 48. Sonra A'nın değerini buluyor ve listedeki sayılardan A'nın da çarpanı olanları işaretliyor.\n\nA'nın kendisi de işaretlendiğine göre kaç sayı işaretlenir?",
    "secenekler": [
-    "18",
-    "20",
-    "24",
-    "36"
+    "7",
+    "8",
+    "9",
+    "10"
    ],
-   "cevap": "C",
-   "ilke": "En büyük çarpan sayının kendisidir (48); çarpan çiftleri karşılıklı eşleşir.",
-   "veri": "48 = 2 × 24; sondan ikinci çarpan, ikinci çarpan olan 2 ile eşleşir.",
-   "sonuc": "A = 24.",
+   "cevap": "B",
+   "ilke": "Bir sayıyı kalansız bölen her sayı o sayının çarpanıdır; çarpanlar ikişer ikişer eşleşir.",
+   "veri": "",
+   "sonuc": "Liste 48'in çarpanlarıdır; 2 ile eşleşen A = 24'tür. 1, 2, 3, 4, 6, 8, 12 ve 24 işaretlenir: 8 sayı. 16 ve 48, 24'ün çarpanı değildir.",
    "celdiriciler": {
-    "A": "18, 48'i bölmez.",
-    "B": "20, 48'i bölmez.",
-    "D": "36, 48'i bölmez."
+    "A": "A'nın kendisini işaretlemeyi unutur.",
+    "C": "16'yı da 24'ün çarpanı sanır.",
+    "D": "Listedeki bütün sayıları A'nın çarpanı sanır."
    },
    "kok_tipi": "olumlu",
-   "baglam": false,
+   "baglam": true,
    "uyaran": "yok",
    "bilesen": "a",
    "no": 83,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · yok · zor · K2 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · yok · orta · K2 · MAT.6.1.1",
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "çarpan listesi",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K2",
@@ -2542,32 +2698,37 @@
   },
   {
    "mantik": "K2",
-   "zorluk": "kolay",
-   "kok": "<b>Çarpanları 1, 3, 9 ve 27 olan sayı aşağıdakilerden hangisidir?</b>",
+   "zorluk": "orta",
+   "kok": "Eda'nın tuttuğu sayının bütün çarpanları 1, 3, 9 ve 27'dir. Eda bu sayının iki katını alıyor ve yeni sayının çarpanlarını da eksiksiz yazıyor.\n\nYeni sayının çarpan sayısı eskisinden kaç fazladır?",
    "secenekler": [
-    "9",
-    "27",
-    "36",
-    "81"
+    "1",
+    "2",
+    "4",
+    "8"
    ],
-   "cevap": "B",
-   "ilke": "En büyük çarpan sayının kendisidir.",
-   "veri": "27'nin çarpanları 1, 3, 9, 27.",
-   "sonuc": "27.",
+   "cevap": "C",
+   "ilke": "Bir sayıyı kalansız bölen her sayı o sayının çarpanıdır; çarpanlar ikişer ikişer eşleşir.",
+   "veri": "",
+   "sonuc": "Sayı 27, iki katı 54'tür. 54'ün çarpanları 1, 2, 3, 6, 9, 18, 27, 54 olmak üzere 8 tanedir. 8 − 4 = 4 fazladır.",
    "celdiriciler": {
-    "A": "9'un çarpanları yalnız 1, 3, 9'dur.",
-    "C": "36'nın çarpanları arasında 2 ve 4 de vardır.",
-    "D": "81'in çarpanları arasında 81 de vardır."
+    "A": "Yalnız yeni sayının kendisinin ekleneceğini sanır.",
+    "B": "Yalnız 2 ve 54'ün ekleneceğini sanır.",
+    "D": "Farkı değil, yeni sayının çarpan sayısını yazar."
    },
    "kok_tipi": "olumlu",
-   "baglam": false,
+   "baglam": true,
    "uyaran": "yok",
    "bilesen": "a",
    "no": 85,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · yok · kolay · K2 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · yok · orta · K2 · MAT.6.1.1",
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "tutulan sayı",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K2",
@@ -2602,21 +2763,21 @@
   {
    "mantik": "K2",
    "zorluk": "orta",
-   "kok": "Görseldeki 48 sandalyeli salonda I. düzende 4 satır, II. düzende 6 satır vardır.<br><b>Aynı sandalyelerle yapılabilecek düzenlerden biri aşağıdakilerden hangisidir?</b>",
+   "kok": "48 sandalyenin iki düzeni çizimdedir. III. düzende satır sayısı I. düzendekinden az olacak, bir satırda 20'den az sandalye bulunacak ve bütün satırlar yine eşit olacaktır.\n\nIII. düzende bir satırda kaç sandalye bulunur?",
    "secenekler": [
-    "5 satırda 10 sandalye",
-    "7 satırda 7 sandalye",
-    "9 satırda 6 sandalye",
-    "3 satırda 16 sandalye"
+    "12",
+    "16",
+    "18",
+    "24"
    ],
-   "cevap": "D",
-   "ilke": "Satır × sandalye = 48.",
-   "veri": "3 × 16 = 48.",
-   "sonuc": "3 satır, 16 sandalye.",
+   "cevap": "B",
+   "ilke": "Bir sayıyı kalansız bölen her sayı o sayının çarpanıdır; çarpanlar ikişer ikişer eşleşir.",
+   "veri": "",
+   "sonuc": "I. düzende 4 satır vardır. 3 satırda 48 ÷ 3 = 16, 2 satırda 24, 1 satırda 48 sandalye olur. 20'den az olan 16'dır.",
    "celdiriciler": {
-    "A": "50 eder.",
-    "B": "49 eder.",
-    "C": "54 eder."
+    "A": "Satır sayısı koşulunu atlar, I. düzeni tekrarlar.",
+    "C": "20'den küçük olmasına bakar, 48'in çarpanı mı diye denemez.",
+    "D": "20'den az olma koşulunu atlar, 2 satır kurar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -2625,9 +2786,14 @@
    "bilesen": "a",
    "no": 87,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K2 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "salon düzeni",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K3",
@@ -2660,63 +2826,72 @@
   },
   {
    "mantik": "K7",
-   "zorluk": "kolay",
-   "kok": "<b>Aşağıdaki sayılardan hangisinin çarpan sayısı en fazladır?</b>",
+   "zorluk": "orta",
+   "kok": "Okulun dört şubesinde öğrenci sayıları şöyledir: 6-A'da 17, 6-B'de 21, 6-C'de 24, 6-D'de 25. Her şube, kimse artmayacak biçimde eşit gruplara ayrılacaktır; tek kişilik gruplar ve tüm sınıfın tek grup olması da sayılacaktır.\n\nEn çok gruplama yolu hangi şubededir ve kaç yol vardır?",
    "secenekler": [
-    "17",
-    "21",
-    "24",
-    "25"
+    "6-C, 6 yol",
+    "6-D, 3 yol",
+    "6-B, 4 yol",
+    "6-C, 8 yol"
    ],
-   "cevap": "C",
-   "ilke": "Çarpanları sayarak karşılaştır.",
-   "veri": "24: 8; 17: 2; 25: 3; 21: 4.",
-   "sonuc": "24.",
+   "cevap": "D",
+   "ilke": "Bir sayıyı kalansız bölen her sayı o sayının çarpanıdır; çarpanlar ikişer ikişer eşleşir.",
+   "veri": "",
+   "sonuc": "17'nin 2, 21'in 4, 24'ün 8, 25'in 3 çarpanı vardır. En çok yol 6-C'dedir: 1, 2, 3, 4, 6, 8, 12, 24.",
    "celdiriciler": {
-    "A": "Asal sayı: 2 çarpan.",
-    "D": "3 çarpan.",
-    "B": "4 çarpan."
+    "A": "1 kişilik grupları ve tek grubu saymayı unutur.",
+    "B": "Öğrencisi en çok olan şubeyi seçer.",
+    "C": "24'ün çarpanlarını eksik sayıp 21'i öne geçirir."
    },
    "kok_tipi": "olumlu",
-   "baglam": false,
+   "baglam": true,
    "uyaran": "yok",
    "bilesen": "a",
    "no": 89,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · yok · kolay · K7 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · yok · orta · K7 · MAT.6.1.1",
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG1",
+   "baglam_alani": "sınıf grupları",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K7",
    "zorluk": "orta",
-   "kok": "Görseldeki iki pul albümünde 30 ve 45 pul vardır.<br><b>Pul sayılarının çarpan sayıları için aşağıdakilerden hangisi doğrudur?</b>",
+   "kok": "İki albümdeki pulların sayısı çizimden okunabilmektedir. Koleksiyoncu I. albümden 2 pul çıkarıp arkadaşına veriyor, II. albüme dokunmuyor. Sonra iki albümdeki yeni pul sayılarının çarpanlarını listeliyor.\n\nBu listeler için aşağıdakilerden hangisi doğrudur?",
    "secenekler": [
-    "30'un çarpan sayısı daha fazladır.",
-    "İkisinin çarpan sayısı eşittir.",
-    "45'in çarpan sayısı daha fazladır.",
-    "45'in çarpan sayısı 30'unkinin iki katıdır."
+    "I. listede 8, II. listede 6 çarpan vardır.",
+    "I. listede 6, II. listede 8 çarpan vardır.",
+    "İki listede de 4 çarpan vardır.",
+    "İki listede de 6 çarpan vardır."
    ],
-   "cevap": "A",
-   "ilke": "Çarpanları listele.",
-   "veri": "30: 1, 2, 3, 5, 6, 10, 15, 30 (8); 45: 1, 3, 5, 9, 15, 45 (6).",
-   "sonuc": "30'un çarpan sayısı daha fazla.",
+   "cevap": "D",
+   "ilke": "Bir sayıyı kalansız bölen her sayı o sayının çarpanıdır; çarpanlar ikişer ikişer eşleşir.",
+   "veri": "",
+   "sonuc": "I. albümde 30 − 2 = 28, II. albümde 45 pul vardır. 28: 1, 2, 4, 7, 14, 28; 45: 1, 3, 5, 9, 15, 45. İkisi de 6 çarpanlıdır.",
    "celdiriciler": {
-    "B": "Eşit sanmak.",
-    "C": "Büyük sayının çarpanı çok sanmak.",
-    "D": "Kavram yanılgısı."
+    "A": "I. albümden çıkarılan 2 pulu hesaba katmaz.",
+    "B": "Büyük sayının çarpanının da çok olacağını sanır.",
+    "C": "1'i ve sayının kendisini listelere yazmaz."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
-   "kalip": "uzun şıklı",
+   "kalip": "bağlam",
    "uyaran": "şema",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.1.1/M611_G31.png",
    "bilesen": "a",
    "no": 90,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K7 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "pul albümü",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K7",
@@ -2749,22 +2924,22 @@
   },
   {
    "mantik": "K7",
-   "zorluk": "zor",
-   "kok": "Elif, görseldeki takvime bakarak yüzme ve satranç günlerini karşılaştırmıştır.<br><b>Bu ay yalnız yüzmeye gidilen gün sayısı, yalnız satranca gidilen gün sayısından kaç fazladır?</b>",
+   "zorluk": "orta",
+   "kok": "Yusuf'un yüzme günleri mavi daireyle, satranç günleri kırmızı kareyle işaretlenmiştir. Yüzme dersi 50 TL, satranç dersi 40 TL'dir. Yusuf aynı gün iki derse de giderse o gün 20 TL indirim yapılmaktadır.\n\nYusuf bu ay toplam kaç TL öder?",
    "secenekler": [
-    "1",
-    "2",
-    "3",
-    "5"
+    "450 TL",
+    "510 TL",
+    "530 TL",
+    "550 TL"
    ],
    "cevap": "B",
-   "ilke": "Yüzme 7 gün, satranç 5 gün, ortak 2 gün.",
-   "veri": "Yalnız yüzme 5, yalnız satranç 3.",
-   "sonuc": "5 − 3 = 2.",
+   "ilke": "Bir sayının katları, o sayının sayma sayılarıyla çarpılmasıyla bulunur.",
+   "veri": "",
+   "sonuc": "7 yüzme, 5 satranç günü vardır; 12 ve 24'ünde ikisi birliktedir. 7 · 50 + 5 · 40 − 2 · 20 = 350 + 200 − 40 = 510 TL.",
    "celdiriciler": {
-    "A": "Ortak günlerden birini iki etkinliğe de saymak gibi sayım hatası.",
-    "C": "Yalnız satranç gün sayısını yazmak.",
-    "D": "Yalnız yüzme gün sayısını yazmak."
+    "A": "Ortak günlerde yüzme ücretini hiç almaz.",
+    "C": "İndirimi iki ortak günden yalnız birinde uygular.",
+    "D": "Ortak günlerdeki indirimi hesaba katmaz."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -2773,28 +2948,33 @@
    "bilesen": "a",
    "no": 92,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · zor · K7 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K7 · MAT.6.1.1",
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "kurs takvimi",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K7",
-   "zorluk": "kolay",
-   "kok": "Görseldeki yumurta kolilerinde I. grupta 6'lık, II. grupta 10'luk koliler vardır.<br><b>Hangi grupta daha çok koli vardır ve kaç fazladır?</b>",
+   "zorluk": "orta",
+   "kok": "Bir çiftlikte yumurtalar 6'lık (I) ve 10'luk (II) kolilere konmuştur. Pazarda 6'lık koli 45 TL'ye, 10'luk koli 70 TL'ye satılmaktadır. Akşama bütün koliler satılıyor.\n\nHangi gruptan kaç TL fazla gelir elde edilir?",
    "secenekler": [
-    "II, 3",
-    "I, 2",
-    "II, 2",
-    "I, 3"
+    "II. gruptan 25 TL",
+    "II. gruptan 35 TL",
+    "I. gruptan 2 TL",
+    "I. gruptan 35 TL"
    ],
    "cevap": "D",
-   "ilke": "Koli sayısını say.",
-   "veri": "I: 7 koli, II: 4 koli.",
-   "sonuc": "I, 3 fazla.",
+   "ilke": "Bir sayının katları, o sayının sayma sayılarıyla çarpılmasıyla bulunur.",
+   "veri": "",
+   "sonuc": "I. grupta 7 koli: 7 · 45 = 315 TL. II. grupta 4 koli: 4 · 70 = 280 TL. 315 − 280 = 35 TL.",
    "celdiriciler": {
-    "A": "Yumurta sayısıyla karıştırmak.",
-    "B": "Yumurta farkı.",
-    "C": "Ters."
+    "A": "Koli sayısına bakmadan bir kolinin fiyatlarını karşılaştırır.",
+    "B": "Farkı bulur ama kolisi büyük olanı seçer.",
+    "C": "Gelir yerine yumurta sayılarının farkını alır."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -2803,14 +2983,19 @@
    "bilesen": "a",
    "no": 93,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · kolay · K7 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K7 · MAT.6.1.1",
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG1",
+   "baglam_alani": "pazar geliri",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K7",
-   "zorluk": "zor",
-   "kok": "Üç sayının çarpan sayıları karşılaştırılmaktadır: A = 36, B = 40, C = 42.<br><b>Doğru sıralama aşağıdakilerden hangisidir?</b>",
+   "zorluk": "orta",
+   "kok": "Bir bilim kampında üç grupta 36, 40 ve 42 öğrenci vardır. Öğretmenler her grubu eşit takımlara ayırmanın bütün yollarını sayıyor. Yolların sayısı sırasıyla A, B ve C oluyor; tek kişilik takımlar ve tek büyük takım da sayılıyor.\n\nBuna göre doğru sıralama hangisidir?",
    "secenekler": [
     "A > B = C",
     "A = B = C",
@@ -2818,23 +3003,28 @@
     "C > B > A"
    ],
    "cevap": "A",
-   "ilke": "36: 9 çarpan; 40: 8; 42: 8.",
-   "veri": "A 9, B 8, C 8.",
-   "sonuc": "A > B = C.",
+   "ilke": "Bir sayıyı kalansız bölen her sayı o sayının çarpanıdır; çarpanlar ikişer ikişer eşleşir.",
+   "veri": "",
+   "sonuc": "36'nın 9, 40'ın 8, 42'nin 8 çarpanı vardır. A = 9, B = 8, C = 8 olduğundan A > B = C olur.",
    "celdiriciler": {
-    "B": "Eşit sanmak.",
-    "C": "Sayı büyüklüğüne göre sıralamak (ters).",
-    "D": "Sayı büyüklüğüne göre sıralamak."
+    "B": "Üç sayının da çarpan sayısını 8 sanır.",
+    "C": "36 = 6 · 6 olduğundan bir çarpanın eksildiğini sanır.",
+    "D": "Büyük sayının daha çok çarpanı olacağını düşünür."
    },
    "kok_tipi": "olumlu",
-   "baglam": false,
+   "baglam": true,
    "uyaran": "yok",
    "bilesen": "a",
    "no": 94,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · yok · zor · K7 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · yok · orta · K7 · MAT.6.1.1",
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG1",
+   "baglam_alani": "bilim kampı",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K6",
@@ -2899,31 +3089,36 @@
   {
    "mantik": "K6",
    "zorluk": "kolay",
-   "kok": "<b>Aşağıdaki sayı–çarpan sayısı eşleştirmelerinden hangisi doğrudur?</b>",
+   "kok": "Dört öğrenci birer sayı seçip çarpan sayısını söylüyor. Ali: \"10'un 3 çarpanı var.\" Ece: \"16'nın 5 çarpanı var.\" Can: \"9'un 2 çarpanı var.\" Su: \"12'nin 4 çarpanı var.\"\n\nYalnız bir öğrenci doğru söylediğine göre bu öğrenci kimdir?",
    "secenekler": [
-    "10 — 3 çarpan",
-    "16 — 5 çarpan",
-    "9 — 2 çarpan",
-    "12 — 4 çarpan"
+    "Ali",
+    "Can",
+    "Su",
+    "Ece"
    ],
-   "cevap": "B",
-   "ilke": "Çarpanları say.",
-   "veri": "16: 1, 2, 4, 8, 16.",
-   "sonuc": "16 — 5.",
+   "cevap": "D",
+   "ilke": "Bir sayıyı kalansız bölen her sayı o sayının çarpanıdır; çarpanlar ikişer ikişer eşleşir.",
+   "veri": "",
+   "sonuc": "10'un 4 (1, 2, 5, 10), 16'nın 5 (1, 2, 4, 8, 16), 9'un 3 (1, 3, 9), 12'nin 6 çarpanı vardır. Doğru söyleyen Ece'dir.",
    "celdiriciler": {
-    "A": "10'un 4 çarpanı var.",
-    "C": "9'un 3 çarpanı var.",
-    "D": "12'nin 6 çarpanı var."
+    "A": "10'un çarpanlarından birini, örneğin 1'i, saymaz.",
+    "B": "9'un kendisiyle eşleşen çarpanı 3'ü unutur.",
+    "C": "12'nin çarpanlarından 1 ve 12'yi saymaz."
    },
-   "kok_tipi": "eşleştirme",
-   "baglam": false,
+   "kok_tipi": "olumlu",
+   "baglam": true,
    "uyaran": "yok",
    "bilesen": "a",
    "no": 97,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · yok · kolay · K6 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "çarpan sayma",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K6",
@@ -2987,31 +3182,36 @@
   {
    "mantik": "K8",
    "zorluk": "kolay",
-   "kok": "\"24 = 3 × 8 olduğuna göre 24, 3'ün ____ ve 8, 24'ün ____ dır.\"<br><b>Boşluklara sırasıyla hangileri gelmelidir?</b>",
+   "kok": "Zehra 56 = 7 · 8 eşitliğine bakarak defterine boşluklu üç cümle yazıyor:\n• 56, 7'nin ……… .\n• 8, 56'nın ……… .\n• 1, 8'in ……… .\n\nBoşluklara sırasıyla hangi sözcükler gelmelidir?",
    "secenekler": [
-    "çarpanı – katı",
-    "katı – çarpanı",
-    "katı – katı",
-    "çarpanı – çarpanı"
+    "çarpanıdır – katıdır – çarpanıdır",
+    "katıdır – çarpanıdır – katıdır",
+    "katıdır – katıdır – çarpanıdır",
+    "katıdır – çarpanıdır – çarpanıdır"
    ],
-   "cevap": "B",
-   "ilke": "a × b = c ise c, a'nın katı; b, c'nin çarpanıdır.",
-   "veri": "24, 3'ün katı; 8, 24'ün çarpanı.",
-   "sonuc": "katı – çarpanı.",
+   "cevap": "D",
+   "ilke": "Bir sayıyı kalansız bölen her sayı o sayının çarpanıdır; çarpanlar ikişer ikişer eşleşir.",
+   "veri": "",
+   "sonuc": "56, 7 ile 8'in çarpımı olduğundan 7'nin katıdır; 8, 56'nın çarpanıdır. 8 ÷ 1 = 8 olduğundan 1 de 8'in çarpanıdır.",
    "celdiriciler": {
-    "A": "Ters.",
-    "C": "Kavram karıştırma.",
-    "D": "Kavram karıştırma."
+    "A": "Çarpan ile kat kavramlarını birbirinin yerine kullanır.",
+    "B": "1'in 8'in katı olduğunu sanır.",
+    "C": "Eşitlikteki her sayıyı 56'nın katı sanır."
    },
    "kok_tipi": "olumlu",
-   "baglam": false,
+   "baglam": true,
    "uyaran": "yok",
    "bilesen": "a",
    "no": 100,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · yok · kolay · K8 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG7",
+   "baglam_alani": "boşluklu cümle",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K8",
@@ -3104,51 +3304,56 @@
   },
   {
    "mantik": "K9",
-   "zorluk": "kolay",
-   "kok": "• 0, 5'in katıdır.<br>• 5, 12'nin çarpanıdır.<br>• 5, 25'in çarpanıdır.<br><b>İfadelerin doğru (D) / yanlış (Y) sıralaması hangisidir?</b>",
+   "zorluk": "orta",
+   "kok": "Bir oyunda oyuncu her cümle için \"doğru\" ya da \"yanlış\" der. İsabetli yanıt 5 puan kazandırır, yanılınca 2 puan silinir. Elif aşağıdaki cümlelerin dördüne de \"doğru\" demiştir:\n• 0, 5'in katıdır.\n• 5, 12'nin çarpanıdır.\n• 5, 25'in çarpanıdır.\n• 25, 5'in çarpanıdır.\n\nElif oyunu kaç puanla bitirir?",
    "secenekler": [
-    "D, D, D",
-    "Y, Y, D",
-    "D, D, Y",
-    "D, Y, D"
+    "6",
+    "10",
+    "13",
+    "20"
    ],
-   "cevap": "D",
-   "ilke": "0 = 5 × 0; 12, 5'e kalansız bölünmez; 25 = 5 × 5.",
-   "veri": "Birinci ve üçüncü doğru, ikinci yanlış.",
-   "sonuc": "D, Y, D.",
+   "cevap": "A",
+   "ilke": "Bir sayıyı kalansız bölen her sayı o sayının çarpanıdır; çarpanlar ikişer ikişer eşleşir.",
+   "veri": "",
+   "sonuc": "0 = 5 · 0 ve 25 = 5 · 5 olduğundan birinci ve üçüncü cümle doğrudur. Öbür ikisi yanlıştır. 2 · 5 − 2 · 2 = 6 puan.",
    "celdiriciler": {
-    "A": "12'nin 5'e bölünmediğini kontrol etmemek.",
-    "B": "0'ı kat saymamak ve 12'yi çarpan sanmak.",
-    "C": "25 = 5 × 5'i görmemek."
+    "B": "İsabetsiz yanıtların puan sildiğini unutur.",
+    "C": "Cümlelerden yalnız birini yanlış sayar: 15 − 2.",
+    "D": "Dört cümleyi de doğru sayar: 4 · 5."
    },
    "kok_tipi": "olumlu",
-   "baglam": false,
+   "baglam": true,
    "uyaran": "yok",
    "bilesen": "a",
    "no": 104,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · yok · kolay · K9 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · yok · orta · K9 · MAT.6.1.1",
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "doğru yanlış oyunu",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K5",
    "zorluk": "orta",
-   "kok": "Görseldeki tabloda kutu ve kalem sayıları verilmiştir.<br><b>Her kutudaki kalem sayısı ile 10 kutudaki toplam kalem sayısı aşağıdakilerin hangisinde birlikte verilmiştir?</b>",
+   "kok": "Tabloda kutu sayıları ile içlerindeki toplam kalem sayıları verilmiştir; her kutuda eşit sayıda kalem vardır. Üretici, 84 kalemlik siparişte kutu sayısını değiştirmeden her kutuya 2 kalem daha koyuyor.\n\nBu siparişte kaç kalem olur?",
    "secenekler": [
-    "Kutudaki: 7 — 10 kutuda: 70",
-    "Kutudaki: 3 — 10 kutuda: 30",
-    "Kutudaki: 7 — 10 kutuda: 17",
-    "Kutudaki: 21 — 10 kutuda: 210"
+    "86",
+    "96",
+    "100",
+    "108"
    ],
-   "cevap": "A",
-   "ilke": "21 ÷ 3 = 7; 10 × 7 = 70.",
-   "veri": "Kalem sayısı 7'nin katıdır.",
-   "sonuc": "7 ve 70.",
+   "cevap": "D",
+   "ilke": "Bir sayının katları, o sayının sayma sayılarıyla çarpılmasıyla bulunur.",
+   "veri": "",
+   "sonuc": "Bir kutuda 21 ÷ 3 = 7 kalem vardır; 84 kalem 84 ÷ 7 = 12 kutudur. Yeni durumda 12 · 9 = 108 kalem olur.",
    "celdiriciler": {
-    "B": "Kutu sayısıyla karıştırma.",
-    "C": "Toplama hatası.",
-    "D": "Tablodaki ilk değeri kullanmak."
+    "A": "2 kalemi her kutuya değil, bütün siparişe ekler.",
+    "B": "Her kutuya 2 yerine 1 kalem ekler: 12 · 8.",
+    "C": "Kutu sayısını tablodaki 8 sanır: 84 + 16."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -3157,9 +3362,14 @@
    "bilesen": "a",
    "no": 105,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · tablo · orta · K5 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "kalem kutuları",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K5",
@@ -3286,21 +3496,21 @@
   {
    "mantik": "K10",
    "zorluk": "orta",
-   "kok": "Görseldeki bilmece kartında anlatılan sayıyı Ali 40, Zeynep 32 olarak bulmuştur.<br><b>Hangisi doğrudur ve diğerinin hatası nedir?</b>",
+   "kok": "Bilmece kartındaki sayıyı üç arkadaş arıyor. Zeynep 32 bularak doğru cevabı veriyor. Ali 40, Kerem 14 diyor; ikisi de ipuçlarından yalnız birini gözden kaçırmıştır.\n\nAli ile Kerem'in gözden kaçırdığı ipuçları hangisidir?",
    "secenekler": [
-    "Ali; 32, 8'in katı değildir.",
-    "Zeynep; 40'ın rakamları toplamı 4'tür.",
-    "Ali; 32'nin rakamları toplamı 6'dır.",
-    "Zeynep; 40, 50'den büyüktür."
+    "Ali 8'in katı olmayı, Kerem rakamlar toplamını",
+    "Ali 50'den küçük olmayı, Kerem 8'in katı olmayı",
+    "Ali rakamlar toplamını, Kerem 50'den küçük olmayı",
+    "Ali rakamlar toplamını, Kerem 8'in katı olmayı"
    ],
-   "cevap": "B",
-   "ilke": "Koşullar: 50'den küçük, 8'in katı, rakam toplamı 5.",
-   "veri": "40: 4 + 0 = 4; 32: 3 + 2 = 5.",
-   "sonuc": "Zeynep haklı.",
+   "cevap": "D",
+   "ilke": "Bir sayının katları, o sayının sayma sayılarıyla çarpılmasıyla bulunur.",
+   "veri": "",
+   "sonuc": "40, 8'in katıdır ve 50'den küçüktür ama rakamları toplamı 4'tür. 14'ün rakamları toplamı 5'tir ama 14, 8'in katı değildir.",
    "celdiriciler": {
-    "A": "32 = 8 × 4.",
-    "C": "3 + 2 = 5.",
-    "D": "40 < 50."
+    "A": "İki öğrencinin hatalarını birbiriyle karıştırır.",
+    "B": "40'ın 50'den küçük olduğunu görmez.",
+    "C": "14'ün 50'den küçük olduğunu görmez."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -3309,9 +3519,14 @@
    "bilesen": "a",
    "no": 110,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K10 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG4",
+   "baglam_alani": "bilmece kartı",
+   "kalip": "bağlam+uzun şıklı",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "tur": "açık uçlu",
@@ -3503,53 +3718,57 @@
   },
   {
    "mantik": "K2",
-   "zorluk": "kolay",
-   "kok": "Grafikte 40 öğrencinin eşit gruplara ayrılma yolları gösterilmiştir.<br><b>Grup büyüklüğü 5 olduğunda grup sayısı kaçtır?</b>",
+   "zorluk": "orta",
+   "kok": "Kampa katılan 40 öğrenci çadırlara eşit sayıda yerleşecektir; olası grup büyüklükleri grafiktedir. 5 kişilik bir çadırın kirası 300 TL, 8 kişilik bir çadırın kirası 420 TL'dir.\n\nHangi çadırlar seçilirse kaç TL az ödenir?",
    "secenekler": [
-    "4",
-    "5",
-    "8",
-    "10"
+    "8 kişilik, 300 TL",
+    "5 kişilik, 120 TL",
+    "8 kişilik, 120 TL",
+    "5 kişilik, 300 TL"
    ],
-   "cevap": "C",
-   "ilke": "Grup büyüklüğü × grup sayısı = 40.",
-   "veri": "Grafikte (5, 8) noktası.",
-   "sonuc": "8.",
+   "cevap": "A",
+   "ilke": "Bir sayıyı kalansız bölen her sayı o sayının çarpanıdır; çarpanlar ikişer ikişer eşleşir.",
+   "veri": "",
+   "sonuc": "5 kişilik 8 çadır: 8 · 300 = 2400 TL. 8 kişilik 5 çadır: 5 · 420 = 2100 TL. 2400 − 2100 = 300 TL.",
    "celdiriciler": {
-    "B": "Eksen karıştırma.",
-    "D": "4 kişilik grubun sayısı.",
-    "A": "10 kişilik grubun sayısı."
+    "B": "Çadır sayısına bakmadan bir çadırın kirasını karşılaştırır.",
+    "C": "Toplam kira yerine iki çadırın kira farkını yazar.",
+    "D": "Farkı bulur ama kirası küçük olan çadırı seçer."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
-   "kalip": "grafikli",
+   "kalip": "bağlam+grafikli",
    "uyaran": "grafik",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.1.1/M611_G30.png",
    "bilesen": "a",
    "no": 114,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · grafik · kolay · K2 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · grafik · orta · K2 · MAT.6.1.1",
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG1",
+   "baglam_alani": "kamp çadırları",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K2",
-   "zorluk": "kolay",
-   "kok": "Görseldeki 1–100 tablosunda 9'un katları boyanırken bir hata yapılmıştır.<br><b>Doğru boyanmış 9'un katlarından en büyüğü kaçtır?</b>",
+   "zorluk": "orta",
+   "kok": "1–100 tablosunda 9'un katları boyanırken bir sayı yanlış boyanmıştır. Tuna yanlış boyanan sayıyı siliyor, sonra kalan boyalı sayıların en büyüğü ile en küçüğünü topluyor.\n\nBu toplam 9'un kaç katıdır?",
    "secenekler": [
-    "90",
-    "96",
-    "99",
-    "100"
+    "10",
+    "11",
+    "12",
+    "108"
    ],
    "cevap": "C",
-   "ilke": "100'e kadar 9'un en büyük katı 9 × 11.",
-   "veri": "99 = 9 × 11.",
-   "sonuc": "99.",
+   "ilke": "Bir sayının katları, o sayının sayma sayılarıyla çarpılmasıyla bulunur.",
+   "veri": "",
+   "sonuc": "56 silinince en büyük boyalı sayı 99, en küçüğü 9'dur. 99 + 9 = 108 ve 108 ÷ 9 = 12 olur.",
    "celdiriciler": {
-    "A": "10'un katı.",
-    "B": "96, 9'un katı değil.",
-    "D": "100, 9'un katı değil."
+    "A": "Sayıları toplamak yerine çıkarır: 99 − 9 = 90.",
+    "B": "Yalnız en büyük sayıyı dikkate alır.",
+    "D": "Kat sayısı yerine toplamın kendisini yazar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -3558,59 +3777,68 @@
    "bilesen": "a",
    "no": 115,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · kolay · K2 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K2 · MAT.6.1.1",
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "yüzlük tablo",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K3",
-   "zorluk": "kolay",
-   "kok": "Görseldeki kartlarda 24'ün çarpanları yazılıdır.<br><b>Kartlarla ilgili aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "zorluk": "orta",
+   "kok": "24'ün bütün çarpanları kartlara yazılmış, bir kart kapatılmıştır. Oyunda çift sayı yazan kartlar mavi, tek sayı yazan kartlar sarı zarfa konuyor. Kapalı kart da açılıp uygun zarfa yerleştiriliyor.\n\nMavi zarfta sarı zarftan kaç fazla kart bulunur?",
    "secenekler": [
-    "Kartların biri 24'tür.",
-    "Kartlardaki en küçük sayı 1'dir.",
-    "Kapalı karttaki sayı çifttir.",
-    "Kartlarda 7 farklı sayı vardır."
+    "3",
+    "4",
+    "5",
+    "6"
    ],
-   "cevap": "D",
-   "ilke": "24'ün çarpanları 1, 2, 3, 4, 6, 8, 12, 24: 8 tane.",
-   "veri": "Kartlarda 8 sayı var.",
-   "sonuc": "\"7 farklı sayı\" yanlıştır.",
+   "cevap": "B",
+   "ilke": "Bir sayıyı kalansız bölen her sayı o sayının çarpanıdır; çarpanlar ikişer ikişer eşleşir.",
+   "veri": "",
+   "sonuc": "Kapalı kartta 6 vardır. Çift olanlar 2, 4, 6, 8, 12, 24 (6 kart), tek olanlar 1 ve 3 (2 kart). 6 − 2 = 4.",
    "celdiriciler": {
-    "A": "Doğru.",
-    "B": "Doğru.",
-    "C": "Kapalı kart 6, çift."
+    "A": "Kapalı karttaki 6'yı saymayı unutur.",
+    "C": "1'i tek sayı saymayıp dışarıda bırakır.",
+    "D": "Farkı değil, mavi zarftaki kart sayısını yazar."
    },
-   "kok_tipi": "olumsuz",
+   "kok_tipi": "olumlu",
    "baglam": true,
-   "kalip": "uzun şıklı",
+   "kalip": "bağlam",
    "uyaran": "şema",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.1.1/M611_G13.png",
    "bilesen": "a",
    "no": 116,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · kolay · K3 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K3 · MAT.6.1.1",
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "zarf oyunu",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K4",
-   "zorluk": "kolay",
-   "kok": "Görseldeki kartlarda 48'in çarpanları yazılı, ikisi kapalıdır.<br><b>Kartlarda kaç tane çarpan yazılıdır?</b>",
+   "zorluk": "orta",
+   "kok": "Kartlarda 48'in bütün çarpanları küçükten büyüğe dizilidir; iki kartın yazısı silinmiştir. Asya silinen sayıları tamamlıyor, sonra yalnız tek basamaklı sayıların yazdığı kartları topluyor.\n\nAsya'nın bulduğu toplam kaçtır?",
    "secenekler": [
-    "8",
-    "9",
-    "10",
-    "12"
+    "20",
+    "24",
+    "25",
+    "36"
    ],
-   "cevap": "C",
-   "ilke": "48'in çarpanlarını say.",
-   "veri": "1, 2, 3, 4, 6, 8, 12, 16, 24, 48.",
-   "sonuc": "10.",
+   "cevap": "B",
+   "ilke": "Bir sayıyı kalansız bölen her sayı o sayının çarpanıdır; çarpanlar ikişer ikişer eşleşir.",
+   "veri": "",
+   "sonuc": "Silinen sayılar 4 ve 16'dır. Tek basamaklılar 1, 2, 3, 4, 6, 8'dir. 1 + 2 + 3 + 4 + 6 + 8 = 24.",
    "celdiriciler": {
-    "A": "Kapalıları saymamak.",
-    "B": "Bir kapalıyı saymamak.",
-    "D": "Fazla sayma."
+    "A": "Silinen karttaki 4'ü toplama katmaz.",
+    "C": "Silinen kartta 4 yerine 5 yazdığını sanır.",
+    "D": "İki basamaklı 12'yi de toplama katar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -3619,9 +3847,14 @@
    "bilesen": "a",
    "no": 117,
    "ogrenme_ciktisi": "MAT.6.1.1 Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · kolay · K4 · MAT.6.1.1",
-   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K4 · MAT.6.1.1",
+   "kaynak": "Program MAT.6.1.1 · Karşılaştığı problem durumlarında bir doğal sayının çarpan ve katlarına yönelik muhakeme yapabilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "silinen kartlar",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   }
  ]
 }
