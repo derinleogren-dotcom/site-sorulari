@@ -10,21 +10,21 @@
   {
    "mantik": "K4",
    "zorluk": "orta",
-   "kok": "Belediye, mahalledeki üstü açık yüzme havuzunun tabanını ve iç yan yüzlerini fayansla kaplatacak. Havuzun ölçüleri çizimde verilmiştir.<br><b>Fayansla kaplanacak alan kaç metrekaredir?</b>",
+   "kok": "Belediye, mahalledeki üstü açık yüzme havuzunun tabanını ve iç yan yüzlerini fayansla kaplatacaktır. Havuzun ölçüleri çizimdedir. Fayanslar, her biri 4 m² yer kaplayan kolilerle satılmaktadır.\n\nEn az kaç koli fayans alınmalıdır?",
    "secenekler": [
-    "72",
-    "108",
-    "126",
-    "144"
+    "18",
+    "31",
+    "32",
+    "50"
    ],
    "cevap": "C",
-   "ilke": "Üstü açık: taban + 4 yan yüz.",
+   "ilke": "Kaplanacak alan, yalnız kaplanan yüzlerin alanları toplanarak bulunur.",
    "veri": "",
-   "sonuc": "72 + 2 · 18 + 2 · 9 = 126. 126 m².",
+   "sonuc": "Taban 12 · 6 = 72, yan yüzler 2 · (12 + 6) · 1,5 = 54 m²'dir. Toplam 126 m² olur. 126 ÷ 4 = 31,5 olduğundan 32 koli alınır.",
    "celdiriciler": {
-    "A": "Yalnız tabanı hesaplar: 12 · 6.",
-    "B": "Alan yerine hacmi bulur: 12 · 6 · 1,5.",
-    "D": "Açık olan üst yüzün yerine geçecek 18 m²'lik bir yüzü daha ekler: 126 + 18."
+    "A": "Yalnız tabanı hesaplar: 72 ÷ 4.",
+    "B": "Yarım koli için bir koli daha gerektiğini unutur.",
+    "D": "Açık olan üst yüzü de kaplar: 198 ÷ 4 = 49,5."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -33,10 +33,14 @@
    "bilesen": "b",
    "no": 1,
    "ogrenme_ciktisi": "MAT.7.4.6 Günlük hayat durumlarında dikdörtgenler prizmaları ile modellenen cisimlerin yüzey alanı ve hacmine yönelik problem çözebilme",
-   "surum": 3,
+   "surum": 4,
    "etiket": "7 · Matematik · şema · orta · K4 · MAT.7.4.6",
    "kaynak": "Program MAT.7.4.6 · Günlük hayat durumlarında dikdörtgenler prizmaları ile modellenen cisimlerin yüzey alanı ve hacmine yönelik problem çözebilme — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG13",
+   "baglam_alani": "belediye havuzu",
+   "kalip": "bağlam",
+   "uzatma": "2026-12-23"
   },
   {
    "bilesen": "c",
@@ -111,21 +115,21 @@
   {
    "mantik": "K4",
    "zorluk": "orta",
-   "kok": "Bir kırtasiye deposunda 20 cm × 10 cm × 10 cm'lik kalem kutuları büyük kolilere yerleştiriliyor. Kutuların uzun kenarı, kolinin 60 cm'lik kenarına paralel duracak ve arada boşluk kalmayacak.<br><b>Bir koliye kaç kalem kutusu sığar?</b>",
+   "kok": "Kalem kutuları, uzun kenarları kolinin 60 cm'lik kenarına paralel olacak biçimde çizimdeki koliye diziliyor. Kutular ezilmesin diye kolinin üstünde 10 cm yüksekliğinde köpük için yer bırakılıyor.\n\nBir koliye en çok kaç kalem kutusu sığar?",
    "secenekler": [
-    "18",
+    "8",
+    "12",
     "24",
-    "36",
-    "72"
+    "36"
    ],
    "cevap": "C",
-   "ilke": "Her kenarda kaç kutu sığdığı bulunur.",
+   "ilke": "Koliye sığan kutu sayısı, üç kenar boyunca sığan sayıların çarpımıdır.",
    "veri": "",
-   "sonuc": "60 ÷ 20 = 3; 40 ÷ 10 = 4; 30 ÷ 10 = 3; 3 · 4 · 3 = 36. 36 kutu.",
+   "sonuc": "Kolinin 30 − 10 = 20 cm'lik yüksekliği kullanılır. Kenarlar boyunca 3, 4 ve 2 kutu sığar. 3 · 4 · 2 = 24 kutu olur.",
    "celdiriciler": {
-    "A": "40 cm'lik kenara 4 yerine 2 kutu koyar: 3 · 2 · 3.",
-    "B": "30 cm'lik kenara 3 yerine 2 kutu koyar: 3 · 4 · 2.",
-    "D": "60 cm'lik kenara da 10 cm'lik kenarı dizer: 6 · 4 · 3."
+    "A": "60 cm'lik kenar boyunca sığan 3 kutuyu çarpıma katmaz.",
+    "B": "Yalnız koli tabanındaki ilk katı sayar: 3 · 4.",
+    "D": "Köpük için ayrılan yeri hesaba katmaz: 3 · 4 · 3."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -134,10 +138,14 @@
    "bilesen": "b",
    "no": 4,
    "ogrenme_ciktisi": "MAT.7.4.6 Günlük hayat durumlarında dikdörtgenler prizmaları ile modellenen cisimlerin yüzey alanı ve hacmine yönelik problem çözebilme",
-   "surum": 3,
+   "surum": 4,
    "etiket": "7 · Matematik · şema · orta · K4 · MAT.7.4.6",
    "kaynak": "Program MAT.7.4.6 · Günlük hayat durumlarında dikdörtgenler prizmaları ile modellenen cisimlerin yüzey alanı ve hacmine yönelik problem çözebilme — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG13",
+   "baglam_alani": "kırtasiye deposu",
+   "kalip": "bağlam",
+   "uzatma": "2026-12-23"
   },
   {
    "bilesen": "a",
@@ -403,21 +411,21 @@
   {
    "mantik": "K4",
    "zorluk": "orta",
-   "kok": "Bir marangoz, iki dikdörtgenler prizmasını birleştirerek L biçiminde bir kitap desteği yapıyor. Parçaların ölçüleri çizimde gösterilmiştir.<br><b>Kitap desteğinin hacmi kaç santimetreküptür?</b>",
+   "kok": "Bir marangoz, iki dikdörtgenler prizmasını birleştirerek L biçiminde bir kitap desteği yapıyor. Parçaların ölçüleri çizimdedir. Kullandığı tahtanın 1 cm³'ü 0,5 gramdır.\n\nKitap desteği kaç gramdır?",
    "secenekler": [
-    "210",
-    "336",
-    "546",
-    "924"
+    "105",
+    "168",
+    "273",
+    "546"
    ],
    "cevap": "C",
-   "ilke": "Parçaların hacimleri toplanır.",
+   "ilke": "Birleşik cismin hacmi, parçaların hacimleri toplamıdır.",
    "veri": "",
-   "sonuc": "14 · 4 · 6 = 336; 5 · 7 · 6 = 210; 546. 546 cm³.",
+   "sonuc": "Alt parça 14 · 6 · 4 = 336, üst parça 5 · 6 · 7 = 210 cm³'tür. Toplam 546 cm³ olur. 546 · 0,5 = 273 gramdır.",
    "celdiriciler": {
-    "A": "Alttaki 14 · 4 · 6 parçasını eklemez.",
-    "B": "Üstteki 5 · 7 · 6 parçasını eklemez.",
-    "D": "Cismi 14 × 11 × 6'lık tam bir prizma sanır."
+    "A": "Yalnız dik duran üst parçayı tartar: 210 · 0,5.",
+    "B": "Yalnız yatay duran alt parçayı tartar: 336 · 0,5.",
+    "D": "Hacmi bulur, 0,5 ile çarpmayı unutur."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -426,10 +434,14 @@
    "bilesen": "b",
    "no": 13,
    "ogrenme_ciktisi": "MAT.7.4.6 Günlük hayat durumlarında dikdörtgenler prizmaları ile modellenen cisimlerin yüzey alanı ve hacmine yönelik problem çözebilme",
-   "surum": 3,
+   "surum": 4,
    "etiket": "7 · Matematik · şema · orta · K4 · MAT.7.4.6",
    "kaynak": "Program MAT.7.4.6 · Günlük hayat durumlarında dikdörtgenler prizmaları ile modellenen cisimlerin yüzey alanı ve hacmine yönelik problem çözebilme — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "kitap desteği",
+   "kalip": "bağlam",
+   "uzatma": "2026-12-23"
   },
   {
    "bilesen": "a",
@@ -2440,21 +2452,21 @@
   {
    "mantik": "K2",
    "zorluk": "orta",
-   "kok": "Bir iş merkezinin tabanı 20 m × 12 m, yüksekliği 30 m'dir. Binanın dört yan yüzü tamamen camla kaplanacak.<br><b>Kaç metrekare cam gerekir?</b>",
+   "kok": "Dikdörtgenler prizması biçimindeki bir iş merkezinin ölçüleri çizimdedir. Binanın dört yan yüzü tamamen camla kaplanacaktır. Kullanılacak cam panellerin her biri 2 m × 3 m boyutundadır; panel artmayacaktır.\n\nKaç cam panel gerekir?",
    "secenekler": [
-    "960",
-    "1920",
-    "2400",
-    "7200"
+    "160",
+    "320",
+    "400",
+    "1200"
    ],
    "cevap": "B",
-   "ilke": "Yan yüzler: 2 · (20 · 30) + 2 · (12 · 30).",
+   "ilke": "Kaplanacak alan, yalnız kaplanan yüzlerin alanları toplanarak bulunur.",
    "veri": "",
-   "sonuc": "1200 + 720 = 1920. 1920 m².",
+   "sonuc": "Yan yüzler 2 · (20 + 12) · 30 = 1920 m²'dir. Bir panel 2 · 3 = 6 m²'dir. 1920 ÷ 6 = 320 panel gerekir.",
    "celdiriciler": {
-    "A": "Karşılıklı yüzlerin ikişer tane olduğunu unutur: 600 + 360.",
-    "C": "Camla kaplanmayacak taban ve tavanı da ekler: 1920 + 480.",
-    "D": "Alan yerine hacim bulur: 20 · 12 · 30."
+    "A": "Karşılıklı yüzlerden yalnız birini alır: 960 ÷ 6.",
+    "C": "Alt ve üst yüzü de camla kaplar: 2400 ÷ 6.",
+    "D": "Alan yerine binanın hacmini böler: 7200 ÷ 6."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -2463,10 +2475,14 @@
    "bilesen": "b",
    "no": 74,
    "ogrenme_ciktisi": "MAT.7.4.6 Günlük hayat durumlarında dikdörtgenler prizmaları ile modellenen cisimlerin yüzey alanı ve hacmine yönelik problem çözebilme",
-   "surum": 3,
+   "surum": 4,
    "etiket": "7 · Matematik · şema · orta · K2 · MAT.7.4.6",
    "kaynak": "Program MAT.7.4.6 · Günlük hayat durumlarında dikdörtgenler prizmaları ile modellenen cisimlerin yüzey alanı ve hacmine yönelik problem çözebilme — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "iş merkezi",
+   "kalip": "bağlam",
+   "uzatma": "2026-12-23"
   },
   {
    "mantik": "K10",
@@ -2667,21 +2683,21 @@
   {
    "mantik": "K13",
    "zorluk": "orta",
-   "kok": "Bir oyuncak fabrikasında 36 eş küp kutu, çizimdeki iki düzenden biriyle paketlenecek.<br>Aslı: \"İki düzenin hacmi eşittir.\"<br>Mete: \"Ambalaj için daha az kâğıt I düzeninde kullanılır.\"<br><b>Aslı ile Mete'nin görüşleri için hangisi doğrudur?</b>",
+   "kok": "Bir oyuncak fabrikasında ayrıtı 1 birim olan 36 küp kutu, çizimdeki iki düzenden biriyle paketlenecektir. Her paketin bütün dış yüzeyi kâğıtla kaplanacaktır. Fabrika daha az kâğıt gereken düzeni seçiyor.\n\nBu seçim bir pakette kaç birimkare kâğıt kazandırır?",
    "secenekler": [
-    "İkisi de haklıdır.",
-    "Yalnız Aslı haklıdır.",
-    "Yalnız Mete haklıdır.",
-    "İkisi de haksızdır."
+    "15",
+    "30",
+    "66",
+    "96"
    ],
    "cevap": "B",
-   "ilke": "Aynı sayıda küp aynı hacmi verir; daha küpe yakın düzenin yüzey alanı daha küçüktür.",
+   "ilke": "Hacimleri eşit prizmaların yüzey alanları farklı olabilir.",
    "veri": "",
-   "sonuc": "Hacimler 36 = 36 (D); I: 2(36 + 6 + 6) = 96, II: 2(12 + 9 + 12) = 66 birimkare; II daha az kâğıt ister (Mete Y). Yalnız Aslı.",
+   "sonuc": "I: 2 · (36 + 6 + 6) = 96, II: 2 · (12 + 9 + 12) = 66 birimkaredir. Kazanç 96 − 66 = 30 olur.",
    "celdiriciler": {
-    "A": "Mete'nin sözünü 96 ve 66 birimkareyle denetlemez.",
-    "C": "6 · 6 · 1 ile 3 · 4 · 3'ün ikisinin de 36 olduğunu görmez.",
-    "D": "Aslı'nın sözünü küp sayılarıyla denetlemez."
+    "A": "Karşılıklı yüzlerden yalnız birini sayar: 48 − 33.",
+    "C": "Kazancı değil, seçilen düzenin kâğıdını yazar.",
+    "D": "Seçilmeyen I düzeni için gereken kâğıdı yazar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -2690,10 +2706,14 @@
    "bilesen": "b",
    "no": 81,
    "ogrenme_ciktisi": "MAT.7.4.6 Günlük hayat durumlarında dikdörtgenler prizmaları ile modellenen cisimlerin yüzey alanı ve hacmine yönelik problem çözebilme",
-   "surum": 3,
+   "surum": 4,
    "etiket": "7 · Matematik · şema · orta · K13 · MAT.7.4.6",
    "kaynak": "Program MAT.7.4.6 · Günlük hayat durumlarında dikdörtgenler prizmaları ile modellenen cisimlerin yüzey alanı ve hacmine yönelik problem çözebilme — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG1",
+   "baglam_alani": "oyuncak fabrikası",
+   "kalip": "bağlam",
+   "uzatma": "2026-12-23"
   },
   {
    "bilesen": "b",
