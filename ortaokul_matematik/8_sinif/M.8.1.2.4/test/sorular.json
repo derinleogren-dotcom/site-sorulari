@@ -10,29 +10,29 @@
   {
    "no": 1,
    "mantik": "K2",
-   "kalip": "görselli",
-   "zorluk": "kolay",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ödevinde 4500 sayısını 10'un farklı kuvvetleriyle yazan Melis, her kartta bir öncekine eşit bir yazım elde etmiştir. Son karttaki üssü yazmayı unutmuştur.\n\nMelis'in son kartında soru işaretinin yerine hangi sayı gelmelidir?",
+   "kok": "Melis, 4500 sayısını 10'un farklı kuvvetleriyle yazmış; her kartta bir öncekine eşit bir yazım elde etmiştir. Son karttaki üssü yazmayı unutmuştur. Kardeşi bu zincire, katsayısı 0,0045 olan ve ötekilere eşit bir kart daha ekliyor.\n\nSon iki kartta 10'un üsleri toplamı kaçtır?",
    "secenekler": [
-    "2",
-    "3",
-    "4",
-    "5"
+    "6",
+    "9",
+    "10",
+    "24"
    ],
    "cevap": "C",
-   "ilke": "Katsayı 10 kat küçülürse 10'un üssü 1 artar.",
+   "ilke": "Bir sayının katsayısı 10'un bir kuvvetiyle çarpılınca, değerin değişmemesi için 10'un üssü aynı ölçüde azaltılır.",
    "veri": "",
-   "sonuc": "4,5 · 10<sup>3</sup>'ten 0,45'e geçerken katsayı 10 kat küçülmüştür; üs 1 artar: 0,45 · 10<sup>4</sup> = 4500.",
+   "sonuc": "4500 = 0,45 · 10<sup>4</sup> = 0,0045 · 10<sup>6</sup> olur. Üslerin toplamı 4 + 6 = 10'dur.",
    "celdiriciler": {
-    "A": "Katsayı küçülünce üssü azaltan öğrenci bunu seçer.",
-    "B": "Bir önceki karttaki üssü aynen yazan öğrenci bunu seçer.",
-    "D": "Üssü 2 artıran öğrenci bunu seçer."
+    "A": "Yalnız kardeşinin eklediği karttaki üssü yazar.",
+    "B": "Katsayı 100 kat küçülürken üssü yalnız 1 artırır: 4 + 5 = 9.",
+    "D": "Üsleri toplamak yerine çarpar: 4 · 6 = 24."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G01.png",
    "cizim": {
     "tur": "şema",
@@ -40,34 +40,38 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak"
+   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
+   "kurgu": "KG14",
+   "baglam_alani": "ifade kartları",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 2,
    "mantik": "K2",
-   "kalip": "görselli",
-   "zorluk": "kolay",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Rakam kartlarıyla çalışan Barış, kırmızı noktayla gösterilen virgülü ok yönünde kaydırıp gri noktanın bulunduğu yere taşımıştır.\n\nBarış'ın kaydırmasına göre 10'un üssünde soru işaretinin yerine hangi sayı gelmelidir?",
+   "kok": "Barış, rakam kartlarındaki virgülü kırmızı noktadan gri noktaya taşıyarak yeni bir sayı elde etmiştir. Sonra bu yeni sayının virgülünü 5 basamak sola kaydırıyor; boş kalan yerlere sıfır kartı koyuyor.\n\nBarış'ın en son elde ettiği sayı kaçtır?",
    "secenekler": [
-    "1",
-    "2",
-    "3",
-    "4"
+    "0,0000327",
+    "0,00327",
+    "0,0327",
+    "0,327"
    ],
    "cevap": "C",
-   "ilke": "Virgül n basamak sağa kayarsa sayı 10<sup>n</sup> ile çarpılmış olur.",
+   "ilke": "Bir sayının katsayısı 10'un bir kuvvetiyle çarpılınca, değerin değişmemesi için 10'un üssü aynı ölçüde azaltılır.",
    "veri": "",
-   "sonuc": "3,270 → 3270: virgül 3 basamak sağa kaymıştır; × 10<sup>3</sup>.",
+   "sonuc": "İlk kaydırmada 3,270 · 10<sup>3</sup> = 3270 olur. 3270 · 10<sup>−5</sup> = 0,0327 bulunur.",
    "celdiriciler": {
-    "A": "Yalnız bir basamak sayan öğrenci bunu seçer.",
-    "B": "Sondaki sıfırı saymayan öğrenci bunu seçer.",
-    "D": "Kart sayısını sayan öğrenci bunu seçer."
+    "A": "İlk kaydırmayı atlar, 3,27'nin virgülünü 5 basamak sola alır.",
+    "B": "Virgülü 5 yerine 6 basamak sola kaydırır.",
+    "D": "Virgülü 5 yerine 4 basamak sola kaydırır."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G02.png",
    "cizim": {
     "tur": "şema",
@@ -75,34 +79,38 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak"
+   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "rakam kartları",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 3,
    "mantik": "K5",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Belediye, 2,5 km uzunluğundaki yeni bisiklet yolu için tabela hazırlıyor. Görevli, bu uzunluğu oklar üzerindeki işlemlerle önce metreye, sonra santimetreye çeviren bir şema çizmiştir.\n\nŞemadaki soru işaretli kutulara soldan sağa gelecek sayılar aşağıdakilerin hangisinde verilmiştir?",
+   "kok": "Belediye, 2,5 km uzunluğundaki yeni bisiklet yolunun kenarına çizgi çektirecektir. Görevli yolun uzunluğunu şemadaki işlemlerle önce metreye, sonra santimetreye çeviriyor. Çizgi, her biri 5 · 10<sup>2</sup> cm uzunluğunda parçalar uç uca eklenerek oluşturulacaktır.\n\nKaç parça gerekir?",
    "secenekler": [
-    "2500 ve 250 000",
-    "250 ve 25 000",
-    "2500 ve 25 000",
-    "25 000 ve 250 000"
+    "5 · 10<sup>2</sup>",
+    "5 · 10<sup>1</sup>",
+    "5 · 10<sup>3</sup>",
+    "5 · 10<sup>4</sup>"
    ],
    "cevap": "A",
-   "ilke": "10<sup>3</sup> ile çarpmak virgülü 3, 10<sup>2</sup> ile çarpmak 2 basamak sağa kaydırır.",
+   "ilke": "Birim çevrilirken 10'un uygun kuvvetiyle çarpılır ya da bölünür; aynı tabanlı kuvvetlerde üsler toplanır ya da çıkarılır.",
    "veri": "",
-   "sonuc": "2,5 · 10<sup>3</sup> = 2500 m; 2500 · 10<sup>2</sup> = 250 000 cm.",
+   "sonuc": "2,5 km = 2500 m = 250 000 cm'dir. 2,5 · 10<sup>5</sup> ÷ (5 · 10<sup>2</sup>) = 5 · 10<sup>2</sup> parça bulunur.",
    "celdiriciler": {
-    "B": "Virgülü her adımda bir basamak eksik kaydıran öğrenci bunu seçer.",
-    "C": "İkinci adımda 10<sup>1</sup> ile çarpan öğrenci bunu seçer.",
-    "D": "İlk adımda 10<sup>4</sup> ile çarpan öğrenci bunu seçer."
+    "B": "Metreyi santimetreye çevirirken 10 ile çarpar, 25 000 cm bulur.",
+    "C": "5 · 10<sup>2</sup> cm'yi 50 cm olarak alır.",
+    "D": "Parça uzunluğundaki 10<sup>2</sup> çarpanını yok sayar, 5'e böler."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G03.png",
    "cizim": {
     "tur": "şema",
@@ -110,7 +118,11 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak"
+   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "bisiklet yolu",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 4,
@@ -120,24 +132,24 @@
    "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Pastacı Selin, yeni açtığı un paketinden kek için bir miktar kullanmış ve kalan unu tartmadan hesaplamak istemiştir.\n\nPaket etiketi ve Selin'in notuna göre paketteki kalan unun gram cinsinden 10'un kuvveti kullanılarak yazılışı aşağıdakilerden hangisidir?",
+   "kok": "Pastacı Selin yeni açtığı un paketinden kek için bir miktar kullanmıştır; paketin etiketi ve Selin'in notu verilmiştir. Selin kalan unu boş bir kaba döküyor, üzerine 5 · 10<sup>2</sup> g un daha ekliyor.\n\nKaptaki unun gram cinsinden yazılışı hangisidir?",
    "secenekler": [
-    "2,4 · 10<sup>2</sup>",
-    "8 · 10<sup>2</sup>",
-    "3,2 · 10<sup>3</sup>",
-    "2,4 · 10<sup>3</sup>"
+    "1,3 · 10<sup>3</sup>",
+    "2,45 · 10<sup>3</sup>",
+    "3,7 · 10<sup>3</sup>",
+    "2,9 · 10<sup>3</sup>"
    ],
    "cevap": "D",
-   "ilke": "1 kg = 10<sup>3</sup> g'dır.",
+   "ilke": "Birim çevrilirken 10'un uygun kuvvetiyle çarpılır ya da bölünür; aynı tabanlı kuvvetlerde üsler toplanır ya da çıkarılır.",
    "veri": "",
-   "sonuc": "Paket 3,2 kg; dörtte biri kullanılınca kalan 3,2 · 3/4 = 2,4 kg = 2400 g = 2,4 · 10<sup>3</sup> g.",
+   "sonuc": "Paket 3200 g'dır; 1/4'ü olan 800 g kullanılınca 2400 g kalır. 2400 + 500 = 2900 = 2,9 · 10<sup>3</sup> g olur.",
    "celdiriciler": {
-    "A": "kg'ı g'a çevirirken 10<sup>2</sup> ile çarpan öğrenci bunu seçer.",
-    "B": "Kullanılan unu bulan öğrenci bunu seçer.",
-    "C": "Kullanılan unu çıkarmayan öğrenci bunu seçer."
+    "A": "Kalan un yerine kullanılan 800 grama ekleme yapar.",
+    "B": "5 · 10<sup>2</sup> ifadesini 50 olarak hesaplar.",
+    "C": "Kullanılan unu paketten düşmez: 3200 + 500."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G41.png",
    "cizim": {
     "tur": "şema",
@@ -145,31 +157,35 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak"
+   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "un paketi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 5,
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 2,
+   "surum": 3,
    "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K8",
-   "kurgu": "KG14",
-   "kalip": "görselli",
+   "kurgu": "KG15",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
-   "baglam": false,
-   "baglam_alani": "",
+   "baglam": true,
+   "baglam_alani": "kart oyunu",
    "kok_tipi": "olumlu",
    "uyaran": "şema",
-   "kok": "Matematik kulübündeki mavi kartlarda 10'un kuvvetleriyle yazılmış ifadeler vardır.\n\nDeğeri en büyük olan mavi karttaki ifade, değeri en küçük olandakinin kaç katıdır?",
-   "ilke": "Önce her ifadenin değeri bulunur, sonra en büyük değer en küçüğe bölünür.",
+   "kok": "Matematik kulübündeki mavi kartlarda 10'un kuvvetleriyle yazılmış ifadeler, turuncu kartlarda bunların değerleri vardır. Oyunda önce dört mavi kart değerleriyle eşleştiriliyor, sonra bu dört değer toplanıyor.\n\nBulunan toplam kaçtır?",
+   "ilke": "Bir sayının katsayısı 10'un bir kuvvetiyle çarpılınca, değerin değişmemesi için 10'un üssü aynı ölçüde azaltılır.",
    "veri": "",
-   "sonuc": "0,07 · 10<sup>3</sup> = 70, 700 · 10<sup>−2</sup> = 7, 7 · 10<sup>1</sup> = 70, 70 · 10<sup>−3</sup> = 0,07'dir. En büyük 70, en küçük 0,07'dir. 70 ÷ 0,07 = 1000 = 10<sup>3</sup>.",
+   "sonuc": "Değerler 70, 7, 70 ve 0,07'dir. 70 + 7 + 70 + 0,07 = 147,07 bulunur.",
    "secenekler": [
-    "10<sup>1</sup>",
-    "10<sup>2</sup>",
-    "10<sup>−3</sup>",
-    "10<sup>3</sup>"
+    "77,07",
+    "140,77",
+    "147,007",
+    "147,07"
    ],
    "cevap": "D",
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G05.png",
@@ -181,37 +197,38 @@
    },
    "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur.",
    "celdiriciler": {
-    "A": "En büyük değeri 70, en küçük değeri 7 alır; 70 · 10<sup>−3</sup>'ü hesaplamaz.",
-    "B": "En büyük değeri 7 sanır: 7 ÷ 0,07.",
-    "C": "Küçük değeri büyüğe böler: 0,07 ÷ 70."
-   }
+    "A": "Değerleri eşit olan iki kartı bir kez toplar.",
+    "B": "700 · 10<sup>−2</sup> ifadesini 0,7 bulur.",
+    "C": "70 · 10<sup>−3</sup> ifadesini 0,007 bulur."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 6,
    "mantik": "K4",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Matematik öğretmeni tahtaya bir tablo çizmiş; her soru işaretine, sütun başlığındaki ifadeyi satırdaki sayıya eşit yapan a değerinin yazılmasını istemiştir.\n\n5600 satırında a · 10<sup>3</sup> sütununa yazılacak sayı kaçtır?",
+   "kok": "Öğretmen tahtaya bir tablo çizmiş; her soru işaretinin yerine, sütun başlığındaki ifadeyi satırdaki sayıya eşit yapan a değerinin yazılmasını istemiştir. Ada, 5600 satırının a · 10<sup>3</sup> sütununu, Efe ise 0,38 satırının a · 10<sup>−1</sup> sütununu dolduruyor.\n\nİkisinin yazdığı sayıların toplamı kaçtır?",
    "secenekler": [
-    "0,56",
-    "5,6",
-    "56",
-    "5 600 000"
+    "5,638",
+    "9,4",
+    "43,6",
+    "59,8"
    ],
    "cevap": "B",
-   "ilke": "a · 10<sup>3</sup> = 5600 ise a = 5600 ÷ 10<sup>3</sup>'tür.",
+   "ilke": "Bir sayının katsayısı 10'un bir kuvvetiyle çarpılınca, değerin değişmemesi için 10'un üssü aynı ölçüde azaltılır.",
    "veri": "",
-   "sonuc": "5600 ÷ 1000 = 5,6; 5,6 · 10<sup>3</sup> = 5600.",
+   "sonuc": "5600 = 5,6 · 10<sup>3</sup> ve 0,38 = 3,8 · 10<sup>−1</sup> olur. 5,6 + 3,8 = 9,4 bulunur.",
    "celdiriciler": {
-    "A": "Virgülü 4 basamak kaydıran öğrenci bunu bulur.",
-    "C": "Virgülü 2 basamak kaydıran öğrenci bunu bulur.",
-    "D": "Bölmek yerine çarpan öğrenci bunu bulur."
+    "A": "0,38'i 10<sup>−1</sup> ile çarpar, 0,038 yazar.",
+    "C": "0,38 için 38 · 10<sup>−1</sup> yazar.",
+    "D": "5600 için 56 · 10<sup>3</sup> yazar."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G06.png",
    "cizim": {
     "tur": "şema",
@@ -219,34 +236,38 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak"
+   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "tahtadaki tablo",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 7,
    "mantik": "K2",
-   "kalip": "görselli",
-   "zorluk": "kolay",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sınıftaki denge modelinde iki kefeye değerleri eşit olan ifade kartları konmuş ve terazi dengede kalmıştır.\n\nSağ kefedeki ifadede soru işaretinin yerine hangi sayı gelmelidir?",
+   "kok": "Denge modelinde iki kefeye değerleri eşit olan ifade kartları konmuştur. Sonra sol kefeye 0,36 · 10<sup>3</sup> yazılı bir kart daha ekleniyor. Dengeyi yeniden kurmak için sağ kefeye de katsayısı 36 olan ikinci bir kart konuyor.\n\nSağ kefedeki iki kartta 10'un üsleri toplamı kaçtır?",
    "secenekler": [
-    "1",
     "2",
     "3",
-    "6"
+    "4",
+    "7"
    ],
    "cevap": "B",
-   "ilke": "Katsayı 100 kat büyürse üs 2 azalır.",
+   "ilke": "Bir sayının katsayısı 10'un bir kuvvetiyle çarpılınca, değerin değişmemesi için 10'un üssü aynı ölçüde azaltılır.",
    "veri": "",
-   "sonuc": "0,36 · 10<sup>4</sup> = 3600 = 36 · 10<sup>2</sup>.",
+   "sonuc": "0,36 · 10<sup>4</sup> = 36 · 10<sup>2</sup> ve 0,36 · 10<sup>3</sup> = 36 · 10<sup>1</sup> olur. 2 + 1 = 3 bulunur.",
    "celdiriciler": {
-    "A": "Katsayı değişimini bir basamak sayan öğrenci bunu seçer.",
-    "C": "Katsayıyı 10 kat büyümüş sanan öğrenci bunu seçer.",
-    "D": "Üsse 2 ekleyen öğrenci bunu seçer."
+    "A": "Yalnız ilk karttaki üssü yazar.",
+    "C": "İkinci kartta da ilk karttaki üssü kullanır: 2 + 2 = 4.",
+    "D": "Sol kefedeki üsleri değiştirmeden alır: 4 + 3 = 7."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G07.png",
    "cizim": {
     "tur": "şema",
@@ -254,7 +275,11 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak"
+   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "denge modeli",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 8,
@@ -264,24 +289,24 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir oyuncak fabrikasında toplar önce paketlere, paketler de kolilere yerleştiriliyor. Her kolide 10<sup>2</sup> paket, her pakette 10<sup>1</sup> top vardır (çizimde topların yalnızca bir kısmı gösterilmiştir).\n\nFabrikadan çıkan 4 kolide toplam kaç top vardır?",
+   "kok": "Bir oyuncak fabrikasında toplar paketlere, paketler kolilere yerleştiriliyor. Her kolide 10<sup>2</sup> paket, her pakette 10<sup>1</sup> top vardır; çizimde topların bir kısmı gösterilmiştir. Fabrika 4 koli top hazırlıyor, bunların 5 · 10<sup>2</sup> tanesini okullara armağan ediyor.\n\nGeriye kaç top kalır?",
    "secenekler": [
-    "400",
-    "440",
-    "4000",
-    "40 000"
+    "500",
+    "1500",
+    "3500",
+    "3950"
    ],
    "cevap": "C",
-   "ilke": "10<sup>2</sup> · 10<sup>1</sup> = 10<sup>3</sup>'tür.",
+   "ilke": "Birim çevrilirken 10'un uygun kuvvetiyle çarpılır ya da bölünür; aynı tabanlı kuvvetlerde üsler toplanır ya da çıkarılır.",
    "veri": "",
-   "sonuc": "4 · 10<sup>2</sup> · 10<sup>1</sup> = 4 · 10<sup>3</sup> = 4000.",
+   "sonuc": "4 · 10<sup>2</sup> · 10<sup>1</sup> = 4000 top vardır. 4000 − 500 = 3500 top kalır.",
    "celdiriciler": {
-    "A": "Yalnız paket sayısını bulan öğrenci bunu bulur.",
-    "B": "Kuvvetleri çarpmak yerine toplayan öğrenci bunu bulur.",
-    "D": "Üssü bir fazla yazan öğrenci bunu bulur."
+    "A": "Yalnız bir kolideki topları hesaba katar: 1000 − 500.",
+    "B": "Bir pakette çizimdeki gibi 5 top olduğunu sanır: 2000 − 500.",
+    "D": "5 · 10<sup>2</sup> ifadesini 50 alır: 4000 − 50."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G08.png",
    "cizim": {
     "tur": "şema",
@@ -289,7 +314,11 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak"
+   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "oyuncak fabrikası",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 9,
@@ -368,29 +397,29 @@
   {
    "no": 11,
    "mantik": "K5",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Tarık, 0,0045 sayısını 10'un negatif kuvvetleriyle üç farklı biçimde yazmış ama üsleri boş bırakmıştır.\n\nTarık'ın kartlarında soru işaretlerine yukarıdan aşağıya gelecek sayılar aşağıdakilerin hangisinde verilmiştir?",
+   "kok": "Tarık, 0,0045 sayısını 10'un negatif kuvvetleriyle üç farklı biçimde yazmış ama üsleri boş bırakmıştır. Arkadaşı aynı sayıya eşit, katsayısı 450 olan dördüncü bir kart hazırlıyor.\n\nDört kartta 10'un üsleri toplamı kaçtır?",
    "secenekler": [
-    "−4, −3, −2",
-    "−3, −2, −1",
-    "4, 3, 2",
-    "−2, −3, −4"
+    "−14",
+    "−10",
+    "−9",
+    "14"
    ],
    "cevap": "A",
-   "ilke": "Katsayı 10 kat küçülürse üs 1 artar.",
+   "ilke": "Bir sayının katsayısı 10'un bir kuvvetiyle çarpılınca, değerin değişmemesi için 10'un üssü aynı ölçüde azaltılır.",
    "veri": "",
-   "sonuc": "45 · 10<sup>−4</sup> = 0,0045; 4,5 · 10<sup>−3</sup> = 0,0045; 0,45 · 10<sup>−2</sup> = 0,0045.",
+   "sonuc": "Üsler 45 için −4, 4,5 için −3, 0,45 için −2, 450 için −5'tir. Toplam −14 bulunur.",
    "celdiriciler": {
-    "B": "Her üssü 1 büyük alan öğrenci bunu seçer.",
-    "C": "Üslerin işaretini unutan öğrenci bunu seçer.",
-    "D": "Sırayı ters kuran öğrenci bunu seçer."
+    "B": "Katsayı büyürken üssü artırıp dördüncü kartta −1 kullanır.",
+    "C": "Arkadaşının hazırladığı kartı toplama katmaz.",
+    "D": "Üslerin negatif olduğunu gözden kaçırır."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G11.png",
    "cizim": {
     "tur": "şema",
@@ -398,38 +427,43 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak"
+   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "ifade kartları",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 12,
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 2,
+   "surum": 3,
    "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
-   "kurgu": "KG5",
+   "kurgu": "KG15",
    "kalip": "bağlam",
    "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "çıta dizisi",
+   "baglam_alani": "çıta çizgisi",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Uzunluğu 10 cm olan özdeş çıtalardan 10<sup>4</sup> tanesi uç uca ekleniyor.\n\nOluşan çizginin uzunluğu kaç kilometredir?",
-   "ilke": "1 km = 10<sup>3</sup> m = 10<sup>5</sup> cm'dir; 10<sup>0</sup> = 1'dir.",
+   "kok": "Uzunluğu 10 cm olan özdeş çıtalar uç uca eklenerek düz çizgiler oluşturuluyor. Birinci grup 10<sup>4</sup> çıta, ikinci grup 3 · 10<sup>3</sup> çıta kullanıyor. 1 km = 10<sup>5</sup> cm'dir.\n\nBirinci grubun çizgisi ikincininkinden kaç kilometre uzundur?",
+   "ilke": "Birim çevrilirken 10'un uygun kuvvetiyle çarpılır ya da bölünür; aynı tabanlı kuvvetlerde üsler toplanır ya da çıkarılır.",
    "veri": "",
-   "sonuc": "Toplam uzunluk 10 · 10<sup>4</sup> = 10<sup>5</sup> cm'dir. 1 km = 10<sup>5</sup> cm olduğundan 10<sup>5</sup> ÷ 10<sup>5</sup> = 10<sup>0</sup> = 1 km bulunur.",
+   "sonuc": "Çıta farkı 10 000 − 3000 = 7 · 10<sup>3</sup>'tür. 7 · 10<sup>3</sup> · 10 = 7 · 10<sup>4</sup> cm olur; bu da 7 · 10<sup>−1</sup> km'dir.",
    "secenekler": [
-    "10<sup>1</sup>",
-    "10<sup>−1</sup>",
-    "10<sup>3</sup>",
-    "10<sup>0</sup>"
+    "7 · 10<sup>0</sup>",
+    "7 · 10<sup>1</sup>",
+    "1,3 · 10<sup>0</sup>",
+    "7 · 10<sup>−1</sup>"
    ],
    "cevap": "D",
    "celdiriciler": {
-    "A": "1 km'yi 10<sup>4</sup> cm alır: 10<sup>5</sup> ÷ 10<sup>4</sup>.",
-    "B": "1 km'yi 10<sup>6</sup> cm alır: 10<sup>5</sup> ÷ 10<sup>6</sup>.",
-    "C": "Uzunluğu metre cinsinden bırakır: 10<sup>5</sup> cm = 10<sup>3</sup> m."
-   }
+    "A": "1 km'yi 10<sup>4</sup> cm olarak alır.",
+    "B": "Santimetreyi kilometreye çevirirken 10<sup>3</sup>'e böler.",
+    "C": "Uzunlukların farkı yerine toplamını bulur."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 13,
@@ -469,29 +503,29 @@
   {
    "no": 14,
    "mantik": "K4",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Tuğba, 250 000 sayısını a · 10<sup>n</sup> biçiminde yazabileceği katsayı ve üs çiftlerini bir tabloda topluyor.\n\nÜs satırındaki soru işaretlerine soldan sağa gelecek sayılar ile katsayı satırındaki soru işaretine gelecek sayı sırasıyla aşağıdakilerin hangisinde verilmiştir?",
+   "kok": "Tuğba, 250 000 sayısını a · 10<sup>n</sup> biçiminde yazabileceği katsayı ve üs çiftlerini bir tabloda topluyor. Üç hücreyi soru işaretiyle boş bırakıyor. Kardeşi bu hücreleri doldurup yazdığı üç sayıyı topluyor.\n\nKardeşinin bulduğu toplam kaçtır?",
    "secenekler": [
-    "6, 4, 250",
-    "4, 6, 250",
-    "6, 4, 2500",
-    "4, 6, 25"
+    "260",
+    "262",
+    "2510",
+    "25010"
    ],
    "cevap": "A",
-   "ilke": "Katsayı 10 kat büyürse üs 1 azalır.",
+   "ilke": "Bir sayının katsayısı 10'un bir kuvvetiyle çarpılınca, değerin değişmemesi için 10'un üssü aynı ölçüde azaltılır.",
    "veri": "",
-   "sonuc": "0,25 · 10<sup>6</sup>, 25 · 10<sup>4</sup> ve 250 · 10<sup>3</sup> ifadeleri 250 000'e eşittir.",
+   "sonuc": "0,25 için üs 6, 25 için üs 4, üs 3 için katsayı 250'dir. 6 + 4 + 250 = 260 bulunur.",
    "celdiriciler": {
-    "B": "Katsayı ile üssün aynı yönde değiştiğini sanan öğrenci bunu seçer.",
-    "C": "Son sütunda katsayıyı 10 kat fazla yazan öğrenci bunu seçer.",
-    "D": "İki hatayı birlikte yapan öğrenci bunu seçer."
+    "B": "Katsayı 25 olunca üssü azaltmak yerine artırır: 6 + 6 + 250.",
+    "C": "Son katsayıyı 2500 bulur: 6 + 4 + 2500.",
+    "D": "Son katsayıyı 25 000 bulur: 6 + 4 + 25 000."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G14.png",
    "cizim": {
     "tur": "şema",
@@ -499,7 +533,11 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak"
+   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "katsayı ve üs tablosu",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 15,
@@ -509,24 +547,24 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okul kütüphanesinin panosunda kütüphanedeki kitap sayısı yazıyor. Emre ve Elif bu sayıyı 10'un kuvvetini kullanarak farklı biçimlerde ifade ediyor.\n\nEmre ve Elif'in söyledikleri ile ilgili aşağıdakilerden hangisi doğrudur?",
+   "kok": "Okul kütüphanesinin panosunda kütüphanedeki kitap sayısı yazıyor. Emre ve Elif bu sayıyı 10'un kuvvetini kullanarak ifade ediyor; ikisinden biri yanılıyor. Öğretmen, yanılan öğrencinin söylediği sayıyı panodaki sayıyla karşılaştırıyor.\n\nYanlış söylenen sayı gerçek sayıdan kaç fazladır?",
    "secenekler": [
-    "Yalnız Elif doğru söylemiştir.",
-    "İkisinin söylediği de doğrudur.",
-    "İkisinin söylediği de yanlıştır.",
-    "Yalnız Emre doğru söylemiştir."
+    "1,08 · 10<sup>4</sup>",
+    "1,2 · 10<sup>5</sup>",
+    "1,32 · 10<sup>5</sup>",
+    "1,08 · 10<sup>5</sup>"
    ],
    "cevap": "D",
-   "ilke": "Katsayı 100 kat büyürse üs 2 azalmalıdır.",
+   "ilke": "Bir sayının katsayısı 10'un bir kuvvetiyle çarpılınca, değerin değişmemesi için 10'un üssü aynı ölçüde azaltılır.",
    "veri": "",
-   "sonuc": "Panoya göre kitap sayısı 12 000'dir. 1,2 · 10<sup>4</sup> = 12 000 (Emre haklı). 120 · 10<sup>3</sup> = 120 000 (Elif haksız); doğrusu 120 · 10<sup>2</sup>'dir.",
+   "sonuc": "Elif'in söylediği 120 · 10<sup>3</sup> = 120 000'dir. 120 000 − 12 000 = 108 000 = 1,08 · 10<sup>5</sup> bulunur.",
    "celdiriciler": {
-    "A": "120 · 10<sup>3</sup>'ü 12 000 okur, 1,2 · 10<sup>4</sup>'ü ise 1200 bulur.",
-    "B": "İki yazımda da 12 rakamlarını görür; 120 · 10<sup>3</sup> = 120 000'i hesaplamaz.",
-    "C": "1,2 · 10<sup>4</sup>'ü 1200 sanan öğrenci bunu seçer."
+    "A": "108 000'i yazarken 10'un üssünü bir eksik alır.",
+    "B": "Fark yerine yanlış söylenen sayıyı yazar.",
+    "C": "İki sayının farkı yerine toplamını bulur."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G42.png",
    "cizim": {
     "tur": "şema",
@@ -535,34 +573,37 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG4",
+   "baglam_alani": "okul kütüphanesi",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 16,
    "mantik": "K13",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ali, Zeynep ve Emre, 3600 sayısını 10'un kuvvetlerini kullanarak birer biçimde yazıp konuşma balonlarında paylaşıyor.\n\nHangi öğrencilerin yazdığı doğrudur?",
+   "kok": "Ali, Zeynep ve Emre, 3600 sayısını 10'un kuvvetlerini kullanarak birer biçimde yazmıştır. Yazımlardan biri hatalıdır. Öğretmen, hata yapan öğrenciden katsayıyı değiştirmeden yalnız 10'un üssünü düzeltmesini istiyor.\n\nHata yapan öğrenci ve yazması gereken üs hangisinde verilmiştir?",
    "secenekler": [
-    "Ali ve Emre",
-    "Ali ve Zeynep",
-    "Yalnız Ali",
-    "Zeynep ve Emre"
+    "Zeynep; 4",
+    "Zeynep; 2",
+    "Ali; 3",
+    "Emre; 2"
    ],
    "cevap": "A",
-   "ilke": "Bir sayı 10'un farklı kuvvetleriyle birden çok biçimde yazılabilir.",
+   "ilke": "Bir sayının katsayısı 10'un bir kuvvetiyle çarpılınca, değerin değişmemesi için 10'un üssü aynı ölçüde azaltılır.",
    "veri": "",
-   "sonuc": "36 · 10<sup>2</sup> = 3600 (Ali doğru); 0,36 · 10<sup>3</sup> = 360 (Zeynep yanlış, 0,36 · 10<sup>4</sup> olmalı); 360 · 10<sup>1</sup> = 3600 (Emre doğru).",
+   "sonuc": "36 · 10<sup>2</sup> ve 360 · 10<sup>1</sup> ifadeleri 3600'e eşittir. 0,36 · 10<sup>3</sup> = 360 olduğundan Zeynep hatalıdır; 0,36 · 10<sup>4</sup> yazmalıdır.",
    "celdiriciler": {
-    "B": "0,36 · 10<sup>3</sup>'ü 3600, 360 · 10<sup>1</sup>'i ise 36 000 okur.",
-    "C": "360 · 10<sup>1</sup>'i 36 000 okur, Emre'yi eler.",
-    "D": "36 · 10<sup>2</sup>'yi 360, 0,36 · 10<sup>3</sup>'ü ise 3600 okur."
+    "B": "Katsayı küçükken üssün de azalması gerektiğini sanır.",
+    "C": "36 · 10<sup>2</sup> ifadesini 360 sanıp Ali'nin üssünü artırır.",
+    "D": "360 · 10<sup>1</sup> ifadesini 360 sanıp Emre'nin üssünü artırır."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G16.png",
    "cizim": {
     "tur": "resim",
@@ -571,34 +612,37 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG4",
+   "baglam_alani": "sınıf çalışması",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 17,
    "mantik": "K9",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir çalışma kâğıdında dört eşitlik verilmiş; doğru olanların D, yanlış olanların Y sütununa işaretlenmesi istenmiştir.\n\nTablo yukarıdan aşağıya doğru işaretlendiğinde aşağıdakilerden hangisi elde edilir?",
+   "kok": "Çalışma kâğıdındaki dört eşitlikten doğru olanlar için D, yanlış olanlar için Y işaretlenecektir. Selin tabloyu doğru işaretledikten sonra yanlış eşitliğin sağ tarafındaki üssü değiştirip bu eşitliği de doğru hâle getiriyor.\n\nYukarıdan aşağıya işaretler ve yeni üs hangisinde verilmiştir?",
    "secenekler": [
-    "D, D, Y, D",
-    "D, Y, Y, D",
-    "Y, D, Y, D",
-    "D, D, D, D"
+    "D, D, Y, D; −3",
+    "D, D, Y, D; −2",
+    "D, Y, D, D; 3",
+    "Y, D, D, D; −2"
    ],
    "cevap": "A",
-   "ilke": "Her iki tarafın değeri hesaplanıp karşılaştırılır.",
+   "ilke": "Bir sayının katsayısı 10'un bir kuvvetiyle çarpılınca, değerin değişmemesi için 10'un üssü aynı ölçüde azaltılır.",
    "veri": "",
-   "sonuc": "72 · 10<sup>−3</sup> = 0,072 (D); 54 · 10<sup>1</sup> = 540 = 5,4 · 10<sup>2</sup> (D); 0,8 · 10<sup>−2</sup> = 0,008 ≠ 0,8 (Y); 1,2 · 10<sup>3</sup> = 1200 (D).",
+   "sonuc": "Yalnız üçüncü eşitlik yanlıştır. 0,8 · 10<sup>−2</sup> = 0,008 = 8 · 10<sup>−3</sup> olduğundan yeni üs −3'tür.",
    "celdiriciler": {
-    "B": "Katsayı ile üssün değişimini karıştıran öğrenci bunu seçer.",
-    "C": "Negatif üslü ifadeleri yanlış sanan öğrenci bunu seçer.",
-    "D": "Üçüncü ifadeyi kontrol etmeyen öğrenci bunu seçer."
+    "B": "Katsayı büyüdüğü hâlde sol taraftaki üssü aynen kullanır.",
+    "C": "Katsayı 10 kat büyüyünce üssün de artması gerektiğini sanır.",
+    "D": "0,072 sayısını 72 · 10<sup>−2</sup> sanıp ilk eşitliği yanlış sayar."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G17.png",
    "cizim": {
     "tur": "şema",
@@ -607,34 +651,37 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG4",
+   "baglam_alani": "çalışma kâğıdı",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 18,
    "mantik": "K12",
-   "kalip": "görselli",
-   "zorluk": "zor",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir etkinlikte en üstteki eşitlikten başlanıyor; eşitlik doğru ise D, yanlış ise Y dalı izlenerek bir çıkışa ulaşılıyor.\n\nBütün eşitlikleri doğru değerlendiren bir öğrenci hangi çıkışa ulaşır?",
+   "kok": "Dallanmış ağaçta en üstteki eşitlikten başlanıyor; eşitlik doğruysa D, yanlışsa Y dalı izleniyor. Derya bütün eşitlikleri doğru değerlendiriyor. Kerem yalnız ikinci adımdaki eşitlikte yanılıyor.\n\nİkisinin ulaştığı çıkışların numaraları toplamı kaçtır?",
    "secenekler": [
-    "1",
-    "3",
+    "2",
     "4",
-    "6"
+    "5",
+    "9"
    ],
    "cevap": "B",
-   "ilke": "Her ifadenin iki tarafı karşılaştırılır.",
+   "ilke": "Bir sayının katsayısı 10'un bir kuvvetiyle çarpılınca, değerin değişmemesi için 10'un üssü aynı ölçüde azaltılır.",
    "veri": "",
-   "sonuc": "250 = 2,5 · 10<sup>2</sup> (D) → 0,06 = 6 · 10<sup>−1</sup> yanlıştır, 6 · 10<sup>−2</sup> olmalı (Y) → 0,9 = 9 · 10<sup>−1</sup> (D) → 3. çıkış.",
+   "sonuc": "Derya D, Y, D yoluyla 3'e ulaşır. Kerem D, D, D yoluyla 1'e ulaşır. 3 + 1 = 4 bulunur.",
    "celdiriciler": {
-    "A": "0,06 ifadesini doğru sanan öğrenci bunu seçer.",
-    "C": "0,9 ifadesini yanlış sanan öğrenci bunu seçer.",
-    "D": "İlk ifadeyi yanlış sanan öğrenci bunu seçer."
+    "A": "Derya'nın da 0,06 = 6 · 10<sup>−1</sup> eşitliğini doğru saydığını düşünür.",
+    "C": "Kerem'in son eşitlikte de yanıldığını sanır: 3 + 2 = 5.",
+    "D": "Kerem'in ilk eşitlikte yanıldığını sanır: 3 + 6 = 9."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G18.png",
    "cizim": {
     "tur": "şema",
@@ -642,34 +689,38 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak"
+   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "dallanmış ağaç",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 19,
    "mantik": "K10",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Can, 0,0036 sayısını 10'un kuvvetleriyle üç satırda yazmıştır. Öğretmeni satırlardan birinin hatalı olduğunu söylemiştir.\n\nCan'ın çözümündeki hatalı satır ve doğrusu aşağıdakilerin hangisinde verilmiştir?",
+   "kok": "Can, 0,0036 sayısını 10'un kuvvetleriyle üç satırda yazmış, satırlardan birinde hata yapmıştır. Hatalı satırın üssünü düzeltiyor. Sonra dördüncü satıra aynı sayının katsayısı 0,36 olan yazımını ekliyor.\n\nDüzeltilen satır ile dördüncü satırdaki üslerin toplamı kaçtır?",
    "secenekler": [
-    "1. satır; 36 · 10<sup>−3</sup> olmalıdır.",
-    "3. satır; 360 · 10<sup>−6</sup> olmalıdır.",
-    "2. satır; 3,6 · 10<sup>−1</sup> olmalıdır.",
-    "2. satır; 3,6 · 10<sup>−3</sup> olmalıdır."
+    "−8",
+    "−7",
+    "−6",
+    "−5"
    ],
    "cevap": "D",
-   "ilke": "Katsayı 10 kat küçülünce üs 1 artar.",
+   "ilke": "Bir sayının katsayısı 10'un bir kuvvetiyle çarpılınca, değerin değişmemesi için 10'un üssü aynı ölçüde azaltılır.",
    "veri": "",
-   "sonuc": "36 · 10<sup>−4</sup> = 0,0036 (doğru); 3,6 · 10<sup>−3</sup> = 0,0036 olmalı, 3,6 · 10<sup>−2</sup> = 0,036 yazılmış (hatalı); 360 · 10<sup>−5</sup> = 0,0036 (doğru).",
+   "sonuc": "2. satır 3,6 · 10<sup>−3</sup> olmalıdır. 4. satır 0,36 · 10<sup>−2</sup> olur. −3 + (−2) = −5 bulunur.",
    "celdiriciler": {
-    "A": "Negatif üslerde yönü karıştıran öğrenci bunu seçer.",
-    "B": "Katsayı büyüyünce üssü artıran öğrenci bunu seçer.",
-    "C": "Üssü 2 artıran öğrenci bunu seçer."
+    "A": "İki satırda da ilk satırdaki −4 üssünü kullanır.",
+    "B": "Katsayı küçülünce üssü azaltır: −3 + (−4) = −7.",
+    "C": "Düzelttiği üssü dördüncü satıra aynen yazar: −3 + (−3) = −6."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G19.png",
    "cizim": {
     "tur": "şema",
@@ -677,34 +728,38 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak"
+   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
+   "kurgu": "KG4",
+   "baglam_alani": "defterdeki çözüm",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 20,
    "mantik": "K4",
-   "kalip": "grafikli",
+   "kalip": "bağlam+grafikli",
    "zorluk": "orta",
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir markette dört ürünün paket kütleleri gram cinsinden sütun grafiğinde gösterilmiştir. 1 kg = 10<sup>3</sup> g'dır.\n\nGrafiğe göre dört ürünün toplam kütlesinin kilogram cinsinden 10'un kuvveti kullanılarak yazılışı aşağıdakilerden hangisidir?",
+   "kok": "Bir markette dört ürünün paket kütleleri gram cinsinden grafikte gösterilmiştir. Kamyona bu ürünlerin her birinden 10<sup>2</sup> paket yükleniyor. 1 ton = 10<sup>3</sup> kg ve 1 kg = 10<sup>3</sup> g'dır.\n\nKamyondaki toplam yük kaç tondur?",
    "secenekler": [
-    "1,1 · 10<sup>4</sup>",
+    "1,1 · 10<sup>3</sup>",
+    "1,1 · 10<sup>1</sup>",
     "1,1 · 10<sup>−2</sup>",
-    "11 · 10<sup>3</sup>",
-    "1,1 · 10<sup>1</sup>"
+    "1,1 · 10<sup>0</sup>"
    ],
    "cevap": "D",
-   "ilke": "g'ı kg'a çevirmek için 10<sup>3</sup>'e bölünür.",
+   "ilke": "Birim çevrilirken 10'un uygun kuvvetiyle çarpılır ya da bölünür; aynı tabanlı kuvvetlerde üsler toplanır ya da çıkarılır.",
    "veri": "",
-   "sonuc": "2500 + 4000 + 1500 + 3000 = 11 000 g = 11 kg = 1,1 · 10<sup>1</sup> kg.",
+   "sonuc": "Birer paketin toplamı 2500 + 4000 + 1500 + 3000 = 11 000 g = 11 kg'dır. 11 · 10<sup>2</sup> = 1100 kg = 1,1 · 10<sup>0</sup> ton olur.",
    "celdiriciler": {
-    "A": "Gram cinsinden yazan öğrenci bunu seçer.",
-    "B": "10<sup>6</sup>'ya bölen öğrenci bunu seçer.",
-    "C": "Toplamı gram olarak bırakıp katsayıyı 11 yazan öğrenci bunu seçer."
+    "A": "Sonucu kilogram olarak bırakır, tona çevirmez.",
+    "B": "1 tonu 10<sup>2</sup> kg olarak alır.",
+    "C": "Her üründen yalnız bir paket olduğunu düşünür."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G20.png",
    "cizim": {
     "tur": "grafik",
@@ -712,7 +767,11 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak"
+   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "market yükü",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 21,
@@ -722,24 +781,24 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Eczacı Gül Hanım, bir ağrı kesici kutusundaki bilgileri okuyarak kutudaki toplam etken madde miktarını hesaplıyor.\n\nKutunun üzerindeki bilgilere göre tabletlerdeki toplam etken madde kaç gramdır?",
+   "kok": "Eczacı Gül Hanım bir ağrı kesici kutusunun üzerindeki bilgileri okuyor. Raftaki aynı kutulardan 3 · 10<sup>1</sup> tane olduğunu sayıyor ve bütün tabletlerdeki toplam etken madde miktarını hesaplıyor.\n\nToplam etken madde kaç gramdır?",
    "secenekler": [
+    "1,5 · 10<sup>2</sup>",
+    "1,5 · 10<sup>5</sup>",
     "5 · 10<sup>0</sup>",
-    "5 · 10<sup>3</sup>",
-    "5 · 10<sup>−1</sup>",
-    "2,5 · 10<sup>−1</sup>"
+    "1,5 · 10<sup>1</sup>"
    ],
    "cevap": "A",
-   "ilke": "1 mg = 10<sup>−3</sup> g'dır.",
+   "ilke": "Birim çevrilirken 10'un uygun kuvvetiyle çarpılır ya da bölünür; aynı tabanlı kuvvetlerde üsler toplanır ya da çıkarılır.",
    "veri": "",
-   "sonuc": "20 · 250 = 5000 mg = 5000 · 10<sup>−3</sup> g = 5 g = 5 · 10<sup>0</sup> g.",
+   "sonuc": "Bir kutuda 20 · 250 = 5000 mg = 5 g vardır. 30 kutuda 30 · 5 = 150 = 1,5 · 10<sup>2</sup> g bulunur.",
    "celdiriciler": {
-    "B": "Miligram cinsinden yazan öğrenci bunu seçer.",
-    "C": "Bir basamak fazla kaydıran öğrenci bunu seçer.",
-    "D": "Bir tabletteki miktarı gram olarak veren öğrenci bunu seçer."
+    "B": "Miligramı grama çevirmeden sonucu yazar.",
+    "C": "Yalnız bir kutudaki etken maddeyi hesaplar.",
+    "D": "3 · 10<sup>1</sup> ifadesini 3 olarak alır."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G21.png",
    "cizim": {
     "tur": "şema",
@@ -747,34 +806,38 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak"
+   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "eczane rafı",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 22,
    "mantik": "K9",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir sayı oyununda 6,3 yazılı kart, altındaki numaralı işlem kartlarından biriyle çarpılıyor.\n\n6,3 hangi numaralı kartla çarpılırsa 0,063 elde edilir?",
+   "kok": "Bir oyunda 6,3 yazılı kart, altındaki numaralı işlem kartlarının her biriyle ayrı ayrı çarpılıyor ve dört sonuç elde ediliyor. Oyuncu bu sonuçların en büyüğünü en küçüğüne bölüyor.\n\nOyuncunun bulduğu bölüm kaçtır?",
    "secenekler": [
-    "1",
-    "2",
-    "3",
-    "4"
+    "10<sup>1</sup>",
+    "10<sup>−5</sup>",
+    "10<sup>4</sup>",
+    "10<sup>5</sup>"
    ],
    "cevap": "D",
-   "ilke": "10<sup>−2</sup> ile çarpmak virgülü iki basamak sola kaydırır.",
+   "ilke": "Birim çevrilirken 10'un uygun kuvvetiyle çarpılır ya da bölünür; aynı tabanlı kuvvetlerde üsler toplanır ya da çıkarılır.",
    "veri": "",
-   "sonuc": "6,3 · 10<sup>−2</sup> = 0,063 (4 numaralı kart).",
+   "sonuc": "En büyük sonuç 6,3 · 10<sup>3</sup>, en küçük sonuç 6,3 · 10<sup>−2</sup>'dir. Bölüm 10<sup>3</sup> ÷ 10<sup>−2</sup> = 10<sup>5</sup> olur.",
    "celdiriciler": {
-    "A": "Üssün işaretini karıştıran öğrenci bunu seçer.",
-    "B": "Virgülü bir basamak kaydıran öğrenci bunu seçer.",
-    "C": "Üç basamak kaydıran ve işareti karıştıran öğrenci bunu seçer."
+    "A": "Üsleri çıkarmak yerine toplar: 3 + (−2) = 1.",
+    "B": "En küçük sonucu en büyüğe böler.",
+    "C": "En küçük sonucu 10<sup>−1</sup> kartının verdiğini sanır."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G22.png",
    "cizim": {
     "tur": "şema",
@@ -782,7 +845,11 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak"
+   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "işlem kartları",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 23,
@@ -826,29 +893,29 @@
   {
    "no": 24,
    "mantik": "K7",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir bilgi yarışmasında dört takımın puanları K, L, M ve N kartlarına 10'un kuvvetleri kullanılarak yazılmıştır.\n\nKartlardaki puanlar küçükten büyüğe sıralanırsa sıralama aşağıdakilerden hangisi olur?",
+   "kok": "Bir bilgi yarışmasında dört takımın puanları K, L, M ve N kartlarına 10'un kuvvetleri kullanılarak yazılmıştır. Son soruyu yalnız N takımı biliyor ve 1 · 10<sup>2</sup> puan daha kazanıyor.\n\nTakımlar son puanlarına göre küçükten büyüğe nasıl sıralanır?",
    "secenekler": [
+    "M, K, L, N",
     "M, K, N, L",
-    "K, M, N, L",
-    "L, N, K, M",
-    "M, K, L, N"
+    "M, N, K, L",
+    "N, L, K, M"
    ],
    "cevap": "A",
-   "ilke": "Sayılar aynı biçime getirilip karşılaştırılır.",
+   "ilke": "Bir sayının katsayısı 10'un bir kuvvetiyle çarpılınca, değerin değişmemesi için 10'un üssü aynı ölçüde azaltılır.",
    "veri": "",
-   "sonuc": "K = 3400, L = 3500, M = 3300, N = 3450. 3300 < 3400 < 3450 < 3500.",
+   "sonuc": "Puanlar K 3400, L 3500, M 3300, N 3450 + 100 = 3550 olur. Sıralama M, K, L, N'dir.",
    "celdiriciler": {
-    "B": "Katsayıları karşılaştıran öğrenci bunu seçer.",
-    "C": "Büyükten küçüğe sıralayan öğrenci bunu seçer.",
-    "D": "L ile N'yi karıştıran öğrenci bunu seçer."
+    "B": "N takımının son sorudan aldığı puanı eklemez.",
+    "C": "100 puanı N takımının puanından çıkarır: 3350.",
+    "D": "Puanları büyükten küçüğe doğru sıralar."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G24.png",
    "cizim": {
     "tur": "şema",
@@ -857,7 +924,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG5",
+   "baglam_alani": "bilgi yarışması",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 25,
@@ -901,29 +971,29 @@
   {
    "no": 26,
    "mantik": "K6",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Hazal, I–IV numaralı ifade kartlarını a–d harfli sayı kartlarıyla eşleştirecektir.\n\nHer ifade eşit olduğu sayıyla eşleştirilirse aşağıdakilerden hangisi elde edilir?",
+   "kok": "Hazal, I–IV numaralı ifade kartlarını a–d harfli sayı kartlarıyla eşleştiriyor. Sonra IV numaralı ifadenin değerini I'inkine, III numaralı ifadenin değerini de II'ninkine bölüyor ve bulduğu iki bölümü topluyor.\n\nHazal'ın bulduğu toplam kaçtır?",
    "secenekler": [
-    "I-c, II-d, III-a, IV-b",
-    "I-b, II-d, III-a, IV-c",
-    "I-c, II-a, III-d, IV-b",
-    "I-a, II-d, III-c, IV-b"
+    "20",
+    "100",
+    "110",
+    "1010"
    ],
    "cevap": "A",
-   "ilke": "Pozitif üs virgülü sağa, negatif üs sola kaydırır.",
+   "ilke": "Bir sayının katsayısı 10'un bir kuvvetiyle çarpılınca, değerin değişmemesi için 10'un üssü aynı ölçüde azaltılır.",
    "veri": "",
-   "sonuc": "0,5 · 10<sup>3</sup> = 500 (c); 50 · 10<sup>−3</sup> = 0,05 (d); 5 · 10<sup>−1</sup> = 0,5 (a); 500 · 10<sup>1</sup> = 5000 (b).",
+   "sonuc": "I = 500, II = 0,05, III = 0,5, IV = 5000'dir. 5000 ÷ 500 + 0,5 ÷ 0,05 = 10 + 10 = 20 bulunur.",
    "celdiriciler": {
-    "B": "500 ile 5000'i karıştıran öğrenci bunu seçer.",
-    "C": "0,05 ile 0,5'i karıştıran öğrenci bunu seçer.",
-    "D": "0,5 · 10<sup>3</sup>'ü 0,5 sanan öğrenci bunu seçer."
+    "B": "Bölümleri toplamak yerine çarpar: 10 · 10 = 100.",
+    "C": "50 · 10<sup>−3</sup> ifadesini 0,005 alır: 10 + 100 = 110.",
+    "D": "0,5 · 10<sup>3</sup> ifadesini 5 alır: 1000 + 10 = 1010."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G26.png",
    "cizim": {
     "tur": "şema",
@@ -932,7 +1002,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "eşleştirme kartları",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 27,
@@ -1016,28 +1089,28 @@
    "no": 29,
    "mantik": "K8",
    "kalip": "bağlam+görselli",
-   "zorluk": "kolay",
+   "zorluk": "orta",
    "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir kamyon, yük almadan önce ve yükü aldıktan sonra kantarda tartılmıştır. 1 ton = 10<sup>3</sup> kg'dır.\n\nKantar fişine göre kamyonun taşıdığı yük kaç tondur?",
+   "kok": "Bir kamyon yük alırken ve boşken kantarda tartılmış, sonuçlar fişe yazılmıştır. Kamyondaki yükün tamamı, her biri 3 · 10<sup>2</sup> kg gelen büyük çuvallardan oluşmaktadır.\n\nKamyonda kaç çuval vardır?",
    "secenekler": [
-    "1,2",
-    "12",
-    "27",
-    "120"
+    "4",
+    "40",
+    "90",
+    "400"
    ],
    "cevap": "B",
-   "ilke": "Yük, yüklü ve boş tartımların farkıdır; kg'ı tona çevirmek için 10<sup>3</sup>'e bölünür.",
+   "ilke": "Birim çevrilirken 10'un uygun kuvvetiyle çarpılır ya da bölünür; aynı tabanlı kuvvetlerde üsler toplanır ya da çıkarılır.",
    "veri": "",
-   "sonuc": "1,95 · 10<sup>4</sup> kg = 19 500 kg; 7,5 · 10<sup>3</sup> kg = 7500 kg. Yük 19 500 − 7500 = 12 000 kg = 12 ton.",
+   "sonuc": "Yük 19 500 − 7500 = 12 000 kg'dır. 12 000 ÷ 300 = 40 çuval bulunur.",
    "celdiriciler": {
-    "A": "Farkı 10<sup>4</sup>'e bölen öğrenci bunu bulur.",
-    "C": "İki tartımı toplayıp tona çeviren öğrenci 19,5 + 7,5 = 27 bulur.",
-    "D": "Farkı 10<sup>2</sup>'ye bölen öğrenci bunu bulur."
+    "A": "3 · 10<sup>2</sup> ifadesini 3000 alır.",
+    "C": "İki tartımı çıkarmak yerine toplar: 27 000 ÷ 300.",
+    "D": "3 · 10<sup>2</sup> ifadesini 30 alır."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G43.png",
    "cizim": {
     "tur": "şema",
@@ -1045,7 +1118,11 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak"
+   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "kantar fişi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 30,
@@ -1121,29 +1198,29 @@
   {
    "no": 32,
    "mantik": "K5",
-   "kalip": "görselli",
-   "zorluk": "zor",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir bulmaca kitabındaki A, B ve C eşitliklerinde ■ yerine birer sayı gelecektir.\n\nA, B ve C'deki ■ yerine sırasıyla gelecek sayılar aşağıdakilerin hangisinde verilmiştir?",
+   "kok": "Bir bulmaca kitabındaki A, B ve C eşitliklerinde ■ yerine birer sayı gelecektir. Bulmacayı çözen Ece, bulduğu üç sayıyı topluyor ve sonucu sayfanın altındaki kutuya yazıyor.\n\nEce'nin kutuya yazması gereken sayı kaçtır?",
    "secenekler": [
-    "1, 70, −3",
-    "2, 70, −3",
-    "1, 7, −3",
-    "1, 70, −2"
+    "68",
+    "69",
+    "74",
+    "698"
    ],
    "cevap": "A",
-   "ilke": "İki tarafın değeri eşitlenir.",
+   "ilke": "Bir sayının katsayısı 10'un bir kuvvetiyle çarpılınca, değerin değişmemesi için 10'un üssü aynı ölçüde azaltılır.",
    "veri": "",
-   "sonuc": "A: 0,45 · 10<sup>3</sup> = 450 = 45 · 10<sup>1</sup>. B: 70 · 10<sup>−2</sup> = 0,7. C: 12 · 10<sup>−3</sup> = 0,012.",
+   "sonuc": "A'da 45 · 10<sup>1</sup> = 450, B'de 70 · 10<sup>−2</sup> = 0,7, C'de 12 · 10<sup>−3</sup> = 0,012 olur. 1 + 70 + (−3) = 68 bulunur.",
    "celdiriciler": {
-    "B": "A'da 45'i 4500 gibi düşünen öğrenci bunu seçer.",
-    "C": "B'de 7 · 10<sup>−2</sup> = 0,7 sanan öğrenci bunu seçer.",
-    "D": "C'de sıfırları sayıp −2 yazan öğrenci bunu seçer."
+    "B": "A'daki üssü 2 bulur: 2 + 70 − 3 = 69.",
+    "C": "C'deki üssün işaretini atlar: 1 + 70 + 3 = 74.",
+    "D": "B'deki sayıyı 700 bulur: 1 + 700 − 3 = 698."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G32.png",
    "cizim": {
     "tur": "şema",
@@ -1151,7 +1228,11 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak"
+   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
+   "kurgu": "KG6",
+   "baglam_alani": "bulmaca kitabı",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 33,
@@ -1195,29 +1276,29 @@
   {
    "no": 34,
    "mantik": "K3",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "Sayı doğrusunda P noktası işaretlenmiş, altına da 10'un kuvvetleriyle yazılmış beş kart dizilmiştir.\n\nKartlardaki sayılardan hangisi P noktasının gösterdiği sayıya eşit <u>değildir</u>?",
+   "kok_tipi": "olumlu",
+   "kok": "Sayı doğrusunda P noktası işaretlenmiş, altına da 10'un kuvvetleriyle yazılmış beş kart dizilmiştir. Kartların dördü P noktasının gösterdiği sayıya eşittir, biri ise farklıdır.\n\nFarklı olan karttaki sayı, P'nin gösterdiği sayının kaç katıdır?",
    "secenekler": [
-    "0,03 · 10<sup>3</sup>",
-    "30 · 10<sup>1</sup>",
-    "3 · 10<sup>2</sup>",
-    "3000 · 10<sup>−1</sup>"
+    "10<sup>−1</sup>",
+    "10<sup>1</sup>",
+    "10<sup>−2</sup>",
+    "10<sup>2</sup>"
    ],
    "cevap": "A",
-   "ilke": "Her kartın değeri hesaplanıp 300 ile karşılaştırılır.",
+   "ilke": "Bir sayının katsayısı 10'un bir kuvvetiyle çarpılınca, değerin değişmemesi için 10'un üssü aynı ölçüde azaltılır.",
    "veri": "",
-   "sonuc": "P = 300. 0,03 · 10<sup>3</sup> = 30 olduğundan eşit değildir.",
+   "sonuc": "P noktası 300'ü gösterir. V numaralı kart 0,03 · 10<sup>3</sup> = 30'dur. 30 ÷ 300 = 10<sup>−1</sup> bulunur.",
    "celdiriciler": {
-    "B": "Katsayısı büyük olan kartı küçük sanan öğrenci bunu seçer.",
-    "C": "3 · 10<sup>2</sup>'yi 30 sanan öğrenci bunu seçer.",
-    "D": "Negatif üslü kartı 1'den küçük sanan öğrenci bunu seçer."
+    "B": "Bölmeyi ters yapar, P'yi karttaki sayıya böler.",
+    "C": "0,03 · 10<sup>3</sup> ifadesini 3 olarak hesaplar.",
+    "D": "0,03 · 10<sup>3</sup> ifadesini 30 000 olarak hesaplar."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G34.png",
    "cizim": {
     "tur": "şema",
@@ -1226,34 +1307,37 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG4",
+   "baglam_alani": "sayı doğrusu",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 35,
    "mantik": "K2",
-   "kalip": "görselli",
-   "zorluk": "kolay",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Batuhan, hesap makinesine 10'un kuvvetini kullanarak bir çarpma işlemi yazmıştır.\n\nBatuhan eşittir tuşuna bastığında ekranda hangi sayı görünür?",
+   "kok": "Batuhan, hesap makinesine 10'un kuvvetini kullanarak bir çarpma işlemi yazıp eşittir tuşuna basıyor. Ekranda görünen sonucu silmeden 2 · 10<sup>−1</sup> ile çarpıyor.\n\nBatuhan'ın en son ekranda gördüğü sayı kaçtır?",
    "secenekler": [
-    "4,7",
-    "47",
-    "470",
-    "4700"
+    "0,94",
+    "9,4",
+    "94",
+    "940"
    ],
    "cevap": "C",
-   "ilke": "10<sup>4</sup> ile çarpmak virgülü 4 basamak sağa kaydırır.",
+   "ilke": "Bir sayının katsayısı 10'un bir kuvvetiyle çarpılınca, değerin değişmemesi için 10'un üssü aynı ölçüde azaltılır.",
    "veri": "",
-   "sonuc": "0,047 · 10<sup>4</sup> = 470.",
+   "sonuc": "0,047 · 10<sup>4</sup> = 470 olur. 470 · 0,2 = 94 bulunur.",
    "celdiriciler": {
-    "A": "2 basamak kaydıran öğrenci bunu bulur.",
-    "B": "3 basamak kaydıran öğrenci bunu bulur.",
-    "D": "5 basamak kaydıran öğrenci bunu bulur."
+    "A": "10<sup>4</sup> yerine 10<sup>2</sup> kullanır: 4,7 · 0,2 = 0,94.",
+    "B": "2 · 10<sup>−1</sup> ifadesini 0,02 alır: 470 · 0,02 = 9,4.",
+    "D": "10<sup>−1</sup> çarpanını yok sayar: 470 · 2 = 940."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G35.png",
    "cizim": {
     "tur": "şema",
@@ -1261,31 +1345,35 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak"
+   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "hesap makinesi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 36,
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 2,
+   "surum": 3,
    "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
-   "kurgu": "KG5",
+   "kurgu": "KG15",
    "kalip": "bağlam+görselli",
-   "zorluk": "zor",
+   "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "adım uzunluğu",
+   "baglam_alani": "akıllı saat",
    "kok_tipi": "olumlu",
    "uyaran": "şema",
-   "kok": "Aylin'in akıllı saatinde bugünkü yürüyüşünün özeti görülüyor.\n\nBuna göre Aylin'in bir adımının ortalama uzunluğu kaç metredir?",
-   "ilke": "Bir adımın uzunluğu, alınan yolun adım sayısına bölümüdür; yol metreye çevrilir.",
+   "kok": "Aylin'in akıllı saatinde bugünkü yürüyüşünün özeti görülüyor. Aylin bu yürüyüşteki ortalama adım uzunluğunu hesaplıyor. Yarın aynı uzunlukta adımlarla 10<sup>3</sup> adım yürümeyi planlıyor.\n\nAylin yarın kaç metre yürümüş olur?",
+   "ilke": "Birim çevrilirken 10'un uygun kuvvetiyle çarpılır ya da bölünür; aynı tabanlı kuvvetlerde üsler toplanır ya da çıkarılır.",
    "veri": "",
-   "sonuc": "8,4 km = 8,4 · 10<sup>3</sup> = 8400 m'dir. 8400 ÷ 12 500 = 0,672 = 6,72 · 10<sup>−1</sup> m.",
+   "sonuc": "8,4 km = 8400 m'dir. 8400 ÷ 12 500 = 0,672 m olur. 0,672 · 10<sup>3</sup> = 672 = 6,72 · 10<sup>2</sup> m bulunur.",
    "secenekler": [
+    "6,72 · 10<sup>2</sup>",
+    "8,4 · 10<sup>2</sup>",
     "6,72 · 10<sup>−1</sup>",
-    "8,4 · 10<sup>−1</sup>",
-    "6,72 · 10<sup>−4</sup>",
-    "6,72 · 10<sup>1</sup>"
+    "6,72 · 10<sup>3</sup>"
    ],
    "cevap": "A",
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G44.png",
@@ -1297,37 +1385,38 @@
    },
    "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur.",
    "celdiriciler": {
-    "B": "Atılan adım yerine hedefteki 10 000 adımı kullanır: 8400 ÷ 10 000.",
-    "C": "Sonucu kilometre cinsinden bırakır: 8,4 ÷ 12 500.",
-    "D": "Sonucu santimetre cinsinden yazar."
-   }
+    "B": "Yürünen yolu atılan adıma değil hedef adıma böler.",
+    "C": "Yalnız bir adımın uzunluğunu yazar.",
+    "D": "0,672 · 10<sup>3</sup> ifadesinde virgülü bir basamak fazla kaydırır."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 37,
    "mantik": "K13",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Defne ve Can, 10'un kuvvetleriyle yazma hakkındaki görüşlerini sınıf arkadaşlarıyla paylaşıyor.\n\nDefne ve Can'ın görüşleri ile ilgili aşağıdakilerden hangisi doğrudur?",
+   "kok": "Defne ve Can, 10'un kuvvetleriyle yazma hakkındaki görüşlerini paylaşıyor; ikisinden biri yanılıyor. Öğretmen, doğru görüşü kullanarak 0,0084 · 10<sup>5</sup> ifadesini katsayısı 84 olacak biçimde yazdırıyor.\n\nDoğru görüşün sahibi ve yeni yazım hangisinde verilmiştir?",
    "secenekler": [
-    "Yalnız Can doğru söylemiştir.",
-    "İkisinin söylediği de doğrudur.",
-    "İkisinin söylediği de yanlıştır.",
-    "Yalnız Defne doğru söylemiştir."
+    "Can; 84 · 10<sup>1</sup>",
+    "Defne; 84 · 10<sup>9</sup>",
+    "Defne; 84 · 10<sup>3</sup>",
+    "Defne; 84 · 10<sup>1</sup>"
    ],
    "cevap": "D",
-   "ilke": "Bir sayı 10'un farklı kuvvetleriyle sonsuz biçimde yazılabilir.",
+   "ilke": "Bir sayının katsayısı 10'un bir kuvvetiyle çarpılınca, değerin değişmemesi için 10'un üssü aynı ölçüde azaltılır.",
    "veri": "",
-   "sonuc": "Katsayı 10 ile çarpılırsa üs 1 azaltılmalıdır (Defne haklı). 300 = 3 · 10<sup>2</sup> = 30 · 10<sup>1</sup> gibi birçok yazım vardır (Can haklı değil).",
+   "sonuc": "Bir sayı 10'un farklı kuvvetleriyle yazılabildiği için Can yanılır. Katsayı 10<sup>4</sup> kat büyüdüğünden üs 4 azalır: 84 · 10<sup>1</sup>.",
    "celdiriciler": {
-    "A": "3 · 10<sup>2</sup> = 300'ü tek yazım sanır; katsayı 10 kat büyüyünce üssü de artırır.",
-    "B": "300 = 30 · 10<sup>1</sup> yazımını denemeden Can'ı da doğru sayar.",
-    "C": "Katsayı 10 ile çarpılınca üssün 1 artacağını düşünür."
+    "A": "Her sayının tek bir yazılışı olduğunu sanır.",
+    "B": "Katsayı büyürken üssü de 4 artırır.",
+    "C": "Katsayının yalnız 100 kat büyüdüğünü düşünür, üssü 2 azaltır."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G37.png",
    "cizim": {
     "tur": "resim",
@@ -1336,7 +1425,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG18",
+   "baglam_alani": "sınıf tartışması",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 38,
@@ -1346,24 +1438,24 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir elektrikçi, makaradaki kabloyu eşit uzunlukta parçalara ayıracaktır. Makaranın etiketinde kablonun uzunluğu, yanındaki kartta bir parçanın uzunluğu yazılıdır.\n\nMakaradaki kablodan en çok kaç parça kesilebilir?",
+   "kok": "Bir elektrikçi makaradaki kablonun tamamını eşit uzunlukta parçalara ayıracaktır. Kablonun ve bir parçanın uzunluğu etiketlerde yazılıdır. Her parçanın iki ucuna da birer fiş takılacaktır.\n\nElektrikçiye kaç fiş gerekir?",
    "secenekler": [
-    "3",
     "30",
-    "300",
-    "360"
+    "60",
+    "600",
+    "720"
    ],
    "cevap": "B",
-   "ilke": "3,6 · 10<sup>2</sup> = 360'tır.",
+   "ilke": "Birim çevrilirken 10'un uygun kuvvetiyle çarpılır ya da bölünür; aynı tabanlı kuvvetlerde üsler toplanır ya da çıkarılır.",
    "veri": "",
-   "sonuc": "Etiketteki 3,6 · 10<sup>2</sup> yazımında virgül 2 basamak sağa kayar: 360 m. Bir parça 12 m olduğundan 360 ÷ 12 = 30 parça kesilir ve kablo artmaz.",
+   "sonuc": "3,6 · 10<sup>2</sup> = 360 m kablodan 360 ÷ 12 = 30 parça çıkar. Her parçaya 2 fiş takılır: 30 · 2 = 60.",
    "celdiriciler": {
-    "A": "10<sup>2</sup>'yi 10 sanan öğrenci bunu bulur.",
-    "C": "3,6 · 10<sup>3</sup> alan öğrenci bunu bulur.",
-    "D": "Bölmeyi yapmayan öğrenci bunu bulur."
+    "A": "Her parçaya bir fiş takıldığını düşünür.",
+    "C": "3,6 · 10<sup>2</sup> ifadesini 3600 alır.",
+    "D": "Parça uzunluğunu 1 m alır: 360 · 2 = 720."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G38.png",
    "cizim": {
     "tur": "şema",
@@ -1372,37 +1464,40 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "kablo makarası",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 39,
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 2,
+   "surum": 3,
    "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
-   "kurgu": "KG9",
+   "kurgu": "KG13",
    "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "meyve hasadı",
+   "baglam_alani": "çiftlik hasadı",
    "kok_tipi": "olumlu",
    "uyaran": "belge",
-   "kok": "Bir çiftliğin girişindeki panoda bu yıl toplanan dört meyvenin miktarları yazılıdır.\n\nToplanan meyve kaç tondur?",
-   "ilke": "Üsleri farklı ifadeler toplanmadan önce aynı birimle, aynı biçimde yazılır.",
+   "kok": "Bir çiftliğin girişindeki panoda bu yıl toplanan dört meyvenin miktarları yazılıdır. Meyvelerin 4,7 · 10<sup>3</sup> kilogramı çürüdüğü için ayrılıyor. Kalanı, her seferinde en çok 5 · 10<sup>3</sup> kg taşıyan bir kamyonetle hale götürülüyor.\n\nKamyonet en az kaç sefer yapmalıdır?",
+   "ilke": "Birim çevrilirken 10'un uygun kuvvetiyle çarpılır ya da bölünür; aynı tabanlı kuvvetlerde üsler toplanır ya da çıkarılır.",
    "veri": "",
-   "sonuc": "Elma 24 000, armut 9500, ayva 3200, kayısı 8000 kg'dır. Toplam 44 700 kg = 44 700 ÷ 10<sup>3</sup> = 44,7 ton.",
+   "sonuc": "Toplam 24 000 + 9500 + 3200 + 8000 = 44 700 kg'dır. 44 700 − 4700 = 40 000 kg kalır. 40 000 ÷ 5000 = 8 sefer gerekir.",
    "secenekler": [
-    "4,47",
-    "15,9",
-    "37,5",
-    "44,7"
+    "4",
+    "6",
+    "7",
+    "8"
    ],
    "cevap": "D",
    "celdiriciler": {
-    "A": "Toplam 44 700 kg'ı 10<sup>4</sup>'e böler.",
-    "B": "Yalnız katsayıları toplar: 2,4 + 9,5 + 3,2 + 0,8.",
-    "C": "0,8 · 10<sup>4</sup> kg kayısıyı 0,8 ton alır."
+    "A": "Elmayı 2400 kg alır; kalan 18 400 kg için 4 sefer bulur.",
+    "B": "Ayva ile kayısıyı toplamaz; kalan 28 800 kg için 6 sefer bulur.",
+    "C": "Kayısıyı 800 kg alır; kalan 32 800 kg için 7 sefer bulur."
    },
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G45.png",
    "cizim": {
@@ -1411,7 +1506,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur."
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur.",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 40,
@@ -1491,29 +1587,29 @@
   {
    "no": 42,
    "mantik": "K2",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Rakam kartlarıyla çalışan Yağmur, üst sıradaki sayının virgülünü kaydırıp gerekli yere sıfır kartları ekleyerek alt sıradaki sayıyı elde etmiştir.\n\nAlt sıradaki sayı, üst sıradaki sayının 10'un hangi kuvvetiyle çarpımıdır?",
+   "kok": "Yağmur, üst sıradaki sayının virgülünü kaydırıp gerekli yere sıfır kartları ekleyerek alt sıradaki sayıyı elde etmiştir. Sonra alt sıradaki sayının virgülünü 5 basamak sağa kaydırıyor.\n\nEn son elde ettiği sayı, üst sıradaki sayının kaç katıdır?",
    "secenekler": [
-    "10<sup>2</sup>",
+    "10<sup>7</sup>",
+    "10<sup>5</sup>",
     "10<sup>−3</sup>",
-    "10<sup>−1</sup>",
-    "10<sup>−2</sup>"
+    "10<sup>3</sup>"
    ],
    "cevap": "D",
-   "ilke": "Virgül n basamak sola kayarsa sayı 10<sup>−n</sup> ile çarpılmış olur.",
+   "ilke": "Bir sayının katsayısı 10'un bir kuvvetiyle çarpılınca, değerin değişmemesi için 10'un üssü aynı ölçüde azaltılır.",
    "veri": "",
-   "sonuc": "4,06 → 0,0406: virgül 2 basamak sola kaymıştır; 4,06 · 10<sup>−2</sup> = 0,0406.",
+   "sonuc": "4,06 sayısı 0,0406 olurken 10<sup>−2</sup> ile çarpılmıştır. 5 basamak sağa kaydırma 10<sup>5</sup> ile çarpmadır. 10<sup>−2</sup> · 10<sup>5</sup> = 10<sup>3</sup> bulunur.",
    "celdiriciler": {
-    "A": "Kaydırmanın yönünü karıştıran öğrenci bunu seçer.",
-    "B": "Eklenen sıfır kartlarıyla birlikte 3 basamak sayan öğrenci bunu seçer.",
-    "C": "Yalnız bir basamak sayan öğrenci bunu seçer."
+    "A": "İki kaydırmayı da aynı yönde sayar: 2 + 5 = 7.",
+    "B": "İlk kaydırmayı hesaba katmaz.",
+    "C": "Kaydırmaların yönünü ters alır."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G47.png",
    "cizim": {
     "tur": "şema",
@@ -1522,34 +1618,37 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG5",
+   "baglam_alani": "rakam kartları",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 43,
    "mantik": "K4",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Arda, sahil yürüyüş yolunun başındaki tabelayı okuyup yürümeye başlamıştır. Tabelanın altındaki çubukta boyalı kısım Arda'nın yürüdüğü bölümü göstermektedir.\n\nArda'nın yürümesi gereken kalan yolun santimetre cinsinden 10'un kuvveti olarak yazılışı aşağıdakilerden hangisidir?",
+   "kok": "Arda, sahil yürüyüş yolunun başındaki tabelayı okuyup yürümeye başlamıştır. Tabelanın altındaki çubukta boyalı kısım Arda'nın yürüdüğü bölümü göstermektedir. Arda kalan yolu 5 · 10<sup>1</sup> cm uzunluğunda adımlarla bitiriyor.\n\nArda kalan yolda kaç adım atar?",
    "secenekler": [
-    "10<sup>4</sup>",
-    "3 · 10<sup>5</sup>",
-    "10<sup>3</sup>",
-    "10<sup>5</sup>"
+    "2 · 10<sup>2</sup>",
+    "6 · 10<sup>3</sup>",
+    "2 · 10<sup>4</sup>",
+    "2 · 10<sup>3</sup>"
    ],
    "cevap": "D",
-   "ilke": "1 km = 10<sup>3</sup> m = 10<sup>3</sup> · 10<sup>2</sup> cm = 10<sup>5</sup> cm'dir.",
+   "ilke": "Birim çevrilirken 10'un uygun kuvvetiyle çarpılır ya da bölünür; aynı tabanlı kuvvetlerde üsler toplanır ya da çıkarılır.",
    "veri": "",
-   "sonuc": "Çubuk 4 eş parçadır; 3 parça yürünmüş, 1 parça kalmıştır. Kalan 4 ÷ 4 = 1 km = 10<sup>5</sup> cm.",
+   "sonuc": "Kalan yol 1 km = 10<sup>5</sup> cm'dir. 10<sup>5</sup> ÷ 50 = 2000 = 2 · 10<sup>3</sup> adım bulunur.",
    "celdiriciler": {
-    "A": "km'yi cm'ye çevirirken 10<sup>4</sup> ile çarpan öğrenci bunu seçer.",
-    "B": "Yürünen yolu bulan öğrenci bunu seçer.",
-    "C": "Kalan yolu yalnız metreye çeviren öğrenci bunu seçer."
+    "A": "1 m'yi 10 cm alır, kalan yolu 10<sup>4</sup> cm bulur.",
+    "B": "Kalan yol yerine yürünmüş 3 km için hesap yapar.",
+    "C": "5 · 10<sup>1</sup> ifadesini 5 alır."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G48.png",
    "cizim": {
     "tur": "şema",
@@ -1557,34 +1656,38 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak"
+   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "sahil yolu",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 44,
    "mantik": "K2",
-   "kalip": "görselli",
-   "zorluk": "kolay",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Nur Hanım, kek tarifindeki fındığı mutfak tartısıyla tartıyor. Tarifteki ölçüler gram cinsinden yazıldığı için tartıdaki değeri grama çevirmesi gerekiyor.\n\nTartıdaki kütlenin gram cinsinden yazılışı aşağıdakilerden hangisidir?",
+   "kok": "Nur Hanım kek tarifindeki fındığı mutfak tartısıyla tartıyor. Sonra un, şeker ve tartıdaki fındığın tamamını bir kapta karıştırıyor. 1 kg = 10<sup>3</sup> g'dır.\n\nKaptaki karışımın gram cinsinden yazılışı hangisidir?",
    "secenekler": [
-    "8,5 · 10<sup>2</sup>",
-    "85 · 10<sup>2</sup>",
-    "8,5 · 10<sup>3</sup>",
-    "0,85 · 10<sup>2</sup>"
+    "1,25 · 10<sup>3</sup>",
+    "4,85 · 10<sup>2</sup>",
+    "1,25 · 10<sup>2</sup>",
+    "4 · 10<sup>2</sup>"
    ],
    "cevap": "A",
-   "ilke": "1 kg = 10<sup>3</sup> g'dır.",
+   "ilke": "Birim çevrilirken 10'un uygun kuvvetiyle çarpılır ya da bölünür; aynı tabanlı kuvvetlerde üsler toplanır ya da çıkarılır.",
    "veri": "",
-   "sonuc": "0,85 kg = 0,85 · 10<sup>3</sup> g = 850 g = 8,5 · 10<sup>2</sup> g.",
+   "sonuc": "0,85 kg = 850 g'dır. 250 + 150 + 850 = 1250 = 1,25 · 10<sup>3</sup> g olur.",
    "celdiriciler": {
-    "B": "Katsayıyı büyütürken üssü değiştirmeyen öğrenci bunu seçer.",
-    "C": "0,85'i 8,5 gibi alıp 10<sup>3</sup> ile çarpan öğrenci bunu seçer.",
-    "D": "kg'ı g'a çevirirken 10<sup>2</sup> ile çarpan öğrenci bunu seçer."
+    "B": "0,85 kg'yi 85 g olarak alır.",
+    "C": "1250'yi yazarken 10'un üssünü bir eksik alır.",
+    "D": "Tartıdaki fındığı toplama katmaz."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G49.png",
    "cizim": {
     "tur": "şema",
@@ -1592,34 +1695,38 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak"
+   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "kek tarifi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 45,
    "mantik": "K4",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir matematik etkinliğinde mahalle marketinin fişindeki fiyatlar 10'un kuvvetleri kullanılarak yazılmıştır.\n\nFişteki ürünlerin toplam tutarı kaç TL'dir?",
+   "kok": "Bir matematik etkinliğinde mahalle marketinin fişindeki fiyatlar 10'un kuvvetleri kullanılarak yazılmıştır. Müşteri, fişteki toplam tutar için kasaya 3 · 10<sup>2</sup> TL veriyor.\n\nMüşterinin alacağı para üstü kaç TL'dir?",
    "secenekler": [
-    "83",
-    "245",
-    "317",
-    "380"
+    "45",
+    "55",
+    "62,2",
+    "217"
    ],
    "cevap": "B",
-   "ilke": "Her fiyatın değeri bulunup toplanır.",
+   "ilke": "Birim çevrilirken 10'un uygun kuvvetiyle çarpılır ya da bölünür; aynı tabanlı kuvvetlerde üsler toplanır ya da çıkarılır.",
    "veri": "",
-   "sonuc": "1,5 · 10<sup>1</sup> = 15; 4,2 · 10<sup>1</sup> = 42; 1,8 · 10<sup>2</sup> = 180; 0,8 · 10<sup>1</sup> = 8. Toplam 15 + 42 + 180 + 8 = 245 TL.",
+   "sonuc": "15 + 42 + 180 + 8 = 245 TL tutar. 300 − 245 = 55 TL para üstü alınır.",
    "celdiriciler": {
-    "A": "Peynirin fiyatını 18 TL alan öğrenci bunu bulur.",
-    "C": "Suyun fiyatını 80 TL alan öğrenci bunu bulur.",
-    "D": "Ekmeğin fiyatını 150 TL alan öğrenci bunu bulur."
+    "A": "Toplamada fazladan bir onluk elde alır: 300 − 255 = 45.",
+    "C": "Suyun fiyatını 0,8 TL alır: 300 − 237,8 = 62,2.",
+    "D": "Peynirin fiyatını 18 TL alır: 300 − 83 = 217."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G50.png",
    "cizim": {
     "tur": "şema",
@@ -1627,34 +1734,38 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak"
+   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "market fişi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 46,
    "mantik": "K5",
-   "kalip": "görselli",
-   "zorluk": "zor",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Damla'nın doldurduğu tabloda her hücreye, sütun başlığındaki ifadeyi satırdaki sayıya eşit yapan a değeri yazılmaktadır. Bazı hücreler doldurulmuştur.\n\n0,47 satırında boş kalan hücrelere soldan sağa yazılacak sayılar aşağıdakilerin hangisinde verilmiştir?",
+   "kok": "Damla'nın tablosunda her hücreye, sütun başlığındaki ifadeyi satırdaki sayıya eşit yapan a değeri yazılmaktadır. Damla önce 0,47 satırının a · 10<sup>−2</sup> hücresini, sonra 2900 satırındaki boş hücreyi dolduruyor.\n\nYazdığı iki sayının toplamı kaçtır?",
    "secenekler": [
-    "47 ve 0,000047",
-    "0,0047 ve 4700",
-    "47 ve 0,00047",
-    "0,0047 ve 0,000047"
+    "337",
+    "760",
+    "2947",
+    "29047"
    ],
    "cevap": "A",
-   "ilke": "a · 10<sup>n</sup> = b ise a = b ÷ 10<sup>n</sup>'dir.",
+   "ilke": "Bir sayının katsayısı 10'un bir kuvvetiyle çarpılınca, değerin değişmemesi için 10'un üssü aynı ölçüde azaltılır.",
    "veri": "",
-   "sonuc": "a · 10<sup>−2</sup> = 0,47 → a = 0,47 · 10<sup>2</sup> = 47. a · 10<sup>4</sup> = 0,47 → a = 0,47 ÷ 10<sup>4</sup> = 0,000047.",
+   "sonuc": "0,47 = 47 · 10<sup>−2</sup> ve 2900 = 290 · 10<sup>1</sup> olur. 47 + 290 = 337 bulunur.",
    "celdiriciler": {
-    "B": "a'yı bulmak için bölmek yerine çarpan, yönü ters kuran öğrenci bunu seçer.",
-    "C": "İkinci hücrede virgülü 3 basamak kaydıran öğrenci bunu seçer.",
-    "D": "Negatif üste de virgülü sola kaydıran öğrenci bunu seçer."
+    "B": "0,47 için 470 yazar: 470 + 290 = 760.",
+    "C": "2900 satırındaki hücreye sayının kendisini yazar: 47 + 2900 = 2947.",
+    "D": "2900'ü 10<sup>1</sup>'e bölmek yerine çarpar: 47 + 29 000 = 29 047."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G51.png",
    "cizim": {
     "tur": "şema",
@@ -1662,7 +1773,11 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak"
+   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "katsayı tablosu",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 47,
@@ -1741,29 +1856,29 @@
   {
    "no": 49,
    "mantik": "K2",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Selin, 0,0063 sayısını ortaya yazıp bu sayıya eşit ifadeleri çevresine yerleştirdiği bir kavram ağı hazırlamıştır. Ağdaki boş kutuya bir ifade daha eklenecektir.\n\nAşağıdakilerden hangisi Selin'in kavram ağındaki boş kutuya yazılabilir?",
+   "kok": "Selin, 0,0063 sayısını ortaya yazıp bu sayıya eşit ifadeleri çevresine yerleştirdiği bir kavram ağı hazırlamıştır. Sonra ortadaki sayıyı 10<sup>2</sup> ile çarpıyor ve bütün ağı yeni sayıya göre düzeltiyor. Boş kutuya katsayısı 630 olan bir ifade yazacaktır.\n\nBoş kutuya hangisi yazılmalıdır?",
    "secenekler": [
-    "630 · 10<sup>−4</sup>",
-    "0,063 · 10<sup>−2</sup>",
-    "6,3 · 10<sup>3</sup>",
-    "630 · 10<sup>−5</sup>"
+    "630 · 10<sup>−5</sup>",
+    "630 · 10<sup>−7</sup>",
+    "630 · 10<sup>3</sup>",
+    "630 · 10<sup>−3</sup>"
    ],
    "cevap": "D",
-   "ilke": "Katsayı 10 kat büyürse üs 1 azalır.",
+   "ilke": "Bir sayının katsayısı 10'un bir kuvvetiyle çarpılınca, değerin değişmemesi için 10'un üssü aynı ölçüde azaltılır.",
    "veri": "",
-   "sonuc": "630 · 10<sup>−5</sup> = 0,00630 = 0,0063. 630 · 10<sup>−4</sup> = 0,063; 0,063 · 10<sup>−2</sup> = 0,00063; 6,3 · 10<sup>3</sup> = 6300.",
+   "sonuc": "0,0063 · 10<sup>2</sup> = 0,63 olur. 0,63 = 630 · 10<sup>−3</sup> biçiminde yazılır.",
    "celdiriciler": {
-    "A": "Katsayıyı büyütürken üssü yeterince azaltmayan öğrenci bunu seçer.",
-    "B": "Katsayı ile üssü aynı yönde değiştiren öğrenci bunu seçer.",
-    "C": "Üssün işaretini unutan öğrenci bunu seçer."
+    "A": "Ortadaki sayının değiştiğini hesaba katmaz.",
+    "B": "Sayıyı 10<sup>2</sup> ile çarpmak yerine 10<sup>2</sup>'ye böler.",
+    "C": "Üssün işaretini gözden kaçırır."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G54.png",
    "cizim": {
     "tur": "şema",
@@ -1771,34 +1886,38 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak"
+   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "kavram ağı",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 50,
    "mantik": "K4",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okulun biyoloji laboratuvarındaki akvaryumun hacmi etiketinde yazılıdır. Akvaryumdaki su seviyesi kenardaki ölçekte gösterilmiştir.\n\nAkvaryumdaki suyun mililitre cinsinden 10'un kuvveti kullanılarak yazılışı aşağıdakilerden hangisidir?",
+   "kok": "Okulun laboratuvarındaki akvaryumun hacmi etikette, su seviyesi kenardaki ölçekte gösterilmiştir. Temizlik için akvaryumdaki su, dakikada 6 · 10<sup>3</sup> mL su boşaltan bir hortumla dışarı alınıyor.\n\nSuyun tamamı kaç dakikada boşalır?",
    "secenekler": [
-    "1,8 · 10<sup>5</sup>",
-    "1,8 · 10<sup>2</sup>",
-    "2,4 · 10<sup>5</sup>",
-    "1,8 · 10<sup>6</sup>"
+    "30",
+    "40",
+    "300",
+    "3000"
    ],
    "cevap": "A",
-   "ilke": "1 m³ = 10<sup>3</sup> L = 10<sup>6</sup> mL'dir.",
+   "ilke": "Birim çevrilirken 10'un uygun kuvvetiyle çarpılır ya da bölünür; aynı tabanlı kuvvetlerde üsler toplanır ya da çıkarılır.",
    "veri": "",
-   "sonuc": "Su seviyesi 3/4'tedir: 0,24 · 3/4 = 0,18 m³. 0,18 m³ = 0,18 · 10<sup>6</sup> mL = 180 000 mL = 1,8 · 10<sup>5</sup> mL.",
+   "sonuc": "Su 0,24 · 3/4 = 0,18 m³ = 180 000 mL'dir. 180 000 ÷ 6000 = 30 dakika bulunur.",
    "celdiriciler": {
-    "B": "Yalnız litreye çevirip duran öğrenci 180 L = 1,8 · 10<sup>2</sup> bulur.",
-    "C": "Akvaryumun tamamını hesaplayan öğrenci bunu seçer.",
-    "D": "0,18'i 1,8 alıp 10<sup>6</sup> ile çarpan öğrenci bunu seçer."
+    "B": "Akvaryumu tam dolu sayar: 240 000 ÷ 6000 = 40.",
+    "C": "6 · 10<sup>3</sup> ifadesini 600 alır.",
+    "D": "6 · 10<sup>3</sup> ifadesini 60 alır."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G55.png",
    "cizim": {
     "tur": "şema",
@@ -1807,7 +1926,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "akvaryum temizliği",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 51,
@@ -1848,29 +1970,29 @@
   {
    "no": 52,
    "mantik": "K10",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kerem, Ayşe ve Yusuf, bir festivale gelen ziyaretçi sayısı olan 58 000'i 10'un kuvvetleriyle yazıyor. Ayşe'nin yazdığı hatalıdır.\n\nAyşe'nin yazdığının doğru hâle gelmesi için yapılması gereken değişiklik aşağıdakilerden hangisidir?",
+   "kok": "Kerem, Ayşe ve Yusuf, bir festivale gelen ziyaretçi sayısı olan 58 000'i 10'un kuvvetleriyle yazıyor. Yazılanlardan biri gerçek sayıdan küçüktür. Festival müdürü bu yazımın gerçek sayıdan ne kadar eksik olduğunu hesaplıyor.\n\nMüdürün bulduğu fark kaçtır?",
    "secenekler": [
-    "0,58 · 10<sup>4</sup> yerine 0,58 · 10<sup>5</sup> yazmalıdır.",
-    "0,58 · 10<sup>4</sup> yerine 0,58 · 10<sup>3</sup> yazmalıdır.",
-    "0,58 · 10<sup>4</sup> yerine 58 · 10<sup>4</sup> yazmalıdır.",
-    "Değişiklik gerekmez; yazdığı doğrudur."
+    "5,22 · 10<sup>4</sup>",
+    "5,22 · 10<sup>3</sup>",
+    "6,38 · 10<sup>4</sup>",
+    "5,8 · 10<sup>3</sup>"
    ],
    "cevap": "A",
-   "ilke": "Katsayı 10 kat küçülürse üs 1 artmalıdır.",
+   "ilke": "Bir sayının katsayısı 10'un bir kuvvetiyle çarpılınca, değerin değişmemesi için 10'un üssü aynı ölçüde azaltılır.",
    "veri": "",
-   "sonuc": "0,58 · 10<sup>4</sup> = 5800'dür. 5,8 · 10<sup>4</sup>'ten 0,58'e katsayı 10 kat küçüldüğü için üs 5 olmalıdır: 0,58 · 10<sup>5</sup> = 58 000.",
+   "sonuc": "Ayşe'nin yazdığı 0,58 · 10<sup>4</sup> = 5800'dür. 58 000 − 5800 = 52 200 = 5,22 · 10<sup>4</sup> bulunur.",
    "celdiriciler": {
-    "B": "Katsayı küçülünce üssü azaltan öğrenci bunu seçer.",
-    "C": "Katsayıyı değiştirip üssü kontrol etmeyen öğrenci bunu seçer.",
-    "D": "Ayşe'nin ifadesinin değerini hesaplamayan öğrenci bunu seçer."
+    "B": "52 200'ü yazarken 10'un üssünü bir eksik alır.",
+    "C": "Sayıların farkı yerine toplamını bulur.",
+    "D": "Fark yerine hatalı yazımın değerini yazar."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G57.png",
    "cizim": {
     "tur": "resim",
@@ -1878,7 +2000,11 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak"
+   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
+   "kurgu": "KG4",
+   "baglam_alani": "festival ziyaretçileri",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 53,
@@ -2027,29 +2153,29 @@
   {
    "no": 57,
    "mantik": "K5",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir köprünün uzunluğu proje çiziminde milimetre cinsinden verilmiştir. Mühendis bu uzunluğu oklar üzerindeki işlemlerle sırasıyla cm, m ve km cinsinden yazıyor.\n\nKöprünün metre ve kilometre cinsinden uzunlukları sırasıyla aşağıdakilerin hangisinde verilmiştir?",
+   "kok": "Bir köprünün uzunluğu proje çiziminde milimetre cinsinden verilmiştir. Mühendis bu uzunluğu şemadaki işlemlerle sırasıyla cm, m ve km cinsinden yazıyor. Bir otomobil bu köprüyü saniyede 2 · 10<sup>1</sup> m yol alarak geçiyor.\n\nOtomobil köprüyü kaç saniyede geçer?",
    "secenekler": [
-    "2,8 · 10<sup>3</sup> ve 2,8 · 10<sup>0</sup>",
-    "2,8 · 10<sup>4</sup> ve 2,8 · 10<sup>1</sup>",
-    "2,8 · 10<sup>3</sup> ve 2,8 · 10<sup>−3</sup>",
-    "2,8 · 10<sup>5</sup> ve 2,8 · 10<sup>2</sup>"
+    "1,4 · 10<sup>2</sup>",
+    "1,4 · 10<sup>3</sup>",
+    "1,4 · 10<sup>5</sup>",
+    "1,4 · 10<sup>1</sup>"
    ],
    "cevap": "A",
-   "ilke": "Her ok 10'un negatif bir kuvvetiyle çarpar; üsler toplanır.",
+   "ilke": "Birim çevrilirken 10'un uygun kuvvetiyle çarpılır ya da bölünür; aynı tabanlı kuvvetlerde üsler toplanır ya da çıkarılır.",
    "veri": "",
-   "sonuc": "2,8 · 10<sup>6</sup> mm · 10<sup>−1</sup> = 2,8 · 10<sup>5</sup> cm; · 10<sup>−2</sup> = 2,8 · 10<sup>3</sup> m; · 10<sup>−3</sup> = 2,8 · 10<sup>0</sup> km = 2,8 km.",
+   "sonuc": "2,8 · 10<sup>6</sup> · 10<sup>−1</sup> · 10<sup>−2</sup> = 2,8 · 10<sup>3</sup> m olur. 2800 ÷ 20 = 140 = 1,4 · 10<sup>2</sup> saniye bulunur.",
    "celdiriciler": {
-    "B": "Bir oku atlayan öğrenci bunu seçer.",
-    "C": "km'ye çevirirken üssü 3 yerine 6 azaltan öğrenci bunu seçer.",
-    "D": "Santimetre değerini metre sanan öğrenci bunu seçer."
+    "B": "2 · 10<sup>1</sup> ifadesini 2 alır.",
+    "C": "Köprünün uzunluğunu metreye çevirmeden böler.",
+    "D": "Köprünün uzunluğunu 280 m bulur."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G62.png",
    "cizim": {
     "tur": "şema",
@@ -2057,7 +2183,11 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak"
+   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "köprü projesi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 58,
@@ -2244,30 +2374,34 @@
   {
    "no": 63,
    "mantik": "K4",
-   "kalip": "",
+   "kalip": "bağlam",
    "zorluk": "orta",
    "uyaran": "yok",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir kırtasiyeci rafa 0,004 · 10<sup>5</sup> tane kurşun kalem ve 3 · 10<sup>2</sup> tane silgi yerleştirmiştir.\n\nRaftaki kalem ve silgilerin toplam sayısı kaçtır?",
+   "kok": "Bir kırtasiyeci 0,004 · 10<sup>5</sup> kurşun kalem ve 3 · 10<sup>2</sup> silgi almıştır. Bu ürünlerin hepsini, her birinde 2 · 10<sup>1</sup> ürün olacak biçimde karışık paketlere koyuyor ve ürün artmıyor.\n\nKırtasiyeci kaç paket hazırlar?",
    "secenekler": [
-    "340",
-    "403",
-    "700",
-    "7000"
+    "17",
+    "20",
+    "35",
+    "350"
    ],
    "cevap": "C",
-   "ilke": "Her ifadenin değeri bulunup toplanır.",
+   "ilke": "Birim çevrilirken 10'un uygun kuvvetiyle çarpılır ya da bölünür; aynı tabanlı kuvvetlerde üsler toplanır ya da çıkarılır.",
    "veri": "",
-   "sonuc": "0,004 · 10<sup>5</sup> = 400; 3 · 10<sup>2</sup> = 300; toplam 700.",
+   "sonuc": "0,004 · 10<sup>5</sup> = 400 kalem ve 300 silgi vardır. 700 ÷ 20 = 35 paket olur.",
    "celdiriciler": {
-    "A": "İlk ifadeyi 40 bulan öğrenci bunu bulur.",
-    "B": "3 · 10<sup>2</sup>'yi 3 sanan öğrenci bunu bulur.",
-    "D": "İlk ifadeyi 6700 sanan öğrenci bunu bulur."
+    "A": "0,004 · 10<sup>5</sup> ifadesini 40 alır: 340 ÷ 20 = 17.",
+    "B": "Silgileri hesaba katmaz: 400 ÷ 20 = 20.",
+    "D": "2 · 10<sup>1</sup> ifadesini 2 alır: 700 ÷ 2 = 350."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 1,
-   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak"
+   "surum": 2,
+   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "kırtasiye paketleri",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 64,
@@ -2419,31 +2553,34 @@
   {
    "no": 69,
    "mantik": "K7",
-   "kalip": "",
+   "kalip": "bağlam",
    "zorluk": "orta",
    "uyaran": "yok",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir arıcının üç kovanındaki arı sayıları a = 4 · 10<sup>3</sup>, b = 0,4 · 10<sup>5</sup> ve c = 400 · 10<sup>0</sup> olarak kaydedilmiştir.\n\nKovanlardaki arı sayılarının küçükten büyüğe sıralanışı aşağıdakilerden hangisidir?",
+   "kok": "Bir arıcının üç kovanındaki arı sayıları a = 4 · 10<sup>3</sup>, b = 0,4 · 10<sup>5</sup> ve c = 400 · 10<sup>0</sup> olarak kaydedilmiştir. Arıcı, en kalabalık kovandaki arıların 10<sup>−1</sup>'ini en az arı bulunan kovana aktarıyor.\n\nKovanların son arı sayıları küçükten büyüğe nasıl sıralanır?",
    "secenekler": [
+    "a < c < b",
     "c < a < b",
-    "a < b < c",
-    "b < a < c",
-    "c < b < a"
+    "b < c < a",
+    "b < a < c"
    ],
    "cevap": "A",
-   "ilke": "Sayılar hesaplanıp karşılaştırılır.",
+   "ilke": "Bir sayının katsayısı 10'un bir kuvvetiyle çarpılınca, değerin değişmemesi için 10'un üssü aynı ölçüde azaltılır.",
    "veri": "",
-   "sonuc": "a = 4 · 10<sup>3</sup> = 4000, b = 0,4 · 10<sup>5</sup> = 40 000 ve c = 400 · 10<sup>0</sup> = 400'dür. 400 < 4000 < 40 000 olduğundan sıralama c < a < b olur.",
+   "sonuc": "b'den 40 000 · 10<sup>−1</sup> = 4000 arı c'ye geçer. a = 4000, b = 36 000, c = 4400 olur; a < c < b bulunur.",
    "celdiriciler": {
-    "B": "Katsayıya göre sıralayan öğrenci bunu seçer.",
-    "C": "Katsayısı küçük olanı küçük sanan öğrenci bunu seçer.",
-    "D": "b'yi 400 sanan öğrenci bunu seçer."
+    "B": "Aktarmadan önceki sayıları sıralar.",
+    "C": "Sayıları büyükten küçüğe doğru sıralar.",
+    "D": "b'deki arıların tamamının c'ye geçtiğini sanır."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 2,
+   "surum": 3,
    "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG5",
+   "baglam_alani": "arı kovanları",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 70,
@@ -2484,24 +2621,24 @@
    "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir su şişeleme fabrikasının günlük üretim raporu aşağıda verilmiştir.\n\nRapora göre bir günde üretilen şişelerle kaç koli doldurulur?",
+   "kok": "Bir su şişeleme fabrikasının günlük üretim raporu verilmiştir. Fabrikada doldurulan koliler paletlere 5'erli diziliyor. Fabrika 10 gün boyunca her gün aynı sayıda şişe üretiyor.\n\n10 günde kaç palet hazırlanır?",
    "secenekler": [
-    "2,5",
-    "25",
+    "5",
+    "50",
     "250",
-    "2500"
+    "500"
    ],
    "cevap": "B",
-   "ilke": "Şişe sayısı koli başına şişe sayısına bölünür.",
+   "ilke": "Birim çevrilirken 10'un uygun kuvvetiyle çarpılır ya da bölünür; aynı tabanlı kuvvetlerde üsler toplanır ya da çıkarılır.",
    "veri": "",
-   "sonuc": "2,5 · 10<sup>3</sup> ÷ 10<sup>2</sup> = 2,5 · 10<sup>1</sup> = 25 koli.",
+   "sonuc": "Günde 2500 ÷ 100 = 25 koli dolar. 10 günde 250 koli olur. 250 ÷ 5 = 50 palet hazırlanır.",
    "celdiriciler": {
-    "A": "10<sup>3</sup>'e bölen öğrenci bunu bulur.",
-    "C": "10<sup>1</sup>'e bölen öğrenci bunu bulur.",
-    "D": "Bölmeyi yapmayan öğrenci bunu bulur."
+    "A": "Yalnız bir günlük palet sayısını bulur: 25 ÷ 5 = 5.",
+    "C": "Kolileri paletlere ayırmaz, koli sayısını yazar.",
+    "D": "Bir kolide 10 şişe olduğunu sanır."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 1,
+   "surum": 2,
    "belge": {
     "baslik": "ÜRETİM RAPORU",
     "satirlar": [
@@ -2509,7 +2646,11 @@
      "Bir kolideki şişe sayısı: 10<sup>2</sup>"
     ]
    },
-   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak"
+   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "su fabrikası",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 72,
@@ -2519,24 +2660,24 @@
    "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bal üreticisi Fadime Hanım'ın tuttuğu bilgi kartı aşağıda verilmiştir. 1 kg = 10<sup>3</sup> g'dır.\n\nBilgi kartına göre bir günde kovanlardan toplam kaç kg bal alınır?",
+   "kok": "Bal üreticisi Fadime Hanım'ın tuttuğu bilgi kartı verilmiştir. Fadime Hanım 3 · 10<sup>1</sup> gün boyunca topladığı balı, her birine 5 · 10<sup>−1</sup> kg konacak biçimde kavanozlara dolduruyor. 1 kg = 10<sup>3</sup> g'dır.\n\nKaç kavanoz bal elde eder?",
    "secenekler": [
-    "0,6",
-    "6",
-    "60",
-    "6000"
+    "90",
+    "360",
+    "3600",
+    "360000"
    ],
    "cevap": "B",
-   "ilke": "Kovan başına bal kovan sayısıyla çarpılıp kg'a çevrilir.",
+   "ilke": "Birim çevrilirken 10'un uygun kuvvetiyle çarpılır ya da bölünür; aynı tabanlı kuvvetlerde üsler toplanır ya da çıkarılır.",
    "veri": "",
-   "sonuc": "4 · 10<sup>2</sup> · 1,5 · 10<sup>1</sup> = 6 · 10<sup>3</sup> g = 6 kg.",
+   "sonuc": "Bir günde 15 · 400 = 6000 g = 6 kg bal alınır. 30 günde 180 kg olur. 180 ÷ 0,5 = 360 kavanoz dolar.",
    "celdiriciler": {
-    "A": "10<sup>4</sup>'e bölen öğrenci bunu bulur.",
-    "C": "10<sup>2</sup>'ye bölen öğrenci bunu bulur.",
-    "D": "Gram cinsinden bırakan öğrenci bunu bulur."
+    "A": "0,5'e bölmek yerine 0,5 ile çarpar: 180 · 0,5 = 90.",
+    "C": "5 · 10<sup>−1</sup> ifadesini 0,05 alır: 180 ÷ 0,05 = 3600.",
+    "D": "Gramı kilograma çevirmeden böler."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 1,
+   "surum": 2,
    "belge": {
     "baslik": "ARICI BİLGİ KARTI",
     "satirlar": [
@@ -2544,7 +2685,11 @@
      "Bir kovandan günlük bal: 4 · 10<sup>2</sup> g"
     ]
    },
-   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak"
+   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "bal üretimi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 73,
@@ -2694,29 +2839,29 @@
   {
    "no": 77,
    "mantik": "K9",
-   "kalip": "",
+   "kalip": "bağlam",
    "zorluk": "orta",
    "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir kasanın şifresi, belgedeki kurala göre bir sayının farklı yazımlarından elde ediliyor.\n\nBelgedeki kurala göre 6400 sayısının şifresi aşağıdakilerden hangisidir?",
+   "kok": "Bir kasanın şifresi, belgedeki kurala göre bir sayının farklı yazımlarından elde ediliyor. Kasada önce 6400 sayısı kullanılıyordu. Görevli bu sayıyı 10<sup>2</sup> ile çarpıyor ve aynı kuralla yeni şifreyi belirliyor.\n\nKasanın yeni şifresi nedir?",
    "secenekler": [
-    "234",
     "243",
-    "342",
-    "432"
+    "465",
+    "546",
+    "654"
    ],
    "cevap": "B",
-   "ilke": "Katsayı · 10<sup>n</sup> = 6400 olacak biçimde n bulunur.",
+   "ilke": "Bir sayının katsayısı 10'un bir kuvvetiyle çarpılınca, değerin değişmemesi için 10'un üssü aynı ölçüde azaltılır.",
    "veri": "",
-   "sonuc": "64 · 10<sup>2</sup> (2), 0,64 · 10<sup>4</sup> (4), 6,4 · 10<sup>3</sup> (3) → 243.",
+   "sonuc": "Yeni sayı 640 000'dir. 64 · 10<sup>4</sup> = 0,64 · 10<sup>6</sup> = 6,4 · 10<sup>5</sup> olduğundan şifre 465'tir.",
    "celdiriciler": {
-    "A": "Üsleri küçükten büyüğe yazan öğrenci bunu bulur.",
-    "C": "Katsayıların sırasını karıştıran öğrenci bunu bulur.",
-    "D": "Üsleri büyükten küçüğe yazan öğrenci bunu bulur."
+    "A": "Sayının değiştiğini hesaba katmaz, eski şifreyi yazar.",
+    "C": "Yazımların kuraldaki sırasına uymaz, 6,4 ile başlar.",
+    "D": "Üsleri büyükten küçüğe sıralayarak yazar."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 1,
+   "surum": 2,
    "belge": {
     "baslik": "Şifre kuralı",
     "satirlar": [
@@ -2724,7 +2869,11 @@
      "Bulunan üsler aynı sırayla yan yana yazılır."
     ]
    },
-   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak"
+   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
+   "kurgu": "KG14",
+   "baglam_alani": "kasa şifresi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 78,
@@ -2812,29 +2961,29 @@
   {
    "no": 80,
    "mantik": "K12",
-   "kalip": "",
+   "kalip": "bağlam",
    "zorluk": "orta",
    "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir sayı sınıflandırma oyununda her sayı, belgedeki sorular sırayla yanıtlanarak bir kutuya yerleştiriliyor.\n\nBu kurala göre 0,005 sayısı hangi kutuya konur?",
+   "kok": "Bir oyunda her sayı, belgedeki sorular sırayla yanıtlanarak bir kutuya yerleştiriliyor. Oyuncu önce 0,005 sayısını kutusuna koyuyor. Sonra bu sayıyı 10<sup>6</sup> ile çarpıyor ve bulduğu sayıyı da yerleştiriyor.\n\nİlk ve ikinci sayı sırasıyla hangi kutulara konur?",
    "secenekler": [
-    "K kutusu",
-    "L kutusu",
-    "M kutusu",
-    "N kutusu"
+    "K ve M",
+    "N ve K",
+    "M ve K",
+    "M ve L"
    ],
    "cevap": "C",
-   "ilke": "Sorular sırayla yanıtlanır.",
+   "ilke": "Bir sayının katsayısı 10'un bir kuvvetiyle çarpılınca, değerin değişmemesi için 10'un üssü aynı ölçüde azaltılır.",
    "veri": "",
-   "sonuc": "0,005 sayısı 1'den büyük olmadığından 3. soruya geçilir. 10<sup>−2</sup> = 0,01'dir ve 0,005 < 0,01 olduğundan yanıt Evet'tir. Sayı M kutusuna konur.",
+   "sonuc": "0,005 < 10<sup>−2</sup> olduğundan ilk sayı M'ye konur. 0,005 · 10<sup>6</sup> = 5000 = 5 · 10<sup>3</sup> olduğundan ikinci sayı K'ye konur.",
    "celdiriciler": {
-    "A": "0,005'i 1'den büyük sanıp 5 · 10<sup>3</sup> gibi yazan öğrenci bunu seçer.",
-    "B": "0,005'i 1'den büyük sanan öğrenci bunu seçer.",
-    "D": "10<sup>−2</sup>'yi 0,001 sanan öğrenci bunu seçer."
+    "A": "Kutuları ters sırada yazar.",
+    "B": "0,005'in 10<sup>−2</sup>'den büyük olduğunu sanır.",
+    "D": "İkinci sayıyı 50 000 bulup 5 · 10<sup>3</sup>'e eşit saymaz."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 2,
+   "surum": 3,
    "belge": {
     "baslik": "Kutulara yerleştirme kuralı",
     "satirlar": [
@@ -2844,7 +2993,10 @@
     ]
    },
    "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG14",
+   "baglam_alani": "sınıflandırma oyunu",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 81,
@@ -2854,24 +3006,24 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir matbaa, haftalık kâğıt ihtiyacını karşılamak için koli hâlinde A4 kâğıdı sipariş edecektir.\n\nKoli etiketi ve sipariş notuna göre matbaanın kaç koli kâğıt sipariş etmesi gerekir?",
+   "kok": "Bir matbaanın bir koli kâğıdının etiketi ve haftalık kullanım notu verilmiştir. Depoda bir önceki haftadan 6 koli kâğıt kalmıştır. Eksik koliler tanesi 1,2 · 10<sup>3</sup> TL'den sipariş ediliyor.\n\nBu hafta sipariş için kaç TL ödenir?",
    "secenekler": [
-    "3",
-    "30",
-    "300",
-    "3000"
+    "2,88 · 10<sup>3</sup>",
+    "2,88 · 10<sup>4</sup>",
+    "3,6 · 10<sup>4</sup>",
+    "3,528 · 10<sup>5</sup>"
    ],
    "cevap": "B",
-   "ilke": "10<sup>m</sup> ile 10<sup>n</sup> çarpılırken üsler toplanır, bölünürken çıkarılır.",
+   "ilke": "Birim çevrilirken 10'un uygun kuvvetiyle çarpılır ya da bölünür; aynı tabanlı kuvvetlerde üsler toplanır ya da çıkarılır.",
    "veri": "",
-   "sonuc": "Bir kolide 10 · 5 · 10<sup>2</sup> = 5 · 10<sup>3</sup> yaprak vardır. 1,5 · 10<sup>5</sup> ÷ (5 · 10<sup>3</sup>) = 0,3 · 10<sup>2</sup> = 30 koli.",
+   "sonuc": "Bir kolide 5000 yaprak vardır; 150 000 ÷ 5000 = 30 koli gerekir. 24 koli sipariş edilir: 24 · 1200 = 28 800 = 2,88 · 10<sup>4</sup> TL.",
    "celdiriciler": {
-    "A": "Üslerin farkını 1 eksik alan öğrenci bunu bulur.",
-    "C": "Kolideki top sayısını hesaba katmayan öğrenci 1,5 · 10<sup>5</sup> ÷ 5 · 10<sup>2</sup> = 300 bulur.",
-    "D": "Üsleri bölmede toplayan, 10 kat fazla bulan öğrenci bunu seçer."
+    "A": "1,2 · 10<sup>3</sup> ifadesini 120 alır.",
+    "C": "Depodaki kolileri düşmez: 30 · 1200 = 36 000.",
+    "D": "Koli ile topu karıştırır, bir kolide 500 yaprak alır."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G68.png",
    "cizim": {
     "tur": "şema",
@@ -2879,34 +3031,38 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak"
+   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "matbaa siparişi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 82,
    "mantik": "K2",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okul kermesinin sonunda kasadaki 50 TL'lik banknotlar, her birinde 10<sup>2</sup> banknot olacak biçimde destelenmiştir.\n\nDestelerdeki toplam para aşağıdakilerden hangisine eşittir?",
+   "kok": "Okul kermesinin sonunda kasadaki 50 TL'lik banknotlar, her birinde 10<sup>2</sup> banknot olacak biçimde destelenmiştir. Bu paranın 3 · 10<sup>3</sup> TL'siyle kermes giderleri ödeniyor, kalanı kütüphaneye bağışlanıyor.\n\nKütüphaneye bağışlanan para kaç TL'dir?",
    "secenekler": [
-    "2 · 10<sup>5</sup>",
-    "20 · 10<sup>2</sup>",
-    "200 · 10<sup>3</sup>",
-    "0,2 · 10<sup>5</sup>"
+    "1,7 · 10<sup>3</sup>",
+    "2,3 · 10<sup>4</sup>",
+    "2 · 10<sup>3</sup>",
+    "1,7 · 10<sup>4</sup>"
    ],
    "cevap": "D",
-   "ilke": "Bir destedeki para 50 · 10<sup>2</sup> TL'dir; deste sayısıyla çarpılır.",
+   "ilke": "Birim çevrilirken 10'un uygun kuvvetiyle çarpılır ya da bölünür; aynı tabanlı kuvvetlerde üsler toplanır ya da çıkarılır.",
    "veri": "",
-   "sonuc": "4 deste · 10<sup>2</sup> banknot · 50 TL = 200 · 10<sup>2</sup> = 20 000 TL = 0,2 · 10<sup>5</sup> TL.",
+   "sonuc": "4 deste 4 · 100 · 50 = 20 000 TL eder. 20 000 − 3000 = 17 000 = 1,7 · 10<sup>4</sup> TL bağışlanır.",
    "celdiriciler": {
-    "A": "Katsayıyı küçültmeden üssü artıran öğrenci bunu seçer.",
-    "B": "Bir desteyi 10 banknot sanan öğrenci bunu seçer.",
-    "C": "Üssü bir fazla yazan öğrenci bunu seçer."
+    "A": "17 000'i yazarken 10'un üssünü bir eksik alır.",
+    "B": "Gideri çıkarmak yerine ekler.",
+    "C": "Yalnız bir destedeki parayı hesaba katar: 5000 − 3000."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G69.png",
    "cizim": {
     "tur": "şema",
@@ -2914,34 +3070,38 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak"
+   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "okul kermesi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 83,
    "mantik": "K5",
-   "kalip": "görselli",
-   "zorluk": "kolay",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Marangoz Rıza Usta'nın şerit metresinde 1 m'lik bölüm ve bu bölümün 1 cm'lik kısmının büyütülmüş hâli gösterilmiştir.\n\nŞerit metreye göre 1 m'nin kaç mm olduğu ve 1 mm'nin kaç m olduğu 10'un kuvvetleriyle sırasıyla aşağıdakilerin hangisinde verilmiştir?",
+   "kok": "Marangoz Rıza Usta'nın şerit metresinde 1 m'lik bölüm ve bu bölümün 1 cm'lik kısmının büyütülmüş hâli gösterilmiştir. Rıza Usta 1 m uzunluğundaki bir çubuğu, her biri 4 mm kalınlığında pullara ayırıyor; kesim payı bırakmıyor.\n\nKaç pul elde eder?",
    "secenekler": [
-    "10<sup>3</sup> ve 10<sup>−3</sup>",
-    "10<sup>3</sup> ve 10<sup>3</sup>",
-    "10<sup>2</sup> ve 10<sup>−2</sup>",
-    "10<sup>−3</sup> ve 10<sup>3</sup>"
+    "2,5 · 10<sup>2</sup>",
+    "2,5 · 10<sup>1</sup>",
+    "4 · 10<sup>3</sup>",
+    "2,5 · 10<sup>3</sup>"
    ],
    "cevap": "A",
-   "ilke": "1 m = 100 cm ve 1 cm = 10 mm ise 1 m = 10<sup>3</sup> mm'dir.",
+   "ilke": "Birim çevrilirken 10'un uygun kuvvetiyle çarpılır ya da bölünür; aynı tabanlı kuvvetlerde üsler toplanır ya da çıkarılır.",
    "veri": "",
-   "sonuc": "1 m = 100 · 10 = 1000 mm = 10<sup>3</sup> mm; 1 mm = 0,001 m = 10<sup>−3</sup> m.",
+   "sonuc": "1 m = 10<sup>2</sup> · 10<sup>1</sup> = 10<sup>3</sup> mm'dir. 1000 ÷ 4 = 250 = 2,5 · 10<sup>2</sup> pul çıkar.",
    "celdiriciler": {
-    "B": "Küçük birimden büyüğe geçişte de pozitif üs kullanan öğrenci bunu seçer.",
-    "C": "Santimetre ile milimetreyi karıştıran öğrenci bunu seçer.",
-    "D": "Sırayı ters kuran öğrenci bunu seçer."
+    "B": "1 m'yi 10<sup>2</sup> mm olarak alır.",
+    "C": "4'e bölmek yerine 4 ile çarpar.",
+    "D": "1 m'yi 10<sup>4</sup> mm olarak alır."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G70.png",
    "cizim": {
     "tur": "şema",
@@ -2949,7 +3109,11 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak"
+   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "marangoz atölyesi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 84,
@@ -3068,29 +3232,29 @@
   {
    "no": 87,
    "mantik": "K9",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kodlama oyununun bu turunda kartların kuralları değişmiştir. Oyuncu Tuna, 0,8 sayısına kartları soldan sağa sırayla uyguluyor.\n\nTuna'nın kart dizisinin sonunda elde ettiği sayı kaçtır?",
+   "kok": "Kodlama oyununda Tuna, 0,8 sayısına kartları soldan sağa sırayla uyguluyor. Bir sonraki denemesinde mavi kartlardan birini çıkarıp yerine kırmızı kart koyuyor ve aynı sayıyla yeniden başlıyor.\n\nTuna ikinci denemenin sonunda hangi sayıyı elde eder?",
    "secenekler": [
-    "0,08",
-    "0,8",
     "8",
-    "80"
+    "800",
+    "8000",
+    "80000"
    ],
    "cevap": "C",
-   "ilke": "Kartların çarpanları çarpılır; üsler toplanır.",
+   "ilke": "Bir sayının katsayısı 10'un bir kuvvetiyle çarpılınca, değerin değişmemesi için 10'un üssü aynı ölçüde azaltılır.",
    "veri": "",
-   "sonuc": "2 kırmızı (10<sup>4</sup>) ve 3 mavi (10<sup>−3</sup>): 0,8 · 10<sup>4</sup> · 10<sup>−3</sup> = 0,8 · 10<sup>1</sup> = 8.",
+   "sonuc": "İkinci denemede 3 kırmızı, 2 mavi kart vardır. Üs 3 · 2 − 2 = 4 olur. 0,8 · 10<sup>4</sup> = 8000 bulunur.",
    "celdiriciler": {
-    "A": "Kırmızı kartı 10 ile çarpan (eski kural) öğrenci 0,8 · 10<sup>−1</sup> = 0,08 bulur.",
-    "B": "Kartların birbirini götürdüğünü sanan öğrenci bunu seçer.",
-    "D": "Bir mavi kartı atlayan öğrenci bunu bulur."
+    "A": "Kart değişimini hesaba katmaz: 0,8 · 10<sup>1</sup> = 8.",
+    "B": "Kırmızı kartı ekler ama mavi kartı çıkarmaz: 0,8 · 10<sup>3</sup> = 800.",
+    "D": "Dizide yalnız bir mavi kart kaldığını sanır: 0,8 · 10<sup>5</sup>."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G74.png",
    "cizim": {
     "tur": "şema",
@@ -3098,7 +3262,11 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak"
+   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "kodlama oyunu",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 88,
@@ -3143,24 +3311,24 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ayvalık'ta zeytin yetiştiren bir üretici, bahçesine ait bilgileri bir karta yazmıştır. 1 ton = 10<sup>3</sup> kg'dır.\n\nBilgi kartına göre bahçeden toplam kaç ton zeytin alınır?",
+   "kok": "Ayvalık'ta zeytin yetiştiren bir üretici, bahçesine ait bilgileri bir karta yazmıştır. Zeytinlerin tamamını sıktırıyor ve her 5 kg zeytinden 1 kg yağ alıyor. Yağı, her birine 10<sup>1</sup> kg konan tenekelere dolduruyor.\n\nÜretici kaç teneke yağ elde eder?",
    "secenekler": [
-    "0,9",
-    "9",
-    "90",
-    "900"
+    "18",
+    "180",
+    "900",
+    "1800"
    ],
    "cevap": "B",
-   "ilke": "Alan dekara çevrilir, dekar başına ürünle çarpılır.",
+   "ilke": "Birim çevrilirken 10'un uygun kuvvetiyle çarpılır ya da bölünür; aynı tabanlı kuvvetlerde üsler toplanır ya da çıkarılır.",
    "veri": "",
-   "sonuc": "1,8 · 10<sup>4</sup> ÷ 10<sup>3</sup> = 18 dekar; 18 · 5 · 10<sup>2</sup> = 9000 kg = 9 ton.",
+   "sonuc": "Bahçe 18 dekardır; 18 · 500 = 9000 kg zeytin alınır. 9000 ÷ 5 = 1800 kg yağ, 1800 ÷ 10 = 180 teneke eder.",
    "celdiriciler": {
-    "A": "kg'ı tona çevirirken 10<sup>4</sup>'e bölen öğrenci bunu bulur.",
-    "C": "Alanı dekara çevirirken 10<sup>2</sup>'ye bölen öğrenci bunu bulur.",
-    "D": "kg'ı tona çevirirken 10'a bölen öğrenci bunu bulur."
+    "A": "Alanı 1,8 dekar bulur, zeytini 900 kg alır.",
+    "C": "Zeytinin tamamını yağ sayar: 9000 ÷ 10 = 900.",
+    "D": "Yağ miktarını tenekelere bölmeden yazar."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G76.png",
    "cizim": {
     "tur": "şema",
@@ -3168,34 +3336,38 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak"
+   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "zeytin bahçesi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 90,
    "mantik": "K2",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir lojistik firmasının tırına yüklenen paletlerin bilgileri yük listesinde yer almaktadır.\n\nYük listesine göre tırdaki toplam yükün gram cinsinden yazılışı aşağıdakilerden hangisidir?",
+   "kok": "Bir tıra yüklenen paletlerin bilgileri yük listesinde yer almaktadır. Paletlerde yalnız beton harcı torbaları vardır; paletlerin kendi kütlesi listeye katılmamıştır. Bir torbanın kütlesi 2,5 · 10<sup>4</sup> g'dır.\n\nTırda kaç torba vardır?",
    "secenekler": [
-    "9,6 · 10<sup>3</sup>",
-    "9,6 · 10<sup>6</sup>",
-    "96 · 10<sup>3</sup>",
-    "9,6 · 10<sup>9</sup>"
+    "32",
+    "384",
+    "3840",
+    "38400"
    ],
    "cevap": "B",
-   "ilke": "1 kg = 10<sup>3</sup> g'dır; çarpmada üsler toplanır.",
+   "ilke": "Birim çevrilirken 10'un uygun kuvvetiyle çarpılır ya da bölünür; aynı tabanlı kuvvetlerde üsler toplanır ya da çıkarılır.",
    "veri": "",
-   "sonuc": "12 · 8 · 10<sup>2</sup> = 96 · 10<sup>2</sup> = 9600 kg = 9,6 · 10<sup>3</sup> kg = 9,6 · 10<sup>6</sup> g.",
+   "sonuc": "Yük 12 · 800 = 9600 kg = 9,6 · 10<sup>6</sup> g'dır. 9 600 000 ÷ 25 000 = 384 torba bulunur.",
    "celdiriciler": {
-    "A": "Toplam yükü kilogram cinsinden bırakan öğrenci bunu seçer.",
-    "C": "Kilogramı grama çevirirken 10<sup>1</sup> ile çarpan öğrenci bunu seçer.",
-    "D": "Grama çevirirken 10<sup>6</sup> ile çarpan öğrenci bunu seçer."
+    "A": "Yalnız bir paletteki torbaları bulur: 800 000 ÷ 25 000.",
+    "C": "2,5 · 10<sup>4</sup> ifadesini 2500 alır.",
+    "D": "2,5 · 10<sup>4</sup> ifadesini 250 alır."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.2.4/M8124_G77.png",
    "cizim": {
     "tur": "şema",
@@ -3203,7 +3375,11 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak"
+   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "tır yükü",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 91,
@@ -3510,117 +3686,130 @@
   {
    "no": 99,
    "mantik": "K4",
-   "kalip": "",
+   "kalip": "bağlam",
    "zorluk": "orta",
    "uyaran": "yok",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir okul kütüphanesinde 0,25 · 10<sup>4</sup> kitap vardı. Bunlardan 15 · 10<sup>2</sup> tanesi yeni binaya taşındı.\n\nEski binada kalan kitap sayısı aşağıdakilerden hangisidir?",
+   "kok": "Bir okul kütüphanesinde 0,25 · 10<sup>4</sup> kitap vardı. Bunlardan 15 · 10<sup>2</sup> tanesi yeni binaya taşındı. Ertesi hafta bir yayınevi eski binadaki kütüphaneye 0,05 · 10<sup>4</sup> kitap bağışladı.\n\nEski binadaki kitap sayısı kaç oldu?",
    "secenekler": [
-    "10<sup>1</sup>",
-    "10<sup>2</sup>",
-    "10<sup>3</sup>",
-    "10<sup>4</sup>"
+    "1,5 · 10<sup>2</sup>",
+    "5 · 10<sup>2</sup>",
+    "1,5 · 10<sup>3</sup>",
+    "4,5 · 10<sup>3</sup>"
    ],
    "cevap": "C",
-   "ilke": "Her ifadenin değeri bulunup çıkarılır.",
+   "ilke": "Birim çevrilirken 10'un uygun kuvvetiyle çarpılır ya da bölünür; aynı tabanlı kuvvetlerde üsler toplanır ya da çıkarılır.",
    "veri": "",
-   "sonuc": "0,25 · 10<sup>4</sup> = 2500; 15 · 10<sup>2</sup> = 1500. 2500 − 1500 = 1000 = 10<sup>3</sup>.",
+   "sonuc": "2500 − 1500 = 1000 kitap kalır. 1000 + 500 = 1500 = 1,5 · 10<sup>3</sup> kitap olur.",
    "celdiriciler": {
-    "A": "Sonuçtaki sıfırları yanlış sayan öğrenci bunu seçer.",
-    "B": "Üsleri çıkaran (4 − 2) öğrenci bunu seçer.",
-    "D": "Yalnız ilk ifadenin üssünü yazan öğrenci bunu seçer."
+    "A": "1500'ü yazarken 10'un üssünü bir eksik alır.",
+    "B": "Bağışlanan kitapları eklemek yerine çıkarır.",
+    "D": "Taşınan kitapları da ekler: 2500 + 1500 + 500."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 1,
-   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak"
+   "surum": 2,
+   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "kütüphane taşınması",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 100,
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 2,
+   "surum": 3,
    "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
-   "kurgu": "KG2",
-   "kalip": "",
-   "zorluk": "kolay",
-   "baglam": false,
-   "baglam_alani": "",
+   "kurgu": "KG15",
+   "kalip": "bağlam",
+   "zorluk": "orta",
+   "baglam": true,
+   "baglam_alani": "tuz örnekleri",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Bir tuz örneğinin kütlesi 0,0802 g ölçülmüştür. Deneyde 8 · 10<sup>−2</sup> g tuz gerekiyor.\n\nÖrnekteki fazla tuz kaç gramdır?",
-   "ilke": "Rakamın virgülden sonraki sırası, 10'un negatif üssünü verir.",
+   "kok": "Bir deneyde her örnekte 8 · 10<sup>−2</sup> g tuz bulunması gerekiyor. Tartılan örneklerin her birinde ise 0,0802 g tuz vardır. Laborant, 10<sup>2</sup> örneğin hepsinden fazla tuzu alıp bir kapta topluyor.\n\nKapta kaç gram tuz birikir?",
+   "ilke": "Birim çevrilirken 10'un uygun kuvvetiyle çarpılır ya da bölünür; aynı tabanlı kuvvetlerde üsler toplanır ya da çıkarılır.",
    "veri": "",
-   "sonuc": "8 · 10<sup>−2</sup> = 0,08'dir. 0,0802 − 0,0800 = 0,0002 olur. 2, virgülden sonra 4. basamaktadır: 2 · 10<sup>−4</sup> g.",
+   "sonuc": "Bir örnekte 0,0802 − 0,08 = 0,0002 g fazla tuz vardır. 0,0002 · 10<sup>2</sup> = 0,02 = 2 · 10<sup>−2</sup> g birikir.",
    "secenekler": [
-    "2 · 10<sup>−3</sup>",
-    "2 · 10<sup>−2</sup>",
     "2 · 10<sup>−4</sup>",
-    "2 · 10<sup>−5</sup>"
+    "2 · 10<sup>−1</sup>",
+    "2 · 10<sup>−2</sup>",
+    "2 · 10<sup>−6</sup>"
    ],
    "cevap": "C",
    "celdiriciler": {
-    "A": "2'nin önündeki sıfırlardan birini saymaz, 0,002 yazar.",
-    "B": "0,0802'yi onda birler basamağına yuvarlar: 0,1 − 0,08.",
-    "D": "Virgülden önceki sıfırı da basamak sayar."
-   }
+    "A": "Yalnız bir örnekteki fazla tuzu yazar.",
+    "B": "0,0802'yi 0,082 okur, fazlayı 0,002 g bulur.",
+    "D": "Örnek sayısı olan 10<sup>2</sup> ile çarpmak yerine böler."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 101,
    "mantik": "K2",
-   "kalip": "",
+   "kalip": "bağlam",
    "zorluk": "orta",
    "uyaran": "yok",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir mikroskop, incelenen cismi 10<sup>3</sup> kat büyütülmüş gösteriyor. Ekranda 45 mm uzunluğunda görünen bir hücrenin gerçek uzunluğu hesaplanacaktır.\n\nHücrenin gerçek uzunluğu kaç mm'dir?",
+   "kok": "Bir mikroskop, incelenen cismi 10<sup>3</sup> kat büyütülmüş gösteriyor. Ekranda bir hücrenin uzunluğu 45 mm görünüyor. Aynı büyüklükteki 10<sup>2</sup> hücre uç uca dizilirse bir zincir oluşuyor.\n\nBu zincirin gerçek uzunluğu kaç milimetredir?",
    "secenekler": [
-    "0,0045",
-    "0,045",
     "0,45",
-    "45 000"
+    "4,5",
+    "45",
+    "4500"
    ],
    "cevap": "B",
-   "ilke": "a · 10<sup>3</sup> = 45 ise a = 45 · 10<sup>−3</sup>'tür.",
+   "ilke": "Birim çevrilirken 10'un uygun kuvvetiyle çarpılır ya da bölünür; aynı tabanlı kuvvetlerde üsler toplanır ya da çıkarılır.",
    "veri": "",
-   "sonuc": "Gerçek uzunluk · 10<sup>3</sup> = 45 olduğundan gerçek uzunluk 45 · 10<sup>−3</sup> = 0,045 mm'dir.",
+   "sonuc": "Bir hücrenin gerçek uzunluğu 45 · 10<sup>−3</sup> = 0,045 mm'dir. 0,045 · 10<sup>2</sup> = 4,5 mm bulunur.",
    "celdiriciler": {
-    "A": "Virgülü 4 basamak kaydıran öğrenci bunu bulur.",
-    "C": "Virgülü 2 basamak kaydıran öğrenci bunu bulur.",
-    "D": "Bölmek yerine çarpan öğrenci bunu bulur."
+    "A": "Zincirde 10 hücre olduğunu düşünür: 0,045 · 10.",
+    "C": "Mikroskobun 10<sup>2</sup> kat büyüttüğünü sanır.",
+    "D": "Büyütmeyi hesaba katmaz, ekrandaki uzunluğu kullanır."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 1,
-   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak"
+   "surum": 2,
+   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "mikroskop",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 102,
    "mantik": "K2",
-   "kalip": "",
+   "kalip": "bağlam",
    "zorluk": "orta",
    "uyaran": "yok",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir kimya deneyinde kullanılan çözeltinin hacmi 0,075 L'dir. Laborant bu değeri 7,5 · 10<sup>n</sup> L biçiminde yazmak istiyor.\n\nn kaçtır?",
+   "kok": "Bir laborant, hacmi 0,075 L olan çözeltiyi defterine 7,5 · 10<sup>m</sup> L biçiminde yazıyor. Sonra aynı çözeltiden bir o kadar daha hazırlayıp birleştiriyor ve toplam hacmi 1,5 · 10<sup>n</sup> L biçiminde yazıyor.\n\nm + n toplamı kaçtır?",
    "secenekler": [
+    "−4",
     "−3",
-    "−2",
-    "2",
+    "−1",
     "3"
    ],
    "cevap": "B",
-   "ilke": "Virgül sola kaydırılıyorsa üs negatiftir.",
+   "ilke": "Bir sayının katsayısı 10'un bir kuvvetiyle çarpılınca, değerin değişmemesi için 10'un üssü aynı ölçüde azaltılır.",
    "veri": "",
-   "sonuc": "7,5'ten 0,075'e virgül 2 basamak sola kayar: n = −2.",
+   "sonuc": "0,075 = 7,5 · 10<sup>−2</sup> ve 0,15 = 1,5 · 10<sup>−1</sup> olur. m + n = −2 + (−1) = −3 bulunur.",
    "celdiriciler": {
-    "A": "Sıfırları ve virgülü birlikte sayan öğrenci bunu seçer.",
-    "C": "Üssün işaretini unutan öğrenci bunu seçer.",
-    "D": "Rakam sayısını sayan öğrenci bunu seçer."
+    "A": "n'yi m'ye eşit alır: −2 + (−2) = −4.",
+    "C": "Yalnız toplam hacmin üssünü yazar.",
+    "D": "Üslerin negatif olduğunu gözden kaçırır."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 1,
-   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak"
+   "surum": 2,
+   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
+   "kurgu": "KG6",
+   "baglam_alani": "çözelti hacmi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 103,
@@ -3713,12 +3902,12 @@
   {
    "no": 106,
    "mantik": "K7",
-   "kalip": "",
+   "kalip": "bağlam",
    "zorluk": "orta",
    "uyaran": "yok",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Üç bakteri türünün boyları a = 0,3 · 10<sup>−1</sup> mm, b = 3 · 10<sup>−3</sup> mm ve c = 300 · 10<sup>−3</sup> mm olarak ölçülmüştür.\n\nBakteri boylarının küçükten büyüğe sıralanışı aşağıdakilerden hangisidir?",
+   "kok": "Üç bakteri türünün boyları a = 0,3 · 10<sup>−1</sup> mm, b = 3 · 10<sup>−3</sup> mm ve c = 300 · 10<sup>−3</sup> mm olarak ölçülmüştür. a türünden 5, b türünden 4 · 10<sup>1</sup>, c türünden 1 bakteri ayrı sıralarda uç uca diziliyor.\n\nSıraların uzunlukları küçükten büyüğe hangisinde verilmiştir?",
    "secenekler": [
     "a < b < c",
     "c < a < b",
@@ -3726,17 +3915,21 @@
     "b < c < a"
    ],
    "cevap": "C",
-   "ilke": "Sayılar hesaplanıp karşılaştırılır.",
+   "ilke": "Bir sayının katsayısı 10'un bir kuvvetiyle çarpılınca, değerin değişmemesi için 10'un üssü aynı ölçüde azaltılır.",
    "veri": "",
-   "sonuc": "a = 0,03 mm; b = 0,003 mm; c = 0,3 mm. b < a < c.",
+   "sonuc": "a sırası 5 · 0,03 = 0,15 mm, b sırası 40 · 0,003 = 0,12 mm, c sırası 0,3 mm'dir. b < a < c bulunur.",
    "celdiriciler": {
-    "A": "Katsayıya göre sıralayan öğrenci bunu seçer.",
-    "B": "Katsayısı büyük olanı küçük sanan öğrenci bunu seçer.",
-    "D": "a ile c'yi karıştıran öğrenci bunu seçer."
+    "A": "b'nin boyunu 0,005 mm alır, sırasını 0,2 mm bulur.",
+    "B": "Boylara bakmaz, bakteri sayılarına göre sıralar.",
+    "D": "a'nın boyunu 0,3 mm alır, sırasını 1,5 mm bulur."
    },
    "ogrenme_ciktisi": "M.8.1.2.4 Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder.",
-   "surum": 1,
-   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak"
+   "surum": 2,
+   "kaynak": "Program M.8.1.2.4 · Verilen bir sayıyı 10'un farklı tam sayı kuvvetlerini kullanarak ifade eder. — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "bakteri sıraları",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 107,
