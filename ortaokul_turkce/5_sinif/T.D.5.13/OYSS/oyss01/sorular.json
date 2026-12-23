@@ -59,40 +59,45 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okul bahçesinde kompost yapımını anlatan videodan sonra öğretmen, videonun anahtar kelimelerini aşağıdaki şemada göstermiştir.",
+   "kok": "Çevreyle ilgili bir haber filminden bu kare alınmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Şemadaki anahtar kelimeleri sürecin sırasına göre yazınız.",
-     "beklenen": "mutfak atıkları → kompost kutusu → çürüme → gübre → bahçe",
-     "puan": 6
+     "kok": "<b>Haberin üç anahtar kelimesini tahmin ediniz ve her birini karedeki bir ayrıntıya dayandırınız.</b>",
+     "beklenen": "Örnek: yangın (kararmış ağaç gövdeleri), fidan (çukurlara dikilmiş küçük ağaçlar), dikim (fidanların yanındaki kürek ve sulama kabı). “Orman” ve “yeniden yeşertme” de kabul edilir. Kısmi puan: Her doğru anahtar kelime 1 puan, dayandığı ayrıntı 1 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: yangın (kararmış ağaç gövdeleri), fidan (çukurlara dikilmiş küçük ağaçlar), dikim (fidanların yanındaki kürek ve sulama kabı). “Orman” ve “yeniden yeşertme” de kabul edilir.",
+      "kismi": "Her doğru anahtar kelime 1 puan, dayandığı ayrıntı 1 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Şemanın, videonun anahtar kelimelerini belirlemeye nasıl yardım ettiğini yazınız.",
-     "beklenen": "Şema konunun aşamalarını sırayla gösterir; her kutu bir anahtar kelimedir; oklar sözcükler arasındaki ilişkiyi gösterir.",
-     "puan": 6
+     "kok": "<b>Bu anahtar kelimelerden en az ikisini kullanarak habere bir başlık yazınız ve başlığınızın neden uygun olduğunu açıklayınız.</b>",
+     "beklenen": "Örnek: “Yanan Ormana Fidan Eli”. Uygundur; çünkü hem geçmişteki yangını hem de bugün yapılan dikimi anlatır. Kısmi puan: Başlık 3 puan, açıklama 3 puandır; yalnız bir anahtar kelime içeren başlık 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Yanan Ormana Fidan Eli”. Uygundur; çünkü hem geçmişteki yangını hem de bugün yapılan dikimi anlatır.",
+      "kismi": "Başlık 3 puan, açıklama 3 puandır; yalnız bir anahtar kelime içeren başlık 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) mutfak atıkları → kompost kutusu → çürüme → gübre → bahçe; b) Şema konunun aşamalarını sırayla gösterir; her kutu bir anahtar kelimedir; oklar sözcükler arasındaki ilişkiyi gösterir.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da doğru sıra 6 puan (her yanlış yer 1 puan düşer); b'de açıklama 6 puan.",
-    "sifir": "Şema okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "şema",
-    "tarif": "Süreç şeması: Mutfak atıkları → Kompost kutusu → Çürüme (solucanlar, nem) → Gübre → Bahçe.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "matplotlib (B)"
+    "cizen": "Claude (kodla çizim) + belge.py"
    },
    "kod": "T5_D13_OYSS_02",
    "ogrenme_ciktisi": "T.D.5.13. Dinlediğinin/izlediğinin anahtar kelimelerini belirlemeye yönelik çözümleme yapabilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin anahtar kelimeleri",
    "no": 2,
-   "gorsel": "gorseller/T5_D13_OYSS_02.png"
+   "gorsel": "gorseller/T5_D13_OYSS_02_v2.png",
+   "gorsel_islev": "Anahtar kelimelerin dayanağı yalnız karededir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",

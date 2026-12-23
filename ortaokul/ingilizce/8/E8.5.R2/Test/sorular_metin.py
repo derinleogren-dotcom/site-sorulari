@@ -75,7 +75,7 @@ Q("Ekran mesajı", "orta", "resim",
 
 # 9
 Q("İstatistik", "orta", "metin",
-  "\"A new survey shows that teenagers in Turkey spend about 6 hours online every day. Adults spend about 4 hours. Children under 10 spend about 2 hours.\"\n**How long do ADULTS spend online every day?**",
+  "\"A new survey shows that teenagers in Türkiye spend about 6 hours online every day. Adults spend about 4 hours. Children under 10 spend about 2 hours.\"\n**How long do ADULTS spend online every day?**",
   "About four hours",
   [("About six hours", "Gençler."), ("About two hours", "10 yaş altı."), ("About ten hours", "Yok.")],
   "Özel bilgi.", "Yetişkin 4.", "Dört saat.", g=None, beceri="bilgi tarama")

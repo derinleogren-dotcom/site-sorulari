@@ -1,4 +1,4 @@
-KOD="FB.7.3.8"; AD="Boşaltım sistemini oluşturan yapı ve organların görevlerini açıklayabilme"
+KOD="FB.7.3.8"; AD="Boşaltım sistemini oluşturan yapı ve organları model üzerinde bilimsel olarak gözlemleyebilme"
 from ciz import *
 import textwrap
 import matplotlib.patches as mp

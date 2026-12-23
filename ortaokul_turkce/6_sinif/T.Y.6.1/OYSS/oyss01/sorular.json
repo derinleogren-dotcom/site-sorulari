@@ -105,40 +105,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Grafikte Sude'nin 50 dakikalık bir yazma çalışmasında aşamalara ayırdığı süreler (dakika) verilmiştir.",
+   "kok": "Bir gezi dergisi, bu yeri tanıtan kısa bir yazı istemektedir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Sude'nin planlama ile gözden geçirmeye ayırdığı toplam süreyi yazınız.",
-     "beklenen": "3 + 4 = 7 dakika",
-     "puan": 6
+     "kok": "<b>Yazının gelişme bölümünde anlatılabilecek üç ayrıntıyı fotoğraftan seçerek yazınız.</b>",
+     "beklenen": "Örnek: Renkli kapılı kayıkhaneler, kayığını boyayan usta, iskelede balık bekleyen kediler, ağların asılı olduğu ip, kıyıya bakan tepedeki kale (üçü yeterlidir). Kısmi puan: Her doğru ayrıntı 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Renkli kapılı kayıkhaneler, kayığını boyayan usta, iskelede balık bekleyen kediler, ağların asılı olduğu ip, kıyıya bakan tepedeki kale (üçü yeterlidir).",
+      "kismi": "Her doğru ayrıntı 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Sude'nin süre dağılımını değerlendirip ona bir öneri yazınız.",
-     "beklenen": "Örnek: Sürenin büyük bölümünü (35 dk) taslağa ayırmış, planlama ve gözden geçirmeye çok az zaman bırakmıştır. Taslaktan 10 dakika alıp planlamaya ve gözden geçirmeye aktarmalıdır.",
-     "puan": 6
+     "kok": "<b>Bu ayrıntıları anlatma sıranızı ve nedenini yazınız.</b>",
+     "beklenen": "Seçilen ayrıntıların sırası ve bu sıranın nedeni. Örnek: “Önce tepedeki kaleyi, sonra kayıkhaneleri, en son boya yapan ustayı anlatırım; çünkü okuru uzaktan yakına götürmek isterim.” Kısmi puan: Yalnız sırayı yazan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Seçilen ayrıntıların sırası ve bu sıranın nedeni. Örnek: “Önce tepedeki kaleyi, sonra kayıkhaneleri, en son boya yapan ustayı anlatırım; çünkü okuru uzaktan yakına götürmek isterim.”",
+      "kismi": "Yalnız sırayı yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 3 + 4 = 7 dakika; b) Örnek: Sürenin büyük bölümünü (35 dk) taslağa ayırmış, planlama ve gözden geçirmeye çok az zaman bırakmıştır. Taslaktan 10 dakika alıp planlamaya ve gözden geçirmeye aktarmalıdır.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b'de dengesizliği belirleme 3, uygulanabilir öneri 3 puan.",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Sütun grafik: Sude'nin 50 dakikası: planlama 3, taslak 35, gözden geçirme 4, düzeltme 4, temize çekme 4.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "Claude (kodla çizim) + belge.py"
    },
    "kod": "T6_Y1_OYSS_03",
    "ogrenme_ciktisi": "T.Y.6.1. Yazma sürecini yönetebilme",
    "hafta": "1. Tema Dilimizin Zenginliği · 1-18. hafta · yazma sürecini yönetme",
    "no": 3,
-   "gorsel": "gorseller/T6_Y1_OYSS_03.png"
+   "gorsel": "gorseller/T6_Y1_OYSS_03_v2.png",
+   "gorsel_islev": "Çözüm için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",

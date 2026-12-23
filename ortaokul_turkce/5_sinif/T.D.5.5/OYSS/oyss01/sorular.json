@@ -10,43 +10,48 @@
   {
    "tur": "açık uçlu",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "sahne",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Akşam haberlerinde okunan bir haberin dökümü aşağıdaki kartta verilmiştir.",
+   "kok": "Bir haber videosunun bu karesinde muhabir şöyle demektedir: “Bu sabah iskelede unutulan eski bir sandığın içinden üç yavru kedi çıktı. Kedileri, balık tutmaya gelen iki kardeş buldu.”",
    "parts": [
     {
      "label": "a",
-     "kok": "Haberdeki olayın ne olduğunu, nerede ve ne zaman yaşandığını yazınız.",
-     "beklenen": "Karaya vuran yavru yunusun yeniden denize bırakılması; Muğla'daki bir koyda; geçen cumartesi",
-     "puan": 6
+     "kok": "<b>Muhabirin sözlerinden “Ne bulundu?”, “Nerede bulundu?” ve “Kim buldu?” sorularının yanıtlarını yazınız.</b>",
+     "beklenen": "Üç yavru kedi bulundu; iskelede, eski bir sandığın içinde bulundu; balık tutmaya gelen iki kardeş buldu. Kısmi puan: Her doğru yanıt 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Üç yavru kedi bulundu; iskelede, eski bir sandığın içinde bulundu; balık tutmaya gelen iki kardeş buldu.",
+      "kismi": "Her doğru yanıt 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Yunusu kimlerin kurtardığını ve yunusun neden kıyıda kaldığını yazınız.",
-     "beklenen": "Balıkçı Ahmet Usta ve arkadaşları; dalgaların etkisiyle sığ suya sürüklendiği için",
-     "puan": 6
+     "kok": "<b>Karede görülen ama muhabirin söylemediği iki bilgiyi yazınız.</b>",
+     "beklenen": "Örnek: Kedilerden biri siyahtır; iskelede martılar vardır; sandığın yanında oltalar ve kova vardır; arkada bir yelkenli vardır (ikisi yeterlidir). Kısmi puan: Her doğru bilgi 3 puandır; karede görülmeyen tahminler puan almaz.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Kedilerden biri siyahtır; iskelede martılar vardır; sandığın yanında oltalar ve kova vardır; arkada bir yelkenli vardır (ikisi yeterlidir).",
+      "kismi": "Her doğru bilgi 3 puandır; karede görülmeyen tahminler puan almaz.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Karaya vuran yavru yunusun yeniden denize bırakılması; Muğla'daki bir koyda; geçen cumartesi; b) Balıkçı Ahmet Usta ve arkadaşları; dalgaların etkisiyle sığ suya sürüklendiği için",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her bilgi 2 puan; b'de kişiler 3, neden 3 puan.",
-    "sifir": "Bilgiler metinden çıkarılamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Haber dökümü kartı: geçen cumartesi Muğla'daki bir koyda karaya vuran yavru yunus, balıkçı Ahmet Usta ve arkadaşlarının yardımıyla yeniden denize bırakıldı; uzmanlar yunusun dalgaların etkisiyle sığ suya sürüklendiğini açıkladı.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "kompoze kart (B)"
+    "cizen": "Claude (kodla çizim) + belge.py"
    },
    "kod": "T5_D5_OYSS_01",
    "ogrenme_ciktisi": "T.D.5.5. Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · dinlediğinin/izlediğinin yüzey anlamı",
    "no": 1,
-   "gorsel": "gorseller/T5_D5_OYSS_01.png"
+   "gorsel": "gorseller/T5_D5_OYSS_01_v2.png",
+   "gorsel_islev": "İkinci bölümün yanıtı yalnız karededir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",

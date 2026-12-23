@@ -545,36 +545,38 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Sınıf kitaplığındaki kitapların adları kartlara yazıldı. Kitaplar \"bilgi aramak için başvurulan kitaplar\" ve \"keyif için okunan kitaplar\" diye ikiye ayrılacak.\n\n<b>Kartlardaki kitaplardan hangilerinin tamamı \"bilgi aramak için başvurulan kitaplar\" grubundadır?</b>",
+   "kok": "Kamp hikâyesinin resmindeki eşyalar kullanıldıkları işe göre gruplanacaktır.\n\n<b><u>Yalnız aydınlatmak</u> için kullanılan eşyalar hangileridir?</b>",
    "secenekler": [
-    "Uzay Kedisi, Şiirlerle Dört Mevsim, Keloğlan Masalları",
-    "Türkçe Sözlük, Türkiye Atlası, Çocuk Ansiklopedisi",
-    "Türkçe Sözlük, Keloğlan Masalları, Türkiye Atlası",
-    "Şiirlerle Dört Mevsim, Çocuk Ansiklopedisi"
+    "Yanan kamp ateşi ve dalda asılı lamba",
+    "Asılı lamba ve kütükteki kafa feneri",
+    "Tencere ve kütükteki kafa feneri",
+    "Uyku tulumu ve kamp ateşi"
    ],
    "cevap": "B",
-   "ilke": "Kitaplar kullanım amacına göre gruplanabilir.",
-   "veri": "Sözlük, atlas ve ansiklopedi bilgi aramak için başvurulan kaynaklardır.",
-   "sonuc": "Doğru cevap B'dir.",
+   "ilke": "“Yalnız” sözcüğü önemlidir; birden çok işe yarayan unsur o gruba alınmaz.",
+   "sonuc": "Dalda asılı lamba ile kütükteki kafa feneri sadece ışık verir. Kamp ateşi hem ışık verir hem ısıtır hem de üzerindeki tencereyi kaynatır. Uyku tulumu ve tencerenin aydınlatmayla ilgisi yoktur. Doğru cevap B'dir.",
    "celdiriciler": {
-    "A": "Ters grup: hepsi keyif için okunan kitaplardır.",
-    "C": "Karışık grup: masal kitabı keyif için okunur.",
-    "D": "Karışık grup: şiir kitabı keyif için okunur."
+    "A": "Ateşin de ışık vermesine bakar; ateşin üstünde tencere vardır, ateş yemek pişirmek için de yakılmıştır.",
+    "C": "Ateşe yakın olan tencereyi ışıkla ilgili sanır; tencere yemek pişirmeye yarar.",
+    "D": "Gece kullanılan eşyaları seçer; uyku tulumu ısınmak içindir, ışık vermez."
    },
    "beceri": "gruplama",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K2 belirleme",
-   "gorsel": "gorseller/T5_O11_013.png",
+   "gorsel": "gorseller/T5_O11_013_v2.png",
    "cizim": {
-    "tur": "kart",
-    "tarif": "Sınıf kitaplığındaki sekiz kitabın ad kartları",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "Claude (kodla çizim) + belge.py"
    },
    "no": 13,
    "kod": "T5_O11_013",
    "ogrenme_ciktisi": "T.O.5.11. Metindeki unsurları sınıflandırabilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · metindeki unsurları sınıflandırma"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · metindeki unsurları sınıflandırma",
+   "kurgu": "KG1",
+   "baglam_alani": "kamp alanı",
+   "gorsel_islev": "Eşyaların nerede ve nasıl kullanıldığı yalnız resimdedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "orta",
