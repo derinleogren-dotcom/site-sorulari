@@ -50,22 +50,22 @@
   {
    "no": 2,
    "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
-   "surum": 4,
+   "surum": 5,
    "eski_no": 4,
    "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
-   "kurgu": "KG8",
-   "kalip": "grafikli+bağlam",
+   "kurgu": "KG15",
+   "kalip": "bağlam+grafikli",
    "zorluk": "orta",
    "baglam": true,
    "baglam_alani": "kan merkezi",
    "kok_tipi": "olumlu",
    "uyaran": "grafik",
-   "kok": "Bir kan merkezine üç günde yapılan bağışlar kan gruplarına göre grafikte gösterilmiştir. Merkez, 0 grubundan 50 ünite toplamayı hedeflemektedir.\n\nHedefe ulaşmak için kaç ünite daha 0 grubu gerekir?",
-   "ilke": "Önce ilgili veri grubunun üç günlük toplamı bulunur.",
+   "kok": "Bir kan merkezine üç günde yapılan bağışlar kan gruplarına göre grafikte gösterilmiştir. Merkez, cuma akşamına kadar 0 grubundan 75 ünite toplamak istiyor. Perşembe günü 0 grubundan, çarşamba günündekinden 4 ünite fazla bağış geliyor.\n\nHedefe tam ulaşmak için cuma günü kaç ünite 0 grubu bağış gerekir?",
+   "ilke": "Grafikte önce gösterge ve ölçek okunur; istenen gruba ait değerler ayrı ayrı alınıp işleme geçilir.",
    "veri": "",
-   "sonuc": "0 grubu: 10 + 12 + 14 = 36 ünite. 50 − 36 = 14.",
+   "sonuc": "0 grubu bağışları 10, 12 ve 14 ünitedir. Perşembe 14 + 4 = 18 ünite gelir. Toplam 54 olur; 75 − 54 = 21 ünite gerekir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
    "gorsel": "gorseller/002_sutun.svg",
    "cizim": {
@@ -75,17 +75,18 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "secenekler": [
-    "8",
-    "14",
-    "19",
-    "36"
+    "18",
+    "21",
+    "25",
+    "39"
    ],
    "cevap": "B",
    "celdiriciler": {
-    "A": "B grubunun toplamını hedeften çıkarır: 50 − 42.",
-    "C": "A grubunun toplamını hedeften çıkarır: 50 − 31.",
-    "D": "Toplanan miktarı eksik miktar sanır."
-   }
+    "A": "Cuma yerine perşembe gelen bağışı yazar.",
+    "C": "Perşembe gelen bağışı çarşambayla aynı, 14 alır.",
+    "D": "Perşembe gelen bağışı toplama katmaz: 75 − 36."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 3,
@@ -584,22 +585,22 @@
   {
    "no": 16,
    "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
-   "surum": 4,
+   "surum": 5,
    "eski_no": 14,
    "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K2",
-   "kurgu": "KG8",
-   "kalip": "grafikli+bağlam",
-   "zorluk": "kolay",
+   "kurgu": "KG15",
+   "kalip": "bağlam+grafikli",
+   "zorluk": "orta",
    "baglam": true,
    "baglam_alani": "güreş turnuvası",
    "kok_tipi": "olumlu",
    "uyaran": "grafik",
-   "kok": "Üç ülkenin bir güreş turnuvasında kazandığı madalyalar sütun grafiğinde gösterilmiştir.\n\nHangi ülkenin altın madalyası bronz madalyasından fazladır?",
-   "ilke": "Aynı ülkenin iki sütunu karşılaştırılır.",
+   "kok": "Üç ülkenin bir güreş turnuvasında kazandığı madalyalar sütun grafiğinde gösterilmiştir. Takım sıralamasında altın madalya 3 puan, gümüş madalya 2 puan, bronz madalya 1 puan değerindedir.\n\nEn çok puan alan ülke ile en az puan alan ülke arasında kaç puan fark vardır?",
+   "ilke": "Grafikte önce gösterge ve ölçek okunur; istenen gruba ait değerler ayrı ayrı alınıp işleme geçilir.",
    "veri": "",
-   "sonuc": "Türkiye 6 altın, 3 bronz. İran 4 altın, 5 bronz. Gürcistan 2 altın, 7 bronz.",
+   "sonuc": "Türkiye 6 · 3 + 5 · 2 + 3 = 31, İran 4 · 3 + 3 · 2 + 5 = 23, Gürcistan 2 · 3 + 4 · 2 + 7 = 21 puan alır. 31 − 21 = 10 bulunur.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
    "gorsel": "gorseller/016_sutun.svg",
    "cizim": {
@@ -609,17 +610,18 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "secenekler": [
-    "Türkiye",
-    "Türkiye ve İran",
-    "Gürcistan",
-    "İran"
+    "10",
+    "14",
+    "21",
+    "31"
    ],
    "cevap": "A",
    "celdiriciler": {
-    "B": "Altın ile gümüşü karşılaştırır, bronza bakmaz.",
-    "C": "En çok bronzu olan ülkeyi seçer.",
-    "D": "İran'da iki sayının 4 – 5 olduğunu ters okur."
-   }
+    "B": "Puan yerine birinci ülkenin madalyalarını sayar.",
+    "C": "Fark yerine sonuncu ülkenin puanını yazar.",
+    "D": "Fark yerine birinci ülkenin puanını yazar."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 17,
@@ -972,22 +974,22 @@
   {
    "no": 26,
    "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
-   "surum": 4,
+   "surum": 5,
    "eski_no": 26,
    "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
    "kurgu": "KG15",
-   "kalip": "grafikli+bağlam",
-   "zorluk": "kolay",
+   "kalip": "bağlam+grafikli",
+   "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "köy pazarı",
+   "baglam_alani": "bal pazarı",
    "kok_tipi": "olumlu",
    "uyaran": "grafik",
-   "kok": "Üç köy pazarında satılan bal miktarı (kg) çiçek ve kestane balı olarak gösterilmiştir.\n\nYayla pazarında çiçek balı, kestane balından kaç kg fazla satılmıştır?",
-   "ilke": "Fark, aynı pazarın iki sütunu arasında alınır.",
+   "kok": "Üç köy pazarında satılan bal miktarı (kg) çiçek ve kestane balı olarak gösterilmiştir. Çiçek balının kilogramı 400 TL'ye, kestane balının kilogramı 600 TL'ye satılmıştır.\n\nYayla pazarında çiçek balından elde edilen gelir, kestane balından elde edilenden kaç TL fazladır?",
+   "ilke": "Grafikte önce gösterge ve ölçek okunur; istenen gruba ait değerler ayrı ayrı alınıp işleme geçilir.",
    "veri": "",
-   "sonuc": "Yayla: 33 − 15 = 18 kg.",
+   "sonuc": "Yayla'da 33 kg çiçek, 15 kg kestane balı satılmıştır. Gelirler 33 · 400 = 13 200 TL ve 15 · 600 = 9000 TL'dir. Fark 4200 TL olur.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
    "gorsel": "gorseller/026_sutun.svg",
    "cizim": {
@@ -997,17 +999,18 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "secenekler": [
-    "6",
-    "12",
-    "18",
-    "48"
+    "1200",
+    "3600",
+    "4200",
+    "22200"
    ],
    "cevap": "C",
    "celdiriciler": {
-    "A": "Ova pazarındaki iki sütunun farkını bulur: 24 − 18.",
-    "B": "Yayla ile Orman'ın çiçek ballarını karşılaştırır: 33 − 21.",
-    "D": "Farkı bulmak yerine Yayla'daki iki sütunu toplar."
-   }
+    "A": "Yayla yerine Ova pazarının sütunlarını okur.",
+    "B": "Kütlelerin farkını fiyatların farkıyla çarpar: 18 · 200.",
+    "D": "İki gelirin farkını almak yerine toplar."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 27,
@@ -2648,22 +2651,22 @@
   {
    "no": 69,
    "ogrenme_ciktisi": "M.8.4.1.1 En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar.",
-   "surum": 4,
+   "surum": 5,
    "eski_no": 66,
    "kaynak": "Program M.8.4.1.1 · En fazla üç veri grubuna ait çizgi ve sütun grafiklerini yorumlar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K2",
-   "kurgu": "KG12",
-   "kalip": "grafikli+bağlam",
+   "kurgu": "KG15",
+   "kalip": "bağlam+grafikli",
    "zorluk": "orta",
    "baglam": true,
    "baglam_alani": "maraton",
    "kok_tipi": "olumlu",
    "uyaran": "grafik",
-   "kok": "Rüya'nın grafiğinde bir maratoncunun ilk beş kilometrede her kilometreyi kaç dakikada koştuğu vardır.\n\nMaratoncunun en hızlı koştuğu kilometre hangisidir?",
-   "ilke": "Aynı yol daha kısa sürede alınıyorsa hız daha fazladır.",
+   "kok": "Rüya'nın grafiğinde bir maratoncunun ilk beş kilometrede her kilometreyi kaç dakikada koştuğu vardır. Antrenörü, maratoncunun en hızlı koştuğu kilometredeki hızını yolun tamamında koruması hâlinde yarışı kaç dakikada bitireceğini hesaplıyor. Yarış 42 kilometredir.\n\nAntrenörün bulduğu süre kaç dakikadır?",
+   "ilke": "Grafikte önce gösterge ve ölçek okunur; istenen gruba ait değerler ayrı ayrı alınıp işleme geçilir.",
    "veri": "",
-   "sonuc": "Süreler 7, 6, 6,5, 5, 5,5 dakikadır; en kısa süre 4. kilometrededir.",
+   "sonuc": "Süre en kısa olduğunda hız en büyüktür. En kısa süre 4. kilometredeki 5 dakikadır. 42 · 5 = 210 dakika bulunur.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
    "gorsel": "gorseller/069_cizgi.svg",
    "cizim": {
@@ -2673,17 +2676,18 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "secenekler": [
-    "4. kilometre",
-    "1. kilometre",
-    "2. kilometre",
-    "5. kilometre"
+    "210",
+    "231",
+    "252",
+    "294"
    ],
    "cevap": "A",
    "celdiriciler": {
-    "B": "En yüksek noktayı en hızlı sanır; orada süre en uzundur.",
-    "C": "İlk düşüşün görüldüğü yeri en hızlı sayar.",
-    "D": "Son noktayı, koşunun bittiği yer olduğu için seçer."
-   }
+    "B": "En hızlı kilometre yerine son kilometreyi kullanır: 5,5.",
+    "C": "En hızlı kilometre yerine beşinin ortalamasını kullanır: 6.",
+    "D": "En uzun süren kilometreyi en hızlı sanır: 7."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 70,
