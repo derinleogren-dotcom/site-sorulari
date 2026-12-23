@@ -14,7 +14,7 @@ def agac():
             if e is not None: o += K.cz(dx + x, y, dx + A[e][0], A[e][1], "#5b6b7a", 2)
         for x, y, s, g, p, e in A: o += f'<circle cx="{dx+x}" cy="{y}" r="20" fill="{"#e8efff" if g else "#fff"}" stroke="#2563eb" stroke-width="2"/>' + (lambda t: t if g else GZ(t))(K.yaz(dx + x, y + 6, s, 18, K.C if g else KR, w=700))
     return K.svg(640, 220, o)
-E = dict(kod="M.8.1.1.1", sinif=8, cikti="Pozitif tam sayıların çarpanlarını bulur, çarpanları üslü ifadelerin çarpımı şeklinde yazar.", tur="Yapılandırma (konu sırasında)", ad="Kasanın Şifresi", calisma="Grup çalışması (3-4 kişi)", sure="35 dakika",
+E = dict(kod="M.8.1.1.1", sinif=8, cikti="Verilen pozitif tam sayıların pozitif tam sayı çarpanlarını bulur, pozitif tam sayıların pozitif tam sayı çarpanlarını üslü ifadelerin çarpımı şeklinde yazar.", tur="Yapılandırma (konu sırasında)", ad="Kasanın Şifresi", calisma="Grup çalışması (3-4 kişi)", sure="35 dakika",
  amac="Bir sayıyı asal sayılara ayırıp üslü yazmak, bu yazılıştan sayının bütün çarpanlarına ulaşan yolu bulmak.",
  giris="<p>Kuyumcu Meryem'in kasasında her gün başka bir <b>kasa sayısı</b> yazar. Dört haneli şifre bu sayının içinde saklıdır.</p><p>Şifre kuralı şudur: Kasa sayısı, iki asal sayının kuvvetlerinin çarpımı olarak yazılır. Küçük asal sayı ve üssü, sonra büyük asal sayı ve üssü yan yana dizilir.</p>",
  gorsel=kasa, gorsel_mm=54, kes=3,

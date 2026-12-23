@@ -25,7 +25,7 @@ T = {
  8: dict(kok="Emre wants to send his homework to his teacher, but this message appears on his computer screen.\n\n**What should Emre do first, according to the message?**",
         g=lambda GD, n: uyari(GD, n, "ap_salon", "emre", "NO INTERNET CONNECTION\nPlease check your Wi-Fi and try again."),
         cizim="Salonda Emre ve bilgisayar; büyük ekran kutusunda bağlantı hatası.", uyaran="ekran"),
- 9: dict(kok="A news website shares the results of a new survey:\n\"A new survey shows that teenagers in Turkey spend about 6 hours online every day. Adults spend about 4 hours. Children under 10 spend about 2 hours.\"\n\n**How long do ADULTS spend online every day?**"),
+ 9: dict(kok="A news website shares the results of a new survey:\n\"A new survey shows that teenagers in Türkiye spend about 6 hours online every day. Adults spend about 4 hours. Children under 10 spend about 2 hours.\"\n\n**How long do ADULTS spend online every day?**"),
  10: dict(kok="Ali ordered headphones from an online shop, but they haven't arrived yet. He writes to the shop, and the chat is on his phone.\n\n**When will Ali's package arrive, according to the chat?**",
           g=lambda GD, n: telefon(GD, n, "TechShop Help", [("sag", "Hello, I ordered headphones on Monday. Where are they?", "10:15"), ("sol", "We sent them on Wednesday. They will arrive on Friday.", "10:20"), ("sag", "Great, thank you!", "10:21")], avatar_ad="ogrt_k", gen=0.94, W=850),
           cizim="Ali'nin telefonunda mağaza sohbeti: pazartesi sipariş, çarşamba kargo, cuma teslim.", uyaran="ekran"),

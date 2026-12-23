@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, "/mnt/project-files/gorseller/sosyal")
 from harita import *
+from harita import _sh
 from tarih_ogeleri import sikke
 OUT = os.path.dirname(os.path.abspath(__file__)); K = "SB.7.3.1_"
 U = ulkeler()
@@ -20,9 +21,16 @@ def genis(s, x, y, w, h, renkf, bb=BB, kid="g"):
 E1 = {"Turkey"}; E2 = {"Bulgaria", "Greece", "North Macedonia", "Macedonia", "Serbia", "Albania", "Kosovo", "Montenegro", "Bosnia and Herz."}
 E3 = {"Egypt", "Syria", "Lebanon", "Israel", "Palestine", "Jordan", "Iraq", "Hungary", "Cyprus", "N. Cyprus"}
 
-def V01():  # Yayılış aşamaları (temsilî, bugünkü sınırlar): Anadolu turuncu, Balkanlar sarı, Arap toprakları/Macaristan yeşil
+RUMELI = [(26.3, 40.0), (23.5, 40), (24.3, 37.9), (23.2, 36.3), (21.4, 36.5), (19.9, 39.4), (19.0, 41.8), (16.3, 43.9), (16.3, 45.1), (19.2, 45.0), (21.5, 44.8), (24.5, 43.9), (28.8, 44.3), (28.6, 42), (29.15, 41.35), (28.98, 41.0), (27.4, 40.75)]
+def rumeli(): return bolge(RUMELI, 0.15).difference(anadolu())
+def erken_anadolu():
+    """1. dönem: Anadolu'nun batısı ve ortası (temsilî); doğusu 3. döneme kalır."""
+    return bolge([p for p in ANADOLU if p[0] <= 35.3 or p[0] < 35.5] [:11] + [(37.0, 41.0), (36.6, 39.3), (35.2, 37.8), (33.6, 36.9)] + [(32.3, 35.8), (30, 35.8), (27.9, 36.3), (27.0, 36.8), (26.2, 38.1), (25.9, 39.2)], 0.12, cikar=("Greece",))
+def V01():  # Yayılış aşamaları (temsilî, bugünkü sınırlar yok): Batı ve Orta Anadolu turuncu, Balkanlar sarı, Macaristan, Suriye, Irak ve Mısır yeşil
     s = Sahne(1600, 1000)
-    pr = genis(s, 20, 20, 1560, 880, lambda n: A["vurgu"] if n in E1 else "#F7C948" if n in E2 else "#B9D99B" if n in E3 else A["kara"])
+    ucuncu = bolge([(37.2, 41.6), (41.5, 41.9), (43.6, 40.8), (44.2, 38.5), (45.4, 36), (46, 34), (48.3, 30.2), (46, 29.6), (42, 31.2), (38, 31), (35.2, 29.3), (34.2, 27.8), (35.4, 24), (25, 24), (25, 32.2), (32, 31.8), (34.2, 32), (35.6, 35.6), (33.4, 36.3), (33.0, 37.3), (34.6, 38.5), (34.8, 41.8)], 0.2).union(_sh(U["Cyprus"])).union(_sh(U["N. Cyprus"])).difference(erken_anadolu())
+    macar = bolge([(17, 46.4), (18.8, 45.7), (21, 46), (22.3, 47.6), (20.5, 48.4), (18, 47.9)], 0.3)
+    pr = tarihi(s, 20, 20, 1560, 880, BB, [(ucuncu, "#B9D99B"), (macar, "#B9D99B"), (rumeli(), "#F7C948"), (erken_anadolu(), A["vurgu"])], kid="g")
     for i, c in enumerate([A["vurgu"], "#F7C948", "#B9D99B"]): s.ekle(rect(60 + i * 500, 920, 90, 56, c, rx=8, sw=3)); s.etiket_bandi(160 + i * 500, 920, 320, 56)
     s.ekle(pusula_gulu(1510, 100, 45)); kaydet(s, OUT, K + "V01")
 
@@ -44,7 +52,7 @@ def V02():  # Gemilerin karadan yürütülmesi: yamaçta kütükler üzerinde ge
     kaydet(s, OUT, K + "V02")
 
 def V03():  # İskân: Anadolu'dan Rumeli'ye oklar, köy evi simgeleri
-    s = Sahne(1600, 1000); pr = genis(s, 20, 20, 1560, 880, lambda n: A["vurgu"] if n == "Turkey" else ("#F7D9B5" if n in E2 else A["kara"]), bb=(17, 35, 38, 46), kid="i")
+    s = Sahne(1600, 1000); pr = tarihi(s, 20, 20, 1560, 880, (17, 35, 38, 46), [(rumeli(), "#F7D9B5"), (anadolu(), A["vurgu"])], kid="i")
     for (a, b), (c, d) in [((31, 39.5), (24.5, 42.4)), ((33, 40.2), (22.3, 41.5)), ((29, 38.6), (21.5, 40.2))]:
         X1, Y1 = pr(a, b); X2, Y2 = pr(c, d); s.ekle(ok(X1, Y1, X2, Y2, P["kirmizi"], 7, 28), k("koy_evi", X2, Y2 - 10, 60))
     s.ekle(isaret(*pr(*C["edirne"]), 18, P["sari"]), isaret(*pr(*C["bursa"]), 18, P["sari"]), pusula_gulu(1510, 100, 45))

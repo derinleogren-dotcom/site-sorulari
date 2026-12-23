@@ -1,4 +1,4 @@
-KOD="FB.7.3.9"; AD="Boşaltım sisteminin sağlığı ile ilgili araştırma yapabilme"
+KOD="FB.7.3.9"; AD="Boşaltım sisteminin sağlığı için yapılması gerekenler konusunda bilgi toplayabilme"
 from ciz import *
 import textwrap
 import matplotlib.patches as mp

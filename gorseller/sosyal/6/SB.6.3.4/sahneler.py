@@ -17,7 +17,8 @@ def kilic(x, y, L=160, aci=0, renk="#9AA3AD"):
 def capraz_kilic(x, y, L=160): return kilic(x - 30, y + 60, L, 35) + kilic(x + 30, y + 60, L, -35)
 
 def ana(s, x, y, w, h, bb=(25.0, 35.2, 45.2, 42.6), renkler=None, kid="a", cevre=True):
-    return turkiye(s, x, y, w, h, renkler=renkler, bb=bb, cevre=cevre)
+    """Sınırsız Anadolu haritası: bugünkü il ve ülke sınırları çizilmez; renkler = [(alan, renk)]."""
+    return tarihi(s, x, y, w, h, bb, renkler or (), kid=kid)
 
 def V01():  # Savaş/olay yerleri: Malazgirt, İznik, Miryokefalon, Kösedağ, Konya (çapraz kılıç = savaş)
     s = Sahne(1600, 1000); pr = ana(s, 20, 20, 1560, 880)
@@ -28,9 +29,7 @@ def V01():  # Savaş/olay yerleri: Malazgirt, İznik, Miryokefalon, Kösedağ, K
     s.ekle(pusula_gulu(1510, 100, 45)); s.etiket_bandi(20, 910, 1560, 80); kaydet(s, OUT, K + "V01")
 
 def V02():  # İlk Türk beylikleri (il bazında yaklaşık bölgeler) + lejant 5 renk
-    s = Sahne(1600, 1000); r = {}
-    for ad, (iller_, c) in BEY.items():
-        for il in iller_: r[il] = c
+    s = Sahne(1600, 1000); r = [(il_bolgesi(iller_), c) for iller_, c in BEY.values()]
     ana(s, 20, 20, 1560, 820, renkler=r)
     for i, (ad, (_, c)) in enumerate(BEY.items()):
         s.ekle(rect(40 + i * 310, 870, 90, 56, c, rx=8, sw=3)); s.etiket_bandi(140 + i * 310, 870, 190, 56)
@@ -55,7 +54,7 @@ def genis(s, x, y, w, h, bb, kid, vurgu=None):
     return pr
 
 def V04():  # Haçlı Seferleri güzergâhı: Avrupa → İstanbul → Anadolu → Kudüs
-    s = Sahne(1600, 1000); pr = genis(s, 20, 20, 1560, 880, (2, 28, 48, 52), "h", {"Turkey": "#F7D9B5"})
+    s = Sahne(1600, 1000); pr = tarihi(s, 20, 20, 1560, 880, (2, 28, 48, 52), [(anadolu(), "#F7D9B5")], kid="h")
     yol_ = [(16.37, 48.2), (20.5, 44.8), (28.97, 41.0), (29.72, 40.43), (32.49, 37.87), (36.2, 36.2), (35.2, 31.8)]
     pts = [pr(*p) for p in yol_]
     s.ekle('<path d="M' + " L".join(f"{f(a)},{f(b)}" for a, b in pts) + f'" stroke="{P["mor"] if "mor" in P else "#7B5EA7"}" stroke-width="7" stroke-dasharray="18 10" fill="none"/>')
@@ -112,7 +111,7 @@ def V08():  # Siyasi / askerî sınıflama: 8 kart + 2 kutu
     s.etiket_bandi(100, 810, 640, 60); s.etiket_bandi(860, 810, 640, 60); kaydet(s, OUT, K + "V08")
 
 def V09():  # Türkmen göçü: Horasan'dan Anadolu'ya oklar
-    s = Sahne(1600, 900); pr = genis(s, 20, 20, 1560, 780, (24, 30, 66, 45), "g", {"Turkey": "#F7D9B5"})
+    s = Sahne(1600, 900); pr = tarihi(s, 20, 20, 1560, 780, (24, 30, 66, 45), [(anadolu(), "#F7D9B5")], kid="g")
     for (a, b), (c, d) in [((59, 37.5), (52.5, 36.2)), ((52.5, 36.2), (44, 39.5)), ((58, 35.0), (42, 37.3)), ((44, 39.5), (33, 39.5)), ((42, 37.3), (31, 38))]:
         X1, Y1 = pr(a, b); X2, Y2 = pr(c, d); s.ekle(ok(X1, Y1, X2, Y2, P["turuncu"], 9, 32))
     X, Y = pr(*S["horasan"]); s.ekle(isaret(X, Y, 22, P["sari"]))
@@ -127,7 +126,7 @@ def V10():  # Başkent değişimi: İznik → Konya (kale simgesi ile)
     s.ekle(pusula_gulu(1510, 100, 45)); s.etiket_bandi(20, 910, 1560, 80); kaydet(s, OUT, K + "V10")
 
 def V11():  # Moğol baskısı: doğudan Anadolu'ya mor oklar; Kösedağ
-    s = Sahne(1600, 900); pr = genis(s, 20, 20, 1560, 780, (24, 30, 66, 48), "m", {"Turkey": "#F7D9B5"})
+    s = Sahne(1600, 900); pr = tarihi(s, 20, 20, 1560, 780, (24, 30, 66, 48), [(anadolu(), "#F7D9B5")], kid="m")
     for (a, b), (c, d) in [((64, 39.5), (54, 36.6)), ((54, 36.6), (46, 38.5)), ((46, 38.5), (39.5, 40.2))]:
         X1, Y1 = pr(a, b); X2, Y2 = pr(c, d); s.ekle(ok(X1, Y1, X2, Y2, "#7B5EA7", 9, 32))
     X, Y = pr(*S["kosedag"]); s.ekle(circle(X, Y, 34, P["beyaz"], sw=3), f'<g transform="translate({f(X)},{f(Y)}) scale(0.26)">' + capraz_kilic(0, -40) + "</g>")

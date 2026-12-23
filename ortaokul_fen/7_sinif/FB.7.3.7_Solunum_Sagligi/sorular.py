@@ -1,4 +1,4 @@
-KOD="FB.7.3.7"; AD="Solunum sisteminin sağlığı ile ilgili araştırma yapabilme ve farkındalık oluşturabilme"
+KOD="FB.7.3.7"; AD="Solunum sisteminin sağlığı için yapılması gerekenler konusunda bilgi toplayabilme"
 from ciz import *
 import textwrap
 import matplotlib.patches as mp

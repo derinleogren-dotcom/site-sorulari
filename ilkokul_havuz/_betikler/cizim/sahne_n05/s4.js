@@ -35,6 +35,7 @@ L['HB.2.3.2_T30_y']=()=>{const w=1040,h=640;let q=R(0,0,w,h,'#CDEBFA',0,0)+A.bul
  return[w,h,q]};
 L['HB.2.3.2_T31_y']=()=>{const w=980,h=640;let q=A.okulBahcesi({w,h,duzen:1,zy:300,bina:'#EBC3A4'});
  q+=G(214,92,1,D('M0,0C-14,-18 -34,-16 -44,-4C-28,-6 -16,2 -6,12C-2,20 14,20 22,8L34,4L22,0C18,-8 8,-8 0,0Z','#6E8CA8',2.4)+D('M0,4C6,-22 26,-28 38,-24C30,-12 22,6 8,12Z','#54718c',2.2)+O(22,3,1.8,'#222',0));
+ q+=RS(618,40,13,300,'#A9B1B8',2)+O(624.5,34,9,'#F5C842',2.4)+require('../sahne_k10/h.js').h.bayrak(631,52,112);   // tören: göndere çekilmiş Türk bayrağı
  const e={x:190,y:606,s:.98,yuz:'normal',eg:7,egBas:-4,don:.2,ly:-1,bakis:[230,60]};
  const[eo,ec]=N6.cep({...C.efe,x:190,y:606,s:.98,yuz:'normal',eg:7,hip:[6,-168],cepDx:7,don:.25,ly:-1});q+=kisi(eo)+ec;
  q+=k('zeynep',{x:490,y:606,s:.98,yuz:'normal',don:0,ly:0});
