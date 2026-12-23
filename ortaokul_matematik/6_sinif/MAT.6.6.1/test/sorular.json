@@ -9,22 +9,22 @@
  "sorular": [
   {
    "mantik": "K2",
-   "zorluk": "kolay",
-   "kok": "Görseldeki torbada aynı büyüklükte 5 kırmızı, 3 mavi ve 2 sarı top vardır. Torbadan bakmadan bir top çekilecektir.<br><b>Hangi renk topun çekilmesi en olasıdır?</b>",
+   "zorluk": "orta",
+   "kok": "Aynı büyüklükte topların bulunduğu torbaya 4 sarı top daha atılıyor ve torba iyice karıştırılıyor. Torbadan bakmadan bir top çekilecektir.\n\nHangi rengin çekilmesi en olasıdır?",
    "secenekler": [
     "Kırmızı",
     "Mavi",
-    "Sarı",
-    "Üçü de eşit olasıdır."
+    "Kırmızı ile sarı eşittir",
+    "Sarı"
    ],
-   "cevap": "A",
-   "ilke": "Sayısı en çok olan rengin çekilmesi en olasıdır.",
-   "veri": "5 > 3 > 2.",
-   "sonuc": "Kırmızı.",
+   "cevap": "D",
+   "ilke": "Sayısı çok olan rengin çekilmesi daha olasıdır.",
+   "veri": "",
+   "sonuc": "Torbada 5 kırmızı, 3 mavi, 2 sarı top vardır. 4 sarı eklenince sarı 6 olur ve en çok sayıda olan renk olur.",
    "celdiriciler": {
-    "B": "Az olanı seçmek.",
-    "C": "Renkleri eşit sanmak.",
-    "D": "Rastgele seçmek."
+    "A": "Sonradan atılan topları hesaba katmaz.",
+    "B": "En olası yerine en az olası rengi seçer.",
+    "C": "Sarı topların sayısını 5 olarak sayar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -33,9 +33,14 @@
    "bilesen": "a",
    "no": 1,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · kolay · K2 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K2 · MAT.6.6.1",
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "top torbası",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K7",
@@ -71,21 +76,21 @@
   {
    "mantik": "K4",
    "zorluk": "orta",
-   "kok": "Görseldeki grafikte bir torbadan geri koyarak yapılan 50 çekilişte her rengin kaç kez geldiği gösterilmiştir.<br><b>Sarı topun göreli sıklığı kaçtır?</b>",
+   "kok": "Bir torbadan geri konularak 50 kez top çekilmiş, renklerin gelme sayıları grafikte gösterilmiştir. Aynı torbadan 200 çekiliş daha yapılacaktır.\n\nSarı topun yaklaşık kaç kez gelmesi beklenir?",
    "secenekler": [
-    "<sup>1</sup>/<sub>3</sub>",
-    "<sup>1</sup>/<sub>10</sub>",
-    "<sup>1</sup>/<sub>5</sub>",
-    "<sup>2</sup>/<sub>5</sub>"
+    "10",
+    "20",
+    "40",
+    "96"
    ],
    "cevap": "C",
-   "ilke": "Göreli sıklık = sıklık ÷ toplam.",
-   "veri": "10 ÷ 50 = 1/5.",
-   "sonuc": "1/5.",
+   "ilke": "Göreli sıklık, aynı koşullarda yapılacak yeni denemeler için tahminde kullanılır.",
+   "veri": "",
+   "sonuc": "Sarının göreli sıklığı <sup>10</sup>/<sub>50</sub> = <sup>1</sup>/<sub>5</sub>'tir. 200'ün <sup>1</sup>/<sub>5</sub>'i 40'tır.",
    "celdiriciler": {
-    "A": "Renk sayısına bölmek.",
-    "B": "Yarısını almak.",
-    "D": "Yanlış okumak."
+    "A": "50 çekilişteki sayıyı değiştirmeden yazar.",
+    "B": "200 çekilişi 100 çekiliş gibi hesaplar.",
+    "D": "Sarı yerine kırmızı topu hesaplar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -94,9 +99,14 @@
    "bilesen": "a",
    "no": 3,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · grafik · orta · K4 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG14",
+   "baglam_alani": "top çekme",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K12",
@@ -283,33 +293,37 @@
   {
    "mantik": "K2",
    "zorluk": "orta",
-   "kok": "Bir madeni para farklı sayılarda atılmış ve turanın göreli sıklığı görseldeki çizgi grafiğinde gösterilmiştir.<br><b>Grafikten çıkarılabilecek en uygun sonuç aşağıdakilerden hangisidir?</b>",
+   "kok": "Bir madeni para farklı sayılarda atılmış, turanın göreli sıklığı grafikte gösterilmiştir. Aynı para bu kez 300 kez atılacaktır.\n\nYaklaşık kaç kez tura gelmesi beklenir?",
    "secenekler": [
-    "Az sayıda atışta göreli sıklık her zaman 0,5'tir.",
-    "Atış sayısı arttıkça turanın göreli sıklığı 0,5'e yaklaşmaktadır.",
-    "Atış sayısı arttıkça tura daha az gelmektedir.",
-    "10 atışın sonucu en güvenilir tahmindir."
+    "105",
+    "150",
+    "210",
+    "300"
    ],
    "cevap": "B",
-   "ilke": "Tekrar sayısı arttıkça göreli sıklık olasılığa yaklaşır.",
-   "veri": "0,7 → 0,35 → 0,58 → 0,46 → 0,52 → 0,49.",
-   "sonuc": "0,5'e yaklaşır.",
+   "ilke": "Deneme sayısı arttıkça göreli sıklık daha güvenilir bir olasılık tahmini verir.",
+   "veri": "",
+   "sonuc": "Atış sayısı arttıkça göreli sıklık 0,5'e yaklaşmaktadır. 300 · 0,5 = 150 tura beklenir.",
    "celdiriciler": {
-    "A": "Az atışa güvenmek.",
-    "C": "Dalgalanmayı azalma sanmak.",
-    "D": "Grafiği yanlış okumak."
+    "A": "20 atıştaki göreli sıklığı kullanır.",
+    "C": "10 atıştaki göreli sıklığı kullanır.",
+    "D": "Göreli sıklığın 1'e yaklaştığını sanır."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
-   "kalip": "grafikli",
+   "kalip": "bağlam+grafikli",
    "uyaran": "grafik",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.6.1/M661_G06.png",
    "bilesen": "b",
    "no": 10,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · grafik · orta · K2 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG3",
+   "baglam_alani": "para atma",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K9",
@@ -373,22 +387,22 @@
   },
   {
    "mantik": "K4",
-   "zorluk": "kolay",
-   "kok": "Bir torbadan geri koyarak yapılan çekilişlerin sonuçları görseldeki çetele tablosunda verilmiştir (yukarıdan aşağıya: kırmızı, mavi, sarı, yeşil).<br><b>Toplam kaç çekiliş yapılmıştır?</b>",
+   "zorluk": "orta",
+   "kok": "Bir torbadan geri konularak yapılan çekilişlerin sonuçları çetele tablosundadır. 10 çekiliş daha yapılıyor ve bunların 4'ünde yeşil top geliyor.\n\nBütün çekilişlerde yeşil topun göreli sıklığı kaçtır?",
    "secenekler": [
-    "26",
-    "28",
-    "30",
-    "32"
+    "<sup>1</sup>/<sub>10</sub>",
+    "<sup>7</sup>/<sub>40</sub>",
+    "<sup>7</sup>/<sub>30</sub>",
+    "<sup>2</sup>/<sub>5</sub>"
    ],
-   "cevap": "C",
-   "ilke": "Çeteledeki tüm işaretler toplanır.",
-   "veri": "13 + 8 + 6 + 3 = 30.",
-   "sonuc": "30.",
+   "cevap": "B",
+   "ilke": "Göreli sıklık, bir sonucun gelme sayısının toplam deneme sayısına bölünmesiyle bulunur.",
+   "veri": "",
+   "sonuc": "İlk çekiliş sayısı 13 + 8 + 6 + 3 = 30'dur. Yeşil 3 + 4 = 7, toplam 40 olur: <sup>7</sup>/<sub>40</sub>.",
    "celdiriciler": {
-    "B": "Bir rengi atlamak.",
-    "A": "Çeteleyi yanlış saymak.",
-    "D": "Toplama hatası."
+    "A": "Son yapılan çekilişleri hesaba katmaz.",
+    "C": "Son çekilişleri toplam çekiliş sayısına eklemez.",
+    "D": "Yalnız son yapılan 10 çekilişe bakar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -397,9 +411,14 @@
    "bilesen": "a",
    "no": 13,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · tablo · kolay · K4 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · tablo · orta · K4 · MAT.6.6.1",
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "çetele tablosu",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K10",
@@ -435,21 +454,21 @@
   {
    "mantik": "K5",
    "zorluk": "orta",
-   "kok": "Görseldeki çetele tablosu 30 çekilişin sonuçlarını göstermektedir (yukarıdan aşağıya: kırmızı, mavi, sarı, yeşil).<br><b>Kırmızı ve sarı topların göreli sıklıkları sırasıyla aşağıdakilerden hangisidir?</b>",
+   "kok": "Çetele tablosunda, bir torbadan geri konularak yapılan çekilişlerde her renk topun kaç kez geldiği gösterilmiştir. Mavi ya da yeşil top çeken oyuncu puan kazanmaktadır.\n\nPuan kazanmanın göreli sıklığı kaçtır?",
    "secenekler": [
-    "<sup>13</sup>/<sub>30</sub> ve <sup>1</sup>/<sub>5</sub>",
-    "<sup>13</sup>/<sub>30</sub> ve <sup>1</sup>/<sub>6</sub>",
-    "<sup>1</sup>/<sub>5</sub> ve <sup>13</sup>/<sub>30</sub>",
-    "<sup>13</sup>/<sub>17</sub> ve <sup>1</sup>/<sub>5</sub>"
+    "<sup>1</sup>/<sub>10</sub>",
+    "<sup>4</sup>/<sub>15</sub>",
+    "<sup>11</sup>/<sub>30</sub>",
+    "<sup>19</sup>/<sub>30</sub>"
    ],
-   "cevap": "A",
-   "ilke": "Göreli sıklık = sıklık ÷ 30.",
-   "veri": "13/30; 6/30 = 1/5.",
-   "sonuc": "13/30 ve 1/5.",
+   "cevap": "C",
+   "ilke": "Göreli sıklık, bir sonucun gelme sayısının toplam deneme sayısına bölünmesiyle bulunur.",
+   "veri": "",
+   "sonuc": "Mavi 8, yeşil 3 kez gelmiştir: 11. Toplam çekiliş 30'dur. Göreli sıklık <sup>11</sup>/<sub>30</sub>'dur.",
    "celdiriciler": {
-    "B": "Sarıyı yanlış saymak.",
-    "C": "Sırayı karıştırmak.",
-    "D": "Kalanlara bölmek."
+    "A": "Yalnız yeşil topun geldiği çekilişleri sayar.",
+    "B": "Yalnız mavi topun geldiği çekilişleri sayar.",
+    "D": "Puan kazanılmayan çekilişleri sayar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -458,9 +477,14 @@
    "bilesen": "a",
    "no": 15,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · tablo · orta · K5 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "top oyunu",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K13",
@@ -556,21 +580,21 @@
   {
    "mantik": "K4",
    "zorluk": "orta",
-   "kok": "İki grup raptiye atma deneyi yapmış, sonuçlarını görseldeki tabloya yazmıştır.<br><b>II. grubun verisine göre raptiyenin ucunun yukarı gelme göreli sıklığı kaçtır?</b>",
+   "kok": "İki grup raptiye atma deneyi yapmış, sonuçlarını tabloya yazmıştır. Aynı raptiye 500 kez daha atılacak ve tahmin için II. grubun sonucu kullanılacaktır.\n\nRaptiyenin ucunun yaklaşık kaç kez yukarı gelmesi beklenir?",
    "secenekler": [
-    "0,48",
-    "0,52",
-    "0,6",
-    "0,96"
+    "96",
+    "240",
+    "260",
+    "300"
    ],
-   "cevap": "A",
-   "ilke": "Göreli sıklık = sıklık ÷ atış.",
-   "veri": "96 ÷ 200 = 0,48.",
-   "sonuc": "0,48.",
+   "cevap": "B",
+   "ilke": "Göreli sıklık, aynı koşullarda yapılacak yeni denemeler için tahminde kullanılır.",
+   "veri": "",
+   "sonuc": "II. grupta göreli sıklık <sup>96</sup>/<sub>200</sub> = 0,48'dir. 500 · 0,48 = 240 kez beklenir.",
    "celdiriciler": {
-    "B": "Yanı almak.",
-    "C": "I. grubu almak.",
-    "D": "100'e bölmek."
+    "A": "200 atıştaki sayıyı değiştirmeden yazar.",
+    "C": "Ucu yukarı yerine yan gelmeyi hesaplar.",
+    "D": "I. grubun göreli sıklığını kullanır."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -579,9 +603,14 @@
    "bilesen": "a",
    "no": 19,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K4 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG14",
+   "baglam_alani": "raptiye deneyi",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K13",
@@ -615,22 +644,22 @@
   },
   {
    "mantik": "K8",
-   "zorluk": "kolay",
-   "kok": "Bir öğrenci bir ay boyunca her gün havayı gözlemleyip görseldeki takvime işlemiştir. Ayın □ günü güneşlidir.<br><b>□ yerine hangi sayı gelmelidir?</b>",
+   "zorluk": "orta",
+   "kok": "Bir öğrenci 30 gün boyunca havayı gözleyip takvime işlemiştir. Yağmurlu günlerde bahçede ders yapılmamakta, öbür günlerin hepsinde yapılmaktadır.\n\nBahçede ders yapılan günlerin göreli sıklığı kaçtır?",
    "secenekler": [
-    "9",
-    "14",
-    "15",
-    "16"
+    "<sup>1</sup>/<sub>6</sub>",
+    "<sup>3</sup>/<sub>10</sub>",
+    "<sup>8</sup>/<sub>15</sub>",
+    "<sup>5</sup>/<sub>6</sub>"
    ],
    "cevap": "D",
-   "ilke": "Simgeler sayılır.",
-   "veri": "Güneş simgeli 16 gün vardır.",
-   "sonuc": "16.",
+   "ilke": "Göreli sıklık, bir sonucun gelme sayısının toplam deneme sayısına bölünmesiyle bulunur.",
+   "veri": "",
+   "sonuc": "Takvimde 5 yağmurlu gün vardır. 30 − 5 = 25 gün ders yapılır: <sup>25</sup>/<sub>30</sub> = <sup>5</sup>/<sub>6</sub>.",
    "celdiriciler": {
-    "B": "Bulutluyu saymak.",
-    "A": "Eksik saymak.",
-    "C": "Yanlış saymak."
+    "A": "Ders yapılmayan yağmurlu günleri alır.",
+    "B": "Yalnız bulutlu olan günleri alır.",
+    "C": "Yalnız güneşli olan günleri alır."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -639,9 +668,14 @@
    "bilesen": "a",
    "no": 21,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · kolay · K8 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K8 · MAT.6.6.1",
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "hava takvimi",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K12",
@@ -767,21 +801,21 @@
   {
    "mantik": "K4",
    "zorluk": "orta",
-   "kok": "Görselde bir öğrencinin 20 basket atışının sonuçları (✓: isabet, ✗: kaçan) verilmiştir.<br><b>İsabetli atışların göreli sıklığı kaçtır?</b>",
+   "kok": "Bir öğrencinin 20 basket atışının sonuçları işaretlerle gösterilmiştir. Öğrenci aynı başarıyla 50 atış daha yapacaktır.\n\nBu 50 atıştan yaklaşık kaç tanesinin isabet etmesi beklenir?",
    "secenekler": [
-    "<sup>2</sup>/<sub>5</sub>",
-    "<sup>3</sup>/<sub>5</sub>",
-    "<sup>1</sup>/<sub>2</sub>",
-    "<sup>3</sup>/<sub>4</sub>"
+    "12",
+    "20",
+    "30",
+    "42"
    ],
-   "cevap": "B",
-   "ilke": "Göreli sıklık = isabet ÷ atış.",
-   "veri": "12 isabet: 12/20 = 3/5.",
-   "sonuc": "3/5.",
+   "cevap": "C",
+   "ilke": "Göreli sıklık, aynı koşullarda yapılacak yeni denemeler için tahminde kullanılır.",
+   "veri": "",
+   "sonuc": "20 atışta 12 isabet vardır: <sup>12</sup>/<sub>20</sub> = <sup>3</sup>/<sub>5</sub>. 50'nin <sup>3</sup>/<sub>5</sub>'i 30'dur.",
    "celdiriciler": {
-    "A": "Kaçanları almak.",
-    "C": "Yanlış saymak.",
-    "D": "Yarı sanmak."
+    "A": "20 atıştaki isabet sayısını değiştirmeden yazar.",
+    "B": "İsabet yerine kaçan atışları hesaplar.",
+    "D": "İlk atışlardaki isabetleri de sonuca ekler."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -790,9 +824,14 @@
    "bilesen": "a",
    "no": 26,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K4 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG14",
+   "baglam_alani": "basket atışı",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K12",
@@ -857,33 +896,37 @@
   {
    "mantik": "K2",
    "zorluk": "orta",
-   "kok": "Görseldeki salonda konuşan Elif, Can'a elindeki oyun zarının hilesiz olup olmadığını nasıl anlayabileceğini sormaktadır.<br><b>Can'ın önerebileceği en uygun yol aşağıdakilerden hangisidir?</b>",
+   "kok": "Elif, elindeki oyun zarının hileli olduğundan şüpheleniyor ve bunu nasıl anlayabileceğini Can'a soruyor. Zarın her yüzünde farklı bir sayı vardır.\n\nCan hangi yolu önermelidir?",
    "secenekler": [
-    "Zarı çok sayıda atıp her yüzün göreli sıklığının birbirine yakın olup olmadığına bakmak",
+    "Zarı 600 kez atıp bütün yüzlerin gelme sayılarını karşılaştırmak",
     "Zarı 6 kez atıp her yüzün bir kez gelip gelmediğine bakmak",
-    "Zarın rengine ve büyüklüğüne bakmak",
-    "Zarı bir kez atıp 6 gelip gelmediğine bakmak"
+    "Zarı 600 kez atıp yalnız ilk 6 atışın sonucuna bakmak",
+    "Zarı bir kez atıp 6 gelirse zarı hileli saymak"
    ],
    "cevap": "A",
-   "ilke": "Çok tekrarlı deney olasılık hakkında bilgi verir.",
-   "veri": "6 atış çok azdır; çok atışta her yüz yaklaşık 1/6 gelmelidir.",
-   "sonuc": "Çok sayıda atış.",
+   "ilke": "Deneme sayısı arttıkça göreli sıklık daha güvenilir bir olasılık tahmini verir.",
+   "veri": "",
+   "sonuc": "Çok sayıda atışta hilesiz zarın yüzleri yaklaşık eşit sayıda gelir. Belirgin bir fark hileyi düşündürür.",
    "celdiriciler": {
-    "B": "Az denemeye güvenmek.",
-    "C": "İlgisiz özellik.",
-    "D": "Tek denemeye güvenmek."
+    "B": "Hilesiz zarda her yüzün sırayla geleceğini sanır.",
+    "C": "Çok atışın bütün sonuçlarını kullanması gerektiğini görmez.",
+    "D": "Tek denemeden sonuç çıkarılabileceğini sanır."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
-   "kalip": "bağlam",
+   "kalip": "bağlam+uzun şıklı",
    "uyaran": "metin",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.6.1/M661_G15.png",
    "bilesen": "c",
    "no": 29,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · metin · orta · K2 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG11",
+   "baglam_alani": "oyun zarı",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K6",
@@ -948,21 +991,21 @@
   {
    "mantik": "K5",
    "zorluk": "orta",
-   "kok": "Görselde bir torba ve bu torbadan geri koyarak yapılan 50 çekilişin sonuç tablosu verilmiştir.<br><b>Mavi ve yeşil topların göreli sıklıkları sırasıyla aşağıdakilerden hangisidir?</b>",
+   "kok": "Torbadaki 10 toptan geri konularak 50 çekiliş yapılmış, sonuçlar tabloya yazılmıştır. Bir öğrenci kırmızının göreli sıklığını, torbadaki kırmızı topların oranıyla karşılaştırıyor.\n\nİki değer arasındaki fark kaçtır?",
    "secenekler": [
-    "<sup>7</sup>/<sub>25</sub> ve <sup>1</sup>/<sub>5</sub>",
-    "<sup>1</sup>/<sub>10</sub> ve <sup>7</sup>/<sub>25</sub>",
-    "<sup>3</sup>/<sub>10</sub> ve <sup>1</sup>/<sub>10</sub>",
-    "<sup>7</sup>/<sub>25</sub> ve <sup>1</sup>/<sub>10</sub>"
+    "0,02",
+    "0,2",
+    "0,6",
+    "0,62"
    ],
-   "cevap": "D",
-   "ilke": "Göreli sıklık = sıklık ÷ 50.",
-   "veri": "14/50 = 7/25; 5/50 = 1/10.",
-   "sonuc": "7/25 ve 1/10.",
+   "cevap": "A",
+   "ilke": "Deneme sayısı arttıkça göreli sıklık daha güvenilir bir olasılık tahmini verir.",
+   "veri": "",
+   "sonuc": "Göreli sıklık <sup>31</sup>/<sub>50</sub> = 0,62'dir. Torbada 10 topun 6'sı kırmızıdır: 0,6. Fark 0,02'dir.",
    "celdiriciler": {
-    "A": "Sırayı karıştırmak.",
-    "B": "Torbadaki oranı yazmak.",
-    "C": "Sadeleştirme hatası."
+    "B": "Farkta virgülün yerini yanlış belirler.",
+    "C": "Fark yerine torbadaki oranı yazar.",
+    "D": "Fark yerine göreli sıklığı yazar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -971,9 +1014,14 @@
    "bilesen": "a",
    "no": 32,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K5 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "top torbası",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K10",
@@ -1069,33 +1117,38 @@
   },
   {
    "mantik": "K3",
-   "zorluk": "kolay",
-   "kok": "Görseldeki eşit dilimli çark 40 kez çevrilmiş ve sonuçlar grafikte gösterilmiştir.<br><b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "zorluk": "orta",
+   "kok": "Dört eş dilimli çark 40 kez çevrilmiş, sonuçlar grafikte gösterilmiştir. C diliminin en az geldiğini gören Batu, bu dilimin gelme olasılığının en küçük olduğunu söylüyor.\n\nBatu'ya nasıl cevap verilmelidir?",
    "secenekler": [
-    "D dilimi 11 kez gelmiştir.",
-    "Toplam 40 çevirme yapılmıştır.",
-    "B diliminin göreli sıklığı <sup>9</sup>/<sub>40</sub>'tır.",
-    "C dilimi en az geldiği için çarkta C dilimi gelmesi diğerlerinden daha az olasıdır."
+    "C az gelmiştir; bundan sonraki çevirmelerde daha çok gelir.",
+    "A çok gelmiştir; bir sonraki çevirmede yine A gelir.",
+    "C az gelmiştir; öyleyse C dilimi öbürlerinden küçüktür.",
+    "40 çevirmede küçük farklar olağandır; dilimler eşit olasıdır."
    ],
    "cevap": "D",
-   "ilke": "Eşit dilimlerde harfler eşit olasıdır.",
-   "veri": "C'nin az gelmesi tesadüftür.",
-   "sonuc": "İlk ifade yanlış.",
+   "ilke": "Deneme sayısı arttıkça göreli sıklık daha güvenilir bir olasılık tahmini verir.",
+   "veri": "",
+   "sonuc": "Dilimler eş olduğu için hepsinin gelme olasılığı aynıdır. Çevirme sayısı artınca gelme sayıları birbirine yaklaşır.",
    "celdiriciler": {
-    "A": "Deney sonucunu olasılık sanmak.",
-    "B": "Grafiği yanlış okumak.",
-    "C": "Toplamı yanlış bulmak."
+    "A": "Önceki sonuçların sonrakini etkilediğini sanır.",
+    "B": "En çok gelen sonucun kesin geleceğini sanır.",
+    "C": "Dilimlerin eş olduğu bilgisini kullanmaz."
    },
-   "kok_tipi": "olumsuz",
+   "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "grafik",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.6.1/M661_G17.png",
    "bilesen": "c",
    "no": 36,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · grafik · kolay · K3 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · grafik · orta · K3 · MAT.6.6.1",
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG10",
+   "baglam_alani": "çark",
+   "kalip": "bağlam+uzun şıklı",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K8",
@@ -1191,51 +1244,56 @@
   {
    "mantik": "K6",
    "zorluk": "orta",
-   "kok": "Görseldeki dört deney sonucu (I–IV) ile dört yüzde kartı (a–d) eşleştirilecektir.<br><b>Her deneyin başarı göreli sıklığı doğru yüzdeyle eşleştirilirse aşağıdakilerden hangisi elde edilir?</b>",
+   "kok": "Üstteki dört kartta dört atış deneyinin isabet sayıları yazılıdır. Başarı yüzdesi en yüksek olan deney, aynı başarıyla 80 atışa çıkarılıyor.\n\nBu deneyde yaklaşık kaç isabet beklenir?",
    "secenekler": [
-    "I – a, II – b, III – c, IV – d",
-    "I – b, II – d, III – c, IV – a",
-    "I – b, II – c, III – d, IV – a",
-    "I – c, II – b, III – d, IV – a"
+    "15",
+    "32",
+    "60",
+    "75"
    ],
    "cevap": "C",
-   "ilke": "Göreli sıklık yüzdeyle yazılabilir.",
-   "veri": "10/40 = %25; 20/50 = %40; 15/20 = %75; 5/25 = %20.",
-   "sonuc": "I – b, II – c, III – d, IV – a.",
+   "ilke": "Göreli sıklık, aynı koşullarda yapılacak yeni denemeler için tahminde kullanılır.",
+   "veri": "",
+   "sonuc": "Başarılar %25, %40, %75 ve %20'dir. En yüksek olan III. deneydir: 80'in %75'i 60'tır.",
    "celdiriciler": {
-    "A": "Sırayla eşleştirmek.",
-    "B": "II ile III'ü karıştırmak.",
-    "D": "Oranı ters almak."
+    "A": "20 atıştaki isabet sayısını değiştirmeden yazar.",
+    "B": "En çok isabetli olan II. deneyi seçer.",
+    "D": "İsabet sayısı yerine yüzdeyi yazar."
    },
-   "kok_tipi": "eşleştirme",
+   "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.6.1/M661_G36.png",
    "bilesen": "a",
    "no": 40,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K6 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "atış deneyleri",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K4",
-   "zorluk": "kolay",
-   "kok": "Görseldeki tabloda üç öğrencinin zar atma deneyinin sonuçları verilmiştir.<br><b>Ece'nin deneyinde 1 gelmesinin göreli sıklığı kaçtır?</b>",
+   "zorluk": "orta",
+   "kok": "Tabloda üç öğrencinin zar atma deneyinin sonuçları vardır. Öğretmen, 1 gelme olasılığını tahmin etmek için bu deneylerden birini kullanacaktır.\n\nÖğretmen kimin deneyini, neden seçmelidir?",
    "secenekler": [
-    "<sup>1</sup>/<sub>4</sub>",
-    "<sup>1</sup>/<sub>3</sub>",
-    "<sup>1</sup>/<sub>6</sub>",
-    "<sup>3</sup>/<sub>4</sub>"
+    "Can'ın; en çok atışı o yapmıştır.",
+    "Ece'nin; göreli sıklığı en büyüktür.",
+    "Ali'nin; atış sayısı ortadadır.",
+    "Ece'nin; en kısa sürede bitirmiştir."
    ],
    "cevap": "A",
-   "ilke": "Göreli sıklık = sıklık ÷ atış.",
-   "veri": "3 ÷ 12 = 1/4.",
-   "sonuc": "1/4.",
+   "ilke": "Deneme sayısı arttıkça göreli sıklık daha güvenilir bir olasılık tahmini verir.",
+   "veri": "",
+   "sonuc": "Deneme sayısı arttıkça tahmin güvenilir olur. Can 300 kez atmıştır; <sup>49</sup>/<sub>300</sub>, <sup>1</sup>/<sub>6</sub>'ya çok yakındır.",
    "celdiriciler": {
-    "B": "Olasılığı yazmak.",
-    "C": "Ters bölmek.",
-    "D": "Yanlış satır."
+    "B": "Büyük göreli sıklığın güvenilir olduğunu sanır.",
+    "C": "Ortadaki değerin en doğru olduğunu sanır.",
+    "D": "Az atışın yeterli olduğunu sanır."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -1244,9 +1302,14 @@
    "bilesen": "a",
    "no": 41,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · tablo · kolay · K4 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · tablo · orta · K4 · MAT.6.6.1",
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "zar deneyi",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K7",
@@ -1340,22 +1403,22 @@
   },
   {
    "mantik": "K8",
-   "zorluk": "kolay",
-   "kok": "Görseldeki kavanozdan geri koyarak 20 çekiliş yapılmış ve sonuçlar çeteleye işlenmiştir. Kırmızı top □ kez çekilmiştir.<br><b>□ yerine hangi sayı gelmelidir?</b>",
+   "zorluk": "orta",
+   "kok": "Kavanozdan geri konularak yapılan çekilişlerin sonuçları çeteleye işlenmiştir. Aynı kavanozdan 100 çekiliş daha yapılacaktır.\n\nBeyaz topun yaklaşık kaç kez gelmesi beklenir?",
    "secenekler": [
-    "5",
-    "6",
-    "7",
-    "14"
+    "14",
+    "30",
+    "70",
+    "94"
    ],
-   "cevap": "B",
-   "ilke": "Çetele işaretleri sayılır.",
-   "veri": "5 + 1 = 6.",
-   "sonuc": "6.",
+   "cevap": "C",
+   "ilke": "Göreli sıklık, aynı koşullarda yapılacak yeni denemeler için tahminde kullanılır.",
+   "veri": "",
+   "sonuc": "20 çekilişin 14'ünde beyaz gelmiştir: <sup>14</sup>/<sub>20</sub> = <sup>7</sup>/<sub>10</sub>. 100'ün <sup>7</sup>/<sub>10</sub>'u 70'tir.",
    "celdiriciler": {
-    "C": "Kavanozdaki sayıyı yazmak.",
-    "D": "Beyazı saymak.",
-    "A": "Eksik saymak."
+    "A": "Çeteledeki sayıyı değiştirmeden yazar.",
+    "B": "Beyaz yerine kırmızı topu hesaplar.",
+    "D": "100'den kırmızının gelme sayısını çıkarır."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -1364,28 +1427,33 @@
    "bilesen": "a",
    "no": 45,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · kolay · K8 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K8 · MAT.6.6.1",
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG14",
+   "baglam_alani": "kavanoz",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K4",
    "zorluk": "orta",
-   "kok": "Bir öğrenci 20 gün boyunca hava durumunu gözlemleyip görseldeki simgelerle kaydetmiştir.<br><b>Güneşli günlerin göreli sıklığı kaçtır?</b>",
+   "kok": "Bir öğrenci 20 gün boyunca havayı gözlemleyip her günü bir simgeyle kaydetmiştir. Güneşli olmayan günlerde okula şemsiyesiyle gitmiştir.\n\nŞemsiyeyle gidilen günlerin göreli sıklığı kaçtır?",
    "secenekler": [
-    "<sup>9</sup>/<sub>20</sub>",
-    "<sup>1</sup>/<sub>2</sub>",
     "<sup>3</sup>/<sub>20</sub>",
+    "<sup>3</sup>/<sub>10</sub>",
+    "<sup>9</sup>/<sub>20</sub>",
     "<sup>11</sup>/<sub>20</sub>"
    ],
-   "cevap": "D",
-   "ilke": "Göreli sıklık = güneşli gün ÷ 20.",
-   "veri": "11 güneşli gün.",
-   "sonuc": "11/20.",
+   "cevap": "C",
+   "ilke": "Göreli sıklık, bir sonucun gelme sayısının toplam deneme sayısına bölünmesiyle bulunur.",
+   "veri": "",
+   "sonuc": "11 gün güneşli, 6 gün bulutlu, 3 gün yağmurludur. 6 + 3 = 9 gün şemsiye alınmıştır: <sup>9</sup>/<sub>20</sub>.",
    "celdiriciler": {
-    "A": "Diğerlerini saymak.",
-    "B": "Yarı sanmak.",
-    "C": "Yağmurluyu almak."
+    "A": "Yalnız yağmurlu olan günleri sayar.",
+    "B": "Yalnız bulutlu olan günleri sayar.",
+    "D": "Şemsiyesiz gidilen güneşli günleri sayar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -1394,9 +1462,14 @@
    "bilesen": "a",
    "no": 46,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K4 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "hava gözlemi",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K1",
@@ -1491,22 +1564,22 @@
   },
   {
    "mantik": "K4",
-   "zorluk": "kolay",
-   "kok": "Bir madeni para 20 kez atılmış ve sonuçlar görseldeki gibi sıralanmıştır.<br><b>\"1\" yazan yüzün göreli sıklığı kaçtır?</b>",
+   "zorluk": "orta",
+   "kok": "Bir madeni para 20 kez atılmış, sonuçlar atış sırasına göre iki satırda gösterilmiştir. Nil yalnız ilk satıra, Efe 20 atışın hepsine bakıyor.\n\n\"1\" yüzü için buldukları göreli sıklıkların farkı kaçtır?",
    "secenekler": [
-    "<sup>1</sup>/<sub>2</sub>",
-    "<sup>2</sup>/<sub>5</sub>",
-    "<sup>3</sup>/<sub>5</sub>",
-    "<sup>1</sup>/<sub>4</sub>"
+    "0,1",
+    "0,2",
+    "0,4",
+    "0,5"
    ],
    "cevap": "A",
-   "ilke": "Göreli sıklık = sıklık ÷ 20.",
-   "veri": "10 kez 1: 10/20 = 1/2.",
-   "sonuc": "1/2.",
+   "ilke": "Göreli sıklık, bir sonucun gelme sayısının toplam deneme sayısına bölünmesiyle bulunur.",
+   "veri": "",
+   "sonuc": "İlk satırda 10 atışın 4'ü 1'dir: 0,4. Hepsinde 20 atışın 10'u 1'dir: 0,5. Fark 0,1'dir.",
    "celdiriciler": {
-    "B": "Yanlış saymak.",
-    "C": "Yıldızı saymak.",
-    "D": "Satır sayısına bölmek."
+    "B": "İlk satır ile ikinci satırı karşılaştırır.",
+    "C": "Fark yerine Nil'in değerini yazar.",
+    "D": "Fark yerine Efe'nin değerini yazar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -1515,9 +1588,14 @@
    "bilesen": "a",
    "no": 50,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · kolay · K4 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K4 · MAT.6.6.1",
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG1",
+   "baglam_alani": "para atma",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K13",
@@ -1583,21 +1661,21 @@
   {
    "mantik": "K5",
    "zorluk": "orta",
-   "kok": "Görseldeki grafikte bir trafik ışığının 100 geçişte hangi renkte görüldüğü verilmiştir.<br><b>Kırmızı ve yeşil ışığın göreli sıklıkları sırasıyla aşağıdakilerden hangisidir?</b>",
+   "kok": "Grafikte bir trafik ışığının 100 geçişte hangi renkte görüldüğü verilmiştir. Sürücü, kırmızı ya da sarı ışığa rastladığında durmaktadır.\n\nSürücünün durmasının göreli sıklığı kaçtır?",
    "secenekler": [
-    "0,45 ve 0,5",
-    "0,5 ve 0,45",
-    "0,45 ve 0,05",
-    "0,4 ve 0,5"
+    "0,05",
+    "0,45",
+    "0,5",
+    "0,95"
    ],
-   "cevap": "A",
-   "ilke": "Göreli sıklık = sıklık ÷ 100.",
-   "veri": "45/100; 50/100.",
-   "sonuc": "0,45 ve 0,5.",
+   "cevap": "C",
+   "ilke": "Göreli sıklık, bir sonucun gelme sayısının toplam deneme sayısına bölünmesiyle bulunur.",
+   "veri": "",
+   "sonuc": "Kırmızı 45, sarı 5 geçişte görülmüştür. 45 + 5 = 50 ve <sup>50</sup>/<sub>100</sub> = 0,5'tir.",
    "celdiriciler": {
-    "B": "Sırayı karıştırmak.",
-    "C": "Sarıyı almak.",
-    "D": "Yanlış okumak."
+    "A": "Yalnız sarı ışığa rastlanan geçişleri sayar.",
+    "B": "Yalnız kırmızı ışığa rastlanan geçişleri sayar.",
+    "D": "Sarı yerine yeşil ışığı da toplar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -1606,70 +1684,84 @@
    "bilesen": "a",
    "no": 53,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · grafik · orta · K5 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "trafik ışığı",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K12",
    "zorluk": "orta",
-   "kok": "Görseldeki gözleme göre bir sürücü bu kavşaktan 40 kez geçecektir.<br><b>Sürücünün yaklaşık kaç geçişte yeşil ışığa denk gelmesi beklenir?</b>",
+   "kok": "Bir trafik ışığının 100 geçişte hangi renkte görüldüğü grafikte verilmiştir. Bir kurye aynı kavşaktan bu hafta 60 kez geçecektir.\n\nKurye yaklaşık kaç geçişte kırmızı ışığa rastlar?",
    "secenekler": [
-    "18",
-    "20",
-    "25",
-    "50"
+    "3",
+    "27",
+    "30",
+    "45"
    ],
    "cevap": "B",
-   "ilke": "Beklenen sıklık ≈ göreli sıklık × geçiş.",
-   "veri": "50/100 × 40 = 20.",
-   "sonuc": "≈20.",
+   "ilke": "Göreli sıklık, aynı koşullarda yapılacak yeni denemeler için tahminde kullanılır.",
+   "veri": "",
+   "sonuc": "Kırmızının göreli sıklığı <sup>45</sup>/<sub>100</sub> = 0,45'tir. 60 · 0,45 = 27 geçiş.",
    "celdiriciler": {
-    "A": "Kırmızıyı kullanmak.",
-    "D": "Gözlem sayısını yazmak.",
-    "C": "Hesap hatası."
+    "A": "Kırmızı yerine sarı ışığı hesaplar.",
+    "C": "Kırmızı yerine yeşil ışığı hesaplar.",
+    "D": "100 geçişteki sayıyı değiştirmeden yazar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
-   "kalip": "grafikli",
+   "kalip": "bağlam+grafikli",
    "uyaran": "grafik",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.6.1/M661_G25.png",
    "bilesen": "c",
    "no": 54,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · grafik · orta · K12 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG14",
+   "baglam_alani": "trafik ışığı",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K3",
    "zorluk": "orta",
-   "kok": "Görselde sırtları aynı olan kartlardan oluşan bir deste ve bu desteden geri koyarak yapılan 30 çekilişin tablosu verilmiştir.<br><b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok": "Sırtları aynı olan kartlardan geri konularak çekiliş yapılmış, sembollerin gelme sayıları tabloya yazılmıştır. Yıldızın ve kalbin göreli sıklıkları karşılaştırılıyor.\n\nAradaki fark kaçtır?",
    "secenekler": [
-    "★ sembolünün göreli sıklığı <sup>1</sup>/<sub>2</sub>'dir.",
-    "▲ sembolünün göreli sıklığı <sup>1</sup>/<sub>5</sub>'tir.",
-    "♥ sembolünün göreli sıklığı <sup>1</sup>/<sub>3</sub>'tür.",
-    "★ çekilme sayısı, ♥ ve ▲ çekilme sayılarının toplamına eşittir."
+    "<sup>1</sup>/<sub>5</sub>",
+    "<sup>3</sup>/<sub>10</sub>",
+    "<sup>1</sup>/<sub>2</sub>",
+    "<sup>4</sup>/<sub>5</sub>"
    ],
-   "cevap": "C",
-   "ilke": "Göreli sıklık = sıklık ÷ 30.",
-   "veri": "9/30 = 3/10; 15/30 = 1/2; 6/30 = 1/5; 9 + 6 = 15.",
-   "sonuc": "♥ 1/3 yanlış.",
+   "cevap": "A",
+   "ilke": "Göreli sıklık, bir sonucun gelme sayısının toplam deneme sayısına bölünmesiyle bulunur.",
+   "veri": "",
+   "sonuc": "Toplam 15 + 9 + 6 = 30 çekiliştir. <sup>15</sup>/<sub>30</sub> − <sup>9</sup>/<sub>30</sub> = <sup>6</sup>/<sub>30</sub> = <sup>1</sup>/<sub>5</sub>.",
    "celdiriciler": {
-    "A": "Sembol sayısına bölmek.",
-    "B": "Toplamayı yanlış yapmak.",
-    "D": "Sadeleştirme hatası."
+    "B": "Fark yerine kalbin göreli sıklığını yazar.",
+    "C": "Fark yerine yıldızın göreli sıklığını yazar.",
+    "D": "İki göreli sıklığı çıkarmak yerine toplar."
    },
-   "kok_tipi": "olumsuz",
+   "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.6.1/M661_G27.png",
    "bilesen": "a",
    "no": 55,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K3 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG1",
+   "baglam_alani": "kart destesi",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K12",
@@ -1704,21 +1796,21 @@
   {
    "mantik": "K7",
    "zorluk": "orta",
-   "kok": "Görseldeki tabloda üç oyuncunun basket atışı ve isabet sayıları verilmiştir.<br><b>İsabet oranı en yüksek oyuncu ve isabet oranı aşağıdakilerin hangisinde birlikte verilmiştir?</b>",
+   "kok": "Maçın son saniyesinde serbest atışı isabet oranı en yüksek oyuncu kullanacaktır. Üç oyuncunun atış ve isabet sayıları tabloda verilmiştir.\n\nAtışı kim, neden kullanmalıdır?",
    "secenekler": [
-    "Deniz, 0,55",
-    "Ece, 0,6",
-    "Deniz, 22",
-    "Arda, 0,64"
+    "Deniz; 22 isabetle en çok basketi atmıştır.",
+    "Ece; yalnız 8 atış kaçırmıştır.",
+    "Deniz; atışlarının %62'sinde isabet etmiştir.",
+    "Arda; atışlarının %64'ünde isabet etmiştir."
    ],
    "cevap": "D",
-   "ilke": "Oran = isabet ÷ atış.",
-   "veri": "Ece 0,6; Deniz 0,55; Arda 0,64.",
-   "sonuc": "Arda, 0,64.",
+   "ilke": "Göreli sıklık, bir sonucun gelme sayısının toplam deneme sayısına bölünmesiyle bulunur.",
+   "veri": "",
+   "sonuc": "Ece <sup>12</sup>/<sub>20</sub> = %60, Deniz <sup>22</sup>/<sub>40</sub> = %55, Arda <sup>16</sup>/<sub>25</sub> = %64'tür. En yüksek oran Arda'nındır.",
    "celdiriciler": {
-    "A": "İsabet sayısına bakmak.",
-    "B": "Yanlış bölmek.",
-    "C": "Atış sayısına bakmak."
+    "A": "Atış sayılarının farklı olduğunu görmez.",
+    "B": "Oran yerine kaçan atış sayısına bakar.",
+    "C": "<sup>22</sup>/<sub>40</sub> oranını yüzdeye yanlış çevirir."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -1727,9 +1819,14 @@
    "bilesen": "a",
    "no": 57,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · tablo · orta · K7 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "serbest atış",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K2",
@@ -1764,34 +1861,38 @@
   },
   {
    "mantik": "K10",
-   "zorluk": "zor",
-   "kok": "Görselde bir zarın son 10 atışının sonuçları ve Emre'nin yorumu verilmiştir.<br><b>Emre'nin hatası aşağıdakilerin hangisinde doğru açıklanmıştır?</b>",
+   "zorluk": "orta",
+   "kok": "Bir zarın son 10 atışında gelen sayılar ve Emre'nin bunlara bakarak yaptığı yorum verilmiştir. Zar hilesizdir.\n\nEmre'nin yorumu nasıl düzeltilmelidir?",
    "secenekler": [
-    "10 atışta 6 gelmediğine göre zarda 6 yoktur.",
-    "6 gelme olasılığı her atışta artar, bu yüzden kesin değil ama çok olasıdır.",
-    "Atışlar birbirini etkilemez; 6 uzun süre gelmese de bir sonraki atışta 6 gelmesi diğer yüzlerle aynı derecede olasıdır.",
-    "Emre'nin hatası yoktur."
+    "6 uzun süredir gelmemiştir; gelmesi her atışta daha olasıdır.",
+    "6 hiç gelmemiştir; bundan sonra gelmesi daha az olasıdır.",
+    "6 on atışta gelmemiştir; öyleyse gelmesi olanaksızdır.",
+    "Atışlar birbirini etkilemez; 6 da öbür yüzler kadar olasıdır."
    ],
-   "cevap": "C",
-   "ilke": "Bağımsız atışlarda önceki sonuçlar sonrakini etkilemez.",
-   "veri": "Her atışta her yüz eşit olasıdır.",
-   "sonuc": "Atışlar bağımsızdır.",
+   "cevap": "D",
+   "ilke": "Zar, para ve çark denemelerinde bir sonuç, sonraki denemeyi etkilemez.",
+   "veri": "",
+   "sonuc": "Zar önceki sonuçları hatırlamaz. Her atışta altı yüzün de gelme olasılığı aynıdır; 6 gelmesi kesin değildir.",
    "celdiriciler": {
-    "A": "Kumarbaz yanılgısı.",
-    "B": "Az veriyle yargı.",
-    "D": "Olasılığın arttığını sanmak."
+    "A": "Geçmiş atışların sonraki atışı etkilediğini sanır.",
+    "B": "Gelmeyen yüzün gelme olasılığının azaldığını sanır.",
+    "C": "Az sayıda atıştan kesin sonuç çıkarır."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
-   "kalip": "uzun şıklı",
+   "kalip": "bağlam+uzun şıklı",
    "uyaran": "şema",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.6.1/M661_G29.png",
    "bilesen": "b",
    "no": 59,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · zor · K10 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K10 · MAT.6.6.1",
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG10",
+   "baglam_alani": "zar atışı",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K9",
@@ -2107,21 +2208,21 @@
   {
    "mantik": "K8",
    "zorluk": "orta",
-   "kok": "Bir zar 600 kez atılmış ve sonuçlar görseldeki tabloya yazılmıştır; 5 gelme sayısı silinmiştir. Zarda 5, □ kez gelmiştir.<br><b>□ yerine hangi sayı gelmelidir?</b>",
+   "kok": "Bir zar 600 kez atılmış, yüzlerin gelme sayıları tabloya yazılmış, ancak 5'in sayısı silinmiştir. Bir oyunda 5 ya da 6 atan oyuncu kazanmaktadır.\n\nKazanmanın göreli sıklığı kaçtır?",
    "secenekler": [
-    "99",
-    "100",
-    "101",
-    "102"
+    "<sup>33</sup>/<sub>200</sub>",
+    "<sup>101</sup>/<sub>600</sub>",
+    "<sup>1</sup>/<sub>3</sub>",
+    "<sup>2</sup>/<sub>3</sub>"
    ],
    "cevap": "C",
-   "ilke": "Toplam 600'dür.",
-   "veri": "600 − (98 + 105 + 101 + 96 + 99) = 101.",
-   "sonuc": "101.",
+   "ilke": "Göreli sıklık, bir sonucun gelme sayısının toplam deneme sayısına bölünmesiyle bulunur.",
+   "veri": "",
+   "sonuc": "98 + 105 + 101 + 96 + 99 = 499'dur; 5, 101 kez gelmiştir. 101 + 99 = 200 ve <sup>200</sup>/<sub>600</sub> = <sup>1</sup>/<sub>3</sub>.",
    "celdiriciler": {
-    "B": "Beklenen değeri yazmak.",
-    "A": "Toplama hatası.",
-    "D": "Toplama hatası."
+    "A": "Yalnız 6 gelen atışları sayar.",
+    "B": "Yalnız 5 gelen atışları sayar.",
+    "D": "Kazanma yerine kaybetmeyi hesaplar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -2130,9 +2231,14 @@
    "bilesen": "a",
    "no": 67,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · tablo · orta · K8 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "zar oyunu",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K13",
@@ -2167,32 +2273,37 @@
   {
    "mantik": "K3",
    "zorluk": "orta",
-   "kok": "Görseldeki tabloda bir zarın 600 atışında her yüzün kaç kez geldiği yazılıdır (5'in sayısı 101'dir).<br><b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok": "Tabloda bir zarın 600 atışında yüzlerin kaç kez geldiği yazılıdır. Çift sayı gelince oyuncu bir adım ilerlemektedir.\n\nÇift sayı gelmesinin göreli sıklığı kaçtır?",
    "secenekler": [
-    "1 gelmesinin göreli sıklığı tam olarak <sup>1</sup>/<sub>6</sub>'dır.",
-    "En çok gelen yüz 2'dir.",
-    "En az gelen yüz 4'tür.",
-    "Toplam 600 atış yapılmıştır."
+    "0,175",
+    "0,335",
+    "0,5",
+    "0,665"
    ],
-   "cevap": "A",
-   "ilke": "1/6 × 600 = 100.",
-   "veri": "1: 98/600 ≠ 100/600.",
-   "sonuc": "İlk ifade yanlış.",
+   "cevap": "C",
+   "ilke": "Göreli sıklık, bir sonucun gelme sayısının toplam deneme sayısına bölünmesiyle bulunur.",
+   "veri": "",
+   "sonuc": "2, 4 ve 6 sırasıyla 105, 96 ve 99 kez gelmiştir. Toplam 300'dür: <sup>300</sup>/<sub>600</sub> = 0,5.",
    "celdiriciler": {
-    "B": "Yaklaşık ile tam eşitliği karıştırmak.",
-    "C": "En çok geleni yanlış okumak.",
-    "D": "En azı yanlış okumak."
+    "A": "Yalnız 2 gelen atışları sayar.",
+    "B": "2 ve 4'ü sayar, 6'yı unutur.",
+    "D": "2 ile 4 dışındaki bütün atışları sayar."
    },
-   "kok_tipi": "olumsuz",
+   "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "tablo",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.6.1/M661_G32.png",
    "bilesen": "a",
    "no": 69,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · tablo · orta · K3 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "zar oyunu",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K5",
@@ -2410,33 +2521,37 @@
   {
    "mantik": "K2",
    "zorluk": "orta",
-   "kok": "Okul bahçesinde Zeynep ve Ali, bir zarda çift sayı gelme olasılığını deneyle tahmin etmek istemektedir (görsel).<br><b>İkisinin uygulayabileceği en uygun plan aşağıdakilerden hangisidir?</b>",
+   "kok": "Zeynep ile Ali okul bahçesinde bir zarla oynuyor. Zarda çift sayı gelme olasılığını deney yaparak tahmin etmek istiyorlar.\n\nEn güvenilir tahmin için hangi planı uygulamalıdırlar?",
    "secenekler": [
-    "Zarı çok sayıda (ör. 200 kez) atıp çift gelme sayısını kaydetmek ve göreli sıklığı bulmak",
-    "Zarı 2 kez atıp sonuçlara bakmak",
-    "Arkadaşlarına çift sayı gelip gelmeyeceğini sormak",
-    "Zarı bir kez atıp çift gelirse olasılığı 1 kabul etmek"
+    "Zarı 200 kez atıp çift gelme sayısını 200'e bölmek",
+    "Zarı 2 kez atıp çift gelme sayısını 2'ye bölmek",
+    "Zarı 200 kez atıp çift gelme sayısını teklere bölmek",
+    "Zarı 200 arkadaşına gösterip tahminlerini sormak"
    ],
    "cevap": "A",
-   "ilke": "Çok tekrarlı deney daha iyi tahmin verir.",
-   "veri": "Az deneme yanıltıcıdır.",
-   "sonuc": "Çok atış ve kayıt.",
+   "ilke": "Deneme sayısı arttıkça göreli sıklık daha güvenilir bir olasılık tahmini verir.",
+   "veri": "",
+   "sonuc": "Çok sayıda deneme yapılmalı ve çift gelme sayısı toplam atış sayısına bölünmelidir.",
    "celdiriciler": {
-    "B": "Az denemeye güvenmek.",
-    "C": "Görüş toplamak.",
-    "D": "Tek denemeye güvenmek."
+    "B": "İki denemenin yeterli olduğunu sanır.",
+    "C": "Göreli sıklıkta toplam atışa bölündüğünü bilmez.",
+    "D": "Deney yerine görüş toplamanın yeterli olduğunu sanır."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
-   "kalip": "bağlam",
+   "kalip": "bağlam+uzun şıklı",
    "uyaran": "metin",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.6.1/M661_G38.png",
    "bilesen": "c",
    "no": 77,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · metin · orta · K2 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG11",
+   "baglam_alani": "zar deneyi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K7",
@@ -2503,33 +2618,37 @@
   {
    "mantik": "K3",
    "zorluk": "orta",
-   "kok": "Sınıfta Emre, Defne'nin bilye torbasından geri koyarak 5 çekiliş yapmış ve hiç sarı bilye çekmemiştir (görsel).<br><b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok": "Emre, içini görmediği bilye torbasından geri koyarak 5 kez bilye çekiyor ve hiç sarı bilye gelmiyor. \"Bu torbada sarı bilye yok.\" diyor.\n\nEmre'ye ne önerilmelidir?",
    "secenekler": [
-    "5 çekiliş, olasılık tahmini için azdır.",
-    "Çekiliş sayısı artırılırsa sarı bilye gelebilir.",
-    "Bu 5 çekilişte sarının göreli sıklığı 0'dır.",
-    "Torbada kesinlikle sarı bilye yoktur."
+    "Kararını değiştirmemelidir; göreli sıklık 0 çıkmıştır.",
+    "Bir kez daha çekmelidir; altıncıda kesin sarı gelir.",
+    "Bilyeleri geri koymamalıdır; sarı ancak böyle gelir.",
+    "Çekiliş sayısını artırmalıdır; 5 çekiliş karar için azdır."
    ],
    "cevap": "D",
-   "ilke": "Az denemeden kesin sonuç çıkarılmaz.",
-   "veri": "Sarı bilye az sayıda olabilir.",
-   "sonuc": "Kesinlikle yoktur ifadesi.",
+   "ilke": "Deneme sayısı arttıkça göreli sıklık daha güvenilir bir olasılık tahmini verir.",
+   "veri": "",
+   "sonuc": "Az sayıda çekilişte torbada olan bir renk hiç gelmeyebilir. Çekiliş arttıkça tahmin daha güvenilir olur.",
    "celdiriciler": {
-    "A": "Az denemeye güvenmek.",
-    "B": "Göreli sıklığı yanlış bulmak.",
-    "C": "Olasılığı kesinlik sanmak."
+    "A": "Göreli sıklığın 0 olmasını olanaksızlık sanır.",
+    "B": "Gelmeyen rengin sırası geldiğini sanır.",
+    "C": "Geri koymanın sarının gelmesini engellediğini sanır."
    },
-   "kok_tipi": "olumsuz",
+   "kok_tipi": "olumlu",
    "baglam": true,
-   "kalip": "bağlam",
+   "kalip": "bağlam+uzun şıklı",
    "uyaran": "metin",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.6.1/M661_G40.png",
    "bilesen": "b",
    "no": 80,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · metin · orta · K3 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG10",
+   "baglam_alani": "bilye torbası",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K1",
@@ -2565,52 +2684,56 @@
   {
    "mantik": "K2",
    "zorluk": "orta",
-   "kok": "Bir zar 20 ve 200 kez atılmış; tek ve çift gelme yüzdeleri görseldeki grafikte verilmiştir.<br><b>Grafiğe dayanan en uygun yorum aşağıdakilerden hangisidir?</b>",
+   "kok": "Bir zar önce 20, sonra 200 kez atılmış; tek ve çift gelme yüzdeleri grafikte gösterilmiştir. 20 atışta tek %65, 200 atışta tek %52 çıkmıştır.\n\n400 atışta tek gelmesi için en güvenilir tahmin kaçtır?",
    "secenekler": [
-    "20 atışta tek %65 geldiği için zarda tek gelmesi daha olasıdır.",
-    "Atış sayısının sonuçlara etkisi yoktur.",
-    "200 atışta yüzdeler birbirine yakın olduğu için tek ve çift gelmesi yaklaşık eşit olasıdır.",
-    "Zar tekrar atılırsa tek gelme yüzdesi kesinlikle %52 olur."
+    "52",
+    "192",
+    "208",
+    "260"
    ],
    "cevap": "C",
-   "ilke": "Çok tekrarlı deney daha güvenilir tahmin verir.",
-   "veri": "%52 – %48.",
-   "sonuc": "Yaklaşık eşit olası.",
+   "ilke": "Deneme sayısı arttıkça göreli sıklık daha güvenilir bir olasılık tahmini verir.",
+   "veri": "",
+   "sonuc": "Atış sayısı çok olan deney daha güvenilirdir. 400'ün %52'si 208'dir.",
    "celdiriciler": {
-    "A": "Az atışa güvenmek.",
-    "B": "Tekrar sayısını önemsememek.",
-    "D": "Kesinlik beklemek."
+    "A": "Atış sayısı yerine yüzdeyi yazar.",
+    "B": "Tek yerine çift gelmeyi hesaplar.",
+    "D": "20 atıştaki yüzdeyi kullanır."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
-   "kalip": "grafikli",
+   "kalip": "bağlam+grafikli",
    "uyaran": "grafik",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.6.1/M661_G12.png",
    "bilesen": "c",
    "no": 82,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · grafik · orta · K2 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "zar deneyi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K5",
    "zorluk": "orta",
-   "kok": "Görseldeki defterlerde bir paranın 10 ve 100 atışlık iki deneyinin sonuçları yazılıdır.<br><b>100 atışlık deneyde yıldız ve yaprak yüzlerinin göreli sıklıkları sırasıyla aşağıdakilerden hangisidir?</b>",
+   "kok": "Defterlerde aynı paranın 10 ve 100 atışlık iki deneyinin sonuçları yazılıdır. I. deftere bakan Sude, paranın hep yıldız tarafına düştüğünü, bu yüzden hileli olduğunu söylüyor.\n\nSude'ye verilecek en uygun cevap hangisidir?",
    "secenekler": [
-    "0,48 ve 0,52",
-    "0,7 ve 0,3",
-    "0,5 ve 0,5",
-    "0,52 ve 0,48"
+    "10 atışta 7 yıldız gelmiştir; para gerçekten hilelidir.",
+    "100 atışta 52 yıldız gelmiştir; yaprak gelmesi olanaksızdır.",
+    "İki deney farklı çıkmıştır; bu parayla tahmin yapılamaz.",
+    "100 atışta iki yüz de birbirine yakın gelmiştir; 10 atış azdır."
    ],
    "cevap": "D",
-   "ilke": "Göreli sıklık = sıklık ÷ 100.",
-   "veri": "52/100; 48/100.",
-   "sonuc": "0,52 ve 0,48.",
+   "ilke": "Deneme sayısı arttıkça göreli sıklık daha güvenilir bir olasılık tahmini verir.",
+   "veri": "",
+   "sonuc": "100 atışta yıldız 52, yaprak 48 kez gelmiştir; göreli sıklıklar 0,5'e yakındır. 10 atışta büyük farklar olağandır.",
    "celdiriciler": {
-    "A": "Sırayı karıştırmak.",
-    "B": "10 atışı almak.",
-    "C": "Beklenen değeri yazmak."
+    "A": "Az sayıda atışın yeterli kanıt olduğunu sanır.",
+    "B": "Yarıdan fazla gelmeyi kesinlik sanır.",
+    "C": "Sonuçların değişmesini deneyin yanlışlığı sanır."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -2619,9 +2742,14 @@
    "bilesen": "a",
    "no": 83,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K5 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG10",
+   "baglam_alani": "para deneyi",
+   "kalip": "bağlam+uzun şıklı",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K9",
@@ -2717,22 +2845,22 @@
   },
   {
    "mantik": "K2",
-   "zorluk": "kolay",
-   "kok": "Görseldeki madeni para ile bir deney yapılacak ve \"yıldız\" yüzünün göreli sıklığı bulunacaktır.<br><b>Bu göreli sıklığı bulmak için hangi bilgiler gereklidir?</b>",
+   "zorluk": "orta",
+   "kok": "Aren çizimde iki yüzü görülen madeni parayı birçok kez atıyor. Yıldız yüzünün 28 kez geldiğini not ediyor, göreli sıklığı hesaplamak istiyor.\n\nAren'in başka hangi bilgiye gereksinimi vardır?",
    "secenekler": [
-    "Yalnız yıldızın kaç kez geldiği",
-    "Paranın büyüklüğü ve rengi",
-    "Yalnız ilk atışın sonucu",
-    "Toplam atış sayısı ve yıldızın kaç kez geldiği"
+    "Paranın ilk atışta hangi yüzünün geldiğine",
+    "Paranın kaç gram ve ne renk olduğuna",
+    "Yıldızın art arda en çok kaç kez geldiğine",
+    "Paranın toplam kaç kez atıldığına"
    ],
    "cevap": "D",
-   "ilke": "Göreli sıklık = sıklık ÷ toplam deneme.",
-   "veri": "İki bilgi gerekir.",
-   "sonuc": "Toplam ve sıklık.",
+   "ilke": "Göreli sıklık, bir sonucun gelme sayısının toplam deneme sayısına bölünmesiyle bulunur.",
+   "veri": "",
+   "sonuc": "Göreli sıklık = yıldız sayısı ÷ toplam atış sayısıdır. 28 bilinmektedir, toplam atış sayısı eksiktir.",
    "celdiriciler": {
-    "A": "Toplamı unutmak.",
-    "B": "İlgisiz özellik.",
-    "C": "Tek denemeye güvenmek."
+    "A": "Atış sırasının göreli sıklığı etkilediğini sanır.",
+    "B": "Paranın özelliklerinin hesapta kullanıldığını sanır.",
+    "C": "Art arda gelmenin göreli sıklık olduğunu sanır."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -2741,39 +2869,49 @@
    "bilesen": "a",
    "no": 87,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · kolay · K2 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K2 · MAT.6.6.1",
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG9",
+   "baglam_alani": "para deneyi",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K3",
    "zorluk": "orta",
-   "kok": "Bir kavşaktaki trafik ışığının 100 geçişte hangi renkte görüldüğü görseldeki grafikte verilmiştir.<br><b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok": "Bir trafik ışığının 100 geçişte hangi renkte görüldüğü grafikte verilmiştir. Kırmızıya rastlayan bir sürücü her seferinde 30 saniye beklemektedir.\n\n20 geçişte kırmızı ışıkta toplam yaklaşık kaç dakika beklemesi beklenir?",
    "secenekler": [
-    "Işık her renkte eşit süre yanmaktadır.",
-    "Yeşil ışık en sık görülmüştür.",
-    "Sarı ışık 5 geçişte görülmüştür.",
-    "Kırmızı ve yeşil toplam 95 geçişte görülmüştür."
+    "4,5",
+    "5",
+    "10",
+    "22,5"
    ],
    "cevap": "A",
-   "ilke": "Gözlem verisi eşit olasılığı desteklemiyor.",
-   "veri": "45, 5, 50.",
-   "sonuc": "Eşit süre ifadesi yanlış.",
+   "ilke": "Göreli sıklık, aynı koşullarda yapılacak yeni denemeler için tahminde kullanılır.",
+   "veri": "",
+   "sonuc": "20 · 0,45 = 9 geçişte kırmızıya rastlanır. 9 · 30 = 270 saniye = 4,5 dakika.",
    "celdiriciler": {
-    "B": "Renk sayısına güvenmek.",
-    "C": "Grafiği yanlış okumak.",
-    "D": "Toplamı yanlış bulmak."
+    "B": "Kırmızı yerine yeşil ışığı hesaplar.",
+    "C": "Her geçişte kırmızıya rastladığını sanır.",
+    "D": "20 yerine 100 geçişi hesaplar."
    },
-   "kok_tipi": "olumsuz",
+   "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "grafik",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.6.1/M661_G25.png",
    "bilesen": "a",
    "no": 88,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · grafik · orta · K3 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "trafik ışığı",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K5",
@@ -2930,22 +3068,22 @@
   },
   {
    "mantik": "K2",
-   "zorluk": "kolay",
-   "kok": "Bir öğrenci 20 gün boyunca hava durumunu görseldeki simgelerle kaydetmiştir.<br><b>Bu verilere dayanarak benzer koşullardaki bir gün için yapılabilecek en uygun tahmin aşağıdakilerden hangisidir?</b>",
+   "zorluk": "orta",
+   "kok": "Bir öğrenci 20 gün boyunca havayı gözlemleyip her günü bir simgeyle kaydetmiştir. Benzer koşullardaki 100 gün için bir tahmin yapacaktır.\n\nBu 100 günün yaklaşık kaçının bulutlu olması beklenir?",
    "secenekler": [
-    "Hava kesinlikle güneşli olacaktır.",
-    "Hava kesinlikle yağmurlu olacaktır.",
-    "Havanın güneşli olması, bulutlu ya da yağmurlu olmasından daha olasıdır.",
-    "Üç durum da eşit olasıdır."
+    "6",
+    "15",
+    "30",
+    "55"
    ],
    "cevap": "C",
-   "ilke": "Göreli sıklık tahmin için kullanılır.",
-   "veri": "Güneşli 11/20, bulutlu 6/20, yağmurlu 3/20.",
-   "sonuc": "Güneşli daha olası.",
+   "ilke": "Göreli sıklık, aynı koşullarda yapılacak yeni denemeler için tahminde kullanılır.",
+   "veri": "",
+   "sonuc": "20 günün 6'sı bulutludur: <sup>6</sup>/<sub>20</sub> = <sup>3</sup>/<sub>10</sub>. 100'ün <sup>3</sup>/<sub>10</sub>'u 30 gündür.",
    "celdiriciler": {
-    "A": "Kesinlik beklemek.",
-    "B": "Eşit olası sanmak.",
-    "D": "Az olanı seçmek."
+    "A": "20 gündeki bulutlu gün sayısını yazar.",
+    "B": "Bulutlu yerine yağmurlu günleri hesaplar.",
+    "D": "Bulutlu yerine güneşli günleri hesaplar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -2954,9 +3092,14 @@
    "bilesen": "c",
    "no": 94,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · kolay · K2 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K2 · MAT.6.6.1",
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG14",
+   "baglam_alani": "hava gözlemi",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K2",
@@ -3022,112 +3165,127 @@
   },
   {
    "mantik": "K3",
-   "zorluk": "kolay",
-   "kok": "Görselde bir öğrencinin 20 basket atışının sonuçları (✓: isabet, ✗: kaçan) verilmiştir.<br><b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "zorluk": "orta",
+   "kok": "Bir öğrencinin 20 basket atışının sonuçları işaretlerle gösterilmiştir. Öğrenci 5 atış daha yapıyor ve hepsinde isabet ediyor.\n\nBütün atışlarda isabetin göreli sıklığı kaç olur?",
    "secenekler": [
-    "Öğrenci 12 kez isabet etmiştir.",
-    "Öğrenci atışların yarısından azında isabet etmiştir.",
-    "Öğrenci 8 atışı kaçırmıştır.",
-    "İsabet göreli sıklığı 0,6'dır."
+    "0,48",
+    "0,6",
+    "0,68",
+    "0,85"
    ],
-   "cevap": "B",
-   "ilke": "İşaretler sayılır.",
-   "veri": "12 > 10.",
-   "sonuc": "İlk ifade yanlış.",
+   "cevap": "C",
+   "ilke": "Göreli sıklık, bir sonucun gelme sayısının toplam deneme sayısına bölünmesiyle bulunur.",
+   "veri": "",
+   "sonuc": "İsabet 12 + 5 = 17, atış 20 + 5 = 25 olur. <sup>17</sup>/<sub>25</sub> = <sup>68</sup>/<sub>100</sub> = 0,68.",
    "celdiriciler": {
-    "A": "Yanlış saymak.",
-    "C": "Kaçanları isabet sanmak.",
-    "D": "Oranı yanlış bulmak."
+    "A": "Son isabetleri eklemez, atış sayısını artırır.",
+    "B": "Son yapılan atışları hesaba katmaz.",
+    "D": "Son atışları toplam atış sayısına eklemez."
    },
-   "kok_tipi": "olumsuz",
+   "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.6.1/M661_G13.png",
    "bilesen": "a",
    "no": 97,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · kolay · K3 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K3 · MAT.6.6.1",
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "basket atışı",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K3",
    "zorluk": "orta",
-   "kok": "Bir madeni para 20 kez atılmış ve sonuçlar görselde iki satır hâlinde gösterilmiştir.<br><b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok": "Bir madeni para 20 kez atılmış, sonuçlar iki satırda gösterilmiştir. Para 10 kez daha atılıyor ve bunların 7'sinde yıldız geliyor.\n\n30 atışta yıldızın göreli sıklığı kaç olur?",
    "secenekler": [
-    "Toplam 20 atış yapılmıştır.",
-    "\"1\" yüzü 10 kez gelmiştir.",
-    "İlk satırda \"1\" ile yıldız eşit sayıda gelmiştir.",
-    "Yıldızın göreli sıklığı <sup>1</sup>/<sub>2</sub>'dir."
+    "<sup>1</sup>/<sub>2</sub>",
+    "<sup>17</sup>/<sub>30</sub>",
+    "<sup>7</sup>/<sub>10</sub>",
+    "<sup>17</sup>/<sub>20</sub>"
    ],
-   "cevap": "C",
-   "ilke": "Satırlar ayrı ayrı sayılır.",
-   "veri": "İlk satırda 4 kez 1, 6 kez yıldız.",
-   "sonuc": "İlk ifade yanlış.",
+   "cevap": "B",
+   "ilke": "Göreli sıklık, bir sonucun gelme sayısının toplam deneme sayısına bölünmesiyle bulunur.",
+   "veri": "",
+   "sonuc": "İlk 20 atışta 10 yıldız vardır. 10 + 7 = 17 yıldız, 30 atış olur: <sup>17</sup>/<sub>30</sub>.",
    "celdiriciler": {
-    "A": "Toplamı satıra uygulamak.",
-    "B": "Yanlış saymak.",
-    "D": "Oranı yanlış bulmak."
+    "A": "Son yapılan 10 atışı hesaba katmaz.",
+    "C": "Yalnız son yapılan 10 atışa bakar.",
+    "D": "Son atışları toplam atış sayısına eklemez."
    },
-   "kok_tipi": "olumsuz",
+   "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.6.1/M661_G24.png",
    "bilesen": "a",
    "no": 98,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K3 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "para atma",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K3",
-   "zorluk": "zor",
-   "kok": "Görselde bir zarın son 10 atışının sonuçları ve Emre'nin yorumu verilmiştir.<br><b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "zorluk": "orta",
+   "kok": "Bir zarın son 10 atışında gelen sayılar yazılmıştır. Zar 10 kez daha atılıyor ve bu atışların 3'ünde 6 geliyor.\n\n20 atışta 6 gelmesinin göreli sıklığı kaç olur?",
    "secenekler": [
-    "Son 10 atışta 1, 2, 3, 4 ve 5 ikişer kez gelmiştir.",
-    "Bir sonraki atışta 6 gelmesi kesin değildir.",
-    "10 atış, zarın hilesiz olup olmadığına karar vermek için azdır.",
-    "Son 10 atışta 6 gelmemesi, zarda 6 gelme olasılığının 0 olduğunu gösterir."
+    "0",
+    "<sup>3</sup>/<sub>20</sub>",
+    "<sup>1</sup>/<sub>6</sub>",
+    "<sup>3</sup>/<sub>10</sub>"
    ],
-   "cevap": "D",
-   "ilke": "Az denemeden olasılık hakkında kesin yargı verilmez.",
-   "veri": "Her yüz 2 kez; 6 gelmemesi tesadüf olabilir.",
-   "sonuc": "İlk ifade yanlış.",
+   "cevap": "B",
+   "ilke": "Göreli sıklık, bir sonucun gelme sayısının toplam deneme sayısına bölünmesiyle bulunur.",
+   "veri": "",
+   "sonuc": "İlk 10 atışta 6 gelmemiştir. 20 atışta 0 + 3 = 3 kez 6 vardır: <sup>3</sup>/<sub>20</sub>.",
    "celdiriciler": {
-    "A": "Az veriyle yargı.",
-    "B": "Yanlış saymak.",
-    "C": "Kesinlik beklemek."
+    "A": "Yalnız ilk 10 atışın sonucuna bakar.",
+    "C": "Gözlem yerine hilesiz zarın olasılığını yazar.",
+    "D": "Yalnız son 10 atışın sonucuna bakar."
    },
-   "kok_tipi": "olumsuz",
+   "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.6.1/M661_G29.png",
    "bilesen": "b",
    "no": 99,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · zor · K3 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K3 · MAT.6.6.1",
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "zar atışı",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K4",
-   "zorluk": "kolay",
-   "kok": "Görselde bir futbolcunun 25 penaltısının sonuçları (✓: gol, ✗: kaçan) verilmiştir.<br><b>Futbolcu kaç penaltıyı kaçırmıştır?</b>",
+   "zorluk": "orta",
+   "kok": "Bir futbolcunun 25 penaltısının sonuçları işaretlerle gösterilmiştir. Futbolcunun aynı başarıyla 100 penaltı atacağı varsayılıyor.\n\nYaklaşık kaç penaltının gol olması beklenir?",
    "secenekler": [
-    "5",
-    "7",
-    "8",
-    "18"
+    "18",
+    "28",
+    "72",
+    "93"
    ],
-   "cevap": "B",
-   "ilke": "Kaçan = toplam − gol.",
-   "veri": "25 − 18 = 7.",
-   "sonuc": "7.",
+   "cevap": "C",
+   "ilke": "Göreli sıklık, aynı koşullarda yapılacak yeni denemeler için tahminde kullanılır.",
+   "veri": "",
+   "sonuc": "25 penaltının 7'si kaçmış, 18'i gol olmuştur. <sup>18</sup>/<sub>25</sub> = <sup>72</sup>/<sub>100</sub> olduğundan 72 gol beklenir.",
    "celdiriciler": {
-    "D": "Golleri yazmak.",
-    "A": "Yanlış saymak.",
-    "C": "Bir satırı saymak."
+    "A": "25 penaltıdaki gol sayısını yazar.",
+    "B": "Gol yerine kaçan penaltıları hesaplar.",
+    "D": "100'den kaçan 7 penaltıyı çıkarır."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -3136,28 +3294,33 @@
    "bilesen": "a",
    "no": 100,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · kolay · K4 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K4 · MAT.6.6.1",
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG14",
+   "baglam_alani": "penaltılar",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K4",
    "zorluk": "orta",
-   "kok": "Görseldeki otoparkta 40 araç vardır ve bunların 16'sı beyazdır.<br><b>Beyaz olmayan araçların göreli sıklığı kaçtır?</b>",
+   "kok": "Otoparkta 40 araç vardır ve bunların 16'sı beyazdır. Akşam otoparka 8 beyaz araç daha giriyor, hiçbir araç çıkmıyor.\n\nBeyaz araçların göreli sıklığı kaç olur?",
    "secenekler": [
-    "<sup>3</sup>/<sub>5</sub>",
+    "<sup>1</sup>/<sub>3</sub>",
     "<sup>2</sup>/<sub>5</sub>",
     "<sup>1</sup>/<sub>2</sub>",
-    "<sup>3</sup>/<sub>4</sub>"
+    "<sup>3</sup>/<sub>5</sub>"
    ],
-   "cevap": "A",
-   "ilke": "Tümleyen = toplam − beyaz.",
-   "veri": "24/40 = 3/5.",
-   "sonuc": "3/5.",
+   "cevap": "C",
+   "ilke": "Göreli sıklık, bir sonucun gelme sayısının toplam deneme sayısına bölünmesiyle bulunur.",
+   "veri": "",
+   "sonuc": "Beyaz araç 16 + 8 = 24, toplam araç 40 + 8 = 48 olur. <sup>24</sup>/<sub>48</sub> = <sup>1</sup>/<sub>2</sub>.",
    "celdiriciler": {
-    "B": "Beyazı almak.",
-    "C": "Yarı sanmak.",
-    "D": "Yanlış toplam."
+    "A": "Gelen beyaz araçları yalnız toplama ekler.",
+    "B": "Akşam gelen araçları hesaba katmaz.",
+    "D": "Gelen araçları toplam araç sayısına eklemez."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -3166,28 +3329,33 @@
    "bilesen": "a",
    "no": 101,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K4 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "otopark",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K5",
    "zorluk": "orta",
-   "kok": "Görselde bir kart destesi ve bu desteden geri koyarak yapılan 30 çekilişin tablosu verilmiştir.<br><b>★ ve ▲ sembollerinin göreli sıklıkları sırasıyla aşağıdakilerden hangisidir?</b>",
+   "kok": "Bir desteden geri konularak kart çekilmiş, sembollerin gelme sayıları tabloya yazılmıştır. 10 çekiliş daha yapılıyor ve hepsinde ▲ geliyor.\n\nBütün çekilişlerde ▲ sembolünün göreli sıklığı kaçtır?",
    "secenekler": [
-    "<sup>1</sup>/<sub>5</sub> ve <sup>1</sup>/<sub>2</sub>",
-    "<sup>1</sup>/<sub>2</sub> ve <sup>3</sup>/<sub>10</sub>",
-    "<sup>1</sup>/<sub>2</sub> ve <sup>1</sup>/<sub>5</sub>",
-    "<sup>1</sup>/<sub>3</sub> ve <sup>1</sup>/<sub>5</sub>"
+    "<sup>1</sup>/<sub>5</sub>",
+    "<sup>1</sup>/<sub>3</sub>",
+    "<sup>2</sup>/<sub>5</sub>",
+    "<sup>8</sup>/<sub>15</sub>"
    ],
    "cevap": "C",
-   "ilke": "Göreli sıklık = sıklık ÷ 30.",
-   "veri": "15/30; 6/30.",
-   "sonuc": "1/2 ve 1/5.",
+   "ilke": "Göreli sıklık, bir sonucun gelme sayısının toplam deneme sayısına bölünmesiyle bulunur.",
+   "veri": "",
+   "sonuc": "▲ sayısı 6 + 10 = 16, toplam çekiliş 30 + 10 = 40 olur. <sup>16</sup>/<sub>40</sub> = <sup>2</sup>/<sub>5</sub>.",
    "celdiriciler": {
-    "A": "Sırayı karıştırmak.",
-    "B": "♥ ile karıştırmak.",
-    "D": "Sembol sayısına bölmek."
+    "A": "Son yapılan 10 çekilişi hesaba katmaz.",
+    "B": "▲ için yalnız son 10 çekilişi, payda için ilk 30'u alır.",
+    "D": "Son çekilişleri toplam çekiliş sayısına eklemez."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -3196,28 +3364,33 @@
    "bilesen": "a",
    "no": 102,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K5 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "kart destesi",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K5",
-   "zorluk": "zor",
-   "kok": "İki grubun raptiye atma deneyinin sonuçları görseldeki tabloda verilmiştir.<br><b>I. ve II. grubun ucu yukarı gelme göreli sıklıkları sırasıyla aşağıdakilerden hangisidir?</b>",
+   "zorluk": "orta",
+   "kok": "İki grup aynı raptiyeyi atmış, sonuçlarını tabloya yazmıştır. Öğretmen, raptiyenin ucunun yukarı gelme olasılığı için daha güvenilir olan tahmini seçecektir.\n\nÖğretmen hangi grubun hangi değerini seçmelidir?",
    "secenekler": [
-    "0,48 ve 0,6",
-    "0,4 ve 0,52",
-    "0,6 ve 0,52",
-    "0,6 ve 0,48"
+    "I. grup, 0,6",
+    "II. grup, 0,52",
+    "I. grup, 0,4",
+    "II. grup, 0,48"
    ],
    "cevap": "D",
-   "ilke": "Her grup kendi atış sayısına bölünür.",
-   "veri": "12/20 = 0,6; 96/200 = 0,48.",
-   "sonuc": "0,6 ve 0,48.",
+   "ilke": "Deneme sayısı arttıkça göreli sıklık daha güvenilir bir olasılık tahmini verir.",
+   "veri": "",
+   "sonuc": "II. grup 200 atış yaptığı için tahmini daha güvenilirdir. <sup>96</sup>/<sub>200</sub> = 0,48'dir.",
    "celdiriciler": {
-    "A": "Sırayı karıştırmak.",
-    "B": "Yanı almak.",
-    "C": "Yanlış bölmek."
+    "A": "Göreli sıklığı büyük olanı güvenilir sanır.",
+    "B": "Ucu yukarı yerine yan gelmeyi hesaplar.",
+    "C": "Az atışlı grubun yan gelme değerini alır."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -3226,9 +3399,14 @@
    "bilesen": "a",
    "no": 103,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · zor · K5 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K5 · MAT.6.6.1",
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "raptiye deneyi",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K6",
@@ -3293,21 +3471,21 @@
   {
    "mantik": "K7",
    "zorluk": "orta",
-   "kok": "İki grubun raptiye deneyinin sonuçları görseldeki tabloda verilmiştir.<br><b>Hangi grupta ucu yukarı gelme göreli sıklığı daha büyüktür ve iki göreli sıklık arasındaki fark kaçtır?</b>",
+   "kok": "İki grubun raptiye atma deneyi tabloda verilmiştir. Bir öğrenci, raptiyenin yan gelme göreli sıklığını her grup için ayrı ayrı buluyor.\n\nBu iki göreli sıklık arasındaki fark kaçtır?",
    "secenekler": [
-    "II, 0,12",
-    "I, 0,08",
-    "I, 0,12",
-    "II, 84"
+    "0,12",
+    "0,2",
+    "0,52",
+    "96"
    ],
-   "cevap": "C",
-   "ilke": "Göreli sıklıklar karşılaştırılır.",
-   "veri": "0,6 − 0,48 = 0,12.",
-   "sonuc": "I, 0,12.",
+   "cevap": "A",
+   "ilke": "Göreli sıklık, bir sonucun gelme sayısının toplam deneme sayısına bölünmesiyle bulunur.",
+   "veri": "",
+   "sonuc": "I. grupta <sup>8</sup>/<sub>20</sub> = 0,4; II. grupta <sup>104</sup>/<sub>200</sub> = 0,52'dir. 0,52 − 0,4 = 0,12.",
    "celdiriciler": {
-    "A": "Sayıları karşılaştırmak.",
-    "B": "Yanlış çıkarma.",
-    "D": "Sıklık farkı almak."
+    "B": "I. grubun iki sonucunu birbiriyle karşılaştırır.",
+    "C": "Fark yerine II. grubun göreli sıklığını yazar.",
+    "D": "Göreli sıklık yerine yan gelme sayılarını çıkarır."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -3316,28 +3494,33 @@
    "bilesen": "a",
    "no": 106,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · şema · orta · K7 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG1",
+   "baglam_alani": "raptiye deneyi",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K8",
    "zorluk": "orta",
-   "kok": "Görseldeki çarkın dört dilimi eşittir. Çark 400 kez çevrilirse A harfinin yaklaşık □ kez gelmesi beklenir.<br><b>□ yerine hangi sayı gelmelidir?</b>",
+   "kok": "Çark 40 kez çevrilmiş, her dilimin gelme sayısı grafikte gösterilmiştir. Bir öğrenci yalnız grafikteki göreli sıklığı kullanarak 200 çevirme için tahmin yapıyor.\n\nÖğrenci A dilimi için hangi sayıyı bulur?",
    "secenekler": [
-    "40",
-    "100",
-    "120",
-    "200"
+    "12",
+    "45",
+    "60",
+    "140"
    ],
-   "cevap": "B",
-   "ilke": "Eşit dilimlerde göreli sıklık 1/4'e yaklaşır.",
-   "veri": "400 × 1/4 = 100.",
-   "sonuc": "≈100.",
+   "cevap": "C",
+   "ilke": "Göreli sıklık, aynı koşullarda yapılacak yeni denemeler için tahminde kullanılır.",
+   "veri": "",
+   "sonuc": "A'nın göreli sıklığı <sup>12</sup>/<sub>40</sub> = <sup>3</sup>/<sub>10</sub>'dur. 200'ün <sup>3</sup>/<sub>10</sub>'u 60'tır.",
    "celdiriciler": {
-    "C": "Deney oranını (12/40) kullanmak.",
-    "A": "Yanlış oran.",
-    "D": "Yarıyı almak."
+    "A": "40 çevirmedeki sayıyı değiştirmeden yazar.",
+    "B": "A yerine B dilimini hesaplar.",
+    "D": "A gelmeyen çevirmeleri hesaplar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -3346,28 +3529,33 @@
    "bilesen": "c",
    "no": 107,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · grafik · orta · K8 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG14",
+   "baglam_alani": "çark",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K8",
-   "zorluk": "kolay",
-   "kok": "Görseldeki tabloda bir kart destesinden yapılan çekilişlerde her sembolün kaç kez geldiği yazılmıştır. Toplam □ çekiliş yapılmıştır.<br><b>□ yerine hangi sayı gelmelidir?</b>",
+   "zorluk": "orta",
+   "kok": "Bir desteden geri konularak yapılan çekilişlerde sembollerin gelme sayıları tabloya yazılmıştır. Çekilişler sürdürülecek ve sonuçların aynı oranda gelmesi beklenmektedir.\n\nYıldızın 60 kez gelmesi için toplam yaklaşık kaç çekiliş gerekir?",
    "secenekler": [
-    "15",
-    "21",
-    "24",
-    "30"
+    "45",
+    "60",
+    "75",
+    "120"
    ],
    "cevap": "D",
-   "ilke": "Sıklıklar toplanır.",
-   "veri": "15 + 9 + 6 = 30.",
-   "sonuc": "30.",
+   "ilke": "Göreli sıklık, aynı koşullarda yapılacak yeni denemeler için tahminde kullanılır.",
+   "veri": "",
+   "sonuc": "Yıldızın göreli sıklığı <sup>15</sup>/<sub>30</sub> = <sup>1</sup>/<sub>2</sub>'dir. 60, toplamın yarısı olmalıdır: 2 · 60 = 120.",
    "celdiriciler": {
-    "C": "Birini atlamak.",
-    "A": "En büyüğü yazmak.",
-    "B": "Toplama hatası."
+    "A": "Çekiliş sayısı yerine eksik yıldızları yazar.",
+    "B": "Her çekilişte yıldız geleceğini sanır.",
+    "C": "30'a eksik yıldız sayısı olan 45'i ekler."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -3376,9 +3564,14 @@
    "bilesen": "a",
    "no": 108,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · kolay · K8 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K8 · MAT.6.6.1",
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG6",
+   "baglam_alani": "kart destesi",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K9",
@@ -3473,53 +3666,57 @@
   },
   {
    "mantik": "K10",
-   "zorluk": "kolay",
-   "kok": "Bir öğrenci görseldeki 20 günlük gözlemde güneşli günlerin göreli sıklığını <sup>11</sup>/<sub>9</sub> olarak bulmuştur.<br><b>Öğrencinin hatası aşağıdakilerin hangisinde doğru açıklanmıştır?</b>",
+   "zorluk": "orta",
+   "kok": "Bir öğrenci 20 günlük hava gözleminde güneşli günlerin göreli sıklığını <sup>11</sup>/<sub>9</sub> olarak buluyor. Öğretmeni, göreli sıklığın 1'den büyük olamayacağını söylüyor.\n\nÖğrencinin hatası ve doğru değer hangisidir?",
    "secenekler": [
-    "Güneşli gün sayısını diğer günlere bölmüştür; toplam gün sayısına bölmeliydi: <sup>11</sup>/<sub>20</sub>.",
-    "Güneşli gün sayısı 9'dur.",
-    "Göreli sıklık 1'den büyük olabilir; hata yoktur.",
-    "Yağmurlu günleri saymamalıydı: <sup>11</sup>/<sub>17</sub>."
+    "Toplam gün yerine güneşsiz günlere bölmüştür; <sup>11</sup>/<sub>20</sub> olmalıdır.",
+    "Pay ile paydanın yerini karıştırmıştır; <sup>9</sup>/<sub>11</sub> olmalıdır.",
+    "Yağmurlu günleri de saymıştır; <sup>11</sup>/<sub>17</sub> olmalıdır.",
+    "Güneşli günleri fazla saymıştır; <sup>9</sup>/<sub>20</sub> olmalıdır."
    ],
    "cevap": "A",
-   "ilke": "Göreli sıklık 0 ile 1 arasındadır.",
-   "veri": "11/20.",
-   "sonuc": "Toplama bölmeli.",
+   "ilke": "Göreli sıklık, bir sonucun gelme sayısının toplam deneme sayısına bölünmesiyle bulunur.",
+   "veri": "",
+   "sonuc": "Güneşli gün 11, öbür günler 9, toplam 20'dir. Göreli sıklık <sup>11</sup>/<sub>20</sub> olmalıdır.",
    "celdiriciler": {
-    "B": "Diğerlerine bölmek.",
-    "C": "1'den büyük oranı kabul etmek.",
-    "D": "Bazı günleri dışlamak."
+    "B": "Yalnız sonucun 1'den küçük olmasını yeterli sanır.",
+    "C": "Yağmurlu günlerin toplamdan çıkarılacağını sanır.",
+    "D": "Güneşli olmayan günlerin oranını yazar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
-   "kalip": "uzun şıklı",
+   "kalip": "bağlam+uzun şıklı",
    "uyaran": "şema",
    "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.6.1/M661_G22.png",
    "bilesen": "b",
    "no": 112,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · kolay · K10 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K10 · MAT.6.6.1",
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG4",
+   "baglam_alani": "hava gözlemi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K12",
-   "zorluk": "zor",
-   "kok": "Görseldeki torbadan geri koyarak yapılan 50 çekilişte mavi top 14 kez gelmiştir. Aynı torbadan 200 çekiliş yapılacaktır.<br><b>Mavi topun yaklaşık kaç kez çekilmesi beklenir?</b>",
+   "zorluk": "orta",
+   "kok": "Torbadan geri konularak yapılan 50 çekilişin sonuçları tabloya yazılmıştır. Aynı torbadan 150 çekiliş daha yapılacaktır.\n\nYeşil topun yaklaşık kaç kez gelmesi beklenir?",
    "secenekler": [
-    "14",
-    "50",
-    "56",
-    "60"
+    "5",
+    "15",
+    "42",
+    "50"
    ],
-   "cevap": "C",
-   "ilke": "Beklenen sıklık ≈ göreli sıklık × deneme sayısı.",
-   "veri": "14/50 × 200 = 56.",
-   "sonuc": "≈56.",
+   "cevap": "B",
+   "ilke": "Göreli sıklık, aynı koşullarda yapılacak yeni denemeler için tahminde kullanılır.",
+   "veri": "",
+   "sonuc": "Yeşilin göreli sıklığı <sup>5</sup>/<sub>50</sub> = <sup>1</sup>/<sub>10</sub>'dur. 150'nin <sup>1</sup>/<sub>10</sub>'u 15'tir.",
    "celdiriciler": {
-    "A": "Eski sıklığı yazmak.",
-    "D": "Torbadaki orana göre yuvarlamak.",
-    "B": "Dörtte birini almak."
+    "A": "50 çekilişteki sayıyı değiştirmeden yazar.",
+    "C": "Yeşil yerine mavi topu hesaplar.",
+    "D": "Üç renk olduğu için 150'yi 3'e böler."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -3528,28 +3725,33 @@
    "bilesen": "c",
    "no": 113,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
-   "etiket": "6 · Matematik · şema · zor · K12 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "surum": 2,
+   "etiket": "6 · Matematik · şema · orta · K12 · MAT.6.6.1",
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG14",
+   "baglam_alani": "top torbası",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K12",
    "zorluk": "orta",
-   "kok": "Görseldeki tabloda üç oyuncunun atış ve isabet sayıları verilmiştir. Arda aynı başarıyla 50 atış daha yapacaktır.<br><b>Arda'nın bu atışlarda yaklaşık kaç isabet etmesi beklenir?</b>",
+   "kok": "Tabloda üç oyuncunun atış ve isabet sayıları verilmiştir. Deniz antrenmanda aynı başarıyla 60 atış daha yapacaktır.\n\nDeniz'in yaklaşık kaç isabet yapması beklenir?",
    "secenekler": [
-    "16",
-    "25",
-    "30",
-    "32"
+    "22",
+    "27",
+    "33",
+    "36"
    ],
-   "cevap": "D",
-   "ilke": "Göreli sıklık tahmin için kullanılır.",
-   "veri": "16/25 = 0,64; 50 × 0,64 = 32.",
-   "sonuc": "≈32.",
+   "cevap": "C",
+   "ilke": "Göreli sıklık, aynı koşullarda yapılacak yeni denemeler için tahminde kullanılır.",
+   "veri": "",
+   "sonuc": "Deniz'in isabet oranı <sup>22</sup>/<sub>40</sub> = 0,55'tir. 60 · 0,55 = 33 isabet beklenir.",
    "celdiriciler": {
-    "A": "Eski sayıyı yazmak.",
-    "C": "Ece'nin oranını kullanmak.",
-    "B": "Yarı sanmak."
+    "A": "Tablodaki isabet sayısını değiştirmeden yazar.",
+    "B": "İsabet yerine kaçan atışları hesaplar.",
+    "D": "Deniz yerine Ece'nin oranını kullanır."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -3558,9 +3760,14 @@
    "bilesen": "c",
    "no": 114,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "6 · Matematik · tablo · orta · K12 · MAT.6.6.1",
-   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak"
+   "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
+   "kurgu": "KG14",
+   "baglam_alani": "antrenman",
+   "kalip": "bağlam",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K13",
