@@ -10,29 +10,29 @@
   {
    "no": 1,
    "mantik": "K4",
-   "kalip": "görselli",
-   "zorluk": "kolay",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ayşe, 24 ve 36 sayılarını ortak bölme merdiveniyle asal çarpanlarına ayırmış; iki sayıyı birlikte bölen asal sayıları daire içine almıştır.\n\nMerdivene göre EBOB(24, 36) ile EKOK(24, 36)'nın toplamı kaçtır?",
+   "kok": "Ayşe'nin elinde 24 cm × 36 cm boyutlarında eş kartonlar vardır. Önce bir kartonu artıksız, olabildiğince büyük eş karelere kesecektir. Sonra öteki kartonları kesmeden aynı yönde yan yana ve alt alta dizip olabildiğince küçük bir kare oluşturacaktır. Karelerin kenarlarını bulmak için ortak bölme merdivenini kullanıyor.\n\nİki karenin kenar uzunluklarının farkı kaç santimetredir?",
    "secenekler": [
     "48",
-    "78",
-    "84",
-    "96"
+    "60",
+    "66",
+    "84"
    ],
-   "cevap": "C",
-   "ilke": "Ortak bölme merdiveninde daireli (iki sayıyı birlikte bölen) bölenlerin çarpımı EBOB'u, bütün bölenlerin çarpımı EKOK'u verir.",
+   "cevap": "B",
+   "ilke": "EBOB iki sayıyı da bölen en büyük, EKOK iki sayının da katı olan en küçük pozitif sayıdır.",
    "veri": "",
-   "sonuc": "EBOB = 2 · 2 · 3 = 12. EKOK = 2 · 2 · 2 · 3 · 3 = 72. Toplam 12 + 72 = 84.",
+   "sonuc": "Daire içindeki bölenler iki sayıyı da böler: EBOB = 2 · 2 · 3 = 12. Bütün bölenlerin çarpımı EKOK = 72'dir. Kesilen karelerin kenarı 12 cm, oluşturulan karenin kenarı 72 cm'dir. Fark 72 − 12 = 60 cm bulunur.",
    "celdiriciler": {
-    "A": "Daireli olmayan 2'yi EKOK'a katmaz: 2 · 2 · 3 · 3 = 36, 12 + 36 = 48.",
-    "B": "Daireli 2'lerden birini unutur: EBOB = 2 · 3 = 6, 6 + 72 = 78.",
-    "D": "Dairesiz 2'yi de EBOB'a katar: 2 · 2 · 2 · 3 = 24, 24 + 72 = 96."
+    "A": "Küçük karenin kenarını kartonun kısa kenarı sanır: 72 − 24 = 48.",
+    "C": "Daire içindeki iki 2'den birini atlar, EBOB'u 6 alır: 72 − 6 = 66.",
+    "D": "Fark yerine toplam alır: 72 + 12 = 84."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G01.png",
    "cizim": {
     "tur": "şema",
@@ -41,34 +41,37 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG1",
+   "baglam_alani": "karton kesme ve dizme",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 2,
    "mantik": "K2",
-   "kalip": "görselli+uzun şıklı",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Matematik kulübü panosundaki şemada 24 ve 36 sayılarının asal çarpanları iki halkaya yerleştirilmiş, iki sayının ortak asal çarpanları kesişim bölgesine yazılmıştır.\n\nŞemaya göre aşağıdakilerden hangisi doğrudur?",
+   "kok": "Matematik kulübü 24 ile 36'nın asal çarpanlarını halkalara yerleştirmiş, ortak olanları kesişime yazmıştır. Kulüp şimdi 36'yı başka bir sayıyla değiştirecektir. Kesişimdeki sayılar aynı kalacak, sağ halkanın yalnız kendine ait bölgesinde tek bir asal sayı bulunacak ve iki sayının EKOK'u 120 olacaktır.\n\n36'nın yerine hangi sayı yazılmalıdır?",
    "secenekler": [
-    "EBOB(24, 36) = 12 ve EKOK(24, 36) = 864",
-    "EBOB(24, 36) = 6 ve EKOK(24, 36) = 72",
-    "EBOB(24, 36) = 2 ve EKOK(24, 36) = 72",
-    "EBOB(24, 36) = 12 ve EKOK(24, 36) = 72"
+    "40",
+    "60",
+    "84",
+    "120"
    ],
-   "cevap": "D",
-   "ilke": "Kesişimdeki çarpanların çarpımı EBOB'u, şemadaki bütün çarpanların çarpımı EKOK'u verir.",
+   "cevap": "B",
+   "ilke": "EBOB iki sayıyı da bölen en büyük, EKOK iki sayının da katı olan en küçük pozitif sayıdır.",
    "veri": "",
-   "sonuc": "Kesişim: 2 · 2 · 3 = 12 = EBOB. Tüm bölgeler: 2 · 2 · 2 · 3 · 3 = 72 = EKOK.",
+   "sonuc": "Kesişimdeki 2, 2, 3 çarpanlarının çarpımı 12'dir. Şemadaki bütün sayıların çarpımı EKOK'u verir: 2 · 12 · x = 120, x = 5 olur. Sağ halkadaki sayı 12 · 5 = 60'tır.",
    "celdiriciler": {
-    "A": "24 · 36 = 864 iki sayının çarpımıdır, EKOK değildir.",
-    "B": "Kesişimdeki 2'lerden birini unutan öğrenci EBOB'u 6 bulur.",
-    "C": "Kesişimdeki yalnız bir sayıyı alan öğrenci EBOB'u 2 bulur."
+    "A": "Kesişimdeki 3'ü sağ halkanın çarpanı saymaz: 2 · 2 · 2 · 5 = 40.",
+    "C": "Kesişimi korur ama EKOK'un 2 · 12 · 7 = 168 olduğunu denetlemez.",
+    "D": "Sol halkadaki 2'yi de sayının çarpanlarına ekler: 2 · 12 · 5 = 120."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G02.png",
    "cizim": {
     "tur": "şema",
@@ -77,7 +80,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG6",
+   "baglam_alani": "matematik kulübü",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 3,
@@ -87,24 +93,24 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir usta, banyodaki 48 cm × 36 cm boyutlarındaki dikdörtgen panoyu, karo kesmeden ve boşluk bırakmadan eş kare karolarla kaplayacaktır. Karoların olabildiğince büyük olması isteniyor.\n\nÇizimdeki ölçülere göre usta kaç karo kullanır?",
+   "kok": "Bir usta, banyodaki dikdörtgen panoyu karo kesmeden ve boşluk bırakmadan eş kare karolarla kaplayacaktır. Karoların olabildiğince büyük olmasını istemektedir. Mağazada bu karolar 5'li paketlerle satılmakta, paketler bölünmemektedir. Bir paketin fiyatı 40 TL'dir.\n\nUsta karolar için en az kaç TL öder?",
    "secenekler": [
-    "4",
-    "7",
-    "12",
-    "48"
+    "80",
+    "96",
+    "120",
+    "400"
    ],
    "cevap": "C",
-   "ilke": "Dikdörtgeni kesilmeden kaplayan en büyük kare karonun kenarı, kenar uzunluklarının EBOB'udur.",
+   "ilke": "EBOB, iki sayıyı da kalansız bölen en büyük sayıdır; bir bütünü artıksız ve en büyük eş parçalara ayırırken kullanılır.",
    "veri": "",
-   "sonuc": "EBOB(48, 36) = 12 cm. Uzun kenara 48 ÷ 12 = 4, kısa kenara 36 ÷ 12 = 3 karo sığar; 4 · 3 = 12 karo.",
+   "sonuc": "EBOB(48, 36) = 12 olduğundan karonun kenarı 12 cm'dir. Panoya 4 · 3 = 12 karo gerekir. 2 pakette 10 karo olduğundan 3 paket alınır: 3 · 40 = 120 TL.",
    "celdiriciler": {
-    "A": "Yalnız uzun kenardaki karoları sayan öğrenci 4 bulur.",
-    "B": "4 + 3 = 7 diye toplayan öğrenci bu sonucu bulur.",
-    "D": "Karo kenarını 6 cm alan öğrenci 8 · 6 = 48 karo bulur."
+    "A": "2 paketin yeteceğini sanır; 10 karo 12'den azdır.",
+    "B": "Paketin bölünebileceğini düşünür, 12 karoyu tanesi 8 TL'den hesaplar.",
+    "D": "Ortak bölen olarak 6'yı alır; 48 karo için 10 paket hesaplar."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G41.png",
    "cizim": {
     "tur": "şema",
@@ -112,34 +118,38 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak"
+   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "banyo panosu",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 4,
    "mantik": "K4",
    "kalip": "bağlam+görselli",
-   "zorluk": "kolay",
+   "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ilgın her sabah okul durağında bekliyor. Bu duraktan mavi otobüs 12 dakikada bir, kırmızı otobüs 18 dakikada bir kalkıyor ve iki otobüs saat 08.00'de birlikte kalkmıştır.\n\nİki otobüs duraktan ilk kez saat kaçta yeniden birlikte kalkar?",
+   "kok": "Ilgın'ın beklediği duraktan mavi ve kırmızı otobüsler çizimde yazan aralıklarla kalkmaktadır. İki otobüs saat 08.00'de birlikte kalkmıştır. Durak görevlisi, iki otobüsün birlikte kalktığı saatleri deftere yazıyor ve listeye 08.00'i de alıyor.\n\nGörevlinin defterine yazdığı üçüncü saat aşağıdakilerden hangisidir?",
    "secenekler": [
-    "08.06",
-    "08.30",
     "08.36",
-    "08.54"
+    "09.00",
+    "09.12",
+    "09.48"
    ],
    "cevap": "C",
-   "ilke": "Birlikte tekrar gerçekleşen olayların arası, sürelerin EKOK'udur.",
+   "ilke": "EKOK, iki sayının da katı olan en küçük pozitif sayıdır; ortak katların hepsi EKOK'un katıdır.",
    "veri": "",
-   "sonuc": "EKOK(12, 18) = 36 dakika. 08.00 + 36 dk = 08.36.",
+   "sonuc": "EKOK(12, 18) = 36 olduğundan otobüsler 36 dakikada bir birlikte kalkar. Listedeki saatler 08.00, 08.36 ve 09.12'dir.",
    "celdiriciler": {
-    "A": "EBOB(12, 18) = 6 dakika ekleyen öğrenci 08.06 bulur.",
-    "B": "12 + 18 = 30 dakika ekleyen öğrenci 08.30 bulur.",
-    "D": "Mavi otobüs için bulduğu 36'ya 18 daha ekleyen öğrenci 08.54 bulur."
+    "A": "Birlikte ilk kalkışta durur, listedeki ikinci saati alır.",
+    "B": "Aralıkları toplar, 30 dakikada bir birlikte kalktıklarını sanır.",
+    "D": "08.00'i listeye almaz, üç kez 36 dakika ilerler."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G04.png",
    "cizim": {
     "tur": "şema",
@@ -147,7 +157,11 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak"
+   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "otobüs durağı",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 5,
@@ -192,24 +206,24 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kamp hazırlığı yapan izciler, 84 cm ve 60 cm uzunluğundaki iki ipi artan parça kalmayacak biçimde eşit uzunlukta parçalara kesecektir.\n\nÇizimdeki notta yazan koşula göre izciler toplam kaç parça ip elde eder?",
+   "kok": "Kamp hazırlığı yapan izciler çizimdeki iki ipi, notta yazan koşula göre keseceklerdir. İplerden artan parça kalmayacaktır. İpler üst üste konmadan tek tek kesilecek ve her kesim 5 saniye sürecektir. Lider, kesme işinin ne kadar süreceğini önceden hesaplıyor.\n\nKesme işi toplam kaç saniye sürer?",
    "secenekler": [
-    "5",
-    "7",
-    "12",
-    "24"
+    "50",
+    "55",
+    "60",
+    "110"
    ],
-   "cevap": "C",
-   "ilke": "Artıksız eşit parçaların en uzun boyu uzunlukların EBOB'udur.",
+   "cevap": "A",
+   "ilke": "EBOB, iki sayıyı da kalansız bölen en büyük sayıdır; bir bütünü artıksız ve en büyük eş parçalara ayırırken kullanılır.",
    "veri": "",
-   "sonuc": "EBOB(84, 60) = 12 cm. 84 ÷ 12 = 7 ve 60 ÷ 12 = 5 parça; toplam 7 + 5 = 12 parça.",
+   "sonuc": "EBOB(84, 60) = 12 olduğundan parçalar 12 cm'dir. 84 cm'lik ipten 7, 60 cm'lik ipten 5 parça çıkar. Kesim sayısı 6 + 4 = 10'dur. Süre 10 · 5 = 50 saniyedir.",
    "celdiriciler": {
-    "A": "Yalnız 60 cm'lik ipin parçalarını sayan öğrenci 5 bulur.",
-    "B": "Yalnız 84 cm'lik ipin parçalarını sayan öğrenci 7 bulur.",
-    "D": "Parça boyunu 6 cm alan öğrenci 14 + 10 = 24 bulur."
+    "B": "İki ipi tek ip gibi düşünür, 12 parça için 11 kesim sayar.",
+    "C": "Kesim sayısını parça sayısına eşit alır: 12 · 5 = 60.",
+    "D": "Parça uzunluğunu 6 cm alır; 24 parça için 22 kesim sayar."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G42.png",
    "cizim": {
     "tur": "şema",
@@ -217,34 +231,38 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak"
+   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "kamp hazırlığı",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 7,
    "mantik": "K4",
-   "kalip": "görselli",
-   "zorluk": "orta",
+   "kalip": "bağlam+görselli",
+   "zorluk": "zor",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir zanaatkâr, kısa kenarı 6 cm, uzun kenarı 8 cm olan eş dikdörtgen karoları aynı yönde, boşluksuz yan yana ve alt alta dizerek kare biçiminde bir pano yapacaktır.\n\nYapılabilecek en küçük kare pano için kaç karo gerekir?",
+   "kok": "Bir zanaatkâr, ölçüleri çizimde verilen eş karoları aynı yönde ve boşluksuz dizerek kare biçiminde bir pano yapacaktır. Karolar kesilmeyecektir. Pano 1 metre genişliğindeki bir duvara asılacağından kenarı 100 cm'yi geçmemelidir. Zanaatkâr bu koşullarda yapılabilecek en büyük panoyu seçiyor.\n\nBu pano için kaç karo gerekir?",
    "secenekler": [
-    "7",
     "12",
-    "24",
-    "48"
+    "108",
+    "192",
+    "208"
    ],
-   "cevap": "B",
-   "ilke": "Eş dikdörtgenlerle oluşturulan en küçük karenin kenarı, dikdörtgenin kenarlarının EKOK'udur.",
+   "cevap": "C",
+   "ilke": "EKOK, iki sayının da katı olan en küçük pozitif sayıdır; ortak katların hepsi EKOK'un katıdır.",
    "veri": "",
-   "sonuc": "EKOK(6, 8) = 24 cm. Bir kenara 24 ÷ 8 = 3, diğerine 24 ÷ 6 = 4 karo → 3 · 4 = 12 karo.",
+   "sonuc": "EKOK(6, 8) = 24 olduğundan karenin kenarı 24'ün katı olmalıdır: 24, 48, 72, 96. En büyüğü 96 cm'dir. 96 ÷ 6 = 16 ve 96 ÷ 8 = 12 olduğundan 16 · 12 = 192 karo gerekir.",
    "celdiriciler": {
-    "A": "Karo sayılarını çarpmak yerine toplayan öğrenci 3 + 4 = 7 bulur.",
-    "C": "Karenin kenar uzunluğunu karo sayısı sanan öğrenci 24 der.",
-    "D": "Kenarı 48 cm (6 · 8) alıp karoları yanlış sayan öğrenci 48 der."
+    "A": "En büyük yerine en küçük kareyi yapar: 4 · 3 = 12.",
+    "B": "24'ün katlarında 72'de durur: 12 · 9 = 108.",
+    "D": "Kenarı tam 100 cm alır, 10000 ÷ 48 bölümünün tam kısmını yazar."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G07.png",
    "cizim": {
     "tur": "şema",
@@ -252,34 +270,38 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak"
+   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
+   "kurgu": "KG13",
+   "baglam_alani": "karo pano",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 8,
    "mantik": "K8",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Matematik öğretmeni tahtaya a, b, EBOB ve EKOK sütunlarından oluşan bir tablo çizmiş, bazı hücreleri soru işaretiyle boş bırakmıştır.\n\nTabloya göre ikinci satırdaki b ile son satırdaki a değerleri sırasıyla aşağıdakilerden hangisidir?",
+   "kok": "Matematik öğretmeni sayı çiftlerinden, bunların EBOB ve EKOK'undan oluşan bir tablo çizmiş, dört hücreyi soru işaretiyle boş bırakmıştır. Öğrenciler hücreleri doldurup buldukları dört sayıyı toplayacaktır. Toplamı doğru bulan grup, sınıf dolabının şifresini öğrenmiş olacaktır.\n\nSınıf dolabının şifresi kaçtır?",
    "secenekler": [
-    "30 ve 24",
-    "24 ve 32",
-    "40 ve 6",
-    "24 ve 24"
+    "84",
+    "85",
+    "91",
+    "265"
    ],
-   "cevap": "D",
-   "ilke": "İki doğal sayı için a · b = EBOB(a, b) · EKOK(a, b) bağıntısı kullanılır.",
+   "cevap": "B",
+   "ilke": "İki doğal sayının çarpımı, EBOB'u ile EKOK'unun çarpımına eşittir.",
    "veri": "",
-   "sonuc": "20 · b = 4 · 120 → b = 24 (EBOB(20, 24) = 4, EKOK = 120 ✓). a · 16 = 8 · 48 → a = 24 (EBOB(24, 16) = 8, EKOK = 48 ✓).",
+   "sonuc": "EKOK(12, 18) = 36'dır. İki sayının çarpımı EBOB ile EKOK'un çarpımına eşittir: 4 · 120 ÷ 20 = 24 ve 8 · 48 ÷ 16 = 24. EBOB(15, 28) = 1'dir. Toplam 36 + 24 + 1 + 24 = 85 bulunur.",
    "celdiriciler": {
-    "A": "EKOK'u EBOB'a bölüp a ile karıştırır: 120 ÷ 4 = 30; EBOB(20, 30) = 10 olduğunu denetlemez.",
-    "B": "a için 48 − 16 = 32 yazar; EBOB(32, 16) = 16 olur.",
-    "C": "b için 20'nin 2 katını, a için 48 ÷ 8 = 6'yı alır; bağıntıyı kullanmaz."
+    "A": "15 ile 28'in ortak asal çarpanı olmadığı için EBOB'u 0 yazar.",
+    "C": "EBOB(15, 28)'i 7 sanır; 7'nin 15'i bölmediğini görmez.",
+    "D": "EKOK(12, 18) yerine 12 · 18 = 216 yazar."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G08.png",
    "cizim": {
     "tur": "tablo",
@@ -288,34 +310,37 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "sınıf dolabı",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 9,
    "mantik": "K2",
-   "kalip": "görselli",
-   "zorluk": "kolay",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Nehir, sayı doğrusunda 0'dan başlayarak üst tarafa 4'er, alt tarafa 6'şar birimlik yaylar çizmiştir.\n\nİki yay dizisinin 0'dan sonra ilk kez buluştuğu sayı aşağıdakilerden hangisidir?",
+   "kok": "Nehir bir bilgisayar oyununda kurbağayı 0'dan başlatıp 4'er, çekirgeyi 6'şar birim zıplatıyor. Sayı doğrusundaki yaylar ilk zıplayışları gösteriyor. İki hayvan da 60 sayısına kadar ilerliyor. Yalnız kurbağanın bastığı sayılar yeşile, ikisinin de bastığı sayılar sarıya boyanıyor; 0 boyanmıyor.\n\nKaç sayı yeşile boyanır?",
    "secenekler": [
-    "2",
     "10",
-    "12",
-    "24"
+    "15",
+    "20",
+    "25"
    ],
-   "cevap": "C",
-   "ilke": "İki sayının 0'dan büyük ilk ortak katı EKOK'tur.",
+   "cevap": "A",
+   "ilke": "EKOK, iki sayının da katı olan en küçük pozitif sayıdır; ortak katların hepsi EKOK'un katıdır.",
    "veri": "",
-   "sonuc": "4'ün katları 4, 8, 12, ...; 6'nın katları 6, 12, ... İlk ortak kat 12 = EKOK(4, 6).",
+   "sonuc": "Kurbağa 60 ÷ 4 = 15 sayıya basar. EKOK(4, 6) = 12 olduğundan ikisinin de bastığı 60 ÷ 12 = 5 sayı vardır. Yalnız kurbağanın bastığı 15 − 5 = 10 sayıdır.",
    "celdiriciler": {
-    "A": "Ortak kat yerine EBOB(4, 6) = 2'yi yazar.",
-    "B": "İki yayın uzunluğunu toplar: 4 + 6 = 10.",
-    "D": "Çizimin sonundaki 24'ü okur; daha önceki 12'deki buluşmayı atlar."
+    "B": "Kurbağanın bastığı bütün sayıları sayar, ortak olanları çıkarmaz.",
+    "C": "En az birinin bastığı sayıları bulur: 15 + 10 − 5 = 20.",
+    "D": "İki hayvanın bastığı sayıları toplar, ortak olanları hiç düşünmez: 15 + 10 = 25."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G09.png",
    "cizim": {
     "tur": "şema",
@@ -324,7 +349,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "zıplama oyunu",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 10,
@@ -334,24 +362,24 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir manav, tezgâhındaki 36 elma ve 48 portakalı hediye sepetlerine paylaştıracaktır. Her sepette eşit sayıda elma ve eşit sayıda portakal olacak, hiç meyve artmayacak ve sepet sayısı olabildiğince çok olacaktır.\n\nBir sepette toplam kaç meyve bulunur?",
+   "kok": "Bir manav, tezgâhındaki 36 elma ve 48 portakalı hediye sepetlerine paylaştıracaktır. Bütün sepetler aynı olacak, hiç meyve artmayacak ve sepet sayısı olabildiğince çok olacaktır. Bir elma 6 TL, bir portakal 5 TL, boş sepet ise 10 TL'dir.\n\nBir hediye sepetinin fiyatı kaç TL olur?",
    "secenekler": [
-    "7",
-    "12",
-    "14",
-    "84"
+    "38",
+    "48",
+    "49",
+    "86"
    ],
-   "cevap": "A",
-   "ilke": "Her iki çokluğu da artıksız bölen en büyük sepet sayısı EBOB'dur.",
+   "cevap": "B",
+   "ilke": "EBOB, iki sayıyı da kalansız bölen en büyük sayıdır; bir bütünü artıksız ve en büyük eş parçalara ayırırken kullanılır.",
    "veri": "",
-   "sonuc": "EBOB(36, 48) = 12 sepet. Her sepette 36 ÷ 12 = 3 elma, 48 ÷ 12 = 4 portakal → 7 meyve.",
+   "sonuc": "EBOB(36, 48) = 12 olduğundan 12 sepet hazırlanır. Her sepette 3 elma ve 4 portakal bulunur. Fiyat 3 · 6 + 4 · 5 + 10 = 48 TL'dir.",
    "celdiriciler": {
-    "B": "Sepet sayısını cevap sanan öğrenci 12 der.",
-    "C": "6 sepet kabul eden öğrenci 6 + 8 = 14 bulur.",
-    "D": "Toplam meyve sayısını yazan öğrenci 84 der."
+    "A": "Boş sepetin fiyatını eklemeyi unutur: 18 + 20 = 38.",
+    "C": "Elma ve portakal sayılarını yer değiştirir: 4 · 6 + 3 · 5 + 10 = 49.",
+    "D": "Ortak bölen olarak 6'yı alır: 6 · 6 + 8 · 5 + 10 = 86."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G10.png",
    "cizim": {
     "tur": "resim",
@@ -359,34 +387,38 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak"
+   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "manav sepeti",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 11,
    "mantik": "K4",
-   "kalip": "görselli",
-   "zorluk": "kolay",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Lunaparkın girişindeki sarı lamba 8 saniyede bir, yeşil lamba 12 saniyede bir yanıyor. İki lamba bir an aynı anda yanmıştır.\n\nBu andan sonraki 2 dakika içinde iki lamba kaç kez daha birlikte yanar?",
+   "kok": "Lunaparkın girişindeki iki lamba çizimde yazan aralıklarla yanıyor. İki lamba bir an birlikte yanmış ve görevli süreölçeri o anda başlatmıştır. Görevli, başlangıçtan sonraki 2 dakika boyunca (2. dakikanın sonu dâhil) yalnız bir lambanın yandığı anları sayıyor.\n\nGörevlinin saydığı an sayısı kaçtır?",
    "secenekler": [
-    "4",
     "5",
-    "6",
-    "10"
+    "15",
+    "20",
+    "25"
    ],
    "cevap": "B",
-   "ilke": "Birlikte yanma aralığı EKOK(8, 12)'dir.",
+   "ilke": "EKOK, iki sayının da katı olan en küçük pozitif sayıdır; ortak katların hepsi EKOK'un katıdır.",
    "veri": "",
-   "sonuc": "EKOK(8, 12) = 24 saniye. 2 dakika = 120 saniye; 120 ÷ 24 = 5 kez (24, 48, 72, 96, 120. saniyeler).",
+   "sonuc": "2 dakika 120 saniyedir. Sarı lamba 15, yeşil lamba 10 kez yanar. EKOK(8, 12) = 24 olduğundan 5 kez birlikte yanarlar. Yalnız sarı 15 − 5 = 10, yalnız yeşil 10 − 5 = 5 andır; toplam 15 bulunur.",
    "celdiriciler": {
-    "A": "Aralığı 30 saniye sanan öğrenci 4 bulur.",
-    "C": "Başlangıçtaki yanmayı da sayan öğrenci 6 bulur.",
-    "D": "Aralığı 12 saniye sanan öğrenci 10 bulur."
+    "A": "İki lambanın birlikte yandığı anları sayar.",
+    "C": "En az bir lambanın yandığı anları sayar: 15 + 10 − 5 = 20.",
+    "D": "İki lambanın yanma sayılarını toplar, ortak anları hiç çıkarmaz."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G11.png",
    "cizim": {
     "tur": "şema",
@@ -394,33 +426,37 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak"
+   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "lunapark lambaları",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 12,
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 2,
+   "surum": 3,
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K5",
-   "kurgu": "KG2",
-   "kalip": "görselli",
+   "kurgu": "KG5",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
-   "baglam": false,
-   "baglam_alani": "",
+   "baglam": true,
+   "baglam_alani": "EBOB-EKOK şeması",
    "kok_tipi": "olumlu",
    "uyaran": "şema",
-   "kok": "Kerem iki sayının çarpımının EBOB ile EKOK'un çarpımına eşit olduğunu şemada göstermiştir. Şimdi a ve b sayılarının ikisini de 2 ile çarpıp şemayı yeniden doldurmak istiyor.\n\nYeni şemadaki EBOB ve EKOK hangi seçenekte doğru verilmiştir?",
-   "ilke": "İki sayı aynı sayıyla çarpılınca EBOB da EKOK da o sayıyla çarpılır.",
+   "kok": "Kerem iki sayının çarpımının, EBOB ile EKOK'un çarpımına eşit olduğunu şemada göstermiştir. Önce şemadaki soru işaretinin yerine gelen sayıyı buluyor. Sonra a ve b'nin ikisini de aynı doğal sayıyla çarpıyor ve yeni EKOK'u 360 buluyor.\n\nYeni şemadaki EBOB kaç olur?",
+   "ilke": "İki sayı aynı sayıyla çarpılınca EBOB ve EKOK da o sayıyla çarpılır.",
    "veri": "",
-   "sonuc": "İlk durumda EKOK = 18 · 24 ÷ 6 = 72'dir. Yeni sayılar 36 ve 48; 36 = 2² · 3², 48 = 2⁴ · 3. EBOB = 2² · 3 = 12, EKOK = 2⁴ · 3² = 144. Sağlama: 12 · 144 = 1728 = 36 · 48.",
+   "sonuc": "EKOK = 18 · 24 ÷ 6 = 72'dir. Yeni EKOK 360 olduğundan sayılar 360 ÷ 72 = 5 ile çarpılmıştır: 90 ve 120. EBOB da 5 katına çıkar: 6 · 5 = 30.",
    "secenekler": [
-    "EBOB 24, EKOK 288",
-    "EBOB 6, EKOK 144",
-    "EBOB 12, EKOK 72",
-    "EBOB 12, EKOK 144"
+    "6",
+    "11",
+    "30",
+    "60"
    ],
-   "cevap": "D",
+   "cevap": "C",
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G12.png",
    "cizim": {
     "tur": "şema",
@@ -430,10 +466,11 @@
    },
    "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur.",
    "celdiriciler": {
-    "A": "İki sayı 2'şer kat arttığı için EBOB'u ve EKOK'u 4 ile çarpar.",
-    "B": "Ortak bölenin değişmeyeceğini düşünür; yalnız EKOK'u 2 ile çarpar.",
-    "C": "Yalnız EBOB'un 2 katına çıktığını düşünür; 36 ve 48'in katlarına bakmaz."
-   }
+    "A": "Sayılar çarpılınca EBOB'un değişmediğini sanır.",
+    "B": "EBOB'u 5 ile çarpmak yerine 5 ekler.",
+    "D": "EKOK'u bulurken 18 ile 24'ün ortak katını 36 sanır, çarpanı 10 alır."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 13,
@@ -443,24 +480,24 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kırtasiyeci Hakan, 24 mavi ve 36 kırmızı kalemi kutulara yerleştirecektir. Her kutuda tek renk kalem olacak, bütün kutularda eşit sayıda kalem bulunacak ve hiç kalem artmayacaktır.\n\nKutu sayısının en az olması için kaç kutu gerekir?",
+   "kok": "Kırtasiyeci Hakan çizimdeki mavi ve kırmızı kalemleri kutulara yerleştirecektir. Her kutuda tek renk kalem olacak, bütün kutularda eşit sayıda kalem bulunacak ve kalem artmayacaktır. Bir kutu en çok 10 kalem almaktadır. Hakan mavi kutular için 8 TL, kırmızı kutular için 10 TL ödeyecek ve kutu sayısını en azda tutacaktır.\n\nHakan kutular için kaç TL öder?",
    "secenekler": [
-    "5",
-    "10",
-    "12",
-    "60"
+    "46",
+    "88",
+    "92",
+    "138"
    ],
-   "cevap": "A",
-   "ilke": "Kutu sayısı en az olsun diye bir kutudaki kalem sayısı en büyük ortak bölen olmalıdır.",
+   "cevap": "C",
+   "ilke": "EBOB, iki sayıyı da kalansız bölen en büyük sayıdır; bir bütünü artıksız ve en büyük eş parçalara ayırırken kullanılır.",
    "veri": "",
-   "sonuc": "EBOB(24, 36) = 12 kalem/kutu. Mavi 24 ÷ 12 = 2, kırmızı 36 ÷ 12 = 3 → 5 kutu.",
+   "sonuc": "24 ile 36'nın ortak bölenleri 1, 2, 3, 4, 6 ve 12'dir. 10'u geçmeyen en büyüğü 6'dır. 24 ÷ 6 = 4 mavi, 36 ÷ 6 = 6 kırmızı kutu gerekir: 4 · 8 + 6 · 10 = 92 TL.",
    "celdiriciler": {
-    "B": "Kutuya 6 kalem koyan öğrenci 4 + 6 = 10 kutu bulur.",
-    "C": "Kutudaki kalem sayısını kutu sayısı sanan öğrenci 12 der.",
-    "D": "Toplam kalem sayısını yazan öğrenci 60 der."
+    "A": "10 kalem sınırını uygulamaz, 12'şerli kutular kullanır: 16 + 30 = 46.",
+    "B": "Mavi ve kırmızı kutuların fiyatlarını karıştırır: 4 · 10 + 6 · 8 = 88.",
+    "D": "Ortak bölen olarak 4'ü seçer: 6 · 8 + 9 · 10 = 138."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G13.png",
    "cizim": {
     "tur": "resim",
@@ -468,7 +505,11 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak"
+   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "kalem kutuları",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 14,
@@ -508,7 +549,7 @@
   {
    "no": 15,
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
@@ -516,24 +557,24 @@
    "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "turnuva takımları",
+   "baglam_alani": "okul turnuvası",
    "kok_tipi": "olumlu",
    "uyaran": "belge",
-   "kok": "Beden eğitimi öğretmeni takım kurallarını panoya astıktan sonra 8-B sınıfından 5 öğrenci turnuvaya katılmaktan vazgeçmiştir. Kurallar değişmemiştir.\n\nSon durumda toplam kaç takım kurulur?",
-   "ilke": "Her sınıf artık öğrenci kalmadan bölüneceği için takımdaki kişi sayısı mevcutların EBOB'udur.",
+   "kok": "Beden eğitimi öğretmeni takım kurallarını panoya asmış ve kaç takım kurulacağını hesaplamıştır. Ertesi gün 8-B sınıfından 5 öğrenci turnuvaya katılmaktan vazgeçmiştir. Öğretmen kuralları değiştirmeden takımları yeni sayılara göre baştan kuruyor.\n\nTakım sayısı ilk hesaba göre kaç artar?",
+   "ilke": "EBOB, iki sayıyı da kalansız bölen en büyük sayıdır; bir bütünü artıksız ve en büyük eş parçalara ayırırken kullanılır.",
    "veri": "",
-   "sonuc": "8-B'den 45 − 5 = 40 öğrenci kalır. EBOB(30, 40) = 10 kişilik takımlar kurulur: 30 ÷ 10 = 3 ve 40 ÷ 10 = 4, toplam 7 takım.",
+   "sonuc": "İlk durumda EBOB(30, 45) = 15 olduğundan 2 + 3 = 5 takım vardır. 5 öğrenci ayrılınca EBOB(30, 40) = 10 olur ve 3 + 4 = 7 takım kurulur. Artış 7 − 5 = 2'dir.",
    "secenekler": [
+    "1",
+    "2",
     "5",
-    "7",
-    "10",
-    "14"
+    "7"
    ],
    "cevap": "B",
    "celdiriciler": {
-    "A": "Değişiklikten önceki sayıları kullanır: EBOB(30, 45) = 15, 2 + 3 = 5.",
-    "C": "Bir takımdaki kişi sayısını takım sayısı sanır: EBOB(30, 40) = 10.",
-    "D": "Takımları 5 kişilik kurar; olabildiğince kalabalık olma kuralını atlar: 6 + 8 = 14."
+    "A": "Yalnız 8-B'nin takım sayısındaki artışı bulur: 4 − 3 = 1.",
+    "C": "Yalnız ilk durumdaki takım sayısını bulur.",
+    "D": "Yalnız son durumdaki takım sayısını bulur."
    },
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G43.png",
    "cizim": {
@@ -542,34 +583,35 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur."
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur.",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 16,
    "mantik": "K13",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Matematik kulübünde üç öğrenci 18 ve 24 sayılarıyla ilgili bulduğu sonucu söylüyor.\n\nKonuşma balonlarındaki sonuçlardan hangileri doğrudur?",
+   "kok": "Matematik kulübünde üç öğrenci 18 ve 24 sayılarıyla ilgili birer sonuç söylüyor. Sonuçlardan biri yanlıştır. Öğretmenleri yanlışı düzelttirdikten sonra hem 18'in hem 24'ün katı olan üç basamaklı en büyük sayıyı bulmalarını istiyor.\n\nÖğrencilerin bulması gereken sayı kaçtır?",
    "secenekler": [
-    "Ali ve Can",
-    "Ali ve Elif",
-    "Yalnız Ali",
-    "Ali, Elif ve Can"
+    "936",
+    "960",
+    "984",
+    "990"
    ],
    "cevap": "A",
-   "ilke": "18 = 2 · 3², 24 = 2³ · 3; EBOB ortak çarpanların en küçük üslüleri, EKOK bütün çarpanların en büyük üslüleri ile bulunur.",
+   "ilke": "EKOK, iki sayının da katı olan en küçük pozitif sayıdır; ortak katların hepsi EKOK'un katıdır.",
    "veri": "",
-   "sonuc": "EBOB = 2 · 3 = 6 (Ali doğru). EKOK = 2³ · 3² = 72; 48 değil (Elif yanlış). EBOB · EKOK = 6 · 72 = 432 = 18 · 24 (Can doğru).",
+   "sonuc": "Yanlış olan Elif'in sonucudur; EKOK(18, 24) = 72'dir. Ortak katlar 72'nin katıdır. 999 ÷ 72 bölümünün tam kısmı 13 olduğundan sayı 72 · 13 = 936'dır.",
    "celdiriciler": {
-    "B": "48'in 18'e bölünüp bölünmediğini denemez, EKOK sanır.",
-    "C": "6 · 72'yi hesaplayıp 18 · 24 ile karşılaştırmadan Can'ı eler.",
-    "D": "48'i EKOK sayar; 6 · 48 = 288'in 432'ye eşit olmadığını denetlemez."
+    "B": "Elif'in yanlış sonucunu kullanır, 48'in üç basamaklı en büyük katını bulur.",
+    "C": "Yalnız 24'ün üç basamaklı en büyük katını bulur.",
+    "D": "Yalnız 18'in üç basamaklı en büyük katını bulur."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G16.png",
    "cizim": {
     "tur": "şema",
@@ -578,34 +620,37 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG4",
+   "baglam_alani": "matematik kulübü",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 17,
    "mantik": "K9",
-   "kalip": "görselli",
-   "zorluk": "kolay",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Zehra, 12 ve 30 sayılarıyla ilgili dört ifadeyi bir tabloya yazmıştır. Her ifadenin karşısına doğruysa D, yanlışsa Y işareti koyacaktır.\n\nZehra tabloyu yukarıdan aşağıya doğru doldurursa işaretler hangi sırada olur?",
+   "kok": "Zehra 12 ve 30 sayılarıyla ilgili dört ifadeyi bir tabloya yazmıştır. İfadelerden yalnız biri yanlıştır. Zehra yanlış ifadeyi doğru EKOK değeriyle düzeltiyor. Sonra bu değeri kullanarak 12 ile 30'un 200 ile 400 arasındaki ortak katlarını listeliyor.\n\nZehra'nın listesinde kaç sayı bulunur?",
    "secenekler": [
-    "D, Y, D, Y",
-    "D, D, Y, Y",
-    "Y, D, D, Y",
-    "D, D, D, Y"
+    "2",
+    "3",
+    "7",
+    "17"
    ],
-   "cevap": "D",
-   "ilke": "EBOB, EKOK'u her zaman tam böler; en küçük ortak kat EKOK'tur.",
+   "cevap": "B",
+   "ilke": "EKOK, iki sayının da katı olan en küçük pozitif sayıdır; ortak katların hepsi EKOK'un katıdır.",
    "veri": "",
-   "sonuc": "EBOB(12, 30) = 6 (D). EKOK(12, 30) = 60 (D). 60 ÷ 6 = 10 (D). En küçük ortak kat 60'tır; 120 ortak kattır ama en küçük değildir (Y).",
+   "sonuc": "12 = 2<sup>2</sup> · 3 ve 30 = 2 · 3 · 5 olduğundan EKOK 60'tır; son ifade yanlıştır. 60'ın 200 ile 400 arasındaki katları 240, 300 ve 360'tır; 3 sayı vardır.",
    "celdiriciler": {
-    "A": "Son satırdaki 120'yi EKOK sanıp ikinci satıra Y yazar.",
-    "B": "60 ÷ 6 = 10 bölmesini yapmaz, üçüncü satıra Y yazar.",
-    "C": "Ortak çarpanlardan yalnız 3'ü alıp EBOB'u 3 bulur, ilk satıra Y yazar."
+    "A": "Yanlış ifadedeki 120'yi kullanır: 240 ve 360.",
+    "C": "Yalnız 30'un katlarını listeler: 210, 240, …, 390 sayılarından ortak olmayanları elemez.",
+    "D": "Yalnız 12'nin katlarını listeler: 204, 216, …, 396."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G17.png",
    "cizim": {
     "tur": "şema",
@@ -614,34 +659,37 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG4",
+   "baglam_alani": "ifade tablosu",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 18,
    "mantik": "K12",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir bilgi yarışmasında yarışmacılar dallanmış ağacın en üstündeki ifadeden başlıyor. İfade doğruysa D, yanlışsa Y dalı izlenerek bir sonraki ifadeye geçiliyor ve sonunda numaralı çıkışlardan birine ulaşılıyor.\n\nBütün ifadeleri doğru değerlendiren bir yarışmacı hangi çıkışa ulaşır?",
+   "kok": "Bir bilgi yarışmasında yarışmacılar ağacın en üstündeki ifadeden başlıyor. İfadeyi doğru bulan D, yanlış bulan Y dalını izliyor ve sonunda numaralı bir çıkışa ulaşıyor. Umut yalnız en üstteki ifadede yanılmış, yolundaki öteki iki ifadeyi doğru değerlendirmiştir.\n\nUmut kaç numaralı çıkışa ulaşmıştır?",
    "secenekler": [
-    "1",
-    "3",
     "4",
-    "6"
+    "5",
+    "6",
+    "7"
    ],
    "cevap": "C",
-   "ilke": "EBOB ortak bölenlerin en büyüğü, EKOK ortak katların en küçüğüdür.",
+   "ilke": "EBOB iki sayıyı da bölen en büyük, EKOK iki sayının da katı olan en küçük pozitif sayıdır.",
    "veri": "",
-   "sonuc": "EBOB(8, 12) = 4 doğru → D. EKOK(4, 6) = 12 olduğundan \"= 24\" yanlış → Y. EBOB(16, 24) = 8 olduğundan \"= 4\" yanlış → Y → 4. çıkış.",
+   "sonuc": "EBOB(8, 12) = 4 doğrudur ama Umut yanılıp Y dalına gider. EBOB(9, 15) = 3 doğrudur, D dalı izlenir. EKOK(6, 8) = 24 olduğundan \"48\" yanlıştır, Y dalı izlenir. 6. çıkışa ulaşılır.",
    "celdiriciler": {
-    "A": "EKOK'u iki sayının çarpımı sanan öğrenci EKOK(4, 6) = 24'ü doğru bulur ve 1. çıkışa ulaşır.",
-    "B": "EBOB(16, 24) = 4'ü doğru sanan öğrenci 3. çıkışa ulaşır.",
-    "D": "İlk ifadeyi yanlış sanan öğrenci sağ dala geçip 6. çıkışa ulaşabilir."
+    "A": "Bütün ifadeleri doğru değerlendiren birinin çıkışını bulur.",
+    "B": "EKOK(6, 8) = 48 ifadesini 6 · 8 = 48 olduğu için doğru sayar.",
+    "D": "EBOB(9, 15) = 3 ifadesini yanlış sayıp Y dalına geçer."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G18.png",
    "cizim": {
     "tur": "şema",
@@ -649,7 +697,11 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak"
+   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
+   "kurgu": "KG17",
+   "baglam_alani": "bilgi yarışması",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 19,
@@ -724,32 +776,32 @@
   {
    "no": 21,
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 2,
+   "surum": 3,
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K12",
-   "kurgu": "KG15",
+   "kurgu": "KG8",
    "kalip": "bağlam+görselli",
    "zorluk": "zor",
    "baglam": true,
    "baglam_alani": "otogar",
    "kok_tipi": "olumlu",
    "uyaran": "belge",
-   "kok": "Otogarda bir görevli, tarifedeki üç hattın sefere çıkışını izliyor. Görevli A ve C hatlarının birlikte çıkıp B hattının çıkmadığı anları işaretliyor.\n\nGörevli, 07.00'den 09.00'a kadar (ikisi de dahil) kaç an işaretler?",
-   "ilke": "İki hat, aralıklarının EKOK'u kadar arayla birlikte çıkar.",
+   "kok": "Otogardaki üç hattın ilk seferi ve sefer aralıkları tarifede yazılıdır. 07.00'deki ilk seferden sonra, üç hat aynı anda kalkarsa zil 2 kez, yalnız iki hat aynı anda kalkarsa 1 kez çalıyor. Tek hat kalkarken zil çalmıyor.\n\n07.00'den sonra saat 10.00'a kadar (10.00 dâhil) zil toplam kaç kez çalar?",
+   "ilke": "EKOK, iki sayının da katı olan en küçük pozitif sayıdır; ortak katların hepsi EKOK'un katıdır.",
    "veri": "",
-   "sonuc": "A ile C: EKOK(15, 30) = 30 dakika → 07.00, 07.30, 08.00, 08.30, 09.00. B 20 dakikada bir çıkar: 07.00, 08.00 ve 09.00'da onlarla birliktedir. B'nin çıkmadığı anlar 07.30 ve 08.30'dur: 2 an.",
+   "sonuc": "EKOK(15, 30) = 30, EKOK(15, 20) = 60, EKOK(20, 30) = 60'tır. 60., 120. ve 180. dakikalarda üç hat, 30., 90. ve 150. dakikalarda yalnız A ile C birlikte kalkar. 3 · 2 + 3 · 1 = 9 kez çalar.",
    "secenekler": [
-    "2",
-    "3",
-    "4",
-    "5"
+    "6",
+    "9",
+    "11",
+    "12"
    ],
-   "cevap": "A",
+   "cevap": "B",
    "celdiriciler": {
-    "B": "Üç hattın birlikte çıktığı 07.00, 08.00 ve 09.00'ı sayar.",
-    "C": "A ile C'nin başlangıçtan sonraki 4 buluşmasını sayar, B'nin de çıktığı anları ayırmaz.",
-    "D": "A ile C'nin başlangıç dahil 5 buluşmasını sayar, B'ye bakmaz."
+    "A": "Yalnız üç hattın birlikte kalktığı anları hesaba katar: 3 · 2 = 6.",
+    "C": "07.00'deki ilk seferde çalan 2 zili de ekler: 9 + 2 = 11.",
+    "D": "Ortak kalkışların hepsinde zilin 2 kez çaldığını sanır: 6 · 2 = 12."
    },
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G21.png",
    "cizim": {
@@ -758,7 +810,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur."
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur.",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 22,
@@ -768,24 +821,24 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ali 6 günde bir, Ece 8 günde bir yüzme kursuna gidiyor. İkisi takvimde işaretlenen 3 Mart günü kursta karşılaşmıştır.\n\nTakvime göre Ali ile Ece mart ayında ilk kez hangi gün yeniden kursta karşılaşır?",
+   "kok": "Ali 6 günde bir, Ece 8 günde bir yüzme kursuna gidiyor. İkisi takvimde işaretli gün kursta karşılaşmıştır. Kursa giriş kişi başı 50 TL'dir; ikisi aynı gün gelirse ikisi için toplam 70 TL alınmaktadır.\n\nİşaretli gün dâhil mart ayının sonuna kadar ikisi toplam kaç TL öder?",
    "secenekler": [
-    "27 Mart Cuma",
-    "24 Mart Cuma",
-    "15 Mart Çarşamba",
-    "27 Mart Pazartesi"
+    "320",
+    "350",
+    "390",
+    "450"
    ],
-   "cevap": "D",
-   "ilke": "Ortak gün aralığı EKOK(6, 8)'dir.",
+   "cevap": "C",
+   "ilke": "EKOK, iki sayının da katı olan en küçük pozitif sayıdır; ortak katların hepsi EKOK'un katıdır.",
    "veri": "",
-   "sonuc": "EKOK(6, 8) = 24 gün. 3 + 24 = 27 Mart. Takvimde 27 Mart pazartesi sütunundadır.",
+   "sonuc": "Ali 3, 9, 15, 21, 27 Mart'ta; Ece 3, 11, 19, 27 Mart'ta gider. EKOK(6, 8) = 24 olduğundan 3 ve 27 Mart'ta birlikte olurlar. Tek gidilen 5 gün için 250 TL, ortak 2 gün için 140 TL ödenir; toplam 390 TL'dir.",
    "celdiriciler": {
-    "A": "Tarihi doğru bulup günü 3 Mart ile aynı sanan öğrenci bunu seçer.",
-    "B": "24'ü tarih sanan öğrenci 24 Mart'ı seçer.",
-    "C": "12 gün ekleyen öğrenci 15 Mart'ı seçer."
+    "A": "İşaretli günü hesaba katmaz: 390 − 70 = 320.",
+    "B": "Ortak günlerde iki kişi için 70 yerine 50 TL sayar: 7 · 50 = 350.",
+    "D": "İndirimi hiç uygulamaz: 9 · 50 = 450."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G22.png",
    "cizim": {
     "tur": "şema",
@@ -793,34 +846,38 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak"
+   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "yüzme kursu",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 23,
    "mantik": "K2",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir bilmece kartında A ve B sayıları asal çarpanlarına ayrılmış biçimde verilmiştir.\n\nKartlara göre EBOB(A, B) aşağıdakilerden hangisidir?",
+   "kok": "Bir şekerlemeci A tane çikolata ile B tane lokumu özdeş paketlere ayıracaktır. A ve B sayılarının asal çarpanlarına ayrılmış biçimleri kartlarda yazılıdır. Hiç ürün artmayacak ve paket sayısı olabildiğince çok olacaktır.\n\nBir pakette toplam kaç ürün bulunur?",
    "secenekler": [
-    "2<sup>2</sup> · 3<sup>2</sup>",
-    "2<sup>3</sup> · 3<sup>3</sup> · 5 · 7",
-    "2<sup>2</sup> · 3<sup>2</sup> · 5 · 7",
-    "2<sup>3</sup> · 3<sup>3</sup>"
+    "31",
+    "62",
+    "93",
+    "210"
    ],
    "cevap": "A",
-   "ilke": "EBOB, ortak tabanların küçük üsleriyle çarpımıdır.",
+   "ilke": "EBOB, iki sayıyı da kalansız bölen en büyük sayıdır; bir bütünü artıksız ve en büyük eş parçalara ayırırken kullanılır.",
    "veri": "",
-   "sonuc": "Ortak tabanlar 2 ve 3. Küçük üsler: 2², 3². EBOB = 2² · 3² = 36.",
+   "sonuc": "EBOB için ortak asalların küçük üsleri alınır: 2<sup>2</sup> · 3<sup>2</sup> = 36 paket yapılır. Pakette A ÷ 36 = 2 · 5 = 10 çikolata, B ÷ 36 = 3 · 7 = 21 lokum olur. Toplam 31'dir.",
    "celdiriciler": {
-    "B": "Bu ifade EKOK(A, B)'dir.",
-    "C": "Ortak olmayan 5 ve 7'yi de ekleyen öğrenci bunu seçer.",
-    "D": "Büyük üsleri alan öğrenci bunu seçer."
+    "B": "EBOB'u 2 · 3<sup>2</sup> = 18 alır: 20 + 42 = 62.",
+    "C": "EBOB'u 2<sup>2</sup> · 3 = 12 alır: 30 + 63 = 93.",
+    "D": "Paketteki ürün sayılarını toplamak yerine çarpar: 10 · 21 = 210."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G23.png",
    "cizim": {
     "tur": "şema",
@@ -828,34 +885,38 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak"
+   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "şekerleme paketi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 24,
    "mantik": "K2",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir bulmaca dergisindeki sayı labirentinde \"Giriş\" yazan kutudan başlanıyor. Yalnız 12'nin katı olan sayıların bulunduğu kutulara, yan yana ya da alt alta olan komşu kutulardan geçilerek ilerleniyor.\n\nLabirentte bu kurala uyan yol hangi çıkışa ulaşır?",
+   "kok": "Bir bulmaca dergisindeki sayı labirentinde \"Giriş\" yazan kutudan başlanıyor. Yalnız 12'nin katı olan sayıların bulunduğu kutulara, yan yana ya da alt alta komşu kutulardan geçilerek ilerleniyor ve bir çıkışa ulaşılıyor. Okur, geçtiği kutulardan 18'in de katı olanları topluyor.\n\nOkur hangi toplamı bulur?",
    "secenekler": [
-    "A",
-    "B",
-    "C",
-    "D"
+    "36",
+    "72",
+    "108",
+    "126"
    ],
    "cevap": "C",
-   "ilke": "Bir sayının 12'nin katı olması için 12 = 2² · 3 ile kalansız bölünmesi gerekir; 12'nin katları 4 ve 6'nın ortak katlarıdır.",
+   "ilke": "EKOK, iki sayının da katı olan en küçük pozitif sayıdır; ortak katların hepsi EKOK'un katıdır.",
    "veri": "",
-   "sonuc": "12 → 24 → 36 → 48 → 60 → 72 → 84 yolu izlenir. 84 alt sıradadır ve altındaki çıkış C'dir.",
+   "sonuc": "İzlenen yol 12, 24, 36, 48, 60, 72, 84'tür ve C çıkışına ulaşır. Hem 12'nin hem 18'in katı olan sayılar EKOK(12, 18) = 36'nın katıdır: 36 ve 72. Toplam 108'dir.",
    "celdiriciler": {
-    "A": "A'nın üstündeki 50, 12'nin katı değildir.",
-    "B": "B'nin üstündeki 14, 12'nin katı değildir.",
-    "D": "D'nin üstündeki 46, 12'nin katı değildir."
+    "A": "Yalnız EKOK'un kendisini alır, 72'nin de ortak kat olduğunu görmez.",
+    "B": "Yoldaki en büyük ortak katı yazar, 36'yı eklemez.",
+    "D": "Yolda bulunmayan 18'i de toplama katar: 18 + 36 + 72 = 126."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G24.png",
    "cizim": {
     "tur": "şema",
@@ -863,34 +924,38 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak"
+   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "sayı labirenti",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 25,
    "mantik": "K4",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Damla, 12 cm ve 18 cm yüksekliğindeki iki tür blokla iki kule yapacaktır. Her kulede yalnız bir tür blok kullanacak ve iki kulenin yüksekliği eşit olacaktır.\n\nKuleler olabildiğince kısa yapılırsa toplam kaç blok kullanılır?",
+   "kok": "Damla çizimdeki iki tür blokla iki kule yapacaktır. Her kulede yalnız bir tür blok kullanacak ve kuleler eşit yükseklikte olacaktır. Yarışma kuralına göre kuleler 1 metreden yüksek olmalıdır. Damla en az sayıda blok kullanmak istiyor.\n\nDamla iki kule için toplam kaç blok kullanır?",
    "secenekler": [
-    "3",
     "5",
-    "30",
-    "36"
+    "10",
+    "15",
+    "20"
    ],
-   "cevap": "B",
-   "ilke": "Eşit yükseklik, iki blok yüksekliğinin ortak katıdır; en kısası EKOK'tur.",
+   "cevap": "C",
+   "ilke": "EKOK, iki sayının da katı olan en küçük pozitif sayıdır; ortak katların hepsi EKOK'un katıdır.",
    "veri": "",
-   "sonuc": "EKOK(12, 18) = 36 cm. 36 ÷ 12 = 3 ve 36 ÷ 18 = 2 blok; toplam 3 + 2 = 5 blok.",
+   "sonuc": "EKOK(12, 18) = 36 olduğundan ortak yükseklikler 36, 72, 108, 144, … cm'dir. 100 cm'yi geçen ilki 108 cm'dir. 108 ÷ 12 = 9 ve 108 ÷ 18 = 6 olduğundan 15 blok gerekir.",
    "celdiriciler": {
-    "A": "Yalnız 12 cm'lik bloklarla yapılan kuleyi sayan öğrenci 3 bulur.",
-    "C": "EKOK yerine 12 · 18 = 216 cm alan öğrenci 216 ÷ 12 + 216 ÷ 18 = 18 + 12 = 30 bulur.",
-    "D": "Blok sayısı yerine kule yüksekliğini (36 cm) yazan öğrenci bunu seçer."
+    "A": "1 metre koşulunu uygulamaz, 36 cm'lik kuleler yapar: 3 + 2 = 5.",
+    "B": "72 cm'lik kuleleri yeterli sayar: 6 + 4 = 10.",
+    "D": "108'i atlar, 144 cm'lik kuleler yapar: 12 + 8 = 20."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G44.png",
    "cizim": {
     "tur": "şema",
@@ -898,34 +963,38 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak"
+   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
+   "kurgu": "KG13",
+   "baglam_alani": "blok kule yarışması",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 26,
    "mantik": "K6",
-   "kalip": "görselli",
-   "zorluk": "kolay",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir eşleştirme oyununda soldaki kartlarda sayı çiftleri, sağdaki kartlarda bu çiftlerin (EBOB, EKOK) değerleri karışık sırada verilmiştir.\n\nKartların doğru eşleştirmesi aşağıdakilerden hangisidir?",
+   "kok": "Bir eşleştirme oyununda her sayı çifti, (EBOB, EKOK) değerinin yazılı olduğu kartla eşleştiriliyor. Doğru bir eşleştirme, EKOK'un EBOB'a bölümü kadar puan kazandırıyor. Selin II ve III numaralı kartların karşılıklarını birbiriyle karıştırmış, ötekileri doğru eşleştirmiştir.\n\nSelin kaç puan almıştır?",
    "secenekler": [
-    "I-a, II-d, III-c, IV-b",
-    "I-c, II-b, III-a, IV-d",
-    "I-d, II-c, III-a, IV-b",
-    "I-c, II-d, III-a, IV-b"
+    "6",
+    "12",
+    "25",
+    "37"
    ],
-   "cevap": "D",
-   "ilke": "Her çift için EBOB ve EKOK hesaplanır.",
+   "cevap": "B",
+   "ilke": "EBOB iki sayıyı da bölen en büyük, EKOK iki sayının da katı olan en küçük pozitif sayıdır.",
    "veri": "",
-   "sonuc": "8 ve 12 → (4, 24) c. 9 ve 15 → (3, 45) d. 10 ve 25 → (5, 50) a. 14 ve 21 → (7, 42) b.",
+   "sonuc": "8 ve 12 için (4, 24), 14 ve 21 için (7, 42) kartı doğrudur. I için 24 ÷ 4 = 6, IV için 42 ÷ 7 = 6 puan alınır. II ve III yanlış eşleştirildiğinden puan getirmez. Toplam 12'dir.",
    "celdiriciler": {
-    "A": "50'yi 8 ile 12'nin ortak katı sanır; 50, 8'e bölünmez.",
-    "B": "42'yi 9 ile 15'in ortak katı sanır; 42, 9'a bölünmez.",
-    "C": "45'i 8 ile 12'nin ortak katı sanır; 45, 8'e bölünmez."
+    "A": "Yalnız bir doğru eşleştirmenin puanını hesaplar.",
+    "C": "Yanlış eşleştirilen II ve III'ün puanlarını toplar: 45 ÷ 3 + 50 ÷ 5 = 25.",
+    "D": "Bütün eşleştirmeleri doğru sayar: 6 + 15 + 10 + 6 = 37."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G26.png",
    "cizim": {
     "tur": "şema",
@@ -934,34 +1003,37 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "eşleştirme oyunu",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 27,
    "mantik": "K7",
-   "kalip": "görselli",
-   "zorluk": "kolay",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir sınıf oyununda dört öğrenci K, L, M ve N kartlarını çekmiştir. Her kartta bir EBOB ya da EKOK ifadesi yazılıdır.\n\nKartlardaki ifadelerin değerleri küçükten büyüğe sıralanırsa aşağıdakilerden hangisi elde edilir?",
+   "kok": "Bir sınıf oyununda K, L, M ve N kartlarının her birinde bir EBOB ya da EKOK ifadesi yazılıdır. Oyuncular önce kartların değerlerini hesaplıyor. Sonra iki kart seçiyor ve seçtikleri kartların değerlerinin EBOB'u kadar puan alıyor. Her kart yalnız bir kez seçilebiliyor.\n\nEn yüksek puanı hangi iki kart kazandırır?",
    "secenekler": [
-    "K, M, N, L",
-    "K, N, M, L",
-    "M, K, N, L",
-    "L, N, M, K"
+    "K ve N",
+    "K ve L",
+    "L ve M",
+    "L ve N"
    ],
    "cevap": "A",
-   "ilke": "Her kart hesaplanarak karşılaştırılır.",
+   "ilke": "EBOB, iki sayıyı da kalansız bölen en büyük sayıdır; bir bütünü artıksız ve en büyük eş parçalara ayırırken kullanılır.",
    "veri": "",
-   "sonuc": "K = EBOB(36, 48) = 12, L = EKOK(4, 10) = 20, M = EBOB(45, 60) = 15, N = EKOK(6, 9) = 18. Sıra 12, 15, 18, 20 → K, M, N, L.",
+   "sonuc": "K = 12, L = 20, M = 15, N = 18'dir. EBOB(12, 18) = 6, EBOB(20, 15) = 5, EBOB(12, 20) = 4, EBOB(20, 18) = 2 olur. En yüksek puanı K ve N kazandırır.",
    "celdiriciler": {
-    "B": "EKOK(6, 9)'u 9 + 6 = 15'ten küçük sanır; 18 olduğunu hesaplamaz.",
-    "C": "EBOB(45, 60)'ı 5 alıp M'yi en başa koyar.",
-    "D": "Değerleri doğru bulur ama büyükten küçüğe dizer."
+    "B": "12 ile 20'nin ortak böleni 4'te durur, öteki çiftleri denemez.",
+    "C": "20 ile 15'in EBOB'u 5'i en büyük sanır, 12 ile 18'i denetlemez.",
+    "D": "Değeri en büyük iki kartın EBOB'unun da en büyük olacağını sanır."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G27.png",
    "cizim": {
     "tur": "şema",
@@ -970,34 +1042,37 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG13",
+   "baglam_alani": "kart oyunu",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 28,
    "mantik": "K9",
-   "kalip": "görselli",
-   "zorluk": "kolay",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Efe'nin dolap kilidinin şifresi, kartta yazan kurala göre belirlenmiştir.\n\nKarttaki kurala göre kilidin şifresi aşağıdakilerden hangisidir?",
+   "kok": "Efe'nin dolap kilidinin şifresi, karttaki kurala göre iki sayıdan üretiliyor. Efe güvenlik için sayılardan küçük olanı 2 katına çıkarıyor, büyük olanı değiştirmiyor. Sonra aynı kuralla yeni şifreyi hesaplayıp kilide giriyor.\n\nEfe'nin yeni şifresi aşağıdakilerden hangisidir?",
    "secenekler": [
-    "0618",
     "0636",
     "0672",
-    "3606"
+    "1236",
+    "1272"
    ],
    "cevap": "B",
-   "ilke": "Kurala göre ilk iki rakam EBOB, son iki rakam EKOK'tur; tek basamaklı değerin başına 0 yazılır.",
+   "ilke": "EBOB iki sayıyı da bölen en büyük, EKOK iki sayının da katı olan en küçük pozitif sayıdır.",
    "veri": "",
-   "sonuc": "EBOB(12, 18) = 6 → 06. EKOK(12, 18) = 36 → 36. Şifre 0636.",
+   "sonuc": "Yeni sayılar 24 ve 18'dir. EBOB(24, 18) = 6, EKOK(24, 18) = 72'dir. Tek basamaklı 6'nın başına 0 yazılır: 0672.",
    "celdiriciler": {
-    "A": "EKOK yerine 18'i yazan öğrenci 0618 yazar.",
-    "C": "EKOK'u 72 sanan öğrenci 0672 yazar.",
-    "D": "EBOB ve EKOK'un yerini değiştiren öğrenci 3606 yazar."
+    "A": "Sayı değişince EBOB ve EKOK'un değişmediğini sanır, eski şifreyi yazar.",
+    "C": "EBOB'u 2 katına çıkarır, EKOK'u değiştirmez.",
+    "D": "Sayılardan biri 2 katına çıkınca EBOB'un da EKOK'un da 2 katına çıktığını sanır."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 1,
+   "surum": 2,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G28.png",
    "cizim": {
     "tur": "şema",
@@ -1005,37 +1080,41 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak"
+   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "dolap kilidi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 29,
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 2,
+   "surum": 3,
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K8",
-   "kurgu": "KG13",
+   "kurgu": "KG8",
    "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "meyve poşeti",
+   "baglam_alani": "meyve poşetleri",
    "kok_tipi": "olumlu",
    "uyaran": "model",
-   "kok": "Can, topladığı 48 elma ve 60 armudu poşetlere koyacaktır. Her poşette aynı sayıda elma ve aynı sayıda armut olacak, hiç meyve artmayacaktır. Can 5'ten çok, 10'dan az poşet kullanmak istiyor.\n\nBir poşette kaç meyve bulunur?",
-   "ilke": "Poşet sayısı iki meyve sayısını da böler; ortak bölenler EBOB'un bölenleridir.",
+   "kok": "Can, topladığı 48 elma ve 60 armudu poşetlere koyacaktır. Bütün poşetler aynı olacak, hiç meyve artmayacaktır. Can 5'ten çok, 10'dan az poşet kullanmak istiyor. Pazarda bir elmayı 3 TL'ye, bir armudu 4 TL'ye satmaktadır.\n\nBir poşetin satış fiyatı kaç TL olur?",
+   "ilke": "EBOB, iki sayıyı da kalansız bölen en büyük sayıdır; bir bütünü artıksız ve en büyük eş parçalara ayırırken kullanılır.",
    "veri": "",
-   "sonuc": "EBOB(48, 60) = 12; ortak bölenler 1, 2, 3, 4, 6, 12'dir. 5 ile 10 arasında yalnız 6 vardır. 48 ÷ 6 = 8 elma, 60 ÷ 6 = 10 armut; bir poşette 18 meyve olur.",
+   "sonuc": "48 ile 60'ın ortak bölenleri 1, 2, 3, 4, 6 ve 12'dir. 5 ile 10 arasında yalnız 6 vardır. Poşette 8 elma ve 10 armut olur: 8 · 3 + 10 · 4 = 64 TL.",
    "secenekler": [
-    "6",
-    "9",
-    "18",
-    "27"
+    "32",
+    "62",
+    "64",
+    "96"
    ],
    "cevap": "C",
    "celdiriciler": {
-    "A": "Bir poşetteki meyve yerine poşet sayısını yazar.",
-    "B": "Poşet sınırına bakmadan en çok poşet olan 12'yi alır: 4 + 5 = 9.",
-    "D": "5'ten az olan 4 poşeti alır: 12 + 15 = 27."
+    "A": "10'dan az poşet koşulunu atlar, 12 poşet yapar: 12 + 20 = 32.",
+    "B": "Elma ve armut sayılarını yer değiştirir: 10 · 3 + 8 · 4 = 62.",
+    "D": "5'ten çok poşet koşulunu atlar, 4 poşet yapar: 36 + 60 = 96."
    },
    "gorsel": "gorseller/029_kartlar.svg",
    "cizim": {
@@ -1044,7 +1123,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur."
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur.",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 30,
@@ -1084,21 +1164,21 @@
   {
    "no": 31,
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 2,
+   "surum": 3,
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
    "kurgu": "KG6",
-   "kalip": "",
+   "kalip": "bağlam",
    "zorluk": "zor",
-   "baglam": false,
-   "baglam_alani": "",
+   "baglam": true,
+   "baglam_alani": "denizci halatları",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "EBOB'u 6 olan iki sayının toplamı 30'dur. Sayıların ikisi de 6'dan büyüktür.\n\nBu iki sayının EKOK'u kaçtır?",
-   "ilke": "EBOB'u 6 olan sayılar 6 · m ve 6 · n biçimindedir; m ile n'nin 1'den başka ortak böleni yoktur.",
+   "kok": "Bir denizcinin toplam uzunluğu 30 m olan iki halatı vardır. Halatların uzunlukları metre cinsinden doğal sayıdır ve ikisi de 6 m'den uzundur. Halatlar artmadan eş parçalara kesilseydi en uzun parça 6 m olacaktı. Denizci kesmekten vazgeçip her türden halatı uç uca ekleyerek eşit uzunlukta iki sıra oluşturuyor.\n\nSıralar en az kaç metre olur?",
+   "ilke": "EKOK, iki sayının da katı olan en küçük pozitif sayıdır; ortak katların hepsi EKOK'un katıdır.",
    "veri": "",
-   "sonuc": "6 · m + 6 · n = 30 ise m + n = 5'tir. İkisi de 1'den büyük olacağından m = 2, n = 3 alınır: sayılar 12 ve 18. EKOK(12, 18) = 2² · 3² = 36.",
+   "sonuc": "Halatlar 6a ve 6b metredir; a + b = 5 ve ikisi de 1'den büyük olduğundan 2 ile 3'tür. Halatlar 12 m ve 18 m'dir. EKOK(12, 18) = 36 olduğundan sıralar en az 36 m olur.",
    "secenekler": [
     "24",
     "36",
@@ -1107,37 +1187,38 @@
    ],
    "cevap": "B",
    "celdiriciler": {
-    "A": "6'dan büyük olma koşulunu atlayıp 6 ile 24'ü alır: EKOK(6, 24) = 24.",
-    "C": "Toplam ile EBOB'u çarpar: 30 · 6 = 180.",
-    "D": "12 ile 18'i bulur, EKOK yerine çarpımlarını yazar: 216."
-   }
+    "A": "Halatları 6 m ve 24 m alır; ikisinin de 6 m'den uzun olduğunu denetlemez.",
+    "C": "Verilen iki sayıyı, 30 ile 6'yı çarpar.",
+    "D": "EKOK yerine halat uzunluklarını çarpar: 12 · 18 = 216."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 32,
    "mantik": "K4",
    "kalip": "bağlam+görselli",
-   "zorluk": "zor",
+   "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Elif doğum günü için eşit sayıda balon ve kâğıt tabak alacaktır. Dükkânda bu ürünler etiketlerde yazan paketlerle satılıyor ve paketler bölünmüyor.\n\nElif olabildiğince az balon ve tabak alırsa toplam kaç TL öder?",
+   "kok": "Elif okul şenliği için eşit sayıda balon ve kâğıt tabak alacaktır. Dükkânda ürünler etiketlerde yazan paketlerle satılıyor ve paketler bölünmüyor. Şenliğe 50'den çok kişi geleceğinden her üründen 50'den fazla alınması gerekiyor. Elif koşulları sağlayan en az ürünü alıyor.\n\nElif toplam kaç TL öder?",
    "secenekler": [
-    "75",
     "255",
-    "270",
-    "510"
+    "510",
+    "585",
+    "765"
    ],
-   "cevap": "B",
-   "ilke": "Eşit sayıda balon ve tabak, 6 ve 8'in ortak katıdır; en az olanı EKOK'tur.",
+   "cevap": "D",
+   "ilke": "EKOK, iki sayının da katı olan en küçük pozitif sayıdır; ortak katların hepsi EKOK'un katıdır.",
    "veri": "",
-   "sonuc": "EKOK(6, 8) = 24. Balon: 24 ÷ 6 = 4 paket → 120 TL. Tabak: 24 ÷ 8 = 3 paket → 135 TL. Toplam 255 TL.",
+   "sonuc": "EKOK(6, 8) = 24'tür. 24'ün 50'den büyük en küçük katı 72'dir. 12 paket balon 12 · 30 = 360 TL, 9 paket tabak 9 · 45 = 405 TL tutar. Toplam 765 TL'dir.",
    "celdiriciler": {
-    "A": "Birer paket alan öğrenci 30 + 45 = 75 TL bulur.",
-    "C": "Paket sayılarını ters alır: 3 balon, 4 tabak paketi; 90 + 180 = 270 TL.",
-    "D": "6 · 8 = 48'er tane alır; 8 balon ve 6 tabak paketi 240 + 270 = 510 TL tutar."
+    "A": "50'den fazla koşulunu uygulamaz, 24'er ürün alır: 120 + 135 = 255.",
+    "B": "48'er ürünü yeterli sayar: 240 + 270 = 510.",
+    "C": "Sayıların eşit olmasını denetlemez, 54 balon ve 56 tabak alır: 270 + 315 = 585."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G32.png",
    "cizim": {
     "tur": "şema",
@@ -1146,37 +1227,40 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "okul şenliği",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 33,
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 2,
+   "surum": 3,
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
-   "kurgu": "KG5",
+   "kurgu": "KG15",
    "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "kurdele",
+   "baglam_alani": "kurdele fiyonk",
    "kok_tipi": "olumlu",
    "uyaran": "şema",
-   "kok": "Bir terzi üç kurdeleyi, hepsinde aynı uzunlukta olacak ve hiç parça artmayacak biçimde olabildiğince uzun parçalara kesecektir. Kesmeden önce 72 cm'lik kurdelenin yıpranmış 12 cm'lik ucunu atmıştır.\n\nTerzinin keseceği bir parça kaç cm olur?",
-   "ilke": "Üç uzunluğu da artıksız bölen en büyük sayı EBOB'dur.",
+   "kok": "Bir terzi üç kurdeleyi, hepsinde aynı uzunlukta olacak ve hiç parça artmayacak biçimde olabildiğince uzun parçalara kesecektir. Kesmeden önce en kısa kurdelenin yıpranmış 12 cm'lik ucunu atmıştır. Her parçadan bir fiyonk yapacaktır.\n\nTerzi kaç fiyonk yapar?",
+   "ilke": "EBOB, iki sayıyı da kalansız bölen en büyük sayıdır; bir bütünü artıksız ve en büyük eş parçalara ayırırken kullanılır.",
    "veri": "",
-   "sonuc": "Kurdeleler 72 − 12 = 60 cm, 96 cm ve 120 cm'dir. 60 = 2² · 3 · 5, 96 = 2⁵ · 3, 120 = 2³ · 3 · 5; ortak çarpanlar 2² · 3 = 12. Parça 12 cm olur.",
+   "sonuc": "Kısa kurdele 72 − 12 = 60 cm kalır. EBOB(60, 96, 120) = 12'dir. 5 + 8 + 10 = 23 parça çıkar ve 23 fiyonk yapılır.",
    "secenekler": [
-    "4",
-    "6",
-    "12",
-    "24"
+    "23",
+    "24",
+    "46",
+    "92"
    ],
-   "cevap": "C",
+   "cevap": "A",
    "celdiriciler": {
-    "A": "Yalnız ortak 2'leri çarpar, ortak 3'ü almaz: 2 · 2 = 4.",
-    "B": "Üç uzunluğu da bölen 6'yı bulur, daha büyüğünü aramaz.",
-    "D": "Kısalan kurdeleyi hesaba katmaz: EBOB(72, 96, 120) = 24."
+    "B": "Parçayı 12 cm alır ama kısa kurdeleyi 72 cm sayar: 6 + 8 + 10 = 24.",
+    "C": "Parça uzunluğunu 6 cm alır: 10 + 16 + 20 = 46.",
+    "D": "Parça uzunluğunu 3 cm alır: 276 ÷ 3 = 92."
    },
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G33.png",
    "cizim": {
@@ -1185,34 +1269,35 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur."
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur.",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 34,
    "mantik": "K2",
    "kalip": "bağlam+görselli",
-   "zorluk": "kolay",
+   "zorluk": "zor",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Doktor, Bayram Bey'e iki ilaç yazmıştır. İlaç kartlarında kullanım aralıkları, saatte de iki ilacın birlikte içildiği an görülüyor.\n\nBayram Bey iki ilacı ilk kez ne zaman yeniden birlikte içer?",
+   "kok": "Doktor, Bayram Bey'e kartlardaki iki ilacı 3 gün boyunca içmesini söylemiştir. Bayram Bey ilk dozları birlikte almış, üç gün sonra aynı saatte ilaçları bırakmış ve o an ilaç içmemiştir. Telefonu her ilaç saatinde bir bildirim gönderiyor; iki ilaç aynı ana denk gelirse tek bildirim geliyor.\n\nBayram Bey'e ilk dozlar dâhil toplam kaç bildirim gelir?",
    "secenekler": [
-    "Ertesi gün 08.00",
-    "Aynı gün 14.00",
-    "Aynı gün 16.00",
-    "İki gün sonra 08.00"
+    "18",
+    "19",
+    "20",
+    "21"
    ],
    "cevap": "A",
-   "ilke": "Birlikte içme aralığı EKOK(6, 8)'dir.",
+   "ilke": "EKOK, iki sayının da katı olan en küçük pozitif sayıdır; ortak katların hepsi EKOK'un katıdır.",
    "veri": "",
-   "sonuc": "6 = 2 · 3 ve 8 = 2³ olduğundan EKOK(6, 8) = 24 saattir. Bugün 08.00'e 24 saat eklenince ertesi gün 08.00 bulunur.",
+   "sonuc": "3 gün 72 saattir. A ilacı 72 ÷ 6 = 12, B ilacı 72 ÷ 8 = 9 kez içilir. EKOK(6, 8) = 24 olduğundan 0., 24. ve 48. saatlerde birlikte içilir. Bildirim sayısı 12 + 9 − 3 = 18'dir.",
    "celdiriciler": {
-    "B": "Yalnız A ilacının aralığını ekleyen öğrenci 14.00 bulur.",
-    "C": "Yalnız B ilacının aralığını ekleyen öğrenci 16.00 bulur.",
-    "D": "EKOK yerine 6 · 8 = 48 saat ekler, iki gün sonrayı bulur."
+    "B": "İlaçların bırakıldığı 72. saat için de bildirim sayar.",
+    "C": "Yalnız ilk ortak dozu çıkarır, 24. ve 48. saatleri gözden kaçırır.",
+    "D": "Ortak dozlarda da iki bildirim geldiğini sanır: 12 + 9 = 21."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 3,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G34.png",
    "cizim": {
     "tur": "şema",
@@ -1221,34 +1306,37 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "ilaç saatleri",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 35,
    "mantik": "K8",
-   "kalip": "görselli",
-   "zorluk": "kolay",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Tahtaya çizilen şemada 18'in ve 24'ün bölenleri yerleştirilmiş, iki sayının ortak bölenleri soru işaretiyle gizlenmiştir.\n\nSoru işaretinin yerine hangi sayılar yazılmalıdır?",
+   "kok": "Bir sınıfta 18 kız ve 24 erkek öğrenci vardır. Öğretmen, gruplar aynı sayıda kız ve aynı sayıda erkekten oluşsun diye 18'in ve 24'ün bölenlerini şemaya yazmış, ortak bölenleri soru işaretiyle gizlemiştir. En az 2 grup kurulacak ve bir grupta en çok 15 öğrenci bulunacaktır.\n\nKaç farklı grup sayısı seçilebilir?",
    "secenekler": [
-    "2, 3, 6",
-    "6",
-    "1, 2, 3, 6, 9",
-    "1, 2, 3, 6"
+    "1",
+    "2",
+    "3",
+    "4"
    ],
-   "cevap": "D",
-   "ilke": "Ortak bölenler, EBOB'un bölenleridir.",
+   "cevap": "B",
+   "ilke": "EBOB, iki sayıyı da kalansız bölen en büyük sayıdır; bir bütünü artıksız ve en büyük eş parçalara ayırırken kullanılır.",
    "veri": "",
-   "sonuc": "EBOB(18, 24) = 6 → ortak bölenler 1, 2, 3, 6.",
+   "sonuc": "Gizlenen ortak bölenler 1, 2, 3 ve 6'dır. Toplam 42 öğrenci 2 grupta 21'er, 3 grupta 14'er, 6 grupta 7'şer kişi olur. En çok 15 öğrenci koşulunu 3 ve 6 grup sağlar.",
    "celdiriciler": {
-    "A": "1'in her sayıyı böldüğünü unutur; listeye 2'den başlar.",
-    "B": "Ortak bölenlerin yalnız en büyüğünü, EBOB'u yazar.",
-    "C": "18'in bölenlerini aynen alır; 9'un 24'ü bölmediğini denemez."
+    "A": "Yalnız en çok grubun, 6'nın seçilebileceğini sanır.",
+    "C": "15 öğrenci sınırını uygulamaz, 2, 3 ve 6'yı sayar.",
+    "D": "Koşullara bakmaz, 1, 2, 3 ve 6'nın hepsini sayar."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G35.png",
    "cizim": {
     "tur": "şema",
@@ -1257,37 +1345,40 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "sınıf grupları",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 36,
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 2,
+   "surum": 3,
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K2",
    "kurgu": "KG5",
    "kalip": "bağlam+görselli",
-   "zorluk": "kolay",
+   "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "forma deposu",
+   "baglam_alani": "spor kulübü formaları",
    "kok_tipi": "olumlu",
    "uyaran": "şema",
-   "kok": "Spor kulübünün deposunda 42 kırmızı ve 56 mavi forma vardır. Mavi formalardan 7'si yırtık olduğu için ayrılmıştır. Her takıma tek renk forma verilecek, takımlar eşit kişili olacak ve sağlam formalardan artan olmayacaktır.\n\nBir takımda en çok kaç kişi olabilir?",
-   "ilke": "Takımdaki kişi sayısı iki forma sayısını da bölmelidir; en büyüğü EBOB'dur.",
+   "kok": "Spor kulübünün deposundaki kırmızı ve mavi formalar çizimde gösterilmiştir. Her takıma tek renk forma verilecek, takımlar eşit ve olabildiğince çok kişili olacak, forma artmayacaktır. Mavi formalardan 7'si yırtık olduğu için ayrılmıştır. Kulüp, yırtık formalar onarılırsa kaç takım kurulacağını da hesaplıyor.\n\nFormalar onarılırsa kurulacak takım sayısı kaç azalır?",
+   "ilke": "EBOB, iki sayıyı da kalansız bölen en büyük sayıdır; bir bütünü artıksız ve en büyük eş parçalara ayırırken kullanılır.",
    "veri": "",
-   "sonuc": "Sağlam mavi forma 56 − 7 = 49'dur. 42 = 2 · 3 · 7, 49 = 7² olduğundan EBOB(42, 49) = 7. Bir takımda en çok 7 kişi olur.",
+   "sonuc": "Yırtıklar ayrılınca 42 kırmızı, 49 mavi forma kalır. EBOB = 7 olduğundan 6 + 7 = 13 takım kurulur. Onarılınca EBOB(42, 56) = 14 olur ve 3 + 4 = 7 takım kurulur. Azalma 13 − 7 = 6'dır.",
    "secenekler": [
+    "6",
     "7",
     "13",
-    "14",
-    "49"
+    "20"
    ],
    "cevap": "A",
    "celdiriciler": {
-    "B": "Takım sayısını yazar: 42 ÷ 7 + 49 ÷ 7 = 6 + 7 = 13.",
-    "C": "Ayrılan formaları düşmez: EBOB(42, 56) = 14.",
-    "D": "Kalan mavi forma sayısını kişi sayısı sanır; 49, 42'yi bölmez."
+    "B": "Yalnız onarımdan sonraki takım sayısını bulur.",
+    "C": "Yalnız yırtık formalar ayrıldığındaki takım sayısını bulur.",
+    "D": "İki durumdaki takım sayılarını toplar: 13 + 7 = 20."
    },
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G36.png",
    "cizim": {
@@ -1296,7 +1387,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur."
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur.",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 37,
@@ -1376,32 +1468,32 @@
   {
    "no": 39,
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K12",
-   "kurgu": "KG17",
+   "kurgu": "KG15",
    "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "ikram tabağı",
+   "baglam_alani": "misafir ikramı",
    "kok_tipi": "olumlu",
    "uyaran": "belge",
-   "kok": "Defne ve annesi, ikram notundaki kurallara uyarak olabildiğince çok tabak hazırlamıştır. Misafirlere tabakların 6'sı verilmiştir.\n\nMutfakta kalan tabaklarda toplam kaç lokum vardır?",
-   "ilke": "Eşit dağıtımda en çok tabak sayısı EBOB'dur.",
+   "kok": "Defne ve annesi, ikram notundaki kurallara uyarak olabildiğince çok tabak hazırlamıştır. Misafirlere tabakların 6'sı verilmiştir. Kalan tabaklardaki bütün kurabiye ve lokumlar komşulara götürülmek üzere 3 kutuya eşit olarak yerleştiriliyor.\n\nBir kutuda toplam kaç ürün bulunur?",
+   "ilke": "EBOB, iki sayıyı da kalansız bölen en büyük sayıdır; bir bütünü artıksız ve en büyük eş parçalara ayırırken kullanılır.",
    "veri": "",
-   "sonuc": "EBOB(60, 75) = 15 tabak hazırlanır; bir tabakta 75 ÷ 15 = 5 lokum olur. Kalan tabak 15 − 6 = 9, lokum 9 · 5 = 45'tir.",
+   "sonuc": "EBOB(60, 75) = 15 olduğundan 15 tabak hazırlanır; her birinde 4 kurabiye ve 5 lokum vardır. 9 tabak kalır, bunlarda 9 · 9 = 81 ürün bulunur. 81 ÷ 3 = 27'dir.",
    "secenekler": [
-    "30",
-    "36",
-    "45",
-    "69"
+    "9",
+    "18",
+    "27",
+    "45"
    ],
    "cevap": "C",
    "celdiriciler": {
-    "A": "Kalan yerine dağıtılan tabaklardaki lokumu bulur: 6 · 5 = 30.",
-    "B": "Lokum yerine kurabiyeyi hesaplar: 9 · 4 = 36.",
-    "D": "Tabak sayısı ile lokum sayısını birbirinden çıkarır: 75 − 6 = 69."
+    "A": "Bir tabaktaki ürün sayısını yazar: 4 + 5 = 9.",
+    "B": "Kalan yerine misafirlere verilen 6 tabağı kullanır: 54 ÷ 3 = 18.",
+    "D": "Verilen tabakları çıkarmaz: 135 ÷ 3 = 45."
    },
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G45.png",
    "cizim": {
@@ -1410,7 +1502,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur."
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur.",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 40,
@@ -1420,24 +1513,24 @@
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ece ile Can, kütüphaneye gidiş günlerini bir mesajlaşma grubunda konuşuyor.\n\nMesajlara göre Ece ile Can kütüphaneye ilk kez haftanın hangi günü yeniden birlikte gider?",
+   "kok": "Ece ile Can, kütüphaneye gidiş günlerini mesajlaşma grubunda konuşuyor. İkisi mesajlardaki aralıklarla gitmeyi sürdürecektir. Birlikte gittikleri ilk gün Can'ın sınavı olduğundan kitap kulübü toplantısını, bugünden sonraki ikinci ortak günde yapmaya karar veriyorlar.\n\nKitap kulübü toplantısı haftanın hangi günü yapılır?",
    "secenekler": [
-    "Cumartesi",
+    "Salı",
     "Perşembe",
-    "Pazartesi",
-    "Cuma"
+    "Cuma",
+    "Cumartesi"
    ],
-   "cevap": "A",
-   "ilke": "Ortak gün aralığı EKOK(4, 6) = 12'dir; hafta 7 günlük döngüdür.",
+   "cevap": "B",
+   "ilke": "EKOK, iki sayının da katı olan en küçük pozitif sayıdır; ortak katların hepsi EKOK'un katıdır.",
    "veri": "",
-   "sonuc": "EKOK(4, 6) = 12 gün. 12 = 7 + 5 olduğundan pazartesiden 5 gün sonrası sorulur: salı, çarşamba, perşembe, cuma, cumartesi. Cumartesi birlikte giderler.",
+   "sonuc": "EKOK(4, 6) = 12 olduğundan 12 ve 24 gün sonra birlikte giderler. Toplantı 24 gün sonradır. 24 = 3 · 7 + 3 olduğundan pazartesiden 3 gün sonrası, perşembedir.",
    "celdiriciler": {
-    "B": "4 · 6 = 24 gün ekleyen öğrenci (24 = 21 + 3) perşembe bulur.",
-    "C": "12 günü 14 güne, yani 2 haftaya yuvarlar; gün adını değiştirmez.",
-    "D": "Saymaya bugünden başlar; pazartesiyi 1. gün sayıp 5. günde durur."
+    "A": "Üçüncü ortak günü bulur: 36 = 5 · 7 + 1.",
+    "C": "Yalnız Ece'nin aralığını kullanır, pazartesiye 4 gün ekler.",
+    "D": "Bugünden sonraki ilk ortak günde durur: 12 = 7 + 5."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G40.png",
    "cizim": {
     "tur": "şema",
@@ -1446,7 +1539,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "kütüphane günleri",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 41,
@@ -1487,31 +1583,34 @@
   {
    "no": 42,
    "mantik": "K1",
-   "kalip": "öncüllü",
-   "zorluk": "zor",
+   "kalip": "bağlam+öncüllü",
+   "zorluk": "orta",
    "uyaran": "yok",
    "baglam": true,
-   "kok_tipi": "öncüllü",
-   "kok": "EBOB'u 6, EKOK'u 36 olan iki farklı doğal sayı a ve b için aşağıdaki ifadeler yazılmıştır.\nI. a · b = 216'dır.\nII. Sayılardan biri 36 olabilir.\nIII. a ile b ardışık iki çift sayı olabilir.\n\nBu ifadelerden hangileri doğrudur?",
+   "kok_tipi": "olumlu",
+   "kok": "Bir oyunda iki oyuncunun elinde farklı sayıda jeton vardır. Oyuncular jeton sayılarını söylemiyor, yalnız bu iki sayının EBOB'unun 6, EKOK'unun 36 olduğunu açıklıyor. İzleyiciler bu bilgiye bakarak şu yargılara varıyor:\nI. Jeton sayılarının çarpımı 216'dır.\nII. Bir oyuncunun 36 jetonu olabilir.\nIII. İki oyuncunun toplam 30 jetonu olabilir.\n\nİzleyicilerin yargılarından hangileri doğrudur?",
    "secenekler": [
     "Yalnız I",
     "I ve II",
     "I ve III",
     "I, II ve III"
    ],
-   "cevap": "B",
-   "ilke": "a · b = EBOB · EKOK; her iki sayı da EBOB'un katı, EKOK'un bölenidir.",
+   "cevap": "D",
+   "ilke": "İki doğal sayının çarpımı, EBOB'u ile EKOK'unun çarpımına eşittir.",
    "veri": "",
-   "sonuc": "a · b = 6 · 36 = 216 (I ✓). Uygun çiftler (6, 36) ve (12, 18) → 36 olabilir (II ✓). 12 ile 18 ardışık çift sayı değildir; (6, 36) da değildir (III ✗).",
+   "sonuc": "Çarpım 6 · 36 = 216'dır; I doğrudur. Sayılar 6 ile 36 ya da 12 ile 18 olabilir. 6 ile 36 için II, 12 ile 18 için toplam 30 olduğundan III doğrudur.",
    "celdiriciler": {
-    "A": "6 ile 36'nın EBOB'unun 6, EKOK'unun 36 olduğunu denemez.",
-    "C": "12 ile 18'i ardışık çift sayı sanır, II'yi eler.",
-    "D": "III'ü 6'nın ardışık katlarıyla karıştırır: 12 ile 18."
+    "A": "Çarpımı bulur ama 216'yı veren sayı çiftlerini araştırmaz.",
+    "B": "Yalnız 6 ile 36 çiftini bulur, 12 ile 18'i gözden kaçırır.",
+    "C": "EKOK olan 36'nın sayılardan biri olamayacağını sanır."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 2,
+   "surum": 3,
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG3",
+   "baglam_alani": "jeton oyunu",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 43,
@@ -1624,33 +1723,34 @@
   {
    "no": 46,
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 2,
+   "surum": 3,
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K2",
-   "kurgu": "KG13",
-   "kalip": "",
+   "kurgu": "KG8",
+   "kalip": "bağlam",
    "zorluk": "orta",
-   "baglam": false,
-   "baglam_alani": "",
+   "baglam": true,
+   "baglam_alani": "defter kolileri",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "12 ile 18'in ortak katları yazılacaktır.\n\n200 ile 300 arasında bu ortak katlardan kaç tane vardır?",
-   "ilke": "İki sayının ortak katları, EKOK'larının katlarıdır.",
+   "kok": "Bir kitapçı elindeki defterleri 12'li kolilere de 18'li kolilere de artmadan yerleştirebiliyor. Defter sayısı 200 ile 300 arasındadır. Kitapçı hesap yapınca 12'li koli kullanırsa 18'li koliye göre 7 koli daha fazla gerekeceğini görüyor.\n\nKitapçıda kaç defter vardır?",
+   "ilke": "EKOK, iki sayının da katı olan en küçük pozitif sayıdır; ortak katların hepsi EKOK'un katıdır.",
    "veri": "",
-   "sonuc": "EKOK(12, 18) = 2² · 3² = 36'dır. 36 · 6 = 216, 36 · 7 = 252, 36 · 8 = 288; 36 · 5 = 180 küçük, 36 · 9 = 324 büyüktür. 3 tane ortak kat vardır.",
+   "sonuc": "EKOK(12, 18) = 36'dır; 200 ile 300 arasındaki katları 216, 252 ve 288'dir. 252 için 21 ve 14 koli gerekir, fark 7'dir. 216'da fark 6, 288'de 8 olur.",
    "secenekler": [
-    "1",
-    "3",
-    "5",
-    "8"
+    "216",
+    "252",
+    "270",
+    "288"
    ],
    "cevap": "B",
    "celdiriciler": {
-    "A": "EKOK'u 12 · 18 = 216 sanır; bu aralıkta yalnız 216'yı bulur.",
-    "C": "Yalnız 18'in katlarını sayar: 216, 234, 252, 270, 288.",
-    "D": "Yalnız 12'nin katlarını sayar: 204'ten 288'e 8 tane."
-   }
+    "A": "İlk ortak katı alır; koli farkının 18 − 12 = 6 olduğunu denetlemez.",
+    "C": "270'in 12'ye kalansız bölünmediğini görmez.",
+    "D": "En büyük ortak katı alır; koli farkının 24 − 16 = 8 olduğunu denetlemez."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 47,
@@ -1659,25 +1759,25 @@
    "zorluk": "orta",
    "uyaran": "resim",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "Bir kırtasiyede 30 mavi ve 42 siyah tükenmez kalem, her kutuda tek renk kalem olacak ve bütün kutularda eşit sayıda kalem bulunacak biçimde kutulara yerleştirilecektir. Hiç kalem artmayacaktır.\n\nBir kutudaki kalem sayısı aşağıdakilerden hangisi <u>olamaz</u>?",
+   "kok_tipi": "olumlu",
+   "kok": "Bir kırtasiyede çizimdeki mavi ve siyah tükenmez kalemler kutulara yerleştirilecektir. Her kutuda tek renk kalem olacak, bütün kutularda eşit sayıda ve birden çok kalem bulunacaktır. Hiç kalem artmayacaktır. Rafta en çok 30 kutuluk yer vardır.\n\nKullanılacak kutu sayısı aşağıdakilerden hangisi olabilir?",
    "secenekler": [
-    "2",
-    "3",
-    "6",
-    "5"
+    "10",
+    "24",
+    "36",
+    "72"
    ],
-   "cevap": "D",
-   "ilke": "Bir kutudaki kalem sayısı iki sayının ortak böleni olmalıdır.",
+   "cevap": "B",
+   "ilke": "EBOB, iki sayıyı da kalansız bölen en büyük sayıdır; bir bütünü artıksız ve en büyük eş parçalara ayırırken kullanılır.",
    "veri": "",
-   "sonuc": "30 ile 42'nin ortak bölenleri 1, 2, 3, 6'dır. 5, 30'u böler ama 42'yi bölmez; olamaz.",
+   "sonuc": "30 ile 42'nin 1'den büyük ortak bölenleri 2, 3 ve 6'dır. Kutu sayıları 72 ÷ 2 = 36, 72 ÷ 3 = 24 ve 72 ÷ 6 = 12 olur. 30'u geçmeyen 12 ve 24'ten 24 seçeneklerde vardır.",
    "celdiriciler": {
-    "A": "2'nin 30 ile 42'yi böldüğünü denemeden kutu için küçük bulur.",
-    "B": "3'ün 42'yi böldüğünü (14 kutu) hesaplamaz.",
-    "C": "6'yı 'en büyük ortak bölen' olarak bulur, olamaz sorusuna onu yazar."
+    "A": "Yalnız mavi kalemleri 3'erli kutulara koyar: 30 ÷ 3 = 10.",
+    "C": "Raftaki yer sınırını uygulamaz, 2'şerli kutuları kabul eder.",
+    "D": "Kalem sayılarını toplar, kutuda birden çok kalem koşulunu atlar."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 3,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G50.png",
    "cizim": {
     "tur": "resim",
@@ -1686,34 +1786,37 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "kalem kutuları",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 48,
    "mantik": "K3",
-   "kalip": "görselli+uzun şıklı",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "Bir bilgi yarışmasında yarışmacılara P, R, S ve T kartlarında birer sayı çifti gösterilmiştir.\n\nKartlardaki sayı çiftleriyle ilgili aşağıdakilerden hangisi <u>yanlıştır</u>?",
+   "kok_tipi": "olumlu",
+   "kok": "Bir fabrikada P, R, S ve T bölümlerinin her birinde iki makine vardır. Kartlardaki sayılar, o bölümdeki makinelerin kaçar günde bir bakıma alındığını göstermektedir. Bugün bütün makineler bakıma alınmıştır. Müdür, her bölümdeki iki makinenin kaç gün sonra yeniden aynı gün bakıma alınacağını hesaplıyor.\n\nBulduğu en büyük ve en küçük sayıların farkı kaçtır?",
    "secenekler": [
-    "P çiftinin EKOK'u 384'tür.",
-    "R çiftinin EBOB'u 4'tür.",
-    "S çiftinin EKOK'u 70'tir.",
-    "T çiftinin EBOB'u ile EKOK'unun çarpımı 162'dir."
+    "10",
+    "16",
+    "22",
+    "222"
    ],
-   "cevap": "A",
-   "ilke": "EKOK, sayıların çarpımına ancak sayılar aralarında asal ise eşittir; a · b = EBOB · EKOK her çift için geçerlidir.",
+   "cevap": "C",
+   "ilke": "EKOK, iki sayının da katı olan en küçük pozitif sayıdır; ortak katların hepsi EKOK'un katıdır.",
    "veri": "",
-   "sonuc": "EKOK(16, 24) = 48'dir; 384 sayıların çarpımıdır (A yanlış). EBOB(12, 20) = 4 ✓. EKOK(10, 35) = 70 ✓. EBOB(6, 27) · EKOK(6, 27) = 3 · 54 = 162 ✓.",
+   "sonuc": "EKOK(16, 24) = 48, EKOK(12, 20) = 60, EKOK(10, 35) = 70, EKOK(6, 27) = 54'tür. En büyüğü 70, en küçüğü 48'dir. Fark 22 bulunur.",
    "celdiriciler": {
-    "B": "12 ile 20'nin ortak bölenini 2 bulur, 4'ü yanlış sayar.",
-    "C": "EKOK'u 10 · 35 = 350 sanıp 70'i yanlış sayar.",
-    "D": "Çarpım bağıntısını kullanmaz; EBOB 3 ile EKOK 54'ü ayrı ayrı bulamaz."
+    "A": "En küçük değeri R'nin 60'ı sanır: 70 − 60 = 10.",
+    "B": "En küçük değeri T'nin 54'ü sanır: 70 − 54 = 16.",
+    "D": "EKOK yerine sayıları çarpar: 384 − 162 = 222."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 3,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G51.png",
    "cizim": {
     "tur": "şema",
@@ -1722,62 +1825,69 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG1",
+   "baglam_alani": "makine bakımı",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 49,
    "mantik": "K3",
-   "kalip": "",
+   "kalip": "bağlam",
    "zorluk": "zor",
    "uyaran": "yok",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "Bir sayı bulmacasında a doğal sayısı için EBOB(a, 24) = 8 ipucu verilmiştir.\n\nBu ipucuna göre a aşağıdakilerden hangisi <u>olamaz</u>?",
+   "kok_tipi": "olumlu",
+   "kok": "Bir marangozun biri 24 cm, öteki uzunluğunu bilmediğimiz iki çıtası vardır. Çıtaları artmadan ve olabildiğince uzun eş parçalara kestiğinde her parça 8 cm oluyor. İkinci çıtanın santimetre cinsinden uzunluğunun iki basamaklı bir doğal sayı olduğu biliniyor.\n\nİkinci çıtanın uzunluğu kaç farklı değer alabilir?",
    "secenekler": [
-    "16",
-    "40",
-    "48",
-    "56"
+    "4",
+    "7",
+    "8",
+    "11"
    ],
-   "cevap": "C",
-   "ilke": "a, 8'in katı olmalı ama 24 ile 8'den büyük ortak böleni olmamalıdır.",
+   "cevap": "B",
+   "ilke": "EBOB, iki sayıyı da kalansız bölen en büyük sayıdır; bir bütünü artıksız ve en büyük eş parçalara ayırırken kullanılır.",
    "veri": "",
-   "sonuc": "EBOB(40, 24) = 8, EBOB(56, 24) = 8, EBOB(16, 24) = 8. EBOB(48, 24) = 24 olduğundan a = 48 olamaz.",
+   "sonuc": "Uzunluk 8'in katı olmalı ama 24 ile EBOB'u 8'i geçmemesi için 3'ün katı olmamalıdır. 8'in iki basamaklı katları 16, 24, …, 96 olmak üzere 11 tanedir. 24, 48, 72 ve 96 elenir; 7 değer kalır.",
    "celdiriciler": {
-    "A": "16 = 2⁴ ile EBOB 2³ = 8'dir.",
-    "B": "40 = 2³ · 5 ile 24 = 2³ · 3'ün EBOB'u 8'dir.",
-    "D": "56 = 2³ · 7 ile EBOB 8'dir."
+    "A": "Elenmesi gereken 24, 48, 72 ve 96'yı sayar.",
+    "C": "Tek basamaklı 8'i de sayar.",
+    "D": "8'in iki basamaklı katlarının hepsini sayar; 24 ile EBOB'un 24 olduğu değerleri elemez."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 1,
-   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak"
+   "surum": 2,
+   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "marangoz çıtaları",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 50,
    "mantik": "K3",
-   "kalip": "görselli+uzun şıklı",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "İpek, 20'nin ve 30'un bölenlerini bir şemaya yerleştirmiş, iki sayının ortak bölenlerini yazacağı bölgeyi henüz boş bırakmıştır.\n\nŞema doğru tamamlandığında aşağıdakilerden hangisi <u>yanlış</u> olur?",
+   "kok_tipi": "olumlu",
+   "kok": "İpek 20 çikolata ile 30 şekeri özdeş paketlere, hiç artmadan paylaştıracaktır. Kaç paket yapabileceğini görmek için 20'nin ve 30'un bölenlerini şemaya yerleştirmiş, ortak bölenlerin yerini boş bırakmıştır. Her pakette en az 10 ürün bulunmasını ve paket sayısının olabildiğince çok olmasını istiyor.\n\nBir pakette kaç şeker bulunur?",
    "secenekler": [
-    "Sağ bölgeye 60 sayısı da yazılmalıdır.",
-    "Kesişim bölgesine 4 sayı yazılır.",
-    "Kesişimdeki en büyük sayı EBOB(20, 30)'dur.",
-    "Sol bölgedeki 4 ve 20, 30'un böleni değildir."
+    "3",
+    "4",
+    "6",
+    "15"
    ],
-   "cevap": "A",
-   "ilke": "Ortak bölenler EBOB'un bölenleridir; bir sayının katı onun böleni değildir.",
+   "cevap": "C",
+   "ilke": "EBOB, iki sayıyı da kalansız bölen en büyük sayıdır; bir bütünü artıksız ve en büyük eş parçalara ayırırken kullanılır.",
    "veri": "",
-   "sonuc": "Kesişim: 1, 2, 5, 10 (4 sayı) ve en büyüğü EBOB(20, 30) = 10. 4 ve 20, 30'u bölmez. 60, 30'un böleni değil katıdır; sağ bölgeye yazılamaz.",
+   "sonuc": "Ortak bölenler 1, 2, 5 ve 10'dur. Toplam 50 ürün 10 pakette 5'er, 5 pakette 10'ar olur. En az 10 ürün koşuluyla en çok 5 paket yapılır; her birinde 30 ÷ 5 = 6 şeker vardır.",
    "celdiriciler": {
-    "B": "1'i ortak bölen saymaz, 3 sayı bekler.",
-    "C": "Kesişimdeki en büyük sayının EKOK olduğunu sanır.",
-    "D": "20 ile 30'un ortak böleni 10 olduğundan 20'nin de 30'u böldüğünü sanır."
+    "A": "En az 10 ürün koşulunu atlar, EBOB kadar paket yapar: 30 ÷ 10 = 3.",
+    "B": "Şeker yerine çikolata sayısını bulur: 20 ÷ 5 = 4.",
+    "D": "En çok yerine 2 paketi seçer: 30 ÷ 2 = 15."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 3,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G52.png",
    "cizim": {
     "tur": "şema",
@@ -1786,36 +1896,42 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "ikram paketleri",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 51,
    "mantik": "K5",
-   "kalip": "",
+   "kalip": "bağlam",
    "zorluk": "orta",
    "uyaran": "yok",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir ders kitabında a = 2<sup>3</sup> · 3 · 5 ve b = 2<sup>2</sup> · 3<sup>2</sup> sayıları asal çarpanlarına ayrılmış biçimde verilmiştir.\n\nEBOB(a, b) ve EKOK(a, b) aşağıdakilerin hangisinde birlikte doğru verilmiştir?",
+   "kok": "Bir fabrikada birinci bant a = 2<sup>3</sup> · 3 · 5 saniyede, ikinci bant b = 2<sup>2</sup> · 3<sup>2</sup> saniyede bir ürün tamamlıyor. İki bant aynı anda çalışmaya başlıyor. İki bandın aynı anda ürün tamamladığı her seferde kalite görevlisi denetim yapıyor.\n\nÇalışmaya başladıktan sonraki 1 saatte (son an dâhil) kaç denetim yapılır?",
    "secenekler": [
-    "EBOB 12, EKOK 360",
-    "EBOB 12, EKOK 4320",
-    "EBOB 4, EKOK 360",
-    "EBOB 36, EKOK 120"
+    "10",
+    "11",
+    "30",
+    "300"
    ],
    "cevap": "A",
-   "ilke": "EBOB: ortak tabanların küçük üsleri; EKOK: bütün tabanların büyük üsleri.",
+   "ilke": "EKOK, iki sayının da katı olan en küçük pozitif sayıdır; ortak katların hepsi EKOK'un katıdır.",
    "veri": "",
-   "sonuc": "EBOB = 2² · 3 = 12. EKOK = 2³ · 3² · 5 = 360.",
+   "sonuc": "EKOK için bütün asalların büyük üsleri alınır: 2<sup>3</sup> · 3<sup>2</sup> · 5 = 360 saniye. 1 saat 3600 saniyedir. 3600 ÷ 360 = 10 denetim yapılır.",
    "celdiriciler": {
-    "B": "EKOK için iki sayıyı çarpar: 120 · 36 = 4320.",
-    "C": "3'ü ortak çarpan saymaz, EBOB'u 2² = 4 bulur.",
-    "D": "Sayıların kendilerini yazar: b = 36, a = 120."
+    "B": "Başlangıç anını da denetim sayar.",
+    "C": "3'ün büyük üssünü almaz, EKOK'u 120 bulur: 3600 ÷ 120 = 30.",
+    "D": "EKOK yerine EBOB kullanır: 3600 ÷ 12 = 300."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 2,
+   "surum": 3,
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "fabrika bantları",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 52,
@@ -2084,57 +2200,61 @@
   {
    "no": 59,
    "mantik": "K9",
-   "kalip": "",
+   "kalip": "bağlam",
    "zorluk": "orta",
    "uyaran": "yok",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "Bir akıl oyununda (a, b) sayı çiftinin kodu, EKOK(a, b) ÷ EBOB(a, b) işlemiyle bulunur. Örneğin (12, 18) çiftinin kodu 36 ÷ 6 = 6'dır.\n\nOyunun kuralına göre aşağıdaki çiftlerden hangisinin kodu 6 <u>değildir</u>?",
+   "kok_tipi": "olumlu",
+   "kok": "Bir akıl oyununda (a, b) sayı çiftinin kodu, EKOK(a, b) ÷ EBOB(a, b) işlemiyle bulunuyor. Örneğin (20, 30) çiftinin kodu 60 ÷ 10 = 6'dır. Ela'nın açık kartında 18 yazıyor. Gizli kartındaki sayı iki basamaklıdır, 18'den küçüktür ve çiftin kodu yine 6'dır.\n\nEla'nın gizli kartında hangi sayı yazar?",
    "secenekler": [
-    "(20, 30)",
-    "(8, 12)",
-    "(4, 6)",
-    "(9, 12)"
+    "12",
+    "14",
+    "15",
+    "16"
    ],
-   "cevap": "D",
-   "ilke": "Her çift için EKOK ve EBOB hesaplanıp bölünür.",
+   "cevap": "A",
+   "ilke": "EBOB iki sayıyı da bölen en büyük, EKOK iki sayının da katı olan en küçük pozitif sayıdır.",
    "veri": "",
-   "sonuc": "(9, 12): 36 ÷ 3 = 12. (20, 30): 60 ÷ 10 = 6. (8, 12): 24 ÷ 4 = 6. (4, 6): 12 ÷ 2 = 6.",
+   "sonuc": "(18, 12) için EKOK 36, EBOB 6 ve kod 36 ÷ 6 = 6'dır. 14 için 126 ÷ 2 = 63, 15 için 90 ÷ 3 = 30, 16 için 144 ÷ 2 = 72 bulunur. Gizli sayı 12'dir.",
    "celdiriciler": {
-    "A": "(20, 30)'un kodu 6'dır.",
-    "B": "(8, 12)'nin kodu 6'dır.",
-    "C": "(4, 6)'nın kodu 6'dır."
+    "B": "14 için EBOB'un 2, EKOK'un 126 olduğunu hesaplamaz; kod 63 olur.",
+    "C": "15 ile 18'in EBOB'unu 15 sanıp 90 ÷ 15 = 6 bulur.",
+    "D": "16 ile 18'in farkı ve EBOB'u 2 olduğu için kodun küçük çıkacağını sanır; kod 72 olur."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 1,
-   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak"
+   "surum": 2,
+   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
+   "kurgu": "KG6",
+   "baglam_alani": "akıl oyunu",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 60,
    "mantik": "K9",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Batu'nun bisiklet kilidinin şifresi, kilidin yanındaki kartta yazan kurala göre bir sayı çiftinden üretilmiştir. Kilit şu anda doğru şifrede açık durmaktadır.\n\nKarttaki kurala ve kilitteki rakamlara göre şifre hangi sayı çiftinden üretilmiş olabilir?",
+   "kok": "Batu'nun bisiklet kilidinin şifresi, karttaki kurala göre bir sayı çiftinden üretilmiştir; kilit doğru şifrede açık durmaktadır. Batu şifreyi değiştirirken ilk iki rakamı aynı bırakıyor, son iki rakamı 75 yapıyor. Yeni şifre de aynı kurala uyuyor ve birbirinden farklı iki sayıdan üretiliyor.\n\nYeni şifrenin üretildiği iki sayının toplamı kaçtır?",
    "secenekler": [
-    "30 ve 45",
-    "15 ve 45",
-    "18 ve 45",
-    "30 ve 90"
+    "60",
+    "75",
+    "90",
+    "105"
    ],
-   "cevap": "A",
-   "ilke": "İlk iki rakam EBOB, son iki rakam EKOK'tur.",
+   "cevap": "C",
+   "ilke": "EBOB iki sayıyı da bölen en büyük, EKOK iki sayının da katı olan en küçük pozitif sayıdır.",
    "veri": "",
-   "sonuc": "Kilitte 1590 → EBOB 15, EKOK 90. (30, 45): EBOB 15, EKOK 90 ✓. (15, 45): EKOK 45. (18, 45): EBOB 9. (30, 90): EBOB 30.",
+   "sonuc": "Yeni çiftin EBOB'u 15, EKOK'u 75'tir. Sayılar 15a ve 15b biçimindedir; 15 · a · b = 75 olduğundan a · b = 5 olur. Sayılar 15 ve 75'tir, toplamları 90'dır.",
    "celdiriciler": {
-    "B": "EKOK(15, 45) = 45'tir.",
-    "C": "EBOB(18, 45) = 9'dur.",
-    "D": "EBOB(30, 90) = 30'dur."
+    "A": "Toplam yerine farkı alır: 75 − 15 = 60.",
+    "B": "Eski şifre için uygun olan 30 ile 45'i toplar.",
+    "D": "Eski EKOK'u kullanır, 15 ile 90'ı toplar."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G57.png",
    "cizim": {
     "tur": "şema",
@@ -2142,7 +2262,11 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak"
+   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
+   "kurgu": "KG6",
+   "baglam_alani": "bisiklet kilidi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 61,
@@ -2503,29 +2627,29 @@
   {
    "no": 71,
    "mantik": "K2",
-   "kalip": "bağlam+görselli+uzun şıklı",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir tesisatçı, 90 cm ve 126 cm uzunluğundaki iki boruyu artan parça kalmayacak biçimde eşit parçalara kesecektir.\n\nÇizimdeki ölçülere ve nota göre aşağıdakilerden hangisi doğrudur?",
+   "kok": "Bir tesisatçı çizimdeki iki boruyu artan parça kalmayacak biçimde, notta yazan koşula göre kesecektir. Elde ettiği eş parçaları sehpa ayağı olarak kullanacaktır. Bir sehpaya 4 ayak takılmaktadır ve ayakların hangi borudan kesildiği önemli değildir.\n\nTesisatçı bu parçalarla en çok kaç sehpa yapar?",
    "secenekler": [
-    "Her parça 9 cm'dir.",
-    "126 cm'lik borudan 5 parça çıkar.",
-    "Toplam parça sayısı 7'dir.",
-    "Toplam 10 kesim yapılır."
+    "1",
+    "2",
+    "3",
+    "6"
    ],
-   "cevap": "D",
-   "ilke": "En uzun eşit parçanın boyu EBOB'dur; bir borudan n parça için n − 1 kesim yapılır.",
+   "cevap": "C",
+   "ilke": "EBOB, iki sayıyı da kalansız bölen en büyük sayıdır; bir bütünü artıksız ve en büyük eş parçalara ayırırken kullanılır.",
    "veri": "",
-   "sonuc": "EBOB(90, 126) = 18 cm. 90 ÷ 18 = 5, 126 ÷ 18 = 7 parça; toplam 12 parça. Kesim: 4 + 6 = 10.",
+   "sonuc": "EBOB(90, 126) = 18 olduğundan parçalar 18 cm'dir. 90 ÷ 18 = 5 ve 126 ÷ 18 = 7 parça çıkar. 12 parçadan 12 ÷ 4 = 3 sehpa yapılır.",
    "celdiriciler": {
-    "A": "9 ortak bölendir ama en büyüğü değildir.",
-    "B": "90 cm'lik borudan çıkan 5 parçayı uzun borununki sanır.",
-    "C": "Yalnız uzun borunun parçalarını sayan öğrenci 7 bulur."
+    "A": "Yalnız kısa borudan çıkan 5 parçayı kullanır.",
+    "B": "Boruları ayrı ayrı düşünür; 5 parçadan 1, 7 parçadan 1 sehpa yapar.",
+    "D": "Parçaları 9 cm alır, 24 parçadan 6 sehpa yapar."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 3,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G65.png",
    "cizim": {
     "tur": "şema",
@@ -2534,7 +2658,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "sehpa ayakları",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 72,
@@ -2570,31 +2697,34 @@
   {
    "no": 73,
    "mantik": "K4",
-   "kalip": "",
-   "zorluk": "zor",
+   "kalip": "bağlam",
+   "zorluk": "orta",
    "uyaran": "yok",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Gizli bir kutuyu açmak için iki sayı gerekiyor. İpucu kartında \"İki sayının EBOB'u 4, EKOK'u 60; sayılardan biri 12\" yazıyor.\n\nKutuyu açmak için gereken diğer sayı kaçtır?",
+   "kok": "Bir depoda iki robot aynı noktadan aynı anda tura başlıyor ve başlangıç noktasında 60 saniyede bir yeniden buluşuyor. Birinci robot bir turu 12 saniyede tamamlıyor. Robotların saniye cinsinden tur sürelerinin EBOB'u 4, EKOK'u ise buluşma süresine eşittir.\n\nİkinci robot 10 dakikada kaç tur atar?",
    "secenekler": [
-    "5",
-    "16",
-    "20",
-    "48"
+    "10",
+    "30",
+    "50",
+    "120"
    ],
-   "cevap": "C",
-   "ilke": "a · b = EBOB · EKOK.",
+   "cevap": "B",
+   "ilke": "İki doğal sayının çarpımı, EBOB'u ile EKOK'unun çarpımına eşittir.",
    "veri": "",
-   "sonuc": "12 · b = 4 · 60 = 240 → b = 20. Kontrol: EBOB(12, 20) = 4, EKOK = 60 ✓.",
+   "sonuc": "İki sayının çarpımı EBOB · EKOK = 4 · 60 = 240'tır. İkinci robotun tur süresi 240 ÷ 12 = 20 saniyedir. 10 dakika 600 saniye olduğundan 600 ÷ 20 = 30 tur atar.",
    "celdiriciler": {
-    "A": "60 ÷ 12 = 5 diye bulan öğrenci EBOB koşulunu kontrol etmemiştir (EBOB(12, 5) = 1).",
-    "B": "EBOB'u verilen sayıya ekler: 12 + 4 = 16; EKOK(12, 16) = 48 olur.",
-    "D": "60'tan 12'yi çıkarır; EBOB(12, 48) = 12 olur."
+    "A": "Buluşma sayısını bulur: 600 ÷ 60 = 10.",
+    "C": "Birinci robotun tur sayısını bulur: 600 ÷ 12 = 50.",
+    "D": "Tur süresini 60 ÷ 12 = 5 saniye sanır: 600 ÷ 5 = 120."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 2,
+   "surum": 3,
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG6",
+   "baglam_alani": "depo robotları",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 74,
@@ -2635,29 +2765,29 @@
   {
    "no": 75,
    "mantik": "K8",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Çizimde 15 cm ve 20 cm yüksekliğindeki bloklarla yapılmış, yükseklikleri eşit iki kule görülüyor. Her kulede yalnız bir tür blok kullanılmıştır.\n\nKule yüksekliği 2 metreyi geçmeyecekse eşit yükseklikteki iki kule için seçilebilecek bütün yükseklikler aşağıdakilerden hangisidir?",
+   "kok": "İki kardeş, çizimdeki gibi yalnız 15 cm'lik ve yalnız 20 cm'lik bloklarla eşit yükseklikte iki kule yapıyor. Çizimde kulelerin ilk eşitlendiği an görülüyor. Kardeşler blok eklemeyi sürdürüyor ama kulelerin yüksekliği 2 metreyi geçmeyecektir.\n\nKuleler olabilecek en büyük eşit yüksekliğe ulaşınca toplam kaç blok kullanılmış olur?",
    "secenekler": [
-    "60 cm, 120 cm, 180 cm",
-    "60 cm, 120 cm",
-    "35 cm, 70 cm, 105 cm, 140 cm, 175 cm",
-    "300 cm"
+    "7",
+    "9",
+    "14",
+    "21"
    ],
-   "cevap": "A",
-   "ilke": "Eşit yükseklik 15 ve 20'nin ortak katıdır; ortak katlar EKOK'un katlarıdır.",
+   "cevap": "D",
+   "ilke": "EKOK, iki sayının da katı olan en küçük pozitif sayıdır; ortak katların hepsi EKOK'un katıdır.",
    "veri": "",
-   "sonuc": "EKOK(15, 20) = 60. 200 cm'yi geçmeyen katlar 60, 120, 180.",
+   "sonuc": "EKOK(15, 20) = 60 olduğundan eşit yükseklikler 60, 120 ve 180 cm'dir. En büyüğü 180 cm'dir. 180 ÷ 15 = 12 ve 180 ÷ 20 = 9 olduğundan 21 blok kullanılır.",
    "celdiriciler": {
-    "B": "60'ın katlarını yazarken 180'i 200'den büyük sayar gibi dışarıda bırakır.",
-    "C": "Blokları üst üste ekler: 15 + 20 = 35'in katlarını yazar.",
-    "D": "15 · 20 = 300'ü ortak yükseklik sanır; 2 metreyi aştığına da bakmaz."
+    "A": "Çizimdeki ilk eşitlikte kalır: 4 + 3 = 7.",
+    "B": "Yalnız 20 cm'lik blokları sayar: 180 ÷ 20 = 9.",
+    "C": "120 cm'de durur: 8 + 6 = 14."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G25.png",
    "cizim": {
     "tur": "şema",
@@ -2666,7 +2796,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG13",
+   "baglam_alani": "blok kuleler",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 76,
@@ -2675,25 +2808,25 @@
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "Eren 5 günde bir, Mina 4 günde bir resim kursuna gidiyor. İkisi takvimde işaretli 2 Mayıs günü kursta karşılaşmıştır.\n\nTakvime göre mayıs ayında aşağıdaki günlerin hangisinde ikisi de kursa <u>gitmez</u>?",
+   "kok_tipi": "olumlu",
+   "kok": "Eren 5 günde bir, Mina 4 günde bir resim kursuna gidiyor. İkisi takvimde işaretli gün kursta karşılaşmıştır. Kurs sorumlusu, işaretli günden mayıs ayının son gününe kadar (iki gün de dâhil) Eren'in de Mina'nın da gelmediği günlerde sınıfı boyatacaktır.\n\nSınıf kaç gün boyama için kullanılabilir?",
    "secenekler": [
-    "10 Mayıs",
-    "17 Mayıs",
-    "26 Mayıs",
-    "24 Mayıs"
+    "12",
+    "16",
+    "18",
+    "28"
    ],
-   "cevap": "D",
-   "ilke": "Bir kişinin gittiği günler, başlangıç gününe aralığın katları eklenerek bulunur.",
+   "cevap": "C",
+   "ilke": "EKOK, iki sayının da katı olan en küçük pozitif sayıdır; ortak katların hepsi EKOK'un katıdır.",
    "veri": "",
-   "sonuc": "Eren: 2, 7, 12, 17, 22, 27. Mina: 2, 6, 10, 14, 18, 22, 26, 30. 24 Mayıs hiçbirinin listesinde yoktur.",
+   "sonuc": "2-31 Mayıs arası 30 gündür. Eren 6 gün (2, 7, 12, 17, 22, 27), Mina 8 gün (2, 6, 10, 14, 18, 22, 26, 30) gelir. EKOK(5, 4) = 20 olduğundan 2 ve 22 Mayıs ortaktır. 6 + 8 − 2 = 12 gün dolu, 30 − 12 = 18 gün boştur.",
    "celdiriciler": {
-    "A": "Eren'in günlerine bakar, Mina'nın 10 Mayıs'ta (2 + 8) gittiğini atlar.",
-    "B": "Mina'nın günlerine bakar, Eren'in 17 Mayıs'ta (2 + 15) gittiğini atlar.",
-    "C": "26 Mayıs'ı Eren'in listesinde bulamayınca seçer; 2 + 24 = 26 olduğundan Mina gider."
+    "A": "Boş günler yerine en az birinin geldiği günleri sayar.",
+    "B": "Ortak günleri iki kez çıkarır: 30 − 6 − 8 = 16.",
+    "D": "Yalnız ikisinin birlikte geldiği 2 günü çıkarır."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 3,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G67.png",
    "cizim": {
     "tur": "şema",
@@ -2702,7 +2835,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "resim kursu",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 77,
@@ -2743,7 +2879,7 @@
   {
    "no": 78,
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K8",
@@ -2751,24 +2887,24 @@
    "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "fırın tepsisi",
+   "baglam_alani": "fırın tepsileri",
    "kok_tipi": "olumlu",
    "uyaran": "belge",
-   "kok": "Fırında bugün pişen poğaça ve simitler, her tepside aynı sayıda poğaça ve aynı sayıda simit olacak biçimde hiç artmadan tepsilere dizilecektir. Bir tepside 10'dan çok, 20'den az ürün bulunması isteniyor.\n\nKaç tepsi kullanılmalıdır?",
-   "ilke": "Tepsi sayısı iki ürün sayısının ortak bölenidir.",
+   "kok": "Fırında bugün pişen poğaça ve simitler, bütün tepsiler aynı olacak biçimde hiç artmadan tepsilere dizilecektir. Bir tepsideki toplam ürün sayısı 10'dan çok, 20'den az olmalıdır. Fırıncı, tepsi sayısını bulduktan sonra tepsilerin üzerine içindekileri yazan etiketler yapıştırıyor.\n\nBir tepside simit sayısı poğaça sayısından kaç fazladır?",
+   "ilke": "EBOB, iki sayıyı da kalansız bölen en büyük sayıdır; bir bütünü artıksız ve en büyük eş parçalara ayırırken kullanılır.",
    "veri": "",
-   "sonuc": "EBOB(48, 72) = 24; ortak bölenler 1, 2, 3, 4, 6, 8, 12, 24. Toplam 120 ürün vardır. 8 tepside 120 ÷ 8 = 15 ürün (6 poğaça, 9 simit) olur; 10 ile 20 arasında kalan tek değer budur.",
+   "sonuc": "48 ile 72'nin ortak bölenleri 1, 2, 3, 4, 6, 8, 12 ve 24'tür. Toplam 120 ürün 8 tepside 15'er olur ve koşulu sağlar; 6 tepside 20, 12 tepside 10 ürün düşer. Tepside 6 poğaça, 9 simit vardır; fark 3'tür.",
    "secenekler": [
-    "6",
-    "8",
-    "12",
-    "24"
+    "2",
+    "3",
+    "4",
+    "6"
    ],
    "cevap": "B",
    "celdiriciler": {
-    "A": "Tepside tam 20 ürün olmasını koşula uygun sayar: 120 ÷ 6 = 20.",
-    "C": "Tepside tam 10 ürün olmasını koşula uygun sayar: 120 ÷ 12 = 10.",
-    "D": "Ürün sınırına bakmadan en çok tepsiyi, EBOB'u yazar; tepside 5 ürün kalır."
+    "A": "10 ürünü de koşula uygun sayar, 12 tepsi kullanır: 6 − 4 = 2.",
+    "C": "20 ürünü de koşula uygun sayar, 6 tepsi kullanır: 12 − 8 = 4.",
+    "D": "Fark yerine bir tepsideki poğaça sayısını yazar."
    },
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G69.png",
    "cizim": {
@@ -2777,7 +2913,8 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur."
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur.",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 79,
@@ -2822,25 +2959,25 @@
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "Okul şenliği için Irmak eşit sayıda pipet ve karton bardak alacaktır. Ürünler raftaki etiketlerde yazan paketlerle satılıyor; paketler bölünmüyor.\n\nEtiketlere göre Irmak'ın alacağı pipet sayısı aşağıdakilerden hangisi <u>olamaz</u>?",
+   "kok_tipi": "olumlu",
+   "kok": "Okul şenliği için Irmak eşit sayıda pipet ve karton bardak alacaktır. Ürünler raftaki etiketlerde yazan paketlerle satılıyor; paketler bölünmüyor. Şenliğe 100 kişi geleceği için her üründen en az 100 tane alınması gerekiyor. Irmak bu koşulları sağlayan en az ürünü alıyor.\n\nIrmak toplam kaç TL öder?",
    "secenekler": [
-    "36",
-    "54",
-    "72",
-    "108"
+    "186",
+    "279",
+    "372",
+    "558"
    ],
    "cevap": "B",
-   "ilke": "Alınabilecek sayılar 12 ile 18'in ortak katlarıdır, yani EKOK'un katlarıdır.",
+   "ilke": "EKOK, iki sayının da katı olan en küçük pozitif sayıdır; ortak katların hepsi EKOK'un katıdır.",
    "veri": "",
-   "sonuc": "EKOK(12, 18) = 36. Alınabilecek sayılar 36, 72, 108, ... 54, 18'in katıdır ama 12'nin katı değildir; olamaz.",
+   "sonuc": "EKOK(12, 18) = 36'dır; 100'den küçük olmayan ilk katı 108'dir. 9 paket pipet 9 · 15 = 135 TL, 6 paket bardak 6 · 24 = 144 TL tutar. Toplam 279 TL'dir.",
    "celdiriciler": {
-    "A": "36 = EKOK alınabilir.",
-    "C": "72 = 2 · 36 alınabilir.",
-    "D": "108 = 3 · 36 alınabilir; yalnız 18'in katlarına bakan öğrenci 54'ü olabilir sanır."
+    "A": "72'şer ürünü yeterli sayar: 90 + 96 = 186.",
+    "C": "108'i atlar, 144'er ürün alır: 180 + 192 = 372.",
+    "D": "Eşit sayı için 12 · 18 = 216 ürün alır: 270 + 288 = 558."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G71.png",
    "cizim": {
     "tur": "şema",
@@ -2848,7 +2985,11 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak"
+   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "şenlik alışverişi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 81,
@@ -2889,29 +3030,29 @@
   {
    "no": 82,
    "mantik": "K2",
-   "kalip": "görselli+uzun şıklı",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir duvar ustası, eş dikdörtgen fayansları aynı yönde ve boşluksuz dizerek olabildiğince küçük bir kare desen oluşturacaktır.\n\nFayans kutusundaki ölçülere göre aşağıdakilerden hangisi doğrudur?",
+   "kok": "Bir duvar ustası, ölçüleri verilen eş fayansları aynı yönde ve boşluksuz dizerek kare biçiminde bir desen yapacaktır. Fayanslar kesilmeyecektir. Karenin kenarı 80 cm'den uzun, 100 cm'den kısa olacaktır. Bir kutuda 8 fayans vardır ve kutular bölünmeden satılmaktadır.\n\nUsta en az kaç kutu fayans almalıdır?",
    "secenekler": [
-    "Karenin bir kenarı 150 cm'dir.",
-    "Kare 5 fayanstan oluşur.",
-    "Karenin çevresi 120 cm'dir.",
-    "Karenin alanı 150 cm²'dir."
+    "3",
+    "6",
+    "7",
+    "9"
    ],
    "cevap": "C",
-   "ilke": "Eş dikdörtgenlerle oluşturulan en küçük karenin kenarı, kenar uzunluklarının EKOK'udur.",
+   "ilke": "EKOK, iki sayının da katı olan en küçük pozitif sayıdır; ortak katların hepsi EKOK'un katıdır.",
    "veri": "",
-   "sonuc": "EKOK(10, 15) = 30 cm. Kare 3 · 2 = 6 fayanstan oluşur; çevresi 4 · 30 = 120 cm, alanı 900 cm².",
+   "sonuc": "EKOK(10, 15) = 30 olduğundan karenin kenarı 30'un katıdır; 80 ile 100 arasında 90 vardır. 90 ÷ 10 = 9 ve 90 ÷ 15 = 6 olduğundan 54 fayans gerekir. 54 ÷ 8 = 6,75 olduğundan 7 kutu alınır.",
    "celdiriciler": {
-    "A": "EKOK yerine 10 · 15 = 150 alan öğrenci bunu seçer.",
-    "B": "Fayans sayılarını çarpmak yerine toplayan öğrenci 3 + 2 = 5 bulur.",
-    "D": "Tek fayansın alanını karenin alanı sanan öğrenci bunu seçer."
+    "A": "Uzunluk koşulunu atlar, 60 cm'lik kare yapar: 24 ÷ 8 = 3.",
+    "B": "54 ÷ 8 bölümünde kalan 6 fayansı hesaba katmaz.",
+    "D": "Kenarı 100 cm alır, 10000 ÷ 150 işlemiyle 67 fayans bulur."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G73.png",
    "cizim": {
     "tur": "şema",
@@ -2919,7 +3060,11 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak"
+   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "fayans desen",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 83,
@@ -3066,29 +3211,29 @@
   {
    "no": 87,
    "mantik": "K8",
-   "kalip": "görselli",
-   "zorluk": "kolay",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir ilçenin otobüs işletmesi, sabah sefer tarifesini durak panosuna asmıştır.\n\nTarifeye göre K ve M hatlarındaki otobüsler 06.30 ile 09.00 arasında (ikisi de dahil) kaç kez birlikte sefere çıkar?",
+   "kok": "Bir ilçenin otobüs işletmesi sabah sefer tarifesini durak panosuna asmıştır. Üç hat 06.30'da birlikte kalkıyor. Yolcular, üç hattın yeniden birlikte kalkmasının çok geç olduğunu söyleyince işletme P hattının sefer aralığını 24 dakikaya çıkarıyor; öteki hatları değiştirmiyor.\n\nÜç hat eskisine göre kaç dakika daha erken yeniden birlikte kalkar?",
    "secenekler": [
-    "3",
-    "4",
-    "5",
-    "9"
+    "48",
+    "144",
+    "192",
+    "240"
    ],
-   "cevap": "B",
-   "ilke": "Birlikte kalkışlar EKOK kadar arayla tekrarlanır; başlangıç da sayılır.",
+   "cevap": "C",
+   "ilke": "EKOK, iki sayının da katı olan en küçük pozitif sayıdır; ortak katların hepsi EKOK'un katıdır.",
    "veri": "",
-   "sonuc": "EKOK(12, 16) = 48 dk. 06.30, 07.18, 08.06, 08.54 → 4 kez (bir sonraki 09.42).",
+   "sonuc": "İlk tarifede EKOK(12, 16, 20) = 240 dakikadır. Yeni tarifede EKOK(12, 16, 24) = 48 dakika olur. Fark 240 − 48 = 192 dakikadır.",
    "celdiriciler": {
-    "A": "06.30'u saymayan öğrenci 3 bulur.",
-    "C": "150 ÷ 48 bölümünü 4'e yuvarlayıp başlangıcı da ekler.",
-    "D": "12 dakika ile 16 dakikanın yerine yalnız M hattını izler, 150 ÷ 16 ≈ 9 bulur."
+    "A": "Yalnız yeni tarifedeki süreyi bulur.",
+    "B": "Yeni EKOK'u 96 sanır; 48'in de 12, 16 ve 24'ün katı olduğunu görmez: 240 − 96 = 144.",
+    "D": "Yalnız ilk tarifedeki süreyi bulur."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 3,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G78.png",
    "cizim": {
     "tur": "belge",
@@ -3097,34 +3242,37 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG5",
+   "baglam_alani": "otobüs tarifesi",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 88,
    "mantik": "K2",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir zekâ dergisindeki sayı labirentinde \"Giriş\" kutusundan başlanıp yalnız 15'in katı olan kutulara, yan yana ya da alt alta komşu kutulardan geçilerek çıkışa ulaşılıyor.\n\nİzlenen yoldaki sayılardan hangileri 10'un da katıdır?",
+   "kok": "Bir zekâ dergisindeki sayı labirentinde \"Giriş\" kutusundan başlanıyor. Yalnız 15'in katı olan kutulara, yan yana ya da alt alta komşu kutulardan geçilerek çıkışa ulaşılıyor. Çıkışta ödül puanı olarak, geçilen kutulardan 9'un da katı olan sayıların toplamı veriliyor.\n\nÖdül puanı kaçtır?",
    "secenekler": [
-    "30 ve 60",
-    "15, 30, 90 ve 60",
-    "75 ve 135",
-    "30, 90 ve 60"
+    "90",
+    "135",
+    "225",
+    "270"
    ],
-   "cevap": "D",
-   "ilke": "Hem 15'in hem 10'un katı olan sayılar EKOK(15, 10) = 30'un katlarıdır.",
+   "cevap": "C",
+   "ilke": "EKOK, iki sayının da katı olan en küçük pozitif sayıdır; ortak katların hepsi EKOK'un katıdır.",
    "veri": "",
-   "sonuc": "Yol: 15 → 30 → 75 → 90 → 60 → 135 (B çıkışı). Bunlardan 30'un katları: 30, 90, 60.",
+   "sonuc": "İzlenen yol 15, 30, 75, 90, 60, 135'tir. Hem 15'in hem 9'un katı olan sayılar EKOK(15, 9) = 45'in katıdır: 90 ve 135. Toplam 225'tir.",
    "celdiriciler": {
-    "A": "90'ın 10'a bölündüğünü gözden kaçırır.",
-    "B": "15'in 5'e bölünmesini yeterli görür; 15, 10'a bölünmez.",
-    "C": "10'un katı yerine 5'in tek katlarını arar."
+    "A": "Yalnız 90'ı bulur, 135'in de 9'un katı olduğunu görmez.",
+    "B": "Yalnız yoldaki en büyük sayıyı alır, 90'ı eklemez.",
+    "D": "9'un katı yerine rakamları toplamı 3'ün katı olan 75, 60 ve 135'i toplar."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 3,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G79.png",
    "cizim": {
     "tur": "şema",
@@ -3133,12 +3281,15 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "sayı labirenti",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 89,
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K8",
@@ -3149,17 +3300,17 @@
    "baglam_alani": "kart oyunu",
    "kok_tipi": "olumlu",
    "uyaran": "şema",
-   "kok": "Yusuf'un elindeki dört kartın her birinde bir EBOB ya da EKOK ifadesi yazılıdır. Yusuf iki kart seçip bu kartların değerlerinin EKOK'unu puan olarak alacaktır.\n\nEn düşük puanı hangi iki kart verir?",
-   "ilke": "Ortak bölenleri büyük olan sayıların EKOK'u küçük çıkar.",
+   "kok": "Yusuf'un elindeki dört kartın her birinde bir EBOB ya da EKOK ifadesi yazılıdır. Oyunda iki kart seçiliyor ve kartların değerlerinin EKOK'u puan olarak alınıyor. Yusuf olabilecek en düşük puanı, aynı kartlarla oynayan arkadaşı ise olabilecek en yüksek puanı almıştır.\n\nİki arkadaşın puanları arasındaki fark kaçtır?",
+   "ilke": "EKOK, iki sayının da katı olan en küçük pozitif sayıdır; ortak katların hepsi EKOK'un katıdır.",
    "veri": "",
-   "sonuc": "P = EKOK(8, 6) = 24, R = EBOB(54, 72) = 18, S = EKOK(3, 7) = 21, T = EBOB(40, 100) = 20. EKOK(24, 18) = 72 olup öteki çiftlerin EKOK'ları 120, 126, 168, 180 ve 420'dir.",
+   "sonuc": "P = 24, R = 18, S = 21, T = 20'dir. İkili EKOK'lar P-R 72, P-T 120, R-S 126, P-S 168, R-T 180, S-T 420'dir. Fark 420 − 72 = 348 bulunur.",
    "secenekler": [
-    "P ve R",
-    "S ve T",
-    "R ve T",
-    "P ve T"
+    "108",
+    "252",
+    "300",
+    "348"
    ],
-   "cevap": "A",
+   "cevap": "D",
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G80.png",
    "cizim": {
     "tur": "şema",
@@ -3169,10 +3320,11 @@
    },
    "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur.",
    "celdiriciler": {
-    "B": "Değerleri birbirine en yakın iki kartı seçer; EKOK(21, 20) = 420'dir.",
-    "C": "Değerleri en küçük iki kartı seçer; EKOK(18, 20) = 180'dir.",
-    "D": "24 ile 20'nin ortak böleni 4'ü yeterli görür; EKOK(24, 20) = 120'dir."
-   }
+    "A": "21 ile 20'nin EKOK'unu hesaplamaz, en yüksek puanı 180 sanır: 180 − 72 = 108.",
+    "B": "En düşük puanı P-S çiftinin 168'i sanır: 420 − 168 = 252.",
+    "C": "En düşük puanı P-T çiftinin 120'si sanır: 420 − 120 = 300."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 90,
@@ -3213,7 +3365,7 @@
   {
    "no": 91,
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
@@ -3221,25 +3373,26 @@
    "kalip": "bağlam",
    "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "çıta uzunluğu",
+   "baglam_alani": "marangoz çıtaları",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Bir marangozun iki çıtasından kısa olanın uzunluğu, uzun olanın 3/4'üdür. Bu uzunlukların santimetre cinsinden EKOK'u 84'tür.\n\nKısa çıta kaç cm'dir?",
-   "ilke": "Oranı 3/4 olan sayılar 3 · k ve 4 · k'dir; EKOK'ları 12 · k olur.",
+   "kok": "Bir marangozun iki çıtasından kısa olanın uzunluğu, uzun olanın 3/4'üdür. Marangoz her türden çok sayıda çıtayı uç uca eklediğinde iki sıranın ilk kez 84 cm'de eşitlendiğini görüyor. Çıtaların santimetre cinsinden uzunlukları doğal sayıdır.\n\nBu iki çıtanın uzunlukları toplamı kaç santimetredir?",
+   "ilke": "EKOK, iki sayının da katı olan en küçük pozitif sayıdır; ortak katların hepsi EKOK'un katıdır.",
    "veri": "",
-   "sonuc": "Kısa çıta 3 · k, uzun çıta 4 · k cm olsun. EKOK = 3 · 4 · k = 12 · k = 84 ise k = 7. Kısa çıta 21 cm, uzun çıta 28 cm'dir. Sağlama: EKOK(21, 28) = 84.",
+   "sonuc": "Çıtalar 3k ve 4k cm'dir; EKOK'ları 12k olur. 12k = 84 olduğundan k = 7'dir. Çıtalar 21 cm ve 28 cm'dir; toplam 49 cm bulunur.",
    "secenekler": [
-    "7",
     "21",
     "28",
-    "63"
+    "49",
+    "147"
    ],
-   "cevap": "B",
+   "cevap": "C",
    "celdiriciler": {
-    "A": "Uzunlukları 3 · 7 ve 4 · 7 yazıp ortak çarpanı cevap sanır.",
-    "C": "Uzun çıtanın uzunluğunu yazar: 4 · 7 = 28.",
-    "D": "EKOK'un 3/4'ünü alır: 84 ÷ 4 · 3 = 63."
-   }
+    "A": "Yalnız kısa çıtanın uzunluğunu bulur.",
+    "B": "Yalnız uzun çıtanın uzunluğunu bulur.",
+    "D": "84 cm'yi uzun çıta sanır: 63 + 84 = 147."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 92,
@@ -3376,94 +3529,103 @@
   {
    "no": 96,
    "mantik": "K2",
-   "kalip": "",
+   "kalip": "bağlam",
    "zorluk": "orta",
    "uyaran": "yok",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir depodaki kalemler 6'şarlı da 8'erli de paketlendiğinde hiç kalem artmıyor. Depodaki kalem sayısı 100'den azdır.\n\nDepoda en çok kaç kalem olabilir?",
+   "kok": "Bir depodaki kalemler 6'şarlı da 8'erli de paketlendiğinde hiç kalem artmıyor. 5'erli paketlendiğinde ise 2 kalem artıyor. Depo görevlisi kalem sayısının 100'den az olduğunu biliyor ve kalemleri tek tek saymadan sayıyı bulmak istiyor.\n\nDepoda kaç kalem vardır?",
    "secenekler": [
     "48",
     "72",
-    "96",
-    "98"
+    "92",
+    "96"
    ],
-   "cevap": "C",
-   "ilke": "6 ve 8'e bölünen sayılar EKOK(6, 8) = 24'ün katlarıdır.",
+   "cevap": "B",
+   "ilke": "EKOK, iki sayının da katı olan en küçük pozitif sayıdır; ortak katların hepsi EKOK'un katıdır.",
    "veri": "",
-   "sonuc": "24'ün katları 24, 48, 72, 96 → 100'den küçük en büyük 96.",
+   "sonuc": "EKOK(6, 8) = 24 olduğundan kalem sayısı 24, 48, 72 ya da 96 olabilir. 5'e bölümünden kalanlar 4, 3, 2 ve 1'dir. Kalanı 2 olan 72'dir.",
    "celdiriciler": {
-    "A": "48, 24'ün katıdır ama en büyük değildir.",
-    "B": "72, 24'ün katıdır ama en büyük değildir.",
-    "D": "98, 6'ya ve 8'e bölünmez."
+    "A": "48'in 5'e bölümünden 3 kaldığını denetlemez.",
+    "C": "5'e bölümünden 2 kalmasına bakar; 92'nin 6 ve 8'e bölünmediğini görmez.",
+    "D": "100'den küçük en büyük ortak katı alır, 5'erli paket koşulunu kullanmaz."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 1,
-   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak"
+   "surum": 2,
+   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "depo kalemleri",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 97,
    "mantik": "K2",
-   "kalip": "",
-   "zorluk": "zor",
+   "kalip": "bağlam",
+   "zorluk": "orta",
    "uyaran": "yok",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir öğretmen kitaplığındaki kitapları 6'şar, 8'er ve 10'ar ayırdığında her seferinde 1 kitap artıyor. Kitap sayısı 1'den büyüktür.\n\nKitaplıkta en az kaç kitap vardır?",
+   "kok": "Bir öğretmen kitaplığındaki kitapları raflara 6'şar, 8'er ve 10'ar dizmeyi deniyor. Üç denemede de 1 kitap açıkta kalıyor. Öğretmen kitap sayısının 200 ile 300 arasında olduğunu hatırlıyor ve bu bilgiyle kitap sayısını hesaplıyor.\n\nKitaplıkta kaç kitap vardır?",
    "secenekler": [
-    "61",
-    "119",
     "121",
+    "211",
+    "239",
     "241"
    ],
-   "cevap": "C",
-   "ilke": "Sayının 1 eksiği 6, 8 ve 10'un ortak katıdır.",
+   "cevap": "D",
+   "ilke": "EKOK, iki sayının da katı olan en küçük pozitif sayıdır; ortak katların hepsi EKOK'un katıdır.",
    "veri": "",
-   "sonuc": "EKOK(6, 8, 10) = 120 → sayı 120 + 1 = 121.",
+   "sonuc": "Kitap sayısının 1 eksiği 6, 8 ve 10'un ortak katıdır. EKOK(6, 8, 10) = 120'dir. 200 ile 300 arasındaki kat 240 olduğundan kitap sayısı 240 + 1 = 241'dir.",
    "celdiriciler": {
-    "A": "EKOK'u 60 sanan öğrenci 61 bulur; 60, 8'in katı değildir.",
-    "B": "1 çıkaran öğrenci 119 bulur.",
-    "D": "İkinci ortak katı (240) kullanan öğrenci 241 bulur."
+    "A": "En küçük ortak katta durur, 200 ile 300 arasında olma koşulunu uygulamaz.",
+    "B": "8'erli dizme koşulunu atlar; 6 ve 10'un ortak katı 210'a 1 ekler.",
+    "C": "Artan 1 kitabı eklemek yerine çıkarır: 240 − 1 = 239."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 1,
-   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak"
+   "surum": 2,
+   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "kitaplık",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 98,
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 2,
+   "surum": 3,
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
-   "kurgu": "KG7",
+   "kurgu": "KG8",
    "kalip": "bağlam",
-   "zorluk": "orta",
+   "zorluk": "zor",
    "baglam": true,
    "baglam_alani": "ritim grubu",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Bir ritim grubunda davul 4, zil 6, def 8 vuruşta bir çalınıyor. Üçü 0. vuruşta birlikte başlamıştır ve parça 48. vuruşta bitmektedir (48. vuruş dahil).\n\nBaşlangıçtan sonra üç çalgı kaç kez birlikte çalınır?",
-   "ilke": "Üç çalgı, aralıklarının EKOK'u kadar vuruşta bir birlikte çalınır.",
+   "kok": "Bir ritim grubunda davul 4, zil 6, def 8 vuruşta bir çalınıyor. Üçü 0. vuruşta birlikte başlamıştır ve parça 48. vuruşta bitmektedir (48. vuruş dâhil). Kayıt yapan teknisyen, 0. vuruştan sonra yalnız davulun duyulduğu vuruşları işaretliyor.\n\nTeknisyen kaç vuruş işaretler?",
+   "ilke": "EKOK, iki sayının da katı olan en küçük pozitif sayıdır; ortak katların hepsi EKOK'un katıdır.",
    "veri": "",
-   "sonuc": "EKOK(4, 6, 8) = 24'tür. 0'dan sonra 24. ve 48. vuruşlarda birlikte çalınırlar: 2 kez.",
+   "sonuc": "Davul 4, 8, 12, …, 48 olmak üzere 12 vuruşta çalınır. Bunlardan 8'in katlarında def, 12'nin katlarında zil de çalınır. Geriye 4, 20, 28 ve 44 kalır; 4 vuruş işaretlenir.",
    "secenekler": [
-    "1",
-    "2",
-    "3",
-    "4"
+    "4",
+    "6",
+    "8",
+    "12"
    ],
-   "cevap": "B",
+   "cevap": "A",
    "celdiriciler": {
-    "A": "24'ü bulur ama 48. vuruşu parçaya dahil etmez.",
-    "C": "0. vuruştaki başlangıcı da sayar: 0, 24, 48.",
-    "D": "Defi hesaba katmaz: EKOK(4, 6) = 12, 48 ÷ 12 = 4."
-   }
+    "B": "Yalnız defle çakışan 6 vuruşu çıkarır, zili hesaba katmaz.",
+    "C": "Yalnız zille çakışan 4 vuruşu çıkarır, defi hesaba katmaz.",
+    "D": "Davulun çalındığı bütün vuruşları sayar."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 99,
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K8",
@@ -3471,24 +3633,24 @@
    "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "kare çerçeve",
+   "baglam_alani": "çerçeve yapımı",
    "kok_tipi": "olumlu",
    "uyaran": "şema",
-   "kok": "Bir marangoz üç çıtayı artan olmayacak biçimde, hepsinde eşit ve olabildiğince uzun parçalara kesiyor. Sonra bu parçaların dördünü birleştirerek kare çerçeveler yapıyor.\n\nMarangoz en çok kaç çerçeve yapar?",
-   "ilke": "Eşit ve en uzun parça için EBOB kullanılır.",
+   "kok": "Bir marangoz çizimdeki üç çıtayı artan olmayacak biçimde, hepsinde eşit ve olabildiğince uzun parçalara kesiyor. Bu parçaların dördünü birleştirerek kare çerçeve yapıyor ve her çerçeveyi 60 TL'ye satıyor. Parçaların hangi çıtadan geldiği önemli değildir.\n\nMarangoz bütün çerçeveleri satarsa kaç TL kazanır?",
+   "ilke": "EBOB, iki sayıyı da kalansız bölen en büyük sayıdır; bir bütünü artıksız ve en büyük eş parçalara ayırırken kullanılır.",
    "veri": "",
-   "sonuc": "EBOB(54, 72, 90) = 18 cm. 54 ÷ 18 + 72 ÷ 18 + 90 ÷ 18 = 3 + 4 + 5 = 12 parça. Her çerçeveye 4 parça gerekir: 12 ÷ 4 = 3 çerçeve.",
+   "sonuc": "EBOB(54, 72, 90) = 18'dir. 3 + 4 + 5 = 12 parça çıkar. 12 ÷ 4 = 3 çerçeve yapılır ve 3 · 60 = 180 TL kazanılır.",
    "secenekler": [
-    "3",
-    "6",
-    "12",
-    "18"
+    "60",
+    "120",
+    "180",
+    "360"
    ],
-   "cevap": "A",
+   "cevap": "C",
    "celdiriciler": {
-    "B": "Parçaları 9 cm keser, en uzun olma koşulunu atlar: 24 ÷ 4 = 6.",
-    "C": "Elde edilen parça sayısını yazar, 4'e bölmez: 3 + 4 + 5 = 12.",
-    "D": "Bir parçanın uzunluğunu çerçeve sayısı sanır."
+    "A": "Bir çerçevenin fiyatında kalır, kaç çerçeve çıktığını hesaplamaz.",
+    "B": "Çıtaları ayrı düşünür; yalnız 72 ve 90 cm'lik çıtalardan birer çerçeve çıkarır.",
+    "D": "Parçaları 9 cm alır, 24 parçadan 6 çerçeve yapar."
    },
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.1.2/M8112_G85.png",
    "cizim": {
@@ -3497,97 +3659,104 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur."
+   "gorsel_islev": "Öğrenci çözümde kullanacağı veriyi görselden okur.",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 100,
    "mantik": "K3",
-   "kalip": "",
-   "zorluk": "zor",
+   "kalip": "bağlam",
+   "zorluk": "orta",
    "uyaran": "yok",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "Bir sepetteki yumurtalar 6'şar sayıldığında da 9'ar sayıldığında da hiç yumurta artmıyor. Sepette 50 ile 100 arasında yumurta vardır.\n\nSepetteki yumurta sayısı aşağıdakilerden hangisi <u>olamaz</u>?",
+   "kok_tipi": "olumlu",
+   "kok": "Bir çiftçi sepetindeki yumurtaları 6'şar saydığında da 9'ar saydığında da hiç yumurta artmıyor. Yumurtaları 10'luk viyollere yerleştirdiğinde ise son viyolde 4 yumurta bulunuyor. Sepette 50 ile 100 arasında yumurta olduğu biliniyor.\n\nSepette kaç yumurta vardır?",
    "secenekler": [
     "54",
     "72",
-    "81",
+    "84",
     "90"
    ],
-   "cevap": "C",
-   "ilke": "Sayı EKOK(6, 9) = 18'in katı olmalıdır.",
+   "cevap": "A",
+   "ilke": "EKOK, iki sayının da katı olan en küçük pozitif sayıdır; ortak katların hepsi EKOK'un katıdır.",
    "veri": "",
-   "sonuc": "50–100 arasında 18'in katları 54, 72, 90'dır. 81, 6'ya bölünmez.",
+   "sonuc": "EKOK(6, 9) = 18'dir; 50 ile 100 arasındaki katları 54, 72 ve 90'dır. 10'a bölümünden 4 kalan sayı 54'tür.",
    "celdiriciler": {
-    "A": "54 = 3 · 18'dir.",
-    "B": "72 = 4 · 18'dir.",
-    "D": "90 = 5 · 18'dir."
+    "B": "72'nin 10'a bölümünden 2 kaldığını denetlemez.",
+    "C": "84'ün 9'a kalansız bölünmediğini görmez, yalnız son viyole bakar.",
+    "D": "90'ın viyollere tam yerleştiğini, artan olmadığını görmez."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 1,
-   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak"
+   "surum": 2,
+   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "yumurta sepeti",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 101,
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 2,
+   "surum": 3,
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K2",
    "kurgu": "KG6",
    "kalip": "bağlam",
-   "zorluk": "orta",
+   "zorluk": "zor",
    "baglam": true,
-   "baglam_alani": "vitrin lambası",
+   "baglam_alani": "vitrin lambaları",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Vitrindeki iki lamba aynı anda yanmaya başlamış, sonra her 36 saniyede bir birlikte yanmıştır. Lambalardan biri 12 saniyede bir yanmaktadır.\n\nÖteki lamba kaç saniyede bir yanıyor olabilir?",
-   "ilke": "Birlikte yanma aralığı, yanma aralıklarının EKOK'udur.",
+   "kok": "Vitrindeki iki lamba aynı anda yanmış, sonra her 36 saniyede bir yeniden birlikte yanmıştır. Birinci lamba 12 saniyede bir yanmaktadır. İkinci lambanın birinciden daha sık yandığı biliniyor. Vitrin sorumlusu, ilk yanıştan sonraki 3 dakikada (son an dâhil) ikinci lambanın kaç kez yandığını hesaplıyor.\n\nSorumlu kaç bulur?",
+   "ilke": "EKOK, iki sayının da katı olan en küçük pozitif sayıdır; ortak katların hepsi EKOK'un katıdır.",
    "veri": "",
-   "sonuc": "EKOK(12, x) = 36 olmalıdır. 12 = 2² · 3 ve 36 = 2² · 3² olduğundan x'te 3² bulunmalıdır. x = 9 için EKOK(12, 9) = 36 olur.",
+   "sonuc": "EKOK(12, x) = 36 olması için x sayısında 3<sup>2</sup> çarpanı bulunmalıdır: 9, 18 ya da 36. 12'den küçük olan 9'dur. 3 dakika 180 saniyedir; 180 ÷ 9 = 20 kez yanar.",
    "secenekler": [
-    "3",
-    "9",
-    "24",
-    "48"
+    "5",
+    "10",
+    "15",
+    "20"
    ],
-   "cevap": "B",
+   "cevap": "D",
    "celdiriciler": {
-    "A": "36'yı 12'ye böler; EKOK(12, 3) = 12'dir.",
-    "C": "36'dan 12'yi çıkarır; EKOK(12, 24) = 24'tür.",
-    "D": "36 ile 12'yi toplar; EKOK(12, 48) = 48'dir."
-   }
+    "A": "Birlikte yanma sayısını bulur: 180 ÷ 36 = 5.",
+    "B": "İkinci lambanın aralığını 18 alır; bu lamba birinciden daha seyrek yanar.",
+    "C": "Birinci lambanın yanma sayısını bulur: 180 ÷ 12 = 15."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 102,
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 2,
+   "surum": 3,
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
-   "kurgu": "KG16",
+   "kurgu": "KG15",
    "kalip": "bağlam",
-   "zorluk": "zor",
+   "zorluk": "orta",
    "baglam": true,
    "baglam_alani": "kutu doldurma",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Ayrıtları 12 cm, 18 cm ve 30 cm olan dikdörtgenler prizması biçimindeki bir kutu, boşluk kalmayacak biçimde olabildiğince büyük eş küplerle doldurulacaktır.\n\nKutuya kaç küp konur?",
-   "ilke": "Boşluk kalmadan dolduran en büyük küpün ayrıtı, kutunun ayrıtlarının EBOB'udur.",
+   "kok": "Ayrıtları 12 cm, 18 cm ve 30 cm olan dikdörtgenler prizması biçimindeki bir kutu, boşluk kalmayacak biçimde olabildiğince büyük eş tahta küplerle doldurulacaktır. Küpler 4'lü paketlerle satılıyor ve paketler bölünmüyor. Bir paketin fiyatı 18 TL'dir.\n\nKüpler için en az kaç TL ödenir?",
+   "ilke": "EBOB, iki sayıyı da kalansız bölen en büyük sayıdır; bir bütünü artıksız ve en büyük eş parçalara ayırırken kullanılır.",
    "veri": "",
-   "sonuc": "EBOB(12, 18, 30) = 6 cm. Ayrıtlara 12 ÷ 6 = 2, 18 ÷ 6 = 3 ve 30 ÷ 6 = 5 küp sığar. Küp sayısı 2 · 3 · 5 = 30'dur.",
+   "sonuc": "EBOB(12, 18, 30) = 6 olduğundan küplerin ayrıtı 6 cm'dir. Kutuya 2 · 3 · 5 = 30 küp sığar. 30 ÷ 4 = 7,5 olduğundan 8 paket alınır: 8 · 18 = 144 TL.",
    "secenekler": [
-    "6",
-    "10",
-    "30",
-    "240"
+    "126",
+    "135",
+    "144",
+    "1080"
    ],
    "cevap": "C",
    "celdiriciler": {
-    "A": "Bir küpün ayrıt uzunluğunu küp sayısı sanır.",
-    "B": "Üç ayrıta sığan küp sayılarını çarpmak yerine toplar: 2 + 3 + 5 = 10.",
-    "D": "Küpün ayrıtını 3 cm alır: 4 · 6 · 10 = 240."
-   }
+    "A": "7 paketi yeterli sayar, 2 küpün eksik kaldığını görmez.",
+    "B": "Yarım paket alınabileceğini düşünür: 7,5 · 18 = 135.",
+    "D": "Küpün ayrıtını 3 cm alır; 240 küp için 60 paket hesaplar."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 103,
@@ -3621,33 +3790,34 @@
   {
    "no": 104,
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 2,
+   "surum": 3,
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
-   "kurgu": "KG6",
+   "kurgu": "KG8",
    "kalip": "bağlam",
    "zorluk": "zor",
    "baglam": true,
-   "baglam_alani": "ceviz torbası",
+   "baglam_alani": "kuruyemişçi",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Bir torbadaki cevizler 5'erli gruplanınca 3 ceviz, 6'şarlı gruplanınca 4 ceviz artıyor.\n\nTorbada en az kaç ceviz vardır?",
-   "ilke": "İki gruplamada da son grubun tamamlanması için 2 ceviz eksiktir.",
+   "kok": "Bir kuruyemişçi cevizleri 5'erli gruplayınca 3, 6'şarlı gruplayınca 4 ceviz artıyor. Yani iki durumda da son grubun dolması için 2 ceviz eksik kalıyor. Ceviz sayısı 100'den azdır ve 4'erli gruplanınca 2 ceviz artmaktadır.\n\nKuruyemişçinin 30'dan çok cevizi olduğuna göre kaç cevizi vardır?",
+   "ilke": "EKOK, iki sayının da katı olan en küçük pozitif sayıdır; ortak katların hepsi EKOK'un katıdır.",
    "veri": "",
-   "sonuc": "5 − 3 = 2 ve 6 − 4 = 2 olduğundan ceviz sayısının 2 fazlası 5 ile 6'nın ortak katıdır. EKOK(5, 6) = 30, 30 − 2 = 28. Sağlama: 28 = 5 · 5 + 3 = 6 · 4 + 4.",
+   "sonuc": "Ceviz sayısının 2 fazlası 5 ve 6'nın ortak katıdır: 30, 60 ya da 90. Ceviz sayısı 28, 58 ya da 88 olabilir. 30'dan çok olup 4'e bölümünden 2 kalan 58'dir.",
    "secenekler": [
     "28",
-    "30",
-    "32",
-    "58"
+    "58",
+    "62",
+    "88"
    ],
-   "cevap": "A",
+   "cevap": "B",
    "celdiriciler": {
-    "B": "Artanları dikkate almadan EKOK(5, 6) = 30'u yazar.",
-    "C": "Eksik olan 2 cevizi çıkaracağına ekler: 30 + 2 = 32.",
-    "D": "İkinci ortak katı kullanır: 60 − 2 = 58; en azı istenmiştir."
-   }
+    "A": "En küçük değeri alır, 30'dan çok olma koşulunu uygulamaz.",
+    "C": "Eksik 2 cevizi çıkarmak yerine 60'a ekler.",
+    "D": "88'in 4'e kalansız bölündüğünü denetlemez."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 105,
@@ -3683,33 +3853,34 @@
   {
    "no": 106,
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 2,
+   "surum": 3,
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K12",
-   "kurgu": "KG2",
+   "kurgu": "KG8",
    "kalip": "bağlam",
    "zorluk": "zor",
    "baglam": true,
    "baglam_alani": "merdiven",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "60 basamaklı bir merdiveni Ali 2'şer, Ece 3'er basamak atlayarak çıkıyor. Ali 2, 4, 6, …; Ece 3, 6, 9, … numaralı basamaklara basıyor.\n\nMerdivende ikisinin de basmadığı kaç basamak vardır?",
-   "ilke": "İkisinin de bastığı basamaklar 2 ile 3'ün ortak katları, yani 6'nın katlarıdır.",
+   "kok": "60 basamaklı bir merdivende Ali 2'şer, Ece 3'er, Can 5'er basamak atlayarak çıkıyor. Ali 2, 4, 6, …; Ece 3, 6, 9, …; Can 5, 10, 15, … numaralı basamaklara basıyor. Görevli, üçünün de basmadığı basamaklara kaymaz bant yapıştırıyor.\n\nKaç basamağa bant yapıştırılır?",
+   "ilke": "EKOK, iki sayının da katı olan en küçük pozitif sayıdır; ortak katların hepsi EKOK'un katıdır.",
    "veri": "",
-   "sonuc": "Ali 60 ÷ 2 = 30, Ece 60 ÷ 3 = 20 basamağa basar. Ortak basamak 60 ÷ 6 = 10'dur. En az birinin bastığı 30 + 20 − 10 = 40; basılmayan 60 − 40 = 20 basamaktır.",
+   "sonuc": "Ali 30, Ece 20, Can 12 basamağa basar. Ortak basılanlar 6'nın katı 10, 10'un katı 6, 15'in katı 4 basamaktır; üçünün ortağı 30'un katı 2 basamaktır. Basılan basamak 30 + 20 + 12 − 10 − 6 − 4 + 2 = 44, basılmayan 60 − 44 = 16'dır.",
    "secenekler": [
-    "10",
+    "2",
+    "16",
     "20",
-    "40",
-    "50"
+    "44"
    ],
    "cevap": "B",
    "celdiriciler": {
-    "A": "İkisinin bastıklarını toplayıp çıkarır, ortak basamakları iki kez düşer: 60 − 30 − 20 = 10.",
-    "C": "Basılmayan yerine en az birinin bastığı basamakları yazar: 30 + 20 − 10 = 40.",
-    "D": "Yalnız ikisinin birlikte bastığı 10 basamağı çıkarır: 60 − 10 = 50."
-   }
+    "A": "Üçünün de bastığı basamakları sayar: 60 ÷ 30 = 2.",
+    "C": "Can'ı hesaba katmaz, Ali ile Ece'nin basmadığı basamakları sayar.",
+    "D": "Bant yapıştırılmayan, en az birinin bastığı basamakları sayar."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 107,
@@ -3808,21 +3979,21 @@
   {
    "no": 110,
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 2,
+   "surum": 3,
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K2",
-   "kurgu": "KG7",
-   "kalip": "görselli",
-   "zorluk": "orta",
-   "baglam": false,
-   "baglam_alani": "",
+   "kurgu": "KG15",
+   "kalip": "bağlam+görselli",
+   "zorluk": "zor",
+   "baglam": true,
+   "baglam_alani": "dişli çarklar",
    "kok_tipi": "olumlu",
    "uyaran": "tablo",
-   "kok": "A ve B sayıları asal çarpanlarına ayrılmış, her asal çarpanın sayıda kaç kez bulunduğu tabloya yazılmıştır. A ve B'nin tablodakilerden başka asal çarpanı yoktur.\n\nEKOK(A, B) kaçtır?",
-   "ilke": "EKOK'ta her asal çarpan, sayılardaki en çok bulunuşu kadar alınır.",
+   "kok": "Birbirine takılı iki dişli çarkın diş sayıları A ve B'dir. Bu sayıların asal çarpanları ve her çarpanın kaç kez bulunduğu tabloda yazılıdır; başka asal çarpanları yoktur. Çarkların birbirine değen iki dişi boyanıyor ve çarklar döndürülüyor.\n\nBoyalı dişler ilk kez yeniden yan yana gelince büyük çark kaç tur atmış olur?",
+   "ilke": "EKOK, iki sayının da katı olan en küçük pozitif sayıdır; ortak katların hepsi EKOK'un katıdır.",
    "veri": "",
-   "sonuc": "Satırların büyükleri 2 için 3, 3 için 2, 5 için 1'dir. EKOK = 2³ · 3² · 5 = 8 · 9 · 5 = 360. (A = 24, B = 90.)",
+   "sonuc": "A = 2<sup>3</sup> · 3 = 24, B = 2 · 3<sup>2</sup> · 5 = 90'dır. Boyalı dişler EKOK(24, 90) = 360 diş ilerleyince buluşur. Büyük çark 360 ÷ 90 = 4 tur atar.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
    "gorsel": "gorseller/110_tablo.svg",
    "cizim": {
@@ -3832,22 +4003,23 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "secenekler": [
+    "4",
     "6",
-    "72",
-    "360",
-    "2160"
+    "15",
+    "24"
    ],
-   "cevap": "C",
+   "cevap": "A",
    "celdiriciler": {
-    "A": "Her satırda küçük sayıyı alır; bu EBOB'dur: 2 · 3 = 6.",
-    "B": "A'da bulunmadığı için 5'i almaz: 2³ · 3² = 72.",
-    "D": "Her satırdaki sayıları toplar, yani A · B'yi bulur: 2⁴ · 3³ · 5 = 2160."
-   }
+    "B": "EBOB(24, 90) = 6'yı tur sayısı sanır.",
+    "C": "Küçük çarkın tur sayısını bulur: 360 ÷ 24 = 15.",
+    "D": "EKOK yerine diş sayılarının çarpımını kullanır: 2160 ÷ 90 = 24."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 111,
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 2,
+   "surum": 3,
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
@@ -3858,22 +4030,23 @@
    "baglam_alani": "izci kampı",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Bir izci kampına katılan 24 kız ve 36 erkek, her grupta aynı sayıda kız ve aynı sayıda erkek olacak biçimde gruplara ayrılmıştır. Her grupta erkeklerin sayısı kızlarınkinden 2 fazladır.\n\nKampta kaç grup kurulmuştur?",
-   "ilke": "Grup sayısı kız ve erkek sayılarının ortak bölenidir.",
+   "kok": "Bir izci kampına katılan 24 kız ve 36 erkek, bütün gruplarda aynı sayıda kız ve aynı sayıda erkek olacak biçimde gruplara ayrılmıştır. Hiç kimse açıkta kalmamıştır. Kamp lideri her grupta erkeklerin sayısının kızlarınkinden 2 fazla olduğunu görüyor.\n\nBir grupta kaç kız vardır?",
+   "ilke": "EBOB, iki sayıyı da kalansız bölen en büyük sayıdır; bir bütünü artıksız ve en büyük eş parçalara ayırırken kullanılır.",
    "veri": "",
-   "sonuc": "Toplam fark 36 − 24 = 12'dir ve her grupta fark 2'dir: 12 ÷ 2 = 6 grup. 6, 24 ile 36'yı böler: grupta 4 kız, 6 erkek olur.",
+   "sonuc": "Kampta erkekler kızlardan 12 fazladır. Her grupta fark 2 olduğundan 12 ÷ 2 = 6 grup vardır; 6, 24 ile 36'nın ortak bölenidir. Bir grupta 24 ÷ 6 = 4 kız bulunur.",
    "secenekler": [
+    "2",
     "4",
     "6",
-    "10",
-    "12"
+    "8"
    ],
    "cevap": "B",
    "celdiriciler": {
-    "A": "Bir gruptaki kız sayısını grup sayısı sanır: 24 ÷ 6 = 4.",
-    "C": "Bir gruptaki kişi sayısını yazar: 4 + 6 = 10.",
-    "D": "Erkek–kız farkını kontrol etmeden EBOB(24, 36) = 12'yi yazar; bu durumda fark 1 olur."
-   }
+    "A": "Grup sayısını EBOB olan 12 alır; bu durumda fark 3 − 2 = 1 olur.",
+    "C": "Kız yerine erkek sayısını bulur: 36 ÷ 6 = 6.",
+    "D": "3 grup kurar; bu durumda fark 12 − 8 = 4 olur."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 112,
@@ -3909,33 +4082,34 @@
   {
    "no": 113,
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 2,
+   "surum": 3,
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K2",
-   "kurgu": "KG7",
-   "kalip": "",
-   "zorluk": "kolay",
-   "baglam": false,
-   "baglam_alani": "",
+   "kurgu": "KG15",
+   "kalip": "bağlam",
+   "zorluk": "orta",
+   "baglam": true,
+   "baglam_alani": "tarif ölçüsü",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "5/12 ile 7/18 kesirleri toplanırken paydalar eşitlenecektir.\n\nKullanılabilecek en küçük ortak payda kaçtır?",
-   "ilke": "Ortak payda, paydaların ortak katıdır; en küçüğü EKOK'tur.",
+   "kok": "Bir tarifte 5/12 litre süt ile 7/18 litre su aynı kaba dökülecektir. Aşçı, iki miktarı da tam çizgisine kadar ölçebilmek için 1 litrelik kabı eş bölmelere ayırıyor. Bölme sayısının olabildiğince az olmasını istiyor.\n\nSüt ve su döküldüğünde kabın kaç bölmesi dolar?",
+   "ilke": "EKOK, iki sayının da katı olan en küçük pozitif sayıdır; ortak katların hepsi EKOK'un katıdır.",
    "veri": "",
-   "sonuc": "12 = 2² · 3 ve 18 = 2 · 3² olduğundan EKOK = 2² · 3² = 36'dır. 5/12 = 15/36, 7/18 = 14/36 yazılır; toplam 29/36 olur.",
+   "sonuc": "Bölme sayısı 12 ile 18'in ortak katı olmalıdır; en azı EKOK(12, 18) = 36'dır. 5/12 = 15/36 ve 7/18 = 14/36 olduğundan 15 + 14 = 29 bölme dolar.",
    "secenekler": [
-    "6",
-    "30",
+    "12",
+    "29",
     "36",
-    "216"
+    "174"
    ],
-   "cevap": "C",
+   "cevap": "B",
    "celdiriciler": {
-    "A": "Ortak payda yerine paydaların EBOB'unu bulur; 6, 12'nin katı değildir.",
-    "B": "Paydaları toplar: 12 + 18 = 30.",
-    "D": "Paydaları çarpar: 12 · 18 = 216 ortak paydadır ama en küçüğü değildir."
-   }
+    "A": "Paydaları eşitlemeden payları toplar: 5 + 7 = 12.",
+    "C": "Dolan bölme yerine kabın toplam bölme sayısını yazar.",
+    "D": "En az bölme yerine 12 · 18 = 216 bölme kullanır: 90 + 84 = 174."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 114,
@@ -3945,54 +4119,61 @@
    "uyaran": "yok",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir koşu pistinde Ada bir turu 4 dakikada, Efe 6 dakikada tamamlamaktadır. İkisi başlangıç çizgisinden aynı anda ve aynı yönde koşmaya başlıyor.\n\nİkisi başlangıç çizgisinde ilk kez yeniden yan yana geldiğinde Ada kaç tur atmış olur?",
+   "kok": "Bir tur uzunluğu 400 m olan koşu pistinde Ada bir turu 4 dakikada, Efe 6 dakikada tamamlamaktadır. İkisi başlangıç çizgisinden aynı anda ve aynı yönde koşmaya başlıyor. Antrenör, ikisi başlangıç çizgisinde ilk kez yeniden yan yana geldiğinde süreyi durduruyor.\n\nO ana kadar ikisinin koştuğu yolların toplamı kaç metredir?",
    "secenekler": [
-    "2",
-    "3",
-    "6",
-    "12"
+    "800",
+    "1200",
+    "2000",
+    "4000"
    ],
-   "cevap": "B",
-   "ilke": "Başlangıçta buluşma süresi EKOK(4, 6) = 12 dakikadır.",
+   "cevap": "C",
+   "ilke": "EKOK, iki sayının da katı olan en küçük pozitif sayıdır; ortak katların hepsi EKOK'un katıdır.",
    "veri": "",
-   "sonuc": "Koşucular başlangıçta EKOK(4, 6) = 12 dakikada bir buluşur. Ada 12 ÷ 4 = 3 tur, Efe 12 ÷ 6 = 2 tur atmış olur.",
+   "sonuc": "EKOK(4, 6) = 12 dakikadır. Ada 12 ÷ 4 = 3, Efe 12 ÷ 6 = 2 tur atar. Toplam 5 tur · 400 m = 2000 m koşulur.",
    "celdiriciler": {
-    "A": "Efe'nin tur sayısını yazan öğrenci 2 der.",
-    "C": "Efe'nin tur süresini yazan öğrenci 6 der.",
-    "D": "Süreyi tur sayısı sanan öğrenci 12 der."
+    "A": "Yalnız Efe'nin koştuğu yolu bulur: 2 · 400 = 800.",
+    "B": "Yalnız Ada'nın koştuğu yolu bulur: 3 · 400 = 1200.",
+    "D": "EKOK yerine 4 · 6 = 24 dakika alır: 10 · 400 = 4000."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 2,
+   "surum": 3,
    "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "koşu pisti",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 115,
    "mantik": "K4",
    "kalip": "bağlam",
-   "zorluk": "zor",
+   "zorluk": "orta",
    "uyaran": "yok",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Üç kardeş dedelerini sırasıyla 3, 4 ve 6 günde bir ziyaret etmektedir. Üçü 1 Nisan'da dedelerini birlikte ziyaret etmiştir.\n\nNisan ayında (30 gün) üç kardeş dedelerini kaç kez daha birlikte ziyaret eder?",
+   "kok": "Üç kardeş dedelerini sırasıyla 3, 4 ve 6 günde bir ziyaret etmektedir. Üçü 1 Nisan'da dedelerini birlikte ziyaret etmiştir. Dede, nisan ayının 30 günü için hazırladığı çizelgede kardeşlerden en az birinin geldiği günleri işaretliyor.\n\n1 Nisan dâhil kaç gün işaretlenir?",
    "secenekler": [
-    "1",
-    "2",
-    "3",
-    "5"
+    "15",
+    "18",
+    "20",
+    "23"
    ],
-   "cevap": "B",
-   "ilke": "Üçünün birlikte ziyaret aralığı EKOK(3, 4, 6) = 12 gündür.",
+   "cevap": "A",
+   "ilke": "EKOK, iki sayının da katı olan en küçük pozitif sayıdır; ortak katların hepsi EKOK'un katıdır.",
    "veri": "",
-   "sonuc": "1 + 12 = 13 Nisan, 13 + 12 = 25 Nisan. Sonraki 37 olur; nisan bitmiştir. 2 kez.",
+   "sonuc": "3 günde bir gelen 10, 4 günde bir gelen 8 gün ziyaret eder. 6 günde bir gelenin günleri 3 günde bir gelenin günleri içindedir. EKOK(3, 4) = 12 olduğundan 1, 13 ve 25 Nisan ortaktır. 10 + 8 − 3 = 15 gün işaretlenir.",
    "celdiriciler": {
-    "A": "EKOK'u 24 sanan öğrenci 1 bulur.",
-    "C": "1 Nisan'ı da sayan öğrenci 3 bulur.",
-    "D": "EKOK(3, 6) = 6'yı alan öğrenci 5 bulur."
+    "B": "Ortak günleri çıkarmaz: 10 + 8 = 18.",
+    "C": "6 günde bir gelen kardeşin 5 gününü ayrıca ekler: 10 + 8 + 5 − 3 = 20.",
+    "D": "Üç kardeşin ziyaret sayılarını toplar: 10 + 8 + 5 = 23."
    },
    "ogrenme_ciktisi": "M.8.1.1.2 İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer.",
-   "surum": 1,
-   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak"
+   "surum": 2,
+   "kaynak": "Program M.8.1.1.2 · İki doğal sayının en büyük ortak bölenini (EBOB) ve en küçük ortak katını (EKOK) hesaplar, ilgili problemleri çözer. — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "dede ziyareti",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-23"
   }
  ]
 }
