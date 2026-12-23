@@ -2148,22 +2148,22 @@
   {
    "no": 62,
    "ogrenme_ciktisi": "M.8.5.1.5 Basit bir olayın olma olasılığını hesaplar.",
-   "surum": 2,
+   "surum": 3,
    "eski_no": 60,
    "kaynak": "Program M.8.5.1.5 · Basit bir olayın olma olasılığını hesaplar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
-   "kurgu": "KG7",
-   "kalip": "görselli+bağlam",
+   "kurgu": "KG15",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "eylül takvimi",
+   "baglam_alani": "gezi takvimi",
    "kok_tipi": "olumlu",
    "uyaran": "tablo",
-   "kok": "Eylül 2026 takviminden bir gün rastgele seçilip o gün okul gezisi yapılacaktır.\n\nSeçilen günün cumartesi ya da pazar olma olasılığı kaçtır?",
-   "ilke": "Bir ay seçiliyorsa bütün durum o ayın gün sayısıdır.",
+   "kok": "Eylül 2026 takviminden bir gün kurayla seçilip o gün okul gezisi yapılacaktır. Okulda hazırlıklar sürdüğü için ayın ilk 6 günü kuraya katılmıyor; kalan günlerin her biri kuraya bir kez yazılıyor.\n\nSeçilen günün cumartesi ya da pazar olma olasılığı kaçtır?",
+   "ilke": "Eş şanslı çıktılarda bir olayın olasılığı, istenen çıktı sayısının tüm çıktı sayısına oranıdır.",
    "veri": "",
-   "sonuc": "4 cumartesi, 4 pazar: 8/30 = 4/15.",
+   "sonuc": "Kuraya 30 − 6 = 24 gün katılır. 5 ve 6 Eylül çıkınca geriye 12, 13, 19, 20, 26 ve 27 Eylül kalır. Olasılık 6/24 = 1/4'tür.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
    "gorsel": "gorseller/062_tablo.svg",
    "cizim": {
@@ -2173,17 +2173,18 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "secenekler": [
-    "2/15",
+    "1/5",
+    "1/4",
     "4/15",
-    "2/7",
-    "4/11"
+    "1/3"
    ],
    "cevap": "B",
    "celdiriciler": {
-    "A": "Yalnız cumartesi günlerini sayar.",
-    "C": "Haftanın yedi gününü bütün durum yapar.",
-    "D": "Hafta sonu günlerini hafta içi günlere oranlar."
-   }
+    "A": "Hafta sonlarını azaltır ama tüm günleri 30 alır: 6/30.",
+    "C": "İlk 6 günün çıkarıldığını hesaba katmaz: 8/30.",
+    "D": "Çıkarılan hafta sonu günlerini de sayar: 8/24."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 63,
@@ -2255,22 +2256,22 @@
   {
    "no": 65,
    "ogrenme_ciktisi": "M.8.5.1.5 Basit bir olayın olma olasılığını hesaplar.",
-   "surum": 2,
+   "surum": 3,
    "eski_no": 65,
    "kaynak": "Program M.8.5.1.5 · Basit bir olayın olma olasılığını hesaplar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K5",
-   "kurgu": "KG12",
-   "kalip": "görselli+bağlam",
-   "zorluk": "kolay",
+   "kurgu": "KG15",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "futbol kadrosu",
+   "baglam_alani": "basın toplantısı",
    "kok_tipi": "olumlu",
    "uyaran": "tablo",
-   "kok": "Bir futbol takımının kadrosu mevkilerine göre tabloya yazılmıştır. Basın toplantısına bir oyuncu kurayla çıkacaktır.\n\nForvet çıkma ve kaleci çıkmama olasılıkları sırasıyla kaçtır?",
-   "ilke": "Çıkmama olasılığı, o grubun dışındaki kişilerle bulunur.",
+   "kok": "Bir futbol takımının kadrosu mevkilerine göre tabloda verilmiştir. Sakatlanan 2 defans oyuncusu, basın toplantısı için yapılacak kuraya katılmıyor. Kalan oyunculardan biri kurayla seçilecektir.\n\nForvet çıkma ve kaleci çıkmama olasılıkları sırasıyla kaçtır?",
+   "ilke": "Eş şanslı çıktılarda bir olayın olasılığı, istenen çıktı sayısının tüm çıktı sayısına oranıdır.",
    "veri": "",
-   "sonuc": "Toplam 22: 4/22 = 2/11; 22 − 3 = 19, 19/22.",
+   "sonuc": "Kadroda 3 + 8 + 7 + 4 = 22 oyuncu vardır, kuraya 20'si katılır. Forvet olasılığı 4/20 = 1/5'tir. Kaleci olmayan 17 oyuncu olduğundan öteki olasılık 17/20'dir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
    "gorsel": "gorseller/065_tablo.svg",
    "cizim": {
@@ -2280,17 +2281,18 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "secenekler": [
+    "1/5 ; 17/20",
     "2/11 ; 19/22",
-    "2/11 ; 3/22",
-    "4/18 ; 19/22",
-    "1/4 ; 3/4"
+    "1/5 ; 3/20",
+    "1/4 ; 17/20"
    ],
    "cevap": "A",
    "celdiriciler": {
-    "B": "Kaleci çıkma olasılığını yazar.",
-    "C": "Forvetleri öteki oyunculara oranlar.",
-    "D": "Dört mevkinin olasılıklarını eşit sayar."
-   }
+    "B": "Sakat oyuncuları da kuraya katar, toplamı 22 alır.",
+    "C": "Kaleci çıkmama yerine kaleci çıkma olasılığını yazar.",
+    "D": "Forvetleri tüm oyunculara değil, öteki 16 oyuncuya oranlar."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 66,
@@ -2663,34 +2665,35 @@
   {
    "no": 76,
    "ogrenme_ciktisi": "M.8.5.1.5 Basit bir olayın olma olasılığını hesaplar.",
-   "surum": 2,
+   "surum": 3,
    "eski_no": 79,
    "kaynak": "Program M.8.5.1.5 · Basit bir olayın olma olasılığını hesaplar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
-   "kurgu": "KG12",
+   "kurgu": "KG15",
    "kalip": "bağlam",
-   "zorluk": "zor",
+   "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "koro solosu",
+   "baglam_alani": "koro seçimi",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Bir koroda kızların sayısı, erkeklerin sayısının 2/3'üdür. Solo için bir üye kurayla seçilecektir.\n\nSeçilenin kız olma olasılığı kaçtır?",
-   "ilke": "İki grubun birbirine oranı olasılık değildir; payda toplamdır.",
+   "kok": "30 kişilik bir koroda kızların sayısı, erkeklerin sayısının 2/3'üdür. Konserden önce koroya 6 kız öğrenci daha katılıyor. Solo söyleyecek öğrenci, koronun son listesinden kurayla seçilecektir.\n\nSeçilenin kız olma olasılığı kaçtır?",
+   "ilke": "Eş şanslı çıktılarda bir olayın olasılığı, istenen çıktı sayısının tüm çıktı sayısına oranıdır.",
    "veri": "",
-   "sonuc": "Kız 2 pay, erkek 3 pay: 2/5.",
+   "sonuc": "30 kişi 2 + 3 = 5 eş paya ayrılır; 12 kız, 18 erkek vardır. 6 kız katılınca 18 kız ve toplam 36 öğrenci olur. Olasılık 18/36 = 1/2'dir.",
    "secenekler": [
-    "1/3",
     "2/5",
+    "1/2",
     "3/5",
     "2/3"
    ],
    "cevap": "B",
    "celdiriciler": {
-    "A": "Kızların erkeklerden 1/3 eksik olmasını olasılık sanır.",
-    "C": "Erkek seçilme olasılığını yazar.",
-    "D": "Kızların erkeklere oranını doğrudan olasılık sayar."
-   }
+    "A": "Yeni gelen kızları hesaba katmaz: 12/30.",
+    "C": "Yeni kızları paya ekler, toplama eklemez: 18/30.",
+    "D": "Kızların erkeklere oranını doğrudan olasılık sanır."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 77,
@@ -3706,34 +3709,35 @@
   {
    "no": 105,
    "ogrenme_ciktisi": "M.8.5.1.5 Basit bir olayın olma olasılığını hesaplar.",
-   "surum": 2,
+   "surum": 3,
    "eski_no": 105,
    "kaynak": "Program M.8.5.1.5 · Basit bir olayın olma olasılığını hesaplar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K5",
-   "kurgu": "KG5",
+   "kurgu": "KG15",
    "kalip": "bağlam",
    "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "52'lik deste",
+   "baglam_alani": "iskambil destesi",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "52'lik bir iskambil destesinde dört türün her birinde as, 2'den 10'a kadar sayılar ile vale, kız ve papaz bulunur. Desteden bir kart çekilecektir.\n\nResimli kart (vale, kız, papaz) ve as çekme olasılıkları sırasıyla kaçtır?",
-   "ilke": "Her türde aynı kartlar bulunduğundan sayılar dörtle çarpılır.",
+   "kok": "52'lik iskambil destesinde dört türün her birinde as, 2'den 10'a kadar sayılar ile vale, kız ve papaz bulunur. Bir oyun için 2, 3, 4, 5 ve 6 numaralı kartların hepsi desteden ayrılıyor. Kalan kartlardan biri çekilecektir.\n\nResimli kart (vale, kız, papaz) ve as çekme olasılıkları sırasıyla kaçtır?",
+   "ilke": "Eş şanslı çıktılarda bir olayın olasılığı, istenen çıktı sayısının tüm çıktı sayısına oranıdır.",
    "veri": "",
-   "sonuc": "12/52 = 3/13; 4/52 = 1/13.",
+   "sonuc": "Desteden 5 · 4 = 20 kart ayrılır, 32 kart kalır. Resimli kart olasılığı 12/32 = 3/8, as olasılığı 4/32 = 1/8'dir.",
    "secenekler": [
-    "4/13 ; 1/13",
-    "3/13 ; 1/4",
-    "3/52 ; 1/52",
-    "3/13 ; 1/13"
+    "3/13 ; 1/13",
+    "3/8 ; 1/32",
+    "3/5 ; 1/7",
+    "3/8 ; 1/8"
    ],
    "cevap": "D",
    "celdiriciler": {
-    "A": "Asları da resimli kartların arasına katar.",
-    "B": "Dört as olduğu için olasılığı 1/4 yazar.",
-    "C": "Dört türün yalnız birini hesaba katar."
-   }
+    "A": "Ayrılan kartları çıkarmadan toplamı 52 alır.",
+    "B": "Dört türün her birinde as olduğunu unutup tek as sayar.",
+    "C": "İstenen kartları tüm kartlara değil, istenmeyen kartlara oranlar."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 106,
