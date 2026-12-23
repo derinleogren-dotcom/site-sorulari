@@ -13,40 +13,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ali, okula gitmek için hazırlanırken pencereden dışarı baktı.",
+   "kok": "Akşamüstü çarşıdan geçen Remzi, kestanecinin önünde durmuştur.",
    "parts": [
     {
      "label": "a",
-     "kok": "Ali'nin yararlandığı ipucunu ve yaptığı tahmini yazınız.",
-     "beklenen": "İpucu: kara bulutlar · Tahmin: yağmur yağacak.",
-     "puan": 6
+     "kok": "<b>Kestanecinin birazdan ne yapacağını, sahnedeki iki ipucuyla tahmin ediniz.</b>",
+     "beklenen": "Tezgâhı toplayıp gidecektir. İpuçları: mangalın közünün sönmesi, tepside yalnız birkaç kestane kalması, tentenin yarısının katlanması, eldivenlerini arabanın koluna asıp hazırlaması (ikisi yeterlidir). Kısmi puan: Tahmin 2 puan, her doğru ipucu 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Tezgâhı toplayıp gidecektir. İpuçları: mangalın közünün sönmesi, tepside yalnız birkaç kestane kalması, tentenin yarısının katlanması, eldivenlerini arabanın koluna asıp hazırlaması (ikisi yeterlidir).",
+      "kismi": "Tahmin 2 puan, her doğru ipucu 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Ali'nin bu tahmine dayanarak arkadaşına söyleyebileceği bir öneri cümlesi yazınız.",
-     "beklenen": "Örnek: Bulutlar karardı, yağmur yağabilir; şemsiyeni almayı unutma.",
-     "puan": 6
+     "kok": "<b>Remzi’nin arkadaşına söyleyeceği, bu tahmini bildiren bir cümle yazınız.</b>",
+     "beklenen": "Örnek: “Köz sönmüş, sanırım kestaneci birazdan evine gidecek.” Cümlede “sanırım, galiba, bence, büyük olasılıkla” gibi bir söz bulunur. Kısmi puan: Olasılık bildiren söz yoksa 3 puan verilir.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Köz sönmüş, sanırım kestaneci birazdan evine gidecek.” Cümlede “sanırım, galiba, bence, büyük olasılıkla” gibi bir söz bulunur.",
+      "kismi": "Olasılık bildiren söz yoksa 3 puan verilir.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) İpucu: kara bulutlar · Tahmin: yağmur yağacak.; b) Örnek: Bulutlar karardı, yağmur yağabilir; şemsiyeni almayı unutma.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da ipucu 3, tahmin 3; b 6 puan.",
-    "sifir": "İpucu-tahmin ilişkisi kurulamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Ali pencereden kara, damla damla yağmur bırakan bulutlara bakıyor; düşünce balonunda yağmur altında açık kırmızı bir şemsiye.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "Claude (kodla çizim) + belge.py"
    },
    "kod": "T5_K9_OYSS_01",
    "ogrenme_ciktisi": "T.K.5.9. Konuşmasında tahminlerinden yararlanabilme",
    "hafta": "1-2. Tema Oyun Dünyası / Atatürk'ü Tanımak · 6-12. hafta · tahminden yararlanma",
    "no": 1,
-   "gorsel": "gorseller/T5_K9_V01.png"
+   "gorsel": "gorseller/T5_K9_OYSS_01_v2.png",
+   "gorsel_islev": "Tahminin dayanacağı ipuçları yalnız sahnededir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",

@@ -282,36 +282,38 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir yönetmen, kuraklık nedeniyle kuruyan bir gölü anlatan bölüm için müzik kütüphanesinden bir parça seçecektir. Parçaların özellikleri kartlarda verilmiştir.\n\n<b>Müzik kartlarına göre bu bölüm için en uygun seçim ve gerekçesi hangisidir?</b>",
+   "kok": "İki ayrı filmde, bu görüntüler gösterilirken anlatıcı aynı cümleyi söylemektedir: “Bu köprüyü geçen, dönüp bir daha bakar.”\n\n<b>Görüntüler anlatıcının sözüne nasıl bir anlam katmaktadır?</b>",
    "secenekler": [
-    "1; coşkulu müzik izleyicinin dikkatini çeker.",
-    "2; yavaş ve alçak notalar kaybın hüznünü hissettirir.",
-    "3; neşeli müzik izleyiciyi rahatlatır.",
-    "Hiçbiri; belgesellerde müzik kullanılmaz."
+    "Birincide söz tedirginliği, ikincide hayranlığı düşündürür.",
+    "İkisinde de söz, köprünün güvenli olduğunu düşündürür.",
+    "İkisinde de söz, köprünün çok uzun olduğunu düşündürür.",
+    "Birincide söz hayranlığı, ikincide tedirginliği düşündürür."
    ],
-   "cevap": "B",
-   "ilke": "Müzik, sahnenin anlattığı duyguyla uyumlu seçilir.",
-   "veri": "Kuruyan göl bir kaybı anlatır; yavaş ve alçak çello bu hüznü destekler.",
-   "sonuc": "Doğru cevap B'dir.",
+   "cevap": "D",
+   "ilke": "Görüntü, renk ve ışık değişince aynı söz farklı bir anlam kazanabilir.",
+   "sonuc": "Değişmeyen öge söz, değişen öge görüntüdür. Güneşli, çiçekli köprüye beğeniyle; sisli, kırık köprüye korkuyla dönüp bakılır. Doğru cevap D'dir.",
    "celdiriciler": {
-    "A": "Coşkulu müzik kaybı anlatan bir sahnenin duygusuyla çelişir.",
-    "C": "Neşeli müzik sahnenin hüzünlü havasını bozar.",
-    "D": "Belgesellerde müzik, duyguyu güçlendirmek için sık kullanılır."
+    "A": "Görüntülerin yarattığı duyguları yer değiştirir; güneşli köprü birinci görüntüdedir.",
+    "B": "Söz aynı olunca anlamın da aynı kalacağını sanır; ikinci köprünün tahtaları kırıktır.",
+    "C": "“Bir daha bakar” sözünü uzunluğa bağlar; görüntülerde köprünün boyu öne çıkarılmamıştır."
    },
    "beceri": "içeriğe uygun öge",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K7 uygulama",
-   "gorsel": "gorseller/T6_D20_007.png",
+   "gorsel": "gorseller/T6_D20_007_v2.png",
    "cizim": {
-    "tur": "kart",
-    "tarif": "Müzik kartları: 1 hızlı davul-trompet coşkulu, 2 yavaş alçak çello hüzünlü, 3 ıslık-ukulele neşeli.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "kompoze.py (kart)"
+    "cizen": "Claude (kodla çizim) + belge.py"
    },
    "no": 7,
    "kod": "T6_D20_007",
    "ogrenme_ciktisi": "T.D.6.20. Çoklu ortam ögelerine yönelik çözümleme yapabilme",
-   "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · çoklu ortam ögelerini çözümleme"
+   "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · çoklu ortam ögelerini çözümleme",
+   "kurgu": "KG2",
+   "baglam_alani": "tahta köprü",
+   "gorsel_islev": "Sözün anlamını değiştiren hava yalnız görüntülerdedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "kolay",
@@ -452,41 +454,42 @@
     "öge",
     "veri"
    ],
-   "uyaran": "grafik",
+   "uyaran": "resim",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "\"Mısır-İspanya-Norveç\" belgeselini izleyen 32 öğrenciye \"Konuyu anlamanızda en çok hangi öge yardımcı oldu?\" diye sorulmuştur.\n\n<b>Grafiğe göre öğrencilerin konuyu anlamada en az yardımcı bulduğu öge hangisidir?</b>",
+   "kok": "Resimde bir yaya geçidi görülmektedir.\n\n<b>Direkteki sarı kutunun görevi hangisidir?</b>",
    "secenekler": [
-    "Alt yazı",
-    "Müzik",
-    "Bilgi grafikleri",
-    "Anlatıcı sesi"
+    "Yeşil ışığın yanma süresini kısaltmak",
+    "Yayaya bulunduğu caddenin adını söylemek",
+    "Sürücülere müzik dinleterek onları sakinleştirmek",
+    "Yeşil ışığın verdiği bilgiyi duyurmak"
    ],
-   "cevap": "B",
-   "ilke": "En küçük dilim okunur.",
-   "veri": "Müzik 3'tür.",
-   "sonuc": "Doğru cevap B'dir.",
+   "cevap": "D",
+   "ilke": "Aynı bilgi hem ışıkla hem sesle verilirse farklı ihtiyacı olan kişilere ulaşır.",
+   "sonuc": "Resimde beyaz bastonlu bir yaya beklemektedir. Işığı göremeyen kişi, geçebileceğini sesten anlar. Işık ve ses aynı anlamı taşır. Doğru cevap D'dir.",
    "celdiriciler": {
-    "A": "Grafik okuma hatası: 4'tür.",
-    "C": "Grafik okuma hatası: 5'tir.",
-    "D": "Grafik okuma hatası: 8'dir."
+    "A": "Ses ile ışığın süresi arasında bağ kurar; ses ışığı değiştirmez, yalnız haber verir.",
+    "B": "Sesin yer bilgisi verdiğini düşünür; aralıklı ses sözcük içermez.",
+    "C": "Sesin sürücüler için olduğunu sanır; kutu yayaların beklediği direktedir."
    },
    "beceri": "grafik okuma",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K12 grafik",
-   "gorsel": "gorseller/T6_D20_V05.png",
+   "gorsel": "gorseller/T6_D20_011_v2.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Daire grafik: 32 öğrencinin konuyu anlamada en çok yardımcı bulduğu öge: harita animasyonu 12, anlatıcı sesi 8, bilgi grafikleri 5, alt yazı 4, müzik 3.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/6/T.D.6.20/T6_D20_V05.png"
+    "cizen": "Claude (kodla çizim) + belge.py"
    },
    "no": 11,
    "kod": "T6_D20_011",
    "ogrenme_ciktisi": "T.D.6.20. Çoklu ortam ögelerine yönelik çözümleme yapabilme",
-   "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · çoklu ortam ögelerini çözümleme"
+   "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · çoklu ortam ögelerini çözümleme",
+   "kurgu": "KG12",
+   "baglam_alani": "sesli trafik ışığı",
+   "gorsel_islev": "Sesin kime ve hangi ışıkla birlikte verildiği yalnız resimde görülür.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "orta",
