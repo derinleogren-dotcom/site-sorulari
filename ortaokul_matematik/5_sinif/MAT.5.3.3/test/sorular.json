@@ -409,33 +409,37 @@
   {
    "no": 12,
    "mantik": "K3",
-   "kalip": "olumsuz kök",
+   "kalip": "bağlam+olumsuz kök+uzun şıklı",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "Burak, DOE açısını açıölçerle şekildeki gibi ölçmüştür. Açıölçerde mavi sayılar dış ölçeği, kırmızı sayılar iç ölçeği göstermektedir.\n<b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Burak, DOE açısını açıölçerle şekildeki gibi ölçmüş ve sonucu 130° yazmıştır. Arkadaşı, bu açının dik açıdan küçük göründüğünü söyleyerek sonuca itiraz etmiştir.\n\nBuna göre Burak'ın hatası aşağıdakilerden hangisidir?",
    "gorsel": "gorseller/M533_G14.png",
    "uyaran": "şema",
    "secenekler": [
-    "DOE açısının ölçüsü 50°'dir.",
-    "[OD, dış ölçeğin 0 çizgisi üzerindedir.",
-    "DOE açısının ölçüsü 130°'dir.",
-    "DOE açısı dar açıdır."
+    "Açıölçerin merkezini açının köşesine koymamıştır.",
+    "0 çizgisini açının bir koluyla çakıştırmamıştır.",
+    "Dış ölçek yerine iç ölçekteki sayıyı okumuştur.",
+    "Açının kollarını olduğundan daha uzun çizmiştir."
    ],
    "cevap": "C",
-   "ilke": "Kol soldaki 0'da ise dış ölçek okunur.",
-   "veri": "[OD solda; [OE dış ölçekte 50, iç ölçekte 130.",
-   "sonuc": "130° ifadesi yanlış.",
+   "ilke": "Açı ölçerken açıölçerin merkezi köşeye, 0 çizgisi bir kola yerleştirilir; diğer kol, 0'ın bulunduğu ölçekten okunur.",
+   "veri": "",
+   "sonuc": "[OD dış ölçeğin 0 çizgisindedir. Aynı ölçekte [OE 50'yi gösterir; açı 50°'dir. Burak iç ölçekten 130 okumuştur.",
    "celdiriciler": {
-    "A": "Doğru ifade: dış ölçekte 50 okunur.",
-    "B": "Doğru ifade: soldaki 0 dış ölçeğe aittir.",
-    "D": "Doğru ifade: 50° < 90°."
+    "A": "Merkezin O noktasında olduğunu fark etmez.",
+    "B": "[OD'nin 0 çizgisinden geçtiğini görmez.",
+    "D": "Kol uzunluğunun ölçüyü değiştirdiğini sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.3 Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme",
    "beceri": "ölçme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · olumsuz kök · orta · MAT.5.3.3",
-   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak"
+   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak",
+   "kurgu": "KG4",
+   "baglam_alani": "açı ölçme",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 13,
@@ -568,11 +572,11 @@
   {
    "no": 17,
    "mantik": "K14",
-   "kalip": "görsel seçenek",
-   "zorluk": "kolay",
+   "kalip": "bağlam+görsel seçenek",
+   "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "görsel seçenek",
-   "kok": "Hakan, kartlara dört açı çizmiştir. Öğretmeni, ölçüsü 120° olan açıyı bulmasını istemiştir.\n<b>Buna göre ölçüsü 120° olan açı hangi karttadır?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Hakan, dört karta birer açı çizmiştir. Oyunda kazanmak için, ölçüsü dik açıdan büyük ama doğru açıdan küçük olan açının kartını göstermesi gerekmektedir.\n\nBuna göre Hakan hangi numaralı kartı göstermelidir?",
    "gorsel": "gorseller/T017.png",
    "uyaran": "şema",
    "secenekler": [
@@ -582,19 +586,23 @@
     "4"
    ],
    "cevap": "C",
-   "ilke": "120° dik açıdan büyük, doğru açıdan küçüktür.",
-   "veri": "1 dar, 2 dik, 3 geniş, 4 doğru açı.",
-   "sonuc": "3",
+   "ilke": "Dar açı 90°'den küçük, dik açı 90°, geniş açı 90° ile 180° arasında, doğru açı 180°'dir.",
+   "veri": "",
+   "sonuc": "1. kart dar, 2. kart dik, 3. kart geniş, 4. kart doğru açıdır. 90° ile 180° arasında olan 3. karttır.",
    "celdiriciler": {
-    "A": "Tahmin hatası: dar açıyı seçmek.",
-    "B": "Tahmin hatası: dik açıyı seçmek.",
-    "D": "Tahmin hatası: 180°'lik doğru açıyı seçmek."
+    "A": "Dik açıdan küçük olan açıyı seçer.",
+    "B": "Dik açının kendisini seçer.",
+    "D": "Doğru açının kendisini seçer."
    },
    "ogrenme_ciktisi": "MAT.5.3.3 Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme",
    "beceri": "tahmin etme",
-   "surum": 1,
-   "etiket": "5 · Matematik · görsel seçenek · kolay · MAT.5.3.3",
-   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · görsel seçenek · orta · MAT.5.3.3",
+   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "kart oyunu",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 18,
@@ -638,32 +646,36 @@
   {
    "no": 19,
    "mantik": "K3",
-   "kalip": "olumsuz kök",
-   "zorluk": "kolay",
+   "kalip": "bağlam+olumsuz kök+uzun şıklı",
+   "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "Öğretmen, sınıfta bir açının ölçüsünü bulmak için kullanılabilecek araç ve teknolojileri listeleyen bir pano hazırlamaktadır.\n<b>Aşağıdakilerden hangisi bu panoya yazılmamalıdır?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Öğretmen, açı ölçmek için kullanılabilecek araçları gösteren bir pano hazırlamaktadır. Öğrenciler dört öneri yazmış, öğretmen bu önerilerden birini panoya almamıştır.\n\nBuna göre öğretmenin almadığı öneri aşağıdakilerden hangisidir?",
    "uyaran": "yok",
    "secenekler": [
     "Açıölçer; çünkü üzerinde 0'dan 180'e kadar derece çizgileri vardır.",
-    "Dijital açıölçer; çünkü kollar arasındaki açıyı ekranda sayı olarak gösterir.",
-    "Dinamik geometri yazılımı; çünkü çizilen açının ölçüsünü ekranda gösterebilir.",
-    "Pergel; çünkü açının iki kolu arasındaki açıklığı derece olarak gösterir."
+    "Dijital açıölçer; çünkü kollar arasındaki açıyı ekranında sayıyla gösterir.",
+    "Pergel; çünkü açının kolları arasındaki açıklığı derece olarak gösterir.",
+    "Geometri yazılımı; çünkü çizilen açının ölçüsünü ekranda gösterebilir."
    ],
-   "cevap": "D",
-   "ilke": "Pergel uzunluk aktarır ve çember çizer; üzerinde derece ölçeği yoktur.",
-   "veri": "Pergel açı ölçme aracı değildir.",
-   "sonuc": "Pergel",
+   "cevap": "C",
+   "ilke": "Açı ölçerken açıölçerin merkezi köşeye, 0 çizgisi bir kola yerleştirilir; diğer kol, 0'ın bulunduğu ölçekten okunur.",
+   "veri": "",
+   "sonuc": "Pergelle çember çizilir; pergel açı ölçüsünü derece olarak göstermez.",
    "celdiriciler": {
-    "A": "Doğru bilgi: açıölçer açı ölçme aracıdır.",
-    "B": "Doğru bilgi: dijital açıölçer açı ölçer.",
-    "C": "Doğru bilgi: yazılım açı ölçebilir."
+    "A": "Açıölçerdeki sayıların derece olduğunu bilmez.",
+    "B": "Ekranda okunan değerin ölçüm olmadığını sanır.",
+    "D": "Yazılımın yalnız çizim yaptığını düşünür."
    },
    "ogrenme_ciktisi": "MAT.5.3.3 Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme",
    "beceri": "araç tanıma",
-   "surum": 1,
-   "etiket": "5 · Matematik · olumsuz kök · kolay · MAT.5.3.3",
-   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · olumsuz kök · orta · MAT.5.3.3",
+   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "sınıf panosu",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 20,
@@ -1060,33 +1072,37 @@
   {
    "no": 30,
    "mantik": "K3",
-   "kalip": "olumsuz kök",
-   "zorluk": "kolay",
+   "kalip": "bağlam+olumsuz kök",
+   "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "İlker, GOH açısını açıölçerle şekildeki gibi ölçmüştür. Açıölçerde mavi sayılar dış ölçeği, kırmızı sayılar iç ölçeği göstermektedir.\n<b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "İlker, GOH açısını açıölçerle şekildeki gibi ölçmüştür. Sonra [OG'yi yerinde bırakıp [OH'yi 30° sağa doğru döndürerek açıyı büyütmüştür.\n\nBuna göre yeni açının ölçüsü kaç derecedir?",
    "gorsel": "gorseller/M533_G23.png",
    "uyaran": "şema",
    "secenekler": [
-    "GOH açısının ölçüsü 90°'dir.",
-    "[OH, iki ölçekte de 90 çizgisinden geçmektedir.",
-    "[OG, dış ölçeğin 0 çizgisi üzerindedir.",
-    "GOH açısı geniş açıdır."
+    "30°",
+    "60°",
+    "90°",
+    "120°"
    ],
    "cevap": "D",
-   "ilke": "90°'lik açı dik açıdır.",
-   "veri": "[OH 90 çizgisinde.",
-   "sonuc": "Geniş açı ifadesi yanlış.",
+   "ilke": "Açı ölçerken açıölçerin merkezi köşeye, 0 çizgisi bir kola yerleştirilir; diğer kol, 0'ın bulunduğu ölçekten okunur.",
+   "veri": "",
+   "sonuc": "İlk açı 90°'dir. [OH, [OG'den uzaklaştığı için açı 90° + 30° = 120° olur.",
    "celdiriciler": {
-    "A": "Doğru ifade.",
-    "B": "Doğru ifade: ortadaki çizgide iki ölçek de 90 gösterir.",
-    "C": "Doğru ifade: soldaki 0 dış ölçeğe aittir."
+    "A": "Yalnız döndürme miktarını yazar.",
+    "B": "Döndürme miktarını eklemek yerine çıkarır.",
+    "C": "Döndürmenin ölçüyü değiştirmediğini sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.3 Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme",
    "beceri": "ölçme",
-   "surum": 1,
-   "etiket": "5 · Matematik · olumsuz kök · kolay · MAT.5.3.3",
-   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · olumsuz kök · orta · MAT.5.3.3",
+   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "açı ölçme",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 31,
@@ -1122,11 +1138,11 @@
   {
    "no": 32,
    "mantik": "K7",
-   "kalip": "sıralama / karşılaştırma",
+   "kalip": "bağlam+sıralama / karşılaştırma",
    "zorluk": "zor",
-   "baglam": false,
-   "kok_tipi": "sıralama",
-   "kok": "Yiğit, açıölçerle dört açı ölçmüştür. Her açıda kolların geçtiği çizgileri aynı ölçekten okuyup tabloya yazmıştır.\n<b>Buna göre açıların ölçüleri küçükten büyüğe doğru nasıl sıralanır?</b>",
+   "baglam": true,
+   "kok_tipi": "olumlu",
+   "kok": "Yiğit, açıölçerle P, R, S ve T açılarını ölçmüştür. Her açıda iki kolun geçtiği çizgileri aynı ölçekten okuyup tabloya yazmıştır.\n\nBuna göre açılar, ölçüleri küçükten büyüğe olacak biçimde nasıl sıralanır?",
    "tablo": {
     "baslik": [
      "Açı",
@@ -1158,63 +1174,64 @@
    },
    "uyaran": "tablo",
    "secenekler": [
-    "R, T, P, S",
+    "R, P, S, T",
     "T, R, P, S",
-    "P, R, S, T",
+    "R, P, T, S",
     "S, P, R, T"
    ],
    "cevap": "B",
-   "ilke": "Açının ölçüsü iki sayının farkıdır.",
-   "veri": "P 60, R 55, S 65, T 50.",
-   "sonuc": "T < R < P < S",
+   "ilke": "Kollar aynı ölçekte iki sayıdan geçiyorsa açının ölçüsü bu sayıların farkıdır.",
+   "veri": "",
+   "sonuc": "P: 70 − 10 = 60°, R: 55°, S: 100 − 35 = 65°, T: 170 − 120 = 50°. Sıra: T, R, P, S.",
    "celdiriciler": {
-    "A": "İşlem hatası: R'yi 50°, T'yi 55° sanmak.",
-    "C": "Kavram yanılgısı: kolların sayılarının büyüklüğüne göre sıralamak.",
-    "D": "Sıralama yönü hatası: büyükten küçüğe sıralamak."
+    "A": "Yalnız ikinci kolun geçtiği sayılara bakar.",
+    "C": "T açısının ölçüsünü bulurken işlem hatası yapar.",
+    "D": "Açıları büyükten küçüğe doğru sıralar."
    },
-   "coz_adim": [
-    "P: 70 − 10 = 60",
-    "R: 55 − 0 = 55",
-    "S: 100 − 35 = 65",
-    "T: 170 − 120 = 50",
-    "T, R, P, S"
-   ],
    "ogrenme_ciktisi": "MAT.5.3.3 Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme",
    "beceri": "karşılaştırma",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · sıralama / karşılaştırma · zor · MAT.5.3.3",
-   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak"
+   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "açı ölçme",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 33,
    "mantik": "K4",
-   "kalip": "hesaplamalı",
-   "zorluk": "kolay",
+   "kalip": "bağlam+hesaplamalı",
+   "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Duvar saati şekildeki gibi 4.00'ü göstermektedir. Saat kadranında ardışık iki sayı arasındaki açı 30°'dir.\n<b>Buna göre akrep ile yelkovan arasındaki açının ölçüsü kaç derecedir?</b>",
+   "kok": "Bir film, duvar saatinin gösterdiği anda başlamış ve tam 1 saat sürmüştür. Saat kadranında ardışık iki sayı arasındaki açı 30°'dir.\n\nBuna göre film bittiğinde akrep ile yelkovan arasındaki açının ölçüsü kaç derecedir?",
    "gorsel": "gorseller/M533_G26.png",
    "uyaran": "şema",
    "secenekler": [
-    "60°",
+    "30°",
     "90°",
     "120°",
     "150°"
    ],
-   "cevap": "C",
-   "ilke": "Aralık sayısı × 30°.",
-   "veri": "12 ile 4 arası 4 aralık.",
-   "sonuc": "4 × 30 = 120°",
+   "cevap": "D",
+   "ilke": "Saat kadranında ardışık iki sayı arasındaki açı 30°'dir.",
+   "veri": "",
+   "sonuc": "Film 4.00'te başlar, 5.00'te biter. 12 ile 5 arasında 5 aralık vardır: 5 × 30° = 150°.",
    "celdiriciler": {
-    "B": "Sayma hatası: 3 aralık saymak.",
-    "D": "Sayma hatası: 5 aralık saymak.",
-    "A": "Sayma hatası: 2 aralık saymak."
+    "A": "Yalnız akrebin bir saatte döndüğü açıyı yazar.",
+    "B": "Bir saat sonra açının küçüldüğünü düşünür.",
+    "C": "Filmin başladığı andaki açıyı yazar."
    },
    "ogrenme_ciktisi": "MAT.5.3.3 Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme",
    "beceri": "ölçme",
-   "surum": 1,
-   "etiket": "5 · Matematik · hesaplamalı · kolay · MAT.5.3.3",
-   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · hesaplamalı · orta · MAT.5.3.3",
+   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "film saati",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 34,
@@ -1375,33 +1392,37 @@
   {
    "no": 38,
    "mantik": "K7",
-   "kalip": "sıralama / karşılaştırma",
+   "kalip": "bağlam+sıralama / karşılaştırma",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "sıralama",
-   "kok": "Zerrin, kâğıttaki beş açıyı ölçmeden önce dik açıyla karşılaştırmak istemektedir.\n<b>Buna göre ölçüsü 90°'ye en yakın olan açı hangisidir?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Zerrin, kâğıttaki açıları ölçmeden önce gönyesinin dik köşesiyle karşılaştırmıştır. Açılardan birinin, gönyenin dik açısına neredeyse eşit olduğunu görmüştür.\n\nBuna göre Zerrin'in gördüğü açı hangisidir?",
    "gorsel": "gorseller/M533_G31.png",
    "uyaran": "şema",
    "secenekler": [
     "I",
     "II",
-    "IV",
-    "V"
+    "III",
+    "IV"
    ],
    "cevap": "A",
-   "ilke": "Dik açıyla karşılaştırarak tahmin yapılır.",
-   "veri": "I neredeyse dik.",
-   "sonuc": "I",
+   "ilke": "Dar açı 90°'den küçük, dik açı 90°, geniş açı 90° ile 180° arasında, doğru açı 180°'dir.",
+   "veri": "",
+   "sonuc": "I numaralı açının bir kolu yatay, diğeri neredeyse dikeydir; ölçüsü 90°'ye çok yakındır.",
    "celdiriciler": {
-    "B": "Tahmin hatası: en küçük açıyı seçmek.",
-    "C": "Tahmin hatası: 60°'lik açıyı dik açıya yakın sanmak.",
-    "D": "Tahmin hatası: geniş açıyı dik açıya yakın sanmak."
+    "B": "En küçük açıyı dik açı sanır.",
+    "C": "Kolları neredeyse düz duran açıyı seçer.",
+    "D": "Dik açıdan epeyce küçük olan açıyı seçer."
    },
    "ogrenme_ciktisi": "MAT.5.3.3 Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme",
    "beceri": "tahmin etme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · sıralama / karşılaştırma · orta · MAT.5.3.3",
-   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak"
+   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak",
+   "kurgu": "KG1",
+   "baglam_alani": "açı tahmini",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 39,
@@ -1437,59 +1458,37 @@
   {
    "no": 40,
    "mantik": "K6",
-   "kalip": "eşleştirme",
+   "kalip": "bağlam+eşleştirme",
    "zorluk": "orta",
-   "baglam": false,
-   "kok_tipi": "eşleştirme",
-   "kok": "Şekilde dört açı verilmiştir.\n<b>Buna göre açılar ve türleri hangi seçenekte doğru eşleştirilmiştir?</b>",
+   "baglam": true,
+   "kok_tipi": "olumlu",
+   "kok": "Şekilde PRS, TUV, XYZ ve KLM açıları verilmiştir. Deniz, açıları ölçmeden, yalnız türlerine bakarak ölçülerine göre küçükten büyüğe doğru sıralayacaktır.\n\nBuna göre Deniz'in yapması gereken sıralama hangisidir?",
    "gorsel": "gorseller/M533_G34.png",
    "uyaran": "şema",
-   "secenek_sutun": [
-    "PRS",
-    "TUV",
-    "XYZ",
-    "KLM"
-   ],
    "secenekler": [
-    [
-     "Dar",
-     "Doğru",
-     "Dik",
-     "Geniş"
-    ],
-    [
-     "Dar",
-     "Geniş",
-     "Dik",
-     "Doğru"
-    ],
-    [
-     "Dik",
-     "Doğru",
-     "Dar",
-     "Geniş"
-    ],
-    [
-     "Geniş",
-     "Doğru",
-     "Dik",
-     "Dar"
-    ]
+    "PRS, XYZ, TUV, KLM",
+    "PRS, XYZ, KLM, TUV",
+    "XYZ, PRS, KLM, TUV",
+    "TUV, KLM, XYZ, PRS"
    ],
-   "cevap": "A",
-   "ilke": "Dar < 90° = dik < geniş < 180° = doğru açı.",
-   "veri": "PRS 70, TUV 180, XYZ 90, KLM 155.",
-   "sonuc": "Dar, doğru, dik, geniş",
+   "cevap": "B",
+   "ilke": "Dar açı 90°'den küçük, dik açı 90°, geniş açı 90° ile 180° arasında, doğru açı 180°'dir.",
+   "veri": "",
+   "sonuc": "PRS dar, XYZ dik, KLM geniş, TUV doğru açıdır.",
    "celdiriciler": {
-    "B": "Kavram yanılgısı: 180°'lik açıyı geniş açı sanmak.",
-    "C": "Tahmin hatası: PRS ile XYZ'yi karıştırmak.",
-    "D": "Tahmin hatası: PRS ile KLM'yi karıştırmak."
+    "A": "Geniş açıyı doğru açıdan büyük sanır.",
+    "C": "Dik açıyı dar açıdan küçük sanır.",
+    "D": "Açıları büyükten küçüğe doğru sıralar."
    },
    "ogrenme_ciktisi": "MAT.5.3.3 Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme",
    "beceri": "sınıflama",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · eşleştirme · orta · MAT.5.3.3",
-   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak"
+   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak",
+   "kurgu": "KG1",
+   "baglam_alani": "açı türleri",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 41,
@@ -1525,64 +1524,72 @@
   {
    "no": 42,
    "mantik": "K2",
-   "kalip": "tek doğru / en uygun",
-   "zorluk": "kolay",
+   "kalip": "bağlam+tek doğru / en uygun",
+   "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekilde açık bir makasın bıçakları ve bıçaklar arasındaki açı gösterilmiştir.\n<b>Buna göre bu açının ölçüsü aşağıdakilerden hangisine en yakındır?</b>",
+   "kok": "Bir terzi, makasının bıçaklarını şekildeki kadar açmıştır. Kalın bir kumaşı kesebilmek için bıçakların arasındaki açıyı dik açı oluncaya kadar büyütecektir.\n\nBuna göre terzi bıçakları yaklaşık kaç derece daha açmalıdır?",
    "gorsel": "gorseller/M533_G36.png",
    "uyaran": "şema",
    "secenekler": [
     "10°",
+    "40°",
     "50°",
-    "90°",
     "130°"
    ],
    "cevap": "B",
-   "ilke": "Dik açının yaklaşık yarısından biraz büyük açı.",
-   "veri": "Açı dik açıdan belirgin küçük, 45°'den biraz büyük.",
-   "sonuc": "50°",
+   "ilke": "Dar açı 90°'den küçük, dik açı 90°, geniş açı 90° ile 180° arasında, doğru açı 180°'dir.",
+   "veri": "",
+   "sonuc": "Bıçakların arasındaki açı yaklaşık 50°'dir. 90° − 50° = 40°.",
    "celdiriciler": {
-    "C": "Tahmin hatası: dar açıyı dik sanmak.",
-    "D": "Tahmin hatası: dar açıyı geniş sanmak.",
-    "A": "Tahmin hatası: açıklığı çok küçük tahmin etmek."
+    "A": "Şekildeki açının 80° olduğunu tahmin eder.",
+    "C": "Eksik kalan yerine şekildeki açıyı yazar.",
+    "D": "Dik açıya değil doğru açıya tamamlar."
    },
    "ogrenme_ciktisi": "MAT.5.3.3 Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme",
    "beceri": "tahmin etme",
-   "surum": 1,
-   "etiket": "5 · Matematik · tek doğru / en uygun · kolay · MAT.5.3.3",
-   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · tek doğru / en uygun · orta · MAT.5.3.3",
+   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak",
+   "kurgu": "KG6",
+   "baglam_alani": "terzi makası",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 43,
    "mantik": "K3",
-   "kalip": "olumsuz kök",
+   "kalip": "bağlam+olumsuz kök",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "Şekilde açık bir dizüstü bilgisayarın yandan görünüşü verilmiştir. Ekran ile klavye arasındaki açı kırmızı yayla gösterilmiştir.\n<b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Ekran ile klavye arasındaki açı kırmızı yayla gösterilmiştir. Bilgisayarı kullanan Asya, ekranı klavyeye tam dik duruma getirmek istemektedir.\n\nBuna göre Asya ne yapmalıdır?",
    "gorsel": "gorseller/M533_G37.png",
    "uyaran": "şema",
    "secenekler": [
-    "Ekran ile klavye arasındaki açı dik açıdan büyüktür.",
-    "Bu açıyı açıölçerle ölçmek için açıölçerin merkezi ekranın klavyeye bağlandığı yere konulmalıdır.",
-    "Ekran biraz kapatılırsa ekran ile klavye arasındaki açının ölçüsü küçülür.",
-    "Ekran ile klavye arasındaki açı dar açıdır."
+    "Ekranı biraz açmalıdır; çünkü açı 90°'den küçüktür.",
+    "Ekranı biraz açmalıdır; çünkü açı 90°'den büyüktür.",
+    "Ekranı oynatmamalıdır; çünkü açı tam 90°'dir.",
+    "Ekranı biraz kapatmalıdır; çünkü açı 90°'den büyüktür."
    ],
    "cevap": "D",
-   "ilke": "90°'den büyük açı geniştir.",
-   "veri": "Açı yaklaşık 110°.",
-   "sonuc": "Dar açı ifadesi yanlış.",
+   "ilke": "Dar açı 90°'den küçük, dik açı 90°, geniş açı 90° ile 180° arasında, doğru açı 180°'dir.",
+   "veri": "",
+   "sonuc": "Ekran geriye yatıktır, açı geniştir. Ekran kapatıldıkça açı küçülür ve 90°'ye iner.",
    "celdiriciler": {
-    "A": "Doğru ifade: açı yaklaşık 110°.",
-    "B": "Doğru ifade: köşe menteşedir.",
-    "C": "Doğru ifade: açıklık azalır."
+    "A": "Geriye yatık ekranın açısını dar açı sanır.",
+    "B": "Ekran açıldıkça açının küçüldüğünü sanır.",
+    "C": "Açının dik açıdan büyük olduğunu fark etmez."
    },
    "ogrenme_ciktisi": "MAT.5.3.3 Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme",
    "beceri": "tahmin etme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · olumsuz kök · orta · MAT.5.3.3",
-   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak"
+   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "dizüstü bilgisayar",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 44,
@@ -1774,63 +1781,71 @@
   {
    "no": 49,
    "mantik": "K2",
-   "kalip": "tek doğru / en uygun",
-   "zorluk": "kolay",
+   "kalip": "bağlam+tek doğru / en uygun",
+   "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Görselde sınıftaki geometri araçları numaralandırılmıştır.\n<b>Buna göre bir açının ölçüsünü derece cinsinden bulmak için kullanılan araç hangi numaralı araçtır?</b>",
+   "kok": "Elif önce düz bir ışın çizecek, sonra bu ışını kol olarak kullanıp ölçüsü 70° olan bir açı işaretleyecektir. Kullanabileceği araçlar numaralandırılmıştır.\n\nBuna göre Elif bu iki iş için sırasıyla hangi numaralı araçları kullanmalıdır?",
    "gorsel": "gorseller/T049.png",
    "uyaran": "fotoğraf",
    "secenekler": [
-    "1",
-    "2",
-    "3",
-    "4"
+    "1 ve 4",
+    "2 ve 3",
+    "1 ve 3",
+    "3 ve 1"
    ],
    "cevap": "C",
-   "ilke": "Açıölçerin üzerinde derece ölçeği vardır.",
-   "veri": "3 numara açıölçer.",
-   "sonuc": "3",
+   "ilke": "Açı ölçerken açıölçerin merkezi köşeye, 0 çizgisi bir kola yerleştirilir; diğer kol, 0'ın bulunduğu ölçekten okunur.",
+   "veri": "",
+   "sonuc": "Işın cetvelle (1), 70°'lik açı açıölçerle (3) çizilir.",
    "celdiriciler": {
-    "A": "Araç tanıma hatası: cetvelin uzunluk ölçtüğünü görmemek.",
-    "B": "Araç tanıma hatası: pergelin çember çizdiğini görmemek.",
-    "D": "Araç tanıma hatası: gönyenin dik açı çizmeye ve kontrol etmeye yaradığını, derece ölçeği olmadığını görmemek."
+    "A": "70°'lik açının gönyeyle işaretlendiğini sanır.",
+    "B": "Düz çizginin pergelle çizildiğini sanır.",
+    "D": "Doğru araçları seçer, sırasını ters yazar."
    },
    "ogrenme_ciktisi": "MAT.5.3.3 Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme",
    "beceri": "araç tanıma",
-   "surum": 1,
-   "etiket": "5 · Matematik · tek doğru / en uygun · kolay · MAT.5.3.3",
-   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · tek doğru / en uygun · orta · MAT.5.3.3",
+   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "açı çizimi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 50,
    "mantik": "K2",
-   "kalip": "tek doğru / en uygun",
+   "kalip": "bağlam+tek doğru / en uygun+uzun şıklı",
    "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir marangoz, yaptığı çerçevenin köşesinin tam dik açı olup olmadığını hızlıca kontrol etmek istemektedir.\n<b>Buna göre marangozun yapacağı en uygun işlem aşağıdakilerden hangisidir?</b>",
+   "kok": "Bir marangoz, yaptığı ahşap çerçevenin köşelerinin tam dik olup olmadığını denetleyecektir. Bunun için en kısa ve en güvenilir yolu seçmek istemektedir.\n\nBuna göre marangozun yapacağı en uygun işlem hangisidir?",
    "uyaran": "yok",
    "secenekler": [
-    "Çerçevenin iki kenarının uzunluğunu cetvelle ölçüp eşit olup olmadığına bakmak",
+    "Çerçevenin komşu iki kenarını cetvelle ölçüp karşılaştırmak",
     "Pergelle çerçevenin köşesinden geçen bir çember çizmek",
-    "Çerçevenin köşesindeki kenarların renklerini karşılaştırmak",
-    "Gönyenin dik köşesini çerçevenin köşesine yerleştirip iki kenarın gönyenin kenarlarıyla tam çakışıp çakışmadığına bakmak"
+    "Çerçevenin dört kenarının toplam uzunluğunu bulmak",
+    "Gönyenin dik köşesini çerçevenin köşesine yerleştirmek"
    ],
    "cevap": "D",
-   "ilke": "Gönyenin bir köşesi dik açıdır; dik açı kontrolünde kullanılır.",
-   "veri": "Gönye dik köşeli araçtır.",
-   "sonuc": "Gönye ile kontrol.",
+   "ilke": "Dar açı 90°'den küçük, dik açı 90°, geniş açı 90° ile 180° arasında, doğru açı 180°'dir.",
+   "veri": "",
+   "sonuc": "Gönyenin dik köşesi 90°'dir. Kenarlar gönyeyle çakışırsa köşe diktir.",
    "celdiriciler": {
-    "A": "Kavram yanılgısı: kenarların eşit olmasını dik açı sanmak.",
-    "B": "Araç seçme hatası: pergelin açı kontrol etmediğini görmemek.",
-    "C": "İlgisiz ölçüt."
+    "A": "Eşit kenarların dik açı oluşturduğunu sanır.",
+    "B": "Çemberin açıyı ölçtüğünü sanır.",
+    "C": "Çevre uzunluğunun açıyı gösterdiğini sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.3 Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme",
    "beceri": "araç seçme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · tek doğru / en uygun · orta · MAT.5.3.3",
-   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak"
+   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak",
+   "kurgu": "KG11",
+   "baglam_alani": "marangoz",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 51,
@@ -1963,11 +1978,11 @@
   {
    "no": 55,
    "mantik": "K7",
-   "kalip": "sıralama / karşılaştırma",
+   "kalip": "bağlam+sıralama / karşılaştırma",
    "zorluk": "orta",
-   "baglam": false,
-   "kok_tipi": "sıralama",
-   "kok": "Okan, açıölçer ve cetvel kullanarak ölçüsü 50° olan ABC açısını çizecektir. Okan'ın çizim adımları karışık olarak verilmiştir.\n<b>Buna göre adımların doğru sıralaması aşağıdakilerden hangisidir?</b>",
+   "baglam": true,
+   "kok_tipi": "olumlu",
+   "kok": "Okan, açıölçer ve cetvel kullanarak ölçüsü 50° olan ABC açısını çizecektir. Çizim adımlarını kâğıda yazmış, ancak adımların sırasını karıştırmıştır.\n\nBuna göre adımların doğru sıralaması aşağıdakilerden hangisidir?",
    "belge": {
     "baslik": "Okan'ın çizim adımları",
     "satirlar": [
@@ -1980,24 +1995,28 @@
    "uyaran": "belge",
    "secenekler": [
     "N, L, K, M",
-    "L, N, K, M",
     "L, K, N, M",
-    "K, L, N, M"
+    "K, L, N, M",
+    "L, N, K, M"
    ],
-   "cevap": "B",
-   "ilke": "Açı çizimi: ışın, açıölçeri yerleştir, değeri işaretle, birleştir.",
-   "veri": "L → N → K → M",
-   "sonuc": "L, N, K, M",
+   "cevap": "D",
+   "ilke": "Açı ölçerken açıölçerin merkezi köşeye, 0 çizgisi bir kola yerleştirilir; diğer kol, 0'ın bulunduğu ölçekten okunur.",
+   "veri": "",
+   "sonuc": "Önce ışın çizilir (L), açıölçer yerleştirilir (N), 50 çizgisinde nokta işaretlenir (K), ikinci kol çizilir (M).",
    "celdiriciler": {
-    "A": "Sıralama hatası: ışını çizmeden açıölçeri yerleştirmek.",
-    "C": "Sıralama hatası: 50'yi bulmadan nokta koymak.",
-    "D": "Sıralama hatası: işaret koymadan önce ışın çizmeye başlamak."
+    "A": "Işını çizmeden açıölçeri yerleştirir.",
+    "B": "Açıölçeri yerleştirmeden 50 çizgisini işaretler.",
+    "C": "Hiçbir çizim yapmadan noktayı işaretler."
    },
    "ogrenme_ciktisi": "MAT.5.3.3 Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme",
    "beceri": "süreç izleme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · sıralama / karşılaştırma · orta · MAT.5.3.3",
-   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak"
+   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak",
+   "kurgu": "KG17",
+   "baglam_alani": "açı çizimi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 56,
@@ -2121,33 +2140,37 @@
   {
    "no": 59,
    "mantik": "K3",
-   "kalip": "olumsuz kök",
+   "kalip": "bağlam+olumsuz kök",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "Ali, sınıf arkadaşı Defne'ye açıölçer kullanırken dikkat etmesi gerekenleri anlatmaktadır.\n<b>Buna göre Ali'nin aşağıdaki önerilerinden hangisi <u>yanlıştır</u>?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Ali, açıölçeri ilk kez kullanacak olan Defne'ye dört öneride bulunmuştur. Öğretmenleri, bu önerilerden birinin yanlış olduğunu ve düzeltilmesi gerektiğini söylemiştir.\n\nBuna göre öğretmenin düzelttiği öneri hangisidir?",
    "gorsel": "gorseller/M533_G40.png",
    "uyaran": "şema",
    "secenekler": [
-    "Açıölçerin merkezini açının köşesine tam olarak yerleştir.",
-    "Açıölçerin 0 çizgisini açının kollarından biriyle çakıştır.",
-    "Diğer kolun geçtiği sayıyı, 0'ı kolun üzerinde olan ölçekten oku.",
-    "Açının kolu kısa ise ölçüm yapılamaz; başka bir açı çizmek gerekir."
+    "Açıölçerin merkezini açının köşesine yerleştir.",
+    "Açıölçerin 0 çizgisini kollardan biriyle çakıştır.",
+    "Diğer kolu, 0'ın bulunduğu ölçekten oku.",
+    "Kolları kısa olan bir açıyı ölçmeye çalışma, ölçülemez."
    ],
    "cevap": "D",
-   "ilke": "Kısa kol cetvelle uzatılarak ölçülür.",
-   "veri": "İlk öneri yanlış.",
-   "sonuc": "Kısa kol ölçülemez önerisi yanlış.",
+   "ilke": "Açı ölçerken açıölçerin merkezi köşeye, 0 çizgisi bir kola yerleştirilir; diğer kol, 0'ın bulunduğu ölçekten okunur.",
+   "veri": "",
+   "sonuc": "Kısa kollar cetvelle uzatılabilir; kolların uzaması açının ölçüsünü değiştirmez.",
    "celdiriciler": {
-    "A": "Doğru öneri.",
-    "B": "Doğru öneri.",
-    "C": "Doğru öneri."
+    "A": "Merkezin herhangi bir yere konabileceğini sanır.",
+    "B": "Ölçümün 90 çizgisinden başladığını sanır.",
+    "C": "İki ölçeğin de aynı sonucu verdiğini sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.3 Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme",
    "beceri": "kavram bilgisi",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · olumsuz kök · orta · MAT.5.3.3",
-   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak"
+   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak",
+   "kurgu": "KG4",
+   "baglam_alani": "açı ölçme",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 60,
@@ -2428,11 +2451,11 @@
   {
    "no": 67,
    "mantik": "K7",
-   "kalip": "sıralama / karşılaştırma",
+   "kalip": "bağlam+sıralama / karşılaştırma",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "sıralama",
-   "kok": "Dört öğrenci, öğretmenin çizdiği açıların ölçülerini önce tahmin etmiş, sonra açıölçerle ölçmüştür. Sonuçlar tabloda verilmiştir.\n<b>Buna göre tahmini ölçüme en yakın olan öğrenci kimdir?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Dört öğrenci, öğretmenin çizdiği açıların ölçülerini önce tahmin etmiş, sonra açıölçerle ölçmüştür. Tahmini ile ölçümü arasındaki fark en az olan öğrenci yarışmayı kazanacaktır.\n\nBuna göre yarışmayı kazanan öğrenci kimdir?",
    "tablo": {
     "baslik": [
      "Öğrenci",
@@ -2464,25 +2487,29 @@
    },
    "uyaran": "tablo",
    "secenekler": [
-    "Beyza",
     "Ali",
     "Cenk",
+    "Beyza",
     "Dila"
    ],
-   "cevap": "A",
-   "ilke": "Tahmin ile ölçüm arasındaki fark en küçük olan en yakındır.",
-   "veri": "Farklar: 12, 5, 9, 8.",
-   "sonuc": "Beyza",
+   "cevap": "C",
+   "ilke": "Tahminin ölçüme yakınlığı, iki sayının farkıyla karşılaştırılır.",
+   "veri": "",
+   "sonuc": "Farklar: Ali 12°, Beyza 5°, Cenk 9°, Dila 8°. En az fark Beyza'nındır.",
    "celdiriciler": {
-    "B": "İşlem hatası: 82 − 70 = 12 farkını küçük sanmak.",
-    "C": "İşlem hatası: 49 − 40 = 9 farkını küçük sanmak.",
-    "D": "İşlem hatası: 130 − 122 = 8 farkını en küçük sanmak."
+    "A": "Farkı en fazla olan öğrenciyi seçer.",
+    "B": "Ölçtüğü açı en küçük olan öğrenciyi seçer.",
+    "D": "Ölçtüğü açı en büyük olan öğrenciyi seçer."
    },
    "ogrenme_ciktisi": "MAT.5.3.3 Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme",
    "beceri": "karşılaştırma",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · sıralama / karşılaştırma · orta · MAT.5.3.3",
-   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak"
+   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "tahmin yarışması",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 68,
@@ -2643,63 +2670,71 @@
   {
    "no": 72,
    "mantik": "K14",
-   "kalip": "görsel seçenek",
+   "kalip": "bağlam+görsel seçenek",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "görsel seçenek",
-   "kok": "Seçil, kartlara farklı konumlarda dört açı çizmiştir.\n<b>Buna göre ölçüsü dik açıdan büyük olan açılar hangi kartlardadır?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Seçil, dört karta farklı konumlarda birer açı çizmiştir. Kartları gönyesinin dik köşesiyle karşılaştırıp ölçüsü dik açıdan büyük olanları ayıracaktır.\n\nBuna göre Seçil hangi numaralı kartları ayırmalıdır?",
    "gorsel": "gorseller/T072.png",
    "uyaran": "şema",
    "secenekler": [
-    "Yalnız 4",
     "2 ve 4",
+    "Yalnız 4",
     "1 ve 4",
-    "2, 3 ve 4"
+    "1 ve 3"
    ],
-   "cevap": "B",
-   "ilke": "Açının ölçüsü açının konumuna bağlı değildir; dik açıyla karşılaştırılır.",
-   "veri": "1: 75, 2: 100, 3: 45, 4: 130.",
-   "sonuc": "2 ve 4",
+   "cevap": "A",
+   "ilke": "Dar açı 90°'den küçük, dik açı 90°, geniş açı 90° ile 180° arasında, doğru açı 180°'dir.",
+   "veri": "",
+   "sonuc": "2. ve 4. karttaki açılar 90°'den büyük, 1. ve 3. karttakiler 90°'den küçüktür.",
    "celdiriciler": {
-    "A": "Tahmin hatası: 2. karttaki açının dik açıdan biraz büyük olduğunu görmemek.",
-    "C": "Konum yanılgısı: eğik çizilen 1. kartı geniş sanmak.",
-    "D": "Konum yanılgısı: eğik çizilen 3. kartı geniş sanmak."
+    "B": "2. karttaki açının dik açıyı az aştığını görmez.",
+    "C": "Yatay kolu olmayan açıyı geniş açı sanır.",
+    "D": "Dik açıdan büyük olanlar yerine küçük olanları ayırır."
    },
    "ogrenme_ciktisi": "MAT.5.3.3 Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme",
    "beceri": "tahmin etme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · görsel seçenek · orta · MAT.5.3.3",
-   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak"
+   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "açı kartları",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 73,
    "mantik": "K3",
-   "kalip": "olumsuz kök",
-   "zorluk": "kolay",
-   "baglam": false,
-   "kok_tipi": "olumsuz",
-   "kok": "Öğretmen, açılar ve açı ölçme hakkında dört bilgi kartı hazırlamıştır.\n<b>Buna göre kartlardaki bilgilerden hangisi <u>yanlıştır</u>?</b>",
+   "kalip": "bağlam+olumsuz kök",
+   "zorluk": "orta",
+   "baglam": true,
+   "kok_tipi": "olumlu",
+   "kok": "Öğretmen, açılar ve açı ölçme ile ilgili dört bilgi kartı hazırlamıştır. Kartları inceleyen öğrenciler, birindeki bilginin yanlış olduğunu bulmuştur.\n\nBuna göre yanlış bilgi aşağıdakilerden hangisidir?",
    "uyaran": "yok",
    "secenekler": [
-    "Bir açının kolları uzatılırsa açının ölçüsü büyür.",
-    "Açıların ölçü birimi derecedir ve ° sembolüyle gösterilir.",
-    "Açıölçerle ölçüm yaparken açıölçerin merkezi açının köşesine konulur.",
-    "Kolları zıt yönde olan ve bir doğru oluşturan açının ölçüsü 180°'dir."
+    "Açılar derece ile ölçülür ve ° sembolü kullanılır.",
+    "Bir açının kolları uzatılırsa ölçüsü büyür.",
+    "Açıölçerin merkezi, açının köşesine konulur.",
+    "Kolları zıt yönlü olan açının ölçüsü 180°'dir."
    ],
-   "cevap": "A",
-   "ilke": "Açının ölçüsü kol uzunluğuna bağlı değildir.",
-   "veri": "İlk bilgi yanlış.",
-   "sonuc": "Kollar uzatılırsa ölçü büyür bilgisi yanlış.",
+   "cevap": "B",
+   "ilke": "Açı ölçerken açıölçerin merkezi köşeye, 0 çizgisi bir kola yerleştirilir; diğer kol, 0'ın bulunduğu ölçekten okunur.",
+   "veri": "",
+   "sonuc": "Kolların uzunluğu açının ölçüsünü değiştirmez; ölçü kollar arasındaki açıklığa bağlıdır.",
    "celdiriciler": {
-    "B": "Doğru bilgi.",
-    "C": "Doğru bilgi.",
-    "D": "Doğru bilgi."
+    "A": "Derece sembolünün yalnız sıcaklıkta kullanıldığını sanır.",
+    "C": "Merkezin kolun ucuna konulduğunu sanır.",
+    "D": "Düz duran kolların açı oluşturmadığını sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.3 Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme",
    "beceri": "kavram bilgisi",
-   "surum": 1,
-   "etiket": "5 · Matematik · olumsuz kök · kolay · MAT.5.3.3",
-   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · olumsuz kök · orta · MAT.5.3.3",
+   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak",
+   "kurgu": "KG10",
+   "baglam_alani": "bilgi kartları",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 74,
@@ -2813,33 +2848,37 @@
   {
    "no": 77,
    "mantik": "K2",
-   "kalip": "tek doğru / en uygun",
-   "zorluk": "kolay",
+   "kalip": "bağlam+tek doğru / en uygun",
+   "zorluk": "zor",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki saat 2.00'yi göstermektedir. Saat kadranında ardışık iki sayı arasındaki açı 30°'dir.\n<b>Buna göre akrep ile yelkovan arasındaki açının ölçüsü kaç derecedir?</b>",
+   "kok": "Duvar saatinde ardışık iki sayı arasındaki açı 30°'dir. Can, saatin gösterdiği andan başlayarak akrep ile yelkovanın ilk kez tam saatte doğru açı oluşturmasını bekleyecektir.\n\nBuna göre Can kaç saat beklemelidir?",
    "gorsel": "gorseller/M533_G07.png",
    "uyaran": "şema",
    "secenekler": [
-    "30°",
-    "60°",
-    "90°",
-    "120°"
+    "1",
+    "2",
+    "4",
+    "6"
    ],
-   "cevap": "B",
-   "ilke": "Aralık sayısı × 30°.",
-   "veri": "12 ile 2 arası 2 aralık.",
-   "sonuc": "2 × 30 = 60°",
+   "cevap": "C",
+   "ilke": "Saat kadranında ardışık iki sayı arasındaki açı 30°'dir.",
+   "veri": "",
+   "sonuc": "Saat 2.00'dir. Doğru açı 180° = 6 × 30° olduğundan saat 6.00'da oluşur. 6 − 2 = 4 saat.",
    "celdiriciler": {
-    "A": "Sayma hatası: 1 aralık saymak.",
-    "C": "Sayma hatası: 3 aralık saymak.",
-    "D": "Sayma hatası: 4 aralık saymak."
+    "A": "Doğru açı yerine dik açı oluşmasını bekler.",
+    "B": "120°'yi doğru açının ölçüsü sanır.",
+    "D": "Bekleme süresi yerine saatin kaç olacağını yazar."
    },
    "ogrenme_ciktisi": "MAT.5.3.3 Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme",
    "beceri": "ölçme",
-   "surum": 1,
-   "etiket": "5 · Matematik · tek doğru / en uygun · kolay · MAT.5.3.3",
-   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · tek doğru / en uygun · zor · MAT.5.3.3",
+   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak",
+   "kurgu": "KG6",
+   "baglam_alani": "duvar saati",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 78,
@@ -2906,11 +2945,11 @@
   {
    "no": 80,
    "mantik": "K6",
-   "kalip": "eşleştirme",
+   "kalip": "bağlam+eşleştirme+uzun şıklı",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "eşleştirme",
-   "kok": "Tabloda açı ölçmek için kullanılan üç araç ve teknoloji ile bazı özellikler verilmiştir.\n<b>Buna göre araçlar ve özellikleri hangi seçenekte doğru eşleştirilmiştir?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Açı ölçmek için açıölçer, dijital açıölçer ve geometri yazılımı kullanılabilir. Tabloda bu üç araca ait birer özellik numaralandırılmıştır.\n\nBuna göre araçlar ile özelliklerinin doğru eşleştirmesi hangi seçenektedir?",
    "tablo": {
     "baslik": [
      "No",
@@ -2932,47 +2971,30 @@
     ]
    },
    "uyaran": "tablo",
-   "secenek_sutun": [
-    "Açıölçer",
-    "Dijital açıölçer",
-    "Yazılım"
-   ],
    "secenekler": [
-    [
-     "1",
-     "2",
-     "3"
-    ],
-    [
-     "3",
-     "1",
-     "2"
-    ],
-    [
-     "2",
-     "3",
-     "1"
-    ],
-    [
-     "2",
-     "1",
-     "3"
-    ]
+    "Açıölçer 1, dijital açıölçer 2, geometri yazılımı 3",
+    "Açıölçer 2, dijital açıölçer 3, geometri yazılımı 1",
+    "Açıölçer 3, dijital açıölçer 1, geometri yazılımı 2",
+    "Açıölçer 2, dijital açıölçer 1, geometri yazılımı 3"
    ],
    "cevap": "D",
-   "ilke": "Her aracın kullanım biçimi farklıdır.",
-   "veri": "Açıölçer 2, dijital 1, yazılım 3.",
-   "sonuc": "2, 1, 3",
+   "ilke": "Açı ölçerken açıölçerin merkezi köşeye, 0 çizgisi bir kola yerleştirilir; diğer kol, 0'ın bulunduğu ölçekten okunur.",
+   "veri": "",
+   "sonuc": "Açıölçerde iki ölçek vardır (2), dijital açıölçerin kolları nesneye dayanır (1), yazılım çizimi ölçer (3).",
    "celdiriciler": {
-    "A": "Araç tanıma hatası: dijital ekranı açıölçere vermek.",
-    "B": "Araç tanıma hatası: yazılımı kâğıttaki ölçümle karıştırmak.",
-    "C": "Araç tanıma hatası: dijital açıölçer ile yazılımı karıştırmak."
+    "A": "Ölçünün ekranda göründüğü aracı açıölçer sanır.",
+    "B": "Bilgisayarda çalışan araç ile elde tutulanı karıştırır.",
+    "C": "İki ölçekli olanın yazılım olduğunu sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.3 Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme",
    "beceri": "araç tanıma",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · eşleştirme · orta · MAT.5.3.3",
-   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak"
+   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak",
+   "kurgu": "KG12",
+   "baglam_alani": "ölçme araçları",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 81,
@@ -3227,11 +3249,11 @@
   {
    "no": 89,
    "mantik": "K14",
-   "kalip": "görsel seçenek",
+   "kalip": "bağlam+görsel seçenek",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "görsel seçenek",
-   "kok": "Tuba, kartlara farklı konumlarda dört açı çizmiştir.\n<b>Buna göre dik açı hangi karttadır?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Tuba, dört karta farklı konumlarda birer açı çizmiştir. Kartlardan birindeki açının, kâğıt döndürülünce gönyenin dik köşesiyle tam çakıştığını fark etmiştir.\n\nBuna göre bu açı hangi numaralı karttadır?",
    "gorsel": "gorseller/T089.png",
    "uyaran": "şema",
    "secenekler": [
@@ -3241,19 +3263,23 @@
     "4"
    ],
    "cevap": "C",
-   "ilke": "Dik açı eğik çizilse de 90°'dir.",
-   "veri": "1: 70, 2: 110, 3: 90, 4: 150.",
-   "sonuc": "3",
+   "ilke": "Dar açı 90°'den küçük, dik açı 90°, geniş açı 90° ile 180° arasında, doğru açı 180°'dir.",
+   "veri": "",
+   "sonuc": "3. karttaki açının kolları eğik dursa da aralarındaki açı 90°'dir. Konum ölçüyü değiştirmez.",
    "celdiriciler": {
-    "A": "Konum yanılgısı: eğik dar açıyı dik sanmak.",
-    "B": "Tahmin hatası: geniş açıyı dik sanmak.",
-    "D": "Konum yanılgısı: kolları yatay-düşey olmayan dik açıyı tanımamak; 4'ü seçmek."
+    "A": "Dik açıdan biraz küçük olan açıyı seçer.",
+    "B": "Yatay kolu olan açıyı dik açı sanır.",
+    "D": "Kolları en açık duran açıyı seçer."
    },
    "ogrenme_ciktisi": "MAT.5.3.3 Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme",
    "beceri": "tahmin etme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · görsel seçenek · orta · MAT.5.3.3",
-   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak"
+   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak",
+   "kurgu": "KG16",
+   "baglam_alani": "açı kartları",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 90,
@@ -3444,11 +3470,11 @@
   {
    "no": 94,
    "mantik": "K2",
-   "kalip": "tek doğru / en uygun",
-   "zorluk": "kolay",
+   "kalip": "bağlam+tek doğru / en uygun",
+   "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekilde kâğıda çizilmiş dört açı verilmiştir.\n<b>Buna göre bu açılardan hangisi dar açıdır?</b>",
+   "kok": "Bir bahçe kapısının dört farklı andaki açıklığı kâğıda açı olarak çizilmiştir. Kapının bekçisi, açıklığın dik açıdan küçük olduğu anı aramaktadır.\n\nBuna göre bekçinin aradığı an hangi numaralı çizimdedir?",
    "gorsel": "gorseller/M533_G09.png",
    "uyaran": "şema",
    "secenekler": [
@@ -3458,19 +3484,23 @@
     "IV"
    ],
    "cevap": "B",
-   "ilke": "Ölçüsü 90°'den küçük açı dar açıdır.",
-   "veri": "II yaklaşık 30°.",
-   "sonuc": "II",
+   "ilke": "Dar açı 90°'den küçük, dik açı 90°, geniş açı 90° ile 180° arasında, doğru açı 180°'dir.",
+   "veri": "",
+   "sonuc": "I ve III geniş açı, IV dik açı, II dar açıdır.",
    "celdiriciler": {
-    "A": "Tahmin hatası: geniş açıyı dar sanmak.",
-    "C": "Tahmin hatası: en açık açıyı dar sanmak.",
-    "D": "Kavram yanılgısı: dik açıyı dar sanmak."
+    "A": "Dik açıdan büyük olan açıyı seçer.",
+    "C": "Kolları en açık olan açıyı seçer.",
+    "D": "Dik açının kendisini seçer."
    },
    "ogrenme_ciktisi": "MAT.5.3.3 Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme",
    "beceri": "tahmin etme",
-   "surum": 1,
-   "etiket": "5 · Matematik · tek doğru / en uygun · kolay · MAT.5.3.3",
-   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · tek doğru / en uygun · orta · MAT.5.3.3",
+   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "bahçe kapısı",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 95,
@@ -3506,49 +3536,37 @@
   {
    "no": 96,
    "mantik": "K5",
-   "kalip": "çok sütunlu",
-   "zorluk": "kolay",
+   "kalip": "bağlam",
+   "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Emre, defterindeki bir açının ölçüsünü bulmak istemektedir.\n<b>Emre'nin kullanması gereken araç ve sonucu yazarken kullanacağı birim hangi seçenekte birlikte doğru verilmiştir?</b>",
+   "kok": "Emre, defterindeki bir açının ölçüsünü bulup sonucu birimiyle birlikte yazacaktır. Masasında cetvel, pergel ve açıölçer vardır.\n\nBuna göre Emre'nin kullanacağı araç ve yazacağı birim hangi seçenekte doğru verilmiştir?",
    "gorsel": "gorseller/M533_G15.png",
    "uyaran": "şema",
-   "secenek_sutun": [
-    "Araç",
-    "Birim"
-   ],
    "secenekler": [
-    [
-     "Cetvel",
-     "Derece"
-    ],
-    [
-     "Pergel",
-     "Derece"
-    ],
-    [
-     "Açıölçer",
-     "Derece"
-    ],
-    [
-     "Açıölçer",
-     "Santimetre"
-    ]
+    "Açıölçer – santimetre",
+    "Açıölçer – derece",
+    "Cetvel – derece",
+    "Pergel – derece"
    ],
-   "cevap": "C",
-   "ilke": "Açı açıölçerle ölçülür, birimi derecedir.",
-   "veri": "Açıölçer · derece",
-   "sonuc": "Açıölçer, derece",
+   "cevap": "B",
+   "ilke": "Açı ölçerken açıölçerin merkezi köşeye, 0 çizgisi bir kola yerleştirilir; diğer kol, 0'ın bulunduğu ölçekten okunur.",
+   "veri": "",
+   "sonuc": "Açı, açıölçerle ölçülür ve ölçüsü derece ile yazılır.",
    "celdiriciler": {
-    "A": "Araç seçme hatası: cetvelin uzunluk ölçtüğünü görmemek.",
-    "B": "Araç seçme hatası: pergelin çember çizdiğini görmemek.",
-    "D": "Birim hatası: açıyı uzunluk birimiyle yazmak."
+    "A": "Açının birimini uzunluk birimiyle karıştırır.",
+    "C": "Cetveldeki sayıların derece gösterdiğini sanır.",
+    "D": "Pergelin açıklığını açı ölçüsü sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.3 Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme",
    "beceri": "araç seçme",
-   "surum": 1,
-   "etiket": "5 · Matematik · çok sütunlu · kolay · MAT.5.3.3",
-   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · çok sütunlu · orta · MAT.5.3.3",
+   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "ölçme araçları",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 97,
@@ -3623,11 +3641,11 @@
   {
    "no": 99,
    "mantik": "K14",
-   "kalip": "görsel seçenek",
-   "zorluk": "kolay",
+   "kalip": "bağlam+görsel seçenek",
+   "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "görsel seçenek",
-   "kok": "Kerem, kartlara dört açı çizmiştir.\n<b>Buna göre ölçüsü 180° olan açı hangi karttadır?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Kerem, bir yelpazenin dört farklı andaki açıklığını kartlara açı olarak çizmiştir. Yelpaze tam açıldığında iki kenarı aynı doğru üzerinde durmaktadır.\n\nBuna göre yelpazenin tam açık olduğu an hangi numaralı karttadır?",
    "gorsel": "gorseller/T099.png",
    "uyaran": "şema",
    "secenekler": [
@@ -3637,19 +3655,23 @@
     "4"
    ],
    "cevap": "D",
-   "ilke": "Kolları bir doğru oluşturan açı 180°'dir.",
-   "veri": "4. kartta kollar zıt yönde.",
-   "sonuc": "4",
+   "ilke": "Dar açı 90°'den küçük, dik açı 90°, geniş açı 90° ile 180° arasında, doğru açı 180°'dir.",
+   "veri": "",
+   "sonuc": "Kenarlar aynı doğru üzerindeyse açı 180°'dir: 4. kart.",
    "celdiriciler": {
-    "A": "Tahmin hatası: geniş açıyı doğru açı sanmak.",
-    "B": "Tahmin hatası: dik açıyı seçmek.",
-    "C": "Tahmin hatası: geniş açıyı doğru açı sanmak."
+    "A": "Doğru açıya yakın olan geniş açıyı seçer.",
+    "B": "Tam açıklığın dik açı olduğunu sanır.",
+    "C": "Dik açıdan büyük her açıyı tam açık sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.3 Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme",
    "beceri": "tahmin etme",
-   "surum": 1,
-   "etiket": "5 · Matematik · görsel seçenek · kolay · MAT.5.3.3",
-   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · görsel seçenek · orta · MAT.5.3.3",
+   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak",
+   "kurgu": "KG7",
+   "baglam_alani": "yelpaze",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 100,
@@ -3750,33 +3772,37 @@
   {
    "no": 103,
    "mantik": "K3",
-   "kalip": "olumsuz kök",
+   "kalip": "bağlam+olumsuz kök",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "Bir dinamik geometri yazılımında çizilen açının ekran görüntüsü şekildeki gibidir.\n<b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Bir geometri yazılımında STU açısı çizilmiş ve ölçüsü ekranda görünmüştür. Nil, U noktasını sürükleyerek [TU'nun yönünü değiştirmeden görünen kısmını 2 katına çıkarmıştır.\n\nBuna göre ekranda açının ölçüsü kaç derece görünür?",
    "gorsel": "gorseller/T103.png",
    "uyaran": "ekran görüntüsü",
    "secenekler": [
-    "UTS açısının ölçüsü 30°'dir.",
-    "Ölçülen açının köşesi T noktasıdır.",
-    "Ölçülen açı dar açıdır.",
-    "TSU açısının ölçüsü 30°'dir."
+    "15°",
+    "30°",
+    "60°",
+    "90°"
    ],
-   "cevap": "D",
-   "ilke": "Açı adlandırılırken köşe harfi ortaya yazılır.",
-   "veri": "Köşe T; TSU'nun köşesi S olur.",
-   "sonuc": "TSU ifadesi yanlış.",
+   "cevap": "B",
+   "ilke": "Açı ölçerken açıölçerin merkezi köşeye, 0 çizgisi bir kola yerleştirilir; diğer kol, 0'ın bulunduğu ölçekten okunur.",
+   "veri": "",
+   "sonuc": "Açının ölçüsü kolların uzunluğuna değil aralarındaki açıklığa bağlıdır; 30° kalır.",
    "celdiriciler": {
-    "A": "Doğru ifade: m(UTS) = m(STU).",
-    "B": "Doğru ifade.",
-    "C": "Doğru ifade."
+    "A": "Kol uzadıkça açının küçüldüğünü sanır.",
+    "C": "Kolun uzunluğuyla birlikte açının da ikiye katlandığını sanır.",
+    "D": "Kol uzayınca açının dik olacağını sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.3 Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme",
    "beceri": "gösterim",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · olumsuz kök · orta · MAT.5.3.3",
-   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak"
+   "kaynak": "Program MAT.5.3.3 · Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme — dayanak",
+   "kurgu": "KG2",
+   "baglam_alani": "geometri yazılımı",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 104,

@@ -41,33 +41,37 @@
   {
    "no": 2,
    "mantik": "K4",
-   "kalip": "hesaplamalı",
+   "kalip": "bağlam+hesaplamalı",
    "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekilde d ve e doğruları kesişmektedir. Oluşan açılardan birinin ölçüsü 50°'dir.\n<b>Buna göre 1 numaralı açının ölçüsü kaç derecedir?</b>",
+   "kok": "Kesişen d ve e doğrularının oluşturduğu açılardan birinin ölçüsü 50° olarak verilmiştir. Diğer üç açı numaralandırılmıştır.\n\nBuna göre 1 numaralı açı, ölçüsü verilen açıdan kaç derece büyüktür?",
    "gorsel": "gorseller/M534_G16.png",
    "uyaran": "şema",
    "secenekler": [
+    "0°",
     "40°",
-    "50°",
-    "130°",
-    "140°"
+    "80°",
+    "130°"
    ],
    "cevap": "C",
-   "ilke": "Yan yana (komşu) iki açı bir doğru açı oluşturur; toplamları 180°'dir.",
-   "veri": "1 ile 50° yan yana.",
-   "sonuc": "180 − 50 = 130°",
+   "ilke": "Kesişen iki doğruda karşı karşıya duran açılar eşittir, yan yana duran iki açının toplamı 180°'dir.",
+   "veri": "",
+   "sonuc": "1 numaralı açı 180° − 50° = 130°'dir. 130° − 50° = 80°.",
    "celdiriciler": {
-    "B": "Konum yanılgısı: yan yana açıyı karşı karşıya sanmak.",
-    "A": "İşlem hatası: 90'dan çıkarmak.",
-    "D": "İşlem hatası: 180'den 40 çıkarmak."
+    "A": "1 numaralı açının verilen açıya eşit olduğunu sanır.",
+    "B": "Yan yana iki açının toplamını 90° alıp sonucu yazar.",
+    "D": "Fark yerine 1 numaralı açının ölçüsünü yazar."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "çıkarım",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · hesaplamalı · orta · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "kesişen doğrular",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 3,
@@ -103,183 +107,177 @@
   {
    "no": 4,
    "mantik": "K6",
-   "kalip": "eşleştirme",
+   "kalip": "bağlam+eşleştirme",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "eşleştirme",
-   "kok": "Bir öğretmen, panolara doğruların birbirine göre durumlarını gösteren dört çizim asmıştır.\n<b>Buna göre panolar ve açıklamaları hangi seçenekte doğru eşleştirilmiştir?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Dört panoda birer yol planı doğrularla gösterilmiştir. Belediye, önce yolları hiç kesişmeyen planı, sonra yalnız iki yolu olan ve bunları dik kesişen planı seçecektir.\n\nBuna göre belediye sırasıyla hangi panolardaki planları seçer?",
    "gorsel": "gorseller/M534_G14.png",
    "uyaran": "şema",
-   "secenek_sutun": [
-    "I",
-    "II",
-    "III",
-    "IV"
-   ],
    "secenekler": [
-    [
-     "Kesişen",
-     "Paralel",
-     "Dik kesişen",
-     "Bir noktada kesişen üç doğru"
-    ],
-    [
-     "Paralel",
-     "Dik kesişen",
-     "Kesişen",
-     "Bir noktada kesişen üç doğru"
-    ],
-    [
-     "Paralel",
-     "Kesişen",
-     "Dik kesişen",
-     "Bir noktada kesişen üç doğru"
-    ],
-    [
-     "Paralel",
-     "Kesişen",
-     "Bir noktada kesişen üç doğru",
-     "Dik kesişen"
-    ]
+    "I ve II",
+    "I ve III",
+    "I ve IV",
+    "II ve III"
    ],
-   "cevap": "C",
-   "ilke": "Paralel doğrular kesişmez; dik kesişende dik açı vardır.",
-   "veri": "I paralel, II kesişen, III dik, IV üç doğru bir noktada.",
-   "sonuc": "Paralel, kesişen, dik, üçlü",
+   "cevap": "B",
+   "ilke": "Paralel doğrular uzatılsa da kesişmez; aralarındaki uzaklık her yerde aynıdır.",
+   "veri": "",
+   "sonuc": "I. panoda doğrular paraleldir. III. panoda iki doğru dik kesişir.",
    "celdiriciler": {
-    "A": "Kavram yanılgısı: paralel ile kesişeni karıştırmak.",
-    "B": "Kavram yanılgısı: dik açı işareti olmayanı dik sanmak.",
-    "D": "Sayma hatası: doğru sayısını karıştırmak."
+    "A": "Her kesişen yol çiftini dik sanır.",
+    "C": "Üç yolun kesiştiği planı dik kesişim sanır.",
+    "D": "Eğik kesişen yolların kesişmediğini sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "sınıflama",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · eşleştirme · orta · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "yol planı",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 5,
    "mantik": "K3",
-   "kalip": "olumsuz kök",
+   "kalip": "bağlam+olumsuz kök+öncüllü",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "Kareli kâğıda a, b ve c doğruları şekildeki gibi çizilmiştir.\n<b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Kareli kâğıda a, b ve c doğruları şekildeki gibi çizilmiştir. Ela bu doğrularla ilgili üç bilgi yazmıştır.\n\nI. a ve b doğruları uzatılsa da kesişmez.\nII. c doğrusu yalnız a doğrusunu keser.\nIII. c ile b doğrularının kesiştiği noktada dört açı oluşur.\n\nBuna göre Ela'nın yazdığı bilgilerden hangileri doğrudur?",
    "gorsel": "gorseller/M534_G03.png",
    "uyaran": "şema",
    "secenekler": [
-    "a ve b doğruları uzatılırsa bir noktada kesişir.",
-    "c doğrusu hem a hem de b doğrusunu keser.",
-    "c doğrusunun a doğrusunu kestiği noktada dört açı oluşur.",
-    "a ve b doğruları arasındaki uzaklık her yerde aynıdır."
+    "Yalnız I",
+    "Yalnız II",
+    "I ve III",
+    "II ve III"
    ],
-   "cevap": "A",
-   "ilke": "Paralel doğrular ne kadar uzatılsa da kesişmez.",
-   "veri": "a ve b aynı eğimde, paralel.",
-   "sonuc": "Kesişir ifadesi yanlış.",
+   "cevap": "C",
+   "ilke": "Paralel doğrular uzatılsa da kesişmez; aralarındaki uzaklık her yerde aynıdır.",
+   "veri": "",
+   "sonuc": "a ve b paraleldir (I doğru). c ikisini de keser (II yanlış). Her kesişimde dört açı oluşur (III doğru).",
    "celdiriciler": {
-    "B": "Doğru ifade: c iki doğruyu da kesmektedir.",
-    "C": "Doğru ifade: kesişen iki doğru dört açı oluşturur.",
-    "D": "Doğru ifade: a ∥ b."
+    "A": "Bir kesişim noktasında dört açı oluştuğunu görmez.",
+    "B": "c doğrusunun b doğrusunu da kestiğini fark etmez.",
+    "D": "Eğik çizilen a ve b doğrularının paralel olmadığını sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "çıkarım",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · olumsuz kök · orta · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG2",
+   "baglam_alani": "kareli kâğıt",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 6,
    "mantik": "K4",
-   "kalip": "hesaplamalı",
-   "zorluk": "kolay",
+   "kalip": "bağlam+hesaplamalı",
+   "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekilde üç doğru aynı noktadan geçmektedir. Oluşan açılar numaralandırılmıştır.\n<b>Buna göre birbirinin üzerine binmeyen kaç açı oluşmuştur?</b>",
+   "kok": "Bir aşçı, yuvarlak bir böreği şekildeki doğrular gibi aynı noktadan geçen üç düz kesimle dilimlemiştir. Ardından yine bu noktadan geçen bir düz kesim daha yapmıştır.\n\nBuna göre börek toplam kaç dilime ayrılmış olur?",
    "gorsel": "gorseller/M534_G04.png",
    "uyaran": "şema",
    "secenekler": [
-    "3",
     "4",
     "6",
+    "7",
     "8"
    ],
-   "cevap": "C",
-   "ilke": "Bir noktada kesişen üç doğru altı açı oluşturur.",
-   "veri": "Açılar 1–6.",
-   "sonuc": "6",
-   "celdiriciler": {
-    "A": "Sayma hatası: yalnız doğru sayısını saymak.",
-    "B": "Kavram aktarımı: iki doğruyla oluşan açı sayısını almak.",
-    "D": "Sayma hatası: fazladan saymak."
-   },
-   "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
-   "beceri": "listeleme",
-   "surum": 1,
-   "etiket": "5 · Matematik · hesaplamalı · kolay · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
-  },
-  {
-   "no": 7,
-   "mantik": "K7",
-   "kalip": "sıralama / karşılaştırma",
-   "zorluk": "orta",
-   "baglam": true,
-   "kok_tipi": "sıralama",
-   "kok": "Şekilde a ve b birbirine paralel doğrulardır. c doğrusu bu iki doğruyu kesmektedir. Oluşan açılar numaralandırılmıştır.\n<b>Buna göre aşağıdakilerden hangisi doğrudur?</b>",
-   "gorsel": "gorseller/M534_G05.png",
-   "uyaran": "şema",
-   "secenekler": [
-    "m(1) = m(2)",
-    "m(4) = m(5)",
-    "m(3) = m(8)",
-    "m(1) = m(5)"
-   ],
    "cevap": "D",
-   "ilke": "Paralel doğruları kesen doğruda aynı konumdaki açılar eşittir.",
-   "veri": "1 ve 5: kesişim noktalarında sağ üstteki dar açılar.",
-   "sonuc": "m(1) = m(5)",
+   "ilke": "Aynı noktadan geçen her doğru iki yöne uzadığı için iki yeni açı oluşturur.",
+   "veri": "",
+   "sonuc": "Üç doğru 6 açı oluşturur. Aynı noktadan geçen dördüncü doğru iki dilimi daha böler: 8.",
    "celdiriciler": {
-    "A": "Konum yanılgısı: yan yana dar ve geniş açıyı eşit sanmak.",
-    "B": "Konum yanılgısı: geniş açıyı dar açıyla eşlemek.",
-    "C": "Konum yanılgısı: dar açıyı geniş açıyla eşlemek."
-   },
-   "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
-   "beceri": "karşılaştırma",
-   "surum": 1,
-   "etiket": "5 · Matematik · sıralama / karşılaştırma · orta · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
-  },
-  {
-   "no": 8,
-   "mantik": "K4",
-   "kalip": "hesaplamalı",
-   "zorluk": "kolay",
-   "baglam": true,
-   "kok_tipi": "olumlu",
-   "kok": "Şekilde üç doğru çizilmiştir. Her iki doğru birbirini kesmektedir.\n<b>Buna göre doğruların kesiştiği farklı nokta sayısı kaçtır?</b>",
-   "gorsel": "gorseller/T008.png",
-   "uyaran": "şema",
-   "secenekler": [
-    "1",
-    "2",
-    "3",
-    "6"
-   ],
-   "cevap": "C",
-   "ilke": "Her ikisi kesişen ve aynı noktadan geçmeyen üç doğru üç noktada kesişir.",
-   "veri": "A, B, C.",
-   "sonuc": "3",
-   "celdiriciler": {
-    "A": "Kavram aktarımı: üç doğrunun hep tek noktada kesiştiğini sanmak.",
-    "B": "Sayma hatası: bir kesişimi atlamak.",
-    "D": "Sayma hatası: her noktayı iki kez saymak."
+    "A": "Yalnız yapılan kesimlerin sayısını yazar.",
+    "B": "Son kesimden önceki dilim sayısını yazar.",
+    "C": "Her kesimin bir dilim eklediğini sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "listeleme",
    "surum": 2,
-   "etiket": "5 · Matematik · hesaplamalı · kolay · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "etiket": "5 · Matematik · hesaplamalı · orta · MAT.5.3.4",
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG14",
+   "baglam_alani": "börek dilimleri",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
+  },
+  {
+   "no": 7,
+   "mantik": "K7",
+   "kalip": "bağlam+sıralama / karşılaştırma",
+   "zorluk": "orta",
+   "baglam": true,
+   "kok_tipi": "olumlu",
+   "kok": "Birbirine paralel a ve b doğrularını c doğrusu kesmektedir. Oluşan sekiz açı numaralandırılmıştır. 1 numaralı açının ölçüsü 55°'dir.\n\nBuna göre 8 numaralı açının ölçüsü kaç derecedir?",
+   "gorsel": "gorseller/M534_G05.png",
+   "uyaran": "şema",
+   "secenekler": [
+    "35°",
+    "55°",
+    "125°",
+    "145°"
+   ],
+   "cevap": "C",
+   "ilke": "Paralel iki doğruyu kesen doğru, iki kesişim noktasında aynı ölçülerde açılar oluşturur.",
+   "veri": "",
+   "sonuc": "5 numaralı açı 1 numaralı açıya eşittir: 55°. 8 numaralı açı onun yanındadır: 180° − 55° = 125°.",
+   "celdiriciler": {
+    "A": "Yan yana duran iki açının toplamını 90° alır.",
+    "B": "8 numaralı açının 1 numaralı açıya eşit olduğunu sanır.",
+    "D": "Önce 90°'ye tamamlar, sonra 180°'den çıkarır."
+   },
+   "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
+   "beceri": "karşılaştırma",
+   "surum": 2,
+   "etiket": "5 · Matematik · sıralama / karşılaştırma · orta · MAT.5.3.4",
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "paralel doğrular",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
+  },
+  {
+   "no": 8,
+   "mantik": "K4",
+   "kalip": "bağlam+hesaplamalı",
+   "zorluk": "orta",
+   "baglam": true,
+   "kok_tipi": "olumlu",
+   "kok": "Şekildeki üç doğru, üç düz yolu göstermektedir. Yolların her kesişim noktasına kavşak yapılacak ve her kavşağa 4 trafik lambası takılacaktır.\n\nBuna göre toplam kaç trafik lambası gerekir?",
+   "gorsel": "gorseller/T008.png",
+   "uyaran": "şema",
+   "secenekler": [
+    "4",
+    "8",
+    "12",
+    "24"
+   ],
+   "cevap": "C",
+   "ilke": "İki farklı doğru en çok bir noktada kesişir.",
+   "veri": "",
+   "sonuc": "Doğrular A, B ve C olmak üzere 3 noktada kesişir. 3 × 4 = 12.",
+   "celdiriciler": {
+    "A": "Bütün yolların tek noktada kesiştiğini düşünür.",
+    "B": "Kesişim noktalarından birini saymaz.",
+    "D": "Her kavşağı iki yol için iki kez sayar."
+   },
+   "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
+   "beceri": "listeleme",
+   "surum": 3,
+   "etiket": "5 · Matematik · hesaplamalı · orta · MAT.5.3.4",
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "kavşaklar",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 9,
@@ -367,33 +365,37 @@
   {
    "no": 11,
    "mantik": "K2",
-   "kalip": "tek doğru / en uygun",
-   "zorluk": "kolay",
+   "kalip": "bağlam+tek doğru / en uygun+uzun şıklı",
+   "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekilde bir demiryolunun ve onu kesen bir köy yolunun üstten görünüşü verilmiştir.\n<b>Buna göre demiryolunun iki rayı ile ilgili aşağıdakilerden hangisi doğrudur?</b>",
+   "kok": "Bir demiryolunun ve onu kesen köy yolunun üstten görünüşü verilmiştir. Makinist, trenin yoldan çıkmadan ilerleyebilmesi için iki rayın özel bir durumda döşendiğini anlatmaktadır.\n\nBuna göre rayların birbirine göre durumu ve gerekçesi hangisidir?",
    "gorsel": "gorseller/M534_G09.png",
    "uyaran": "şema",
    "secenekler": [
-    "Raylar paraleldir; çünkü aralarındaki uzaklık her yerde aynıdır ve uzatılsalar da kesişmezler.",
-    "Raylar kesişir; çünkü köy yolu ikisini de kesmektedir.",
-    "Raylar diktir; çünkü traversler raylara dik yerleştirilmiştir.",
-    "Raylar arasında bir açı oluşur; çünkü iki çizgi yan yanadır."
+    "Paraleldir; çünkü aralarındaki uzaklık her yerde aynıdır.",
+    "Kesişir; çünkü köy yolu iki rayın da üzerinden geçer.",
+    "Diktir; çünkü tahtalar raylara dik yerleştirilmiştir.",
+    "Kesişir; çünkü raylar uzakta birleşiyor gibi görünür."
    ],
    "cevap": "A",
-   "ilke": "Paralel doğrular kesişmez, açı oluşturmaz.",
-   "veri": "Raylar arası uzaklık sabit.",
-   "sonuc": "Paralel",
+   "ilke": "Paralel doğrular uzatılsa da kesişmez; aralarındaki uzaklık her yerde aynıdır.",
+   "veri": "",
+   "sonuc": "Raylar arasındaki uzaklık değişmez ve raylar kesişmez; paraleldir.",
    "celdiriciler": {
-    "B": "Kavram yanılgısı: üçüncü doğrunun kesmesini iki doğrunun kesişmesi sanmak.",
-    "C": "Kavram yanılgısı: travers–ray ilişkisini ray–ray ilişkisi sanmak.",
-    "D": "Kavram yanılgısı: paralel doğrular arasında açı oluştuğunu sanmak."
+    "B": "Üçüncü bir yolun kesmesini rayların kesişmesi sanır.",
+    "C": "Tahtaların durumunu rayların durumu sanır.",
+    "D": "Göz yanılmasını gerçek bir kesişme sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "modelleme",
-   "surum": 1,
-   "etiket": "5 · Matematik · tek doğru / en uygun · kolay · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · tek doğru / en uygun · orta · MAT.5.3.4",
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG18",
+   "baglam_alani": "demiryolu",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 12,
@@ -481,33 +483,37 @@
   {
    "no": 14,
    "mantik": "K2",
-   "kalip": "tek doğru / en uygun",
-   "zorluk": "kolay",
+   "kalip": "bağlam+tek doğru / en uygun+öncüllü",
+   "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekilde bir pencerenin çerçevesi ve çıtaları görülmektedir. Çıtalar doğru olarak düşünülmektedir.\n<b>Buna göre aşağıdakilerden hangisi doğrudur?</b>",
+   "kok": "Şekilde bir pencerenin çerçevesi ve çıtaları görülmektedir. Çıtalar doğru olarak düşünülmektedir.\n\nI. Yatay çıta, dikey çıtaları dik keser.\nII. İki dikey çıta birbirine paraleldir.\nIII. Yatay çıta, dikey çıtalara paraleldir.\n\nBuna göre yukarıdakilerden hangileri doğrudur?",
    "gorsel": "gorseller/M534_G12.png",
    "uyaran": "şema",
    "secenekler": [
-    "Yatay çıta, dikey çıtalara diktir; iki dikey çıta birbirine paraleldir.",
-    "İki dikey çıta birbirine diktir.",
-    "Yatay çıta ile dikey çıtalar birbirine paraleldir.",
-    "Çıtalar arasında hiç açı oluşmaz."
+    "Yalnız II",
+    "Yalnız III",
+    "I ve II",
+    "I ve III"
    ],
-   "cevap": "A",
-   "ilke": "Dik kesişen doğrular dik açı oluşturur; paraleller kesişmez.",
-   "veri": "İki dikey çıta, bir yatay çıta.",
-   "sonuc": "Yatay–dikey dik, dikeyler paralel.",
+   "cevap": "C",
+   "ilke": "Dik doğrular kesiştiğinde oluşan dört açının her biri 90°'dir.",
+   "veri": "",
+   "sonuc": "Yatay çıta dikey çıtalarla 90° açı yapar. İki dikey çıta kesişmez, paraleldir.",
    "celdiriciler": {
-    "B": "Kavram yanılgısı: paralel doğruları dik sanmak.",
-    "C": "Kavram yanılgısı: dik doğruları paralel sanmak.",
-    "D": "Kavram yanılgısı: kesişen çıtalarda açı oluşmadığını sanmak."
+    "A": "Çıtaların kesiştiği yerde dik açı oluştuğunu görmez.",
+    "B": "Kesişen çıtaları paralel sanır.",
+    "D": "Dik kesişen çıtaların aynı zamanda paralel olabileceğini sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "modelleme",
-   "surum": 1,
-   "etiket": "5 · Matematik · tek doğru / en uygun · kolay · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · tek doğru / en uygun · orta · MAT.5.3.4",
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG12",
+   "baglam_alani": "pencere",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 15,
@@ -574,33 +580,37 @@
   {
    "no": 17,
    "mantik": "K3",
-   "kalip": "olumsuz kök",
-   "zorluk": "kolay",
+   "kalip": "bağlam+olumsuz kök",
+   "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "Kareli kâğıda p ve r doğruları şekildeki gibi çizilmiştir.\n<b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Kareli kâğıda çizilen p ve r doğruları dik kesişmektedir. Can, p doğrusunu yerinde bırakıp r doğrusunu kesişim noktası etrafında 20° döndürüyor.\n\nBuna göre oluşan yan yana iki açının ölçüleri aşağıdakilerden hangisidir?",
    "gorsel": "gorseller/M534_G18.png",
    "uyaran": "şema",
    "secenekler": [
-    "p ve r'nin oluşturduğu açılardan en az biri dar açıdır.",
-    "p ve r doğruları birbirine diktir.",
-    "p ve r'nin oluşturduğu dört açı birbirine eşittir.",
-    "p ve r'nin oluşturduğu yan yana iki açının toplamı 180°'dir."
+    "70° ve 110°",
+    "20° ve 160°",
+    "70° ve 70°",
+    "90° ve 90°"
    ],
    "cevap": "A",
-   "ilke": "Dik doğrular eğik çizilse de dört dik açı oluşturur.",
-   "veri": "Dik açı işareti var.",
-   "sonuc": "Dar açı ifadesi yanlış.",
+   "ilke": "Dik doğrular kesiştiğinde oluşan dört açının her biri 90°'dir.",
+   "veri": "",
+   "sonuc": "Açılardan biri 90° − 20° = 70°, yanındaki 90° + 20° = 110° olur. Toplamları 180°'dir.",
    "celdiriciler": {
-    "B": "Doğru ifade: dik açı işareti var.",
-    "C": "Doğru ifade: dört açı da 90°.",
-    "D": "Doğru ifade."
+    "B": "Döndürme miktarını açılardan biri sanır.",
+    "C": "Yan yana duran iki açının da küçüldüğünü sanır.",
+    "D": "Döndürünce açıların değişmediğini sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "çıkarım",
-   "surum": 1,
-   "etiket": "5 · Matematik · olumsuz kök · kolay · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · olumsuz kök · orta · MAT.5.3.4",
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "kareli kâğıt",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 18,
@@ -675,66 +685,70 @@
   {
    "no": 20,
    "mantik": "K15",
-   "kalip": "eksik veri / yeterlilik",
-   "zorluk": "zor",
-   "baglam": false,
+   "kalip": "bağlam+eksik veri / yeterlilik",
+   "zorluk": "orta",
+   "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kesişen iki doğrunun oluşturduğu dört açıdan biri A açısıdır.\n<b>A açısının ölçüsünü bulmak için aşağıdaki bilgilerden hangisi tek başına yeterlidir?</b>",
+   "kok": "Bir marangoz, çapraz çakılan iki tahtanın oluşturduğu dört açıdan birini A harfiyle işaretlemiştir. A açısının ölçüsünü, açıya dokunmadan hesaplamak istemektedir.\n\nBuna göre aşağıdaki bilgilerden hangisi tek başına yeterlidir?",
    "uyaran": "yok",
    "secenekler": [
-    "Doğrulardan birinin yatay çizildiği",
-    "A açısının yanındaki açılardan birinin ölçüsünün 70° olduğu",
-    "Dört açının ikisinin dar açı olduğu",
-    "Doğruların uzunluklarının eşit olduğu"
+    "A açısının yanındaki açının ölçüsü 70°'dir.",
+    "Tahtalardan biri yere paralel çakılmıştır.",
+    "Dört açıdan ikisi dar, ikisi geniş açıdır.",
+    "İki tahtanın uzunlukları birbirine eşittir."
    ],
-   "cevap": "B",
-   "ilke": "Yan yana açıların toplamı 180°.",
-   "veri": "180 − 70 = 110.",
-   "sonuc": "Komşu açının ölçüsü yeterlidir.",
+   "cevap": "A",
+   "ilke": "Kesişen iki doğruda karşı karşıya duran açılar eşittir, yan yana duran iki açının toplamı 180°'dir.",
+   "veri": "",
+   "sonuc": "Yan yana iki açının toplamı 180°'dir. A = 180° − 70° = 110° bulunur.",
    "celdiriciler": {
-    "A": "İlgisiz veri: konum ölçüyü belirlemez.",
-    "C": "Eksik veri: dar açının ölçüsü bilinmiyor.",
-    "D": "Kavram yanılgısı: doğruların uzunluğu yoktur."
+    "B": "Tek tahtanın konumunun açıyı belirlediğini sanır.",
+    "C": "Açı türünü bilmenin ölçüyü vereceğini sanır.",
+    "D": "Uzunlukların açının ölçüsünü belirlediğini sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "yeterlilik değerlendirme",
-   "surum": 1,
-   "etiket": "5 · Matematik · eksik veri / yeterlilik · zor · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · eksik veri / yeterlilik · orta · MAT.5.3.4",
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG9",
+   "baglam_alani": "çapraz tahtalar",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 21,
    "mantik": "K11",
-   "kalip": "tahmin-sınama",
+   "kalip": "bağlam+tahmin-sınama",
    "zorluk": "zor",
-   "baglam": false,
+   "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kesişen iki doğrunun oluşturduğu yan yana iki açıdan birinin ölçüsü, diğerinin ölçüsünün 4 katıdır.\n<b>Buna göre büyük açının ölçüsü kaç derecedir?</b>",
+   "kok": "Bir bahçede iki düz yol kesişmektedir. Yolların oluşturduğu yan yana iki açıdan birinin ölçüsü, diğerinin ölçüsünün 4 katıdır.\n\nBuna göre bu açılardan büyük olanı kaç derecedir?",
    "uyaran": "yok",
    "secenekler": [
-    "120°",
+    "36°",
+    "45°",
     "135°",
-    "144°",
-    "150°"
+    "144°"
    ],
-   "cevap": "C",
-   "ilke": "Yan yana açıların toplamı 180°; çiftler denenir.",
-   "veri": "36 + 144 = 180, 144 = 4 × 36.",
-   "sonuc": "144°",
+   "cevap": "D",
+   "ilke": "Kesişen iki doğruda karşı karşıya duran açılar eşittir, yan yana duran iki açının toplamı 180°'dir.",
+   "veri": "",
+   "sonuc": "Küçük açı 1, büyük açı 4 parçadır. 180° ÷ 5 = 36°; 4 × 36° = 144°.",
    "celdiriciler": {
-    "A": "Deneme hatası: 30 ve 120 çiftinin toplamının 150 olduğunu denetlememek.",
-    "B": "Deneme hatası: 45 ve 135 çiftinde 135'in 45'in 3 katı olduğunu görmemek.",
-    "D": "Deneme hatası: 30 ve 150 çiftinde 5 kat olduğunu görmemek."
+    "A": "Büyük yerine küçük açıyı yazar.",
+    "B": "180°'yi 5 yerine 4 eşit parçaya böler.",
+    "C": "Küçük açıyı 45° bulup 180°'den çıkarır."
    },
-   "coz_adim": [
-    "30 + 120 = 150 ✗",
-    "36 + 144 = 180 ve 144 = 4 × 36 ✓"
-   ],
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "tahmin-sınama",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · tahmin-sınama · zor · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG6",
+   "baglam_alani": "bahçe yolları",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 22,
@@ -833,11 +847,11 @@
   {
    "no": 24,
    "mantik": "K14",
-   "kalip": "görsel seçenek",
-   "zorluk": "kolay",
+   "kalip": "bağlam+görsel seçenek",
+   "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "görsel seçenek",
-   "kok": "Öğretmen, dört panoya doğrular çizmiştir.\n<b>Buna göre birbirine paralel iki doğru hangi panodadır?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Bir ressam, tablosunda hiç kesişmeyecek biçimde iki düz çizgi kullanacaktır. Bunun için dört panodaki doğru çizimlerinden birini örnek almak istemektedir.\n\nBuna göre ressam hangi numaralı panoyu örnek almalıdır?",
    "gorsel": "gorseller/M534_G30.png",
    "uyaran": "şema",
    "secenekler": [
@@ -847,19 +861,23 @@
     "IV"
    ],
    "cevap": "C",
-   "ilke": "Paralel doğrular aynı yönde uzanır, hiç kesişmez.",
-   "veri": "III'te iki düşey doğru.",
-   "sonuc": "III",
+   "ilke": "Paralel doğrular uzatılsa da kesişmez; aralarındaki uzaklık her yerde aynıdır.",
+   "veri": "",
+   "sonuc": "III. panodaki iki doğrunun arasındaki uzaklık her yerde aynıdır; doğrular paraleldir.",
    "celdiriciler": {
-    "A": "Kavram yanılgısı: dik kesişen doğruları seçmek.",
-    "B": "Görsel yanılgı: uzatılınca kesişecek doğruları paralel sanmak.",
-    "D": "Kavram yanılgısı: kesişen doğruları seçmek."
+    "A": "Dik kesişen doğruları paralel sanır.",
+    "B": "Uzatılınca kesişecek doğruları paralel sanır.",
+    "D": "Çapraz duran doğruların kesişmediğini sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "sınıflama",
-   "surum": 1,
-   "etiket": "5 · Matematik · görsel seçenek · kolay · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · görsel seçenek · orta · MAT.5.3.4",
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "resim çizimi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 25,
@@ -1082,33 +1100,37 @@
   {
    "no": 31,
    "mantik": "K3",
-   "kalip": "olumsuz kök",
+   "kalip": "bağlam+olumsuz kök+öncüllü",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "Kareli kâğıda a, b, c ve d doğruları şekildeki gibi çizilmiştir.\n<b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Kareli kâğıtta a, b, c ve d doğruları bir mahalledeki dört yolu göstermektedir. Postacı yollarla ilgili üç not almıştır.\n\nI. d yolu, a yoluna paraleldir.\nII. a ve c yolları hiç kesişmez.\nIII. b yolu, a ve c yollarını dik keser.\n\nBuna göre postacının notlarından hangileri doğrudur?",
    "gorsel": "gorseller/M534_G27.png",
    "uyaran": "şema",
    "secenekler": [
-    "a ve c doğruları birbirine paraleldir.",
-    "b doğrusu a doğrusuna diktir.",
-    "d doğrusu b doğrusunu keser.",
-    "d doğrusu a doğrusuna paraleldir."
+    "Yalnız II",
+    "Yalnız III",
+    "I ve II",
+    "II ve III"
    ],
    "cevap": "D",
-   "ilke": "Eğik doğru, düşey ve yatay doğruları keser.",
-   "veri": "d eğik.",
-   "sonuc": "d ∥ a ifadesi yanlış.",
+   "ilke": "Paralel doğrular uzatılsa da kesişmez; aralarındaki uzaklık her yerde aynıdır.",
+   "veri": "",
+   "sonuc": "a ve c dikey, paraleldir. b yatay, ikisine diktir. d eğiktir ve a ile kesişir.",
    "celdiriciler": {
-    "A": "Doğru ifade: ikisi de düşey.",
-    "B": "Doğru ifade: yatay ile düşey dik.",
-    "C": "Doğru ifade."
+    "A": "Dikey ve yatay yolların dik kesiştiğini görmez.",
+    "B": "a ve c yollarının uzatılınca kesişeceğini sanır.",
+    "C": "Eğik olan d yolunu a yoluna paralel sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "çıkarım",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · olumsuz kök · orta · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "mahalle yolları",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 32,
@@ -1227,33 +1249,37 @@
   {
    "no": 35,
    "mantik": "K2",
-   "kalip": "tek doğru / en uygun",
+   "kalip": "bağlam+tek doğru / en uygun+uzun şıklı",
    "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekilde bir tenis kortunun üstten görünüşü verilmiştir. Kort çizgileri doğru olarak düşünülmektedir.\n<b>Buna göre aşağıdakilerden hangisi doğrudur?</b>",
+   "kok": "Bir görevli, üstten görünüşü verilen tenis kortunun dış kenar çizgilerini yeniden boyayacaktır. Boyamadan önce çizgilerin birbirine göre durumunu not etmektedir.\n\nBuna göre görevlinin notu aşağıdakilerden hangisi olmalıdır?",
    "gorsel": "gorseller/M534_G33.png",
    "uyaran": "şema",
    "secenekler": [
-    "Kortun uzun kenar çizgileri birbirine diktir.",
-    "Kortun iki uzun kenar çizgisi birbirine paraleldir ve kortun kısa kenar çizgileri bu çizgilere diktir.",
-    "Kortun ortasındaki çizgi kenar çizgilerinin hepsine paraleldir.",
-    "Kortta birbirini kesen hiçbir çizgi yoktur."
+    "İki uzun kenar birbirine dik, kısa kenarlar paraleldir.",
+    "Uzun kenarlar ile kısa kenarlar birbirine paraleldir.",
+    "İki uzun kenar uzatılırsa bir noktada kesişir.",
+    "İki uzun kenar paraleldir, kısa kenarlar onlara diktir."
    ],
-   "cevap": "B",
-   "ilke": "Dikdörtgen biçimli kortta karşılıklı kenarlar paralel, komşu kenarlar diktir.",
-   "veri": "Kort çizgileri.",
-   "sonuc": "İlk seçenek.",
+   "cevap": "D",
+   "ilke": "Dik doğrular kesiştiğinde oluşan dört açının her biri 90°'dir.",
+   "veri": "",
+   "sonuc": "Dikdörtgen biçimli kortta karşılıklı kenarlar paralel, komşu kenarlar diktir.",
    "celdiriciler": {
-    "A": "Kavram yanılgısı: paralel kenarları dik sanmak.",
-    "C": "Kavram yanılgısı: dik ve paralel çizgileri ayırt edememek.",
-    "D": "Veri okuma hatası: kesişen çizgileri görmemek."
+    "A": "Karşılıklı kenarların durumunu dik sanır.",
+    "B": "Köşede kesişen çizgileri paralel sanır.",
+    "C": "Paralel çizgilerin uzatılınca kesiştiğini sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "modelleme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · tek doğru / en uygun · orta · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG12",
+   "baglam_alani": "tenis kortu",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 36,
@@ -1289,33 +1315,37 @@
   {
    "no": 37,
    "mantik": "K4",
-   "kalip": "hesaplamalı",
-   "zorluk": "orta",
+   "kalip": "bağlam+hesaplamalı",
+   "zorluk": "zor",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekilde d, e ve f doğruları üç farklı noktada kesişmektedir.\n<b>Buna göre bu kesişim noktalarında birbirinin üzerine binmeyen toplam kaç açı oluşur?</b>",
+   "kok": "Şekilde d, e ve f doğruları üç farklı noktada kesişmektedir. Ayşe, d doğrusuna paralel olan ve bu üç noktadan geçmeyen bir g doğrusu çiziyor.\n\nBuna göre dört doğrunun kesiştiği farklı nokta sayısı kaç olur?",
    "gorsel": "gorseller/M534_G35.png",
    "uyaran": "şema",
    "secenekler": [
     "3",
-    "6",
-    "9",
-    "12"
+    "4",
+    "5",
+    "6"
    ],
-   "cevap": "D",
-   "ilke": "Her kesişim noktasında dört açı oluşur.",
-   "veri": "3 nokta × 4 açı.",
-   "sonuc": "12",
+   "cevap": "C",
+   "ilke": "Paralel doğrular uzatılsa da kesişmez; aralarındaki uzaklık her yerde aynıdır.",
+   "veri": "",
+   "sonuc": "g, d'ye paralel olduğu için onu kesmez; e ve f doğrularını birer noktada keser. 3 + 2 = 5.",
    "celdiriciler": {
-    "B": "Kavram aktarımı: üç doğru tek noktada kesişiyormuş gibi saymak.",
-    "C": "Sayma hatası: her noktada üç açı saymak.",
-    "A": "Sayma hatası: yalnız nokta sayısını yazmak."
+    "A": "g doğrusunun hiçbir doğruyu kesmediğini sanır.",
+    "B": "g doğrusunun yalnız bir doğruyu kestiğini sanır.",
+    "D": "g doğrusunun d doğrusunu da kestiğini sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "listeleme",
-   "surum": 1,
-   "etiket": "5 · Matematik · hesaplamalı · orta · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · hesaplamalı · zor · MAT.5.3.4",
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "kesişen doğrular",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 38,
@@ -1444,11 +1474,11 @@
   {
    "no": 42,
    "mantik": "K14",
-   "kalip": "görsel seçenek",
+   "kalip": "bağlam+görsel seçenek",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "görsel seçenek",
-   "kok": "Dört panoya üçer doğru çizilmiştir.\n<b>Buna göre üç doğrunun tam olarak iki farklı noktada kesiştiği pano hangisidir?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Dört panoya üçer yolun planı doğrularla çizilmiştir. Mühendis, yolların tam olarak iki farklı noktada kesiştiği planı seçecek ve bu noktalara birer köprü yapacaktır.\n\nBuna göre mühendis hangi panodaki planı seçmelidir?",
    "gorsel": "gorseller/T042.png",
    "uyaran": "şema",
    "secenekler": [
@@ -1458,19 +1488,23 @@
     "IV"
    ],
    "cevap": "C",
-   "ilke": "İki paralel doğruyu kesen üçüncü doğru iki noktada keser.",
-   "veri": "I: 0, II: 1, III: 2, IV: 3 nokta.",
-   "sonuc": "III",
+   "ilke": "Paralel doğrular uzatılsa da kesişmez; aralarındaki uzaklık her yerde aynıdır.",
+   "veri": "",
+   "sonuc": "I: 0, II: 1, III: 2, IV: 3 kesişim noktası vardır.",
    "celdiriciler": {
-    "A": "Kavram yanılgısı: paralel doğruların kesiştiğini sanmak.",
-    "B": "Sayma hatası: tek noktada kesişmeyi seçmek.",
-    "D": "Sayma hatası: üç noktada kesişmeyi seçmek."
+    "A": "Paralel üç yolun iki yerde kesiştiğini sanır.",
+    "B": "Üç yolun geçtiği tek noktayı iki nokta sayar.",
+    "D": "Üç kesişim noktasından birini görmez."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "sınıflama",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · görsel seçenek · orta · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "köprü planı",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 43,
@@ -1509,63 +1543,71 @@
   {
    "no": 44,
    "mantik": "K15",
-   "kalip": "eksik veri / yeterlilik",
+   "kalip": "bağlam+eksik veri / yeterlilik",
    "zorluk": "orta",
-   "baglam": false,
+   "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ali, kareli kâğıda çizdiği iki doğrunun birbirine paralel olup olmadığını anlamak istemektedir.\n<b>Buna göre aşağıdaki bilgilerden hangisi tek başına yeterlidir?</b>",
+   "kok": "Ali kareli kâğıda birbirinden farklı iki doğru çizmiştir. Bu doğruların paralel olup olmadığını, onları uzatmadan anlamak istemektedir.\n\nBuna göre aşağıdaki bilgilerden hangisi doğruların paralel olduğunu göstermeye yeter?",
    "uyaran": "yok",
    "secenekler": [
-    "İki doğrunun da kâğıdın ortasından geçmesi",
-    "İki doğrunun da 5 kare uzunluğunda çizilmesi",
-    "İki doğrunun da eğik çizilmesi",
-    "İki doğrunun da her 2 kare sağa gidişte 1 kare yukarı çıkması"
+    "İkisi de kâğıdın orta noktasının yakınından geçer.",
+    "İkisi de 5 kare uzunluğunda çizilmiştir.",
+    "İkisi de yatay değil eğik çizilmiştir.",
+    "İkisi de 2 kare sağa giderken 1 kare yukarı çıkar."
    ],
    "cevap": "D",
-   "ilke": "Kareli kâğıtta aynı yönde ilerleyen doğrular paraleldir.",
-   "veri": "Aynı eğim.",
-   "sonuc": "İlk seçenek.",
+   "ilke": "Paralel doğrular uzatılsa da kesişmez; aralarındaki uzaklık her yerde aynıdır.",
+   "veri": "",
+   "sonuc": "Aynı miktarda sağa giderken aynı miktarda yükselen iki farklı doğru kesişmez.",
    "celdiriciler": {
-    "A": "İlgisiz veri.",
-    "B": "Kavram yanılgısı: doğruların uzunluğu yoktur.",
-    "C": "Eksik veri: eğik doğrular farklı yönlerde olabilir."
+    "A": "Birbirine yakın doğruların paralel olduğunu sanır.",
+    "B": "Çizilen uzunluğun eşit olmasını yeterli sanır.",
+    "C": "Eğik olan her iki doğruyu paralel sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "yeterlilik değerlendirme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · eksik veri / yeterlilik · orta · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG9",
+   "baglam_alani": "kareli kâğıt",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 45,
    "mantik": "K10",
-   "kalip": "hata bulma",
+   "kalip": "bağlam+hata bulma",
    "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Berk, şekildeki kesişen d ve e doğrularını inceleyerek \"Kesişen iki doğrunun oluşturduğu dört açının ölçüleri toplamı 180°'dir.\" demiştir.\n<b>Berk'in hatası ve doğrusu aşağıdakilerden hangisidir?</b>",
+   "kok": "Berk, kesişen d ve e doğrularını inceleyip \"Oluşan dört açının toplamı 180°'dir.\" demiştir. Öğretmeni bu cümlenin yanlış olduğunu söylemiş ve doğru toplamı sormuştur.\n\nBuna göre doğru toplam ve gerekçesi hangisidir?",
    "gorsel": "gorseller/T045.png",
    "uyaran": "şema",
    "secenekler": [
-    "Dört açının toplamı 360°'dir; çünkü yan yana iki açının toplamı 180°'dir ve böyle iki çift vardır.",
-    "Dört açının toplamı 90°'dir; çünkü açılardan biri dik açıdır.",
-    "Dört açının toplamı 140°'dir; çünkü iki tane 70°'lik açı vardır.",
-    "Berk haklıdır; çünkü d bir doğrudur ve doğru açı 180°'dir."
+    "360°; çünkü toplamı 180° olan iki açı çifti vardır.",
+    "140°; çünkü iki tane 70°'lik açı vardır.",
+    "220°; çünkü iki tane 110°'lik açı vardır.",
+    "250°; çünkü 70°'ye bir doğru açı eklenir."
    ],
    "cevap": "A",
-   "ilke": "Dört açı iki doğru açıya ayrılır.",
-   "veri": "70 + 110 + 70 + 110 = 360.",
-   "sonuc": "360°",
+   "ilke": "Kesişen iki doğruda karşı karşıya duran açılar eşittir, yan yana duran iki açının toplamı 180°'dir.",
+   "veri": "",
+   "sonuc": "Yan yana iki açının toplamı 180°'dir. İki çift 360° eder: 70 + 110 + 70 + 110 = 360.",
    "celdiriciler": {
-    "B": "Kavram yanılgısı: açıları dik sanmak.",
-    "C": "Eksik işlem: yalnız iki açıyı toplamak.",
-    "D": "Eksik değerlendirme: doğrunun iki yanındaki açıları birlikte saymamak."
+    "B": "Yalnız ölçüsü verilen açıyla eşini toplar.",
+    "C": "Yalnız büyük olan iki açıyı toplar.",
+    "D": "Bir açı ile 180°'yi toplamayı yeterli sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "hata ayıklama",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · hata bulma · orta · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG4",
+   "baglam_alani": "kesişen doğrular",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 46,
@@ -1663,11 +1705,11 @@
   {
    "no": 48,
    "mantik": "K6",
-   "kalip": "eşleştirme",
+   "kalip": "bağlam+eşleştirme",
    "zorluk": "orta",
-   "baglam": false,
-   "kok_tipi": "eşleştirme",
-   "kok": "Tabloda üç doğrunun birbirine göre dört farklı durumu verilmiştir.\n<b>Buna göre her durumda doğruların kesiştiği farklı nokta sayıları hangi seçenekte doğru verilmiştir?</b>",
+   "baglam": true,
+   "kok_tipi": "olumlu",
+   "kok": "Tabloda üç doğrunun birbirine göre dört farklı durumu anlatılmıştır. Nehir, her durumda doğruların kaç farklı noktada kesiştiğini a, b, c ve ç sırasıyla yazacaktır.\n\nBuna göre Nehir'in yazması gereken sayılar hangi seçenekte verilmiştir?",
    "tablo": {
     "baslik": [
      "Durum",
@@ -1693,92 +1735,74 @@
     ]
    },
    "uyaran": "tablo",
-   "secenek_sutun": [
-    "a",
-    "b",
-    "c",
-    "ç"
-   ],
    "secenekler": [
-    [
-     "0",
-     "1",
-     "2",
-     "3"
-    ],
-    [
-     "0",
-     "2",
-     "1",
-     "3"
-    ],
-    [
-     "3",
-     "2",
-     "1",
-     "0"
-    ],
-    [
-     "0",
-     "2",
-     "3",
-     "1"
-    ]
+    "0, 2, 1, 3",
+    "0, 1, 2, 3",
+    "0, 2, 3, 1",
+    "3, 2, 1, 0"
    ],
-   "cevap": "B",
-   "ilke": "Doğruların konumu kesişim sayısını belirler.",
-   "veri": "0, 2, 1, 3",
-   "sonuc": "0, 2, 1, 3",
+   "cevap": "A",
+   "ilke": "Paralel doğrular uzatılsa da kesişmez; aralarındaki uzaklık her yerde aynıdır.",
+   "veri": "",
+   "sonuc": "Paralel üç doğru kesişmez (0), b'de 2, aynı noktadan geçince 1, üçgen oluşunca 3 nokta vardır.",
    "celdiriciler": {
-    "A": "Eşleştirme hatası: b ile c'yi karıştırmak.",
-    "C": "Kavram yanılgısı: paralel doğruların kesiştiğini sanmak.",
-    "D": "Eşleştirme hatası: c ile ç'yi karıştırmak."
+    "B": "Üçüncü doğrunun paralel doğruları tek noktada kestiğini sanır.",
+    "C": "Tek noktadan geçen doğrular ile üçgen oluşturanları karıştırır.",
+    "D": "Paralel üç doğrunun üç noktada kesiştiğini sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "listeleme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · eşleştirme · orta · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "üç doğru",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 49,
    "mantik": "K10",
-   "kalip": "hata bulma",
+   "kalip": "bağlam+hata bulma",
    "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Elif, şekildeki kesişen iki doğrunun oluşturduğu açıları ölçmeden listelemiş ve \"30°, 150°, 30°, 160°\" yazmıştır.\n<b>Buna göre Elif'in listesiyle ilgili aşağıdakilerden hangisi doğrudur?</b>",
+   "kok": "Elif, kesişen iki doğrunun oluşturduğu dört açıyı ölçmeden tahmin etmiş ve sırayla \"30°, 150°, 30°, 160°\" yazmıştır. Öğretmeni, yazdığı açılardan birinin hatalı olduğunu söylemiştir.\n\nBuna göre hatalı açı ve gerekçesi hangi seçenekte doğru verilmiştir?",
    "gorsel": "gorseller/T049.png",
    "uyaran": "şema",
    "secenekler": [
-    "Son açı hatalıdır; 30°'lik açının yanındaki açılar eşit olduğu için son açı da 150° olmalıdır.",
-    "İkinci açı hatalıdır; 30°'lik açının yanındaki açı da 30° olmalıdır.",
-    "Liste doğrudur; açıların toplamı 370° olabilir.",
-    "Üçüncü açı hatalıdır; 30°'nin karşısındaki açı 150° olmalıdır."
+    "150°; çünkü yanındaki açı 30°'dir.",
+    "İkinci 30°; çünkü yanındaki açı 150°'dir.",
+    "İlk 30°; çünkü açılar 90° olmalıdır.",
+    "160°; çünkü karşısındaki açı 150°'dir."
    ],
-   "cevap": "A",
-   "ilke": "Karşı açılar eşit; yan açılar toplamı 180°.",
-   "veri": "30, 150, 30, 150.",
-   "sonuc": "Son açı 150° olmalı.",
+   "cevap": "D",
+   "ilke": "Kesişen iki doğruda karşı karşıya duran açılar eşittir, yan yana duran iki açının toplamı 180°'dir.",
+   "veri": "",
+   "sonuc": "Karşı karşıya duran açılar eşittir. Son açı, karşısındaki ikinci açı gibi 150° olmalıdır.",
    "celdiriciler": {
-    "B": "Konum yanılgısı: yan açıları eşit sanmak.",
-    "C": "İşlem hatası: dört açının toplamını denetlememek.",
-    "D": "Konum yanılgısı: karşı açıları bütünler sanmak."
+    "A": "Yan yana duran açıların eşit olduğunu sanır.",
+    "B": "Karşı karşıya duran açıların eşit olduğunu bilmez.",
+    "C": "Kesişen her iki doğrunun dik olduğunu sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "hata ayıklama",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · hata bulma · orta · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG4",
+   "baglam_alani": "açı tahmini",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 50,
    "mantik": "K4",
-   "kalip": "hesaplamalı",
+   "kalip": "bağlam+hesaplamalı",
    "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekilde d, e ve f doğruları bir noktada kesişmektedir. Oluşan açılardan ikisinin ölçüsü verilmiştir.\n<b>Buna göre \"?\" ile gösterilen açının ölçüsü kaç derecedir?</b>",
+   "kok": "Bir rüzgâr gülünün kanatları, bir noktada kesişen d, e ve f doğrularıyla gösterilmiştir. Kanatların arasındaki açılardan ikisinin ölçüsü bilinmektedir.\n\nBuna göre \"?\" ile gösterilen açının ölçüsü kaç derecedir?",
    "gorsel": "gorseller/T050.png",
    "uyaran": "şema",
    "secenekler": [
@@ -1788,50 +1812,58 @@
     "110°"
    ],
    "cevap": "B",
-   "ilke": "Doğru üzerindeki yan yana açıların toplamı 180°.",
-   "veri": "35 + 75 + ? = 180.",
-   "sonuc": "70°",
+   "ilke": "Kesişen iki doğruda karşı karşıya duran açılar eşittir, yan yana duran iki açının toplamı 180°'dir.",
+   "veri": "",
+   "sonuc": "d doğrusunun üst tarafındaki üç açının toplamı 180°'dir. 180° − (35° + 75°) = 70°.",
    "celdiriciler": {
-    "C": "Veri karışıklığı: verilen açıyı yazmak.",
-    "A": "Veri karışıklığı: verilen açıyı yazmak.",
-    "D": "İşlem hatası: 35 ile 75'i toplayıp sonucu ? açısı sanmak."
+    "A": "Bilinmeyen açıyı verilen mavi açıya eşit sanır.",
+    "C": "Bilinmeyen açıyı yanındaki açıya eşit sanır.",
+    "D": "Verilen iki açıyı toplar, 180°'den çıkarmaz."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "çıkarım",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · hesaplamalı · orta · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "rüzgâr gülü",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 51,
    "mantik": "K7",
-   "kalip": "sıralama / karşılaştırma",
-   "zorluk": "zor",
+   "kalip": "bağlam+sıralama / karşılaştırma",
+   "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "sıralama",
-   "kok": "Şekilde üç doğru bir noktada kesişmektedir. Oluşan altı açı numaralandırılmıştır.\n<b>Buna göre aşağıdaki açı çiftlerinden hangisinin ölçüleri kesinlikle eşittir?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Şekildeki üç doğru bir noktada kesişmekte ve altı açı oluşturmaktadır. 1 numaralı açının ölçüsü 48°, 2 numaralı açının ölçüsü 72°'dir.\n\nBuna göre 6 numaralı açının ölçüsü kaç derecedir?",
    "gorsel": "gorseller/T051.png",
    "uyaran": "şema",
    "secenekler": [
-    "1 ve 2",
-    "2 ve 3",
-    "3 ve 4",
-    "1 ve 4"
+    "48°",
+    "60°",
+    "72°",
+    "120°"
    ],
-   "cevap": "D",
-   "ilke": "Karşı karşıya duran açılar eşittir.",
-   "veri": "1 ile 4 karşı karşıya.",
-   "sonuc": "1 ve 4",
+   "cevap": "B",
+   "ilke": "Kesişen iki doğruda karşı karşıya duran açılar eşittir, yan yana duran iki açının toplamı 180°'dir.",
+   "veri": "",
+   "sonuc": "3 numaralı açı 180° − (48° + 72°) = 60°'dir. 6 numaralı açı onun karşısındadır: 60°.",
    "celdiriciler": {
-    "A": "Konum yanılgısı: yan yana açıları eşit sanmak.",
-    "B": "Konum yanılgısı: yan yana açıları eşit sanmak.",
-    "C": "Konum yanılgısı: yan yana açıları eşit sanmak."
+    "A": "6 numaralı açıyı yanındaki 1 numaralı açıya eşit sanır.",
+    "C": "6 numaralı açının karşısındakini 2 numaralı açı sanır.",
+    "D": "48° ile 72°'yi toplar, 180°'den çıkarmaz."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "karşılaştırma",
-   "surum": 1,
-   "etiket": "5 · Matematik · sıralama / karşılaştırma · zor · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · sıralama / karşılaştırma · orta · MAT.5.3.4",
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "kesişen doğrular",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 52,
@@ -1944,71 +1976,72 @@
   {
    "no": 55,
    "mantik": "K12",
-   "kalip": "dallanmış ağaç",
+   "kalip": "bağlam",
    "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir oyun kartında, iki doğrunun birbirine göre durumuna göre adımlar izlenmektedir. Oyuncuya şekildeki p ve r doğruları verilmiştir.\n<b>Buna göre oyuncu hangi çıkışa ulaşır?</b>",
+   "kok": "Kareli kâğıtta p ve r doğruları dik kesişmektedir. Emir aynı kâğıda, p doğrusuna paralel olan yeni bir s doğrusu çizecektir.\n\nBuna göre s doğrusu ile r doğrusunun birbirine göre durumu nasıl olur?",
    "gorsel": "gorseller/M534_G18.png",
-   "belge": {
-    "baslik": "Oyun kartı",
-    "satirlar": [
-     "1. Doğrular paralel mi? Evet → Çıkış A · Hayır → 2. adım",
-     "2. Doğruların oluşturduğu açılar 90° mi? Evet → Çıkış B · Hayır → Çıkış C"
-    ]
-   },
    "uyaran": "şema",
    "secenekler": [
-    "Çıkış A",
-    "Çıkış B",
-    "Çıkış C",
-    "Hiçbir çıkışa ulaşamaz."
+    "Dik kesişirler.",
+    "Paralel olurlar.",
+    "Dik olmadan kesişirler.",
+    "Üst üste gelirler."
    ],
-   "cevap": "B",
-   "ilke": "Dik doğrular kesişir ve dik açı oluşturur.",
-   "veri": "p ⊥ r.",
-   "sonuc": "Çıkış B",
+   "cevap": "A",
+   "ilke": "Dik doğrular kesiştiğinde oluşan dört açının her biri 90°'dir.",
+   "veri": "",
+   "sonuc": "s, p ile aynı doğrultudadır. p, r'yi dik kestiği için s de r'yi dik keser.",
    "celdiriciler": {
-    "A": "Kavram yanılgısı: kesişen doğruları paralel sanmak.",
-    "C": "Görsel yanılgı: eğik çizilen dik doğruları dik saymamak.",
-    "D": "Algoritma hatası."
+    "B": "s'nin bütün doğrulara paralel olacağını sanır.",
+    "C": "Paralel doğruların r ile aynı açıyı yaptığını düşünmez.",
+    "D": "s ile r'nin aynı doğru olacağını sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "algoritma izleme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · dallanmış ağaç · orta · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "kareli kâğıt",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 56,
    "mantik": "K2",
-   "kalip": "tek doğru / en uygun",
-   "zorluk": "kolay",
+   "kalip": "bağlam+tek doğru / en uygun",
+   "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kareli kâğıda a, b ve c doğruları şekildeki gibi çizilmiştir.\n<b>Buna göre aşağıdakilerden hangisi doğrudur?</b>",
+   "kok": "Kareli kâğıtta a ve b doğruları iki direği, c doğrusu bu direklere bağlanan düz ipi göstermektedir. Usta, ipin direklere göre durumunu incelemektedir.\n\nBuna göre usta aşağıdaki sonuçlardan hangisine ulaşır?",
    "gorsel": "gorseller/M534_G19.png",
    "uyaran": "şema",
    "secenekler": [
-    "a ve b bir noktada kesişir.",
-    "a ve b paraleldir; c doğrusu ikisini de keser.",
-    "c doğrusu yalnız b doğrusunu keser.",
-    "c doğrusu a ve b doğrularına diktir."
+    "İp iki direği de keser ama direklere dik değildir.",
+    "İp iki direği de keser ve direklere diktir.",
+    "İp direklerden yalnız birini eğik olarak keser.",
+    "İp direklerden birine paralel, diğerine diktir."
    ],
-   "cevap": "B",
-   "ilke": "Paralel doğruları kesen doğru ikisini de keser.",
-   "veri": "a, b düşey; c eğik.",
-   "sonuc": "İlk seçenek.",
+   "cevap": "A",
+   "ilke": "Paralel doğrular uzatılsa da kesişmez; aralarındaki uzaklık her yerde aynıdır.",
+   "veri": "",
+   "sonuc": "a ve b dikey, paraleldir. c eğik olduğu için ikisini de keser, ancak dik kesmez.",
    "celdiriciler": {
-    "A": "Kavram yanılgısı: paralel doğruları kesişen sanmak.",
-    "C": "Görsel yanılgı: c'nin a'yı da kestiğini görmemek.",
-    "D": "Görsel yanılgı: eğik c'yi dik sanmak."
+    "B": "İpin eğik durduğunu fark etmez.",
+    "C": "c'nin iki direkten de geçtiğini görmez.",
+    "D": "Paralel iki direğin ipe göre farklı durduğunu sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "çıkarım",
-   "surum": 1,
-   "etiket": "5 · Matematik · tek doğru / en uygun · kolay · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · tek doğru / en uygun · orta · MAT.5.3.4",
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG12",
+   "baglam_alani": "direkler ve ip",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 57,
@@ -2060,64 +2093,72 @@
   {
    "no": 58,
    "mantik": "K3",
-   "kalip": "olumsuz kök",
+   "kalip": "bağlam+olumsuz kök",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "Şekilde a ve b birbirine paralel doğrulardır. c doğrusu bu iki doğruyu kesmektedir.\n<b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Birbirine paralel a ve b doğrularını c doğrusu kesmektedir. Oluşan sekiz açı numaralandırılmıştır. 2 numaralı açının ölçüsü 130°'dir.\n\nBuna göre 5 ve 7 numaralı açıların ölçüleri toplamı kaç derecedir?",
    "gorsel": "gorseller/M534_G05.png",
    "uyaran": "şema",
    "secenekler": [
-    "m(2) = m(5)",
-    "m(1) = m(7)",
-    "m(4) = m(6)",
-    "m(3) + m(4) = 180°"
+    "50°",
+    "100°",
+    "180°",
+    "260°"
    ],
-   "cevap": "A",
-   "ilke": "Dar açılar birbirine, geniş açılar birbirine eşittir.",
-   "veri": "Dar: 1, 3, 5, 7; geniş: 2, 4, 6, 8.",
-   "sonuc": "m(2) = m(5) yanlış.",
+   "cevap": "B",
+   "ilke": "Paralel iki doğruyu kesen doğru, iki kesişim noktasında aynı ölçülerde açılar oluşturur.",
+   "veri": "",
+   "sonuc": "1 numaralı açı 180° − 130° = 50°'dir. 5 ve 7 numaralı açılar da 50°'dir; toplam 100°.",
    "celdiriciler": {
-    "B": "Doğru ifade: ikisi de dar.",
-    "C": "Doğru ifade: ikisi de geniş.",
-    "D": "Doğru ifade: yan yana açılar."
+    "A": "Yalnız bir açının ölçüsünü yazar.",
+    "C": "5 ve 7 numaralı açıları yan yana sanır.",
+    "D": "İki açının da 130° olduğunu sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "çıkarım",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · olumsuz kök · orta · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "paralel doğrular",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 59,
    "mantik": "K2",
-   "kalip": "tek doğru / en uygun",
-   "zorluk": "kolay",
+   "kalip": "bağlam+tek doğru / en uygun",
+   "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekilde dik kesişen d ve e doğruları verilmiştir.\n<b>Buna göre aşağıdakilerden hangisi doğrudur?</b>",
+   "kok": "Dik kesişen d ve e doğrularının oluşturduğu açılardan biri dik açı sembolüyle işaretlenmiştir. Melek, işaretlenmeyen açıların ölçülerini toplayacaktır.\n\nBuna göre Melek hangi sonucu bulur?",
    "gorsel": "gorseller/T059.png",
    "uyaran": "şema",
    "secenekler": [
-    "Oluşan açılardan ikisi dar, ikisi geniştir.",
-    "Doğrular eğik çizildiği için dik açı oluşmaz.",
-    "Oluşan dört açının her biri 90°'dir.",
-    "Oluşan açılardan yalnız biri 90°'dir."
+    "90°",
+    "180°",
+    "270°",
+    "360°"
    ],
    "cevap": "C",
-   "ilke": "Dik kesişen doğrular dört dik açı oluşturur.",
-   "veri": "Dik açı işareti.",
-   "sonuc": "Dört açı 90°.",
+   "ilke": "Dik doğrular kesiştiğinde oluşan dört açının her biri 90°'dir.",
+   "veri": "",
+   "sonuc": "Dört açının her biri 90°'dir. İşaretlenmeyen üç açı 3 × 90° = 270° eder.",
    "celdiriciler": {
-    "A": "Kavram yanılgısı: dik kesişmeyi eğik kesişme sanmak.",
-    "B": "Kavram yanılgısı: dikliği konuma bağlamak.",
-    "D": "Eksik çıkarım: diğer açıların da 90° olduğunu görmemek."
+    "A": "Yalnız bir açının ölçüsünü yazar.",
+    "B": "İşaretlenmeyen iki açı olduğunu sanır.",
+    "D": "İşaretli açıyı da toplama katar."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "çıkarım",
-   "surum": 1,
-   "etiket": "5 · Matematik · tek doğru / en uygun · kolay · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · tek doğru / en uygun · orta · MAT.5.3.4",
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG14",
+   "baglam_alani": "dik doğrular",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 60,
@@ -2179,11 +2220,11 @@
   {
    "no": 61,
    "mantik": "K11",
-   "kalip": "tahmin-sınama",
+   "kalip": "bağlam+tahmin-sınama",
    "zorluk": "orta",
-   "baglam": false,
+   "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kesişen iki doğrunun oluşturduğu karşı karşıya duran iki açının ölçüleri toplamı 100°'dir.\n<b>Buna göre diğer iki açıdan her birinin ölçüsü kaç derecedir?</b>",
+   "kok": "Açık bir makasın kolları kesişen iki doğru gibi düşünülmektedir. Kolların oluşturduğu, karşı karşıya duran iki açının ölçüleri toplamı 100°'dir.\n\nBuna göre diğer iki açıdan her birinin ölçüsü kaç derecedir?",
    "uyaran": "yok",
    "secenekler": [
     "50°",
@@ -2192,23 +2233,23 @@
     "130°"
    ],
    "cevap": "D",
-   "ilke": "Karşı açılar eşittir; yan açılar toplamı 180°.",
-   "veri": "Her biri 50°; yanındaki 130°.",
-   "sonuc": "130°",
+   "ilke": "Kesişen iki doğruda karşı karşıya duran açılar eşittir, yan yana duran iki açının toplamı 180°'dir.",
+   "veri": "",
+   "sonuc": "Karşı karşıya duran açılar eşittir: 100° ÷ 2 = 50°. Yanındaki açı 180° − 50° = 130°'dir.",
    "celdiriciler": {
-    "C": "Veri karışıklığı: toplamı açı sanmak.",
-    "B": "İşlem hatası: 180'den 100 çıkarmak.",
-    "A": "Eksik işlem: karşı açılardan birini yazmak."
+    "A": "Diğer açıları da ilk iki açıya eşit sanır.",
+    "B": "180°'den iki açının toplamını çıkarır.",
+    "C": "Verilen toplamı bir açının ölçüsü sanır."
    },
-   "coz_adim": [
-    "Karşı açılar eşit: 100 : 2 = 50.",
-    "Yan açı: 180 − 50 = 130."
-   ],
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "tahmin-sınama",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · tahmin-sınama · orta · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG6",
+   "baglam_alani": "makas",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 62,
@@ -2414,32 +2455,36 @@
   {
    "no": 68,
    "mantik": "K15",
-   "kalip": "eksik veri / yeterlilik",
-   "zorluk": "zor",
-   "baglam": false,
+   "kalip": "bağlam+eksik veri / yeterlilik",
+   "zorluk": "orta",
+   "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Paralel iki doğruyu bir doğru kesmektedir. Oluşan sekiz açının ölçülerinin tamamı bulunmak istenmektedir.\n<b>Buna göre aşağıdaki bilgilerden hangisi tek başına yeterlidir?</b>",
+   "kok": "Paralel iki sokağı bir cadde kesmekte ve sekiz açı oluşmaktadır. Şehir plancısı, sekiz açının tamamını tek bir bilgiyle hesaplamak istemektedir.\n\nBuna göre plancı aşağıdaki bilgilerden hangisini öğrenmelidir?",
    "uyaran": "yok",
    "secenekler": [
-    "Paralel doğrular arasındaki uzaklık",
-    "Sekiz açıdan herhangi birinin ölçüsü",
-    "Kesen doğrunun hangi renkte çizildiği",
-    "Kesişim noktalarının adları"
+    "Paralel sokaklar arasındaki uzaklığı",
+    "Caddenin ve sokakların uzunluklarını",
+    "Kesişim noktalarının kaç tane olduğunu",
+    "Sekiz açıdan herhangi birinin ölçüsünü"
    ],
-   "cevap": "B",
-   "ilke": "Bir açı bilinirse diğerleri eşitlik ve 180° ilişkisiyle bulunur.",
-   "veri": "Tek açı yeterli.",
-   "sonuc": "Herhangi bir açının ölçüsü.",
+   "cevap": "D",
+   "ilke": "Paralel iki doğruyu kesen doğru, iki kesişim noktasında aynı ölçülerde açılar oluşturur.",
+   "veri": "",
+   "sonuc": "Bir açı bilinirse yanındaki açı 180°'den çıkarılarak, diğerleri eşitliklerden bulunur.",
    "celdiriciler": {
-    "A": "İlgisiz veri: uzaklık açıları belirlemez.",
-    "C": "İlgisiz veri.",
-    "D": "İlgisiz veri."
+    "A": "Uzaklığın açıları belirlediğini sanır.",
+    "B": "Yol uzunluğunun açıyı değiştirdiğini sanır.",
+    "C": "Nokta sayısından açının bulunabileceğini sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "yeterlilik değerlendirme",
-   "surum": 1,
-   "etiket": "5 · Matematik · eksik veri / yeterlilik · zor · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · eksik veri / yeterlilik · orta · MAT.5.3.4",
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG9",
+   "baglam_alani": "sokak planı",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 69,
@@ -2507,73 +2552,81 @@
   {
    "no": 70,
    "mantik": "K2",
-   "kalip": "tek doğru / en uygun",
-   "zorluk": "kolay",
+   "kalip": "bağlam+tek doğru / en uygun",
+   "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekilde d ve e doğruları kesişmektedir. Oluşan açılar numaralandırılmıştır.\n<b>Buna göre 1 numaralı açının yanında (komşusu) olan açılar hangileridir?</b>",
+   "kok": "Kesişen d ve e doğruları dört açı oluşturmaktadır. Efe, 1 numaralı açının yanında duran ve onunla birlikte doğru açı oluşturan açıları boyayacaktır.\n\nBuna göre Efe hangi numaralı açıları boyamalıdır?",
    "gorsel": "gorseller/M534_G01.png",
    "uyaran": "şema",
    "secenekler": [
     "2 ve 4",
-    "Yalnız 3",
+    "Yalnız 2",
     "2 ve 3",
-    "Yalnız 4"
+    "3 ve 4"
    ],
    "cevap": "A",
-   "ilke": "Yan yana açılar ortak bir kola sahiptir.",
-   "veri": "1'in yanında 2 ve 4.",
-   "sonuc": "2 ve 4",
+   "ilke": "Kesişen iki doğruda karşı karşıya duran açılar eşittir, yan yana duran iki açının toplamı 180°'dir.",
+   "veri": "",
+   "sonuc": "1 numaralı açının bir yanında 2, diğer yanında 4 vardır. 3 numaralı açı karşısındadır.",
    "celdiriciler": {
-    "B": "Konum yanılgısı: karşı karşıya açıyı yan açı sanmak.",
-    "C": "Konum yanılgısı: karşı açıyı yan açılara katmak.",
-    "D": "Eksik listeleme: bir yan açıyı atlamak."
+    "B": "1 numaralı açının iki yanında da açı olduğunu görmez.",
+    "C": "Karşısındaki açıyı da yan yana sanır.",
+    "D": "Alt tarafta kalan iki açıyı seçer."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "listeleme",
-   "surum": 1,
-   "etiket": "5 · Matematik · tek doğru / en uygun · kolay · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · tek doğru / en uygun · orta · MAT.5.3.4",
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG2",
+   "baglam_alani": "kesişen doğrular",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 71,
    "mantik": "K4",
-   "kalip": "hesaplamalı",
+   "kalip": "bağlam+hesaplamalı",
    "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekilde d ve e doğruları kesişmektedir. Açılardan birinin ölçüsü 55°'dir.\n<b>Buna göre x + y toplamı kaç derecedir?</b>",
+   "kok": "Bir çadırın direkleri d ve e doğruları gibi kesişmektedir. Direklerin oluşturduğu açılardan birinin ölçüsü 55°, diğer ikisi x ve y ile gösterilmiştir.\n\nBuna göre y açısı, x açısından kaç derece büyüktür?",
    "gorsel": "gorseller/T071.png",
    "uyaran": "şema",
    "secenekler": [
-    "110°",
+    "55°",
+    "70°",
     "125°",
-    "180°",
-    "250°"
+    "180°"
    ],
-   "cevap": "C",
-   "ilke": "x karşı açı (55°), y yan açı (125°).",
-   "veri": "55 + 125.",
-   "sonuc": "180°",
+   "cevap": "B",
+   "ilke": "Kesişen iki doğruda karşı karşıya duran açılar eşittir, yan yana duran iki açının toplamı 180°'dir.",
+   "veri": "",
+   "sonuc": "x, 55°'nin karşısındadır: 55°. y yanındadır: 125°. 125° − 55° = 70°.",
    "celdiriciler": {
-    "A": "İşlem hatası: x ve y'yi 55° sanmak.",
-    "D": "İşlem hatası: 125 + 125 almak.",
-    "B": "Eksik işlem: yalnız y'yi yazmak."
+    "A": "Yalnız x açısının ölçüsünü yazar.",
+    "C": "Yalnız y açısının ölçüsünü yazar.",
+    "D": "Farkı bulmak yerine iki açıyı toplar."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "çıkarım",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · hesaplamalı · orta · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "çadır direkleri",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 72,
    "mantik": "K14",
-   "kalip": "görsel seçenek",
+   "kalip": "bağlam+görsel seçenek",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "görsel seçenek",
-   "kok": "Dört panoya ikişer doğru çizilmiştir.\n<b>Buna göre oluşan dört açının hepsinin birbirine eşit olduğu pano hangisidir?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Dört panoya ikişer doğru çizilmiştir. Yağız, doğruların oluşturduğu açıları ölçmüş ve yalnız bir panoda dört açının da birbirine eşit olduğunu görmüştür.\n\nBuna göre Yağız'ın gördüğü pano hangisidir?",
    "gorsel": "gorseller/T072.png",
    "uyaran": "şema",
    "secenekler": [
@@ -2583,49 +2636,57 @@
     "IV"
    ],
    "cevap": "B",
-   "ilke": "Dört açı ancak doğrular dik kesişirse eşit olur.",
-   "veri": "II dik.",
-   "sonuc": "II",
+   "ilke": "Dik doğrular kesiştiğinde oluşan dört açının her biri 90°'dir.",
+   "veri": "",
+   "sonuc": "II. panoda doğrular diktir; dört açının her biri 90°'dir.",
    "celdiriciler": {
-    "A": "Kavram yanılgısı: dar ve geniş açılar oluşturan kesişmeyi seçmek.",
-    "C": "Kavram yanılgısı: paralel doğruların açı oluşturduğunu sanmak.",
-    "D": "Kavram yanılgısı: dar ve geniş açılar oluşturan kesişmeyi seçmek."
+    "A": "Karşılıklı açıların eşitliğini dört açının eşitliği sanır.",
+    "C": "Kesişmeyen doğruların da açı oluşturduğunu sanır.",
+    "D": "Kesişen her iki doğruda dört açıyı eşit sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "sınıflama",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · görsel seçenek · orta · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "açı ölçme",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 73,
    "mantik": "K3",
-   "kalip": "olumsuz kök",
-   "zorluk": "kolay",
-   "baglam": false,
-   "kok_tipi": "olumsuz",
-   "kok": "Öğretmen, kesişen iki doğru hakkında dört bilgi kartı hazırlamıştır.\n<b>Buna göre kartlardaki bilgilerden hangisi <u>yanlıştır</u>?</b>",
+   "kalip": "bağlam+olumsuz kök",
+   "zorluk": "orta",
+   "baglam": true,
+   "kok_tipi": "olumlu",
+   "kok": "Öğretmen, kesişen iki doğruyla ilgili dört bilgi kartı hazırlamıştır. Kartlardan birindeki bilginin bazı çizimlerde doğru olmadığını fark eden Umut, bu kartı ayırmıştır.\n\nBuna göre Umut'un ayırdığı kartta ne yazmaktadır?",
    "uyaran": "yok",
    "secenekler": [
     "Kesişen iki doğru her zaman dik açı oluşturur.",
-    "Kesişen iki doğru dört açı oluşturur.",
+    "Kesişen iki doğru toplam dört açı oluşturur.",
     "Karşı karşıya duran açıların ölçüleri eşittir.",
-    "Yan yana duran iki açının ölçüleri toplamı 180°'dir."
+    "Yan yana iki açının ölçüleri toplamı 180°'dir."
    ],
    "cevap": "A",
-   "ilke": "Dik kesişme özel bir durumdur.",
-   "veri": "İlk bilgi yanlış.",
-   "sonuc": "Her zaman dik açı bilgisi yanlış.",
+   "ilke": "Kesişen iki doğruda karşı karşıya duran açılar eşittir, yan yana duran iki açının toplamı 180°'dir.",
+   "veri": "",
+   "sonuc": "Kesişen doğrular 30° ve 150° gibi açılar da oluşturabilir. Diğer üç bilgi her çizimde doğrudur.",
    "celdiriciler": {
-    "B": "Doğru bilgi.",
-    "C": "Doğru bilgi.",
-    "D": "Doğru bilgi."
+    "B": "Kesişimde yalnız iki açı oluştuğunu sanır.",
+    "C": "Bu eşitliğin yalnız dik doğrularda olduğunu sanır.",
+    "D": "Bu toplamın çizime göre değiştiğini sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "kavram bilgisi",
-   "surum": 1,
-   "etiket": "5 · Matematik · olumsuz kök · kolay · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · olumsuz kök · orta · MAT.5.3.4",
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG10",
+   "baglam_alani": "bilgi kartları",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 74,
@@ -2739,54 +2800,37 @@
   {
    "no": 77,
    "mantik": "K6",
-   "kalip": "eşleştirme",
+   "kalip": "bağlam+eşleştirme",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "eşleştirme",
-   "kok": "Kareli kâğıda k, l, m ve n doğruları şekildeki gibi çizilmiştir.\n<b>Buna göre doğru çiftlerinin birbirine göre durumları hangi seçenekte doğru verilmiştir?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Kareli kâğıtta k, l, m ve n doğruları bir şehirdeki dört yolu göstermektedir. Belediye, m yolunu dik kesen yolların başına aynı levhayı koyacaktır.\n\nBuna göre levha hangi yolların başına konulmalıdır?",
    "gorsel": "gorseller/T077.png",
    "uyaran": "şema",
-   "secenek_sutun": [
-    "k ve l",
-    "k ve m",
-    "m ve n"
-   ],
    "secenekler": [
-    [
-     "Paralel",
-     "Kesişen",
-     "Dik"
-    ],
-    [
-     "Kesişen",
-     "Dik",
-     "Paralel"
-    ],
-    [
-     "Paralel",
-     "Dik",
-     "Kesişen"
-    ],
-    [
-     "Dik",
-     "Paralel",
-     "Kesişen"
-    ]
+    "k ve l",
+    "Yalnız k",
+    "k ve n",
+    "l ve n"
    ],
-   "cevap": "C",
-   "ilke": "Kareli kâğıtta yataylar paralel, yatay ile düşey dik.",
-   "veri": "k, l yatay; m düşey; n eğik.",
-   "sonuc": "Paralel, dik, kesişen",
+   "cevap": "A",
+   "ilke": "Dik doğrular kesiştiğinde oluşan dört açının her biri 90°'dir.",
+   "veri": "",
+   "sonuc": "m dikeydir; yatay olan k ve l onu dik keser. n eğiktir, dik kesmez.",
    "celdiriciler": {
-    "A": "Kavram yanılgısı: dik kesişmeyi yalnız kesişen saymak, eğik kesişmeyi dik sanmak.",
-    "B": "Kavram yanılgısı: yatay paralelleri kesişen sanmak.",
-    "D": "Kavram yanılgısı: paralel ile diki karıştırmak."
+    "B": "l yolunun da m'yi dik kestiğini görmez.",
+    "C": "m yolunu kesen her yolu dik sanır.",
+    "D": "Eğik olan n yolunun dik kestiğini sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "çıkarım",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · eşleştirme · orta · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "şehir yolları",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 78,
@@ -2954,33 +2998,37 @@
   {
    "no": 82,
    "mantik": "K2",
-   "kalip": "tek doğru / en uygun",
+   "kalip": "bağlam+tek doğru / en uygun",
    "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekilde AC ve BD doğruları O noktasında kesişmektedir. BOC açısının ölçüsü 75°'dir.\n<b>Buna göre soru işaretiyle gösterilen AOB açısının ölçüsü kaç derecedir?</b>",
+   "kok": "Şekilde AC ve BD doğruları O noktasında kesişmektedir. BOC açısının ölçüsü 75°'dir. AOB açısı soru işaretiyle gösterilmiştir.\n\nBuna göre AOB ile COD açılarının ölçüleri toplamı kaç derecedir?",
    "gorsel": "gorseller/M534_G31.png",
    "uyaran": "şema",
    "secenekler": [
-    "15°",
-    "75°",
     "105°",
-    "180°"
+    "150°",
+    "210°",
+    "285°"
    ],
    "cevap": "C",
-   "ilke": "Yan yana açıların toplamı 180°.",
-   "veri": "AOB, BOC'nin yanında.",
-   "sonuc": "180 − 75 = 105°",
+   "ilke": "Kesişen iki doğruda karşı karşıya duran açılar eşittir, yan yana duran iki açının toplamı 180°'dir.",
+   "veri": "",
+   "sonuc": "AOB = 180° − 75° = 105°. COD onun karşısındadır: 105°. Toplam 210°.",
    "celdiriciler": {
-    "B": "Konum yanılgısı: AOB'yi BOC'nin karşısında sanmak.",
-    "A": "İşlem hatası: 90'dan çıkarmak.",
-    "D": "Kavram yanılgısı: doğru açıyı yazmak."
+    "A": "Yalnız AOB açısının ölçüsünü yazar.",
+    "B": "İki açının da 75° olduğunu sanır.",
+    "D": "360°'den yalnız BOC açısını çıkarır."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "çıkarım",
-   "surum": 2,
+   "surum": 3,
    "etiket": "5 · Matematik · tek doğru / en uygun · orta · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "kesişen doğrular",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 83,
@@ -3057,33 +3105,37 @@
   {
    "no": 85,
    "mantik": "K3",
-   "kalip": "olumsuz kök",
+   "kalip": "bağlam+olumsuz kök",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "Şekilde üç doğru K, L ve M noktalarında kesişmektedir.\n<b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Şekilde üç doğru K, L ve M noktalarında kesişmektedir. K noktasında oluşan açılardan birinin ölçüsü 35° olarak ölçülmüştür.\n\nBuna göre K noktasında oluşan diğer üç açının ölçüleri toplamı kaç derecedir?",
    "gorsel": "gorseller/M534_G22.png",
    "uyaran": "şema",
    "secenekler": [
-    "K, L ve M noktalarının her birinde dört açı oluşur.",
-    "Üç doğrudan ikisi birbirine paraleldir.",
-    "Kesişim noktalarında toplam 12 açı oluşur.",
-    "K noktasında oluşan dört açının ölçüleri toplamı 360°'dir."
+    "145°",
+    "180°",
+    "325°",
+    "360°"
    ],
-   "cevap": "B",
-   "ilke": "Üç doğru üç noktada kesişiyorsa hiçbiri paralel değildir.",
-   "veri": "Her çift kesişiyor.",
-   "sonuc": "Paralel ifadesi yanlış.",
+   "cevap": "C",
+   "ilke": "Kesişen iki doğruda karşı karşıya duran açılar eşittir, yan yana duran iki açının toplamı 180°'dir.",
+   "veri": "",
+   "sonuc": "Bir noktadaki dört açının toplamı 360°'dir. 360° − 35° = 325°.",
    "celdiriciler": {
-    "C": "Doğru ifade: 3 × 4.",
-    "D": "Doğru ifade: iki doğru açı.",
-    "A": "Doğru ifade."
+    "A": "Yalnız 35°'nin yanındaki açıyı bulur.",
+    "B": "Yan yana iki açının toplamını yazar.",
+    "D": "35°'lik açıyı da toplama katar."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "çıkarım",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · olumsuz kök · orta · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG6",
+   "baglam_alani": "kesişen doğrular",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 86,
@@ -3284,32 +3336,36 @@
   {
    "no": 91,
    "mantik": "K15",
-   "kalip": "eksik veri / yeterlilik",
+   "kalip": "bağlam+eksik veri / yeterlilik",
    "zorluk": "orta",
-   "baglam": false,
+   "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kesişen iki doğrunun birbirine dik olduğu gösterilmek istenmektedir.\n<b>Buna göre aşağıdaki bilgilerden hangisi tek başına yeterlidir?</b>",
+   "kok": "Bir oyun parkındaki iki düz yol kesişmektedir. Park görevlisi, yolların birbirine dik olduğunu tek bir bilgiyle göstermek istemektedir.\n\nBuna göre aşağıdaki bilgilerden hangisi tek başına yeterlidir?",
    "uyaran": "yok",
    "secenekler": [
-    "Oluşan açılardan birinin ölçüsünün 90° olduğu",
-    "Doğrulardan birinin yatay çizildiği",
-    "Oluşan açılardan ikisinin eşit olduğu",
-    "Doğruların kesişim noktasının adının O olduğu"
+    "Oluşan açılardan birinin ölçüsü 90°'dir.",
+    "Oluşan açılardan ikisinin ölçüsü eşittir.",
+    "Yollardan biri yatay olarak yapılmıştır.",
+    "İki yolun uzunlukları birbirine eşittir."
    ],
    "cevap": "A",
-   "ilke": "Bir açı 90° ise yan açılar da 90°, dolayısıyla doğrular diktir.",
-   "veri": "Tek dik açı yeterli.",
-   "sonuc": "Bir açının 90° olduğu",
+   "ilke": "Dik doğrular kesiştiğinde oluşan dört açının her biri 90°'dir.",
+   "veri": "",
+   "sonuc": "Bir açı 90° ise yanındaki 180° − 90° = 90° olur; dört açı da diktir.",
    "celdiriciler": {
-    "B": "Eksik veri: yatay çizim dikliği göstermez.",
-    "C": "Eksik veri: karşı açılar her zaman eşittir.",
-    "D": "İlgisiz veri."
+    "B": "Kesişen her iki yolda karşılıklı açıların eşit olduğunu unutur.",
+    "C": "Tek yolun konumunun diklik için yettiğini sanır.",
+    "D": "Uzunluk eşitliğinin diklik gösterdiğini sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "yeterlilik değerlendirme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · eksik veri / yeterlilik · orta · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG9",
+   "baglam_alani": "oyun parkı",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 92,
@@ -3439,33 +3495,37 @@
   {
    "no": 95,
    "mantik": "K2",
-   "kalip": "tek doğru / en uygun",
-   "zorluk": "kolay",
+   "kalip": "bağlam+tek doğru / en uygun+uzun şıklı",
+   "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekilde bir yaya geçidinin üstten görünüşü verilmiştir.\n<b>Buna göre yaya geçidindeki beyaz şeritler aşağıdakilerden hangisinin modelidir?</b>",
+   "kok": "Bir yaya geçidinin üstten görünüşü verilmiştir. Trafik görevlisi, beyaz şeritlerin ve yolun kenarındaki uzun çizgilerin birbirine göre durumunu anlatmaktadır.\n\nBuna göre görevlinin sözlerinden hangisi doğrudur?",
    "gorsel": "gorseller/M534_G36.png",
    "uyaran": "şema",
    "secenekler": [
-    "Birbirine dik doğrular",
-    "Bir noktada kesişen doğrular",
-    "Birbirini kesen eğik doğrular",
-    "Birbirine paralel doğrular"
+    "Şeritler birbirine dik, kenar çizgilerine paraleldir.",
+    "Şeritler hem birbirine hem kenar çizgilerine paraleldir.",
+    "Şeritler uzatılırsa birbiriyle bir noktada kesişir.",
+    "Şeritler birbirine paralel, kenar çizgilerine diktir."
    ],
    "cevap": "D",
-   "ilke": "Eşit aralıklı, aynı yönlü çizgiler paralel doğruların modelidir.",
-   "veri": "Şeritler aynı yönde.",
-   "sonuc": "Paralel doğrular",
+   "ilke": "Dik doğrular kesiştiğinde oluşan dört açının her biri 90°'dir.",
+   "veri": "",
+   "sonuc": "Beyaz şeritler dikey ve paraleldir. Yatay kenar çizgileri uzatılan şeritleri dik keser.",
    "celdiriciler": {
-    "A": "Kavram yanılgısı: paralel şeritleri dik sanmak.",
-    "B": "Kavram yanılgısı.",
-    "C": "Kavram yanılgısı."
+    "A": "Paralel ile dik kavramlarını yer değiştirir.",
+    "B": "Kenar çizgilerinin yatay olduğunu fark etmez.",
+    "C": "Paralel şeritlerin uzatılınca kesiştiğini sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "modelleme",
-   "surum": 1,
-   "etiket": "5 · Matematik · tek doğru / en uygun · kolay · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · tek doğru / en uygun · orta · MAT.5.3.4",
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG12",
+   "baglam_alani": "yaya geçidi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 96,
@@ -3501,90 +3561,72 @@
   {
    "no": 97,
    "mantik": "K4",
-   "kalip": "hesaplamalı",
-   "zorluk": "kolay",
+   "kalip": "bağlam+hesaplamalı",
+   "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekilde kesişen iki doğrunun oluşturduğu açılardan birinin ölçüsü 100° olarak verilmiştir.\n<b>Buna göre diğer üç açının ölçüleri toplamı kaç derecedir?</b>",
+   "kok": "Bir ütü masasının ayakları d ve e doğruları gibi kesişmektedir. Ayakların oluşturduğu açılardan birinin ölçüsü 100°'dir.\n\nBuna göre oluşan dört açıdan küçük olan ikisinin ölçüleri toplamı kaç derecedir?",
    "gorsel": "gorseller/T097.png",
    "uyaran": "şema",
    "secenekler": [
     "80°",
-    "180°",
-    "260°",
-    "300°"
+    "160°",
+    "200°",
+    "260°"
    ],
-   "cevap": "C",
-   "ilke": "Diğer açılar 80°, 100°, 80°.",
-   "veri": "80 + 100 + 80.",
-   "sonuc": "260°",
+   "cevap": "B",
+   "ilke": "Kesişen iki doğruda karşı karşıya duran açılar eşittir, yan yana duran iki açının toplamı 180°'dir.",
+   "veri": "",
+   "sonuc": "Yanındaki açılar 180° − 100° = 80°'dir. 80° + 80° = 160°.",
    "celdiriciler": {
-    "B": "İşlem hatası: yalnız iki açıyı toplamak.",
-    "A": "Eksik işlem: yalnız bir yan açıyı yazmak.",
-    "D": "İşlem hatası: 80 + 80 + 100 + 40 gibi yanlış toplamak."
+    "A": "Yalnız bir küçük açının ölçüsünü yazar.",
+    "C": "Büyük olan iki açıyı toplar.",
+    "D": "100° dışındaki üç açıyı toplar."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "çıkarım",
-   "surum": 1,
-   "etiket": "5 · Matematik · hesaplamalı · kolay · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · hesaplamalı · orta · MAT.5.3.4",
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "ütü masası",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 98,
    "mantik": "K6",
-   "kalip": "eşleştirme",
+   "kalip": "bağlam+eşleştirme",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "eşleştirme",
-   "kok": "Dört panoya doğrular çizilmiştir.\n<b>Buna göre panolarda doğruların oluşturduğu birbirinin üzerine binmeyen açı sayıları hangi seçenekte doğru verilmiştir?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Dört panoya doğrular çizilmiştir. Rana, her panoda kesişen doğruların oluşturduğu ve birbirinin üzerine binmeyen açıları tek tek saymıştır.\n\nBuna göre Rana dört panoda toplam kaç açı saymıştır?",
    "gorsel": "gorseller/T098.png",
    "uyaran": "şema",
-   "secenek_sutun": [
-    "I",
-    "II",
-    "III",
-    "IV"
-   ],
    "secenekler": [
-    [
-     "0",
-     "4",
-     "6",
-     "8"
-    ],
-    [
-     "4",
-     "4",
-     "6",
-     "8"
-    ],
-    [
-     "0",
-     "4",
-     "8",
-     "6"
-    ],
-    [
-     "0",
-     "2",
-     "6",
-     "4"
-    ]
+    "9",
+    "14",
+    "18",
+    "22"
    ],
-   "cevap": "A",
-   "ilke": "Her kesişim noktasında iki doğru dört açı oluşturur; üç doğru tek noktada altı açı.",
-   "veri": "I: 0, II: 4, III: 6, IV: 8.",
-   "sonuc": "0, 4, 6, 8",
+   "cevap": "C",
+   "ilke": "İki doğrunun kesiştiği her noktada dört açı oluşur; paralel doğrular açı oluşturmaz.",
+   "veri": "",
+   "sonuc": "I: 0, II: 4, III: 6, IV: 8 açı. 0 + 4 + 6 + 8 = 18.",
    "celdiriciler": {
-    "B": "Kavram yanılgısı: paralel doğruların açı oluşturduğunu sanmak.",
-    "C": "Sayma hatası: III ile IV'ü karıştırmak.",
-    "D": "Sayma hatası: her kesişimde iki açı saymak."
+    "A": "Karşı karşıya duran iki açıyı bir sayar.",
+    "B": "IV. panoda yalnız bir kesişim noktası görür.",
+    "D": "I. panodaki paralel doğruların da dört açı oluşturduğunu sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "listeleme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · eşleştirme · orta · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "açı sayma",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 99,
@@ -3620,33 +3662,37 @@
   {
    "no": 100,
    "mantik": "K7",
-   "kalip": "sıralama / karşılaştırma",
+   "kalip": "bağlam+sıralama / karşılaştırma",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "sıralama",
-   "kok": "Şekilde a ve b birbirine paralel doğrulardır. c doğrusu bu iki doğruyu kesmektedir. Açılardan birinin ölçüsü 45°'dir.\n<b>Buna göre aşağıdakilerden hangisi doğrudur?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Birbirine paralel a ve b doğrularını c doğrusu kesmektedir. Oluşan açılardan birinin ölçüsü 45° olarak verilmiş, diğerleri numaralandırılmıştır.\n\nBuna göre numaralı açılardan kaç tanesinin ölçüsü 135°'dir?",
    "gorsel": "gorseller/T100.png",
    "uyaran": "şema",
    "secenekler": [
-    "m(5) > m(6)",
-    "m(3) = m(4)",
-    "m(4) < m(7)",
-    "m(2) > m(5)"
+    "2",
+    "3",
+    "4",
+    "7"
    ],
-   "cevap": "D",
-   "ilke": "Dar açılar 45°, geniş açılar 135°.",
-   "veri": "2: 135, 5: 45.",
-   "sonuc": "m(2) > m(5)",
+   "cevap": "C",
+   "ilke": "Paralel iki doğruyu kesen doğru, iki kesişim noktasında aynı ölçülerde açılar oluşturur.",
+   "veri": "",
+   "sonuc": "45°'nin yanındaki açılar 135°'dir: 2, 4, 6 ve 8 numaralı açılar.",
    "celdiriciler": {
-    "A": "Konum yanılgısı: dar 5'i geniş 6'dan büyük sanmak.",
-    "B": "Konum yanılgısı: yan yana dar ve geniş açıyı eşit sanmak.",
-    "C": "Konum yanılgısı: geniş 4'ü dar 7'den küçük sanmak."
+    "A": "Yalnız a doğrusundaki açıları sayar.",
+    "B": "Ölçüsü 45° olan numaralı açıları sayar.",
+    "D": "Numaralı açıların hepsinin 135° olduğunu sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "karşılaştırma",
-   "surum": 2,
+   "surum": 3,
    "etiket": "5 · Matematik · sıralama / karşılaştırma · orta · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "paralel doğrular",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 101,
@@ -3759,89 +3805,81 @@
   {
    "no": 104,
    "mantik": "K3",
-   "kalip": "olumsuz kök",
-   "zorluk": "zor",
+   "kalip": "bağlam+olumsuz kök",
+   "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "Şekilde a ve b birbirine paralel doğrulardır. c doğrusu bu iki doğruyu kesmektedir. Açılardan birinin ölçüsü 55°'dir.\n<b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Birbirine paralel a ve b doğrularını c doğrusu kesmektedir. Oluşan açılardan birinin ölçüsü 55°'dir ve diğer yedi açı numaralandırılmıştır.\n\nBuna göre 3 ve 8 numaralı açıların ölçüleri toplamı kaç derecedir?",
    "gorsel": "gorseller/T104.png",
    "uyaran": "şema",
    "secenekler": [
-    "m(2) = m(6)",
-    "m(4) = m(8)",
-    "m(3) + m(4) = 180°",
-    "m(5) + m(7) = 180°"
+    "110°",
+    "125°",
+    "180°",
+    "250°"
    ],
-   "cevap": "D",
-   "ilke": "Dar açılar 55°, geniş 125°.",
-   "veri": "5 ve 7 dar: 55 + 55 = 110.",
-   "sonuc": "m(5) + m(7) = 180° yanlış.",
+   "cevap": "C",
+   "ilke": "Paralel iki doğruyu kesen doğru, iki kesişim noktasında aynı ölçülerde açılar oluşturur.",
+   "veri": "",
+   "sonuc": "3 numaralı açı 55°'nin karşısındadır: 55°. 8 numaralı açı 180° − 55° = 125°'dir. Toplam 180°.",
    "celdiriciler": {
-    "A": "Doğru ifade: ikisi de geniş.",
-    "B": "Doğru ifade: ikisi de geniş.",
-    "C": "Doğru ifade: yan yana."
+    "A": "8 numaralı açının da 55° olduğunu sanır.",
+    "B": "Yalnız 8 numaralı açının ölçüsünü yazar.",
+    "D": "3 numaralı açının da 125° olduğunu sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "çıkarım",
-   "surum": 1,
-   "etiket": "5 · Matematik · olumsuz kök · zor · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · olumsuz kök · orta · MAT.5.3.4",
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "paralel doğrular",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 105,
    "mantik": "K5",
-   "kalip": "çok sütunlu",
-   "zorluk": "zor",
+   "kalip": "bağlam",
+   "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekilde üç doğru bir noktada kesişmektedir. Açılardan ikisinin ölçüsü verilmiştir.\n<b>Buna göre \"?\" ve x ile gösterilen açıların ölçüleri hangi seçenekte doğru verilmiştir?</b>",
+   "kok": "Bir noktada kesişen üç doğru, bir dönme dolabın kollarını göstermektedir. Kolların oluşturduğu açılardan ikisinin ölçüsü verilmiştir.\n\nBuna göre \"?\" ve x ile gösterilen açıların ölçüleri hangi seçenekte doğru verilmiştir?",
    "gorsel": "gorseller/T105.png",
    "uyaran": "şema",
-   "secenek_sutun": [
-    "?",
-    "x"
-   ],
    "secenekler": [
-    [
-     "70°",
-     "80°"
-    ],
-    [
-     "80°",
-     "30°"
-    ],
-    [
-     "80°",
-     "70°"
-    ],
-    [
-     "100°",
-     "70°"
-    ]
+    "? = 70°, x = 80°",
+    "? = 80°, x = 70°",
+    "? = 80°, x = 30°",
+    "? = 100°, x = 70°"
    ],
-   "cevap": "C",
-   "ilke": "? = 180 − 30 − 70; x, 70°'nin karşısında.",
-   "veri": "? 80, x 70.",
-   "sonuc": "80°, 70°",
+   "cevap": "B",
+   "ilke": "Kesişen iki doğruda karşı karşıya duran açılar eşittir, yan yana duran iki açının toplamı 180°'dir.",
+   "veri": "",
+   "sonuc": "? = 180° − (30° + 70°) = 80°. x, 70°'lik açının karşısındadır: 70°.",
    "celdiriciler": {
-    "A": "Konum yanılgısı: iki açının yerini karıştırmak.",
-    "B": "Konum yanılgısı: x'i 30°'nin karşısı sanmak.",
-    "D": "İşlem hatası: 180 − 80."
+    "A": "İki açının yerini karıştırır.",
+    "C": "x'in karşısındaki açıyı 30°'lik açı sanır.",
+    "D": "Verilen açıları toplar, 180°'den çıkarmaz."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "çıkarım",
-   "surum": 1,
-   "etiket": "5 · Matematik · çok sütunlu · zor · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · çok sütunlu · orta · MAT.5.3.4",
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "dönme dolap",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 106,
    "mantik": "K14",
-   "kalip": "görsel seçenek",
+   "kalip": "bağlam+görsel seçenek",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "görsel seçenek",
-   "kok": "Dört panoya doğrular çizilmiştir.\n<b>Buna göre oluşan açıların hepsinin dik açı olduğu pano hangisidir?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Bir bahçıvan, çiçek tarhlarını yalnız dik açıların oluştuğu düz yollarla ayıracaktır. Yol planı olarak dört panodaki doğru çizimlerinden birini seçecektir.\n\nBuna göre bahçıvan hangi panodaki planı seçmelidir?",
    "gorsel": "gorseller/T106.png",
    "uyaran": "şema",
    "secenekler": [
@@ -3851,53 +3889,57 @@
     "IV"
    ],
    "cevap": "C",
-   "ilke": "Paralel iki doğruyu dik kesen doğru sekiz dik açı oluşturur.",
-   "veri": "III.",
-   "sonuc": "III",
+   "ilke": "Dik doğrular kesiştiğinde oluşan dört açının her biri 90°'dir.",
+   "veri": "",
+   "sonuc": "III. panoda üçüncü doğru, paralel iki doğruya da diktir. IV. panoda eğik doğru dar açılar oluşturur.",
    "celdiriciler": {
-    "A": "Kavram yanılgısı: eğik keseni dik sanmak.",
-    "B": "Kavram yanılgısı: üç doğrunun dik açı oluşturduğunu sanmak.",
-    "D": "Eksik değerlendirme: eğik doğrunun oluşturduğu dar ve geniş açıları görmemek."
+    "A": "Paralel iki doğru bulunmasını yeterli sanır.",
+    "B": "Aynı noktadan geçen doğruların dik olduğunu sanır.",
+    "D": "Eğik çizilen üçüncü doğruyu fark etmez."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "sınıflama",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · görsel seçenek · orta · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "bahçe planı",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 107,
    "mantik": "K11",
-   "kalip": "tahmin-sınama",
-   "zorluk": "orta",
-   "baglam": false,
+   "kalip": "bağlam+tahmin-sınama",
+   "zorluk": "zor",
+   "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kesişen iki doğrunun oluşturduğu yan yana iki açıdan biri, diğerinden 40° büyüktür.\n<b>Buna göre büyük açının ölçüsü kaç derecedir?</b>",
+   "kok": "Katlanan bir sandalyenin ayakları kesişen iki doğru gibi düşünülmektedir. Ayakların oluşturduğu yan yana iki açıdan biri, diğerinden 40° büyüktür.\n\nBuna göre büyük açının ölçüsü kaç derecedir?",
    "uyaran": "yok",
    "secenekler": [
     "70°",
-    "90°",
     "110°",
+    "130°",
     "140°"
    ],
-   "cevap": "C",
-   "ilke": "Toplam 180, fark 40.",
-   "veri": "110 + 70 = 180, 110 − 70 = 40.",
-   "sonuc": "110°",
+   "cevap": "B",
+   "ilke": "Kesişen iki doğruda karşı karşıya duran açılar eşittir, yan yana duran iki açının toplamı 180°'dir.",
+   "veri": "",
+   "sonuc": "180° − 40° = 140°; 140° ÷ 2 = 70° küçük açıdır. Büyük açı 70° + 40° = 110°'dir.",
    "celdiriciler": {
-    "D": "Deneme hatası: 140 + 40 = 180 sanıp farkı denetlememek.",
-    "B": "Deneme hatası: farkın 40 olmasını sağlamamak.",
-    "A": "Veri karışıklığı: küçük açıyı yazmak."
+    "A": "Büyük yerine küçük açıyı yazar.",
+    "C": "180°'nin yarısına 40°'nin tamamını ekler.",
+    "D": "180°'den yalnız 40°'yi çıkarır."
    },
-   "coz_adim": [
-    "100 + 80 → fark 20 ✗",
-    "110 + 70 → fark 40 ✓"
-   ],
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "tahmin-sınama",
-   "surum": 1,
-   "etiket": "5 · Matematik · tahmin-sınama · orta · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · tahmin-sınama · zor · MAT.5.3.4",
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG6",
+   "baglam_alani": "katlanır sandalye",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 108,
@@ -4038,32 +4080,36 @@
   {
    "no": 112,
    "mantik": "K15",
-   "kalip": "eksik veri / yeterlilik",
-   "zorluk": "kolay",
-   "baglam": false,
+   "kalip": "bağlam+eksik veri / yeterlilik",
+   "zorluk": "orta",
+   "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kesişen iki doğrunun oluşturduğu dört açının ölçülerinin hepsi bulunmak istenmektedir.\n<b>Buna göre aşağıdaki bilgilerden hangisi tek başına yeterlidir?</b>",
+   "kok": "Bir uçurtmanın çıtaları kesişen iki doğru gibi düşünülmektedir. Uçurtmayı yapan Sinem, çıtaların oluşturduğu dört açının hepsini tek bir bilgiyle bulmak istemektedir.\n\nBuna göre aşağıdaki bilgilerden hangisi Sinem'e yeter?",
    "uyaran": "yok",
    "secenekler": [
     "Dört açıdan herhangi birinin ölçüsü",
-    "Doğruların adları",
-    "Doğruların hangi renkte çizildiği",
-    "Kesişim noktasının adı"
+    "İki çıtanın santimetre olarak uzunluğu",
+    "Dört açının ölçüleri toplamı",
+    "Çıtaların kesiştiği noktanın yeri"
    ],
    "cevap": "A",
-   "ilke": "Bir açı bilinirse karşısı eşit, yanları 180'e tamamlar.",
-   "veri": "Tek açı yeterli.",
-   "sonuc": "Herhangi bir açının ölçüsü",
+   "ilke": "Kesişen iki doğruda karşı karşıya duran açılar eşittir, yan yana duran iki açının toplamı 180°'dir.",
+   "veri": "",
+   "sonuc": "Bir açı bilinirse karşısındaki ona eşittir, yanındakiler 180°'den çıkarılarak bulunur.",
    "celdiriciler": {
-    "B": "İlgisiz veri.",
-    "C": "İlgisiz veri.",
-    "D": "İlgisiz veri."
+    "B": "Çıta uzunluğunun açıları belirlediğini sanır.",
+    "C": "Toplamın her çizimde 360° olduğunu düşünmez.",
+    "D": "Kesişim noktasının açıları belirlediğini sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.4 Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
    "beceri": "yeterlilik değerlendirme",
-   "surum": 1,
-   "etiket": "5 · Matematik · eksik veri / yeterlilik · kolay · MAT.5.3.4",
-   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · eksik veri / yeterlilik · orta · MAT.5.3.4",
+   "kaynak": "Program MAT.5.3.4 · Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme — dayanak",
+   "kurgu": "KG9",
+   "baglam_alani": "uçurtma",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 113,

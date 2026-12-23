@@ -347,14 +347,14 @@
   {
    "no": 9,
    "surec": "a",
-   "zorluk": "kolay",
+   "zorluk": "orta",
    "beceri": "kavramı tanıma",
    "uyaran": "şema",
    "baglam": true,
-   "kok_tipi": "öncüllü",
-   "kalip": "öncüllü + görselli",
+   "kok_tipi": "olumlu",
+   "kalip": " görselli+bağlam+öncüllü ",
    "gorsel": "gorseller/09.svg",
-   "kok": "Kerem, tahtaya çizilen şekillerin uzunluklarını ölçme görevi almıştır. Tahtada I, II ve III numaralı üç çizim vardır.<br><b>Bu çizimlerden hangilerinin uzunluğu cetvelle ölçülebilir?</b>",
+   "kok": "Kerem, tahtaya çizilen üç şekli inceleyip uzunluğunu cetvelle ölçebileceklerini seçecektir. Bir çizginin uzunluğunun ölçülebilmesi için iki ucunun da belli olması gerekir.\n\nBuna göre Kerem numaralı çizimlerden hangilerini seçmelidir?",
    "cizim": {
     "tur": "geometrik şekil",
     "tarif": "yeni parça: üç satır; I: A–B uçlu doğru parçası; II: C'den başlayıp D'den geçen oklu ışın; III: E–F uçlu dikey doğru parçası",
@@ -368,22 +368,26 @@
     "II ve III"
    ],
    "cevap": "C",
-   "ilke": "Yalnız iki ucu belli olan doğru parçasının uzunluğu vardır.",
-   "veri": "I ve III iki uçta biten doğru parçalarıdır; II bir yönde sınırsız uzayan ışındır.",
-   "sonuc": "I ve III.",
+   "ilke": "Uzunluk cetvelle, açı açıölçerle ölçülür; çember pergelle, dik açı gönyeyle çizilir.",
+   "veri": "",
+   "sonuc": "I ve III doğru parçasıdır, iki uçları da bellidir. II ışındır, bir yönde sınırsız uzar.",
    "celdiriciler": {
-    "A": "Görünüş yanılgısı: yalnız yatay çizgiyi ölçülebilir sanmak.",
-    "B": "Görünüş yanılgısı: kısa görüneni ölçülebilir sanmak.",
-    "D": "Kapsam hatası: ışının ekranda biten görüntüsünü uzunluk sanmak."
+    "A": "Dik duran çizginin ölçülemeyeceğini sanır.",
+    "B": "Yatay çizilen doğru parçasını fark etmez.",
+    "D": "Işının bir yönde sınırsız uzadığını görmez."
    },
    "mantik": "K1",
    "beceri_kodu": "MAB5.1 · KB2.14 Yorumlama",
-   "etiket": "5 · Matematik · öncüllü + görselli · kolay · MAB5.1 · KB2.14 Yorumlama · MAT.5.3.1",
+   "etiket": "5 · Matematik · öncüllü + görselli · orta · MAB5.1 · KB2.14 Yorumlama · MAT.5.3.1",
    "ogrenme_ciktisi": "MAT.5.3.1 Temel geometrik çizimler için matematiksel araç ve teknolojiden yararlanabilme (a)",
    "uyaranlar": [],
-   "surum": 3,
+   "surum": 4,
    "yedek": false,
-   "kaynak": "Program MAT.5.3.1 · Temel geometrik çizimler için matematiksel araç ve teknolojiden yararlanabilme (a) — dayanak"
+   "kaynak": "Program MAT.5.3.1 · Temel geometrik çizimler için matematiksel araç ve teknolojiden yararlanabilme (a) — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "tahtadaki çizimler",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 10,
@@ -529,12 +533,12 @@
   {
    "no": 13,
    "surec": "c",
-   "zorluk": "kolay",
+   "zorluk": "orta",
    "beceri": "aracı kullanma",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "gorsel": "gorseller/13.svg",
    "cizim": {
     "tur": "resim",
@@ -542,30 +546,34 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kok": "Zeynep, kitabının ayracına çizdiği [AB] doğru parçasının uzunluğunu ölçmek istemektedir. Cetvelinin ucu kırık olduğu için cetveli şekildeki gibi yerleştirmiştir.<br><b>Buna göre |AB| kaç santimetredir?</b>",
+   "kok": "Zeynep'in cetvelinin ucu kırık olduğu için kitap ayracındaki [AB]'yi şekildeki gibi ölçmüştür. Ayracı süslemek için uzunluğu [AB]'nin 2 katı olan bir kurdele kesecektir.\n\nBuna göre kurdelenin uzunluğu kaç santimetre olmalıdır?",
    "secenekler": [
-    "3",
     "6",
-    "9",
-    "12"
+    "12",
+    "15",
+    "18"
    ],
    "cevap": "B",
-   "ilke": "Uzunluk, uçların cetvelde gösterdiği iki sayının farkıdır.",
-   "veri": "A 3, B 9 çizgisinin hizasındadır.",
-   "sonuc": "|AB| = 9 − 3 = 6 cm.",
+   "ilke": "Uzunluk cetvelle, açı açıölçerle ölçülür; çember pergelle, dik açı gönyeyle çizilir.",
+   "veri": "",
+   "sonuc": "|AB| = 9 − 3 = 6 cm. 6 × 2 = 12 cm.",
    "celdiriciler": {
-    "A": "Veri okuma hatası: yalnız A'nın gösterdiği sayıyı almak.",
-    "C": "Eksik adım: cetvelin 0'dan başlamadığını görmeden B'nin sayısını almak.",
-    "D": "İşlem hatası: iki sayıyı toplamak."
+    "A": "[AB]'nin uzunluğunu yazar, 2 katını almaz.",
+    "C": "Yalnız B noktasının 2 katını alıp 3 çıkarır.",
+    "D": "[AB]'nin uzunluğunu B noktasındaki 9 sayar."
    },
    "mantik": "K4",
    "beceri_kodu": "MAB5.1 Matematiksel Araç ve Teknolojiden Yararlanma",
-   "etiket": "5 · Matematik · görselli · kolay · MAB5.1 Matematiksel Araç ve Teknolojiden Yararlanma · MAT.5.3.1",
+   "etiket": "5 · Matematik · görselli · orta · MAB5.1 Matematiksel Araç ve Teknolojiden Yararlanma · MAT.5.3.1",
    "ogrenme_ciktisi": "MAT.5.3.1 Temel geometrik çizimler için matematiksel araç ve teknolojiden yararlanabilme (c)",
    "uyaranlar": [],
-   "surum": 3,
+   "surum": 4,
    "yedek": false,
-   "kaynak": "Program MAT.5.3.1 · Temel geometrik çizimler için matematiksel araç ve teknolojiden yararlanabilme (c) — dayanak"
+   "kaynak": "Program MAT.5.3.1 · Temel geometrik çizimler için matematiksel araç ve teknolojiden yararlanabilme (c) — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "kitap ayracı",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 14,
@@ -991,8 +999,8 @@
    "beceri": "kavramı tanıma",
    "uyaran": "resim",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kalip": "görselli",
+   "kok_tipi": "olumlu",
+   "kalip": "bağlam+görselli",
    "gorsel": "gorseller/24.svg",
    "cizim": {
     "tur": "resim",
@@ -1000,30 +1008,34 @@
     "etiketler": [],
     "sizdirma": "Cevabı veren işaret yok."
    },
-   "kok": "Öğretmen, masasındaki araçları numaralandırıp öğrencilerden her aracın yapılabilecek bir çizimle eşleştirilmesini istemiştir. Öğrenciler dört eşleştirme yapmıştır.<br><b>Buna göre öğrencilerin yaptığı eşleştirmelerden hangisi <u>yanlıştır</u>?</b>",
+   "kok": "Bir öğrenci, park planı üzerinde önce yarıçapı 4 cm olan bir çember çizecek, sonra hazır çizilmiş bir açının kaç derece olduğunu ölçecektir. Kullanabileceği araçlar numaralandırılmıştır.\n\nBuna göre öğrenci sırasıyla hangi numaralı araçları kullanmalıdır?",
    "secenekler": [
-    "3 – Yarıçapı 2 cm olan çember",
-    "1 – Ölçüsü 80° olan açı",
-    "2 – Uzunluğu 7 cm olan doğru parçası",
-    "4 – Yarıçapı 5 cm olan çember"
+    "1 ve 4",
+    "4 ve 2",
+    "4 ve 1",
+    "3 ve 1"
    ],
-   "cevap": "A",
-   "ilke": "Gönye dik açı ve dikme çizer; çember pergelle çizilir.",
-   "veri": "3 numaralı araç gönyedir.",
-   "sonuc": "3 – çember eşleştirmesi yanlıştır.",
+   "cevap": "C",
+   "ilke": "Uzunluk cetvelle, açı açıölçerle ölçülür; çember pergelle, dik açı gönyeyle çizilir.",
+   "veri": "",
+   "sonuc": "Çember pergelle (4), açı ölçümü açıölçerle (1) yapılır.",
    "celdiriciler": {
-    "B": "Karıştırılan araç: açıölçerin açı çizdiğini bilmemek.",
-    "C": "Karıştırılan araç: cetveli yalnız ölçme aracı sanmak.",
-    "D": "Görünüş yanılgısı: pergeli tanımamak."
+    "A": "Araçları doğru seçer, sırasını ters yazar.",
+    "B": "Açının cetvelle ölçüldüğünü sanır.",
+    "D": "Çemberin gönyeyle çizildiğini sanır."
    },
    "mantik": "K3",
    "beceri_kodu": "MAB5.1 · KB2.14 Yorumlama",
    "etiket": "5 · Matematik · görselli · orta · MAB5.1 · KB2.14 Yorumlama · MAT.5.3.1",
    "ogrenme_ciktisi": "MAT.5.3.1 Temel geometrik çizimler için matematiksel araç ve teknolojiden yararlanabilme (a)",
    "uyaranlar": [],
-   "surum": 3,
+   "surum": 4,
    "yedek": false,
-   "kaynak": "Program MAT.5.3.1 · Temel geometrik çizimler için matematiksel araç ve teknolojiden yararlanabilme (a) — dayanak"
+   "kaynak": "Program MAT.5.3.1 · Temel geometrik çizimler için matematiksel araç ve teknolojiden yararlanabilme (a) — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "park planı",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 25,
@@ -1882,36 +1894,40 @@
   {
    "no": 44,
    "surec": "b",
-   "zorluk": "kolay",
+   "zorluk": "orta",
    "beceri": "uygun aracı belirleme",
    "uyaran": "yok",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "uzun şıklı",
-   "kok": "Melis, annesinin diktiği masa örtüsünün bir köşesindeki açının dik açı olup olmadığını kontrol etmek istemektedir.<br><b>Melis'in yapacağı aşağıdaki kontrollerden hangisi bu amaca uygundur?</b>",
+   "kalip": "bağlam+uzun şıklı",
+   "kok": "Melis, annesinin diktiği masa örtüsünün bir köşesinin dik açı olup olmadığını merak etmektedir. Çantasında cetvel, pergel ve gönye vardır.\n\nBuna göre Melis'in aşağıdaki işlemlerden hangisini yapması uygundur?",
    "secenekler": [
-    "Köşeye komşu iki kenarın uçlarını cetvelle birleştirir ve oluşan doğru parçasının uzunluğunun 90 cm olup olmadığına bakar.",
-    "Pergelin sivri ucunu örtünün köşesine batırıp bir çember çizer ve çemberin örtünün kenarlarını kesip kesmediğine bakar.",
-    "Cetvelle örtünün iki kenarının uzunluğunu ölçer ve iki uzunluk birbirine eşitse köşedeki açının dik açı olduğuna karar verir.",
-    "Gönyenin dik köşesini örtünün köşesine koyup gönyenin iki dik kenarının örtünün kenarlarıyla çakışıp çakışmadığına bakar."
+    "Örtünün iki kenarının uzunluğunu cetvelle ölçüp birbirine eşit olup olmadığına bakmak",
+    "Köşeye komşu iki kenarın uçlarını birleştirip uzunluğun 90 cm olup olmadığına bakmak",
+    "Gönyenin dik köşesini örtünün köşesine yerleştirip kenarların çakışıp çakışmadığına bakmak",
+    "Pergeli örtünün köşesine batırıp çizdiği çemberin kenarları kesip kesmediğine bakmak"
    ],
-   "cevap": "D",
-   "ilke": "Gönyenin iki dik kenarı arasındaki açı dik açıdır; çakışma, köşenin dik açı olduğunu gösterir.",
-   "veri": "Kenar uzunlukları açının ölçüsünü belirlemez.",
-   "sonuc": "Gönyeyle kontrol.",
+   "cevap": "C",
+   "ilke": "Uzunluk cetvelle, açı açıölçerle ölçülür; çember pergelle, dik açı gönyeyle çizilir.",
+   "veri": "",
+   "sonuc": "Gönyenin dik köşesi 90°'dir. Örtünün kenarları gönyenin dik kenarlarıyla çakışırsa köşe dik açıdır.",
    "celdiriciler": {
-    "B": "Karıştırılan kavram: çember çizmenin açı ölçtüğünü sanmak.",
-    "C": "Karıştırılan kavram: eşit kenarların dik açı gösterdiğini sanmak.",
-    "A": "Karıştırılan kavram: 90 sayısını uzunluk sanmak."
+    "A": "Eşit kenarların dik açı oluşturduğunu sanır.",
+    "B": "90 dereceyle 90 santimetreyi karıştırır.",
+    "D": "Çemberin açıyı ölçtüğünü sanır."
    },
    "mantik": "K2",
    "beceri_kodu": "MAB5.1 · KB2.10 Çıkarım Yapma",
-   "etiket": "5 · Matematik · uzun şıklı · kolay · MAB5.1 · KB2.10 Çıkarım Yapma · MAT.5.3.1",
+   "etiket": "5 · Matematik · uzun şıklı · orta · MAB5.1 · KB2.10 Çıkarım Yapma · MAT.5.3.1",
    "ogrenme_ciktisi": "MAT.5.3.1 Temel geometrik çizimler için matematiksel araç ve teknolojiden yararlanabilme (b)",
    "uyaranlar": [],
-   "surum": 3,
+   "surum": 4,
    "yedek": false,
-   "kaynak": "Program MAT.5.3.1 · Temel geometrik çizimler için matematiksel araç ve teknolojiden yararlanabilme (b) — dayanak"
+   "kaynak": "Program MAT.5.3.1 · Temel geometrik çizimler için matematiksel araç ve teknolojiden yararlanabilme (b) — dayanak",
+   "kurgu": "KG11",
+   "baglam_alani": "masa örtüsü",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 45,
@@ -3629,36 +3645,40 @@
   {
    "no": 83,
    "surec": "b",
-   "zorluk": "kolay",
+   "zorluk": "orta",
    "beceri": "uygun aracı belirleme",
    "uyaran": "yok",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kalip": "olumsuz kök",
+   "kok_tipi": "olumlu",
+   "kalip": "bağlam+olumsuz kök",
    "mantik": "K3",
-   "kok": "Bir kırtasiyede satılan açıölçerin kutusunda, bu araçla yapılabilecek işler yazılıdır. Ancak kutudaki maddelerden biri yanlışlıkla yazılmıştır.<br><b>Buna göre aşağıdakilerden hangisi açıölçerle <u>yapılamaz</u>?</b>",
+   "kok": "Bir kırtasiyede satılan açıölçerin kutusunda, bu araçla yapılabilecek dört iş yazmaktadır. Kutuyu inceleyen Efe, işlerden birinin başka bir araçla yapıldığını fark etmiştir.\n\nBuna göre Efe'nin fark ettiği iş aşağıdakilerden hangisidir?",
    "secenekler": [
     "Ölçüsü verilen bir açıyı çizmek",
     "Çizilmiş bir açının ölçüsünü bulmak",
-    "Yarıçapı verilen bir çemberi çizmek",
-    "Bir açının 90° olup olmadığını kontrol etmek"
+    "Bir açının dik açı olup olmadığına bakmak",
+    "Yarıçapı verilen bir çemberi çizmek"
    ],
-   "cevap": "C",
-   "ilke": "Açıölçer açı ölçer ve çizer; çember pergelle çizilir.",
-   "veri": "Çember çizimi açıölçerin işi değildir.",
-   "sonuc": "Çember çizmek.",
+   "cevap": "D",
+   "ilke": "Uzunluk cetvelle, açı açıölçerle ölçülür; çember pergelle, dik açı gönyeyle çizilir.",
+   "veri": "",
+   "sonuc": "Yarıçapı verilen çember pergelle çizilir. Diğer üç iş açıölçerle yapılabilir.",
    "celdiriciler": {
-    "A": "Kavram yanılgısı: açıölçerin yalnız ölçtüğünü sanmak.",
-    "B": "Kökü ters okumak: yapılabilen işi seçmek.",
-    "D": "Kavram yanılgısı: dik açının yalnız gönyeyle kontrol edildiğini sanmak."
+    "A": "Açıölçerin yalnız ölçmeye yaradığını sanır.",
+    "B": "Açının cetvelle ölçüldüğünü düşünür.",
+    "C": "Dik açıya yalnız gönyeyle bakılabileceğini sanır."
    },
    "beceri_kodu": "MAB5.1 · KB2.10 Çıkarım Yapma",
-   "etiket": "5 · Matematik · olumsuz kök · kolay · MAB5.1 · KB2.10 Çıkarım Yapma · MAT.5.3.1",
+   "etiket": "5 · Matematik · olumsuz kök · orta · MAB5.1 · KB2.10 Çıkarım Yapma · MAT.5.3.1",
    "ogrenme_ciktisi": "MAT.5.3.1 Temel geometrik çizimler için matematiksel araç ve teknolojiden yararlanabilme (b)",
    "uyaranlar": [],
-   "surum": 3,
+   "surum": 4,
    "yedek": true,
-   "kaynak": "Program MAT.5.3.1 · Temel geometrik çizimler için matematiksel araç ve teknolojiden yararlanabilme (b) — dayanak"
+   "kaynak": "Program MAT.5.3.1 · Temel geometrik çizimler için matematiksel araç ve teknolojiden yararlanabilme (b) — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "kırtasiye",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 84,
@@ -3779,12 +3799,12 @@
   {
    "no": 87,
    "surec": "c",
-   "zorluk": "zor",
+   "zorluk": "orta",
    "beceri": "aracı kullanma",
    "uyaran": "belge",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kalip": "hata bulma",
+   "kalip": "bağlam+hata bulma",
    "mantik": "K10",
    "belge": {
     "tur": "defter",
@@ -3796,7 +3816,7 @@
      "(4) Çemberin yarıçapı 7 ÷ 2 işlemiyle bulunur."
     ]
    },
-   "kok": "Kaan, açıklığını cetvel üzerinde ayarladığı pergelle çizeceği çemberin çapını bulmak için defterine numaralı adımlar yazmıştır.<br><b>Kaan'ın çözümünde ilk hata kaç numaralı adımdadır?</b>",
+   "kok": "Kaan, pergelin açıklığını cetvel üzerinde ayarlayıp bir çember çizecektir. Çizmeden önce bu çemberin çapını hesaplamak için defterine dört numaralı adım yazmıştır.\n\nBuna göre Kaan'ın çözümünde ilk hata kaç numaralı adımdadır?",
    "secenekler": [
     "1",
     "2",
@@ -3804,21 +3824,25 @@
     "4"
    ],
    "cevap": "C",
-   "ilke": "Pergel açıklığı yarıçaptır; çap açıklığın 2 katıdır.",
-   "veri": "(3)'te açıklık çap sanılmıştır.",
-   "sonuc": "3.",
+   "ilke": "Pergelin açıklığı çizilen çemberin yarıçapına eşittir.",
+   "veri": "",
+   "sonuc": "Pergelin açıklığı çemberin yarıçapıdır. Yarıçap 7 cm, çap 14 cm olur; ilk hata 3. adımdadır.",
    "celdiriciler": {
-    "A": "Veri okuma hatası: verilen durumu hata sanmak.",
-    "B": "İşlem hatası: doğru çıkarma işlemini yanlış sanmak.",
-    "D": "Eksik adım: hatanın kaynağını değil sonucunu seçmek."
+    "A": "Sivri ucun 0 çizgisinde olması gerektiğini sanır.",
+    "B": "Açıklığın 9 cm olduğunu düşünür.",
+    "D": "Hatanın başladığı yeri değil sonraki adımı seçer."
    },
    "beceri_kodu": "MAB5.1 Matematiksel Araç ve Teknolojiden Yararlanma",
-   "etiket": "5 · Matematik · hata bulma · zor · MAB5.1 Matematiksel Araç ve Teknolojiden Yararlanma · MAT.5.3.1",
+   "etiket": "5 · Matematik · hata bulma · orta · MAB5.1 Matematiksel Araç ve Teknolojiden Yararlanma · MAT.5.3.1",
    "ogrenme_ciktisi": "MAT.5.3.1 Temel geometrik çizimler için matematiksel araç ve teknolojiden yararlanabilme (c)",
    "uyaranlar": [],
-   "surum": 3,
+   "surum": 4,
    "yedek": true,
-   "kaynak": "Program MAT.5.3.1 · Temel geometrik çizimler için matematiksel araç ve teknolojiden yararlanabilme (c) — dayanak"
+   "kaynak": "Program MAT.5.3.1 · Temel geometrik çizimler için matematiksel araç ve teknolojiden yararlanabilme (c) — dayanak",
+   "kurgu": "KG4",
+   "baglam_alani": "çember çizimi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 88,
