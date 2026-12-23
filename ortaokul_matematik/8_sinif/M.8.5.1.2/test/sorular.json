@@ -44,22 +44,22 @@
   {
    "no": 2,
    "ogrenme_ciktisi": "M.8.5.1.2 “Daha fazla”, “eşit”, “daha az” olasılıklı olayları ayırt eder, örnek verir.",
-   "surum": 2,
+   "surum": 3,
    "eski_no": 4,
    "kaynak": "Program M.8.5.1.2 · “Daha fazla”, “eşit”, “daha az” olasılıklı olayları ayırt eder, örnek verir. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
    "kurgu": "KG15",
-   "kalip": "grafikli+bağlam",
+   "kalip": "bağlam+grafikli",
    "zorluk": "orta",
    "baglam": true,
    "baglam_alani": "balık gölü",
    "kok_tipi": "olumlu",
    "uyaran": "grafik",
-   "kok": "Balık gölünde üç tür balık vardır ve her balığın oltaya gelme şansı aynıdır. Göle yalnız sazan bırakılacaktır.\n\nSazan tutmanın, sazan dışında bir balık tutmayla eşit olasılıklı olması için göle kaç sazan bırakılmalıdır?",
-   "ilke": "Sazan sayısı, öteki balıkların toplamına eşit olmalıdır.",
+   "kok": "Balık gölünde üç tür balık vardır ve her balığın oltaya gelme şansı aynıdır. Balıkçılar gölden 10 alabalık tutup götürüyor. Ardından göle yalnız sazan bırakılıyor.\n\nSazan tutmanın, sazan dışında bir balık tutmayla eşit olasılıklı olması için göle kaç sazan bırakılmalıdır?",
+   "ilke": "Eş şanslı çıktılarda iki olaya uygun çıktı sayısı eşitse olaylar eşit olasılıklıdır.",
    "veri": "",
-   "sonuc": "Sazan dışındakiler 70 + 20 = 90'dır. 90 − 40 = 50 sazan gerekir.",
+   "sonuc": "Sazan dışında 60 alabalık ve 20 levrek, toplam 80 balık kalır. Gölde 40 sazan olduğundan 80 − 40 = 40 sazan bırakılmalıdır.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
    "gorsel": "gorseller/002_sutun.svg",
    "cizim": {
@@ -71,35 +71,36 @@
    "secenekler": [
     "20",
     "30",
-    "50",
-    "90"
+    "40",
+    "50"
    ],
    "cevap": "C",
    "celdiriciler": {
-    "A": "Sazanı yalnız levrekle karşılaştırır: 40 − 20 = 20.",
-    "B": "Sazanı yalnız alabalıkla eşitler: 70 − 40 = 30.",
-    "D": "Göldeki 40 sazanı düşmeden sazan dışı balıkların sayısını yazar."
-   }
+    "A": "Levrekleri hesaba katmaz: 60 − 40.",
+    "B": "Sazanı yalnız ilk alabalık sayısına eşitler: 70 − 40.",
+    "D": "Tutulan 10 alabalığı çıkarmayı unutur: 90 − 40."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 3,
    "ogrenme_ciktisi": "M.8.5.1.2 “Daha fazla”, “eşit”, “daha az” olasılıklı olayları ayırt eder, örnek verir.",
-   "surum": 2,
+   "surum": 3,
    "eski_no": 6,
    "kaynak": "Program M.8.5.1.2 · “Daha fazla”, “eşit”, “daha az” olasılıklı olayları ayırt eder, örnek verir. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K8",
-   "kurgu": "KG8",
-   "kalip": "görselli+bağlam",
+   "kurgu": "KG15",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "fabrika kalitesi",
+   "baglam_alani": "makine bakımı",
    "kok_tipi": "olumlu",
    "uyaran": "tablo",
-   "kok": "Fabrikada dört makinenin ürettiği 1000'er parçadaki kusurlu sayıları kaydedilmiştir. Müdür, rastgele alınan bir parçanın kusurlu çıkmasının en az olası olduğu makineyi seçecektir.\n\nMüdür hangi makineyi seçmelidir?",
-   "ilke": "Toplamlar eşit olduğundan kusurlu sayısı en az olan aranır.",
+   "kok": "Fabrikada dört makinenin ürettiği 1000'er parçadaki kusurlu sayıları kaydedilmiştir. Bakımdan sonra yine 1000'er parça üretiliyor. S'nin kusurlu sayısı üçte birine iniyor, T'nin kusurlu sayısı 3 azalıyor, P ile R'ninki değişmiyor.\n\nBakımdan sonra rastgele alınan bir parçanın kusurlu çıkması hangi makinede en az olasıdır?",
+   "ilke": "Üretilen parça sayıları eşitken kusurlusu az olan makinede kusurlu parça çıkması daha az olasıdır.",
    "veri": "",
-   "sonuc": "Kusurlu: P 25, R 7, S 12, T 9. En azı R'nin 7 kusurudur.",
+   "sonuc": "Bakımdan sonra kusurlular P'de 25, R'de 7, T'de 9 − 3 = 6 ve S'de 12 ÷ 3 = 4 olur. En az kusurlu S'dedir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
    "gorsel": "gorseller/003_tablo.svg",
    "cizim": {
@@ -110,16 +111,17 @@
    },
    "secenekler": [
     "P",
-    "S",
+    "R",
     "T",
-    "R"
+    "S"
    ],
    "cevap": "D",
    "celdiriciler": {
-    "A": "Kusurlu sütunundaki en büyük sayıyı en iyi sonuç sanır.",
-    "B": "12'yi 7 ve 9 ile karşılaştırmadan ortadaki değeri seçer.",
-    "C": "9'un en küçük sayı olduğunu sanır, R'nin 7'sini görmez."
-   }
+    "A": "En az olası yerine en çok olası makineyi seçer.",
+    "B": "Bakımdan önceki sayılara bakıp en küçüğü seçer.",
+    "C": "S'deki sayının üçte bir azaldığını sanıp 8 bulur."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 4,
