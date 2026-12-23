@@ -78,48 +78,36 @@
   {
    "no": 3,
    "mantik": "K5",
-   "kalip": "çok sütunlu",
+   "kalip": "bağlam",
    "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki spor sahasının kenarları boyunca koşu yapılacak, zemini ise çimle kaplanacaktır.\n<b>Buna göre sahanın çevresi ve alanı hangi seçenekte doğru verilmiştir?</b>",
+   "kok": "Bir futbol takımı, antrenmanda kenar uzunlukları verilen sahanın çevresinde 3 tam tur koşacaktır. Oyuncular, koşu boyunca kenar çizgilerinden ayrılmayacaktır.\n\nBuna göre takım kaç metre koşar?",
    "gorsel": "gorseller/M544_G03.png",
    "uyaran": "şema",
-   "secenek_sutun": [
-    "Çevre (m)",
-    "Alan (m²)"
-   ],
    "secenekler": [
-    [
-     "160",
-     "6 000"
-    ],
-    [
-     "320",
-     "6 000"
-    ],
-    [
-     "320",
-     "160"
-    ],
-    [
-     "6 000",
-     "320"
-    ]
+    "320",
+    "480",
+    "960",
+    "18000"
    ],
-   "cevap": "B",
-   "ilke": "Ç = 2 × (100 + 60); A = 100 × 60.",
-   "veri": "320; 6 000.",
-   "sonuc": "320; 6 000",
+   "cevap": "C",
+   "ilke": "Kenar boyunca yapılan işlerde çevre hesaplanır; çevre, komşu iki kenarın toplamının 2 katıdır.",
+   "veri": "",
+   "sonuc": "2 × (100 + 60) = 320 m; 3 × 320 = 960 m.",
    "celdiriciler": {
-    "A": "Kavram yanılgısı: yarım çevreyi almak.",
-    "C": "Kavram yanılgısı: alanı yarım çevre sanmak.",
-    "D": "Kavram yanılgısı: çevre ile alanı karıştırmak."
+    "A": "Yalnız bir turda koşulan yolu yazar.",
+    "B": "Her turda yalnız iki kenarı hesaplar.",
+    "D": "Çevre yerine sahanın alanını 3 ile çarpar."
    },
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "çevre ve alan",
-   "surum": 1,
-   "etiket": "5 · Matematik · çok sütunlu · orta · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · çok sütunlu · orta · MAT.5.4.4",
+   "kurgu": "KG15",
+   "baglam_alani": "futbol antrenmanı",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 4,
@@ -154,36 +142,35 @@
   {
    "no": 5,
    "mantik": "K11",
-   "kalip": "tahmin-sınama",
+   "kalip": "bağlam+tahmin-sınama",
    "zorluk": "zor",
-   "baglam": false,
+   "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Dikdörtgen biçimindeki bir bahçenin alanı 72 m²dir. Bahçenin uzun kenarı kısa kenarının 2 katıdır. Bahçenin çevresine tel çekilecektir.\n<b>Buna göre kaç metre tel gerekir?</b>",
+   "kok": "Dikdörtgen biçimindeki bir bahçenin alanı 72 m²'dir ve uzun kenarı kısa kenarının 2 katıdır. Bahçenin çevresine iki sıra tel çekilecektir.\n\nBuna göre toplam kaç metre tel gerekir?",
    "uyaran": "yok",
    "secenekler": [
     "18",
-    "24",
     "36",
-    "72"
+    "72",
+    "144"
    ],
    "cevap": "C",
-   "ilke": "Kısa × 2 × kısa = 72.",
-   "veri": "6 × 12 = 72; Ç = 36.",
-   "sonuc": "36 m",
+   "ilke": "Problemde önce çevrenin mi alanın mı gerektiği belirlenir, sonra işlem yapılır.",
+   "veri": "",
+   "sonuc": "12 × 6 = 72 olduğundan kenarlar 12 m ve 6 m. Çevre 36 m; 2 × 36 = 72 m.",
    "celdiriciler": {
-    "A": "Kavram yanılgısı: yarım çevreyi almak.",
-    "D": "Kavram yanılgısı: alanı çevre sanmak.",
-    "B": "Sınama hatası: 4 × 8 bahçesinin çevresini almak."
+    "A": "Yalnız bir uzun ve bir kısa kenarı toplar.",
+    "B": "Telin yalnız bir sırasını hesaplar.",
+    "D": "Çevre yerine alanı 2 ile çarpar."
    },
-   "coz_adim": [
-    "4 ve 8 → 32 ✗",
-    "5 ve 10 → 50 ✗",
-    "6 ve 12 → 72 ✓; Ç = 2 × 18 = 36"
-   ],
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "tahmin-sınama",
-   "surum": 1,
-   "etiket": "5 · Matematik · tahmin-sınama · zor · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · tahmin-sınama · zor · MAT.5.4.4",
+   "kurgu": "KG15",
+   "baglam_alani": "bahçe teli",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 6,
@@ -308,32 +295,36 @@
   {
    "no": 10,
    "mantik": "K3",
-   "kalip": "olumsuz kök",
+   "kalip": "bağlam+olumsuz kök",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "Şekildeki dikdörtgen biçimindeki panonun kenarlarına süs şeridi yapıştırılacaktır.\n<b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Bir sınıf panosunun kenarlarına süs şeridi yapıştırılacak, içi ise renkli fon kâğıdıyla kaplanacaktır. Panonun kenar uzunlukları şekilde verilmiştir.\n\nBuna göre bu iş için gereken şerit ve kâğıt miktarı hangisidir?",
    "gorsel": "gorseller/M544_G05.png",
    "uyaran": "şema",
    "secenekler": [
-    "Panonun çevresi 300 cm'dir.",
-    "Panonun alanı 5 400 cm²dir.",
-    "Şerit 60 cm'lik parçalarla satılırsa 5 parça gerekir.",
-    "Panonun kenarları için 150 cm şerit yeter."
+    "150 cm şerit, 5 400 cm² kâğıt",
+    "300 cm şerit, 2 700 cm² kâğıt",
+    "5 400 cm şerit, 300 cm² kâğıt",
+    "300 cm şerit, 5 400 cm² kâğıt"
    ],
    "cevap": "D",
-   "ilke": "Ç = 2 × (90 + 60).",
-   "veri": "300 cm gerekir.",
-   "sonuc": "150 cm yetmez.",
+   "ilke": "Problemde önce çevrenin mi alanın mı gerektiği belirlenir, sonra işlem yapılır.",
+   "veri": "",
+   "sonuc": "Çevre 2 × (90 + 60) = 300 cm, alan 90 × 60 = 5 400 cm².",
    "celdiriciler": {
-    "A": "Doğru ifadeyi yanlış sanmak.",
-    "B": "Doğru ifadeyi yanlış sanmak.",
-    "C": "Doğru ifadeyi yanlış sanmak: 300 ÷ 60 = 5."
+    "A": "Şerit için yalnız iki kenarı toplar.",
+    "B": "Kâğıt için bulduğu alanı ikiye böler.",
+    "C": "Çevre ile alanı birbirine karıştırır."
    },
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "çevre problemi",
-   "surum": 1,
-   "etiket": "5 · Matematik · olumsuz kök · orta · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · olumsuz kök · orta · MAT.5.4.4",
+   "kurgu": "KG15",
+   "baglam_alani": "sınıf panosu",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 11,
@@ -384,71 +375,79 @@
   {
    "no": 12,
    "mantik": "K2",
-   "kalip": "tek doğru / en uygun",
-   "zorluk": "kolay",
+   "kalip": "bağlam+tek doğru / en uygun",
+   "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki sınıf panosunun kenarlarının tamamına şerit yapıştırılacaktır.\n<b>Buna göre kaç santimetre şerit gerekir?</b>",
+   "kok": "Kenar uzunlukları verilen sınıf panosunun bütün kenarlarına ışıklı şerit yapıştırılacaktır. Şerit 1 m'lik parçalar hâlinde, tanesi 35 TL'ye satılmaktadır.\n\nBuna göre şerit için kaç TL ödenir?",
    "gorsel": "gorseller/M544_G28.png",
    "uyaran": "şema",
    "secenekler": [
-    "200",
-    "400",
-    "9 600",
-    "280"
+    "35",
+    "70",
+    "140",
+    "400"
    ],
-   "cevap": "B",
-   "ilke": "Şerit = çevre.",
-   "veri": "2 × (120 + 80) = 400.",
-   "sonuc": "400 cm",
+   "cevap": "C",
+   "ilke": "Kenar boyunca yapılan işlerde çevre hesaplanır; çevre, komşu iki kenarın toplamının 2 katıdır.",
+   "veri": "",
+   "sonuc": "2 × (120 + 80) = 400 cm = 4 m. 4 × 35 = 140 TL.",
    "celdiriciler": {
-    "A": "Kavram yanılgısı: iki kenarı bir kez toplamak.",
-    "C": "Kavram yanılgısı: alanı bulmak.",
-    "D": "İşlem hatası."
+    "A": "Yalnız bir parça şeridin parasını yazar.",
+    "B": "Yalnız bir uzun ve bir kısa kenarı hesaplar.",
+    "D": "Ödenecek para yerine panonun çevresini yazar."
    },
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "çevre problemi",
-   "surum": 1,
-   "etiket": "5 · Matematik · tek doğru / en uygun · kolay · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · tek doğru / en uygun · orta · MAT.5.4.4",
+   "kurgu": "KG15",
+   "baglam_alani": "ışıklı şerit",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 13,
    "mantik": "K15",
-   "kalip": "eksik veri / yeterlilik",
+   "kalip": "bağlam+eksik veri / yeterlilik",
    "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki odanın zeminine dikdörtgen biçiminde bir halı serilecektir.\n<b>Buna göre halının örtmediği zeminin alanını bulmak için aşağıdaki bilgilerden hangisi tek başına yeterlidir?</b>",
+   "kok": "Kenarları verilen odanın zeminine dikdörtgen bir halı serilecektir. Ev sahibi, halının örtmediği bölümün alanını önceden hesaplamak için halıyla ilgili tek bir bilgi soracaktır.\n\nBuna göre hangi bilgi ev sahibine yeter?",
    "gorsel": "gorseller/T013.png",
    "uyaran": "şema",
    "secenekler": [
-    "Halının kenarlarının 4 m ve 3 m olduğu",
-    "Halının odanın ortasına serileceği",
-    "Halının dikdörtgen biçiminde olduğu",
-    "Halının çevresinin 14 m olduğu"
+    "Halının alanı 12 m²'dir.",
+    "Halı odanın ortasına serilecektir.",
+    "Halının çevresi 14 m'dir.",
+    "Halının uzun kenarı 4 m'dir."
    ],
    "cevap": "A",
-   "ilke": "Açıkta = 40 − halı alanı.",
-   "veri": "40 − 12 = 28.",
-   "sonuc": "Halının kenarları",
+   "ilke": "Yüzeyi kaplayan işlerde alan hesaplanır; alan, komşu iki kenarın çarpımıdır.",
+   "veri": "",
+   "sonuc": "8 × 5 = 40; 40 − 12 = 28 m² açık kalır.",
    "celdiriciler": {
-    "B": "Yerleşim alanı değiştirmez; halının ölçüsünü vermez.",
-    "C": "Soruda zaten verilen bilgi.",
-    "D": "Eksik veri: 4 × 3, 5 × 2, 6 × 1 olabilir."
+    "B": "Halının yerinin açık kalan alanı değiştirmediğini görmez.",
+    "C": "Aynı çevreyle farklı alanlar olabileceğini görmez.",
+    "D": "Kısa kenarın da gerektiğini unutur."
    },
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "yeterlilik değerlendirme",
-   "surum": 1,
-   "etiket": "5 · Matematik · eksik veri / yeterlilik · orta · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · eksik veri / yeterlilik · orta · MAT.5.4.4",
+   "kurgu": "KG9",
+   "baglam_alani": "oda halısı",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 14,
    "mantik": "K14",
-   "kalip": "görsel seçenek",
+   "kalip": "bağlam+görsel seçenek",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "görsel seçenek",
-   "kok": "Şekilde dört dikdörtgen bahçenin kenar uzunlukları verilmiştir.\n<b>Buna göre çevresine 30 m çit çekilebilen ve alanı 50 m² olan bahçe hangisidir?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Kenar uzunlukları verilen dört bahçeden biri kiralanacaktır. Kiracının 30 m çiti vardır ve tamamını kullanacaktır. Bu koşula uyan bahçelerden alanı en küçük olanı istemektedir.\n\nBuna göre kiracı hangi bahçeyi kiralamalıdır?",
    "gorsel": "gorseller/T014.png",
    "uyaran": "şema",
    "secenekler": [
@@ -458,18 +457,22 @@
     "IV"
    ],
    "cevap": "B",
-   "ilke": "İki koşul birlikte denetlenir.",
-   "veri": "I 30/54; II 30/50; III 54/50; IV 30/56.",
-   "sonuc": "II",
+   "ilke": "Problemde önce çevrenin mi alanın mı gerektiği belirlenir, sonra işlem yapılır.",
+   "veri": "",
+   "sonuc": "I, II ve IV'ün çevresi 30 m; alanları 54, 50 ve 56 m². En küçüğü II'dir.",
    "celdiriciler": {
-    "A": "Eksik denetim: yalnız çevreye bakmak (alan 54).",
-    "C": "Eksik denetim: yalnız alana bakmak (çevre 54).",
-    "D": "Eksik denetim: yalnız çevreye bakmak (alan 56)."
+    "A": "Çevresi uygun olanlardan alanı büyük olanı seçer.",
+    "C": "Alanı 50 m² olan ama çevresi uymayan bahçeyi seçer.",
+    "D": "Çevresi 30 m olanlardan alanı en büyüğünü seçer."
    },
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "çevre ve alan",
-   "surum": 1,
-   "etiket": "5 · Matematik · görsel seçenek · orta · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · görsel seçenek · orta · MAT.5.4.4",
+   "kurgu": "KG8",
+   "baglam_alani": "bahçe kiralama",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 15,
@@ -557,70 +560,70 @@
   {
    "no": 17,
    "mantik": "K4",
-   "kalip": "hesaplamalı",
+   "kalip": "bağlam+hesaplamalı",
    "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki otoparkta yan yana dizilmiş, her biri 3 m'ye 5 m olan 6 park yeri vardır.\n<b>Buna göre park yerlerinin toplam alanı kaç metrekaredir?</b>",
+   "kok": "Şekildeki otoparkta yan yana eş park yerleri vardır ve bunların ölçüleri verilmiştir. Park yerlerinin dış sınırına, aradaki çizgiler hariç, beyaz bant çekilecektir.\n\nBuna göre kaç metre bant gerekir?",
    "gorsel": "gorseller/M544_G37.png",
    "uyaran": "şema",
    "secenekler": [
-    "15",
-    "30",
+    "23",
     "46",
-    "90"
+    "90",
+    "96"
    ],
-   "cevap": "D",
-   "ilke": "6 × 15 ya da 18 × 5.",
-   "veri": "90 m².",
-   "sonuc": "90 m²",
+   "cevap": "B",
+   "ilke": "Kenar boyunca yapılan işlerde çevre hesaplanır; çevre, komşu iki kenarın toplamının 2 katıdır.",
+   "veri": "",
+   "sonuc": "Uzun kenar 6 × 3 = 18 m, kısa kenar 5 m. 2 × (18 + 5) = 46 m.",
    "celdiriciler": {
-    "A": "Eksik adım: bir park yerinin alanını yazmak.",
-    "C": "Kavram yanılgısı: dış çizginin çevresini almak.",
-    "B": "İşlem hatası: 2 park yeri almak."
+    "A": "Dış sınırın yalnız iki kenarını toplar.",
+    "C": "Çevre yerine park yerlerinin alanını bulur.",
+    "D": "Altı park yerinin çevrelerini ayrı ayrı toplar."
    },
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "alan problemi",
-   "surum": 1,
-   "etiket": "5 · Matematik · hesaplamalı · orta · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · hesaplamalı · orta · MAT.5.4.4",
+   "kurgu": "KG15",
+   "baglam_alani": "otopark",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 18,
    "mantik": "K12",
-   "kalip": "dallanmış ağaç",
+   "kalip": "bağlam",
    "zorluk": "zor",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki dikdörtgen biçimindeki kartonun dört köşesinden eş kareler kesilip atılmıştır. Ayşe, aşağıdaki kartın adımlarını izlemektedir.\n<b>Buna göre Ayşe hangi çıkışa ulaşır?</b>",
+   "kok": "Dikdörtgen biçimindeki kartonun dört köşesinden eş kareler kesilip atılmıştır. Pelin, kesimden sonra kalan şeklin çevresini ilk kartonun çevresiyle karşılaştıracaktır.\n\nBuna göre Pelin hangi sonuca ulaşır?",
    "gorsel": "gorseller/M544_G13.png",
-   "belge": {
-    "baslik": "Karton kartı",
-    "satirlar": [
-     "1. Kesilen parçaların toplam alanı 16 cm² mi? Hayır → Çıkış 1 · Evet → 2. adım",
-     "2. Kalan kartonun alanı 80 cm²den az mı? Evet → Çıkış 2 · Hayır → 3. adım",
-     "3. Kalan kartonun çevresi, ilk kartonun çevresine eşit mi? Evet → Çıkış 3 · Hayır → Çıkış 4"
-    ]
-   },
    "uyaran": "şema",
    "secenekler": [
-    "Çıkış 1",
-    "Çıkış 2",
-    "Çıkış 4",
-    "Çıkış 3"
+    "Çevre 8 cm kısalır, 32 cm olur.",
+    "Çevre 16 cm kısalır, 24 cm olur.",
+    "Çevre 16 cm uzar, 56 cm olur.",
+    "Çevre aynı kalır, 40 cm'dir."
    ],
    "cevap": "D",
-   "ilke": "96 − 4 × 4 = 80; köşe kesilince çevre değişmez.",
-   "veri": "Ç 40 = 40.",
-   "sonuc": "Çıkış 3",
+   "ilke": "Kenar boyunca yapılan işlerde çevre hesaplanır; çevre, komşu iki kenarın toplamının 2 katıdır.",
+   "veri": "",
+   "sonuc": "Her köşede 2 + 2 = 4 cm kesilir, yerine 4 cm yeni kenar oluşur. Çevre 2 × (12 + 8) = 40 cm kalır.",
    "celdiriciler": {
-    "A": "İşlem hatası: kesilen alanı 16 cm²den farklı bulmak.",
-    "B": "Kavram yanılgısı: 80'i 80'den az saymak.",
-    "C": "Kavram yanılgısı: köşe kesilince çevrenin azaldığını sanmak."
+    "A": "Her köşeden 2 cm eksildiğini sanır.",
+    "B": "Kesilen dış kenarları çıkarır, yeni kenarları saymaz.",
+    "C": "Yeni kenarları ekler, kesilenleri çıkarmaz."
    },
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "algoritma izleme",
-   "surum": 1,
-   "etiket": "5 · Matematik · dallanmış ağaç · zor · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · dallanmış ağaç · zor · MAT.5.4.4",
+   "kurgu": "KG2",
+   "baglam_alani": "karton kesme",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 19,
@@ -855,32 +858,36 @@
   {
    "no": 26,
    "mantik": "K3",
-   "kalip": "olumsuz kök",
+   "kalip": "bağlam+olumsuz kök",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "Şekildeki dikdörtgen biçimindeki bahçe üç bölüme ayrılmıştır.\n<b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Şekildeki dikdörtgen bahçe üç bölüme ayrılmıştır. I. bölüm bahçenin yarısıdır, II. ve III. bölümler ise eştir. Yalnız III. bölüme sebze ekilecektir.\n\nBuna göre sebze ekilecek bölümün alanı kaç metrekaredir?",
    "gorsel": "gorseller/M544_G38.png",
    "uyaran": "şema",
    "secenekler": [
-    "I. bölümün alanı 120 m²dir.",
-    "III. bölümün alanı 120 m²dir.",
-    "II. ve III. bölümlerin alanları eşittir.",
-    "Bahçenin alanı 240 m²dir."
+    "60",
+    "80",
+    "120",
+    "240"
    ],
-   "cevap": "B",
-   "ilke": "I 12 × 10; II ve III 12 × 5.",
-   "veri": "III: 60 m².",
-   "sonuc": "120 değil 60",
+   "cevap": "A",
+   "ilke": "Yüzeyi kaplayan işlerde alan hesaplanır; alan, komşu iki kenarın çarpımıdır.",
+   "veri": "",
+   "sonuc": "24 × 10 = 240 m². Yarısı 120, onun yarısı 60 m²'dir.",
    "celdiriciler": {
-    "A": "Doğru ifadeyi yanlış sanmak: 12 × 10.",
-    "C": "Doğru ifadeyi yanlış sanmak: 12 × 5 = 60.",
-    "D": "Doğru ifadeyi yanlış sanmak: 24 × 10."
+    "B": "Bahçeyi üç eşit parçaya böler.",
+    "C": "III. bölüm yerine I. bölümün alanını bulur.",
+    "D": "Bir bölüm yerine bahçenin alanını yazar."
    },
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "parçalı alan",
-   "surum": 1,
-   "etiket": "5 · Matematik · olumsuz kök · orta · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · olumsuz kök · orta · MAT.5.4.4",
+   "kurgu": "KG15",
+   "baglam_alani": "bahçe bölümleri",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 27,
@@ -931,32 +938,36 @@
   {
    "no": 28,
    "mantik": "K2",
-   "kalip": "tek doğru / en uygun",
-   "zorluk": "kolay",
+   "kalip": "bağlam+tek doğru / en uygun",
+   "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki kitabın ön kapağı, kaplama kâğıdıyla kaplanacaktır.\n<b>Buna göre ön kapağın alanı kaç santimetrekaredir?</b>",
+   "kok": "Kenar uzunlukları verilen kitabın ön kapağı ile aynı büyüklükteki arka kapağı kaplama kâğıdıyla kaplanacaktır. Kitabın sırtı kaplanmayacaktır.\n\nBuna göre en az kaç santimetrekare kâğıt gerekir?",
    "gorsel": "gorseller/M544_G09.png",
    "uyaran": "şema",
    "secenekler": [
-    "48",
     "96",
-    "280",
-    "560"
+    "560",
+    "1120",
+    "2240"
    ],
-   "cevap": "D",
-   "ilke": "A = 20 × 28.",
-   "veri": "560.",
-   "sonuc": "560 cm²",
+   "cevap": "C",
+   "ilke": "Yüzeyi kaplayan işlerde alan hesaplanır; alan, komşu iki kenarın çarpımıdır.",
+   "veri": "",
+   "sonuc": "20 × 28 = 560; 2 × 560 = 1 120 cm².",
    "celdiriciler": {
-    "B": "Kavram yanılgısı: çevreyi bulmak.",
-    "A": "Kavram yanılgısı: yarım çevreyi almak.",
-    "C": "İşlem hatası."
+    "A": "Alan yerine ön kapağın çevresini bulur.",
+    "B": "Yalnız ön kapağın alanını hesaplar.",
+    "D": "Ön ve arka kapağın alanını bir kez daha ikiye katlar."
    },
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "alan problemi",
-   "surum": 1,
-   "etiket": "5 · Matematik · tek doğru / en uygun · kolay · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · tek doğru / en uygun · orta · MAT.5.4.4",
+   "kurgu": "KG15",
+   "baglam_alani": "kitap kaplama",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 29,
@@ -991,11 +1002,11 @@
   {
    "no": 30,
    "mantik": "K14",
-   "kalip": "görsel seçenek",
+   "kalip": "bağlam+görsel seçenek",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "görsel seçenek",
-   "kok": "Şekilde dört odanın kenar uzunlukları verilmiştir. Odaların duvar diplerine süpürgelik döşenecektir.\n<b>Buna göre 18 m süpürgelik yeten oda hangisidir?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Kenar uzunlukları verilen dört odanın duvar diplerine süpürgelik döşenecektir. Ustanın elinde 18 m süpürgelik vardır ve kapı boşlukları hesaba katılmayacaktır.\n\nBuna göre usta hangi odanın süpürgeliğini eksiksiz ve artansız döşer?",
    "gorsel": "gorseller/T030.png",
    "uyaran": "şema",
    "secenekler": [
@@ -1005,158 +1016,157 @@
     "IV"
    ],
    "cevap": "C",
-   "ilke": "Süpürgelik = çevre.",
-   "veri": "I 20, II 20, III 18, IV 20.",
-   "sonuc": "III",
+   "ilke": "Kenar boyunca yapılan işlerde çevre hesaplanır; çevre, komşu iki kenarın toplamının 2 katıdır.",
+   "veri": "",
+   "sonuc": "Çevreler: I 20, II 20, III 18, IV 20 m.",
    "celdiriciler": {
-    "A": "İşlem hatası (20 m).",
-    "B": "Kavram yanılgısı: alanı 21 olanı seçmek (20 m).",
-    "D": "İşlem hatası (20 m)."
+    "A": "Süpürgeliğin 2 m eksik kalacağını fark etmez.",
+    "B": "Kısa kenarı bir metre eksik alır.",
+    "D": "Uzun kenarı bir metre eksik alır."
    },
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "çevre problemi",
-   "surum": 1,
-   "etiket": "5 · Matematik · görsel seçenek · orta · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · görsel seçenek · orta · MAT.5.4.4",
+   "kurgu": "KG8",
+   "baglam_alani": "süpürgelik",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 31,
    "mantik": "K7",
-   "kalip": "sıralama / karşılaştırma",
+   "kalip": "bağlam+sıralama / karşılaştırma",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "sıralama",
-   "kok": "Grafikte dört dikdörtgen odanın çevreleri gösterilmiştir. Odaların hepsinin kısa kenarı 4 m'dir.\n<b>Buna göre odalar alanlarına göre küçükten büyüğe doğru hangi seçenekte sıralanmıştır?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Grafikte dört dikdörtgen odanın çevreleri gösterilmiştir. Hepsinin kısa kenarı 4 m'dir. Halıcı, zemini en geniş olan odayı baştan başa halıyla kaplayacaktır.\n\nBuna göre kaç metrekare halı gerekir?",
    "gorsel": "gorseller/M544_G23.png",
    "uyaran": "grafik",
    "secenekler": [
-    "III, II, IV, I",
-    "I, IV, II, III",
-    "I, II, III, IV",
-    "IV, I, II, III"
+    "26",
+    "28",
+    "36",
+    "88"
    ],
-   "cevap": "B",
-   "ilke": "Uzun kenar = yarım çevre − 4.",
-   "veri": "I 4 × 5 = 20; II 4 × 7 = 28; III 4 × 9 = 36; IV 4 × 6 = 24.",
-   "sonuc": "I, IV, II, III",
+   "cevap": "C",
+   "ilke": "Problemde önce çevrenin mi alanın mı gerektiği belirlenir, sonra işlem yapılır.",
+   "veri": "",
+   "sonuc": "III. odanın çevresi 26 m. Uzun kenar 13 − 4 = 9 m; 9 × 4 = 36 m².",
    "celdiriciler": {
-    "A": "Sıralama hatası: büyükten küçüğe sıralamak.",
-    "C": "Kavram yanılgısı: oda numarasına göre sıralamak.",
-    "D": "Grafik okuma hatası."
+    "A": "Alan yerine odanın çevresini yazar.",
+    "B": "Çevresi ikinci büyük olan odayı seçer.",
+    "D": "Çevreden yalnız bir kısa kenarı çıkarıp 4 ile çarpar."
    },
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "çevreden alan",
-   "surum": 1,
-   "etiket": "5 · Matematik · sıralama / karşılaştırma · orta · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · sıralama / karşılaştırma · orta · MAT.5.4.4",
+   "kurgu": "KG15",
+   "baglam_alani": "grafik",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 32,
    "mantik": "K5",
-   "kalip": "çok sütunlu",
-   "zorluk": "zor",
+   "kalip": "bağlam",
+   "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki dikdörtgen biçimindeki kartonun ortasından dikdörtgen biçiminde bir pencere kesilip çıkarılarak çerçeve yapılacaktır.\n<b>Buna göre kartonun alanı ve çerçevenin alanı hangi seçenekte doğru verilmiştir?</b>",
+   "kok": "Dikdörtgen biçimindeki bir kartonun ortasından, ölçüleri verilen dikdörtgen kesilip çıkarılarak fotoğraf çerçevesi yapılacaktır. Çerçevenin ön yüzü boyanacaktır.\n\nBuna göre boyanacak bölümün alanı kaç santimetrekaredir?",
    "gorsel": "gorseller/M544_G27.png",
    "uyaran": "şema",
-   "secenek_sutun": [
-    "Karton (cm²)",
-    "Çerçeve (cm²)"
-   ],
    "secenekler": [
-    [
-     "176",
-     "60"
-    ],
-    [
-     "54",
-     "32"
-    ],
-    [
-     "116",
-     "176"
-    ],
-    [
-     "176",
-     "116"
-    ]
+    "22",
+    "60",
+    "116",
+    "176"
    ],
-   "cevap": "D",
-   "ilke": "Çerçeve = karton − pencere.",
-   "veri": "16 × 11 = 176; 10 × 6 = 60; 116.",
-   "sonuc": "176; 116",
+   "cevap": "C",
+   "ilke": "Yüzeyi kaplayan işlerde alan hesaplanır; alan, komşu iki kenarın çarpımıdır.",
+   "veri": "",
+   "sonuc": "16 × 11 = 176, 10 × 6 = 60; 176 − 60 = 116 cm².",
    "celdiriciler": {
-    "A": "Okuma hatası: pencerenin alanını yazmak.",
-    "B": "Kavram yanılgısı: çevreleri yazmak.",
-    "C": "Okuma hatası: sırayı karıştırmak."
+    "A": "Alan yerine çevrelerin farkını bulur.",
+    "B": "Boyanacak bölüm yerine kesilen parçayı hesaplar.",
+    "D": "Kesilen parçayı kartonun alanından çıkarmaz."
    },
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "kalan alan",
-   "surum": 1,
-   "etiket": "5 · Matematik · çok sütunlu · zor · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · çok sütunlu · orta · MAT.5.4.4",
+   "kurgu": "KG15",
+   "baglam_alani": "fotoğraf çerçevesi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 33,
    "mantik": "K11",
-   "kalip": "tahmin-sınama",
-   "zorluk": "orta",
-   "baglam": false,
+   "kalip": "bağlam+tahmin-sınama",
+   "zorluk": "zor",
+   "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kare biçimindeki bir bahçenin kenarlarına, köşelerden başlayarak 3 m arayla toplam 20 fidan dikilmiştir.\n<b>Buna göre bahçenin bir kenarı kaç metredir?</b>",
+   "kok": "Kare biçimindeki bir bahçenin kenarlarına, dört köşede de birer fidan olacak biçimde 3 m arayla toplam 20 fidan dikilmiştir.\n\nBuna göre bahçenin alanı kaç metrekaredir?",
    "uyaran": "yok",
    "secenekler": [
-    "5",
-    "12",
-    "15",
-    "20"
+    "25",
+    "60",
+    "225",
+    "400"
    ],
    "cevap": "C",
-   "ilke": "Kapalı çevrede fidan = aralık; çevre = 20 × 3.",
-   "veri": "60 ÷ 4 = 15.",
-   "sonuc": "15 m",
+   "ilke": "Problemde önce çevrenin mi alanın mı gerektiği belirlenir, sonra işlem yapılır.",
+   "veri": "",
+   "sonuc": "20 aralık vardır; çevre 20 × 3 = 60 m. Kenar 15 m, alan 15 × 15 = 225 m².",
    "celdiriciler": {
-    "A": "Kavram yanılgısı: bir kenardaki aralık sayısını kenar sanmak.",
-    "D": "Kavram yanılgısı: fidan sayısını kenar sanmak.",
-    "B": "Sınama hatası: 12 m'de 16 fidan olduğunu denetlememek."
+    "A": "Kenardaki aralık sayısını kenar uzunluğu sanır.",
+    "B": "Alan yerine bahçenin çevresini yazar.",
+    "D": "Fidan sayısını bir kenarın uzunluğu sanır."
    },
-   "coz_adim": [
-    "Kenar 12 m → çevre 48 → 16 fidan ✗",
-    "Kenar 18 m → çevre 72 → 24 fidan ✗",
-    "Kenar 15 m → çevre 60 → 20 fidan ✓"
-   ],
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "tahmin-sınama",
-   "surum": 1,
-   "etiket": "5 · Matematik · tahmin-sınama · orta · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · tahmin-sınama · zor · MAT.5.4.4",
+   "kurgu": "KG6",
+   "baglam_alani": "fidan dikimi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 34,
    "mantik": "K3",
-   "kalip": "olumsuz kök",
-   "zorluk": "kolay",
+   "kalip": "bağlam+olumsuz kök",
+   "zorluk": "zor",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "Şekildeki dikdörtgen biçimindeki tarlanın kenarlarına, köşelerden başlayarak 2 m arayla direk dikilmiştir.\n<b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Kenar uzunlukları verilen tarlanın kenarlarına, dört köşede de birer direk olacak biçimde 2 m arayla direk dikilmiştir. Direklerin tanesi 50 TL'dir.\n\nBuna göre direkler için toplam kaç TL ödenmiştir?",
    "gorsel": "gorseller/M544_G10.png",
    "uyaran": "şema",
    "secenekler": [
-    "Tarlanın çevresi 26 m'dir.",
-    "Toplam 26 direk dikilmiştir.",
-    "Tarlanın alanı 160 m²dir.",
-    "Uzun kenarlardan birinde 9 direk vardır."
+    "650",
+    "1300",
+    "1500",
+    "2600"
    ],
-   "cevap": "A",
-   "ilke": "Ç = 2 × 26 = 52.",
-   "veri": "Çevre 52 m; direk 26.",
-   "sonuc": "Çevre 26 değil",
+   "cevap": "B",
+   "ilke": "Kenar boyunca yapılan işlerde çevre hesaplanır; çevre, komşu iki kenarın toplamının 2 katıdır.",
+   "veri": "",
+   "sonuc": "Çevre 52 m; 52 ÷ 2 = 26 direk. 26 × 50 = 1 300 TL.",
    "celdiriciler": {
-    "B": "Doğru ifadeyi yanlış sanmak: 52 ÷ 2 = 26.",
-    "C": "Doğru ifadeyi yanlış sanmak.",
-    "D": "Doğru ifadeyi yanlış sanmak: 16 ÷ 2 + 1 = 9."
+    "A": "Yalnız iki kenardaki direkleri hesaplar.",
+    "C": "Köşelerdeki direkleri ikişer kez sayar.",
+    "D": "Metre başına bir direk dikildiğini sanır."
    },
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "çevre problemi",
-   "surum": 1,
-   "etiket": "5 · Matematik · olumsuz kök · kolay · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · olumsuz kök · zor · MAT.5.4.4",
+   "kurgu": "KG15",
+   "baglam_alani": "tarla direkleri",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 35,
@@ -1207,91 +1217,103 @@
   {
    "no": 36,
    "mantik": "K2",
-   "kalip": "tek doğru / en uygun",
+   "kalip": "bağlam+tek doğru / en uygun",
    "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki dikdörtgen biçimindeki tahta levha, kesikli çizgiler boyunca kesilerek üç eş rafa ayrılacaktır.\n<b>Buna göre bir rafın alanı kaç santimetrekaredir?</b>",
+   "kok": "Dikdörtgen biçimindeki tahta levha, kesikli çizgiler boyunca kesilerek üç eş rafa ayrılacaktır. Her rafın bütün kenarlarına koruyucu bant yapıştırılacaktır.\n\nBuna göre bir raf için kaç santimetre bant gerekir?",
    "gorsel": "gorseller/M544_G35.png",
    "uyaran": "şema",
    "secenekler": [
-    "12 600",
-    "4 200",
+    "170",
     "340",
-    "4 500"
+    "460",
+    "4200"
    ],
    "cevap": "B",
-   "ilke": "Raf 140 cm × 30 cm.",
-   "veri": "140 × 30 = 4 200.",
-   "sonuc": "4 200 cm²",
+   "ilke": "Kenar boyunca yapılan işlerde çevre hesaplanır; çevre, komşu iki kenarın toplamının 2 katıdır.",
+   "veri": "",
+   "sonuc": "90 ÷ 3 = 30 cm. 2 × (140 + 30) = 340 cm.",
    "celdiriciler": {
-    "A": "Eksik adım: levhanın tamamının alanını yazmak.",
-    "C": "Kavram yanılgısı: rafın çevresini bulmak.",
-    "D": "İşlem hatası: 90'ı 3'e bölmeden 150 × 30 almak."
+    "A": "Rafın yalnız iki kenarını toplar.",
+    "C": "Raf yerine levhanın çevresini bulur.",
+    "D": "Çevre yerine rafın alanını bulur."
    },
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "parçalı alan",
-   "surum": 1,
-   "etiket": "5 · Matematik · tek doğru / en uygun · orta · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · tek doğru / en uygun · orta · MAT.5.4.4",
+   "kurgu": "KG15",
+   "baglam_alani": "raf bandı",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 37,
    "mantik": "K15",
-   "kalip": "eksik veri / yeterlilik",
+   "kalip": "bağlam+eksik veri / yeterlilik",
    "zorluk": "orta",
-   "baglam": false,
+   "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir odanın zemini, her biri 1 m² olan kare karolarla döşenecektir.\n<b>Buna göre kaç karo gerektiğini bulmak için aşağıdaki bilgilerden hangisi tek başına yeterlidir?</b>",
+   "kok": "Bir odanın zemini, her biri 1 m² olan kare karolarla kaplanacaktır. Usta, kaç karo alacağını hesaplamak için ev sahibine tek bir soru soracaktır.\n\nBuna göre hangi sorunun cevabı ustaya yeter?",
    "uyaran": "yok",
    "secenekler": [
-    "Odanın kenarlarının 6 m ve 5 m olduğu",
-    "Odanın çevresinin 22 m olduğu",
-    "Odanın bir kenarının 6 m olduğu",
-    "Karoların kare biçiminde olduğu"
+    "Odanın iki komşu kenarı kaçar metredir?",
+    "Odanın çevresi kaç metredir?",
+    "Odanın uzun kenarı kaç metredir?",
+    "Odanın tavanı kaç metre yüksektir?"
    ],
    "cevap": "A",
-   "ilke": "Alan = kısa × uzun.",
-   "veri": "6 × 5 = 30.",
-   "sonuc": "Kenar uzunlukları",
+   "ilke": "Yüzeyi kaplayan işlerde alan hesaplanır; alan, komşu iki kenarın çarpımıdır.",
+   "veri": "",
+   "sonuc": "Alan, komşu iki kenarın çarpımıdır; her karo 1 m² yer kaplar.",
    "celdiriciler": {
-    "B": "Eksik veri: 6 × 5, 7 × 4, 8 × 3 olabilir.",
-    "C": "Eksik veri: diğer kenar bilinmiyor.",
-    "D": "Soruda zaten verilen bilgi."
+    "B": "Aynı çevreyle farklı alanlar olabileceğini görmez.",
+    "C": "Kısa kenarın da gerektiğini unutur.",
+    "D": "Yüksekliğin zemin alanını etkilemediğini görmez."
    },
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "yeterlilik değerlendirme",
-   "surum": 1,
-   "etiket": "5 · Matematik · eksik veri / yeterlilik · orta · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · eksik veri / yeterlilik · orta · MAT.5.4.4",
+   "kurgu": "KG9",
+   "baglam_alani": "zemin karosu",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 38,
    "mantik": "K14",
-   "kalip": "görsel seçenek",
-   "zorluk": "zor",
+   "kalip": "bağlam+görsel seçenek",
+   "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "görsel seçenek",
-   "kok": "Şekilde alanları ve birer kenar uzunlukları verilen dört dikdörtgen karton vardır.\n<b>Buna göre kenarlarına 26 cm şerit yapıştırılabilen karton hangisidir?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Alanları ve birer kenar uzunlukları verilen dört dikdörtgen kartonun kenarlarına şerit yapıştırılacaktır. Yasemin'in elinde 24 cm şerit vardır.\n\nBuna göre bu şerit hangi kartonlara yapıştırılmaya yeter?",
    "gorsel": "gorseller/T038.png",
    "uyaran": "şema",
    "secenekler": [
-    "I",
-    "II",
-    "III",
-    "IV"
+    "I ve II",
+    "I, II ve III",
+    "I, II ve IV",
+    "II, III ve IV"
    ],
-   "cevap": "D",
-   "ilke": "Diğer kenar = alan ÷ kenar.",
-   "veri": "I 6 × 5; II 8 × 3; III 7 × 4 → 22; IV 8 × 5 → 26.",
-   "sonuc": "IV",
+   "cevap": "B",
+   "ilke": "Problemde önce çevrenin mi alanın mı gerektiği belirlenir, sonra işlem yapılır.",
+   "veri": "",
+   "sonuc": "Diğer kenarlar 5, 3, 4, 5 cm; çevreler 22, 22, 22, 26 cm'dir.",
    "celdiriciler": {
-    "A": "İşlem hatası (çevre 22).",
-    "B": "İşlem hatası (çevre 22).",
-    "C": "İşlem hatası (çevre 22)."
+    "A": "III. kartonun çevresini fazla hesaplar.",
+    "C": "III ile IV. kartonun çevresini karıştırır.",
+    "D": "I ile IV. kartonun çevresini karıştırır."
    },
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "alandan çevre",
-   "surum": 1,
-   "etiket": "5 · Matematik · görsel seçenek · zor · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · görsel seçenek · orta · MAT.5.4.4",
+   "kurgu": "KG8",
+   "baglam_alani": "karton şeridi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 39,
@@ -1305,18 +1327,18 @@
    "uyaran": "tablo",
    "secenekler": [
     "D, A, B, C",
-    "D, A, C, B",
+    "B, C, A, D",
     "A, D, C, B",
-    "B, C, A, D"
+    "D, A, C, B"
    ],
-   "cevap": "B",
+   "cevap": "D",
    "ilke": "Boyanacak = duvar − boşluk.",
    "veri": "A 16; B 19; C 18; D 15.",
    "sonuc": "D, A, C, B",
    "celdiriciler": {
     "A": "Kavram yanılgısı: boyanmayacak bölümü çıkarmamak.",
-    "C": "İşlem hatası: D'yi 16 sanmak.",
-    "D": "Sıralama hatası: büyükten küçüğe sıralamak."
+    "B": "Sıralama hatası: büyükten küçüğe sıralamak.",
+    "C": "İşlem hatası: D'yi 16 sanmak."
    },
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "çok adımlı problem",
@@ -1356,39 +1378,36 @@
   {
    "no": 41,
    "mantik": "K12",
-   "kalip": "dallanmış ağaç",
+   "kalip": "bağlam",
    "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki akıllı tahta ekranında iki dikdörtgen vardır; II'nin alanı I'in alanına eşittir. Deniz, aşağıdaki kartın adımlarını izlemektedir.\n<b>Buna göre Deniz hangi çıkışa ulaşır?</b>",
+   "kok": "Akıllı tahtada iki dikdörtgen gösterilmiştir ve II'nin alanı I'in alanına eşittir. Öğrenciler soru işaretli kenarı bulup iki dikdörtgenin çevresini karşılaştıracaktır.\n\nBuna göre II'nin çevresi, I'in çevresinden kaç santimetre uzundur?",
    "gorsel": "gorseller/M544_G36.png",
-   "belge": {
-    "baslik": "Ekran kartı",
-    "satirlar": [
-     "1. II'nin soru işaretli kenarı 12 cm mi? Hayır → Çıkış 1 · Evet → 2. adım",
-     "2. II'nin çevresi I'in çevresinden uzun mu? Evet → Çıkış 2 · Hayır → Çıkış 3"
-    ]
-   },
    "uyaran": "şema",
    "secenekler": [
-    "Çıkış 2",
-    "Çıkış 1",
-    "Çıkış 3",
-    "Hiçbir çıkışa ulaşılamaz."
+    "0",
+    "2",
+    "4",
+    "12"
    ],
-   "cevap": "A",
-   "ilke": "48 ÷ 4 = 12.",
-   "veri": "I Ç 28; II Ç 32.",
-   "sonuc": "Çıkış 2",
+   "cevap": "C",
+   "ilke": "Problemde önce çevrenin mi alanın mı gerektiği belirlenir, sonra işlem yapılır.",
+   "veri": "",
+   "sonuc": "48 ÷ 4 = 12 cm. II: 2 × 16 = 32, I: 2 × 14 = 28; fark 4 cm.",
    "celdiriciler": {
-    "B": "İşlem hatası: bilinmeyen kenarı 12 cm bulamamak.",
-    "C": "Kavram yanılgısı: alanları eşit olanların çevrelerini de eşit sanmak.",
-    "D": "Algoritma hatası."
+    "A": "Alanları eşit olduğu için çevreleri eşit sanır.",
+    "B": "Kenar toplamlarını 2 ile çarpmadan karşılaştırır.",
+    "D": "Çevre farkı yerine soru işaretli kenarı yazar."
    },
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "algoritma izleme",
-   "surum": 1,
-   "etiket": "5 · Matematik · dallanmış ağaç · orta · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · dallanmış ağaç · orta · MAT.5.4.4",
+   "kurgu": "KG1",
+   "baglam_alani": "akıllı tahta",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 42,
@@ -1543,32 +1562,36 @@
   {
    "no": 47,
    "mantik": "K4",
-   "kalip": "hesaplamalı",
-   "zorluk": "kolay",
+   "kalip": "bağlam+hesaplamalı",
+   "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki tasarım yazılımında bir dikdörtgen iki parçaya ayrılmıştır. Dikdörtgenin tamamının alanı 126 cm²dir.\n<b>Buna göre soru işaretiyle gösterilen kenar kaç santimetredir?</b>",
+   "kok": "Çizim programında bir dikdörtgen iki parçaya ayrılmış, dikdörtgenin tamamının alanı verilmiştir. Soru işaretli kenar bilinmemektedir.\n\nBuna göre sarı parçanın alanı kaç santimetrekaredir?",
    "gorsel": "gorseller/M544_G26.png",
    "uyaran": "şema",
    "secenekler": [
     "7",
-    "9",
-    "11",
-    "18"
+    "49",
+    "63",
+    "77"
    ],
-   "cevap": "A",
-   "ilke": "Uzun kenar = 126 ÷ 7 = 18.",
-   "veri": "18 − 11 = 7.",
-   "sonuc": "7 cm",
+   "cevap": "B",
+   "ilke": "Yüzeyi kaplayan işlerde alan hesaplanır; alan, komşu iki kenarın çarpımıdır.",
+   "veri": "",
+   "sonuc": "Mavi 11 × 7 = 77 cm². 126 − 77 = 49 cm².",
    "celdiriciler": {
-    "D": "Eksik adım: dikdörtgenin tamamının uzun kenarını yazmak.",
-    "B": "İşlem hatası.",
-    "C": "Okuma hatası: verilen kenarı yazmak."
+    "A": "Alan yerine soru işaretli kenarı yazar.",
+    "C": "Dikdörtgeni iki eş parçaya bölünmüş sanır.",
+    "D": "Sarı yerine mavi parçanın alanını bulur."
    },
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "alandan kenar",
-   "surum": 1,
-   "etiket": "5 · Matematik · hesaplamalı · kolay · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · hesaplamalı · orta · MAT.5.4.4",
+   "kurgu": "KG15",
+   "baglam_alani": "çizim programı",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 48,
@@ -1610,48 +1633,36 @@
   {
    "no": 49,
    "mantik": "K5",
-   "kalip": "çok sütunlu",
+   "kalip": "bağlam",
    "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki odanın ortasına bir halı serilmiştir. Odanın ve halının kenarlarına süs şeridi döşenecektir.\n<b>Buna göre odanın çevresi ve halının çevresi hangi seçenekte doğru verilmiştir?</b>",
+   "kok": "Kenarları verilen bir odanın ortasına halı serilmiştir. Hem odanın hem halının kenarlarına boydan boya ışıklı şerit döşenecektir.\n\nBuna göre toplam kaç metre şerit gerekir?",
    "gorsel": "gorseller/M544_G16.png",
    "uyaran": "şema",
-   "secenek_sutun": [
-    "Oda (m)",
-    "Halı (m)"
-   ],
    "secenekler": [
-    [
-     "60",
-     "18"
-    ],
-    [
-     "16",
-     "9"
-    ],
-    [
-     "32",
-     "18"
-    ],
-    [
-     "32",
-     "42"
-    ]
+    "25",
+    "32",
+    "50",
+    "78"
    ],
    "cevap": "C",
-   "ilke": "Ç = 2 × (kısa + uzun).",
-   "veri": "2 × 16 = 32; 2 × 9 = 18.",
-   "sonuc": "32; 18",
+   "ilke": "Kenar boyunca yapılan işlerde çevre hesaplanır; çevre, komşu iki kenarın toplamının 2 katıdır.",
+   "veri": "",
+   "sonuc": "Oda 2 × (10 + 6) = 32, halı 2 × (6 + 3) = 18 m. 32 + 18 = 50 m.",
    "celdiriciler": {
-    "A": "Kavram yanılgısı: odanın alanını yazmak.",
-    "B": "Kavram yanılgısı: yarım çevreleri yazmak.",
-    "D": "Kavram yanılgısı: açıkta kalan alanı yazmak."
+    "A": "İkisinin de yalnız iki kenarını toplar.",
+    "B": "Yalnız odanın çevresini hesaplar.",
+    "D": "Çevreler yerine alanları toplar."
    },
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "çevre problemi",
-   "surum": 1,
-   "etiket": "5 · Matematik · çok sütunlu · orta · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · çok sütunlu · orta · MAT.5.4.4",
+   "kurgu": "KG15",
+   "baglam_alani": "ışıklı şerit",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 50,
@@ -1840,32 +1851,36 @@
   {
    "no": 56,
    "mantik": "K3",
-   "kalip": "olumsuz kök",
+   "kalip": "bağlam+olumsuz kök",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "Şekildeki odanın zemini parkeyle kaplanacaktır. Bir kutudaki parkeler 2 m² alanı kaplamaktadır.\n<b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Ölçüleri verilen odanın zemini parkeyle kaplanacaktır. Bir kutunun kapladığı alan şekilde yazılıdır ve bir kutunun fiyatı 600 TL'dir.\n\nBuna göre odanın parkesi için kaç TL ödenir?",
    "gorsel": "gorseller/M544_G24.png",
    "uyaran": "şema",
    "secenekler": [
-    "Odanın alanı 20 m²dir.",
-    "Odanın çevresi 20 m'dir.",
-    "Zemin için 10 kutu parke gerekir.",
-    "12 kutu parke alınırsa 4 m²lik parke artar."
+    "5400",
+    "6000",
+    "12000",
+    "24000"
    ],
    "cevap": "B",
-   "ilke": "Ç = 2 × 9 = 18.",
-   "veri": "Çevre 18 m.",
-   "sonuc": "20 değil 18",
+   "ilke": "Yüzeyi kaplayan işlerde alan hesaplanır; alan, komşu iki kenarın çarpımıdır.",
+   "veri": "",
+   "sonuc": "5 × 4 = 20 m²; 20 ÷ 2 = 10 kutu. 10 × 600 = 6 000 TL.",
    "celdiriciler": {
-    "A": "Doğru ifadeyi yanlış sanmak.",
-    "C": "Doğru ifadeyi yanlış sanmak.",
-    "D": "Doğru ifadeyi yanlış sanmak: 24 − 20 = 4."
+    "A": "Kutu sayısını çevrenin yarısına göre hesaplar.",
+    "C": "Her metrekare için bir kutu alır.",
+    "D": "Alanı 2'ye bölmek yerine 2 ile çarpar."
    },
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "alan ve çevre",
-   "surum": 1,
-   "etiket": "5 · Matematik · olumsuz kök · orta · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · olumsuz kök · orta · MAT.5.4.4",
+   "kurgu": "KG15",
+   "baglam_alani": "parke",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 57,
@@ -1916,71 +1931,79 @@
   {
    "no": 58,
    "mantik": "K2",
-   "kalip": "tek doğru / en uygun",
-   "zorluk": "kolay",
+   "kalip": "bağlam+tek doğru / en uygun",
+   "zorluk": "zor",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki dikdörtgen biçimindeki kartonun dört köşesinden eş kareler kesilip atılmıştır.\n<b>Buna göre kalan kartonun alanı kaç santimetrekaredir?</b>",
+   "kok": "Dikdörtgen biçimindeki kartonun dört köşesinden eş kareler kesilmiş, kenarlar yukarı katlanarak üstü açık bir kutu yapılmıştır.\n\nBuna göre kutunun tabanının alanı kaç santimetrekaredir?",
    "gorsel": "gorseller/M544_G13.png",
    "uyaran": "şema",
    "secenekler": [
-    "40",
+    "32",
+    "60",
     "80",
-    "92",
     "96"
    ],
-   "cevap": "B",
-   "ilke": "96 − 4 × 4.",
-   "veri": "12 × 8 = 96; 96 − 16 = 80.",
-   "sonuc": "80 cm²",
+   "cevap": "A",
+   "ilke": "Yüzeyi kaplayan işlerde alan hesaplanır; alan, komşu iki kenarın çarpımıdır.",
+   "veri": "",
+   "sonuc": "Taban kenarları 12 − 4 = 8 cm ve 8 − 4 = 4 cm'dir. 8 × 4 = 32 cm².",
    "celdiriciler": {
-    "D": "Kavram yanılgısı: kesilen parçaları çıkarmamak.",
-    "C": "Kavram yanılgısı: yalnız bir kareyi çıkarmak.",
-    "A": "Kavram yanılgısı: çevreyi bulmak."
+    "B": "Her kenardan yalnız bir kez 2 cm çıkarır.",
+    "C": "Katlanan kenarları da tabana katar.",
+    "D": "Kesilen köşeleri hesaba katmaz."
    },
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "kalan alan",
-   "surum": 1,
-   "etiket": "5 · Matematik · tek doğru / en uygun · kolay · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · tek doğru / en uygun · zor · MAT.5.4.4",
+   "kurgu": "KG16",
+   "baglam_alani": "karton kutu",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 59,
    "mantik": "K15",
-   "kalip": "eksik veri / yeterlilik",
+   "kalip": "bağlam+eksik veri / yeterlilik",
    "zorluk": "zor",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki dikdörtgen biçimindeki havuzun etrafı 1 m genişliğinde taşla kaplanacaktır.\n<b>Buna göre taş kaplamanın alanını bulmak için aşağıdaki bilgilerden hangisi tek başına yeterlidir?</b>",
+   "kok": "Dikdörtgen biçimindeki bir havuzun etrafı, şekildeki gibi 1 m genişliğinde taşla kaplanacaktır. Usta, taş kaplamanın alanını tek bir bilgiyle hesaplamak istemektedir.\n\nBuna göre aşağıdaki bilgilerden hangisi ustaya yeter?",
    "gorsel": "gorseller/T059.png",
    "uyaran": "şema",
    "secenekler": [
-    "Havuzun kenarlarının 8 m ve 5 m olduğu",
-    "Havuzun alanının 40 m² olduğu",
-    "Havuzun dikdörtgen biçiminde olduğu",
-    "Taşların kare biçiminde olduğu"
+    "Havuzun alanı 40 m²'dir.",
+    "Havuzun uzun kenarı 8 m'dir.",
+    "Havuzun derinliği 2 m'dir.",
+    "Havuzun kenarları 8 m ve 5 m'dir."
    ],
-   "cevap": "A",
-   "ilke": "Kaplama = dış alan − havuz alanı.",
-   "veri": "10 × 7 − 40 = 30.",
-   "sonuc": "Havuzun kenarları",
+   "cevap": "D",
+   "ilke": "Yüzeyi kaplayan işlerde alan hesaplanır; alan, komşu iki kenarın çarpımıdır.",
+   "veri": "",
+   "sonuc": "Dış kenarlar 10 m ve 7 m olur: 70 − 40 = 30 m².",
    "celdiriciler": {
-    "B": "Eksik veri: 8 × 5 için 30 m², 10 × 4 için 32 m² olur.",
-    "C": "Soruda zaten verilen bilgi.",
-    "D": "Taşların biçimi alanı belirlemez."
+    "A": "Aynı alanla farklı kenarlar olabileceğini görmez.",
+    "B": "Kısa kenarın da gerektiğini unutur.",
+    "C": "Derinliğin taş kaplamayla ilgisi olmadığını görmez."
    },
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "yeterlilik değerlendirme",
-   "surum": 1,
-   "etiket": "5 · Matematik · eksik veri / yeterlilik · zor · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · eksik veri / yeterlilik · zor · MAT.5.4.4",
+   "kurgu": "KG9",
+   "baglam_alani": "havuz kenarı",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 60,
    "mantik": "K14",
-   "kalip": "görsel seçenek",
+   "kalip": "bağlam+görsel seçenek",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "görsel seçenek",
-   "kok": "Şekilde dört odanın kenar uzunlukları verilmiştir.\n<b>Buna göre duvar diplerine 22 m süpürgelik döşenen ve zeminine 30 m² halı serilen oda hangisidir?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Kenar uzunlukları verilen dört odadan biri çocuk odası olacaktır. Çevresi 22 m olan odalardan zemini en geniş olan seçilecektir.\n\nBuna göre çocuk odası hangisidir?",
    "gorsel": "gorseller/T060.png",
    "uyaran": "şema",
    "secenekler": [
@@ -1990,18 +2013,22 @@
     "IV"
    ],
    "cevap": "B",
-   "ilke": "İki koşul birlikte.",
-   "veri": "I 22/28; II 22/30; III 26/30; IV 22/24.",
-   "sonuc": "II",
+   "ilke": "Problemde önce çevrenin mi alanın mı gerektiği belirlenir, sonra işlem yapılır.",
+   "veri": "",
+   "sonuc": "Çevreler 22, 22, 26, 22 m. Alanlar I 28, II 30, IV 24 m². Seçilen oda II'dir.",
    "celdiriciler": {
-    "A": "Eksik denetim: yalnız çevreye bakmak (alan 28).",
-    "C": "Eksik denetim: yalnız alana bakmak (çevre 26).",
-    "D": "Eksik denetim: yalnız çevreye bakmak (alan 24)."
+    "A": "Çevresi uygun olanlardan zemini dar olanı seçer.",
+    "C": "Alanı 30 m² olan ama çevresi uymayan odayı seçer.",
+    "D": "Uzun kenarı en büyük olan uygun odayı seçer."
    },
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "çevre ve alan",
-   "surum": 1,
-   "etiket": "5 · Matematik · görsel seçenek · orta · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · görsel seçenek · orta · MAT.5.4.4",
+   "kurgu": "KG8",
+   "baglam_alani": "çocuk odası",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 61,
@@ -2172,85 +2199,70 @@
   {
    "no": 65,
    "mantik": "K12",
-   "kalip": "dallanmış ağaç",
-   "zorluk": "zor",
+   "kalip": "bağlam",
+   "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki panonun kenarlarına süs şeridi yapıştırılacaktır. Selin, aşağıdaki kartın adımlarını izlemektedir.\n<b>Buna göre Selin hangi çıkışa ulaşır?</b>",
+   "kok": "Bir panonun kenarlarına süs şeridi yapıştırılacaktır. Şerit 80 cm'lik parçalar hâlinde satılmaktadır ve panonun ölçüleri şekilde verilmiştir.\n\nBuna göre en az sayıda parça alınırsa kaç santimetre şerit artar?",
    "gorsel": "gorseller/M544_G05.png",
-   "belge": {
-    "baslik": "Pano kartı",
-    "satirlar": [
-     "1. Panonun alanı 5 000 cm²den büyük mü? Hayır → Çıkış 1 · Evet → 2. adım",
-     "2. Şerit 50 cm'lik parçalarla satılıyorsa 6 parça yeter mi? Evet → Çıkış 2 · Hayır → Çıkış 3"
-    ]
-   },
    "uyaran": "şema",
    "secenekler": [
-    "Çıkış 2",
-    "Çıkış 1",
-    "Çıkış 3",
-    "Hiçbir çıkışa ulaşılamaz."
+    "4",
+    "20",
+    "60",
+    "80"
    ],
-   "cevap": "A",
-   "ilke": "90 × 60 = 5 400; Ç 300.",
-   "veri": "300 ÷ 50 = 6.",
-   "sonuc": "Çıkış 2",
+   "cevap": "B",
+   "ilke": "Kenar boyunca yapılan işlerde çevre hesaplanır; çevre, komşu iki kenarın toplamının 2 katıdır.",
+   "veri": "",
+   "sonuc": "Çevre 300 cm. 3 parça 240 cm yetmez, 4 parça 320 cm'dir. 320 − 300 = 20 cm.",
    "celdiriciler": {
-    "B": "İşlem hatası: alanı 5 000 cm² ya da daha az bulmak.",
-    "C": "İşlem hatası: 300 ÷ 50'yi 6'dan fazla bulmak.",
-    "D": "Algoritma hatası."
+    "A": "Artan şerit yerine parça sayısını yazar.",
+    "C": "Son parçadan kullanılan bölümü yazar.",
+    "D": "Bir parçanın hiç kullanılmadığını sanır."
    },
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "algoritma izleme",
-   "surum": 1,
-   "etiket": "5 · Matematik · dallanmış ağaç · zor · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · dallanmış ağaç · orta · MAT.5.4.4",
+   "kurgu": "KG13",
+   "baglam_alani": "pano şeridi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 66,
    "mantik": "K5",
-   "kalip": "çok sütunlu",
+   "kalip": "bağlam",
    "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki duvar, pencere dışında boyanacaktır.\n<b>Buna göre duvarın alanı ve boyanacak kısmın alanı hangi seçenekte doğru verilmiştir?</b>",
+   "kok": "Ölçüleri verilen duvarın pencere dışında kalan bölümü boyanacaktır. Boyacı, 1 m² için 40 TL almaktadır.\n\nBuna göre boyacıya kaç TL ödenir?",
    "gorsel": "gorseller/M544_G02.png",
    "uyaran": "şema",
-   "secenek_sutun": [
-    "Duvar (m²)",
-    "Boyanacak (m²)"
-   ],
    "secenekler": [
-    [
-     "16",
-     "14"
-    ],
-    [
-     "15",
-     "13"
-    ],
-    [
-     "15",
-     "17"
-    ],
-    [
-     "13",
-     "15"
-    ]
+    "80",
+    "520",
+    "600",
+    "680"
    ],
    "cevap": "B",
-   "ilke": "5 × 3 − 2 × 1.",
-   "veri": "15; 13.",
-   "sonuc": "15; 13",
+   "ilke": "Yüzeyi kaplayan işlerde alan hesaplanır; alan, komşu iki kenarın çarpımıdır.",
+   "veri": "",
+   "sonuc": "5 × 3 = 15, 2 × 1 = 2; 15 − 2 = 13 m². 13 × 40 = 520 TL.",
    "celdiriciler": {
-    "A": "Kavram yanılgısı: çevreyi kullanmak.",
-    "C": "Kavram yanılgısı: pencereyi eklemek.",
-    "D": "Okuma hatası: sırayı karıştırmak."
+    "A": "Boyanan bölüm yerine pencereyi hesaplar.",
+    "C": "Pencerenin alanını duvardan çıkarmaz.",
+    "D": "Pencerenin alanını duvara ekler."
    },
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "kalan alan",
-   "surum": 1,
-   "etiket": "5 · Matematik · çok sütunlu · orta · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · çok sütunlu · orta · MAT.5.4.4",
+   "kurgu": "KG15",
+   "baglam_alani": "duvar boyama",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 67,
@@ -2375,39 +2387,36 @@
   {
    "no": 71,
    "mantik": "K12",
-   "kalip": "dallanmış ağaç",
+   "kalip": "bağlam",
    "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki dikdörtgen biçimindeki tarlanın kenarlarına, köşelerden başlayarak 2 m arayla direk dikilmiştir. Kerem, aşağıdaki kartın adımlarını izlemektedir.\n<b>Buna göre Kerem hangi çıkışa ulaşır?</b>",
+   "kok": "Dikdörtgen biçimindeki tarlanın kenarlarına, köşelerden başlayarak 2 m arayla direk dikilmiştir. Çiftçi, direkler arasına üç sıra tel çekecektir.\n\nBuna göre tarlanın çevresi için toplam kaç metre tel gerekir?",
    "gorsel": "gorseller/M544_G10.png",
-   "belge": {
-    "baslik": "Direk kartı",
-    "satirlar": [
-     "1. Tarlanın çevresi 50 m'den uzun mu? Hayır → Çıkış 1 · Evet → 2. adım",
-     "2. Dikilen direk sayısı 25'ten fazla mı? Evet → Çıkış 2 · Hayır → Çıkış 3"
-    ]
-   },
    "uyaran": "şema",
    "secenekler": [
-    "Çıkış 1",
-    "Çıkış 3",
-    "Çıkış 2",
-    "Hiçbir çıkışa ulaşılamaz."
+    "52",
+    "78",
+    "156",
+    "480"
    ],
    "cevap": "C",
-   "ilke": "Ç = 2 × (16 + 10) = 52.",
-   "veri": "52 ÷ 2 = 26 direk.",
-   "sonuc": "Çıkış 2",
+   "ilke": "Kenar boyunca yapılan işlerde çevre hesaplanır; çevre, komşu iki kenarın toplamının 2 katıdır.",
+   "veri": "",
+   "sonuc": "2 × (16 + 10) = 52 m; 3 × 52 = 156 m.",
    "celdiriciler": {
-    "A": "Kavram yanılgısı: yarım çevreyi almak.",
-    "B": "Sayma hatası: köşe direklerini iki kez saymak ya da eksik saymak.",
-    "D": "Algoritma hatası."
+    "A": "Telin yalnız bir sırasını hesaplar.",
+    "B": "Tarlanın yalnız iki kenarına tel çeker.",
+    "D": "Çevre yerine alanı 3 ile çarpar."
    },
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "algoritma izleme",
-   "surum": 1,
-   "etiket": "5 · Matematik · dallanmış ağaç · orta · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · dallanmış ağaç · orta · MAT.5.4.4",
+   "kurgu": "KG15",
+   "baglam_alani": "tarla teli",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 72,
@@ -2522,36 +2531,35 @@
   {
    "no": 75,
    "mantik": "K11",
-   "kalip": "tahmin-sınama",
-   "zorluk": "kolay",
-   "baglam": false,
+   "kalip": "bağlam+tahmin-sınama",
+   "zorluk": "orta",
+   "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kare biçimindeki bir tarlanın alanı 81 m²dir. Tarlanın çevresine çit çekilecektir.\n<b>Buna göre kaç metre çit gerekir?</b>",
+   "kok": "Kare biçimindeki bir tarlanın alanı 81 m²'dir. Tarlanın çevresine, bir kenarında 2 m'lik kapı boşluğu bırakılarak çit çekilecektir.\n\nBuna göre kaç metre çit gerekir?",
    "uyaran": "yok",
    "secenekler": [
-    "9",
-    "18",
+    "16",
+    "34",
     "36",
-    "81"
+    "79"
    ],
-   "cevap": "C",
-   "ilke": "Kenar × kenar = 81.",
-   "veri": "9 × 9 = 81; 4 × 9 = 36.",
-   "sonuc": "36 m",
+   "cevap": "B",
+   "ilke": "Problemde önce çevrenin mi alanın mı gerektiği belirlenir, sonra işlem yapılır.",
+   "veri": "",
+   "sonuc": "9 × 9 = 81; çevre 4 × 9 = 36 m. 36 − 2 = 34 m.",
    "celdiriciler": {
-    "A": "Eksik adım: kenarda kalmak.",
-    "B": "Kavram yanılgısı: iki kenarı almak.",
-    "D": "Kavram yanılgısı: alanı çevre sanmak."
+    "A": "Yalnız iki kenarı hesaplar, kapıyı çıkarır.",
+    "C": "Kapı boşluğunu çevreden çıkarmaz.",
+    "D": "Kapı boşluğunu çevre yerine alandan çıkarır."
    },
-   "coz_adim": [
-    "8 × 8 = 64 ✗",
-    "10 × 10 = 100 ✗",
-    "9 × 9 = 81 ✓; Ç = 36"
-   ],
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "tahmin-sınama",
-   "surum": 1,
-   "etiket": "5 · Matematik · tahmin-sınama · kolay · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · tahmin-sınama · orta · MAT.5.4.4",
+   "kurgu": "KG15",
+   "baglam_alani": "tarla çiti",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 76,
@@ -2736,62 +2744,70 @@
   {
    "no": 82,
    "mantik": "K3",
-   "kalip": "olumsuz kök",
+   "kalip": "bağlam+olumsuz kök",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "Şekildeki kareli kat planında her karenin kenarı 1 m'dir. Planda üç oda vardır.\n<b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Kareli kat planında her karenin kenarı 1 m'dir ve planda üç oda vardır. II. ve III. odanın zemini aynı parkeyle kaplanacaktır.\n\nBuna göre hangi oda için kaç metrekare daha fazla parke gerekir?",
    "gorsel": "gorseller/M544_G22.png",
    "uyaran": "şema",
    "secenekler": [
-    "I. odanın alanı 30 m²dir.",
-    "II. odanın çevresi 26 m'dir.",
-    "III. odanın alanı I. odanınkinden 12 m² fazladır.",
-    "III. odanın çevresi 30 m'dir."
+    "II. oda için 2 m² daha fazla",
+    "III. oda için 6 m² daha fazla",
+    "III. oda için 8 m² daha fazla",
+    "III. oda için 2 m² daha fazla"
    ],
    "cevap": "D",
-   "ilke": "III 14 × 3.",
-   "veri": "Ç = 2 × 17 = 34.",
-   "sonuc": "30 değil 34",
+   "ilke": "Yüzeyi kaplayan işlerde alan hesaplanır; alan, komşu iki kenarın çarpımıdır.",
+   "veri": "",
+   "sonuc": "II: 8 × 5 = 40, III: 14 × 3 = 42 m². Fark 2 m².",
    "celdiriciler": {
-    "A": "Doğru ifadeyi yanlış sanmak: 6 × 5.",
-    "B": "Doğru ifadeyi yanlış sanmak: 2 × 13.",
-    "C": "Doğru ifadeyi yanlış sanmak: 42 − 30."
+    "A": "Hangi alanın büyük olduğunu karıştırır.",
+    "B": "Alan yerine yalnız uzun kenarları karşılaştırır.",
+    "C": "Alan yerine odaların çevrelerini karşılaştırır."
    },
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "planda çevre",
-   "surum": 1,
-   "etiket": "5 · Matematik · olumsuz kök · orta · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · olumsuz kök · orta · MAT.5.4.4",
+   "kurgu": "KG1",
+   "baglam_alani": "kat planı",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 83,
    "mantik": "K3",
-   "kalip": "olumsuz kök",
-   "zorluk": "kolay",
+   "kalip": "bağlam+olumsuz kök",
+   "zorluk": "zor",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "Şekildeki bahçenin çevresine çit çekilmiştir; bir kenarda 3 m'lik kapı boşluğu bırakılmıştır.\n<b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Ölçüleri verilen bahçenin çevresine çit çekilmiş, kapı için boşluk bırakılmıştır. Çitin metresi 100 TL, kapının tamamı 900 TL'dir.\n\nBuna göre çit ve kapı için toplam kaç TL ödenmiştir?",
    "gorsel": "gorseller/M544_G21.png",
    "uyaran": "şema",
    "secenekler": [
-    "Bahçenin çevresi 56 m'dir.",
-    "Bahçeye 53 m çit çekilmiştir.",
-    "Bahçenin alanı 56 m²dir.",
-    "Bahçenin alanı 180 m²dir."
+    "5300",
+    "5600",
+    "6200",
+    "6500"
    ],
    "cevap": "C",
-   "ilke": "18 × 10 = 180.",
-   "veri": "Alan 56 değil.",
-   "sonuc": "Alan 180 m²",
+   "ilke": "Kenar boyunca yapılan işlerde çevre hesaplanır; çevre, komşu iki kenarın toplamının 2 katıdır.",
+   "veri": "",
+   "sonuc": "Çevre 56 m; çit 56 − 3 = 53 m. 53 × 100 + 900 = 6 200 TL.",
    "celdiriciler": {
-    "A": "Doğru ifadeyi yanlış sanmak.",
-    "B": "Doğru ifadeyi yanlış sanmak: 56 − 3.",
-    "D": "Doğru ifadeyi yanlış sanmak."
+    "A": "Kapının parasını eklemeyi unutur.",
+    "B": "Boşluğu düşmez ve kapıyı eklemez.",
+    "D": "Kapı boşluğunu çevreden çıkarmaz."
    },
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "çevre ve alan",
-   "surum": 1,
-   "etiket": "5 · Matematik · olumsuz kök · kolay · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · olumsuz kök · zor · MAT.5.4.4",
+   "kurgu": "KG15",
+   "baglam_alani": "bahçe çiti",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 84,
@@ -2888,92 +2904,104 @@
   {
    "no": 86,
    "mantik": "K2",
-   "kalip": "tek doğru / en uygun",
-   "zorluk": "kolay",
+   "kalip": "bağlam+tek doğru / en uygun",
+   "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki dikdörtgen biçimindeki kartonun dış kenarlarına renkli bant yapıştırılacaktır.\n<b>Buna göre kaç santimetre bant gerekir?</b>",
+   "kok": "Dikdörtgen kartonun ortasından, ölçüleri verilen bir dikdörtgen kesilip çıkarılacaktır. Oluşan çerçevenin hem dış hem iç kenarlarına renkli bant yapıştırılacaktır.\n\nBuna göre toplam kaç santimetre bant gerekir?",
    "gorsel": "gorseller/M544_G27.png",
    "uyaran": "şema",
    "secenekler": [
-    "27",
-    "32",
+    "22",
+    "43",
     "54",
-    "176"
+    "86"
    ],
-   "cevap": "C",
-   "ilke": "Ç = 2 × (16 + 11).",
-   "veri": "54.",
-   "sonuc": "54 cm",
+   "cevap": "D",
+   "ilke": "Kenar boyunca yapılan işlerde çevre hesaplanır; çevre, komşu iki kenarın toplamının 2 katıdır.",
+   "veri": "",
+   "sonuc": "Dış çevre 2 × (16 + 11) = 54, iç çevre 2 × (10 + 6) = 32 cm. 54 + 32 = 86 cm.",
    "celdiriciler": {
-    "D": "Kavram yanılgısı: alanı bulmak.",
-    "A": "Kavram yanılgısı: yarım çevreyi almak.",
-    "B": "Okuma hatası: pencerenin çevresini almak."
+    "A": "Dış ve iç çevrelerin farkını alır.",
+    "B": "Dış ve iç dikdörtgenin ikişer kenarını toplar.",
+    "C": "Yalnız dış kenarları hesaplar."
    },
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "çevre problemi",
-   "surum": 1,
-   "etiket": "5 · Matematik · tek doğru / en uygun · kolay · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · tek doğru / en uygun · orta · MAT.5.4.4",
+   "kurgu": "KG15",
+   "baglam_alani": "çerçeve bandı",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 87,
    "mantik": "K2",
-   "kalip": "tek doğru / en uygun",
+   "kalip": "bağlam+tek doğru / en uygun",
    "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki akıllı tahta ekranında iki dikdörtgen vardır; II'nin alanı I'in alanına eşittir.\n<b>Buna göre II'nin çevresi kaç santimetredir?</b>",
+   "kok": "Akıllı tahtadaki iki dikdörtgenin alanları eşittir. Öğretmen, II. dikdörtgenin soru işaretli kenarını yarıya indirip diğer kenarını değiştirmemiştir.\n\nBuna göre II. dikdörtgenin yeni çevresi kaç santimetredir?",
    "gorsel": "gorseller/M544_G36.png",
    "uyaran": "şema",
    "secenekler": [
+    "10",
     "16",
-    "28",
-    "32",
-    "48"
+    "20",
+    "32"
    ],
    "cevap": "C",
-   "ilke": "II'nin kenarı 48 ÷ 4 = 12.",
-   "veri": "2 × (12 + 4) = 32.",
-   "sonuc": "32 cm",
+   "ilke": "Problemde önce çevrenin mi alanın mı gerektiği belirlenir, sonra işlem yapılır.",
+   "veri": "",
+   "sonuc": "48 ÷ 4 = 12 cm; yarısı 6 cm. 2 × (6 + 4) = 20 cm.",
    "celdiriciler": {
-    "B": "Kavram yanılgısı: alanları eşit olanların çevrelerini de eşit sanmak.",
-    "D": "Kavram yanılgısı: alanı yazmak.",
-    "A": "Kavram yanılgısı: yarım çevreyi almak."
+    "A": "Yeni dikdörtgenin yalnız iki kenarını toplar.",
+    "B": "İlk çevreyi doğrudan ikiye böler.",
+    "D": "Kenar kısalmadan önceki çevreyi yazar."
    },
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "alandan çevre",
-   "surum": 1,
-   "etiket": "5 · Matematik · tek doğru / en uygun · orta · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · tek doğru / en uygun · orta · MAT.5.4.4",
+   "kurgu": "KG5",
+   "baglam_alani": "akıllı tahta",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 88,
    "mantik": "K15",
-   "kalip": "eksik veri / yeterlilik",
+   "kalip": "bağlam+eksik veri / yeterlilik",
    "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki bahçenin çevresine çit çekilecek ve bir kenarda kapı boşluğu bırakılacaktır.\n<b>Buna göre gereken çit uzunluğunu bulmak için aşağıdaki bilgilerden hangisi tek başına yeterlidir?</b>",
+   "kok": "Kenarları verilen bahçenin çevresine çit çekilecek ve bir yerde kapı boşluğu bırakılacaktır. Görevli, gereken çiti hesaplamak için kapıyla ilgili tek bir bilgi isteyecektir.\n\nBuna göre aşağıdaki bilgilerden hangisi görevliye yeter?",
    "gorsel": "gorseller/T088.png",
    "uyaran": "şema",
    "secenekler": [
-    "Kapının uzun kenarda olduğu",
-    "Kapı boşluğunun 2 m olduğu",
-    "Kapının iki kanatlı olduğu",
-    "Kapı boşluğunun bahçenin kısa kenarından kısa olduğu"
+    "Kapı boşluğu 2 m'dir.",
+    "Kapı iki kanatlıdır.",
+    "Kapı uzun kenardadır.",
+    "Kapı kısa kenardan kısadır."
    ],
-   "cevap": "B",
-   "ilke": "Çit = çevre − kapı.",
-   "veri": "40 − 2 = 38.",
-   "sonuc": "Kapı genişliği",
+   "cevap": "A",
+   "ilke": "Kenar boyunca yapılan işlerde çevre hesaplanır; çevre, komşu iki kenarın toplamının 2 katıdır.",
+   "veri": "",
+   "sonuc": "Çevre 2 × (12 + 8) = 40 m; çit 40 − 2 = 38 m.",
    "celdiriciler": {
-    "A": "Kapının yeri uzunluğu değiştirmez.",
-    "C": "Kanat sayısı uzunluğu vermez.",
-    "D": "Eksik veri: boşluk 1 m, 2 m, … olabilir."
+    "B": "Kanat sayısının uzunluğu göstermediğini görmez.",
+    "C": "Kapının yerinin çit uzunluğunu değiştirmediğini görmez.",
+    "D": "Kesin bir uzunluk bildirmediğini fark etmez."
    },
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "yeterlilik değerlendirme",
-   "surum": 1,
-   "etiket": "5 · Matematik · eksik veri / yeterlilik · orta · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · eksik veri / yeterlilik · orta · MAT.5.4.4",
+   "kurgu": "KG9",
+   "baglam_alani": "bahçe kapısı",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 89,
@@ -3144,62 +3172,70 @@
   {
    "no": 93,
    "mantik": "K4",
-   "kalip": "hesaplamalı",
-   "zorluk": "kolay",
+   "kalip": "bağlam+hesaplamalı",
+   "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki kareli kat planında her karenin kenarı 1 m'dir. Planda iki oda ve bir koridor vardır.\n<b>Buna göre I. odanın alanı kaç metrekaredir?</b>",
+   "kok": "Kareli kat planında her karenin kenarı 1 m'dir. I. ve II. odanın zemini halıyla, III numaralı koridor ise fayansla kaplanacaktır.\n\nBuna göre halı kaplanacak alan, fayans kaplanacak alandan kaç metrekare fazladır?",
    "gorsel": "gorseller/M544_G08.png",
    "uyaran": "şema",
    "secenekler": [
-    "12",
-    "24",
-    "30",
-    "35"
+    "7",
+    "42",
+    "70",
+    "98"
    ],
-   "cevap": "D",
-   "ilke": "7 × 5.",
-   "veri": "35.",
-   "sonuc": "35 m²",
+   "cevap": "B",
+   "ilke": "Yüzeyi kaplayan işlerde alan hesaplanır; alan, komşu iki kenarın çarpımıdır.",
+   "veri": "",
+   "sonuc": "Odalar 7 × 5 = 35 m², ikisi 70 m². Koridor 14 × 2 = 28 m². 70 − 28 = 42.",
    "celdiriciler": {
-    "B": "Kavram yanılgısı: çevreyi bulmak.",
-    "A": "Kavram yanılgısı: yarım çevreyi almak.",
-    "C": "Sayma hatası."
+    "A": "Yalnız bir odayı koridorla karşılaştırır.",
+    "C": "Fark yerine halı kaplanacak alanı yazar.",
+    "D": "Alanları çıkarmak yerine toplar."
    },
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "planda alan",
-   "surum": 1,
-   "etiket": "5 · Matematik · hesaplamalı · kolay · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · hesaplamalı · orta · MAT.5.4.4",
+   "kurgu": "KG15",
+   "baglam_alani": "kat planı",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 94,
    "mantik": "K4",
-   "kalip": "hesaplamalı",
-   "zorluk": "kolay",
+   "kalip": "bağlam+hesaplamalı",
+   "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki kaldırımın kenarlarının tamamına bordür taşı döşenecektir.\n<b>Buna göre kaç metre bordür gerekir?</b>",
+   "kok": "Kenar uzunlukları verilen kaldırım, ölçüleri yazılı kare taşlarla kaplanmıştır. Belediye, aynı taşlarla döşenmiş olan bu kaldırımın bütün taşlarını yenileyecektir.\n\nBuna göre kaç taş gerekir?",
    "gorsel": "gorseller/M544_G31.png",
    "uyaran": "şema",
    "secenekler": [
-    "9",
     "14",
-    "18",
+    "28",
+    "36",
     "56"
    ],
-   "cevap": "C",
-   "ilke": "Ç = 2 × (7 + 2).",
-   "veri": "18.",
-   "sonuc": "18 m",
+   "cevap": "D",
+   "ilke": "Yüzeyi kaplayan işlerde alan hesaplanır; alan, komşu iki kenarın çarpımıdır.",
+   "veri": "",
+   "sonuc": "7 m'ye 14 taş, 2 m'ye 4 taş sığar. 14 × 4 = 56.",
    "celdiriciler": {
-    "B": "Kavram yanılgısı: alanı bulmak.",
-    "A": "Kavram yanılgısı: yarım çevreyi almak.",
-    "D": "Kavram yanılgısı: taş sayısını almak."
+    "A": "Her metrekareye bir taş düştüğünü sanır.",
+    "B": "Her metrekareye iki taş düştüğünü sanır.",
+    "C": "Alan yerine çevre boyunca taş sayar."
    },
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "çevre problemi",
-   "surum": 1,
-   "etiket": "5 · Matematik · hesaplamalı · kolay · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · hesaplamalı · orta · MAT.5.4.4",
+   "kurgu": "KG15",
+   "baglam_alani": "kaldırım taşı",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 95,
@@ -3317,36 +3353,35 @@
   {
    "no": 98,
    "mantik": "K11",
-   "kalip": "tahmin-sınama",
-   "zorluk": "orta",
-   "baglam": false,
+   "kalip": "bağlam+tahmin-sınama",
+   "zorluk": "zor",
+   "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Dikdörtgen biçimindeki bir tarlanın uzun kenarı kısa kenarından 4 m uzundur. Tarlanın çevresi 40 m'dir.\n<b>Buna göre tarlanın alanı kaç metrekaredir?</b>",
+   "kok": "Dikdörtgen biçimindeki bir tarlanın çevresi 40 m'dir ve uzun kenarı kısa kenarından 4 m uzundur. Tarlanın her metrekaresinden 5 kg patates alınmıştır.\n\nBuna göre tarladan kaç kilogram patates alınmıştır?",
    "uyaran": "yok",
    "secenekler": [
-    "20",
-    "40",
-    "80",
-    "96"
+    "96",
+    "200",
+    "480",
+    "500"
    ],
-   "cevap": "D",
-   "ilke": "Yarım çevre 20; fark 4.",
-   "veri": "8 + 12 = 20; 8 × 12 = 96.",
-   "sonuc": "96 m²",
+   "cevap": "C",
+   "ilke": "Problemde önce çevrenin mi alanın mı gerektiği belirlenir, sonra işlem yapılır.",
+   "veri": "",
+   "sonuc": "Kenarların toplamı 20, farkı 4: 12 m ve 8 m. 12 × 8 = 96 m²; 96 × 5 = 480 kg.",
    "celdiriciler": {
-    "B": "Kavram yanılgısı: çevreyi alan sanmak.",
-    "C": "Sınama hatası: 8 × 10 almak.",
-    "A": "Kavram yanılgısı: yarım çevreyi almak."
+    "A": "Ürün yerine tarlanın alanını yazar.",
+    "B": "Alan yerine çevreyi 5 ile çarpar.",
+    "D": "Tarlayı bir kenarı 10 m olan kare sanır."
    },
-   "coz_adim": [
-    "6 ve 10 → toplam 16 ✗",
-    "7 ve 11 → toplam 18 ✗",
-    "8 ve 12 → toplam 20 ✓; A 96"
-   ],
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "tahmin-sınama",
-   "surum": 1,
-   "etiket": "5 · Matematik · tahmin-sınama · orta · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · tahmin-sınama · zor · MAT.5.4.4",
+   "kurgu": "KG15",
+   "baglam_alani": "patates tarlası",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 99,
@@ -3500,32 +3535,36 @@
   {
    "no": 104,
    "mantik": "K3",
-   "kalip": "olumsuz kök",
+   "kalip": "bağlam+olumsuz kök",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "Şekildeki odanın ortasına bir halı serilmiştir.\n<b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Kenarları verilen odanın ortasına bir halı serilmiştir. Berk, odanın ve halının kenarlarına bakarak çevrelerini ve alanlarını karşılaştırmaktadır.\n\nBuna göre Berk hangi doğru sonuca ulaşır?",
    "gorsel": "gorseller/T104.png",
    "uyaran": "şema",
    "secenekler": [
-    "Odanın alanı 60 m²dir.",
-    "Halının alanı odanın alanının yarısıdır.",
-    "Halının örtmediği alan 45 m²dir.",
-    "Halının çevresi odanın çevresinin yarısıdır."
+    "Halının çevresi yarısı, alanı dörtte biridir.",
+    "Halının çevresi de alanı da yarısıdır.",
+    "Halının çevresi de alanı da dörtte biridir.",
+    "Halının çevresi dörtte biri, alanı yarısıdır."
    ],
-   "cevap": "B",
-   "ilke": "Kenarlar yarıya inince alan dörtte birine iner.",
-   "veri": "15 ve 60.",
-   "sonuc": "Alan yarısı değil",
+   "cevap": "A",
+   "ilke": "Problemde önce çevrenin mi alanın mı gerektiği belirlenir, sonra işlem yapılır.",
+   "veri": "",
+   "sonuc": "Çevreler 32 ve 16 m, alanlar 60 ve 15 m²'dir.",
    "celdiriciler": {
-    "A": "Doğru ifadeyi yanlış sanmak.",
-    "C": "Doğru ifadeyi yanlış sanmak: 60 − 15.",
-    "D": "Doğru ifadeyi yanlış sanmak: 16 ve 32."
+    "B": "Alanın da kenarlar kadar küçüldüğünü sanır.",
+    "C": "Çevrenin de alan kadar küçüldüğünü sanır.",
+    "D": "Çevre ile alanın küçülmesini karıştırır."
    },
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "çevre ve alan",
-   "surum": 1,
-   "etiket": "5 · Matematik · olumsuz kök · orta · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · olumsuz kök · orta · MAT.5.4.4",
+   "kurgu": "KG2",
+   "baglam_alani": "oda halısı",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 105,
@@ -3576,62 +3615,70 @@
   {
    "no": 106,
    "mantik": "K2",
-   "kalip": "tek doğru / en uygun",
-   "zorluk": "kolay",
+   "kalip": "bağlam+tek doğru / en uygun",
+   "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki odanın ortasına bir halı serilmiştir.\n<b>Buna göre halının örtmediği zeminin alanı kaç metrekaredir?</b>",
+   "kok": "Kenar uzunlukları verilen odanın ortasına bir halı serilmiştir. Zeminin açıkta kalan bölümü cilalanacak ve 1 m² için 30 TL ödenecektir.\n\nBuna göre cila için kaç TL ödenir?",
    "gorsel": "gorseller/T106.png",
    "uyaran": "şema",
    "secenekler": [
-    "12",
-    "14",
-    "36",
-    "48"
+    "360",
+    "420",
+    "1080",
+    "1440"
    ],
    "cevap": "C",
-   "ilke": "48 − 12.",
-   "veri": "8 × 6 = 48; 4 × 3 = 12.",
-   "sonuc": "36 m²",
+   "ilke": "Yüzeyi kaplayan işlerde alan hesaplanır; alan, komşu iki kenarın çarpımıdır.",
+   "veri": "",
+   "sonuc": "8 × 6 = 48, 4 × 3 = 12; 48 − 12 = 36 m². 36 × 30 = 1 080 TL.",
    "celdiriciler": {
-    "A": "Okuma hatası: halının alanını yazmak.",
-    "D": "Eksik adım: odanın alanını yazmak.",
-    "B": "Kavram yanılgısı: çevreler farkını almak."
+    "A": "Açıkta kalan yerine halının altını cilalar.",
+    "B": "Alan yerine çevrelerin farkını kullanır.",
+    "D": "Halının alanını odanın alanından çıkarmaz."
    },
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "kalan alan",
-   "surum": 1,
-   "etiket": "5 · Matematik · tek doğru / en uygun · kolay · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · tek doğru / en uygun · orta · MAT.5.4.4",
+   "kurgu": "KG15",
+   "baglam_alani": "zemin cilası",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 107,
    "mantik": "K2",
-   "kalip": "tek doğru / en uygun",
+   "kalip": "bağlam+tek doğru / en uygun",
    "zorluk": "orta",
-   "baglam": false,
+   "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki kare biçimindeki masa örtüsünün çevresi 320 cm'dir.\n<b>Buna göre örtünün alanı kaç santimetrekaredir?</b>",
+   "kok": "Kare biçimindeki masa örtüsünün çevresi şekilde verilmiştir. Terzi, örtüyü ortadan kesip iki eş dikdörtgen parçaya ayıracaktır.\n\nBuna göre parçalardan birinin alanı kaç santimetrekaredir?",
    "gorsel": "gorseller/T107.png",
    "uyaran": "şema",
    "secenekler": [
-    "6 400",
-    "80",
-    "640",
-    "1 600"
+    "160",
+    "1600",
+    "3200",
+    "6400"
    ],
-   "cevap": "A",
-   "ilke": "Kenar = 320 ÷ 4.",
-   "veri": "80 × 80 = 6 400.",
-   "sonuc": "6 400 cm²",
+   "cevap": "C",
+   "ilke": "Problemde önce çevrenin mi alanın mı gerektiği belirlenir, sonra işlem yapılır.",
+   "veri": "",
+   "sonuc": "320 ÷ 4 = 80 cm; 80 × 80 = 6 400. 6 400 ÷ 2 = 3 200 cm².",
    "celdiriciler": {
-    "B": "Eksik adım: kenarda kalmak.",
-    "C": "Kavram yanılgısı: çevreyi 2 ile çarpmak.",
-    "D": "Kavram yanılgısı: kenarı 40 almak."
+    "A": "Çevreyi ikiye bölüp parçanın alanı sanır.",
+    "B": "Örtünün alanını dört eş parçaya böler.",
+    "D": "Parça yerine örtünün alanını yazar."
    },
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "çevreden alan",
-   "surum": 1,
-   "etiket": "5 · Matematik · tek doğru / en uygun · orta · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · tek doğru / en uygun · orta · MAT.5.4.4",
+   "kurgu": "KG15",
+   "baglam_alani": "masa örtüsü",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 108,
@@ -3694,11 +3741,11 @@
   {
    "no": 110,
    "mantik": "K14",
-   "kalip": "görsel seçenek",
+   "kalip": "bağlam+görsel seçenek",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "görsel seçenek",
-   "kok": "Şekilde dört panonun kenar uzunlukları verilmiştir. Panoların kenarlarına 30 cm'lik bant parçaları yapıştırılacaktır.\n<b>Buna göre kenarlarına tam 4 bant parçası yeten pano hangisidir?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Kenar uzunlukları verilen dört panonun kenarlarına 30 cm'lik bant parçaları yapıştırılacaktır. Parçalar kesilmeden, uç uca ve üst üste gelmeden kullanılacak, köşelerde kıvrılabilecektir.\n\nBuna göre 4 parça bandın tam yettiği pano hangisidir?",
    "gorsel": "gorseller/T110.png",
    "uyaran": "şema",
    "secenekler": [
@@ -3708,18 +3755,22 @@
     "IV"
    ],
    "cevap": "C",
-   "ilke": "4 × 30 = 120 cm.",
-   "veri": "I 130, II 90, III 120, IV 140.",
-   "sonuc": "III",
+   "ilke": "Kenar boyunca yapılan işlerde çevre hesaplanır; çevre, komşu iki kenarın toplamının 2 katıdır.",
+   "veri": "",
+   "sonuc": "4 × 30 = 120 cm. Çevreler: I 130, II 90, III 120, IV 140 cm.",
    "celdiriciler": {
-    "A": "İşlem hatası (çevre 130 cm).",
-    "B": "İşlem hatası (çevre 90 cm).",
-    "D": "İşlem hatası (çevre 140 cm)."
+    "A": "10 cm bant eksik kalacağını fark etmez.",
+    "B": "30 cm bant artacağını fark etmez.",
+    "D": "20 cm bant eksik kalacağını fark etmez."
    },
    "ogrenme_ciktisi": "MAT.5.4.4 Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
    "beceri": "çevre problemi",
-   "surum": 1,
-   "etiket": "5 · Matematik · görsel seçenek · orta · MAT.5.4.4"
+   "surum": 2,
+   "etiket": "5 · Matematik · görsel seçenek · orta · MAT.5.4.4",
+   "kurgu": "KG8",
+   "baglam_alani": "pano bandı",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 111,
