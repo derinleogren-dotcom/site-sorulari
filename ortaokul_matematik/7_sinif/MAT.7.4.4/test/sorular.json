@@ -9,22 +9,22 @@
  "sorular": [
   {
    "mantik": "K4",
-   "zorluk": "kolay",
-   "kok": "Berk, kalemlerini saklamak için kullandığı karton kutunun ayrıtlarını ölçüp çizime yazmıştır.<br><b>Berk'in kutusunun hacmi kaç santimetreküptür?</b>",
+   "zorluk": "orta",
+   "kok": "Berk, kalemlerini sakladığı karton kutunun ayrıtlarını ölçüp çizime yazmıştır. Yeni bir kutu tasarlıyor: 6 cm'lik ayrıt aynı kalacak, 4 cm'lik ayrıt 2 katına çıkacak, yükseklik 2 cm azalacaktır.\n\nYeni kutunun hacmi kaç cm³ olur?",
    "secenekler": [
-    "15",
-    "24",
+    "72",
     "120",
-    "148"
+    "144",
+    "240"
    ],
    "cevap": "C",
-   "ilke": "Dikdörtgenler prizmasının hacmi V = a · b · c.",
+   "ilke": "Dikdörtgenler prizmasının hacmi, üç ayrıtının uzunlukları çarpımıdır.",
    "veri": "",
-   "sonuc": "6 · 4 · 5 = 120. 120 cm³.",
+   "sonuc": "Yeni ayrıtlar 6 cm, 4 · 2 = 8 cm ve 5 − 2 = 3 cm'dir. Hacim 6 · 8 · 3 = 144 cm³ olur.",
    "celdiriciler": {
-    "A": "Üç ayrıtı çarpmak yerine toplar: 6 + 4 + 5.",
-    "B": "Yalnız taban alanını bulur, yükseklikle çarpmaz.",
-    "D": "Altı yüzün alanlarını toplayarak yüzey alanını bulur."
+    "A": "4 cm'lik ayrıtı 2 katına çıkarmayı unutur: 6 · 4 · 3.",
+    "B": "Yeni kutunun değil, ilk kutunun hacmini bulur.",
+    "D": "Yüksekliğin 2 cm azaldığını unutur: 6 · 8 · 5."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -33,29 +33,33 @@
    "bilesen": "a",
    "no": 1,
    "ogrenme_ciktisi": "MAT.7.4.4 Dikdörtgenler prizmasının hacim bağıntısını değerlendirebilme",
-   "surum": 4,
+   "surum": 5,
    "etiket": "7 · Matematik · şema · kolay · K4 · MAT.7.4.4",
    "kaynak": "Program MAT.7.4.4 · Dikdörtgenler prizmasının hacim bağıntısını değerlendirebilme — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG5",
+   "baglam_alani": "kalem kutusu",
+   "kalip": "bağlam",
+   "uzatma": "2026-12-23"
   },
   {
    "mantik": "K2",
-   "zorluk": "kolay",
-   "kok": "Duru, ayakkabı kutusunu ayrıtı 1 cm olan birim küplerle hiç boşluk kalmayacak biçimde doldurmak istiyor.<br><b>Duru'nun kullanacağı birim küp sayısını veren işlem aşağıdakilerden hangisidir?</b>",
+   "zorluk": "orta",
+   "kok": "Duru, ayakkabı kutusunu çizimdeki birim küplerle doldurmayı düşünüyordu. Küpler çok sayıda olacağı için ayrıtı 2 cm olan küpler kullanmaya karar veriyor. Kutuda hiç boşluk kalmayacaktır.\n\nGereken küp sayısını veren işlem hangisidir?",
    "secenekler": [
+    "15 · 6 · 9",
     "30 · 12 · 18",
-    "30 + 12 + 18",
-    "2 · (30 · 12 + 30 · 18 + 12 · 18)",
-    "30 · 18"
+    "30 · 12 · 18 ÷ 2",
+    "15 + 6 + 9"
    ],
    "cevap": "A",
-   "ilke": "Hacim üç ayrıtın çarpımıdır.",
+   "ilke": "Dikdörtgenler prizmasının hacmi, üç ayrıtının uzunlukları çarpımıdır.",
    "veri": "",
-   "sonuc": "Birim küpler uzunluğa 30, derinliğe 18 sıra dizilir; bir katta 30 · 18 küp olur. Yükseklik 12 cm olduğundan 12 kat vardır. Toplam 30 · 12 · 18 = 6480 küp gerekir.",
+   "sonuc": "2 cm'lik küplerden ayrıtlar boyunca 30 ÷ 2 = 15, 12 ÷ 2 = 6 ve 18 ÷ 2 = 9 tane sığar. İşlem 15 · 6 · 9 olur.",
    "celdiriciler": {
-    "B": "Ayrıtları toplar; bu işlem küp sayısını vermez.",
-    "C": "Yüzlerin alanını bulur, içteki küpleri saymaz.",
-    "D": "Yalnız bir yüze dizilen küpleri sayar."
+    "B": "Ayrıtı 1 cm olan birim küplerin sayısını bulur.",
+    "C": "Büyük küpün 2 birim küpe eşit olduğunu sanır.",
+    "D": "Ayrıtlar boyunca sığan küp sayılarını toplar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -64,10 +68,14 @@
    "bilesen": "a",
    "no": 2,
    "ogrenme_ciktisi": "MAT.7.4.4 Dikdörtgenler prizmasının hacim bağıntısını değerlendirebilme",
-   "surum": 4,
+   "surum": 5,
    "etiket": "7 · Matematik · şema · kolay · K2 · MAT.7.4.4",
    "kaynak": "Program MAT.7.4.4 · Dikdörtgenler prizmasının hacim bağıntısını değerlendirebilme — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "ayakkabı kutusu",
+   "kalip": "bağlam",
+   "uzatma": "2026-12-23"
   },
   {
    "bilesen": "a",
@@ -504,22 +512,22 @@
   },
   {
    "mantik": "K4",
-   "zorluk": "kolay",
-   "kok": "Bir oyuncakçının vitrininde ayrıtları 2 cm ve 4 cm olan küp biçimli iki kutu duruyor.<br><b>Büyük kutunun hacmi küçük kutunun hacminin kaç katıdır?</b>",
+   "zorluk": "orta",
+   "kok": "Bir oyuncakçının vitrininde ayrıtları 2 cm ve 4 cm olan küp biçimli iki kutu vardır. Oyuncakçı, ayrıtı büyük kutununkinin 2 katı olan küp biçimli bir koli yaptırıyor. Koliyi yalnız küçük kutularla dolduracaktır.\n\nKoliye kaç küçük kutu sığar?",
    "secenekler": [
-    "2",
     "4",
-    "6",
-    "8"
+    "8",
+    "16",
+    "64"
    ],
    "cevap": "D",
-   "ilke": "Ayrıt 2 katına çıkınca hacim 2 · 2 · 2 = 8 katına çıkar.",
+   "ilke": "Küpün ayrıtı 4 katına çıkarsa hacmi 4 · 4 · 4 katına çıkar.",
    "veri": "",
-   "sonuc": "64 ÷ 8 = 8. 8 katı.",
+   "sonuc": "Kolinin ayrıtı 8 cm'dir. Bir ayrıt boyunca 8 ÷ 2 = 4 küçük kutu sığar. 4 · 4 · 4 = 64 kutu eder.",
    "celdiriciler": {
-    "A": "Ayrıtların oranını hacimlerin oranı sanır.",
-    "B": "Yalnız iki boyutun değiştiğini düşünür: 2 · 2.",
-    "C": "Üç ayrıttaki 2'leri çarpmak yerine toplar: 2 + 2 + 2."
+    "A": "Yalnız bir ayrıt boyunca sığan kutuları sayar.",
+    "B": "Koliyi küçük kutularla değil, büyük kutularla doldurur.",
+    "C": "Yalnız taban katındaki kutuları sayar: 4 · 4."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -528,10 +536,14 @@
    "bilesen": "b",
    "no": 16,
    "ogrenme_ciktisi": "MAT.7.4.4 Dikdörtgenler prizmasının hacim bağıntısını değerlendirebilme",
-   "surum": 4,
+   "surum": 5,
    "etiket": "7 · Matematik · şema · kolay · K4 · MAT.7.4.4",
    "kaynak": "Program MAT.7.4.4 · Dikdörtgenler prizmasının hacim bağıntısını değerlendirebilme — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "oyuncakçı kolisi",
+   "kalip": "bağlam",
+   "uzatma": "2026-12-23"
   },
   {
    "bilesen": "c",
@@ -777,22 +789,22 @@
   },
   {
    "mantik": "K4",
-   "zorluk": "zor",
-   "kok": "Doruk, silgi kutusunun uzun ayrıtını cetvelle ölçüyor. Kutunun yüksekliği 4 cm, derinliği 3 cm'dir.<br><b>Cetvele göre kutunun hacmi kaç santimetreküptür?</b>",
+   "zorluk": "orta",
+   "kok": "Doruk, silgi kutusunun uzun ayrıtını cetvelle ölçüyor. Kutunun yüksekliği 4 cm, derinliği 3 cm'dir. Kutuya ayrıtı 2 cm olan küp silgileri düzgün sıralar hâlinde dizecektir.\n\nKutuya en çok kaç silgi sığar?",
    "secenekler": [
-    "15",
-    "72",
-    "96",
-    "108"
+    "4",
+    "6",
+    "8",
+    "12"
    ],
    "cevap": "C",
-   "ilke": "Uzunluk cetvelden okunur, sonra üç ayrıt çarpılır.",
+   "ilke": "Ayrıt boyunca sığan nesne sayısı bulunurken artan uzunluk boş kalır.",
    "veri": "",
-   "sonuc": "Uzunluk 8 cm; 8 · 4 · 3 = 96. 96 cm³.",
+   "sonuc": "Uzun ayrıt 8 cm'dir. Ayrıtlar boyunca 8 ÷ 2 = 4 ve 4 ÷ 2 = 2 silgi, 3 cm'lik derinliğe 1 silgi sığar. 4 · 2 · 1 = 8 olur.",
    "celdiriciler": {
-    "A": "Cetvelden okuduğu 8 ile 4 ve 3'ü toplar.",
-    "B": "Kutunun sağ ucunu 6 çizgisinde sanır: 6 · 4 · 3.",
-    "D": "Kutunun değil cetvelin son çizgisini (9) kullanır."
+    "A": "Yalnız kutunun tabanına dizilen ilk katı sayar.",
+    "B": "Cetvelden 8 yerine 7 okur: 3 · 2 · 1.",
+    "D": "Derinlikte kalan 1 cm'lik boşluğu görmez: 96 ÷ 8."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -801,10 +813,14 @@
    "bilesen": "c",
    "no": 24,
    "ogrenme_ciktisi": "MAT.7.4.4 Dikdörtgenler prizmasının hacim bağıntısını değerlendirebilme",
-   "surum": 4,
+   "surum": 5,
    "etiket": "7 · Matematik · şema · zor · K4 · MAT.7.4.4",
    "kaynak": "Program MAT.7.4.4 · Dikdörtgenler prizmasının hacim bağıntısını değerlendirebilme — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG13",
+   "baglam_alani": "silgi kutusu",
+   "kalip": "bağlam",
+   "uzatma": "2026-12-23"
   },
   {
    "bilesen": "b",
@@ -2368,22 +2384,22 @@
   },
   {
    "mantik": "K2",
-   "zorluk": "kolay",
-   "kok": "Bir mağaza, çizimdeki kutunun taban ayrıtlarını değiştirmeden yalnız yüksekliğini 2 katına çıkaran yeni bir kutu sipariş ediyor.<br><b>Yeni kutunun hacmi kaç santimetreküp olur?</b>",
+   "zorluk": "orta",
+   "kok": "Bir mağaza, çizimdeki kutunun yüksekliğini kartta yazıldığı gibi değiştiriyor. Raflara sığması için kutunun 5 cm'lik ayrıtını da 1 cm kısaltıyor. 3 cm'lik ayrıt aynı kalıyor.\n\nYeni kutunun hacmi kaç cm³ olur?",
    "secenekler": [
-    "60",
+    "48",
+    "96",
     "120",
-    "240",
-    "480"
+    "384"
    ],
    "cevap": "B",
-   "ilke": "Yalnız bir ayrıt 2 katına çıkınca hacim 2 katına çıkar.",
+   "ilke": "Dikdörtgenler prizmasının hacmi, üç ayrıtının uzunlukları çarpımıdır.",
    "veri": "",
-   "sonuc": "5 · 3 · 4 = 60; 5 · 3 · 8 = 120. 120 cm³.",
+   "sonuc": "Yeni ayrıtlar 5 − 1 = 4 cm, 3 cm ve 4 · 2 = 8 cm'dir. Hacim 4 · 3 · 8 = 96 cm³ olur.",
    "celdiriciler": {
-    "A": "Yükseklik değişmeden önceki hacmi yazar: 5 · 3 · 4.",
-    "C": "İki ayrıtın 2 katına çıktığını sanır.",
-    "D": "Üç ayrıtın da 2 katına çıktığını sanır."
+    "A": "Yüksekliği 2 katına çıkarmayı unutur: 4 · 3 · 4.",
+    "C": "5 cm'lik ayrıtın kısaldığını unutur: 5 · 3 · 8.",
+    "D": "Üç ayrıtı da 2 katına çıkarır: 8 · 6 · 8."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -2392,29 +2408,33 @@
    "bilesen": "b",
    "no": 72,
    "ogrenme_ciktisi": "MAT.7.4.4 Dikdörtgenler prizmasının hacim bağıntısını değerlendirebilme",
-   "surum": 4,
+   "surum": 5,
    "etiket": "7 · Matematik · şema · kolay · K2 · MAT.7.4.4",
    "kaynak": "Program MAT.7.4.4 · Dikdörtgenler prizmasının hacim bağıntısını değerlendirebilme — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "mağaza kutusu",
+   "kalip": "bağlam",
+   "uzatma": "2026-12-23"
   },
   {
    "mantik": "K2",
-   "zorluk": "zor",
-   "kok": "Bir oyun parkındaki kum havuzu derinleştirilecek; taban ayrıtları aynı kalacak, derinlik çizimde gösterildiği gibi artırılacak.<br><b>Havuza kaç metreküp daha kum sığar?</b>",
+   "zorluk": "orta",
+   "kok": "Bir oyun parkındaki kum havuzu ağzına kadar kumla doludur. Havuz, taban ayrıtları aynı kalacak biçimde çizimdeki yeni derinliğe kadar derinleştiriliyor. Açılan yer de kumla doldurulacaktır. Kumun metreküpü 300 TL'dir.\n\nEklenecek kum için kaç TL ödenir?",
    "secenekler": [
-    "0,2",
-    "2",
-    "4",
-    "6"
+    "60",
+    "600",
+    "1200",
+    "1800"
    ],
    "cevap": "B",
-   "ilke": "Eklenen hacim = taban alanı × derinlik farkı.",
+   "ilke": "Dikdörtgenler prizmasının hacmi, üç ayrıtının uzunlukları çarpımıdır.",
    "veri": "",
-   "sonuc": "4 · 2,5 = 10 m²; 10 · (0,6 − 0,4) = 2 m³.",
+   "sonuc": "Derinlik 0,6 − 0,4 = 0,2 m artar. Eklenecek kum 4 · 2,5 · 0,2 = 2 m³'tür. 2 · 300 = 600 TL ödenir.",
    "celdiriciler": {
-    "A": "Taban alanıyla çarpmaz, yalnız derinlik farkını yazar.",
-    "C": "Havuzdaki eski kumun hacmini yazar: 10 · 0,4.",
-    "D": "Yeni toplam hacmi yazar: 10 · 0,6."
+    "A": "Taban alanıyla çarpmayı unutur: 0,2 · 300.",
+    "C": "Eklenen kumu değil, eski kumu hesaplar: 4 · 300.",
+    "D": "Havuzdaki bütün kumu hesaplar: 6 · 300."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
@@ -2423,10 +2443,14 @@
    "bilesen": "c",
    "no": 73,
    "ogrenme_ciktisi": "MAT.7.4.4 Dikdörtgenler prizmasının hacim bağıntısını değerlendirebilme",
-   "surum": 4,
+   "surum": 5,
    "etiket": "7 · Matematik · şema · zor · K2 · MAT.7.4.4",
    "kaynak": "Program MAT.7.4.4 · Dikdörtgenler prizmasının hacim bağıntısını değerlendirebilme — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "kum havuzu",
+   "kalip": "bağlam",
+   "uzatma": "2026-12-23"
   },
   {
    "mantik": "K2",
