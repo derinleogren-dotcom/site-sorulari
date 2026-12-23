@@ -152,7 +152,11 @@ def misir(x, y, h, t=1):  # rüzgâr soldan sağa
 def p48():
     W, H, z = 1900, 1000, 820; q = random.Random(9); s = gok(W, H, z, "#bfe3f5", "#f6f8e4", "#8a6242") + "".join(yol(f"M{x} {y}q90-26 180 0t150-4", c="#a9c4d2", k=6) for x, y in ((60, 70), (760, 40), (1300, 80))) + toprak(0, z, W, H, 2, "#8a6242") + "".join(yol(f"M0 {y}Q480 {y-14} 950 {y}T1900 {y}", c="#6b4a30", k=5) for y in (z + 50, z + 110))
     XS = [120, 430, 740, 1050, 1360, 1670]; s += g("".join(misir(x + 150, z - 6, 520) for x in XS[:-1]), 0, 0, 1, 0, .62) + "".join(misir(x, z + 40, 640) for x in XS)
-    P = "".join(el(round(x), round(y), r, renk="#e8b93c", c="#a87c14", k=.8, op=.95) for x0 in XS for x, y, r in ((x0 + 60 + (t := q.random()) * 330, z + 40 - 690 + t * 330 + q.uniform(-60, 60), q.uniform(2.2, 4.4)) for _ in range(54)) if x < W - 6)
+    P = ""
+    for x0 in XS:
+        for _ in range(54):
+            t = q.random(); x, y, r = x0 + 60 + t * 330, z - 650 + t * 330 + q.uniform(-60, 60), q.uniform(2.2, 4.4)
+            if x < W - 6: P += el(round(x), round(y), r, renk="#e8b93c", c="#a87c14", k=.8, op=.95)
     return W, H, s + P
 R["P48"] = p48()
 def aycic(x, y, h, b=1, solgun=False):
@@ -165,10 +169,10 @@ def p53():
     w, h, z = 820, 1060, 880; q = random.Random(2); L = []
     direk = lambda x: dik(x, 150, 34, z - 150, "#ffffff", 2, k=4) + "".join(dik(x, z - 73 * (j + 1), 34, 36.5, "#d9342f", 0, k=2.5) for j in range(0, 10))
     a = gok(w, h, z, "#8ec9ee", "#f3f9ec", "#7a5438") + gunes(690, 130, 62, 14) + yol(f"M0 {z}Q260 {z-90} 520 {z-40}T{w} {z-60}V{z}H0z", "#c9d37a", "none", 0) + toprak(0, z, w, h, 2, "#6b4a30") + direk(120) + aycic(450, z + 6, 640); L.append(a)
-    b = gok(w, h, z, "#8ec9ee", "#f3f9ec", "#7a5438") + gunes(80, 100, 46, 12) + dik(330, 170, 500, z - 170, "#c98f6a", 0, k=5)
+    b = gok(w, h, z, "#8ec9ee", "#f3f9ec", "#7a5438") + gunes(700, 80, 46, 12) + dik(620, 170, 220, z - 170, "#c98f6a", 0, k=5)   # Güneş duvarın arkasında
     for r_ in range(16):
-        y = 170 + r_ * 44.4; b += cizgi(330, y, 830, y, "#8a5a3c", 3) + "".join(cizgi(x, y, x, y + 44.4, "#8a5a3c", 3) for x in range(330 + (r_ % 2) * 45, 830, 90))
-    b += toprak(0, z, w, h, 2, "#6b4a30") + yol(f"M330 170H830V{h}H150L330 {z}z", "#1f2937", "none", 0, .45) + direk(120) + aycic(450, z + 6, 270, solgun=True); L.append(b)
+        y = 170 + r_ * 44.4; b += cizgi(620, y, 830, y, "#8a5a3c", 3) + "".join(cizgi(x, y, x, y + 44.4, "#8a5a3c", 3) for x in range(666 + (r_ % 2) * 45, 830, 90))
+    b += toprak(0, z, w, h, 2, "#6b4a30") + direk(120) + aycic(420, z + 6, 270, solgun=True) + yol(f"M620 170H830V{h}H190V{z}z", "#1f2937", "none", 0, .42); L.append(b)
     return paneller(L, w, h)
 R["P53"] = p53()
 def bina(x, y, w, h, renk, n, m): return dik(x, y - h, w, h, renk, 0, k=5) + dik(x - 8, y - h - 14, w + 16, 20, "#8d9299", 0, k=4) + "".join(dik(x + w * (c + .5) / n - 22, y - h + 34 + r * (h - 60) / m, 44, 54, "#a9c9da", 2, k=3.5) for c in range(n) for r in range(m))
