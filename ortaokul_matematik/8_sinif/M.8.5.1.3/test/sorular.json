@@ -10,36 +10,37 @@
   {
    "no": 1,
    "ogrenme_ciktisi": "M.8.5.1.3 Eşit şansa sahip olan olaylarda her bir çıktının olasılık değerinin eşit olduğunu ve bu değerin 1/n olduğunu açıklar.",
-   "surum": 3,
+   "surum": 4,
    "eski_no": 1,
    "kaynak": "Program M.8.5.1.3 · Eşit şansa sahip olan olaylarda her bir çıktının olasılık değerinin eşit olduğunu ve bu değerin 1/n olduğunu açıklar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
-   "kurgu": "KG7",
+   "kurgu": "KG5",
    "kalip": "bağlam+görselli",
-   "zorluk": "kolay",
+   "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "dört dilim",
+   "baglam_alani": "dilimleri bölünen çark",
    "kok_tipi": "olumlu",
    "uyaran": "görsel",
-   "kok": "Dört eş dilimli çarkın üç diliminde, okun o dilimde durma olasılığı yazılıdır.\n\nSarı dilimdeki soru işaretinin yerine hangi sayı yazılmalıdır?",
-   "ilke": "n eş dilimli çarkta her dilimin olasılığı 1/n'dir.",
+   "kok": "Dört eş dilimli çarkın üç diliminde, okun o dilimde durma olasılığı yazılıdır. Çarkı hazırlayan öğrenci, sarı dilim de içinde olmak üzere bütün dilimleri ikişer eş parçaya ayırıp her parçaya farklı bir numara veriyor.\n\nOkun belirli bir numaralı parçada durma olasılığı kaçtır?",
+   "ilke": "n çıktısı olan ve çıktıları eş şanslı bir deneyde her çıktının olasılığı 1/n'dir.",
    "veri": "",
-   "sonuc": "4 eş dilim vardır; her biri 1/4. Denetim: 1/4 · 4 = 1.",
+   "sonuc": "Dört dilim ikişer eş parçaya ayrılınca 4 · 2 = 8 eş parça olur. Parçalar eş şanslı olduğundan her birinin olasılığı 1/8'dir.",
    "secenekler": [
+    "1/8",
+    "1/6",
     "1/4",
-    "1/3",
-    "3/4",
-    "1"
+    "1/2"
    ],
    "cevap": "A",
    "celdiriciler": {
-    "B": "Yalnız olasılığı yazılmış üç dilimi sayar.",
-    "C": "Öteki üç dilimin olasılıkları toplamını yazar.",
-    "D": "Çarkın bütün dilimlerinin toplam olasılığını yazar."
+    "B": "Dört dilime yalnız iki parça eklendiğini sanır.",
+    "C": "Dilimler bölününce olasılığın değişmediğini sanır.",
+    "D": "Parça sayısı 2 katına çıkınca olasılığı da 2 ile çarpar."
    },
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.5.1.3/M8513_G01.png",
-   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 2,
@@ -418,34 +419,35 @@
   {
    "no": 13,
    "ogrenme_ciktisi": "M.8.5.1.3 Eşit şansa sahip olan olaylarda her bir çıktının olasılık değerinin eşit olduğunu ve bu değerin 1/n olduğunu açıklar.",
-   "surum": 3,
+   "surum": 4,
    "eski_no": 10,
    "kaynak": "Program M.8.5.1.3 · Eşit şansa sahip olan olaylarda her bir çıktının olasılık değerinin eşit olduğunu ve bu değerin 1/n olduğunu açıklar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
-   "kurgu": "KG8",
+   "kurgu": "KG15",
    "kalip": "bağlam",
-   "zorluk": "kolay",
+   "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "hasta anketi",
+   "baglam_alani": "hasta listesi",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Bir aile hekimi, bugün gelecek 18 hastadan birini anket için kurayla belirleyecektir. Hasta listesinde Naciye Hanım'ın adı bir kez yazılıdır.\n\nNaciye Hanım'ın belirlenme olasılığı kaçtır?",
-   "ilke": "n kişiden biri rastgele seçilirse her birinin olasılığı 1/n'dir.",
+   "kok": "Bir aile hekimi, bugün gelecek 18 hastadan birini anket için kurayla belirleyecektir. Kuradan önce 3 hasta randevusunu iptal ediyor, 5 yeni hasta randevu alıyor. Listede kalan Naciye Hanım'ın adı bir kez yazılıdır.\n\nNaciye Hanım'ın belirlenme olasılığı kaçtır?",
+   "ilke": "n çıktısı olan ve çıktıları eş şanslı bir deneyde her çıktının olasılığı 1/n'dir.",
    "veri": "",
-   "sonuc": "18 hasta vardır; olasılık 1/18.",
+   "sonuc": "Listede 18 − 3 + 5 = 20 hasta olur. Herkes eş şanslı olduğundan Naciye Hanım'ın belirlenme olasılığı 1/20'dir.",
    "secenekler": [
+    "1/20",
     "1/18",
-    "1/17",
-    "1/2",
-    "18"
+    "1/15",
+    "1/2"
    ],
    "cevap": "A",
    "celdiriciler": {
-    "B": "Naciye Hanım'ı listenin dışında bırakıp sayar.",
-    "C": "Seçilir ya da seçilmez diye iki eşit sonuç düşünür.",
-    "D": "Olasılık yerine hasta sayısını yazar."
-   }
+    "B": "Listedeki değişikliklere bakmadan ilk sayıyı kullanır.",
+    "C": "İptalleri çıkarır, yeni hastaları eklemez.",
+    "D": "Yalnız \"belirlenir\" ve \"belirlenmez\" diye iki çıktı sayar."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 14,
@@ -2758,22 +2760,22 @@
   {
    "no": 81,
    "ogrenme_ciktisi": "M.8.5.1.3 Eşit şansa sahip olan olaylarda her bir çıktının olasılık değerinin eşit olduğunu ve bu değerin 1/n olduğunu açıklar.",
-   "surum": 3,
+   "surum": 4,
    "eski_no": 81,
    "kaynak": "Program M.8.5.1.3 · Eşit şansa sahip olan olaylarda her bir çıktının olasılık değerinin eşit olduğunu ve bu değerin 1/n olduğunu açıklar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
-   "kurgu": "KG8",
-   "kalip": "görselli+bağlam",
-   "zorluk": "kolay",
+   "kurgu": "KG15",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "baglam": true,
    "baglam_alani": "uzay kampı",
    "kok_tipi": "olumlu",
    "uyaran": "belge",
-   "kok": "Uzay kampına seçilecek öğrenci için kura çekiliyor. Kamp başvuruları listede verilmiştir.\n\nKonya'dan başvuran Alp'in seçilme olasılığı kaçtır?",
-   "ilke": "Belirli bir öğrenci için bütün başvurular çıktıdır.",
+   "kok": "Uzay kampına gidecek asıl ve yedek öğrenci kurayla seçilecektir. Kamp başvuruları listede verilmiştir. Asıl öğrenci Samsun'dan çıkıyor ve adı kutudan alınıyor. Yedek öğrenci, kutuda kalan adlar arasından çekilecektir.\n\nKonya'dan başvuran Alp'in yedek öğrenci seçilme olasılığı kaçtır?",
+   "ilke": "n çıktısı olan ve çıktıları eş şanslı bir deneyde her çıktının olasılığı 1/n'dir.",
    "veri": "",
-   "sonuc": "11 + 9 + 7 = 27 başvuru → 1/27.",
+   "sonuc": "Başvuran 11 + 9 + 7 = 27 öğrenciden biri seçilmiştir. Kutuda 26 ad kalır; Alp'in seçilme olasılığı 1/26'dır.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
    "gorsel": "gorseller/081_belge.svg",
    "cizim": {
@@ -2783,17 +2785,18 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "secenekler": [
-    "1/27",
+    "1/26",
+    "1/18",
     "1/11",
-    "1/3",
-    "11/27"
+    "1/3"
    ],
    "cevap": "A",
    "celdiriciler": {
-    "B": "Yalnız Konya'dan başvuranları sayar.",
-    "C": "İl sayısını paydaya yazar.",
-    "D": "Alp yerine Konyalı bir öğrenci seçilmesini hesaplar."
-   }
+    "B": "Samsun'dan başvuran 9 öğrencinin tamamını çıkarır.",
+    "C": "Yalnız Konya'dan başvuranları çıktı sayar.",
+    "D": "Öğrencileri değil, üç şehri çıktı sayar."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 82,
