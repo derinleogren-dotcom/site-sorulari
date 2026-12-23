@@ -44,22 +44,22 @@
   {
    "no": 2,
    "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
-   "surum": 3,
+   "surum": 4,
    "eski_no": 4,
    "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
-   "kurgu": "KG15",
-   "kalip": "görselli+bağlam",
-   "zorluk": "kolay",
+   "kurgu": "KG8",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "metro hattı",
+   "baglam_alani": "metro durakları",
    "kok_tipi": "olumlu",
    "uyaran": "belge",
-   "kok": "Metroyla dedesine giden Poyraz, bindiği duraktan sonraki duraklardan birinde inecektir. Poyraz'ın bindiği durak Çeşme'dir ve tren Liman yönüne gitmektedir.\n\nPoyraz'ın inebileceği kaç durak vardır?",
-   "ilke": "Olası durumlar koşulu sağlayan duraklardır.",
+   "kok": "Poyraz ile ablası, Liman yönüne giden metroya Çeşme durağından biniyor. Duraklar listede verilmiştir. İkisi de bundan sonraki duraklardan birinde inecektir. Poyraz, ablasından önceki bir durakta inmek zorundadır.\n\nİki kardeşin ineceği duraklar için kaç olası durum vardır?",
+   "ilke": "Olası durumlar eksiksiz ve tekrarsız listelenir; olaya uygun olanlar bu listeden seçilip sayılır.",
    "veri": "",
-   "sonuc": "Çeşme'den sonra Hisar, Okul, Müze ve Liman durakları gelir: 4 olası durum.",
+   "sonuc": "Sonraki duraklar Hisar, Okul, Müze ve Liman'dır. Poyraz Hisar'da inerse ablası için 3, Okul'da inerse 2, Müze'de inerse 1 durak kalır: 3 + 2 + 1 = 6.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
    "gorsel": "gorseller/002_belge.svg",
    "cizim": {
@@ -70,16 +70,17 @@
    },
    "secenekler": [
     "3",
-    "4",
-    "5",
-    "7"
+    "6",
+    "10",
+    "12"
    ],
    "cevap": "B",
    "celdiriciler": {
-    "A": "Hattın son durağı olan Liman'ı saymaz.",
-    "C": "Bindiği Çeşme durağını da ineceği duraklar arasına katar.",
-    "D": "Trenin yönünü hesaba katmadan hattaki bütün durakları sayar."
-   }
+    "A": "Yalnız Poyraz'ın inebileceği durakları sayar.",
+    "C": "İki kardeşin aynı durakta inebildiğini de sayar.",
+    "D": "İniş sırasına bakmadan 4 · 3 işlemini yapar."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 3,
@@ -156,34 +157,35 @@
   {
    "no": 5,
    "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
-   "surum": 3,
+   "surum": 4,
    "eski_no": 2,
    "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
-   "kurgu": "KG6",
-   "kalip": "",
+   "kurgu": "KG15",
+   "kalip": "bağlam",
    "zorluk": "orta",
-   "baglam": false,
-   "baglam_alani": "",
+   "baglam": true,
+   "baglam_alani": "numaralı toplar",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Kavanozda yalnız üzerlerinde ardışık doğal sayılar yazan toplar vardır. Bir top çekilince olası durum sayısı 14 olmaktadır ve en küçük sayı 6'dır.\n\nKavanozdaki en büyük sayı kaçtır?",
-   "ilke": "6'dan n'ye kadar (ikisi de dâhil) n − 5 sayı vardır.",
+   "kok": "Bir kavanozda yalnız üzerlerinde ardışık doğal sayılar yazan toplar vardır ve aynı sayı iki topta yazmaz. Kavanozdan bir top çekildiğinde 14 olası durum vardır. Toplardaki en küçük sayı 6'dır.\n\nÇekilen topta 3'ün katı olan bir sayı bulunması olayının kaç olası durumu vardır?",
+   "ilke": "Olası durumlar eksiksiz ve tekrarsız listelenir; olaya uygun olanlar bu listeden seçilip sayılır.",
    "veri": "",
-   "sonuc": "n − 6 + 1 = 14 → n = 19. Sağlama: 6'dan 19'a 14 sayı vardır.",
+   "sonuc": "6'dan başlayan 14 ardışık sayı 6, 7, …, 19'dur. Bunlardan 3'ün katı olanlar 6, 9, 12, 15 ve 18'dir; 5 olası durum vardır.",
    "secenekler": [
-    "8",
-    "14",
-    "19",
-    "20"
+    "3",
+    "4",
+    "5",
+    "6"
    ],
    "cevap": "C",
    "celdiriciler": {
-    "A": "14'ten 6'yı çıkararak kalan sayıyı yazar.",
-    "B": "Olası durum sayısını en büyük sayı sanır.",
-    "D": "6 ile 14'ü toplar, 6'nın kendisini de saydığını unutur."
-   }
+    "A": "Durum sayısı 14'ü en büyük sayı sanır: 6, 9, 12.",
+    "B": "En küçük sayı olan 6'yı saymayı unutur.",
+    "D": "Sayıların 1'den başladığını sanıp 3'ü de sayar."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 6,
@@ -3034,34 +3036,35 @@
   {
    "no": 86,
    "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
-   "surum": 3,
+   "surum": 4,
    "eski_no": 86,
    "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K2",
-   "kurgu": "KG7",
+   "kurgu": "KG8",
    "kalip": "bağlam",
-   "zorluk": "kolay",
+   "zorluk": "orta",
    "baglam": true,
    "baglam_alani": "yön tabelası",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Kartondan kesilen bir okla dönen tabelada K (kuzey), D (doğu), G (güney) ve B (batı) yönleri vardır. Ok yalnız bu dört yönden birinde durur.\n\n\"Okun kuzey dışında bir yönü göstermesi\" olayının olası durumları hangileridir?",
-   "ilke": "Bir olayın olası durumları, koşulu sağlayan sonuçlardır.",
+   "kok": "Kartondan kesilen bir okla dönen tabelada K (kuzey), D (doğu), G (güney) ve B (batı) yönleri vardır. Ok yalnız bu dört yönden birinde duruyor. Ok art arda iki kez çevrilecek ve yönler sırasıyla yazılacaktır.\n\nOkun en az bir kez kuzeyi göstermesi olayının kaç olası durumu vardır?",
+   "ilke": "Olası durumlar eksiksiz ve tekrarsız listelenir; olaya uygun olanlar bu listeden seçilip sayılır.",
    "veri": "",
-   "sonuc": "Dört yönden kuzey çıkarılınca doğu, güney ve batı kalır.",
+   "sonuc": "İlk yön kuzeyse KK, KD, KG, KB; yalnız ikinci yön kuzeyse DK, GK, BK yazılır. Toplam 4 + 3 = 7 olası durum vardır.",
    "secenekler": [
-    "D ve B",
-    "K, D, G, B",
-    "D, G, B",
-    "Yalnız G"
+    "4",
+    "6",
+    "7",
+    "8"
    ],
    "cevap": "C",
    "celdiriciler": {
-    "A": "Kuzeye komşu iki yönü yazar, güneyi unutur.",
-    "B": "Olayın değil, deneyin bütün durumlarını yazar.",
-    "D": "Yalnız kuzeyin karşısındaki yönü yazar."
-   }
+    "A": "Yalnız ilk çevirişte kuzey gelen durumları sayar.",
+    "B": "İki kez kuzey gelmesini, yani KK'yi saymaz.",
+    "D": "KK sonucunu iki ayrı durum gibi iki kez sayar."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 87,
@@ -3733,34 +3736,35 @@
   {
    "no": 106,
    "ogrenme_ciktisi": "M.8.5.1.1 Bir olaya ait olası durumları belirler.",
-   "surum": 3,
+   "surum": 4,
    "eski_no": 106,
    "kaynak": "Program M.8.5.1.1 · Bir olaya ait olası durumları belirler. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K12",
-   "kurgu": "KG13",
-   "kalip": "",
-   "zorluk": "kolay",
-   "baglam": false,
-   "baglam_alani": "",
+   "kurgu": "KG8",
+   "kalip": "bağlam",
+   "zorluk": "orta",
+   "baglam": true,
+   "baglam_alani": "sayı tahmini",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Birler basamağı 5 olan iki basamaklı bir sayı tutuluyor.\n\nTutulan sayı için kaç olası durum vardır?",
-   "ilke": "Onlar basamağına 1'den 9'a kadar rakamlar yazılabilir.",
+   "kok": "Bir oyunda Ela, iki basamaklı bir doğal sayı tutuyor. Arkadaşına sayının birler basamağının 5 olduğunu söylüyor. Arkadaşı tahmin edemeyince Ela, sayının 3'e de kalansız bölündüğünü ekliyor.\n\nİki bilgiye göre tutulan sayı için kaç olası durum vardır?",
+   "ilke": "Olası durumlar eksiksiz ve tekrarsız listelenir; olaya uygun olanlar bu listeden seçilip sayılır.",
    "veri": "",
-   "sonuc": "15, 25, 35, 45, 55, 65, 75, 85, 95 → 9 durum.",
+   "sonuc": "Birler basamağı 5 olan sayılar 15, 25, …, 95'tir. Rakamları toplamı 3'ün katı olanlar 15, 45 ve 75'tir; 3 olası durum vardır.",
    "secenekler": [
-    "5",
+    "2",
+    "3",
     "9",
-    "10",
-    "90"
+    "30"
    ],
    "cevap": "B",
    "celdiriciler": {
-    "A": "Birler basamağındaki rakamı durum sayısı sanır.",
-    "C": "05'i de iki basamaklı sayar.",
-    "D": "İki basamaklı sayıların hepsini sayar: 99 − 9 = 90."
-   }
+    "A": "75'in rakamları toplamının 12 olduğunu gözden kaçırır.",
+    "C": "3'e bölünme bilgisini kullanmaz.",
+    "D": "Birler basamağı bilgisini kullanmaz, bütün 3'ün katlarını sayar."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 107,
