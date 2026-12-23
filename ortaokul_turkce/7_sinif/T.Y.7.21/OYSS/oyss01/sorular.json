@@ -56,43 +56,48 @@
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "sahne",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ozan'ın arkadaşına gönderdiği mesajda düzeltme işaretiyle ilgili yanlışlar vardır.",
+   "kok": "Bir fotoğraf yarışmasında, bu kareye konuşma içeren kısa bir öykü yazılması istenmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Mesajda düzeltme işareti yanlış kullanılan dört sözcüğü bulup doğru yazınız.",
-     "beklenen": "Halâ → hâlâ; Hâlam → halam; kar (kazanç) → kâr; kâr (yağış) → kar",
-     "puan": 6
+     "kok": "<b>Karedeki iki kişinin söyleyebileceği birer cümle yazınız; birini ünlem, birini soru işaretiyle bitiriniz.</b>",
+     "beklenen": "Örnek: Tezgâhtaki kadın: “Aman, rüzgâr hepsini götürüyor!” Koşan çocuk: “Bunları nereye bırakayım?” Kareye ve işaretin görevine uygun başka cümleler kabul edilir. Kısmi puan: İşareti doğru kullanılan her cümle 3 puandır; kareyle ilgisiz cümle 1 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Tezgâhtaki kadın: “Aman, rüzgâr hepsini götürüyor!” Koşan çocuk: “Bunları nereye bırakayım?” Kareye ve işaretin görevine uygun başka cümleler kabul edilir.",
+      "kismi": "İşareti doğru kullanılan her cümle 3 puandır; kareyle ilgisiz cümle 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Düzeltme işaretinin bu mesajdaki sözcüklerde nasıl bir görev üstlendiğini bir örnekle açıklayınız.",
-     "beklenen": "Yazılışları aynı, anlamları farklı sözcükleri ayırır: kâr (kazanç) - kar (yağış).",
-     "puan": 6
+     "kok": "<b>Bu cümlelerden birini tırnak işareti ve iki nokta kullanarak bir öykü cümlesi içinde aktarınız.</b>",
+     "beklenen": "Örnek: Kadın, uçuşan sayfaların ardından bağırdı: “Aman, rüzgâr hepsini götürüyor!” Kısmi puan: İki noktayı doğru kullanıp tırnağı unutan ya da tersini yapan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Kadın, uçuşan sayfaların ardından bağırdı: “Aman, rüzgâr hepsini götürüyor!”",
+      "kismi": "İki noktayı doğru kullanıp tırnağı unutan ya da tersini yapan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Halâ → hâlâ; Hâlam → halam; kar (kazanç) → kâr; kâr (yağış) → kar; b) Yazılışları aynı, anlamları farklı sözcükleri ayırır: kâr (kazanç) - kar (yağış).",
-   "puanlama_anahtari": {
-    "tam": "a'da dört sözcük doğru, b'de işlev ve uygun örnek: 12 puan.",
-    "kismi": "a'da iki-üç sözcük 3; b'de örneksiz açıklama 3.",
-    "sifir": "Yanlış sözcük bulunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Telefon mesajı: Ozan'ın düzeltme işaretini yanlış kullandığı mesajı: \"Halâ seni bekliyorum. Hâlam da geldi. Kermesten pek kar etmedik ama dışarıda kâr yağıyor!\"",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T7_Y21_OYSS_02",
    "ogrenme_ciktisi": "T.Y.7.21. Yazım kuralları ve noktalama işaretlerini uygulayabilme",
    "hafta": "1. Tema · 1-6. hafta · yazım ve noktalama",
    "no": 2,
-   "gorsel": "gorseller/T7_Y21_OYSS_02.png"
+   "gorsel": "gorseller/T7_Y21_OYSS_02_v2.png",
+   "gorsel_islev": "Konuşmaların yazılacağı olay yalnız karededir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",

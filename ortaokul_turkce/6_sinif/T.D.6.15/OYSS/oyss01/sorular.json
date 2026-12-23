@@ -60,40 +60,46 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Toprak erozyonunu anlatan bir belgeselde ekranda şu altyazı görünmektedir.",
+   "kok": "Belgeselin bu karesinde ses kesilmiştir. Anlatıcının bu sırada ne anlattığı, görüntüden bulunacaktır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Altyazının anahtar kelimelerini yazınız.",
-     "beklenen": "Ağaç kesimi, çıplak toprak, yağmur suyu, erozyon, verimsiz tarım alanı",
-     "puan": 6
+     "kok": "<b>Karede anlatılan iş için üç anahtar kelime yazınız.</b>",
+     "beklenen": "Örnek: hamur, fırın, ekmek, kürek, pişirme. Karede yapılan işi taşıyan üç sözcük yeterlidir. Kısmi puan: Her uygun sözcük 2 puandır; “önlük, duvar” gibi işi anlatmayan sözcük puan almaz.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: hamur, fırın, ekmek, kürek, pişirme. Karede yapılan işi taşıyan üç sözcük yeterlidir.",
+      "kismi": "Her uygun sözcük 2 puandır; “önlük, duvar” gibi işi anlatmayan sözcük puan almaz.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Anahtar kelimeler arasındaki neden-sonuç ilişkisini bir cümleyle yazınız.",
-     "beklenen": "Ağaçlar kesilince toprak çıplak kalır, yağmur suları toprağı sürükler ve erozyon tarım alanlarını verimsizleştirir.",
-     "puan": 6
+     "kok": "<b>Anlatıcının söylemiş olabileceği, anahtar kelimelerinizden en az ikisini içeren bir cümle yazınız.</b>",
+     "beklenen": "Örnek: “Usta, mayalanan hamuru kürekle taş fırına sürüyor.” Kısmi puan: Kareye uyan ama yalnız bir anahtar kelime içeren cümle 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Usta, mayalanan hamuru kürekle taş fırına sürüyor.”",
+      "kismi": "Kareye uyan ama yalnız bir anahtar kelime içeren cümle 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Ağaç kesimi, çıplak toprak, yağmur suyu, erozyon, verimsiz tarım alanı; b) Ağaçlar kesilince toprak çıplak kalır, yağmur suları toprağı sürükler ve erozyon tarım alanlarını verimsizleştirir.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6 (en az üç kelime 3); b 6 puan.",
-    "sifir": "Anahtar kelime belirlenememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "kart",
-    "tarif": "Altyazı kartı: ağaç kesimi, çıplak toprak, yağmur sularıyla sürüklenme (erozyon), verimsizleşme.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "kompoze.py (kart)"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T6_D15_OYSS_02",
    "ogrenme_ciktisi": "T.D.6.15. Bilgilendirici metinde anahtar kelimeleri belirlemeye yönelik çözümleme yapabilme",
    "hafta": "1. Tema Dilimizin Zenginliği · 1-6. hafta · dinlediği bilgilendirici metinde anahtar kelimeler",
    "no": 2,
-   "gorsel": "gorseller/T6_D15_OYSS_02.png"
+   "gorsel": "gorseller/T6_D15_OYSS_02_v2.png",
+   "baglam_alani": "fırın belgeseli",
+   "gorsel_islev": "Anlatılan iş yalnız kareden anlaşılır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",

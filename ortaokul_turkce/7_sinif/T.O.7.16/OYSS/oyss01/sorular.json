@@ -59,41 +59,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Öğretmen, bir öykünün paragraflarını kartlara yazıp karışık olarak dağıtmıştır.",
+   "kok": "Dereye inen köy çocuklarının yaşadığı bir olay, iki bölümlük bir resimle anlatılmıştır. Resimlerde öykünün düğümü ve çözümü gösterilmektedir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Kartları doğru sıraya koyunuz ve sıralamanızda yararlandığınız iki ipucu sözcüğü ya da ifadeyi yazınız.",
-     "beklenen": "R – S – T – P. İpuçları: \"teslim gününe bir gün kala\" (zaman), \"bütün evi aradı\" (kaybı izleyen arayış), \"sonunda\" (bitiş).",
-     "puan": 6
+     "kok": "<b>Birinci resimdeki sorunu ve bu sorunun ikinci resimde nasıl çözüldüğünü yazınız.</b>",
+     "beklenen": "Sorun: Keçi yavrusu suyun ortasındaki taşta kalmıştır, karşıya geçememektedir. Çözüm: Çocuklar uzun bir kalası taşa uzatıp yavruyu üstünden yürütmüştür. Kısmi puan: Sorun 3 puan, çözüm 3 puandır. “Keçi kurtarılmış.” deyip yolu söylemeyen cevap çözümden 1 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Sorun: Keçi yavrusu suyun ortasındaki taşta kalmıştır, karşıya geçememektedir. Çözüm: Çocuklar uzun bir kalası taşa uzatıp yavruyu üstünden yürütmüştür.",
+      "kismi": "Sorun 3 puan, çözüm 3 puandır. “Keçi kurtarılmış.” deyip yolu söylemeyen cevap çözümden 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Serim, düğüm ve çözüm bölümlerine ait kartları belirtiniz ve düğümü oluşturan sorunu bir cümleyle yazınız.",
-     "beklenen": "Serim R; düğüm S ve T; çözüm P. Sorun: Selim teslim gününden önce kütüphane kitabını kaybeder.",
-     "puan": 6
+     "kok": "<b>Bu öykünün eksik olan serim bölümünü, resimlerdeki yer ve kişilerle uyumlu iki üç cümleyle yazınız.</b>",
+     "beklenen": "Dere kıyısını, çocukları ve keçileri tanıtan, sorundan söz etmeyen cümleler. Örnek: “Her yaz öğleden sonra iki kardeş keçileri dere kıyısına götürürdü. En küçük oğlak hep sürünün arkasında kalırdı.” Kısmi puan: Kişi, yer ve zamandan her biri 2 puandır. Sorunu serimde başlatan metinden 2 puan düşülür.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Dere kıyısını, çocukları ve keçileri tanıtan, sorundan söz etmeyen cümleler. Örnek: “Her yaz öğleden sonra iki kardeş keçileri dere kıyısına götürürdü. En küçük oğlak hep sürünün arkasında kalırdı.”",
+      "kismi": "Kişi, yer ve zamandan her biri 2 puandır. Sorunu serimde başlatan metinden 2 puan düşülür.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) R–S–T–P ve iki ipucu. b) Serim R, düğüm S–T, çözüm P; sorun cümlesi.",
-   "puanlama_anahtari": {
-    "tam": "a'da doğru sıra ve iki ipucu, b'de doğru bölümler ve sorun cümlesi: 12 puan.",
-    "kismi": "a: sıra 4 + ipuçları 2; b: bölümler 4 + sorun 2.",
-    "sifir": "Yanıt yok ya da ilgisiz."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Dört karışık paragraf kartı P, R, S, T: Selim'in kaybolan kütüphane kitabı.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "kompoze.py (kart)",
-    "kaynak": "gorseller/T7_O16_OYSS_02.png"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T7_O16_OYSS_02",
    "ogrenme_ciktisi": "T.O.7.16. Metnin bölümlerini belirlemeye yönelik çözümleme yapabilme",
    "hafta": "1. Tema · 1-6. hafta · metnin bölümleri",
    "no": 2,
-   "gorsel": "gorseller/T7_O16_OYSS_02.png"
+   "gorsel": "gorseller/T7_O16_OYSS_02_v2.png",
+   "gorsel_islev": "Sorun ve çözüm yalnız resimlerden anlaşılır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
