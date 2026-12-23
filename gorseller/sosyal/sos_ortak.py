@@ -176,7 +176,7 @@ def turk_bayragi(x, y, w, direk=True):
     import math
     h = w * 2 / 3; G = h; cy = y + h / 2; K_ = "#E30A17"
     cx1, r1, cx2, r2 = x + 0.5 * G, 0.25 * G, x + 0.5625 * G, 0.2 * G
-    sx, sr = x + 0.7292 * G, 0.125 * G
+    sx, sr = x + 0.8208 * G, 0.125 * G
     yildiz = " ".join(f"{f(sx + rr * math.cos(math.radians(180 + i * 36)))},{f(cy + rr * math.sin(math.radians(180 + i * 36)))}"
                       for i, rr in ((i, sr if i % 2 == 0 else sr * 0.382) for i in range(10)))
     o = ""
