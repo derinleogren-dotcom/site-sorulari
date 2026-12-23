@@ -294,7 +294,7 @@ q("karsilastirma","görselli","orta",
 # 4
 GEM["P04"]=("""One panel: a close-up of a long zipper on a jacket lying flat, top view, clean illustration. The zipper slider is in the middle and is being pulled upward by two fingers: below the slider the zipper is closed with the teeth interlocked; above the slider the two sides are separated into a wide V shape, each side showing its row of teeth. No text, no numbers.""",[])
 q("model_benzetme","görselli","kolay",
-"Fen öğretmeni Leyla Hanım, DNA'nın eşlenmesinin ilk aşamasını bir montun fermuarıyla anlatıyor ve fermuarın sürgüsünü yukarı doğru çekiyor.\n\n**Öğretmenin fermuarla gösterdiği olay, eşlenmenin hangi aşamasına karşılık gelir?**",
+"Fen öğretmeni Leyla Hanım, DNA'nın eşlenmesinin ilk aşamasını bir montun fermuarıyla anlatıyor ve fermuarın sürgüsünü aşağı doğru çekiyor.\n\n**Öğretmenin fermuarla gösterdiği olay, eşlenmenin hangi aşamasına karşılık gelir?**",
 ["DNA'nın iki zincirinin birbirinden ayrılmasına","Yeni nükleotidlerin eski zincirin karşısına yerleşmesine","Yeni oluşan iki DNA'nın hücrelere paylaştırılmasına","DNA'nın paketlenerek kromozom oluşturmasına"],
 [None,"Fermuarda yeni bir parça eklenmemektedir; yalnız iki taraf birbirinden ayrılmaktadır.",
  "Fermuarın açılması hücre bölünmesini değil, zincirlerin ayrılmasını temsil eder.",
