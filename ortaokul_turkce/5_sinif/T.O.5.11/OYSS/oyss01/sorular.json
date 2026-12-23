@@ -59,40 +59,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Fen bilimleri laboratuvarındaki ölçme araçları neyi ölçtüklerine göre gruplanacaktır.",
+   "kok": "Veteriner Pelin Hanım, bekleme odasındaki hayvanları anlatan bir yazı yazacaktır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Kütle ölçen ve zaman ölçen araçları ayrı ayrı yazınız.",
-     "beklenen": "Kütle: dijital baskül, eşit kollu terazi · Zaman: kronometre, duvar saati",
-     "puan": 6
+     "kok": "<b>Resimdeki beş hayvanı, belirlediğiniz bir ölçüte göre iki gruba ayırınız ve ölçütünüzü yazınız.</b>",
+     "beklenen": "Örnek ölçüt: tüylü ya da kürklü olup olmama. Kürklü ve tüylü: kedi, köpek, papağan. Olmayan: kaplumbağa, balık. Beş hayvanın da yerleştiği başka ölçütler kabul edilir (bacak sayısı, suda yaşama gibi). Kısmi puan: Ölçüt 2 puan, beş hayvanın doğru yerleştirilmesi 4 puandır; her yanlış hayvan için 1 puan düşülür.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek ölçüt: tüylü ya da kürklü olup olmama. Kürklü ve tüylü: kedi, köpek, papağan. Olmayan: kaplumbağa, balık. Beş hayvanın da yerleştiği başka ölçütler kabul edilir (bacak sayısı, suda yaşama gibi).",
+      "kismi": "Ölçüt 2 puan, beş hayvanın doğru yerleştirilmesi 4 puandır; her yanlış hayvan için 1 puan düşülür.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu iki gruba girmeyen bir aracı yazınız ve onun için uygun bir grup adı veriniz.",
-     "beklenen": "Örnek: Termometre · sıcaklık ölçen araçlar (ya da cetvel/açıölçer · uzunluk-açı; dereceli silindir · hacim)",
-     "puan": 6
+     "kok": "<b>Aynı hayvanları farklı bir ölçütle yeniden gruplayınız ve hangi hayvanın yer değiştirdiğini yazınız.</b>",
+     "beklenen": "Örnek ölçüt: dört ayaklı olup olmama. Dört ayaklı: kedi, köpek, kaplumbağa. Olmayan: papağan, balık. Kaplumbağa ile papağan yer değiştirmiştir. Kısmi puan: Yeni ölçüte göre doğru gruplama 4 puan, yer değiştiren hayvan 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek ölçüt: dört ayaklı olup olmama. Dört ayaklı: kedi, köpek, kaplumbağa. Olmayan: papağan, balık. Kaplumbağa ile papağan yer değiştirmiştir.",
+      "kismi": "Yeni ölçüte göre doğru gruplama 4 puan, yer değiştiren hayvan 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Kütle: dijital baskül, eşit kollu terazi · Zaman: kronometre, duvar saati; b) Örnek: Termometre · sıcaklık ölçen araçlar (ya da cetvel/açıölçer · uzunluk-açı; dereceli silindir · hacim)",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her grup 3; b'de araç 2, grup adı 4 puan.",
-    "sifir": "Gruplama yapılamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sekiz kart: cetvel, termometre, dijital baskül, kronometre, eşit kollu terazi, duvar saati, dereceli silindir, açıölçer.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "Claude (kodla çizim) + belge.py"
    },
    "kod": "T5_O11_OYSS_02",
    "ogrenme_ciktisi": "T.O.5.11. Metindeki unsurları sınıflandırabilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · metindeki unsurları sınıflandırma",
    "no": 2,
-   "gorsel": "gorseller/T5_O11_V04.png"
+   "gorsel": "gorseller/T5_O11_OYSS_02_v2.png",
+   "gorsel_islev": "Gruplanacak hayvanlar yalnız resimdedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",

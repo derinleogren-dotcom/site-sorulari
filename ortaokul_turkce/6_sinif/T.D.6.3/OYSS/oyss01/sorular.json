@@ -59,40 +59,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kaan ve Beren, bir videonun kapağına bakarak videoyu izlemeden önce tahmin yapmıştır. Kapakta görülenler ve iki tahmin kartlarda verilmiştir.",
+   "kok": "Resim, izlenecek animasyon filminin tanıtım karesidir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Kimin tahmininin kapağa daha uygun olduğunu gerekçesiyle yazınız.",
-     "beklenen": "Beren'in; çünkü gece, yıldızlar, pusula ve rehber ipuçlarının hepsini birlikte kullanmıştır.",
-     "puan": 6
+     "kok": "<b>Filmde yaşanabilecek olayı, karedeki iki ayrıntıya dayanarak tahmin ediniz.</b>",
+     "beklenen": "Örnek: Vapuru kaçıran küçük kahramanın ona yetişme çabası anlatılacaktır. Ayrıntılar: uzaklaşan vapur, iskelede havlayan köpek yavrusu, vapurda kalan kırmızı atkılı çocuk, ipi çözülen küçük kayık (ikisi yeterlidir). Kısmi puan: Tahmin 2 puan, her uygun ayrıntı 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Vapuru kaçıran küçük kahramanın ona yetişme çabası anlatılacaktır. Ayrıntılar: uzaklaşan vapur, iskelede havlayan köpek yavrusu, vapurda kalan kırmızı atkılı çocuk, ipi çözülen küçük kayık (ikisi yeterlidir).",
+      "kismi": "Tahmin 2 puan, her uygun ayrıntı 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Kaan'ın tahminini kapağa uygun hâle getirmesi için neyi dikkate alması gerektiğini yazınız.",
-     "beklenen": "Yalnızca develere değil; yıldızlı geceye, pusulaya ve yol gösteren rehbere de dikkat etmeli, videonun yol bulmayla ilgili olduğunu düşünmelidir.",
-     "puan": 6
+     "kok": "<b>Tahmininize uygun bir film adı yazıp bu adın içeriği nasıl sezdirdiğini açıklayınız.</b>",
+     "beklenen": "Örnek: “Bekle Beni Vapur”; “bekle” sözü, birinin geride kaldığını ve yetişmeye çalışacağını sezdirir. Kareyle ilgili başka adlar da kabul edilir. Kısmi puan: Uygun ad 3 puan, açıklama 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Bekle Beni Vapur”; “bekle” sözü, birinin geride kaldığını ve yetişmeye çalışacağını sezdirir. Kareyle ilgili başka adlar da kabul edilir.",
+      "kismi": "Uygun ad 3 puan, açıklama 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Beren'in; çünkü gece, yıldızlar, pusula ve rehber ipuçlarının hepsini birlikte kullanmıştır.; b) Yalnızca develere değil; yıldızlı geceye, pusulaya ve yol gösteren rehbere de dikkat etmeli, videonun yol bulmayla ilgili olduğunu düşünmelidir.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6 (gerekçesiz 3); b 6 puan.",
-    "sifir": "Tahminler değerlendirilememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "kart",
-    "tarif": "Üç kart: kapakta görülenler (çölde kervan, develer, yıldızlı gece, pusula tutan rehber); Kaan'ın tahmini (develerin beslenmesi); Beren'in tahmini (kervanın yıldızlar ve pusulayla yol bulması).",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "kompoze.py (kart)"
+    "cizen": "Claude (kodla çizim) + belge.py"
    },
    "kod": "T6_D3_OYSS_02",
    "ogrenme_ciktisi": "T.D.6.3. Dinleyeceğinin/izleyeceğinin içeriğine yönelik tahminde bulunabilme",
    "hafta": "1-2. Tema Dilimizin Zenginliği / Bağımsızlık Yolu · 6-9. hafta · dinleme öncesi tahmin",
    "no": 2,
-   "gorsel": "gorseller/T6_D3_OYSS_02.png"
+   "gorsel": "gorseller/T6_D3_OYSS_02_v2.png",
+   "gorsel_islev": "Olayı sezdiren ayrıntılar yalnız film karesindedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",

@@ -59,40 +59,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kişi, yer ve sorun destelerinden birer kart çekilerek bir yaratıcı yazı oyunu oynanmıştır.",
+   "kok": "Bu sahne, bir öykü kitabının ilk resmidir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Çekilen kartlara göre hikâyenin kişi, yer ve sorununu yazınız.",
-     "beklenen": "Kişi: kayıp köpeğini arayan yaşlı bir bekçi · yer: Kapadokya'da peribacaları arasında bir köy · sorun: sıcak hava balonunun ipinin kopması",
-     "puan": 6
+     "kok": "<b>Sahnedeki gerçek olabilecek bir ayrıntı ile olağanüstü bir ayrıntıyı yazınız.</b>",
+     "beklenen": "Gerçek olabilir: tarladaki korkuluk, başaklar, üniformalı sürücü, eski tramvay. Olağanüstü: korkuluğun bilet alması, tilkinin bavulla sıra beklemesi, rayı olmayan tarlada tramvayın durması. Kısmi puan: Her doğru ayrıntı 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Gerçek olabilir: tarladaki korkuluk, başaklar, üniformalı sürücü, eski tramvay. Olağanüstü: korkuluğun bilet alması, tilkinin bavulla sıra beklemesi, rayı olmayan tarlada tramvayın durması.",
+      "kismi": "Her doğru ayrıntı 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu ögelerle hikâyenin giriş paragrafını yazınız (3-4 cümle).",
-     "beklenen": "Üç ögeyi içeren, merak uyandıran giriş",
-     "puan": 6
+     "kok": "<b>Korkuluğun nereye ve neden gittiğini, onun ağzından üç cümleyle yazınız.</b>",
+     "beklenen": "\"Ben\" diliyle yazılmış, yeri ve nedeni belirten üç cümle. Örnek: \"Yıllardır kuşları kovdum, bir dostum olmadı. Bu tramvay denize gidiyormuş. Orada kollarımı martılar için açacağım.\" Kısmi puan: Korkuluğun ağzından anlatma 2, gidilen yer 2, neden 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "\"Ben\" diliyle yazılmış, yeri ve nedeni belirten üç cümle. Örnek: \"Yıllardır kuşları kovdum, bir dostum olmadı. Bu tramvay denize gidiyormuş. Orada kollarımı martılar için açacağım.\"",
+      "kismi": "Korkuluğun ağzından anlatma 2, gidilen yer 2, neden 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Kişi: kayıp köpeğini arayan yaşlı bir bekçi · yer: Kapadokya'da peribacaları arasında bir köy · sorun: sıcak hava balonunun ipinin kopması; b) Üç ögeyi içeren, merak uyandıran giriş",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her öge 2; b 6 puan.",
-    "sifir": "Ögeler belirlenememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "kart",
-    "tarif": "Üç kart: kişi kartı (kayıp köpeğini arayan yaşlı bir bekçi), yer kartı (Kapadokya'da peribacaları arasında bir köy), sorun kartı (sıcak hava balonunun ipinin kopması).",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "Claude (kodla çizim) + belge.py"
    },
    "kod": "T6_Y7_OYSS_02",
    "ogrenme_ciktisi": "T.Y.6.7. Yaratıcı yazı yazabilme",
    "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · yaratıcı yazı",
    "no": 2,
-   "gorsel": "gorseller/T6_Y7_OYSS_02.png"
+   "gorsel": "gorseller/T6_Y7_OYSS_02_v2.png",
+   "gorsel_islev": "Sahnedeki kişi, nesne ve olaylar yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
