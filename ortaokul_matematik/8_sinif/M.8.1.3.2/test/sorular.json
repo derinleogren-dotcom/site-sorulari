@@ -49,33 +49,34 @@
   {
    "no": 2,
    "ogrenme_ciktisi": "M.8.1.3.2 Tam kare olmayan kareköklü bir sayının hangi iki doğal sayı arasında olduğunu belirler.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.3.2 · Tam kare olmayan kareköklü bir sayının hangi iki doğal sayı arasında olduğunu belirler. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K8",
-   "kurgu": "KG8",
+   "kurgu": "KG15",
    "kalip": "bağlam",
-   "zorluk": "kolay",
+   "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "güreş minderi",
+   "baglam_alani": "güreş minderi örtüsü",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Güreş kulübü, alanı 150 m² olan kare biçimli bir mindere tek parça örtü diktirecektir. Örtü de kare biçimindedir, minderin tamamını örtmelidir ve gereğinden büyük olmamalıdır.\n\nKulüp hangi kenar uzunluğundaki örtüyü seçmelidir?",
-   "ilke": "Kenar √150 m'dir; örtünün kenarı bundan kısa olamaz.",
+   "kok": "Güreş kulübü, alanı 150 m² olan kare biçimli bir mindere kare biçimli bir örtü diktirecektir. Örtünün bir kenarı tam metre olmalı, örtü minderin tamamını kapatmalı ve gereğinden büyük olmamalıdır. Örtülük kumaşın metrekaresi 40 TL'dir.\n\nÖrtünün kumaşı için kaç TL ödenir?",
+   "ilke": "Tam kare olmayan bir sayının karekökü, sayıya en yakın iki tam karenin karekökleri arasındadır.",
    "veri": "",
-   "sonuc": "12² = 144 < 150 < 169 = 13² olduğundan 12 < √150 < 13'tür. 12 m kısa kalır, uygun en küçük örtü 13 m'liktir.",
+   "sonuc": "144 < 150 < 169 olduğundan minderin kenarı 12 m ile 13 m arasındadır. Örtünün kenarı 13 m, alanı 169 m² olur. 169 · 40 = 6760 TL ödenir.",
    "secenekler": [
-    "12 m",
-    "13 m",
-    "15 m",
-    "38 m"
+    "5760",
+    "6760",
+    "9000",
+    "57760"
    ],
    "cevap": "B",
    "celdiriciler": {
-    "A": "144 < 150 olduğunu görür ama alt sınırı seçer; örtü eksik kalır.",
-    "C": "150'yi 15 · 10 biçiminde yazıp 15'i kenar sanır.",
-    "D": "150'yi 4'e bölüp 37,5'i yukarı yuvarlar."
-   }
+    "A": "12 m kenarlı örtünün minderi kapattığını sanır: 144 · 40.",
+    "C": "150'yi 10'a bölüp kenarı 15 m bulur: 225 · 40.",
+    "D": "150'yi 4'e bölüp kenarı 38 m'ye yuvarlar: 1444 · 40."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 3,
@@ -119,29 +120,29 @@
   {
    "no": 4,
    "mantik": "K5",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kareköklü üç sayının, aralarında bulunduğu ardışık iki doğal sayı tabloya yazılacaktır. Küçük olan \"Alt\", büyük olan \"Üst\" sütununa gelecektir.\n\n√45 satırının iki hücresine ve √99 satırının \"Üst\" hücresine sırasıyla hangi sayılar yazılmalıdır?",
+   "kok": "Kareköklü üç sayının, aralarında bulunduğu ardışık iki doğal sayı tabloya yazılacaktır. Küçük olan \"Alt\", büyük olan \"Üst\" sütununa gelecektir. Tabloyu hatasız dolduran Umut, yazdığı altı sayıyı topluyor.\n\nUmut'un bulduğu toplam kaçtır?",
    "secenekler": [
-    "6 ve 7; 10",
-    "22 ve 23; 50",
-    "6 ve 7; 9",
-    "5 ve 6; 10"
+    "39",
+    "41",
+    "71",
+    "119"
    ],
    "cevap": "A",
-   "ilke": "Komşu tam kareler bulunur.",
+   "ilke": "Tam kare olmayan bir sayının karekökü, sayıya en yakın iki tam karenin karekökleri arasındadır.",
    "veri": "",
-   "sonuc": "36 < 45 < 49 → 6 ve 7. 81 < 99 < 100 → üst sınır 10.",
+   "sonuc": "√12, 3 ile 4; √45, 6 ile 7; √99, 9 ile 10 arasındadır. 3 + 4 + 6 + 7 + 9 + 10 = 39 bulunur.",
    "celdiriciler": {
-    "B": "45'in yarısını (22,5) ve 99'un yarısını (49,5) alarak sınır bulur.",
-    "C": "√99'un alt sınırı olan 9'u üst sütuna yazar.",
-    "D": "√45'i 25 ile 36 arasında sanıp 5 ve 6 yazar."
+    "B": "√99'un 10 ile 11 arasında olduğunu sanır.",
+    "C": "45'in yarısını alıp √45 için 22 ve 23 yazar.",
+    "D": "99'un yarısını alıp √99 için 49 ve 50 yazar."
    },
    "ogrenme_ciktisi": "M.8.1.3.2 Tam kare olmayan kareköklü bir sayının hangi iki doğal sayı arasında olduğunu belirler.",
-   "surum": 3,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.2/M8132_G04.png",
    "cizim": {
     "tur": "şema",
@@ -150,7 +151,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.2 · Tam kare olmayan kareköklü bir sayının hangi iki doğal sayı arasında olduğunu belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "alt ve üst tablosu",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 5,
@@ -186,29 +190,29 @@
   {
    "no": 6,
    "mantik": "K6",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Üç karttaki kareköklü sayılar, sayı doğrusunda A, B ve C ile gösterilen noktalara karşılık gelmektedir.\n\nA, B ve C noktalarının kartları sırasıyla hangisidir?",
+   "kok": "Üç karttaki kareköklü sayılar, sayı doğrusunda A, B ve C ile gösterilen noktalara karşılık gelmektedir. Öğretmen her kartta kök içindeki sayıyı 10 artırıyor ve noktaları yeni yerlerine taşıyor.\n\nA, B ve C'nin yeni yerleri sırasıyla hangi doğal sayıların arasındadır?",
    "secenekler": [
-    "√27, √10, √55",
-    "√10, √55, √27",
-    "√55, √27, √10",
-    "√10, √27, √55"
+    "3 ile 4, 5 ile 6, 7 ile 8",
+    "13 ile 14, 15 ile 16, 17 ile 18",
+    "4 ile 5, 5 ile 6, 7 ile 8",
+    "4 ile 5, 6 ile 7, 8 ile 9"
    ],
    "cevap": "D",
-   "ilke": "Her karekökün arasında bulunduğu doğal sayılar bulunur.",
+   "ilke": "Tam kare olmayan bir sayının karekökü, sayıya en yakın iki tam karenin karekökleri arasındadır.",
    "veri": "",
-   "sonuc": "3 < √10 < 4; 5 < √27 < 6; 7 < √55 < 8. Noktalar 3–4, 5–6, 7–8 aralığındadır.",
+   "sonuc": "A = √10, B = √27, C = √55'tir. Yeni sayılar √20, √37 ve √65 olur. 16 < 20 < 25, 36 < 37 < 49, 64 < 65 < 81 olduğundan yerler bulunur.",
    "celdiriciler": {
-    "A": "√10 ile √27'yi karıştıran öğrenci bunu seçer.",
-    "B": "√27 ile √55'i karıştıran öğrenci bunu seçer.",
-    "C": "Kartları büyükten küçüğe dizen öğrenci bunu seçer."
+    "A": "Kök içindeki 10 artışını hesaba katmaz.",
+    "B": "10'u kök içine değil karekökün değerine ekler.",
+    "C": "37'nin 36'yı, 65'in 64'ü geçtiğini fark etmez."
    },
    "ogrenme_ciktisi": "M.8.1.3.2 Tam kare olmayan kareköklü bir sayının hangi iki doğal sayı arasında olduğunu belirler.",
-   "surum": 3,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.2/M8132_G06.png",
    "cizim": {
     "tur": "şema",
@@ -217,7 +221,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.2 · Tam kare olmayan kareköklü bir sayının hangi iki doğal sayı arasında olduğunu belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG5",
+   "baglam_alani": "sayı doğrusunda taşıma",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 7,
@@ -258,29 +265,29 @@
   {
    "no": 8,
    "mantik": "K7",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "A, B, C, D ve E kartlarının üçünde kareköklü sayı, ikisinde doğal sayı yazılıdır.\n\nKartlardaki sayıların küçükten büyüğe sıralanışı hangisidir?",
+   "kok": "A, B, C, D ve E kartlarının üçünde kareköklü sayı, ikisinde doğal sayı yazılıdır. Öğretmen E kartındaki doğal sayının üzerine karekök işareti ekliyor, öteki kartlara dokunmuyor. Öğrenciler kartları küçükten büyüğe diziyor.\n\nKartların yeni sırası hangisidir?",
    "secenekler": [
-    "4, 5, √15, √17, √26",
-    "4, √15, √17, 5, √26",
-    "√26, 5, √17, 4, √15",
-    "√15, 4, √17, 5, √26"
+    "C, B, A, E, D",
+    "B, E, C, A, D",
+    "D, A, B, C, E",
+    "E, C, B, A, D"
    ],
    "cevap": "D",
-   "ilke": "Doğal sayılar kareköklü yazılarak karşılaştırılır: 4 = √16, 5 = √25.",
+   "ilke": "Tam kare olmayan bir sayının karekökü, sayıya en yakın iki tam karenin karekökleri arasındadır.",
    "veri": "",
-   "sonuc": "√15 < √16 < √17 < √25 < √26.",
+   "sonuc": "E artık √5'tir ve 2 ile 3 arasındadır. 4 = √16 olduğundan √5 < √15 < √16 < √17 < √26, yani E, C, B, A, D bulunur.",
    "celdiriciler": {
-    "A": "Kareköklü sayıları doğal sayılardan büyük sanan öğrenci bunu seçer.",
-    "B": "√15'i 4'ten büyük sanan öğrenci bunu seçer.",
-    "C": "Büyükten küçüğe sıralayan öğrenci bunu seçer."
+    "A": "E kartındaki değişikliği uygulamaz, değerini 5 alır.",
+    "B": "Karekök işaretlerine bakmadan sayıları karşılaştırır.",
+    "C": "Kartları büyükten küçüğe doğru dizer."
    },
    "ogrenme_ciktisi": "M.8.1.3.2 Tam kare olmayan kareköklü bir sayının hangi iki doğal sayı arasında olduğunu belirler.",
-   "surum": 3,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.2/M8132_G08.png",
    "cizim": {
     "tur": "şema",
@@ -289,7 +296,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.2 · Tam kare olmayan kareköklü bir sayının hangi iki doğal sayı arasında olduğunu belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG5",
+   "baglam_alani": "sayı kartları",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 9,
@@ -426,29 +436,29 @@
   {
    "no": 13,
    "mantik": "K2",
-   "kalip": "grafikli",
-   "zorluk": "kolay",
+   "kalip": "bağlam+grafikli",
+   "zorluk": "orta",
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Grafikte 1'den 10'a kadar olan doğal sayıların kareleri sütunlarla, 70 sayısı ise kesikli çizgiyle gösterilmiştir.\n\n70 çizgisinin iki sütun arasındaki yerine bakılırsa √70 hangi ardışık iki doğal sayı arasındadır?",
+   "kok": "Grafikte 1'den 10'a kadar olan doğal sayıların kareleri sütunlarla, 70 sayısı ise kesikli çizgiyle gösterilmiştir. Bora kesikli çizgiyi 90 değerine taşıyor ve çizginin sütunlara göre yerine bakarak √90'ı tahmin ediyor.\n\n√90 hangi ardışık doğal sayıların arasındadır ve hangisine daha yakındır?",
    "secenekler": [
-    "7 ile 8",
-    "9 ile 10",
-    "35 ile 36",
-    "8 ile 9"
+    "8 ile 9; 8'e daha yakın",
+    "9 ile 10; 10'a daha yakın",
+    "10 ile 11; 10'a daha yakın",
+    "9 ile 10; 9'a daha yakın"
    ],
    "cevap": "D",
-   "ilke": "70, 64 ile 81 arasındadır.",
+   "ilke": "Tam kare olmayan bir sayının karekökü, sayıya en yakın iki tam karenin karekökleri arasındadır.",
    "veri": "",
-   "sonuc": "64 < 70 < 81 → 8 < √70 < 9.",
+   "sonuc": "81 < 90 < 100 olduğundan 9 < √90 < 10'dur. 9,5 · 9,5 = 90,25 ve 90 < 90,25 olduğundan √90, 9'a daha yakındır.",
    "celdiriciler": {
-    "A": "70'i 49 ile 64 arasında sanan öğrenci bunu seçer.",
-    "B": "70'i 81 ile 100 arasında sanan öğrenci bunu seçer.",
-    "C": "70'i 2'ye bölen öğrenci bunu seçer."
+    "A": "Çizginin taşınmadan önceki 70 değerini kullanır.",
+    "B": "90'ın 100'e daha yakın olduğunu sanır.",
+    "C": "Taşınan çizginin 100 sütununu geçtiğini düşünür."
    },
    "ogrenme_ciktisi": "M.8.1.3.2 Tam kare olmayan kareköklü bir sayının hangi iki doğal sayı arasında olduğunu belirler.",
-   "surum": 3,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.2/M8132_G13.png",
    "cizim": {
     "tur": "grafik",
@@ -457,7 +467,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.2 · Tam kare olmayan kareköklü bir sayının hangi iki doğal sayı arasında olduğunu belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG7",
+   "baglam_alani": "kareler grafiği",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 14,
@@ -529,29 +542,29 @@
   {
    "no": 16,
    "mantik": "K13",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Matematik dersinde söz alan Ali, Elif ve Emre (soldan sağa) birer kareköklü sayının yerini tahmin ediyor.\n\nTahmini doğru olan öğrenciler hangileridir?",
+   "kok": "Matematik dersinde söz alan Ali, Elif ve Emre (soldan sağa) birer kareköklü sayının yerini tahmin ediyor; tahminlerden biri yanlıştır. Öğretmen yanlışı düzelttirdikten sonra √20 ve √50'nin aralıklarındaki küçük doğal sayıları, √90'a en yakın doğal sayıyla toplatıyor.\n\nBulunan toplam kaçtır?",
    "secenekler": [
-    "Yalnız Ali",
-    "Ali ve Elif",
-    "Ali, Elif ve Emre",
-    "Ali ve Emre"
+    "13",
+    "18",
+    "19",
+    "20"
    ],
    "cevap": "D",
-   "ilke": "Komşu tam kareler bulunur.",
+   "ilke": "Tam kare olmayan bir sayının karekökü, sayıya en yakın iki tam karenin karekökleri arasındadır.",
    "veri": "",
-   "sonuc": "16 < 20 < 25 (Ali doğru). 49 < 50 < 64 → √50, 7 ile 8 arasındadır (Elif yanlış). 90 − 81 = 9 < 100 − 90 = 10 → en yakın 9 (Emre doğru).",
+   "sonuc": "√20, 4 ile 5; √50, 7 ile 8 arasındadır. √90'a en yakın doğal sayı 9'dur. 4 + 7 + 9 = 20 bulunur.",
    "celdiriciler": {
-    "A": "Emre'nin yakınlık hesabını yanlış yapan öğrenci bunu seçer.",
-    "B": "√50'yi 5 ile 6 arasında sanan ve Emre'yi yanlış bulan öğrenci bunu seçer.",
-    "C": "√50'yi 5 ile 6 arasında sanan öğrenci bunu seçer."
+    "A": "Yanılan öğrencinin sayısını toplama katmaz: 4 + 9.",
+    "B": "Elif'in yanlış aralığını doğru sayar: 4 + 5 + 9.",
+    "C": "√50'nin 6 ile 7 arasında olduğunu sanır."
    },
    "ogrenme_ciktisi": "M.8.1.3.2 Tam kare olmayan kareköklü bir sayının hangi iki doğal sayı arasında olduğunu belirler.",
-   "surum": 3,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.2/M8132_G16.png",
    "cizim": {
     "tur": "şema",
@@ -560,34 +573,37 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.2 · Tam kare olmayan kareköklü bir sayının hangi iki doğal sayı arasında olduğunu belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG4",
+   "baglam_alani": "sınıfta tahmin",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 17,
    "mantik": "K9",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Çalışma kâğıdındaki dört ifadenin karşısına, ifade doğruysa D, yanlışsa Y yazılacaktır.\n\nKâğıdı hatasız dolduran öğrencinin yukarıdan aşağıya yazdığı harfler hangisidir?",
+   "kok": "Çalışma kâğıdındaki dört ifadenin karşısına, ifade doğruysa D, yanlışsa Y yazılacaktır. Kâğıdı hatasız dolduran Ece, yanlış bulduğu ifadeyi doğru yapmak için kök içindeki sayının yerine başka bir doğal sayı yazıyor.\n\nEce'nin yazdığı harfler ve sayı hangisi olabilir?",
    "secenekler": [
-    "D, D, Y, D",
-    "D, Y, Y, D",
-    "D, D, D, D",
-    "D, D, Y, Y"
+    "D, D, Y, D; 24",
+    "D, Y, Y, D; 24",
+    "D, D, Y, D; 26",
+    "D, D, Y, Y; 24"
    ],
    "cevap": "A",
-   "ilke": "Her ifade komşu tam karelerle kontrol edilir.",
+   "ilke": "Tam kare olmayan bir sayının karekökü, sayıya en yakın iki tam karenin karekökleri arasındadır.",
    "veri": "",
-   "sonuc": "1 < 2 < 4 (D); 65 > 64 (D); 30 > 25 → √30 > 5 (Y); 100 − 99 = 1 < 99 − 81 = 18 (D).",
+   "sonuc": "√65 > √64 = 8 ve √99, √100'e çok yakındır. √30 > √25 = 5 olduğundan üçüncü ifade yanlıştır. √24 < √25 = 5 olduğundan 24 yazılabilir.",
    "celdiriciler": {
-    "B": "√65 = 8 sanan öğrenci bunu seçer.",
-    "C": "√30 < 5 sanan öğrenci bunu seçer.",
-    "D": "√99'u 9'a yakın sanan öğrenci bunu seçer."
+    "B": "65'in 64'ten büyük olduğunu gözden kaçırır.",
+    "C": "√26'nın 5'ten küçük olduğunu sanır.",
+    "D": "√99'un 9'a daha yakın olduğunu sanır."
    },
    "ogrenme_ciktisi": "M.8.1.3.2 Tam kare olmayan kareköklü bir sayının hangi iki doğal sayı arasında olduğunu belirler.",
-   "surum": 3,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.2/M8132_G17.png",
    "cizim": {
     "tur": "şema",
@@ -596,34 +612,37 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.2 · Tam kare olmayan kareköklü bir sayının hangi iki doğal sayı arasında olduğunu belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG4",
+   "baglam_alani": "çalışma kâğıdı",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 18,
    "mantik": "K12",
-   "kalip": "görselli",
-   "zorluk": "zor",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Labirent oyununda en üstteki ifadeden başlanıyor. Kapıdaki ifade doğruysa D, yanlışsa Y yolu izlenerek 1'den 8'e kadar numaralanmış çıkışlardan birine varılıyor.\n\nHiç yanılmayan oyuncu kaç numaralı çıkıştan çıkar?",
+   "kok": "Labirent oyununda en üstteki ifadeden başlanıyor. İfade doğruysa D, yanlışsa Y yolu izlenerek numaralı çıkışlardan birine varılıyor. Mina hiç yanılmıyor; Kaan ise yalnız ilk ifadede yanılıyor.\n\nMina ile Kaan'ın vardığı çıkışların numaraları toplamı kaçtır?",
    "secenekler": [
-    "1",
-    "2",
-    "3",
-    "4"
+    "4",
+    "5",
+    "8",
+    "9"
    ],
    "cevap": "D",
-   "ilke": "Her adımda ulaşılan ifade değerlendirilir.",
+   "ilke": "Tam kare olmayan bir sayının karekökü, sayıya en yakın iki tam karenin karekökleri arasındadır.",
    "veri": "",
-   "sonuc": "9 < 10 < 16 → doğru → D. 16 < 24 < 25 → 4 < √24 < 5; ifade yanlış → Y. 15 < 16 → √15 < 4; ifade yanlış → Y → 4. çıkış.",
+   "sonuc": "Mina D, Y, Y yoluyla 4'e varır. Kaan Y yolundan sonra √40 > 6 ve 8 < √70 < 9 ifadelerini doğru bulup 5'e varır. 4 + 5 = 9 olur.",
    "celdiriciler": {
-    "A": "√24'ü 5 ile 6 arasında sanan öğrenci bunu bulur.",
-    "B": "√24'ü 5 ile 6 arasında sanıp √60 ifadesini yanlış bulan öğrenci bunu bulur.",
-    "C": "√15 > 4'ü doğru sanan öğrenci bunu bulur."
+    "A": "Yalnız Mina'nın vardığı çıkışı yazar.",
+    "B": "Yalnız Kaan'ın vardığı çıkışı yazar.",
+    "C": "√15'in 4'ten büyük olduğunu sanır: 3 + 5."
    },
    "ogrenme_ciktisi": "M.8.1.3.2 Tam kare olmayan kareköklü bir sayının hangi iki doğal sayı arasında olduğunu belirler.",
-   "surum": 3,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.2/M8132_G18.png",
    "cizim": {
     "tur": "şema",
@@ -632,7 +651,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.2 · Tam kare olmayan kareköklü bir sayının hangi iki doğal sayı arasında olduğunu belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG5",
+   "baglam_alani": "labirent oyunu",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 19,
@@ -673,29 +695,29 @@
   {
    "no": 20,
    "mantik": "K2",
-   "kalip": "grafikli",
+   "kalip": "bağlam+grafikli",
    "zorluk": "orta",
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Belediye, A, B, C ve D adlı kare biçimli dört bahçenin alanlarını grafikle yayımlıyor. Bir kenarı 6 m'den uzun olan bahçelere bank konacaktır.\n\nHangi bahçelere bank konur?",
+   "kok": "Belediye, A, B, C ve D adlı kare biçimli dört bahçenin alanlarını grafikle yayımlıyor. Yalnız bir kenarı 6 m'den uzun olan bahçelere bank konacaktır. Bu bahçelerde bir kenardaki her tam metre için 1 bank ayrılacaktır.\n\nToplam kaç bank gerekir?",
    "secenekler": [
-    "B, C ve D",
-    "C ve D",
-    "Yalnız D",
-    "A ve B"
+    "8",
+    "15",
+    "20",
+    "24"
    ],
    "cevap": "B",
-   "ilke": "Kenar > 6 ise alan > 36'dır.",
+   "ilke": "Tam kare olmayan bir sayının karekökü, sayıya en yakın iki tam karenin karekökleri arasındadır.",
    "veri": "",
-   "sonuc": "A 20, B 35 < 36; C 50 ve D 70 > 36. C ve D.",
+   "sonuc": "Kenarı 6 m'den uzun olanların alanı 36 m²'yi geçer: C = 50, D = 70. √50 içinde 7, √70 içinde 8 tam metre vardır. 7 + 8 = 15 bank gerekir.",
    "celdiriciler": {
-    "A": "35'i 36'dan büyük sanan öğrenci bunu seçer.",
-    "C": "√50'yi 6'dan küçük sanan öğrenci bunu seçer.",
-    "D": "Kısa kenarlı bahçeleri seçen öğrenci bunu seçer."
+    "A": "Yalnız D bahçesinin koşula uyduğunu düşünür.",
+    "C": "Alanı 35 m² olan B bahçesini de katar: 5 + 7 + 8.",
+    "D": "Koşula bakmadan dört bahçeye de bank koyar."
    },
    "ogrenme_ciktisi": "M.8.1.3.2 Tam kare olmayan kareköklü bir sayının hangi iki doğal sayı arasında olduğunu belirler.",
-   "surum": 3,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.2/M8132_G20.png",
    "cizim": {
     "tur": "grafik",
@@ -704,34 +726,37 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.2 · Tam kare olmayan kareköklü bir sayının hangi iki doğal sayı arasında olduğunu belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "bahçelere bank",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 21,
    "mantik": "K8",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Halı atölyesinin ilanındaki kurala uyularak kare halının yalnız bir kenarı için tek parça çubuk alınacaktır.\n\nAlınabilecek en kısa çubuk kaç metredir?",
+   "kok": "Halı atölyesinin ilanındaki kurala göre kare halının dört kenarına metal çubuk takılacaktır. Her kenar için tek parça ve olabildiğince kısa bir çubuk seçilecektir. Çubuğun metresi 90 TL'dir.\n\nDört çubuk için toplam kaç TL ödenir?",
    "secenekler": [
-    "5",
-    "6",
-    "7",
-    "30"
+    "1800",
+    "2160",
+    "2520",
+    "2700"
    ],
    "cevap": "B",
-   "ilke": "Kenar = √30; çubuk kenardan kısa olmamalıdır.",
+   "ilke": "Tam kare olmayan bir sayının karekökü, sayıya en yakın iki tam karenin karekökleri arasındadır.",
    "veri": "",
-   "sonuc": "25 < 30 < 36 → 5 < kenar < 6. Tam metre olarak en az 6 m.",
+   "sonuc": "25 < 30 < 36 olduğundan kenar 5 m ile 6 m arasındadır. Her kenara 6 m'lik çubuk gerekir. 4 · 6 · 90 = 2160 TL ödenir.",
    "celdiriciler": {
-    "A": "Alt sınırı alan öğrenci bunu bulur.",
-    "C": "√30'u 6'dan büyük sanıp 6 m'lik çubuğun kısa kalacağını düşünür.",
-    "D": "Alanı uzunluk sanan öğrenci bunu bulur."
+    "A": "Kenardan kısa olan 5 m'lik çubuğu seçer.",
+    "C": "Gereğinden uzun olan 7 m'lik çubuğu seçer.",
+    "D": "Halının alanını çubuk uzunluğu sayar: 30 · 90."
    },
    "ogrenme_ciktisi": "M.8.1.3.2 Tam kare olmayan kareköklü bir sayının hangi iki doğal sayı arasında olduğunu belirler.",
-   "surum": 3,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.2/M8132_G21.png",
    "cizim": {
     "tur": "şema",
@@ -740,7 +765,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.2 · Tam kare olmayan kareköklü bir sayının hangi iki doğal sayı arasında olduğunu belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "halı kenar süsü",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 22,
@@ -1791,29 +1819,29 @@
   {
    "no": 52,
    "mantik": "K7",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "√10 ile √50'nin yerleri sayı doğrusunda işaretlidir. Aynı doğruya 3, 4 ve 7 sayıları da taşınıyor.\n\nBeş sayı soldan sağa hangi sırayla dizilir?",
+   "kok": "√10 ile √50'nin yerleri sayı doğrusunda işaretlidir. Deniz, √50'nin kök içindeki sayısını 15 azaltıp noktayı yeni yerine taşıyor. Sonra aynı doğru üzerinde 3, 4 ve 7 sayılarını da işaretliyor.\n\nBeş sayı soldan sağa hangi sırayla dizilir?",
    "secenekler": [
-    "√10, 3, 4, √50, 7",
-    "3, 4, 7, √10, √50",
-    "3, √10, 4, √50, 7",
-    "3, √10, 4, 7, √50"
+    "3, √10, 4, 7, √35",
+    "√10, 3, 4, √35, 7",
+    "3, 4, √10, √35, 7",
+    "3, √10, 4, √35, 7"
    ],
    "cevap": "D",
-   "ilke": "3 = √9, 4 = √16, 7 = √49'dur.",
+   "ilke": "Tam kare olmayan bir sayının karekökü, sayıya en yakın iki tam karenin karekökleri arasındadır.",
    "veri": "",
-   "sonuc": "√9 < √10 < √16 < √49 < √50.",
+   "sonuc": "√50 yerine √35 gelir. 9 < 10 < 16 olduğundan √10, 3 ile 4 arasındadır. 16 < 35 < 49 olduğundan √35, 4 ile 7 arasındadır.",
    "celdiriciler": {
-    "A": "Kareköklüleri doğal sayıdan önce yazan öğrenci bunu seçer.",
-    "B": "Kareköklüleri en büyük sanan öğrenci bunu seçer.",
-    "C": "√50'yi 7'den küçük sanan öğrenci bunu seçer."
+    "A": "√35'i taşınmadan önceki √50'nin yerinde bırakır.",
+    "B": "√10'un 3'ten küçük olduğunu sanır.",
+    "C": "10'un yarısını alıp √10'u 5 sayar."
    },
    "ogrenme_ciktisi": "M.8.1.3.2 Tam kare olmayan kareköklü bir sayının hangi iki doğal sayı arasında olduğunu belirler.",
-   "surum": 3,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.2/M8132_G12.png",
    "cizim": {
     "tur": "şema",
@@ -1822,7 +1850,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.2 · Tam kare olmayan kareköklü bir sayının hangi iki doğal sayı arasında olduğunu belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG5",
+   "baglam_alani": "sayı doğrusu",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 53,
@@ -2154,21 +2185,21 @@
   {
    "no": 62,
    "ogrenme_ciktisi": "M.8.1.3.2 Tam kare olmayan kareköklü bir sayının hangi iki doğal sayı arasında olduğunu belirler.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.3.2 · Tam kare olmayan kareköklü bir sayının hangi iki doğal sayı arasında olduğunu belirler. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K12",
-   "kurgu": "KG14",
-   "kalip": "görselli+bağlam",
-   "zorluk": "kolay",
+   "kurgu": "KG6",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "şifreleme",
+   "baglam_alani": "şifreleme yöntemi",
    "kok_tipi": "olumlu",
    "uyaran": "tablo",
-   "kok": "Bir şifreleme yönteminde her kareköklü sayı, arasında bulunduğu ardışık iki doğal sayı yan yana yazılarak kodlanıyor. Tabloda üç örnek vardır.\n\nBu yönteme göre √72 hangi kodla yazılır?",
-   "ilke": "Kod, alt sınır ve üst sınırın yan yana yazılışıdır.",
+   "kok": "Bir şifreleme yönteminde her kareköklü sayı, arasında bulunduğu ardışık iki doğal sayı yan yana yazılarak kodlanıyor. Tabloda üç örnek vardır. Şifreyi çözen Lara'nın elinde yalnız \"78\" kodu vardır; kök içindeki sayının doğal sayı olduğunu biliyor.\n\nKök içindeki sayı kaç farklı değer alabilir?",
+   "ilke": "Tam kare olmayan bir sayının karekökü, sayıya en yakın iki tam karenin karekökleri arasındadır.",
    "veri": "",
-   "sonuc": "64 < 72 < 81 → 8 ile 9 arasında; kod 89.",
+   "sonuc": "Sayının karekökü 7 ile 8 arasındadır. 49 < n < 64 olduğundan n, 50'den 63'e kadar 14 farklı değer alır.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
    "gorsel": "gorseller/062_tablo.svg",
    "cizim": {
@@ -2178,17 +2209,18 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "secenekler": [
-    "72",
-    "78",
-    "89",
-    "98"
+    "1",
+    "13",
+    "14",
+    "16"
    ],
    "cevap": "C",
    "celdiriciler": {
-    "A": "Kök içindeki sayıyı olduğu gibi kod yapar.",
-    "B": "72'yi 49 ile 64 arasında sanır.",
-    "D": "Büyük sınırı önce yazar; örneklerde küçük sayı öndedir."
-   }
+    "A": "7 ile 8 arasındaki farkı değer sayısı sanır.",
+    "B": "63 − 50 işlemini yapar, 1 eklemeyi unutur.",
+    "D": "Tam kare olan 49 ile 64'ü de sayar."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 63,
@@ -3033,29 +3065,29 @@
   {
    "no": 87,
    "mantik": "K8",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bilgi kartında alanı yazılı kare biçimli oyun alanının (çizim temsilîdir) bir kenarı boyunca tek parça file gerilecektir. File yalnız tam metre olarak satılmaktadır ve kenardan kısa olamaz.\n\nEn kısa hangi uzunlukta file alınmalıdır?",
+   "kok": "Bilgi kartında alanı yazılı kare biçimli oyun alanının (çizim temsilîdir) karşılıklı iki kenarı boyunca tek parça file gerilecektir. File yalnız tam metre olarak satılıyor ve kenardan kısa olamaz. Filenin metresi 50 TL'dir.\n\nİki file için en az kaç TL ödenir?",
    "secenekler": [
-    "17 m",
-    "18 m",
-    "19 m",
-    "150 m"
+    "1700",
+    "1800",
+    "3600",
+    "15000"
    ],
    "cevap": "B",
-   "ilke": "17 < √300 < 18'dir.",
+   "ilke": "Tam kare olmayan bir sayının karekökü, sayıya en yakın iki tam karenin karekökleri arasındadır.",
    "veri": "",
-   "sonuc": "289 < 300 < 324 → file en az 18 m.",
+   "sonuc": "289 < 300 < 324 olduğundan kenar 17 m ile 18 m arasındadır. Her kenara 18 m file gerekir. 2 · 18 · 50 = 1800 TL ödenir.",
    "celdiriciler": {
-    "A": "Alt sınırı alan öğrenci bunu bulur.",
-    "C": "Bir fazla alan öğrenci bunu bulur.",
-    "D": "Alanı 2'ye bölen öğrenci bunu bulur."
+    "A": "Kenardan kısa kalan 17 m'lik fileyi alır.",
+    "C": "Alanın dört kenarına da file gerer: 72 · 50.",
+    "D": "Karekök yerine alanın yarısını alır: 2 · 150 · 50."
    },
    "ogrenme_ciktisi": "M.8.1.3.2 Tam kare olmayan kareköklü bir sayının hangi iki doğal sayı arasında olduğunu belirler.",
-   "surum": 3,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.2/M8132_G29.png",
    "cizim": {
     "tur": "şema",
@@ -3064,7 +3096,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.2 · Tam kare olmayan kareköklü bir sayının hangi iki doğal sayı arasında olduğunu belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "oyun alanı filesi",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 88,
@@ -3100,29 +3135,29 @@
   {
    "no": 89,
    "mantik": "K4",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Cetvelin üzerine konan √30 cm uzunluğundaki şeritten, sol ucundan başlanarak 1 cm'lik parçalar kesiliyor.\n\nBu şeritten en çok kaç tam parça çıkar?",
+   "kok": "Bir atölyede, cetvelin üzerinde gösterilen √30 cm uzunluğundaki şeritten 8 tane vardır. Her şeritten, sol ucundan başlanarak 1 cm'lik parçalar kesiliyor. 1 cm'den kısa kalan uçlar birleştirilmiyor, atılıyor.\n\nSekiz şeritten toplam kaç tam parça çıkar?",
    "secenekler": [
-    "4",
-    "5",
-    "6",
-    "30"
+    "32",
+    "40",
+    "43",
+    "48"
    ],
    "cevap": "B",
-   "ilke": "5 < √30 < 6'dır.",
+   "ilke": "Tam kare olmayan bir sayının karekökü, sayıya en yakın iki tam karenin karekökleri arasındadır.",
    "veri": "",
-   "sonuc": "Şerit 5 cm'den uzun, 6 cm'den kısadır; 5 tam parça.",
+   "sonuc": "25 < 30 < 36 olduğundan √30, 5 ile 6 arasındadır. Her şeritten 5 tam parça çıkar. 8 · 5 = 40 parça olur.",
    "celdiriciler": {
-    "A": "Bir eksik alan öğrenci bunu bulur.",
-    "C": "Üst sınırı alan öğrenci bunu bulur.",
-    "D": "Kök içini alan öğrenci bunu bulur."
+    "A": "Bir şeritten 4 tam parça çıktığını sanır.",
+    "C": "Artan uçları birleştirir: 8 · 5,47 ≈ 43 bulur.",
+    "D": "Uzunluğu 6 cm'ye tamamlar: 8 · 6."
    },
    "ogrenme_ciktisi": "M.8.1.3.2 Tam kare olmayan kareköklü bir sayının hangi iki doğal sayı arasında olduğunu belirler.",
-   "surum": 3,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.2/M8132_G31.png",
    "cizim": {
     "tur": "şema",
@@ -3131,7 +3166,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.2 · Tam kare olmayan kareköklü bir sayının hangi iki doğal sayı arasında olduğunu belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "şerit kesme",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 90,
