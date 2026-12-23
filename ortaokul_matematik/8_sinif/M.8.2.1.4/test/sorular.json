@@ -482,37 +482,38 @@
   {
    "no": 13,
    "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 2,
+   "surum": 3,
    "eski_no": 10,
    "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
    "kurgu": "KG15",
-   "kalip": "görselli+bağlam",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "zeytin kavanozu",
+   "baglam_alani": "zeytin kavanozları",
    "kok_tipi": "olumlu",
    "uyaran": "görsel",
-   "kok": "Fotoğraftaki kavanozlar eştir ve içlerinde eşit kütlede zeytin vardır. Zeytinlerin toplam kütlesi 12x + 36 kg'dır.\n\nBir kavanozda kaç kg zeytin vardır?",
-   "ilke": "Toplam, kavanoz sayısının parantezine alınır.",
+   "kok": "Fotoğraftaki kavanozlar eştir ve içlerinde eşit kütlede zeytin vardır. Zeytinlerin toplam kütlesi 12x + 36 kg'dır. Satıcı gün boyunca bu kavanozlardan 3 tanesini satıyor, ötekiler tezgâhta kalıyor.\n\nTezgâhta kalan zeytin kaç kilogramdır?",
+   "ilke": "Terimlerin en büyük ortak çarpanı parantezin dışına alınır; her terim bu çarpana bölünüp içeriye yazılır.",
    "veri": "",
-   "sonuc": "3 rafta 4'er, 12 kavanoz var: 12x + 36 = 12(x + 3).",
+   "sonuc": "12x + 36 = 12(x + 3) olduğundan 12 kavanozun her birinde x + 3 kg vardır. Kalan 9 kavanozda 9(x + 3) = 9x + 27 kg bulunur.",
    "gorsel_islev": "Öğrenci kavanoz sayısını yalnız görselden alır.",
    "gorsel": "gorseller/M8214_T013.png",
    "gorsel_istem": "Front view of a simple wooden shelf unit with 3 shelves; on each shelf exactly 4 identical sealed glass jars full of green olives, 12 jars in total, evenly spaced. No labels, plain wall.",
    "secenekler": [
-    "x + 3",
-    "12x + 3",
-    "x + 36",
-    "3x + 9"
+    "9x + 27",
+    "12x + 33",
+    "3x + 9",
+    "9x + 36"
    ],
    "cevap": "A",
    "celdiriciler": {
-    "B": "Yalnız sabit terimi böler.",
-    "C": "Yalnız x'li terimi kavanoz sayısına böler.",
-    "D": "Kavanoz sayısı yerine bir raftaki kavanoz sayısına böler."
-   }
+    "B": "3 kavanoz yerine 3 kg zeytin çıkarır.",
+    "C": "Kalan yerine satılan zeytini hesaplar.",
+    "D": "Yalnız x'li terimi azaltır, 36'yı değiştirmez."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 14,
@@ -1013,34 +1014,35 @@
   {
    "no": 27,
    "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 2,
+   "surum": 3,
    "eski_no": 29,
    "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
-   "kurgu": "KG6",
+   "kurgu": "KG15",
    "kalip": "bağlam",
    "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "un çuvalı",
+   "baglam_alani": "değirmendeki un",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Bir değirmende 6x² + 15x kg un, hepsi eşit kütlede olan çuvallara doldurulmuştur. Her çuvalda 2x + 5 kg un vardır.\n\nKaç çuval doldurulmuştur?",
-   "ilke": "Toplam, çuval sayısı ile çuval kütlesinin çarpımıdır.",
+   "kok": "Bir değirmende 6x<sup>2</sup> + 15x kg un, hepsi eşit kütlede olan çuvallara doldurulmuştur. Her çuvalda 2x + 5 kg un vardır. Bu çuvalların 2x tanesi bir fırına gönderiliyor.\n\nDeğirmende kalan un kaç kilogramdır?",
+   "ilke": "Terimlerin en büyük ortak çarpanı parantezin dışına alınır; her terim bu çarpana bölünüp içeriye yazılır.",
    "veri": "",
-   "sonuc": "6x² + 15x = 3x(2x + 5); çuval sayısı 3x'tir.",
+   "sonuc": "6x<sup>2</sup> + 15x = 3x(2x + 5) olduğundan 3x çuval vardır. Geriye 3x − 2x = x çuval kalır: x(2x + 5) = 2x<sup>2</sup> + 5x.",
    "secenekler": [
-    "3",
-    "6x",
-    "3x",
-    "3x²"
+    "2x<sup>2</sup> + 15x",
+    "4x<sup>2</sup> + 10x",
+    "2x<sup>2</sup> + 5x",
+    "6x<sup>2</sup> + 13x"
    ],
    "cevap": "C",
    "celdiriciler": {
-    "A": "x'in de ortak çarpan olduğunu görmez.",
-    "B": "6x²'yi 2x'e değil x'e böler.",
-    "D": "15x'i 5'e bölerken x'i iki kez yazar."
-   }
+    "A": "2x'i yalnız 2x ile çarpar, 5 ile çarpmaz.",
+    "B": "Kalan yerine fırına gönderilen unu bulur.",
+    "D": "2x çuval yerine 2x kg un çıkarır."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 28,
@@ -1685,34 +1687,35 @@
   {
    "no": 45,
    "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 2,
+   "surum": 3,
    "eski_no": 42,
    "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K2",
-   "kurgu": "KG14",
-   "kalip": "",
+   "kurgu": "KG15",
+   "kalip": "bağlam",
    "zorluk": "orta",
-   "baglam": false,
-   "baglam_alani": "",
+   "baglam": true,
+   "baglam_alani": "kart basımı",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "18x²y + 24xy² ifadesi, en büyük ortak çarpan parantezine alınıyor.\n\nParantezin içinde kalan ifade hangisidir?",
-   "ilke": "Katsayıların en büyük ortak böleni 6, ortak harfler xy'dir.",
+   "kok": "Alanı 18x<sup>2</sup>y + 24xy<sup>2</sup> cm² olan dikdörtgen bir kartın bir kenarı, bu ifadenin terimlerinin en büyük ortak çarpanı kadardır. Kartın basımında x = 2 ve y = 1 alınıyor.\n\nBasılan kartın çevresi kaç santimetredir?",
+   "ilke": "Terimlerin en büyük ortak çarpanı parantezin dışına alınır; her terim bu çarpana bölünüp içeriye yazılır.",
    "veri": "",
-   "sonuc": "18x²y : 6xy = 3x, 24xy² : 6xy = 4y. İfade 6xy(3x + 4y).",
+   "sonuc": "18x<sup>2</sup>y + 24xy<sup>2</sup> = 6xy(3x + 4y) olur. x = 2 ve y = 1 için kenarlar 12 cm ve 10 cm'dir. Çevre 2 · (12 + 10) = 44 cm bulunur.",
    "secenekler": [
-    "3x + 4y",
-    "9x + 12y",
-    "18x + 24y",
-    "3xy + 4y"
+    "44",
+    "52",
+    "120",
+    "124"
    ],
    "cevap": "A",
    "celdiriciler": {
-    "B": "Katsayılarda ortak çarpanı 6 yerine 2 alır.",
-    "C": "Yalnız harflerin ortak çarpanını ayırır.",
-    "D": "İlk terimde y'yi parantez dışına çıkarmaz."
-   }
+    "B": "Ortak çarpanı 6xy yerine 3xy alır: 6 ve 20.",
+    "C": "Çevre yerine kartın alanını hesaplar.",
+    "D": "Ortak çarpanda yalnız xy'yi alır: 2 ve 60."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 46,
@@ -2384,34 +2387,35 @@
   {
    "no": 64,
    "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 2,
+   "surum": 3,
    "eski_no": 64,
    "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K12",
    "kurgu": "KG15",
-   "kalip": "",
-   "zorluk": "kolay",
-   "baglam": false,
-   "baglam_alani": "",
+   "kalip": "bağlam",
+   "zorluk": "orta",
+   "baglam": true,
+   "baglam_alani": "havuzun çevresi",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "x = 5,6 ve y = 4,4 için x² − y² ifadesinin değeri, çarpanlara ayırarak zihinden bulunacaktır.\n\nSonuç kaçtır?",
-   "ilke": "x² − y² = (x − y)(x + y).",
+   "kok": "Kenarı 5,6 m olan kare bir bahçenin ortasında, kenarı 4,4 m olan kare bir süs havuzu vardır. Havuzun çevresinde kalan bölüme çim serilecektir. Çimin metrekaresi 25 TL'dir.\n\nÇim için toplam kaç TL ödenir?",
+   "ilke": "İki kare farkı, kenarların farkı ile toplamının çarpımına eşittir.",
    "veri": "",
-   "sonuc": "(5,6 − 4,4)(5,6 + 4,4) = 1,2 · 10 = 12.",
+   "sonuc": "Çim alanı 5,6<sup>2</sup> − 4,4<sup>2</sup> = (5,6 − 4,4)(5,6 + 4,4) = 1,2 · 10 = 12 m²'dir. 12 · 25 = 300 TL ödenir.",
    "secenekler": [
-    "1,2",
-    "1,44",
-    "10",
-    "12"
+    "30",
+    "36",
+    "250",
+    "300"
    ],
    "cevap": "D",
    "celdiriciler": {
-    "A": "Yalnız iki sayının farkını yazar.",
-    "B": "Karelerin farkı yerine farkın karesini alır.",
-    "C": "Yalnız iki sayıyı toplar."
-   }
+    "A": "Alan olarak yalnız kenarların farkını alır: 1,2 · 25.",
+    "B": "Karelerin farkını farkın karesi sanır: 1,44 · 25.",
+    "C": "Alan olarak yalnız kenarların toplamını alır: 10 · 25."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 65,
@@ -3032,34 +3036,35 @@
   {
    "no": 82,
    "ogrenme_ciktisi": "M.8.2.1.4 Cebirsel ifadeleri çarpanlara ayırır.",
-   "surum": 2,
+   "surum": 3,
    "eski_no": 82,
    "kaynak": "Program M.8.2.1.4 · Cebirsel ifadeleri çarpanlara ayırır. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K12",
-   "kurgu": "KG14",
-   "kalip": "",
-   "zorluk": "kolay",
-   "baglam": false,
-   "baglam_alani": "",
+   "kurgu": "KG15",
+   "kalip": "bağlam",
+   "zorluk": "orta",
+   "baglam": true,
+   "baglam_alani": "salon süpürgeliği",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "21² + 2 · 21 · 9 + 9² işlemi, çarpanlara ayırma kullanılarak tek adımda yapılacaktır.\n\nİşlemin sonucu kaçtır?",
-   "ilke": "a² + 2ab + b² = (a + b)².",
+   "kok": "Bir mimar, kare biçimli bir salonun taban alanını 21<sup>2</sup> + 2 · 21 · 9 + 9<sup>2</sup> metrekare olarak not etmiştir. Salonun bütün duvar diplerine, kapı boşluğu düşünülmeden süpürgelik döşenecektir.\n\nKaç metre süpürgelik gerekir?",
+   "ilke": "a<sup>2</sup> + 2ab + b<sup>2</sup> ifadesi (a + b)<sup>2</sup> tam karesine eşittir.",
    "veri": "",
-   "sonuc": "(21 + 9)² = 30² = 900.",
+   "sonuc": "21<sup>2</sup> + 2 · 21 · 9 + 9<sup>2</sup> = (21 + 9)<sup>2</sup> = 30<sup>2</sup> olduğundan salonun kenarı 30 m'dir. Çevre 4 · 30 = 120 m bulunur.",
    "secenekler": [
-    "144",
-    "522",
-    "711",
-    "900"
+    "30",
+    "48",
+    "84",
+    "120"
    ],
    "cevap": "D",
    "celdiriciler": {
-    "A": "Ortadaki terimin işaretini eksi alır: 12².",
-    "B": "Yalnız 21² ile 9²'yi toplar.",
-    "C": "Ortadaki terimde 2 çarpanını unutur."
-   }
+    "A": "Çevre yerine salonun bir kenarını yazar.",
+    "B": "İfadeyi (21 − 9)<sup>2</sup> sanıp kenarı 12 alır.",
+    "C": "Kenarı yalnız 21 alıp 4 ile çarpar."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 83,
