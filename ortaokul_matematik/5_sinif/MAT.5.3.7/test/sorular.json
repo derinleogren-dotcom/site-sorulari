@@ -72,33 +72,37 @@
   {
    "no": 3,
    "mantik": "K3",
-   "kalip": "olumsuz kök",
+   "kalip": "bağlam+olumsuz kök+öncüllü",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "Şekilde A ve B merkezli çemberler ile kesişim noktalarından biri olan C kullanılarak ABC üçgeni inşa edilmiştir.\n<b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "A ve B merkezli çemberlerin kesişim noktalarından biri C'dir ve ABC üçgeni çizilmiştir. Rüya bu çizimle ilgili üç bilgi yazmıştır.\n\nI. [AC], A merkezli çemberin yarıçapıdır.\nII. ABC ikizkenar üçgendir.\nIII. Üçgenin çevresi 12 cm'dir.\n\nBuna göre Rüya'nın yazdıklarından hangileri doğrudur?",
    "gorsel": "gorseller/M537_G03.png",
    "uyaran": "şema",
    "secenekler": [
-    "[AC] kenarının uzunluğu 4 cm'dir.",
-    "[BC] kenarının uzunluğu 3 cm'dir.",
-    "ABC üçgeni ikizkenar üçgendir.",
-    "Üçgenin kenar uzunlukları toplamı 12 cm'dir."
+    "Yalnız I",
+    "Yalnız II",
+    "I ve III",
+    "II ve III"
    ],
    "cevap": "C",
-   "ilke": "Üç kenar farklı: çeşitkenar.",
-   "veri": "5, 4, 3.",
-   "sonuc": "İkizkenar değildir.",
+   "ilke": "C noktası iki çemberin de üzerindedir: [AC], A merkezli çemberin; [BC], B merkezli çemberin yarıçapıdır.",
+   "veri": "",
+   "sonuc": "Kenarlar 4, 3 ve 5 cm'dir; üçgen çeşitkenardır. Çevre 12 cm'dir.",
    "celdiriciler": {
-    "A": "Doğru ifade: AC, A merkezli çemberin yarıçapıdır.",
-    "B": "Doğru ifade: BC, B merkezli çemberin yarıçapıdır.",
-    "D": "Doğru ifade: 5 + 4 + 3 = 12."
+    "A": "Üç kenar uzunluğunu toplamayı unutur.",
+    "B": "Farklı olan yarıçapları eşit sanır.",
+    "D": "Üç kenarın da farklı olduğunu görmez."
    },
    "ogrenme_ciktisi": "MAT.5.3.7 Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme",
    "beceri": "çıkarım",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · olumsuz kök · orta · MAT.5.3.7",
-   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "çember çizimi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 4,
@@ -172,85 +176,72 @@
   {
    "no": 6,
    "mantik": "K5",
-   "kalip": "çok sütunlu",
+   "kalip": "bağlam",
    "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekilde A merkezli ve B merkezli çemberler ile ABC üçgeni verilmiştir.\n<b>Buna göre aşağıdaki bilgiler hangi seçenekte doğru verilmiştir?</b>",
+   "kok": "Bir öğrenci, A ve B merkezli iki çember çizip kesişim noktalarından birini C olarak adlandırmış ve ABC üçgenini oluşturmuştur.\n\nBuna göre üçgenin çevresi ve kenarlarına göre türü hangi seçenekte doğru verilmiştir?",
    "gorsel": "gorseller/M537_G02.png",
    "uyaran": "şema",
-   "secenek_sutun": [
-    "[AC]",
-    "[BC]",
-    "Üçgenin türü"
-   ],
    "secenekler": [
-    [
-     "3 cm",
-     "4 cm",
-     "Çeşitkenar"
-    ],
-    [
-     "4 cm",
-     "3 cm",
-     "İkizkenar"
-    ],
-    [
-     "4 cm",
-     "4 cm",
-     "Eşkenar"
-    ],
-    [
-     "4 cm",
-     "3 cm",
-     "Çeşitkenar"
-    ]
+    "11 cm – ikizkenar",
+    "11 cm – çeşitkenar",
+    "7 cm – ikizkenar",
+    "12 cm – eşkenar"
    ],
-   "cevap": "B",
-   "ilke": "AC = AB = 4: ikizkenar.",
-   "veri": "AB 4, AC 4, BC 3.",
-   "sonuc": "4, 3, ikizkenar",
+   "cevap": "A",
+   "ilke": "C noktası iki çemberin de üzerindedir: [AC], A merkezli çemberin; [BC], B merkezli çemberin yarıçapıdır.",
+   "veri": "",
+   "sonuc": "Kenarlar 4, 3 ve 4 cm'dir. 4 + 3 + 4 = 11 cm; iki kenar eştir.",
    "celdiriciler": {
-    "A": "Karıştırma: yarıçapları yer değiştirmek.",
-    "C": "Kavram yanılgısı: iki kenar eş diye üçünü eş sanmak.",
-    "D": "Eksik karşılaştırma: AC ile AB'nin eşliğini görmemek."
+    "B": "[AB] ile [AC]'nin eş olduğunu fark etmez.",
+    "C": "Yalnız iki yarıçapı toplar.",
+    "D": "Üç kenarı da 4 cm sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.7 Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme",
    "beceri": "çıkarım",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · çok sütunlu · orta · MAT.5.3.7",
-   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "çember çizimi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 7,
    "mantik": "K6",
-   "kalip": "eşleştirme",
+   "kalip": "bağlam+eşleştirme",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "eşleştirme",
-   "kok": "Şekildeki üç çember çiftiyle birer üçgen inşa edilmiştir.\n<b>Panolar ile üçgen türleri hangi seçenekte doğru eşleştirilmiştir?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Üç panoda birer çember çiftiyle üçgen oluşturulmuştur. Sergiyi hazırlayan öğrenci, her panonun altına üçgenin kenarlarına göre türünü yazacaktır.\n\nBuna göre I, II ve III numaralı panoların altına sırasıyla hangileri yazılmalıdır?",
    "gorsel": "gorseller/M537_G10.png",
    "uyaran": "şema",
    "secenekler": [
-    "I-eşkenar, II-çeşitkenar, III-ikizkenar",
-    "I-ikizkenar, II-eşkenar, III-çeşitkenar",
-    "I-çeşitkenar, II-ikizkenar, III-eşkenar",
-    "I-eşkenar, II-ikizkenar, III-çeşitkenar"
+    "Eşkenar, çeşitkenar, ikizkenar",
+    "İkizkenar, eşkenar, çeşitkenar",
+    "Eşkenar, ikizkenar, çeşitkenar",
+    "Çeşitkenar, ikizkenar, eşkenar"
    ],
-   "cevap": "D",
-   "ilke": "Eş kenar sayısına göre üçgen türü.",
-   "veri": "4-4-4, 5-5-3, 3-4-5.",
-   "sonuc": "I eşkenar, II ikizkenar, III çeşitkenar",
+   "cevap": "C",
+   "ilke": "Üç kenarı eş üçgen eşkenar, iki kenarı eş üçgen ikizkenar, eş kenarı olmayan üçgen çeşitkenardır.",
+   "veri": "",
+   "sonuc": "I: 4, 4, 4; II: 5, 5, 3; III: 3, 4, 5 cm.",
    "celdiriciler": {
-    "A": "Veri okuma hatası: II'deki 5 ve 5'i görmemek.",
-    "B": "Veri okuma hatası: I'deki üç eş kenarı görmemek.",
-    "C": "Veri okuma hatası: sırayı ters okumak."
+    "A": "II ve III. üçgenlerin türlerini karıştırır.",
+    "B": "I ve II. üçgenlerin türlerini karıştırır.",
+    "D": "I ve III. üçgenlerin türlerini karıştırır."
    },
    "ogrenme_ciktisi": "MAT.5.3.7 Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme",
    "beceri": "sınıflama",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · eşleştirme · orta · MAT.5.3.7",
-   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak",
+   "kurgu": "KG7",
+   "baglam_alani": "sınıf sergisi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 8,
@@ -399,11 +390,11 @@
   {
    "no": 12,
    "mantik": "K14",
-   "kalip": "görsel seçenek",
+   "kalip": "bağlam+görsel seçenek",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "görsel seçenek",
-   "kok": "Dört panoda birer çember çiftiyle üçgen inşa edilmiş, kenar uzunlukları yazılmıştır.\n<b>Buna göre hangi panodaki üçgen eşkenar üçgendir?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Dört panoda birer çember çiftiyle üçgen oluşturulmuş ve kenar uzunlukları yazılmıştır. Yarıçapları merkezler arasındaki uzaklığa eşit olan çember çifti aranmaktadır.\n\nBuna göre bu çember çifti hangi panodadır?",
    "gorsel": "gorseller/T012.png",
    "uyaran": "şema",
    "secenekler": [
@@ -413,19 +404,23 @@
     "IV"
    ],
    "cevap": "C",
-   "ilke": "Eşkenar: üç kenar eş.",
-   "veri": "III: 3, 3, 3.",
-   "sonuc": "III",
+   "ilke": "Üç kenarı eş üçgen eşkenar, iki kenarı eş üçgen ikizkenar, eş kenarı olmayan üçgen çeşitkenardır.",
+   "veri": "",
+   "sonuc": "III. panoda iki yarıçap ve merkezler arası uzaklık 3 cm'dir; üçgen eşkenardır.",
    "celdiriciler": {
-    "A": "Eksik karşılaştırma: iki kenar eş diye eşkenar sanmak.",
-    "B": "Veri okuma hatası.",
-    "D": "Eksik karşılaştırma: AC = AB diye eşkenar sanmak."
+    "A": "Yarıçapların birbirine eşit olmasını yeterli sanır.",
+    "B": "Üç uzunluğun da farklı olduğunu görmez.",
+    "D": "Yalnız bir yarıçapın merkez uzaklığına eşit olmasını yeterli sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.7 Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme",
    "beceri": "sınıflama",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · görsel seçenek · orta · MAT.5.3.7",
-   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "sınıf panosu",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 13,
@@ -461,33 +456,37 @@
   {
    "no": 14,
    "mantik": "K7",
-   "kalip": "sıralama / karşılaştırma",
+   "kalip": "bağlam+sıralama / karşılaştırma",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "sıralama",
-   "kok": "Şekildeki üç çember çiftiyle birer üçgen inşa edilmiştir.\n<b>Buna göre üçgenler kenar uzunlukları toplamına göre küçükten büyüğe doğru hangi seçenekte sıralanmıştır?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Üç panoda birer çember çiftiyle üçgen oluşturulmuştur. Üçgenler, kenar uzunlukları toplamı en küçük olandan en büyük olana doğru duvara asılacaktır.\n\nBuna göre üçgenlerin asılma sırası hangisidir?",
    "gorsel": "gorseller/T014.png",
    "uyaran": "şema",
    "secenekler": [
-    "I, III, II",
     "I, II, III",
+    "I, III, II",
     "II, I, III",
     "III, I, II"
    ],
    "cevap": "D",
-   "ilke": "Toplamlar: I 13, II 14, III 12.",
-   "veri": "12 < 13 < 14.",
-   "sonuc": "III, I, II",
+   "ilke": "Üçgenin çevresi, üç kenarının uzunlukları toplamıdır.",
+   "veri": "",
+   "sonuc": "I: 4 + 4 + 5 = 13, II: 3 + 5 + 6 = 14, III: 5 + 5 + 2 = 12 cm.",
    "celdiriciler": {
-    "A": "İşlem hatası: III'ün toplamını 14 bulmak.",
-    "B": "Sıralama hatası: numara sırasını almak.",
-    "C": "Sıralama hatası: büyükten küçüğe sıralamak."
+    "A": "Toplamları hesaplamadan pano sırasını yazar.",
+    "B": "III. üçgenin çevresini fazla hesaplar.",
+    "C": "Üçgenleri büyükten küçüğe doğru sıralar."
    },
    "ogrenme_ciktisi": "MAT.5.3.7 Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme",
    "beceri": "sıralama",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · sıralama / karşılaştırma · orta · MAT.5.3.7",
-   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak",
+   "kurgu": "KG1",
+   "baglam_alani": "duvar sergisi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 15,
@@ -617,95 +616,107 @@
   {
    "no": 18,
    "mantik": "K3",
-   "kalip": "olumsuz kök",
-   "zorluk": "kolay",
+   "kalip": "bağlam+olumsuz kök",
+   "zorluk": "zor",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "Şekilde A ve B merkezli çemberlerle ABC üçgeni inşa edilmiştir.\n<b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "A ve B merkezli çemberlerle ABC üçgeni çizilmiştir. Oya, A merkezli çemberin yarıçapını 1 cm artırmış, B merkezli çemberi ve [AB]'yi değiştirmeden yeni bir üçgen çizmiştir.\n\nBuna göre yeni üçgen kenarlarına göre hangi türdendir?",
    "gorsel": "gorseller/M537_G16.png",
    "uyaran": "şema",
    "secenekler": [
-    "[AC] kenarı 3 cm'dir.",
-    "C noktası yalnız A merkezli çemberin üzerindedir.",
-    "ABC üçgeni eşkenar üçgendir.",
-    "Üçgenin kenar uzunlukları toplamı 9 cm'dir."
+    "Eşkenar",
+    "Çeşitkenar",
+    "Üçgen oluşmaz",
+    "İkizkenar"
    ],
-   "cevap": "B",
-   "ilke": "Kesişim noktası iki çemberin de üzerindedir.",
-   "veri": "C iki çemberde.",
-   "sonuc": "İlk ifade yanlış",
+   "cevap": "D",
+   "ilke": "Üç kenarı eş üçgen eşkenar, iki kenarı eş üçgen ikizkenar, eş kenarı olmayan üçgen çeşitkenardır.",
+   "veri": "",
+   "sonuc": "Yeni kenarlar 4, 3 ve 3 cm olur. İki kenar eştir: ikizkenar.",
    "celdiriciler": {
-    "A": "Doğru ifade.",
-    "C": "Doğru ifade: 3, 3, 3.",
-    "D": "Doğru ifade: 3 × 3 = 9."
+    "A": "Yarıçapın değişmesinin kenarı değiştirmediğini sanır.",
+    "B": "[AB] ile [BC]'nin hâlâ eş olduğunu görmez.",
+    "C": "Yarıçapı değişen çemberlerin kesişmeyeceğini sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.7 Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme",
    "beceri": "çıkarım",
-   "surum": 1,
-   "etiket": "5 · Matematik · olumsuz kök · kolay · MAT.5.3.7",
-   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · olumsuz kök · zor · MAT.5.3.7",
+   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "çember çizimi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 19,
    "mantik": "K2",
-   "kalip": "tek doğru / en uygun",
-   "zorluk": "kolay",
+   "kalip": "bağlam+tek doğru / en uygun",
+   "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekilde A ve B merkezli çemberlerle ABC üçgeni inşa edilmiştir.\n<b>Buna göre ABC üçgeni için aşağıdakilerden hangisi doğrudur?</b>",
+   "kok": "A ve B merkezli çemberler çizilmiş, kesişim noktalarından biriyle ABC üçgeni oluşturulmuştur. Kıvanç, kenarları cetvelle ölçmeden hangilerinin eş olduğunu açıklayacaktır.\n\nBuna göre Kıvanç'ın doğru açıklaması hangisidir?",
    "gorsel": "gorseller/M537_G17.png",
    "uyaran": "şema",
    "secenekler": [
-    "Eşkenar üçgendir.",
-    "İkizkenar üçgendir; [AB] ile [AC] eştir.",
-    "İkizkenar üçgendir; [AC] ile [BC] eştir.",
-    "Çeşitkenar üçgendir."
+    "Yarıçaplar eşit olduğu için [AC] ile [BC] eştir.",
+    "Yarıçaplar eşit olduğu için üç kenar da eştir.",
+    "A ortak köşe olduğu için [AB] ile [AC] eştir.",
+    "Merkezler farklı olduğu için eş kenar yoktur."
    ],
-   "cevap": "C",
-   "ilke": "Eş yarıçaplar eş kenar verir.",
-   "veri": "5, 5, 6.",
-   "sonuc": "İkizkenar, AC = BC",
+   "cevap": "A",
+   "ilke": "C noktası iki çemberin de üzerindedir: [AC], A merkezli çemberin; [BC], B merkezli çemberin yarıçapıdır.",
+   "veri": "",
+   "sonuc": "İki çemberin de yarıçapı 5 cm'dir; |AC| = |BC| = 5 cm, |AB| = 6 cm.",
    "celdiriciler": {
-    "A": "Veri okuma hatası: 6 cm'yi görmemek.",
-    "B": "Konum hatası: eş kenarları karıştırmak.",
-    "D": "Veri okuma hatası: 5 ve 5'i görmemek."
+    "B": "[AB]'nin 6 cm olduğunu dikkate almaz.",
+    "C": "Ortak köşenin eşlik için yettiğini sanır.",
+    "D": "Farklı merkezli çemberlerin yarıçaplarının eşit olabileceğini düşünmez."
    },
    "ogrenme_ciktisi": "MAT.5.3.7 Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme",
    "beceri": "sınıflama",
-   "surum": 1,
-   "etiket": "5 · Matematik · tek doğru / en uygun · kolay · MAT.5.3.7",
-   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · tek doğru / en uygun · orta · MAT.5.3.7",
+   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak",
+   "kurgu": "KG18",
+   "baglam_alani": "çember çizimi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 20,
    "mantik": "K4",
-   "kalip": "hesaplamalı",
+   "kalip": "bağlam+hesaplamalı",
    "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekilde A ve B merkezli çemberlerle ABC üçgeni inşa edilmiştir.\n<b>Buna göre ABC üçgeninin kenar uzunlukları toplamı kaç santimetredir?</b>",
+   "kok": "A ve B merkezli çemberlerle ABC üçgeni oluşturulmuştur. Beren, çevresi bu üçgenin çevresine eşit olan bir eşkenar üçgen çizmek istemektedir.\n\nBuna göre Beren pergelini kaç santimetre açmalıdır?",
    "gorsel": "gorseller/M537_G18.png",
    "uyaran": "şema",
    "secenekler": [
-    "9",
-    "10",
-    "11",
+    "4",
+    "5",
+    "6",
     "15"
    ],
-   "cevap": "D",
-   "ilke": "Kenarlar: yarıçaplar ve [AB].",
-   "veri": "4 + 6 + 5.",
-   "sonuc": "15 cm",
+   "cevap": "B",
+   "ilke": "C noktası iki çemberin de üzerindedir: [AC], A merkezli çemberin; [BC], B merkezli çemberin yarıçapıdır.",
+   "veri": "",
+   "sonuc": "Çevre 4 + 6 + 5 = 15 cm'dir. 15 ÷ 3 = 5 cm.",
    "celdiriciler": {
-    "B": "Eksik hesap: 4 + 6.",
-    "C": "Eksik hesap: 6 + 5.",
-    "A": "Eksik hesap: 4 + 5."
+    "A": "A merkezli çemberin yarıçapını kullanır.",
+    "C": "B merkezli çemberin yarıçapını kullanır.",
+    "D": "Çevreyi bulur, üçe bölmez."
    },
    "ogrenme_ciktisi": "MAT.5.3.7 Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme",
    "beceri": "hesaplama",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · hesaplamalı · orta · MAT.5.3.7",
-   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak",
+   "kurgu": "KG6",
+   "baglam_alani": "pergel açıklığı",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 21,
@@ -839,64 +850,72 @@
   {
    "no": 24,
    "mantik": "K6",
-   "kalip": "eşleştirme",
+   "kalip": "bağlam+eşleştirme",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "eşleştirme",
-   "kok": "Şekildeki üç çember çiftiyle birer üçgen inşa edilmiştir.\n<b>Panolar ile üçgen türleri hangi seçenekte doğru eşleştirilmiştir?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Üç panoda birer çember çiftiyle üçgen oluşturulmuştur. Öğretmen, en az iki kenarı eş olan üçgenlerin kırmızıya boyanmasını istemiştir.\n\nBuna göre hangi panolardaki üçgenler kırmızıya boyanmalıdır?",
    "gorsel": "gorseller/M537_G27.png",
    "uyaran": "şema",
    "secenekler": [
-    "I-eşkenar, II-ikizkenar, III-çeşitkenar",
-    "I-eşkenar, II-çeşitkenar, III-ikizkenar",
-    "I-ikizkenar, II-çeşitkenar, III-eşkenar",
-    "I-çeşitkenar, II-eşkenar, III-ikizkenar"
+    "Yalnız I",
+    "Yalnız III",
+    "I ve III",
+    "II ve III"
    ],
-   "cevap": "B",
-   "ilke": "Eş kenar sayısına göre tür.",
-   "veri": "5-5-5, 3-5-4, 4-4-6.",
-   "sonuc": "eşkenar, çeşitkenar, ikizkenar",
+   "cevap": "C",
+   "ilke": "Üç kenarı eş üçgen eşkenar, iki kenarı eş üçgen ikizkenar, eş kenarı olmayan üçgen çeşitkenardır.",
+   "veri": "",
+   "sonuc": "I: 5, 5, 5; II: 3, 5, 4; III: 4, 4, 6 cm. I ve III'te en az iki kenar eştir.",
    "celdiriciler": {
-    "A": "Veri okuma hatası: II ile III'ü karıştırmak.",
-    "C": "Kavram yanılgısı: eşkenarı ikizkenar saymak.",
-    "D": "Veri okuma hatası."
+    "A": "Üç kenarın da eş olması gerektiğini sanır.",
+    "B": "Üç kenarı eş olan üçgende iki kenarın da eş olduğunu düşünmez.",
+    "D": "II. üçgenin farklı kenarlarını eş sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.7 Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme",
    "beceri": "sınıflama",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · eşleştirme · orta · MAT.5.3.7",
-   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "sınıf panosu",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 25,
    "mantik": "K7",
-   "kalip": "sıralama / karşılaştırma",
+   "kalip": "bağlam+sıralama / karşılaştırma",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "sıralama",
-   "kok": "Bir üçgenin inşa adımları karışık sırayla I, II, III ve IV numaralı panolarda gösterilmiştir.\n<b>Buna göre adımların doğru sıralaması hangisidir?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Bir üçgenin pergel ve cetvelle çizilme adımları dört panoda gösterilmiş, ancak panolar karışık asılmıştır. Çizime bir doğru parçasıyla başlanmıştır.\n\nBuna göre adımların doğru sıralaması hangisidir?",
    "gorsel": "gorseller/M537_G21.png",
    "uyaran": "şema",
    "secenekler": [
-    "IV, II, I, III",
-    "II, IV, I, III",
     "II, I, IV, III",
+    "II, IV, I, III",
+    "IV, II, I, III",
     "I, II, IV, III"
    ],
    "cevap": "B",
-   "ilke": "Doğru parçası → bir çember → ikinci çember → üçgen.",
-   "veri": "II, IV, I, III.",
-   "sonuc": "II, IV, I, III",
+   "ilke": "C noktası iki çemberin de üzerindedir: [AC], A merkezli çemberin; [BC], B merkezli çemberin yarıçapıdır.",
+   "veri": "",
+   "sonuc": "Önce doğru parçası (II), sonra ilk çember (IV), ikinci çember (I), en son üçgen (III) çizilir.",
    "celdiriciler": {
-    "A": "Sıralama hatası: çemberden başlamak.",
-    "C": "Sıralama hatası: iki çemberi tek çemberden önce almak.",
-    "D": "Sıralama hatası: panoları numara sırasıyla almak."
+    "A": "İki çemberi ilk çemberden önce sıralar.",
+    "C": "Doğru parçası çizilmeden çembere başlar.",
+    "D": "İki çember çizildikten sonra doğru parçasına döner."
    },
    "ogrenme_ciktisi": "MAT.5.3.7 Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme",
    "beceri": "sıralama",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · sıralama / karşılaştırma · orta · MAT.5.3.7",
-   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak",
+   "kurgu": "KG17",
+   "baglam_alani": "üçgen çizimi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 26,
@@ -1115,33 +1134,37 @@
   {
    "no": 32,
    "mantik": "K2",
-   "kalip": "tek doğru / en uygun",
+   "kalip": "bağlam+tek doğru / en uygun",
    "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekilde K ve L merkezli çemberlerle KLM üçgeni inşa edilmiştir.\n<b>Buna göre aşağıdakilerden hangisi doğrudur?</b>",
+   "kok": "K ve L merkezli çemberler iki noktada kesişmektedir. Alttaki kesişim noktası M ile KLM üçgeni çizilmiştir. Asya ise üstteki kesişim noktasını N ile adlandırıp KLN üçgenini çiziyor.\n\nBuna göre KLN üçgeni için hangisi doğrudur?",
    "gorsel": "gorseller/M537_G19.png",
    "uyaran": "şema",
    "secenekler": [
-    "KLM eşkenar üçgendir.",
-    "M, çemberlerin alttaki kesişim noktasıdır; KLM ikizkenar üçgendir.",
-    "[KM] kenarı 4 cm'dir.",
-    "M yalnız K merkezli çemberin üzerindedir."
+    "İkizkenardır, çevresi 7 cm'dir.",
+    "İkizkenardır, çevresi 10 cm'dir.",
+    "Eşkenardır, çevresi 12 cm'dir.",
+    "Çeşitkenardır, çevresi 10 cm'dir."
    ],
    "cevap": "B",
-   "ilke": "Alttaki kesişim noktası da iki çemberin üzerindedir.",
-   "veri": "3, 3, 4.",
-   "sonuc": "İkizkenar",
+   "ilke": "M noktası iki çemberin de üzerindedir: [KM], K merkezli çemberin; [LM], L merkezli çemberin yarıçapıdır.",
+   "veri": "",
+   "sonuc": "|KN| = |LN| = 3 cm yarıçaptır, |KL| = 4 cm. 3 + 3 + 4 = 10 cm.",
    "celdiriciler": {
-    "A": "Veri okuma hatası: 4 cm'yi görmemek.",
-    "C": "Veri karışıklığı: [KL] ile [KM]'yi karıştırmak.",
-    "D": "Kavram yanılgısı: kesişim noktası iki çemberdedir."
+    "A": "Bir yarıçapı toplama katmaz.",
+    "C": "Üç kenarı da 4 cm sanır.",
+    "D": "Üstteki noktada yarıçapların farklı olduğunu sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.7 Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme",
    "beceri": "çıkarım",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · tek doğru / en uygun · orta · MAT.5.3.7",
-   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak",
+   "kurgu": "KG2",
+   "baglam_alani": "çember çizimi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 33,
@@ -1368,33 +1391,37 @@
   {
    "no": 39,
    "mantik": "K3",
-   "kalip": "olumsuz kök",
+   "kalip": "bağlam+olumsuz kök",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "Şekilde A, B ve C merkezli üç eş çember çizilmiştir. Her çember diğer iki merkezden geçmektedir.\n<b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Merkezleri A, B ve C olan üç eş çember çizilmiştir. Her çember diğer iki çemberin merkezinden geçmektedir. Çemberlerin yarıçapı 4 cm'dir.\n\nBuna göre ABC üçgeninin çevresi kaç santimetredir?",
    "gorsel": "gorseller/M537_G33.png",
    "uyaran": "şema",
    "secenekler": [
-    "[AC] ile [AB] eştir.",
-    "ABC eşkenar üçgendir.",
-    "A merkezli çember B noktasından geçer.",
-    "C merkezli çemberin yarıçapı [AB]'den uzundur."
+    "4",
+    "8",
+    "12",
+    "24"
    ],
-   "cevap": "D",
-   "ilke": "Eş çemberler, merkezden merkeze yarıçap.",
-   "veri": "AB = BC = CA = r.",
-   "sonuc": "İlk ifade yanlış",
+   "cevap": "C",
+   "ilke": "Merkezi çember üzerindeki bir noktaya birleştiren doğru parçası yarıçaptır.",
+   "veri": "",
+   "sonuc": "Üçgenin her kenarı bir yarıçaptır: 4 + 4 + 4 = 12 cm.",
    "celdiriciler": {
-    "A": "Doğru ifade.",
-    "B": "Doğru ifade.",
-    "C": "Doğru ifade."
+    "A": "Yalnız bir kenarın uzunluğunu yazar.",
+    "B": "Yalnız iki kenarı toplar.",
+    "D": "Kenarları yarıçap değil çap sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.7 Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme",
    "beceri": "çıkarım",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · olumsuz kök · orta · MAT.5.3.7",
-   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "üç çember",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 40,
@@ -1430,40 +1457,37 @@
   {
    "no": 41,
    "mantik": "K12",
-   "kalip": "dallanmış ağaç",
+   "kalip": "bağlam",
    "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekilde A ve B merkezli çemberlerle ABC üçgeni inşa edilmiştir. Elif, aşağıdaki kartın adımlarını bu üçgene göre izlemektedir.\n<b>Buna göre Elif hangi çıkışa ulaşır?</b>",
+   "kok": "A ve B merkezli çemberlerle ABC üçgeni oluşturulmuştur. Ege, çemberlerin yarıçaplarını üçgenin kenarlarından okuyup karşılaştırmaktadır.\n\nBuna göre B merkezli çemberin yarıçapı, A merkezli çemberinkinden kaç santimetre uzundur?",
    "gorsel": "gorseller/M537_G37.png",
-   "belge": {
-    "baslik": "Kenar kartı",
-    "satirlar": [
-     "1. [AC] ile [BC] eş mi? Evet → Çıkış 1 · Hayır → 2. adım",
-     "2. En uzun kenar [BC] mi? Evet → Çıkış 2 · Hayır → Çıkış 3"
-    ]
-   },
    "uyaran": "şema",
    "secenekler": [
-    "Çıkış 1",
-    "Çıkış 2",
-    "Çıkış 3",
-    "Hiçbir çıkışa ulaşılamaz."
+    "1",
+    "2",
+    "3",
+    "7"
    ],
-   "cevap": "B",
-   "ilke": "2, 5, 4.",
-   "veri": "BC = 5 en uzun.",
-   "sonuc": "Çıkış 2",
+   "cevap": "C",
+   "ilke": "C noktası iki çemberin de üzerindedir: [AC], A merkezli çemberin; [BC], B merkezli çemberin yarıçapıdır.",
+   "veri": "",
+   "sonuc": "|BC| = 5 cm, |AC| = 2 cm. 5 − 2 = 3 cm.",
    "celdiriciler": {
-    "A": "Veri okuma hatası: AC ile BC'yi eş sanmak.",
-    "C": "Karşılaştırma hatası: en uzun kenarı AB sanmak.",
-    "D": "Algoritma hatası."
+    "A": "[BC] ile [AB]'yi karşılaştırır.",
+    "B": "[AB] ile [AC]'yi karşılaştırır.",
+    "D": "Yarıçapları çıkarmak yerine toplar."
    },
    "ogrenme_ciktisi": "MAT.5.3.7 Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme",
    "beceri": "algoritma izleme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · dallanmış ağaç · orta · MAT.5.3.7",
-   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak",
+   "kurgu": "KG1",
+   "baglam_alani": "çember çizimi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 42,
@@ -1692,33 +1716,37 @@
   {
    "no": 47,
    "mantik": "K4",
-   "kalip": "hesaplamalı",
-   "zorluk": "kolay",
+   "kalip": "bağlam+hesaplamalı",
+   "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekilde A ve B merkezli çemberlerin yarıçapları [AB]'nin uzunluğuna eşittir. |AB| = 3 cm'dir.\n<b>Buna göre ABC üçgeninin kenar uzunlukları toplamı kaç santimetredir?</b>",
+   "kok": "|AB| = 3 cm iken yarıçapları [AB]'ye eşit iki çemberle ABC üçgeni çizilmiştir. Eren aynı çizimi, [AB]'nin uzunluğunu 2 katına çıkarıp pergelini yine [AB] kadar açarak yineliyor.\n\nBuna göre yeni üçgenin çevresi kaç santimetredir?",
    "gorsel": "gorseller/T047.png",
    "uyaran": "şema",
    "secenekler": [
-    "3",
     "6",
     "9",
-    "12"
+    "12",
+    "18"
    ],
-   "cevap": "C",
-   "ilke": "AC = BC = AB = 3.",
-   "veri": "3 × 3.",
-   "sonuc": "9 cm",
+   "cevap": "D",
+   "ilke": "Üç kenarı eş üçgen eşkenar, iki kenarı eş üçgen ikizkenar, eş kenarı olmayan üçgen çeşitkenardır.",
+   "veri": "",
+   "sonuc": "Yeni kenarların her biri 6 cm'dir. 3 × 6 = 18 cm.",
    "celdiriciler": {
-    "B": "Eksik hesap: yalnız iki kenar.",
-    "A": "Kavram yanılgısı: tek kenarı yazmak.",
-    "D": "İşlem hatası: 4 kenar saymak."
+    "A": "Çevre yerine yeni kenar uzunluğunu yazar.",
+    "B": "İlk üçgenin çevresini yazar.",
+    "C": "Yalnız [AB]'yi büyütüp yarıçapları 3 cm bırakır."
    },
    "ogrenme_ciktisi": "MAT.5.3.7 Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme",
    "beceri": "hesaplama",
-   "surum": 1,
-   "etiket": "5 · Matematik · hesaplamalı · kolay · MAT.5.3.7",
-   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · hesaplamalı · orta · MAT.5.3.7",
+   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "pergelle çizim",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 48,
@@ -1882,33 +1910,37 @@
   {
    "no": 53,
    "mantik": "K3",
-   "kalip": "olumsuz kök",
+   "kalip": "bağlam+olumsuz kök",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "Şekilde A ve B merkezli çemberlerle ABC üçgeni inşa edilmiştir.\n<b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "A ve B merkezli çemberlerle ABC üçgeni oluşturulmuştur. Defne, üçgenin eş olan kenarlarını aynı renkle boyayacaktır.\n\nBuna göre Defne hangi kenarları aynı renkle boyamalıdır?",
    "gorsel": "gorseller/M537_G20.png",
    "uyaran": "şema",
    "secenekler": [
-    "[BC] 4 cm'dir.",
-    "[AC] ile [AB] eştir.",
-    "ABC eşkenar üçgendir.",
-    "Kenar uzunlukları toplamı 14 cm'dir."
+    "[AB] ve [BC]",
+    "[AC] ve [BC]",
+    "Üç kenarı da",
+    "[AB] ve [AC]"
    ],
-   "cevap": "C",
-   "ilke": "5, 5, 4: ikizkenar.",
-   "veri": "BC 4.",
-   "sonuc": "Eşkenar değil",
+   "cevap": "D",
+   "ilke": "C noktası iki çemberin de üzerindedir: [AC], A merkezli çemberin; [BC], B merkezli çemberin yarıçapıdır.",
+   "veri": "",
+   "sonuc": "|AB| = |AC| = 5 cm, |BC| = 4 cm'dir.",
    "celdiriciler": {
-    "B": "Doğru ifade.",
-    "D": "Doğru ifade.",
-    "A": "Doğru ifade."
+    "A": "[BC]'nin 4 cm olduğunu gözden kaçırır.",
+    "B": "İki çemberin yarıçaplarını eşit sanır.",
+    "C": "Üç kenarın da 5 cm olduğunu sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.7 Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme",
    "beceri": "çıkarım",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · olumsuz kök · orta · MAT.5.3.7",
-   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "kenar boyama",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 54,
@@ -2114,41 +2146,37 @@
   {
    "no": 60,
    "mantik": "K12",
-   "kalip": "dallanmış ağaç",
-   "zorluk": "zor",
+   "kalip": "bağlam",
+   "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekilde A ve B merkezli çemberlerle ABC üçgeni inşa edilmiştir. Zeynep, aşağıdaki kartın adımlarını bu üçgene göre izlemektedir.\n<b>Buna göre Zeynep hangi çıkışa ulaşır?</b>",
+   "kok": "A ve B merkezli çemberlerle ABC üçgeni oluşturulmuştur. Üçgenin eş kenarlarına kırmızı, diğer kenarına mavi şerit yapıştırılacaktır.\n\nBuna göre kırmızı şeridin toplam uzunluğu, mavi şeritten kaç santimetre fazladır?",
    "gorsel": "gorseller/T060.png",
-   "belge": {
-    "baslik": "Köşe kartı",
-    "satirlar": [
-     "1. Üçgenin en az iki kenarı eş mi? Hayır → Çıkış 1 · Evet → 2. adım",
-     "2. Üç kenarı da eş mi? Evet → Çıkış 2 · Hayır → 3. adım",
-     "3. Eş kenarların ortak köşesi A mı? Evet → Çıkış 3 · Hayır → Çıkış 4"
-    ]
-   },
    "uyaran": "şema",
    "secenekler": [
-    "Çıkış 1",
-    "Çıkış 2",
-    "Çıkış 3",
-    "Çıkış 4"
+    "2",
+    "8",
+    "12",
+    "16"
    ],
-   "cevap": "C",
-   "ilke": "AB = AC = 6: ortak köşe A.",
-   "veri": "6, 6, 4.",
-   "sonuc": "Çıkış 3",
+   "cevap": "B",
+   "ilke": "C noktası iki çemberin de üzerindedir: [AC], A merkezli çemberin; [BC], B merkezli çemberin yarıçapıdır.",
+   "veri": "",
+   "sonuc": "Kırmızı 6 + 6 = 12 cm, mavi 4 cm'dir. 12 − 4 = 8 cm.",
    "celdiriciler": {
-    "A": "Veri okuma hatası: eş kenarları görmemek.",
-    "B": "Kavram yanılgısı: iki eş kenarı üç sanmak.",
-    "D": "Konum hatası: eş kenarların ortak köşesini B sanmak."
+    "A": "Yalnız bir eş kenarı mavi kenarla karşılaştırır.",
+    "C": "Fark yerine kırmızı şeridin uzunluğunu yazar.",
+    "D": "Fark almak yerine bütün şeritleri toplar."
    },
    "ogrenme_ciktisi": "MAT.5.3.7 Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme",
    "beceri": "algoritma izleme",
-   "surum": 1,
-   "etiket": "5 · Matematik · dallanmış ağaç · zor · MAT.5.3.7",
-   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · dallanmış ağaç · orta · MAT.5.3.7",
+   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "şerit yapıştırma",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 61,
@@ -2216,54 +2244,37 @@
   {
    "no": 62,
    "mantik": "K5",
-   "kalip": "çok sütunlu",
+   "kalip": "bağlam",
    "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekilde A ve B merkezli çemberlerle ABC üçgeni inşa edilmiştir.\n<b>Buna göre aşağıdaki bilgiler hangi seçenekte doğru verilmiştir?</b>",
+   "kok": "Bir öğrenci, A ve B merkezli çemberleri çizip kesişim noktalarından biriyle ABC üçgenini oluşturmuştur. Şimdi üçgenin türünü ve çevresini defterine yazacaktır.\n\nBuna göre öğrenci hangisini yazmalıdır?",
    "gorsel": "gorseller/M537_G37.png",
    "uyaran": "şema",
-   "secenek_sutun": [
-    "[AC]",
-    "[BC]",
-    "Üçgenin türü"
-   ],
    "secenekler": [
-    [
-     "5 cm",
-     "2 cm",
-     "Çeşitkenar"
-    ],
-    [
-     "2 cm",
-     "5 cm",
-     "İkizkenar"
-    ],
-    [
-     "2 cm",
-     "4 cm",
-     "Çeşitkenar"
-    ],
-    [
-     "2 cm",
-     "5 cm",
-     "Çeşitkenar"
-    ]
+    "Çeşitkenar – 7 cm",
+    "İkizkenar – 11 cm",
+    "İkizkenar – 10 cm",
+    "Çeşitkenar – 11 cm"
    ],
    "cevap": "D",
-   "ilke": "Kenarlar 2, 5, 4.",
-   "veri": "Hepsi farklı.",
-   "sonuc": "2, 5, çeşitkenar",
+   "ilke": "Üç kenarı eş üçgen eşkenar, iki kenarı eş üçgen ikizkenar, eş kenarı olmayan üçgen çeşitkenardır.",
+   "veri": "",
+   "sonuc": "Kenarlar 2, 5 ve 4 cm'dir; üçü de farklıdır. Toplam 11 cm.",
    "celdiriciler": {
-    "A": "Karıştırma: yarıçapları yer değiştirmek.",
-    "B": "Kavram yanılgısı: kenarlar farklıyken ikizkenar demek.",
-    "C": "Veri karışıklığı: [AB]'yi [BC] sanmak."
+    "A": "Yalnız iki yarıçapı toplar.",
+    "B": "Çember çiftinin hep ikizkenar üçgen oluşturduğunu sanır.",
+    "C": "B merkezli çemberin yarıçapını 4 cm sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.7 Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme",
    "beceri": "çıkarım",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · çok sütunlu · orta · MAT.5.3.7",
-   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak",
+   "kurgu": "KG7",
+   "baglam_alani": "defter çizimi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 63,
@@ -2392,11 +2403,11 @@
   {
    "no": 67,
    "mantik": "K11",
-   "kalip": "tahmin-sınama",
-   "zorluk": "kolay",
-   "baglam": false,
+   "kalip": "bağlam+tahmin-sınama",
+   "zorluk": "orta",
+   "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Pergel açıklığı hiç değiştirilmeden çizilen iki çemberle eşkenar bir üçgen inşa edilmiştir. Üçgenin kenar uzunlukları toplamı 18 cm'dir.\n<b>Buna göre pergel açıklığı kaç santimetredir?</b>",
+   "kok": "Ela, pergelinin açıklığını [AB] kadar ayarlamış ve hiç değiştirmeden A ve B merkezli iki çember çizmiştir. Kesişim noktalarından biriyle oluşturduğu üçgenin çevresi 18 cm'dir.\n\nBuna göre Ela'nın pergel açıklığı kaç santimetredir?",
    "gorsel": "gorseller/M537_G14.png",
    "uyaran": "şema",
    "secenekler": [
@@ -2406,23 +2417,23 @@
     "18"
    ],
    "cevap": "B",
-   "ilke": "Eşkenar: 3 eş kenar.",
-   "veri": "6 + 6 + 6 = 18.",
-   "sonuc": "6 cm",
+   "ilke": "Üç kenarı eş üçgen eşkenar, iki kenarı eş üçgen ikizkenar, eş kenarı olmayan üçgen çeşitkenardır.",
+   "veri": "",
+   "sonuc": "Üç kenar da pergel açıklığına eşittir. 18 ÷ 3 = 6 cm.",
    "celdiriciler": {
-    "C": "İşlem hatası: 2'ye bölmek.",
-    "A": "İşlem hatası: 6'ya bölmek.",
-    "D": "Kavram yanılgısı: toplamı yazmak."
+    "A": "Çevreyi 6 eşit parçaya böler.",
+    "C": "Çevreyi yalnız iki kenara paylaştırır.",
+    "D": "Pergel açıklığını çevreye eşit sanır."
    },
-   "coz_adim": [
-    "5 → 15 ✗",
-    "6 → 18 ✓"
-   ],
    "ogrenme_ciktisi": "MAT.5.3.7 Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme",
    "beceri": "tahmin-sınama",
-   "surum": 1,
-   "etiket": "5 · Matematik · tahmin-sınama · kolay · MAT.5.3.7",
-   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · tahmin-sınama · orta · MAT.5.3.7",
+   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak",
+   "kurgu": "KG6",
+   "baglam_alani": "pergel açıklığı",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 68,
@@ -2488,33 +2499,37 @@
   {
    "no": 70,
    "mantik": "K2",
-   "kalip": "tek doğru / en uygun",
-   "zorluk": "kolay",
+   "kalip": "bağlam+tek doğru / en uygun",
+   "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kareli kâğıtta her karenin bir kenarı 1 birimdir. A ve B merkezli çemberlerle ABC üçgeni inşa edilmiştir.\n<b>Buna göre ABC üçgeni hangi türdendir?</b>",
+   "kok": "Kareli kâğıtta her karenin kenarı 1 birimdir. A ve B merkezli eş çemberlerin her biri diğerinin merkezinden geçmektedir. Kesişim noktası C ile ABC üçgeni çizilmiştir.\n\nBuna göre üçgenin çevresi kaç birimdir?",
    "gorsel": "gorseller/M537_G06.png",
    "uyaran": "şema",
    "secenekler": [
-    "Yalnız iki kenarı eş üçgen",
-    "Çeşitkenar üçgen",
-    "Kenar uzunlukları 3, 3 ve 6 birim olan üçgen",
-    "Eşkenar üçgen"
+    "3",
+    "6",
+    "9",
+    "12"
    ],
-   "cevap": "D",
-   "ilke": "Yarıçaplar 3 birim, [AB] 3 birim.",
-   "veri": "3, 3, 3.",
-   "sonuc": "Eşkenar",
+   "cevap": "C",
+   "ilke": "C noktası iki çemberin de üzerindedir: [AC], A merkezli çemberin; [BC], B merkezli çemberin yarıçapıdır.",
+   "veri": "",
+   "sonuc": "|AB| = 3 birimdir ve yarıçaplara eşittir. 3 + 3 + 3 = 9 birim.",
    "celdiriciler": {
-    "A": "Eksik sayma: [AB]'yi farklı saymak.",
-    "B": "Kavram yanılgısı: eğik kenarları farklı sanmak.",
-    "C": "Sayma hatası: kenarı çap sanmak."
+    "A": "Yalnız [AB]'nin uzunluğunu yazar.",
+    "B": "Yalnız iki kenarı toplar.",
+    "D": "Her kenarı 4 birim sayar."
    },
    "ogrenme_ciktisi": "MAT.5.3.7 Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme",
    "beceri": "sınıflama",
-   "surum": 1,
-   "etiket": "5 · Matematik · tek doğru / en uygun · kolay · MAT.5.3.7",
-   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · tek doğru / en uygun · orta · MAT.5.3.7",
+   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "kareli kâğıt",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 71,
@@ -2705,40 +2720,37 @@
   {
    "no": 77,
    "mantik": "K12",
-   "kalip": "dallanmış ağaç",
+   "kalip": "bağlam+uzun şıklı",
    "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekilde A ve B merkezli çemberlerle ABC üçgeni inşa edilmiştir. Deniz, aşağıdaki kartın adımlarını bu üçgene göre izlemektedir.\n<b>Buna göre Deniz hangi çıkışa ulaşır?</b>",
+   "kok": "A ve B merkezli çemberlerle ABC üçgeni oluşturulmuştur. Uzunluklar yazılmamış olsa bile Deniz, yalnız çizime bakarak [AB] ile [AC]'nin eş olduğunu söyleyebilmektedir.\n\nBuna göre Deniz hangi gerekçeyi kullanmalıdır?",
    "gorsel": "gorseller/M537_G02.png",
-   "belge": {
-    "baslik": "Kenar kartı",
-    "satirlar": [
-     "1. [AC] ile [AB] eş mi? Hayır → Çıkış 1 · Evet → 2. adım",
-     "2. [BC] ile [AB] eş mi? Evet → Çıkış 2 · Hayır → Çıkış 3"
-    ]
-   },
    "uyaran": "şema",
    "secenekler": [
-    "Çıkış 1",
-    "Çıkış 2",
-    "Çıkış 3",
-    "Hiçbir çıkışa ulaşılamaz."
+    "A ve C noktaları, B merkezli çemberin üzerindedir.",
+    "B ve C noktaları, A merkezli çemberin üzerindedir.",
+    "C noktası, iki çemberin de üzerinde bulunmaktadır.",
+    "İki çemberin yarıçapları birbirine eşit uzunluktadır."
    ],
-   "cevap": "C",
-   "ilke": "AC = AB = 4, BC = 3.",
-   "veri": "4 = 4; 3 ≠ 4.",
-   "sonuc": "Çıkış 3",
+   "cevap": "B",
+   "ilke": "C noktası iki çemberin de üzerindedir: [AC], A merkezli çemberin; [BC], B merkezli çemberin yarıçapıdır.",
+   "veri": "",
+   "sonuc": "[AB] ve [AC], A merkezli çemberin yarıçaplarıdır; bu yüzden eştir.",
    "celdiriciler": {
-    "A": "Veri okuma hatası: AC = AB'yi görmemek.",
-    "B": "Kavram yanılgısı: BC'yi 4 sanmak.",
-    "D": "Algoritma hatası."
+    "A": "A noktasının B merkezli çemberde olmadığını görmez.",
+    "C": "Bu bilginin [AB] ile ilgili olmadığını fark etmez.",
+    "D": "Çemberlerin farklı büyüklükte olduğunu görmez."
    },
    "ogrenme_ciktisi": "MAT.5.3.7 Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme",
    "beceri": "algoritma izleme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · dallanmış ağaç · orta · MAT.5.3.7",
-   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak",
+   "kurgu": "KG18",
+   "baglam_alani": "çember çizimi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 78,
@@ -2868,33 +2880,37 @@
   {
    "no": 81,
    "mantik": "K3",
-   "kalip": "olumsuz kök",
-   "zorluk": "kolay",
+   "kalip": "bağlam+olumsuz kök",
+   "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "Şekilde yarıçapları [AB]'ye eşit A ve B merkezli çemberlerle ABC üçgeni inşa edilmiştir.\n<b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "A ve B merkezli çemberlerin yarıçapları [AB]'ye eşittir ve kesişim noktalarından biri C'dir. Mustafa, [AB]'nin çemberler için ne anlama geldiğini açıklayacaktır.\n\nBuna göre Mustafa [AB] için hangisini söylemelidir?",
    "gorsel": "gorseller/M537_G01.png",
    "uyaran": "şema",
    "secenekler": [
-    "[AB], A merkezli çemberin çapıdır.",
-    "[AC], A merkezli çemberin yarıçapıdır.",
-    "[BC], B merkezli çemberin yarıçapıdır.",
-    "ABC üçgeninin üç kenarı eştir."
+    "İki çemberin de yarıçapıdır.",
+    "İki çemberin de çapıdır.",
+    "A merkezli çemberin çapıdır.",
+    "İki çemberin de yarıçapı değildir."
    ],
    "cevap": "A",
-   "ilke": "B, A merkezli çemberin üzerindedir; AB yarıçaptır.",
-   "veri": "AB = r.",
-   "sonuc": "AB çap değildir.",
+   "ilke": "Merkezi çember üzerindeki bir noktaya birleştiren doğru parçası yarıçaptır.",
+   "veri": "",
+   "sonuc": "B, A merkezli çemberin; A, B merkezli çemberin üzerindedir. [AB] ikisinin de yarıçapıdır.",
    "celdiriciler": {
-    "B": "Doğru ifade.",
-    "C": "Doğru ifade.",
-    "D": "Doğru ifade."
+    "B": "Merkezden çembere uzanan parçayı çap sanır.",
+    "C": "A merkezinden bir tek yöne uzandığını görmez.",
+    "D": "B noktasının A merkezli çemberde olduğunu görmez."
    },
    "ogrenme_ciktisi": "MAT.5.3.7 Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme",
    "beceri": "çıkarım",
-   "surum": 1,
-   "etiket": "5 · Matematik · olumsuz kök · kolay · MAT.5.3.7",
-   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · olumsuz kök · orta · MAT.5.3.7",
+   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak",
+   "kurgu": "KG12",
+   "baglam_alani": "çember çizimi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 82,
@@ -3034,11 +3050,11 @@
   {
    "no": 85,
    "mantik": "K14",
-   "kalip": "görsel seçenek",
+   "kalip": "bağlam+görsel seçenek",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "görsel seçenek",
-   "kok": "Dört panoda birer çember çiftiyle üçgen inşa edilmiştir.\n<b>Buna göre hangi panodaki üçgen çeşitkenar üçgendir?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Dört panoda birer çember çiftiyle üçgen oluşturulmuştur. Tasarımcı, afişi için üç kenarının uzunluğu da birbirinden farklı olan üçgeni seçecektir.\n\nBuna göre tasarımcı hangi panodaki üçgeni seçmelidir?",
    "gorsel": "gorseller/T085.png",
    "uyaran": "şema",
    "secenekler": [
@@ -3048,19 +3064,23 @@
     "IV"
    ],
    "cevap": "C",
-   "ilke": "Üç kenar farklı.",
-   "veri": "III: 5, 3, 4.",
-   "sonuc": "III",
+   "ilke": "Üç kenarı eş üçgen eşkenar, iki kenarı eş üçgen ikizkenar, eş kenarı olmayan üçgen çeşitkenardır.",
+   "veri": "",
+   "sonuc": "I: 5, 5, 4; II: 4, 4, 4; III: 5, 3, 4; IV: 3, 4, 4 cm.",
    "celdiriciler": {
-    "A": "Veri okuma hatası.",
-    "B": "Veri okuma hatası.",
-    "D": "Eksik karşılaştırma: BC = AB'yi görmemek."
+    "A": "İki yarıçapın eşit olduğunu görmez.",
+    "B": "Üç kenarı da eş olan üçgeni seçer.",
+    "D": "Bir yarıçapın merkez uzaklığına eşit olduğunu görmez."
    },
    "ogrenme_ciktisi": "MAT.5.3.7 Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme",
    "beceri": "sınıflama",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · görsel seçenek · orta · MAT.5.3.7",
-   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak",
+   "kurgu": "KG8",
+   "baglam_alani": "afiş tasarımı",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 86,
@@ -3096,33 +3116,37 @@
   {
    "no": 87,
    "mantik": "K7",
-   "kalip": "sıralama / karşılaştırma",
-   "zorluk": "zor",
+   "kalip": "bağlam+sıralama / karşılaştırma",
+   "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "sıralama",
-   "kok": "Şekildeki üç çember çiftiyle birer üçgen inşa edilmiştir.\n<b>Buna göre üçgenler kenar uzunlukları toplamına göre büyükten küçüğe doğru hangi seçenekte sıralanmıştır?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Üç panoda birer çember çiftiyle üçgen oluşturulmuştur. Üçgenler tel bükülerek yapılacak, önce en çok tel gereken üçgen hazırlanacaktır.\n\nBuna göre üçgenlerin çok tel gerekenden az tel gerekene doğru hazırlanma sırası hangisidir?",
    "gorsel": "gorseller/T087.png",
    "uyaran": "şema",
    "secenekler": [
+    "I, III, II",
     "II, I, III",
     "III, II, I",
-    "II, III, I",
-    "I, III, II"
+    "II, III, I"
    ],
-   "cevap": "C",
-   "ilke": "9, 16, 15.",
-   "veri": "16 > 15 > 9.",
-   "sonuc": "II, III, I",
+   "cevap": "D",
+   "ilke": "Üçgenin çevresi, üç kenarının uzunlukları toplamıdır.",
+   "veri": "",
+   "sonuc": "I: 9 cm, II: 5 + 5 + 6 = 16 cm, III: 4 + 6 + 5 = 15 cm.",
    "celdiriciler": {
-    "A": "Sıralama hatası.",
-    "B": "İşlem hatası: III'ü 16'dan büyük sanmak.",
-    "D": "Sıralama hatası: küçükten büyüğe."
+    "A": "Üçgenleri az telden çok tele doğru sıralar.",
+    "B": "I ve III. üçgenlerin çevrelerini karıştırır.",
+    "C": "Yalnız en uzun kenarı ve pano sırasını dikkate alır."
    },
    "ogrenme_ciktisi": "MAT.5.3.7 Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme",
    "beceri": "sıralama",
-   "surum": 1,
-   "etiket": "5 · Matematik · sıralama / karşılaştırma · zor · MAT.5.3.7",
-   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · sıralama / karşılaştırma · orta · MAT.5.3.7",
+   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak",
+   "kurgu": "KG1",
+   "baglam_alani": "tel üçgenler",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 88,
@@ -3437,80 +3461,81 @@
   {
    "no": 97,
    "mantik": "K2",
-   "kalip": "tek doğru / en uygun",
+   "kalip": "bağlam+tek doğru / en uygun",
    "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir öğrenci [AB] doğru parçasını kullanarak eşkenar üçgen inşa etmek istemektedir.\n<b>Buna göre öğrencinin yapması gereken en uygun adım aşağıdakilerden hangisidir?</b>",
+   "kok": "Bir öğrenci, [AB]'yi kenar olarak kullanıp yalnız pergel ve cetvelle bir eşkenar üçgen çizmek istemektedir. A ve B merkezli iki çember çizmeyi düşünmektedir.\n\nBuna göre pergel açıklığını nasıl ayarlamalıdır?",
    "gorsel": "gorseller/M537_G14.png",
    "uyaran": "şema",
    "secenekler": [
-    "Pergel açıklığını [AB] kadar yapıp A ve B merkezli iki çember çizmek",
-    "Pergel açıklığını [AB]'nin yarısı kadar yapıp A ve B merkezli iki çember çizmek",
-    "A merkezli çemberin yarıçapını [AB], B merkezli çemberin yarıçapını farklı almak",
-    "Yalnız A merkezli bir çember çizmek"
+    "İki çember için de [AB]'nin yarısı kadar açmalıdır.",
+    "İki çember için de [AB]'nin 2 katı kadar açmalıdır.",
+    "A için [AB] kadar, B için daha az açmalıdır.",
+    "İki çember için de [AB] kadar açmalıdır."
    ],
-   "cevap": "A",
-   "ilke": "Eşkenar: r₁ = r₂ = |AB|.",
-   "veri": "Açıklık AB.",
-   "sonuc": "İki eş çember, yarıçap AB",
+   "cevap": "D",
+   "ilke": "Üç kenarı eş üçgen eşkenar, iki kenarı eş üçgen ikizkenar, eş kenarı olmayan üçgen çeşitkenardır.",
+   "veri": "",
+   "sonuc": "Üç kenarın eş olması için iki yarıçap da [AB]'ye eşit olmalıdır.",
    "celdiriciler": {
-    "B": "Kavram yanılgısı: yarıçap yarıya inerse çemberler kesişmez.",
-    "C": "Kavram yanılgısı: farklı yarıçaplar eşkenar vermez.",
-    "D": "Eksik adım: tek çemberle üçüncü köşe belirlenmez."
+    "A": "Çemberlerin yalnız [AB]'nin ortasında değdiğini düşünmez.",
+    "B": "Üçgenin yalnız iki kenarının eş olacağını görmez.",
+    "C": "Bütün kenarların eş olması gerektiğini unutur."
    },
    "ogrenme_ciktisi": "MAT.5.3.7 Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme",
    "beceri": "seçim",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · tek doğru / en uygun · orta · MAT.5.3.7",
-   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak",
+   "kurgu": "KG11",
+   "baglam_alani": "üçgen çizimi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 98,
    "mantik": "K12",
-   "kalip": "dallanmış ağaç",
+   "kalip": "bağlam",
    "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekilde A ve B merkezli çemberlerle ABC üçgeni inşa edilmiştir. Can, aşağıdaki kartın adımlarını bu üçgene göre izlemektedir.\n<b>Buna göre Can hangi çıkışa ulaşır?</b>",
+   "kok": "A ve B merkezli çemberlerle ABC üçgeni oluşturulmuştur. Can, üçgenin en uzun kenarını bulup bu kenarın çizimde neyi gösterdiğini yazacaktır.\n\nBuna göre Can hangisini yazmalıdır?",
    "gorsel": "gorseller/M537_G18.png",
-   "belge": {
-    "baslik": "Uzun kenar kartı",
-    "satirlar": [
-     "1. En uzun kenar [AB] mi? Evet → Çıkış 1 · Hayır → 2. adım",
-     "2. En uzun kenar, B merkezli çemberin yarıçapı mı? Evet → Çıkış 2 · Hayır → Çıkış 3"
-    ]
-   },
    "uyaran": "şema",
    "secenekler": [
-    "Çıkış 1",
-    "Çıkış 2",
-    "Çıkış 3",
-    "Hiçbir çıkışa ulaşılamaz."
+    "[BC]; B merkezli çemberin yarıçapı",
+    "[AC]; A merkezli çemberin yarıçapı",
+    "[AB]; merkezler arasındaki uzaklık",
+    "[BC]; A merkezli çemberin yarıçapı"
    ],
-   "cevap": "B",
-   "ilke": "4, 6, 5: en uzun BC = 6.",
-   "veri": "BC, B merkezli yarıçap.",
-   "sonuc": "Çıkış 2",
+   "cevap": "A",
+   "ilke": "C noktası iki çemberin de üzerindedir: [AC], A merkezli çemberin; [BC], B merkezli çemberin yarıçapıdır.",
+   "veri": "",
+   "sonuc": "|BC| = 6 cm en uzundur. B merkezini çember üzerindeki C'ye birleştirir.",
    "celdiriciler": {
-    "A": "Karşılaştırma hatası: [AB]'yi en uzun sanmak.",
-    "C": "Veri karışıklığı: BC'yi A merkezli çembere bağlamak.",
-    "D": "Algoritma hatası."
+    "B": "En kısa kenarı en uzun kenar sanır.",
+    "C": "Yatay duran kenarı en uzun kenar sanır.",
+    "D": "[BC]'nin hangi merkezden çıktığını karıştırır."
    },
    "ogrenme_ciktisi": "MAT.5.3.7 Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme",
    "beceri": "algoritma izleme",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · dallanmış ağaç · orta · MAT.5.3.7",
-   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "çember çizimi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 99,
    "mantik": "K14",
-   "kalip": "görsel seçenek",
+   "kalip": "bağlam+görsel seçenek",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "görsel seçenek",
-   "kok": "Dört panoda birer çember çiftiyle üçgen inşa edilmiştir.\n<b>Buna göre hangi panodaki üçgenin kenar uzunlukları toplamı 15 cm'dir?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Dört panoda birer çember çiftiyle üçgen oluşturulmuştur. Mehmet'in 15 cm uzunluğunda bir teli vardır. Bu telin tamamıyla üçgenlerden birini yapacaktır.\n\nBuna göre Mehmet hangi panodaki üçgeni yapmalıdır?",
    "gorsel": "gorseller/T099.png",
    "uyaran": "şema",
    "secenekler": [
@@ -3520,71 +3545,58 @@
     "IV"
    ],
    "cevap": "B",
-   "ilke": "r₁ + r₂ + |AB|.",
-   "veri": "14, 15, 16, 14.",
-   "sonuc": "II",
+   "ilke": "Üçgenin çevresi, üç kenarının uzunlukları toplamıdır.",
+   "veri": "",
+   "sonuc": "I: 14 cm, II: 4 + 6 + 5 = 15 cm, III: 16 cm, IV: 14 cm.",
    "celdiriciler": {
-    "A": "İşlem hatası: 14'ü 15 sanmak.",
-    "C": "İşlem hatası.",
-    "D": "İşlem hatası."
+    "A": "Telden 1 cm artacağını fark etmez.",
+    "C": "Telin 1 cm eksik kalacağını fark etmez.",
+    "D": "Üçgenin çevresini bir fazla hesaplar."
    },
    "ogrenme_ciktisi": "MAT.5.3.7 Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme",
    "beceri": "hesaplama",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · görsel seçenek · orta · MAT.5.3.7",
-   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak",
+   "kurgu": "KG6",
+   "baglam_alani": "tel üçgen",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 100,
    "mantik": "K5",
-   "kalip": "çok sütunlu",
-   "zorluk": "zor",
+   "kalip": "bağlam",
+   "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir dinamik geometri yazılımında A ve B merkezli çemberlerle ABC üçgeni inşa edilmiştir.\n<b>Buna göre aşağıdaki bilgiler hangi seçenekte doğru verilmiştir?</b>",
+   "kok": "Bir geometri yazılımında A ve B merkezli çemberlerle ABC üçgeni oluşturulmuştur. Sevgi, [AB]'yi değiştirmeden iki çemberin yarıçapını da 1 cm artırmıştır.\n\nBuna göre yeni üçgenin çevresi kaç santimetredir?",
    "gorsel": "gorseller/M537_G24.png",
    "uyaran": "ekran",
-   "secenek_sutun": [
-    "Kenar uzunlukları toplamı",
-    "Türü",
-    "Eşkenar olması için |AB|"
-   ],
    "secenekler": [
-    [
-     "13 cm",
-     "İkizkenar",
-     "5 cm"
-    ],
-    [
-     "13 cm",
-     "Eşkenar",
-     "3 cm"
-    ],
-    [
-     "10 cm",
-     "İkizkenar",
-     "5 cm"
-    ],
-    [
-     "13 cm",
-     "Çeşitkenar",
-     "5 cm"
-    ]
+    "13",
+    "14",
+    "15",
+    "16"
    ],
-   "cevap": "A",
-   "ilke": "5 + 5 + 3; AB = 5 olursa eşkenar.",
-   "veri": "5, 5, 3.",
-   "sonuc": "13, ikizkenar, 5",
+   "cevap": "C",
+   "ilke": "C noktası iki çemberin de üzerindedir: [AC], A merkezli çemberin; [BC], B merkezli çemberin yarıçapıdır.",
+   "veri": "",
+   "sonuc": "Yeni kenarlar 6, 6 ve 3 cm'dir. 6 + 6 + 3 = 15 cm.",
    "celdiriciler": {
-    "B": "Kavram yanılgısı: iki eş kenarla eşkenar demek.",
-    "C": "Eksik hesap: [AB]'yi eklememek.",
-    "D": "Veri okuma hatası."
+    "A": "Yarıçapları artırmadan ilk çevreyi yazar.",
+    "B": "Yalnız bir çemberin yarıçapını artırır.",
+    "D": "[AB]'nin de 1 cm uzadığını sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.7 Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme",
    "beceri": "çıkarım",
-   "surum": 1,
-   "etiket": "5 · Matematik · çok sütunlu · zor · MAT.5.3.7",
-   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · çok sütunlu · orta · MAT.5.3.7",
+   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "geometri yazılımı",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 101,
@@ -3636,33 +3648,37 @@
   {
    "no": 102,
    "mantik": "K3",
-   "kalip": "olumsuz kök",
-   "zorluk": "orta",
+   "kalip": "bağlam+olumsuz kök",
+   "zorluk": "zor",
    "baglam": true,
-   "kok_tipi": "olumsuz",
-   "kok": "Kareli kâğıtta her karenin bir kenarı 1 birimdir. A ve B merkezli eş çemberlerle ABC üçgeni inşa edilmiştir.\n<b>Buna göre aşağıdakilerden hangisi <u>yanlıştır</u>?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "Kareli kâğıtta her karenin kenarı 1 birimdir. A ve B merkezli eş çemberlerin kesişim noktalarından biriyle ABC üçgeni çizilmiştir.\n\nYarıçaplar kareler sayılarak bulunduğuna göre üçgenin çevresi kaç birimdir?",
    "gorsel": "gorseller/M537_G35.png",
    "uyaran": "şema",
    "secenekler": [
-    "[AC] ile [BC] eştir.",
-    "[AB] 8 birimdir.",
-    "ABC ikizkenar üçgendir.",
-    "C noktası A'ya 8 birim uzaklıktadır."
+    "13",
+    "16",
+    "18",
+    "24"
    ],
-   "cevap": "D",
-   "ilke": "CA yarıçaptır: 5 birim.",
-   "veri": "5, 5, 8.",
-   "sonuc": "İlk ifade yanlış",
+   "cevap": "C",
+   "ilke": "C noktası iki çemberin de üzerindedir: [AC], A merkezli çemberin; [BC], B merkezli çemberin yarıçapıdır.",
+   "veri": "",
+   "sonuc": "|AB| = 8 birim, yarıçap 5 birimdir. 5 + 5 + 8 = 18 birim.",
    "celdiriciler": {
-    "A": "Doğru ifade.",
-    "B": "Doğru ifade.",
-    "C": "Doğru ifade."
+    "A": "Yarıçaplardan yalnız birini toplama katar.",
+    "B": "Eğik kenarların her birini 4 birim sayar.",
+    "D": "Üç kenarı da 8 birim sayar."
    },
    "ogrenme_ciktisi": "MAT.5.3.7 Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme",
    "beceri": "çıkarım",
-   "surum": 1,
-   "etiket": "5 · Matematik · olumsuz kök · orta · MAT.5.3.7",
-   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · olumsuz kök · zor · MAT.5.3.7",
+   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak",
+   "kurgu": "KG15",
+   "baglam_alani": "kareli kâğıt",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 103,
@@ -3733,33 +3749,37 @@
   {
    "no": 105,
    "mantik": "K7",
-   "kalip": "sıralama / karşılaştırma",
+   "kalip": "bağlam+sıralama / karşılaştırma",
    "zorluk": "orta",
    "baglam": true,
-   "kok_tipi": "sıralama",
-   "kok": "Şekildeki iki çember çiftiyle birer üçgen inşa edilmiştir.\n<b>Buna göre iki üçgenin kenar uzunlukları toplamları için aşağıdakilerden hangisi doğrudur?</b>",
+   "kok_tipi": "olumlu",
+   "kok": "İki panoda birer çember çiftiyle üçgen oluşturulmuştur. Aras, çemberleri farklı büyüklükte olduğu için üçgenlerin çevrelerinin de farklı olacağını düşünmektedir.\n\nBuna göre Aras çevreleri hesapladığında hangi sonuca ulaşır?",
    "gorsel": "gorseller/T105.png",
    "uyaran": "şema",
    "secenekler": [
-    "I'inki büyüktür.",
-    "II'ninki büyüktür.",
-    "İkisi eşittir.",
-    "Karşılaştırılamaz."
+    "İki üçgenin çevresi eşittir.",
+    "I. üçgenin çevresi 1 cm fazladır.",
+    "II. üçgenin çevresi 1 cm fazladır.",
+    "II. üçgenin çevresi 2 cm fazladır."
    ],
-   "cevap": "C",
-   "ilke": "4 + 4 + 6 = 14; 5 + 3 + 6 = 14.",
-   "veri": "14 = 14.",
-   "sonuc": "Eşit",
+   "cevap": "A",
+   "ilke": "Üçgenin çevresi, üç kenarının uzunlukları toplamıdır.",
+   "veri": "",
+   "sonuc": "I: 4 + 4 + 6 = 14 cm, II: 5 + 3 + 6 = 14 cm.",
    "celdiriciler": {
-    "A": "Görsel yanılgı: eş yarıçaplı çemberleri büyük sanmak.",
-    "B": "Görsel yanılgı: büyük çemberi görüp II'yi büyük sanmak.",
-    "D": "Kavram yanılgısı: değerler verildiği hâlde karşılaştırılamaz sanmak."
+    "B": "II. üçgende 3 cm yerine 2 cm toplar.",
+    "C": "Yalnız en büyük yarıçapları karşılaştırır.",
+    "D": "I. üçgende bir yarıçapı yanlış okur."
    },
    "ogrenme_ciktisi": "MAT.5.3.7 Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme",
    "beceri": "karşılaştırma",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · sıralama / karşılaştırma · orta · MAT.5.3.7",
-   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak",
+   "kurgu": "KG10",
+   "baglam_alani": "sınıf panosu",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 106,
@@ -3951,71 +3971,72 @@
   {
    "no": 111,
    "mantik": "K2",
-   "kalip": "tek doğru / en uygun",
-   "zorluk": "kolay",
+   "kalip": "bağlam+tek doğru / en uygun",
+   "zorluk": "zor",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir dinamik geometri yazılımında A ve B merkezli çemberlerle ABC üçgeni inşa edilmiştir.\n<b>Buna göre aşağıdakilerden hangisi doğrudur?</b>",
+   "kok": "Bir geometri yazılımında A ve B merkezli eş çemberlerle ABC üçgeni oluşturulmuştur. Çemberlerin alttaki kesişim noktasına D adı verilmiş ve ACBD dörtgeni çizilmiştir.\n\nBuna göre bu dörtgenin çevresi kaç santimetredir?",
    "gorsel": "gorseller/M537_G07.png",
    "uyaran": "ekran",
    "secenekler": [
-    "Üçgen çeşitkenardır.",
-    "[AB] 8 cm'dir.",
-    "Üçgenin kenar uzunlukları toplamı 12 cm'dir.",
-    "Çemberlerin yarıçapları farklıdır."
+    "8",
+    "12",
+    "16",
+    "24"
    ],
    "cevap": "C",
-   "ilke": "4 + 4 + 4.",
-   "veri": "12 cm.",
-   "sonuc": "12 cm",
+   "ilke": "C noktası iki çemberin de üzerindedir: [AC], A merkezli çemberin; [BC], B merkezli çemberin yarıçapıdır.",
+   "veri": "",
+   "sonuc": "[AC], [CB], [BD] ve [DA] yarıçaptır; her biri 4 cm'dir. 4 × 4 = 16 cm.",
    "celdiriciler": {
-    "A": "Veri okuma hatası.",
-    "B": "Veri okuma hatası.",
-    "D": "Veri okuma hatası: 4 ve 4'ü farklı sanmak."
+    "A": "Yalnız C noktasına çizilen yarıçapları toplar.",
+    "B": "Dörtgenin yerine üçgenin çevresini yazar.",
+    "D": "[AB]'yi iki kez daha toplama katar."
    },
    "ogrenme_ciktisi": "MAT.5.3.7 Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme",
    "beceri": "hesaplama",
-   "surum": 1,
-   "etiket": "5 · Matematik · tek doğru / en uygun · kolay · MAT.5.3.7",
-   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · tek doğru / en uygun · zor · MAT.5.3.7",
+   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak",
+   "kurgu": "KG14",
+   "baglam_alani": "geometri yazılımı",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 112,
    "mantik": "K12",
-   "kalip": "dallanmış ağaç",
-   "zorluk": "orta",
+   "kalip": "bağlam",
+   "zorluk": "zor",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekildeki üç çember çiftiyle birer üçgen inşa edilmiştir. Elif, aşağıdaki kartın adımlarını II numaralı panodaki üçgene göre izlemektedir.\n<b>Buna göre Elif hangi çıkışa ulaşır?</b>",
+   "kok": "Üç panoda birer çember çiftiyle üçgen oluşturulmuştur. Elif, II. panodaki çemberlerin yarıçaplarını değiştirmeden merkezler arasındaki uzaklığı 5 cm yapıyor.\n\nBuna göre II. panodaki yeni üçgen kenarlarına göre hangi türdendir?",
    "gorsel": "gorseller/M537_G10.png",
-   "belge": {
-    "baslik": "Tür kartı",
-    "satirlar": [
-     "1. Üç kenar da eş mi? Evet → Çıkış 1 · Hayır → 2. adım",
-     "2. İki çemberin yarıçapları eşit mi? Evet → Çıkış 2 · Hayır → Çıkış 3"
-    ]
-   },
    "uyaran": "şema",
    "secenekler": [
-    "Çıkış 1",
-    "Çıkış 2",
-    "Çıkış 3",
-    "Hiçbir çıkışa ulaşılamaz."
+    "İkizkenar",
+    "Eşkenar",
+    "Çeşitkenar",
+    "Üçgen oluşmaz"
    ],
    "cevap": "B",
-   "ilke": "II: 5, 5, 3.",
-   "veri": "Yarıçaplar 5 ve 5.",
-   "sonuc": "Çıkış 2",
+   "ilke": "Üç kenarı eş üçgen eşkenar, iki kenarı eş üçgen ikizkenar, eş kenarı olmayan üçgen çeşitkenardır.",
+   "veri": "",
+   "sonuc": "Yarıçaplar 5'er cm, merkezler arası 5 cm olur: 5, 5, 5.",
    "celdiriciler": {
-    "A": "Kavram yanılgısı: iki eş kenarla eşkenar demek.",
-    "C": "Veri okuma hatası: yarıçapları farklı sanmak.",
-    "D": "Algoritma hatası."
+    "A": "Merkezler arası uzaklığın değiştiğini hesaba katmaz.",
+    "C": "Merkezler uzaklaşınca yarıçapların da değiştiğini sanır.",
+    "D": "Uzaklaşan çemberlerin kesişmeyeceğini sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.7 Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme",
    "beceri": "algoritma izleme",
-   "surum": 1,
-   "etiket": "5 · Matematik · dallanmış ağaç · orta · MAT.5.3.7",
-   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak"
+   "surum": 2,
+   "etiket": "5 · Matematik · dallanmış ağaç · zor · MAT.5.3.7",
+   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak",
+   "kurgu": "KG5",
+   "baglam_alani": "sınıf panosu",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   },
   {
    "no": 113,
@@ -4082,54 +4103,37 @@
   {
    "no": 115,
    "mantik": "K5",
-   "kalip": "çok sütunlu",
+   "kalip": "bağlam",
    "zorluk": "orta",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şekilde K ve L merkezli çemberlerin alttaki kesişim noktası M ile KLM üçgeni inşa edilmiştir.\n<b>Buna göre aşağıdaki bilgiler hangi seçenekte doğru verilmiştir?</b>",
+   "kok": "K ve L merkezli çemberlerin alttaki kesişim noktası M ile KLM üçgeni oluşturulmuştur. Nil, yarıçapları ve üçgenin türünü tabloya yazacaktır.\n\nBuna göre Nil'in yazması gerekenler hangi seçenekte doğru verilmiştir?",
    "gorsel": "gorseller/T115.png",
    "uyaran": "şema",
-   "secenek_sutun": [
-    "[KM]",
-    "[LM]",
-    "Türü"
-   ],
    "secenekler": [
-    [
-     "4 cm",
-     "3 cm",
-     "Çeşitkenar"
-    ],
-    [
-     "3 cm",
-     "4 cm",
-     "İkizkenar"
-    ],
-    [
-     "3 cm",
-     "5 cm",
-     "Çeşitkenar"
-    ],
-    [
-     "3 cm",
-     "4 cm",
-     "Çeşitkenar"
-    ]
+    "|KM| = 4 cm, |LM| = 3 cm, çeşitkenar",
+    "|KM| = 3 cm, |LM| = 4 cm, çeşitkenar",
+    "|KM| = 3 cm, |LM| = 4 cm, ikizkenar",
+    "|KM| = 3 cm, |LM| = 5 cm, çeşitkenar"
    ],
-   "cevap": "D",
-   "ilke": "KM = r₁, LM = r₂.",
-   "veri": "3, 4, 5.",
-   "sonuc": "3, 4, çeşitkenar",
+   "cevap": "B",
+   "ilke": "M noktası iki çemberin de üzerindedir: [KM], K merkezli çemberin; [LM], L merkezli çemberin yarıçapıdır.",
+   "veri": "",
+   "sonuc": "Kenarlar 3, 4 ve 5 cm'dir; üçü de farklıdır.",
    "celdiriciler": {
-    "A": "Karıştırma: yarıçapları yer değiştirmek.",
-    "B": "Kavram yanılgısı.",
-    "C": "Veri karışıklığı: [KL]'yi [LM] sanmak."
+    "A": "İki çemberin yarıçaplarını yer değiştirir.",
+    "C": "Kesişen çemberlerin hep ikizkenar üçgen verdiğini sanır.",
+    "D": "Merkezler arası uzaklığı yarıçap sanır."
    },
    "ogrenme_ciktisi": "MAT.5.3.7 Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme",
    "beceri": "çıkarım",
-   "surum": 1,
+   "surum": 2,
    "etiket": "5 · Matematik · çok sütunlu · orta · MAT.5.3.7",
-   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak"
+   "kaynak": "Program MAT.5.3.7 · Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme — dayanak",
+   "kurgu": "KG7",
+   "baglam_alani": "çember çizimi",
+   "duzeltme": "yenile",
+   "uzatma": "2026-12-24"
   }
  ]
 }
