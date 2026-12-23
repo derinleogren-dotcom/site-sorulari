@@ -77,29 +77,29 @@
   {
    "no": 3,
    "mantik": "K6",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Soldaki kareköklü sayılar, sağdaki kartlardan değerlerine eşit olanlarla eşleştirilecektir.\n\n√0,81, √1,44, √0,09 ve √0,0004 sırasıyla hangi sayılarla eşleşir?",
+   "kok": "Soldaki kareköklü sayılar, sağdaki kartlardan değerlerine eşit olanlarla eşleştirilecektir. Oyunun sonunda kartların yerleri karışıyor. Oyuncular soldaki dört kareköklü sayının değerlerini kendileri bulup topluyor.\n\nBulunması gereken toplam kaçtır?",
    "secenekler": [
-    "0,9; 1,2; 0,3; 0,02",
-    "0,9; 1,2; 0,03; 0,2",
-    "0,09; 1,2; 0,3; 0,02",
-    "0,9; 0,12; 0,3; 0,02"
+    "2,42",
+    "2,6",
+    "10,52",
+    "13,22"
    ],
    "cevap": "A",
-   "ilke": "Karekökteki ondalık basamak sayısı, sayıdakinin yarısıdır.",
+   "ilke": "Ondalık sayı, paydası 100 ya da 10 000 olan kesre çevrilir; pay ile paydanın karekökü ayrı ayrı alınır.",
    "veri": "",
-   "sonuc": "0,9² = 0,81; 1,2² = 1,44; 0,3² = 0,09; 0,02² = 0,0004.",
+   "sonuc": "√0,81 = 0,9; √1,44 = 1,2; √0,09 = 0,3 ve √0,0004 = 0,02 olur. 0,9 + 1,2 + 0,3 + 0,02 = 2,42 bulunur.",
    "celdiriciler": {
-    "B": "√0,09 ile √0,0004'ün basamaklarını karıştıran öğrenci bunu seçer.",
-    "C": "√0,81'i 0,09 sanan öğrenci bunu seçer.",
-    "D": "√1,44'ü 0,12 sanan öğrenci bunu seçer."
+    "B": "√0,0004 değerini 0,02 yerine 0,2 alır.",
+    "C": "√0,81 değerini 0,9 yerine 9 alır.",
+    "D": "√1,44 değerini 1,2 yerine 12 alır."
    },
    "ogrenme_ciktisi": "M.8.1.3.7 Ondalık ifadelerin kareköklerini belirler.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.7/M8137_G03.png",
    "cizim": {
     "tur": "şema",
@@ -108,34 +108,37 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.7 · Ondalık ifadelerin kareköklerini belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "eşleştirme oyunu",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 4,
    "mantik": "K5",
-   "kalip": "",
+   "kalip": "bağlam",
    "zorluk": "orta",
    "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ondalık sayıların karekökleri, sayılar kesre çevrilerek bulunuyor. Tablonun bazı hücreleri henüz doldurulmamıştır.\n\nSonuç sütununa yukarıdan aşağıya hangi sayılar yazılmalıdır?",
+   "kok": "Ondalık sayıların karekökleri, sayılar kesre çevrilerek bulunuyor. Tablonun bazı hücreleri henüz doldurulmamıştır. Yağmur, sonuç sütunundaki üç sayıyı bulup topluyor, sonra bu toplamın karekökünü alıyor.\n\nYağmur en son hangi sayıyı bulur?",
    "secenekler": [
-    "0,7; 0,4; 2,5",
-    "0,07; 0,04; 25",
-    "0,7; 0,04; 2,5",
-    "7; 0,04; 2,5"
+    "0,18",
+    "1,62",
+    "1,8",
+    "3,24"
    ],
    "cevap": "C",
-   "ilke": "√(a/b) = √a / √b.",
+   "ilke": "Ondalık sayı, paydası 100 ya da 10 000 olan kesre çevrilir; pay ile paydanın karekökü ayrı ayrı alınır.",
    "veri": "",
-   "sonuc": "√(49/100) = 7/10 = 0,7; √(16/10 000) = 4/100 = 0,04; √(625/100) = 25/10 = 2,5.",
+   "sonuc": "Sonuçlar 7/10 = 0,7; 4/100 = 0,04 ve 25/10 = 2,5'tir. Toplam 3,24 olur. √3,24 = √(324/100) = 18/10 = 1,8 bulunur.",
    "celdiriciler": {
-    "A": "√0,0016'yı 0,4 sanan öğrenci bunu seçer.",
-    "B": "Paydanın karekökünü yanlış alan öğrenci bunu seçer.",
-    "D": "Paydayı hesaba katmayan öğrenci bunu seçer."
+    "A": "√324 = 18 bulur ama 10 yerine 100'e böler.",
+    "B": "Toplamın karekökü yerine yarısını alır.",
+    "D": "Toplamı bulur, karekökünü almayı unutur."
    },
    "ogrenme_ciktisi": "M.8.1.3.7 Ondalık ifadelerin kareköklerini belirler.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.7/M8137_G04.png",
    "cizim": {
     "tur": "tablo",
@@ -144,7 +147,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.7 · Ondalık ifadelerin kareköklerini belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "karekök tablosu",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 5,
@@ -584,29 +590,29 @@
   {
    "no": 17,
    "mantik": "K9",
-   "kalip": "",
+   "kalip": "bağlam",
    "zorluk": "orta",
    "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Tablodaki eşitliklerden doğru olanlar için D, yanlış olanlar için Y sütunu işaretlenecektir.\n\nİşaretler yukarıdan aşağıya hangi sırayla olur?",
+   "kok": "Tablodaki eşitliklerden doğru olanlar için D, yanlış olanlar için Y sütunu işaretlenecektir. Tabloyu hatasız dolduran Eylül, yanlış eşitliğin sağ tarafını değiştirmeden sol tarafına doğru kareköklü sayıyı yazıyor.\n\nİşaretlerin sırası ve Eylül'ün yazdığı sayı hangisidir?",
    "secenekler": [
-    "D, Y, D, D",
-    "D, D, D, D",
-    "D, Y, D, Y",
-    "Y, Y, D, D"
+    "D, Y, D, D; √0,0009",
+    "D, Y, D, D; √0,09",
+    "D, Y, D, Y; √0,0009",
+    "D, Y, Y, D; √0,0009"
    ],
    "cevap": "A",
-   "ilke": "Sonucun karesi alınarak kontrol edilir.",
+   "ilke": "Ondalık sayı, paydası 100 ya da 10 000 olan kesre çevrilir; pay ile paydanın karekökü ayrı ayrı alınır.",
    "veri": "",
-   "sonuc": "0,9² = 0,81 (D); 0,03² = 0,0009 ≠ 0,009 (Y); 2,5² = 6,25 (D); 0,01² = 0,0001 (D).",
+   "sonuc": "√0,81 = 0,9; √6,25 = 2,5 ve √0,0001 = 0,01 doğrudur. 0,03 · 0,03 = 0,0009 olduğundan ikinci satırın soluna √0,0009 yazılır.",
    "celdiriciler": {
-    "B": "0,03²'yi 0,009 sanan öğrenci bunu seçer.",
-    "C": "0,01²'yi 0,001 sanan öğrenci bunu seçer.",
-    "D": "√0,81'i 0,09 sanan öğrenci bunu seçer."
+    "B": "0,03 · 0,03 çarpımını 0,09 bulur.",
+    "C": "√0,0001 değerinin 0,001 olduğunu sanır.",
+    "D": "√6,25 değerinin 0,25 olduğunu sanır."
    },
    "ogrenme_ciktisi": "M.8.1.3.7 Ondalık ifadelerin kareköklerini belirler.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.7/M8137_G17.png",
    "cizim": {
     "tur": "tablo",
@@ -615,34 +621,37 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.7 · Ondalık ifadelerin kareköklerini belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG4",
+   "baglam_alani": "eşitlik tablosu",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 18,
    "mantik": "K12",
-   "kalip": "görselli",
-   "zorluk": "zor",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ağaçtaki yolculuk en üst kutudan başlıyor. Eşitlik doğruysa D, yanlışsa Y yolu izleniyor.\n\nBütün eşitlikleri doğru değerlendiren biri hangi çıkışa ulaşır?",
+   "kok": "Ağaçtaki yolculuk en üst kutudan başlıyor. Eşitlik doğruysa D, yanlışsa Y yolu izleniyor. Ada bütün eşitlikleri doğru değerlendiriyor; Mert ise yalnız en üstteki eşitlikte yanılıyor.\n\nAda ile Mert'in ulaştığı çıkışların numaraları toplamı kaçtır?",
    "secenekler": [
-    "1",
-    "2",
-    "3",
-    "4"
+    "4",
+    "5",
+    "8",
+    "9"
    ],
    "cevap": "D",
-   "ilke": "Her eşitlik sonucun karesiyle kontrol edilir.",
+   "ilke": "Ondalık sayı, paydası 100 ya da 10 000 olan kesre çevrilir; pay ile paydanın karekökü ayrı ayrı alınır.",
    "veri": "",
-   "sonuc": "0,5² = 0,25 (D) → 0,4² = 0,16 ≠ 0,016 (Y) → 0,3² = 0,09 ≠ 0,9 (Y) → 4. çıkış.",
+   "sonuc": "0,4 · 0,4 = 0,16 ve 0,3 · 0,3 = 0,09 olduğundan Ada D, Y, Y yoluyla 4'e ulaşır. Mert Y, D, D yoluyla 5'e ulaşır. 4 + 5 = 9 olur.",
    "celdiriciler": {
-    "A": "√0,016 = 0,4 ve √0,9 = 0,3'ü doğru sanıp sol dala giden öğrenci bunu seçer.",
-    "B": "√0,016 = 0,4'ü doğru sanan öğrenci bunu seçer.",
-    "C": "√0,9 = 0,3'ü doğru sanan öğrenci bunu seçer."
+    "A": "Yalnız Ada'nın ulaştığı çıkışı yazar.",
+    "B": "Yalnız Mert'in ulaştığı çıkışı yazar.",
+    "C": "√0,9 = 0,3 eşitliğini doğru sayar: 3 + 5."
    },
    "ogrenme_ciktisi": "M.8.1.3.7 Ondalık ifadelerin kareköklerini belirler.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.7/M8137_G18.png",
    "cizim": {
     "tur": "şema",
@@ -651,7 +660,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.7 · Ondalık ifadelerin kareköklerini belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG5",
+   "baglam_alani": "eşitlik ağacı",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 19,
@@ -785,29 +797,29 @@
   {
    "no": 23,
    "mantik": "K5",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "İki akışta da ok üzerindeki işlem soldaki sayıya uygulanıp sonuç sağdaki kutuya yazılıyor.\n\nÜst akıştaki iki soru işaretine ve alt akıştaki soru işaretine sırasıyla hangi sayılar yazılmalıdır?",
+   "kok": "İki akışta da ok üzerindeki işlem soldaki sayıya uygulanıp sonuç sağdaki kutuya yazılıyor. Bazı kutular boş bırakılmıştır ve bütün sayılar pozitiftir. Doruk üç soru işaretinin yerine gelen sayıları bulup topluyor.\n\nDoruk'un bulduğu toplam kaçtır?",
    "secenekler": [
-    "0,49; 0,7; 0,06",
-    "0,49; 0,7; 0,6",
-    "4,9; 0,7; 0,06",
-    "0,49; 0,07; 0,06"
+    "1,25",
+    "1,79",
+    "5,66",
+    "7,19"
    ],
    "cevap": "A",
-   "ilke": "Kare alma ve karekök alma birbirinin tersidir.",
+   "ilke": "Ondalık sayı, paydası 100 ya da 10 000 olan kesre çevrilir; pay ile paydanın karekökü ayrı ayrı alınır.",
    "veri": "",
-   "sonuc": "0,7² = 0,49; √0,49 = 0,7. ?² = 0,0036 → ? = 0,06.",
+   "sonuc": "0,7 · 0,7 = 0,49 ve √0,49 = 0,7 olur. Karesi 0,0036 olan sayı 0,06'dır. 0,49 + 0,7 + 0,06 = 1,25 bulunur.",
    "celdiriciler": {
-    "B": "√0,0036'yı 0,6 sanan öğrenci bunu seçer.",
-    "C": "0,7²'yi 4,9 sanan öğrenci bunu seçer.",
-    "D": "√0,49'u 0,07 sanan öğrenci bunu seçer."
+    "B": "Karesi 0,0036 olan sayıyı 0,6 sanır.",
+    "C": "0,7'nin karesini 4,9 olarak yazar.",
+    "D": "Karesi 0,0036 olan sayıyı virgülsüz 6 yazar."
    },
    "ogrenme_ciktisi": "M.8.1.3.7 Ondalık ifadelerin kareköklerini belirler.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.7/M8137_G23.png",
    "cizim": {
     "tur": "şema",
@@ -816,7 +828,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.7 · Ondalık ifadelerin kareköklerini belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG6",
+   "baglam_alani": "işlem akışı",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 24,
@@ -1555,29 +1570,29 @@
   {
    "no": 45,
    "mantik": "K4",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir karonun üst yüzünün alanı üzerinde yazılıdır. Karonun bütün kenarlarına silikon çekilecektir.\n\nKaç metre silikon gerekir?",
+   "kok": "Kare biçimli bir karonun üst yüzünün alanı üzerinde yazılıdır. Usta bu karonun bütün kenarlarına boydan boya silikon çekecektir. Kullanacağı silikonun bir metresi 15 TL'ye mal olmaktadır.\n\nBu iş kaç TL'ye mal olur?",
    "secenekler": [
-    "0,6",
-    "1,44",
-    "2,4",
-    "24"
+    "9",
+    "21,6",
+    "36",
+    "360"
    ],
    "cevap": "C",
-   "ilke": "Kenar = √0,36 = 0,6 m.",
+   "ilke": "Alanı bilinen karenin kenar uzunluğu, alanın kareköküne eşittir.",
    "veri": "",
-   "sonuc": "Çevre = 4 · 0,6 = 2,4 m.",
+   "sonuc": "Kenar √0,36 = 0,6 m, çevre 4 · 0,6 = 2,4 m'dir. 2,4 · 15 = 36 TL bulunur.",
    "celdiriciler": {
-    "A": "Yalnız kenarı bulan öğrenci bunu seçer.",
-    "B": "Alanı 4 ile çarpan öğrenci bunu seçer.",
-    "D": "Kenarı 6 sanan öğrenci bunu seçer."
+    "A": "Yalnız bir kenara silikon çeker: 0,6 · 15.",
+    "B": "Alanı kenar sanır: 4 · 0,36 · 15.",
+    "D": "√0,36 değerini 0,6 yerine 6 alır."
    },
    "ogrenme_ciktisi": "M.8.1.3.7 Ondalık ifadelerin kareköklerini belirler.",
-   "surum": 2,
+   "surum": 3,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.7/M8137_G05.png",
    "cizim": {
     "tur": "şema",
@@ -1586,7 +1601,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.7 · Ondalık ifadelerin kareköklerini belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "karoya silikon",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 46,
@@ -2043,33 +2061,34 @@
   {
    "no": 59,
    "ogrenme_ciktisi": "M.8.1.3.7 Ondalık ifadelerin kareköklerini belirler.",
-   "surum": 2,
+   "surum": 3,
    "kaynak": "Program M.8.1.3.7 · Ondalık ifadelerin kareköklerini belirler. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K2",
-   "kurgu": "KG7",
+   "kurgu": "KG15",
    "kalip": "bağlam",
-   "zorluk": "kolay",
+   "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "kablo",
+   "baglam_alani": "kablo ekleme",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Bir kablonun uzunluğu √0,01 metre olarak yazılmıştır.\n\nBu kablo kaç santimetredir?",
-   "ilke": "√0,01 = 0,1'dir; 1 m = 100 cm.",
+   "kok": "Bir elektrikçinin elinde, uzunluğu √0,01 metre olan 8 eş kablo parçası vardır. Elektrikçi parçaları uç uca ekleyerek tek bir kablo yapıyor. Uçlar üst üste bindiği için her ek yerinde uzunluktan 1 cm kaybediliyor.\n\nOluşan kablo kaç santimetredir?",
+   "ilke": "Ondalık sayı, paydası 100 ya da 10 000 olan kesre çevrilir; pay ile paydanın karekökü ayrı ayrı alınır.",
    "veri": "",
-   "sonuc": "0,1 · 0,1 = 0,01 olduğundan uzunluk 0,1 m = 10 cm'dir.",
+   "sonuc": "√0,01 = 0,1 m = 10 cm'dir. 8 parça 80 cm eder. 8 parça arasında 7 ek yeri vardır: 80 − 7 = 73 cm.",
    "secenekler": [
-    "0,1",
     "1",
-    "10",
-    "100"
+    "72",
+    "73",
+    "80"
    ],
    "cevap": "C",
    "celdiriciler": {
-    "A": "√0,01'in metre değerini yazıp santimetreye çevirmez.",
-    "B": "√0,01'i 0,01 sanır; 0,01 m = 1 cm.",
-    "D": "√0,01'i 1 m sanır; yalnız 1'in karekökünü alır."
-   }
+    "A": "√0,01 değerini 0,01 m, yani 1 cm alır: 8 − 7.",
+    "B": "Ek yeri sayısını parça sayısına eşit alır: 80 − 8.",
+    "D": "Ek yerlerindeki kaybı hesaba katmaz."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 60,
@@ -2211,33 +2230,34 @@
   {
    "no": 64,
    "ogrenme_ciktisi": "M.8.1.3.7 Ondalık ifadelerin kareköklerini belirler.",
-   "surum": 2,
+   "surum": 3,
    "kaynak": "Program M.8.1.3.7 · Ondalık ifadelerin kareköklerini belirler. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K2",
-   "kurgu": "KG2",
-   "kalip": "",
-   "zorluk": "kolay",
-   "baglam": false,
-   "baglam_alani": "",
+   "kurgu": "KG15",
+   "kalip": "bağlam",
+   "zorluk": "orta",
+   "baglam": true,
+   "baglam_alani": "sehpa örtüsü",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Bir sayının önce karesi alınıp sonra karekökü alınıyor.\n\n√(1,5²) − √0,25 işleminin sonucu kaçtır?",
-   "ilke": "Pozitif bir sayının karesinin karekökü kendisidir.",
+   "kok": "Üst yüzü kare olan bir sehpanın üst yüzünün alanı 0,25 m²'dir. Üzerine, bir kenarı 1,5 m olan kare biçimli bir örtü, kenarları paralel ve tam ortalanmış olarak seriliyor.\n\nÖrtü sehpanın her yanından kaç metre sarkar?",
+   "ilke": "Alanı bilinen karenin kenar uzunluğu, alanın kareköküne eşittir.",
    "veri": "",
-   "sonuc": "√(1,5²) = 1,5 ve √0,25 = 0,5'tir. 1,5 − 0,5 = 1.",
+   "sonuc": "Sehpanın kenarı √0,25 = 0,5 m'dir. Örtü 1,5 − 0,5 = 1 m uzundur; bu fark iki yana eşit bölünür: 1 ÷ 2 = 0,5 m.",
    "secenekler": [
+    "0,5",
+    "0,625",
     "1",
-    "1,25",
-    "1,75",
-    "2"
+    "1,25"
    ],
    "cevap": "A",
    "celdiriciler": {
-    "B": "√0,25'in karekökünü almaz: 1,5 − 0,25.",
-    "C": "1,5'in karesini alıp karekökünü almaz: 2,25 − 0,5.",
-    "D": "Çıkarma yerine toplama yapar: 1,5 + 0,5."
-   }
+    "B": "Sehpanın alanını kenar sanır: (1,5 − 0,25) ÷ 2.",
+    "C": "Farkı iki yana bölmeyi unutur.",
+    "D": "Alanı kenar sanır, farkı da ikiye bölmez."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 65,
@@ -3214,33 +3234,34 @@
   {
    "no": 93,
    "ogrenme_ciktisi": "M.8.1.3.7 Ondalık ifadelerin kareköklerini belirler.",
-   "surum": 2,
+   "surum": 3,
    "kaynak": "Program M.8.1.3.7 · Ondalık ifadelerin kareköklerini belirler. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K8",
-   "kurgu": "KG8",
-   "kalip": "",
-   "zorluk": "kolay",
-   "baglam": false,
-   "baglam_alani": "",
+   "kurgu": "KG6",
+   "kalip": "bağlam",
+   "zorluk": "orta",
+   "baglam": true,
+   "baglam_alani": "hesap makinesi",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Bir hesap makinesinde önce sayı giriliyor, sonra √ tuşuna basılıyor. Ekranda 1,1 görülmek isteniyor.\n\nHangi sayı girilmelidir?",
-   "ilke": "Girilecek sayı 1,1'in karesidir.",
+   "kok": "Bir hesap makinesinde önce sayı giriliyor, sonra √ tuşuna basılıyor. Yiğit'in ilk denemesinde ekranda 1,1, ikinci denemesinde 0,9 görünüyor. Yiğit bu iki denemede girdiği sayıları defterine yazıp topluyor.\n\nYiğit'in bulduğu toplam kaçtır?",
+   "ilke": "Ondalık sayı, paydası 100 ya da 10 000 olan kesre çevrilir; pay ile paydanın karekökü ayrı ayrı alınır.",
    "veri": "",
-   "sonuc": "1,1 · 1,1 = 1,21 olduğundan √1,21 = 1,1'dir.",
+   "sonuc": "1,1 · 1,1 = 1,21 ve 0,9 · 0,9 = 0,81 girilmiştir. 1,21 + 0,81 = 2,02 bulunur.",
    "secenekler": [
-    "0,121",
-    "1,21",
-    "2,2",
-    "12,1"
+    "2",
+    "2,02",
+    "4",
+    "20,2"
    ],
    "cevap": "B",
    "celdiriciler": {
-    "A": "Virgülü bir basamak sola kaydırır; √0,121 yaklaşık 0,35'tir.",
-    "C": "1,1'in karesi yerine iki katını girer.",
-    "D": "Virgülden sonra iki basamak yerine bir basamak bırakır."
-   }
+    "A": "Girilen sayılar yerine ekrandaki sayıları toplar.",
+    "C": "Sayıların karesi yerine 2 katını alır: 2,2 + 1,8.",
+    "D": "Kareleri 12,1 ve 8,1 olarak yazar."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 94,
