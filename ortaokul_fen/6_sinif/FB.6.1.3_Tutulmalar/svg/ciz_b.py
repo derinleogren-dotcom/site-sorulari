@@ -32,4 +32,27 @@ def p51():
         i = yid(); s += f'<g transform="translate({x},100) rotate({d_} {w/2} {h/2})">' + dik(-14, -8, w + 48, h + 40, "#000", 4, "none", 0, .22) + dik(-24, -24, w + 48, h + 48, "#fdfdfb", 3, k=3) + f'<clipPath id="{i}"><rect width="{w}" height="{h}"/></clipPath><g clip-path="url(#{i})">{ic}</g>' + dik(0, 0, w, h, "none", 0, k=2.5) + el(w / 2 + 4, -4, 15, renk="#000", c="none", k=0, op=.2) + el(w / 2, -12, 15, renk="#d63a2f", k=3) + el(w / 2 - 4, -16, 4, renk="#fff", c="none", k=0) + '</g>'
     return W, H, s
 R["P51"] = p51()
+def p21():
+    w, h, X, Y, r = 840, 860, 560, 170, 74; q = random.Random(12)
+    d, u = grad("#0f1734", "#5b6488", orta="#232d52"); a = d + dik(0, 0, w, h, u, c="none", k=0) + "".join(yol(f"M{x}-{0}m0 {y-11}l3 8 8 3-8 3-3 8-3-8-8-3 8-3z", "#fff", "none", 0) for x, y in ((250, 130), (760, 330)))
+    a += dik(0, 470, w, 90, "#2b4668", c="none", k=0) + cizgi(0, 470, w, 470, "#8fa3c4", 3, op=.6) + bulanik(el(X, Y, r * 1.75, renk="#dfe6ff", c="none", k=0, op=.45), 20) + bulanik(el(X, Y, r * 1.2, renk="#ffffff", c="none", k=0, op=.9), 7) + el(X, Y, r + 4, renk="#ffffff", c="none", k=0) + el(X, Y, r, renk="#05070c", c="none", k=0)
+    # antik tiyatro: denize açılan basamaklar
+    c = yid(); a += dik(0, 528, w, h - 528, "#4e4a3f", c="none", k=0) + f'<clipPath id="{c}"><rect y="528" width="{w}" height="{h-528}"/></clipPath><g clip-path="url(#{c})">'
+    for i in range(9): a += el(420, 528, 700 - i * 52, 372 - i * 30, ("#8b8372", "#787060")[i % 2], "#3b372f", 4)
+    a += "".join(cizgi(420 + 232 * math.cos(t), 528 + 118 * math.sin(t), 420 + 700 * math.cos(t), 528 + 372 * math.sin(t), "#3b372f", 9, op=.55) for t in (.45, 1.0, 1.57, 2.14, 2.69)) + el(420, 528, 226, 116, "#a59b84", "#3b372f", 4) + '</g>'
+    a += dik(0, 520, w, 14, "#8c8473", 2, "#3b372f", 4) + "".join(dik(x, 380, 34, 150, "#8c8473", 3, "#3b372f", 4) + dik(x - 9, 366, 52, 18, "#9c9482", 2, "#3b372f", 4) for x in (60, 148, 700, 780))
+    goz = lambda y, m: g(dik(-38, -13, 34, 24, m, 3, K, 3) + dik(4, -13, 34, 24, m, 3, K, 3) + cizgi(-6, -4, 6, -4, K, 5), 11 if y > -430 else 0, y)
+    a += kisi("#c2566a", "#3d4b66", "#4a2f1d", True, sol=(-22, 150), sag=(112, -96), bakis=1, on="", b=1.15).join(['<g transform="translate(290,846)">', goz(-442, "#2a2f36").join(['<g transform="scale(1.15)">', '</g>']) + '</g>'])
+    d, u = grad("#93b3cc", "#d5e2ea"); b = d + dik(0, 0, w, h, u, c="none", k=0)
+    b += bulanik(el(X, Y, r * 1.5, renk="#fff3b8", c="none", k=0, op=.6), 16) + el(X, Y, r, renk="#ffd21f", c="#e39a12", k=2)
+    i = yid(); b += f'<clipPath id="{i}"><circle cx="{X}" cy="{Y}" r="{r}"/></clipPath><g clip-path="url(#{i})">' + el(X + 13, Y + 4, r, renk="#0b0d12", c="none", k=0) + '</g>' + yol(f"M{X} {Y-r}A{r} {r} 0 0 1 {X} {Y+r}", c="#4a5a68", k=2)
+    # tepedeki kale ve kent
+    b += yol("M330 560Q470 420 600 400T900 470V600H330z", "#a5a08c", k=3) + yol("M520 424V376h14v12h14v-12h14v12h14v-12h14v12h40v-34h12v10h12v-10h12v10h12v-10h12v34h34v-12h14v12h14v-12h14v56z", "#c9b48f", k=3.5) + cizgi(658, 358, 658, 300, K, 4) + yol("M658 300q22-10 40 0t30 0v26q-14 8-30 0t-40 0z", "#c9d2d8", k=2.5)
+    for x, W_, H_, c in ((-20, 120, 330, "#d8c3a4"), (100, 110, 250, "#c4d0d6"), (210, 130, 290, "#e2d3bd"), (340, 100, 190, "#cbbfb0"), (440, 120, 150, "#d9ddd3"), (560, 110, 170, "#d8c3a4"), (670, 180, 210, "#c9ced6")):
+        b += dik(x, 640 - H_, W_, H_, c, 2, k=3.5) + "".join(dik(x + 14 + k_ * 34, 660 - H_ + j * 44, 20, 24, "#7f9db3", 1, k=2) for k_ in range(int((W_ - 14) / 34)) for j in range(int(H_ / 46)))
+    b += dik(0, 640, w, 230, "#b9b6ae", c="none", k=0) + cizgi(0, 640, w, 640, K, 4) + "".join(cizgi(0, y, w, y, "#9a978f", 3) for y in (676, 722, 786)) + "".join(cizgi(420 + t * 90, 640, 420 + t * 220, h, "#9a978f", 3) for t in range(-6, 7))
+    b += golge(620, 800, 180) + yol("M450 740H790L760 806H480z", "#dcd8cd", k=5) + el(620, 740, 170, 26, "#8fcdf0", K, 5) + "".join(yol(f"M620 640Q{620+t*60} 600 {620+t*110} 738", c="#ffffff", k=8, op=.9) + yol(f"M620 640Q{620+t*60} 600 {620+t*110} 738", c="#6fb6dd", k=3) for t in (-1, -.5, .5, 1)) + dik(606, 640, 28, 100, "#dcd8cd", 4, k=4)
+    b += kisi("#4f8fc0", "#4a4238", "#2f2620", False, sol=(-22, 150), sag=(22, 150), bakis=1, b=1.15).join(['<g transform="translate(250,846)">', goz(-400, "#2a2f36").join(['<g transform="scale(1.15)">', '</g>']) + '</g>'])
+    return paneller([a, b], w, h)
+R["P21"] = p21()
 bas(__file__, R)
