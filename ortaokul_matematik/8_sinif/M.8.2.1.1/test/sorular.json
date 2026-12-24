@@ -10,22 +10,22 @@
   {
    "no": 1,
    "ogrenme_ciktisi": "M.8.2.1.1 Basit cebirsel ifadeleri anlar ve farklı biçimlerde yazar.",
-   "surum": 5,
+   "surum": 6,
    "eski_no": 1,
    "kaynak": "Program M.8.2.1.1 · Basit cebirsel ifadeleri anlar ve farklı biçimlerde yazar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
    "kurgu": "KG15",
-   "kalip": "görselli+bağlam",
-   "zorluk": "kolay",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "baglam": true,
    "baglam_alani": "kurye kazancı",
    "kok_tipi": "olumlu",
    "uyaran": "belge",
-   "kok": "Kuryelik yapan Tolga'nın günlük kazancı, iş yerinin duyurusuna göre hesaplanıyor. Tolga bugün p paket teslim etmiştir.\n\nTolga'nın bugünkü kazancını TL cinsinden gösteren ifade hangisidir?",
-   "ilke": "Paket sayısına bağlı kısım katsayıyla, değişmeyen kısım sabit terimle gösterilir.",
+   "kok": "Kuryelik yapan Tolga'nın günlük kazancı, iş yerinin duyurusuna göre hesaplanıyor. Tolga bugün öğleden önce p paket teslim etmiştir. Öğleden sonra teslim ettiği paket sayısı ise öğleden öncekinin 2 katından 5 eksiktir.\n\nTolga'nın bugünkü kazancını TL cinsinden gösteren ifade hangisidir?",
+   "ilke": "Bilinmeyen nicelik harfle gösterilir; durum işlemlere çevrilir, parantez açılıp benzer terimler birleştirilir.",
    "veri": "",
-   "sonuc": "p paketten 18 · p TL, buna ek olarak bir kez 600 TL alınır: 600 + 18p.",
+   "sonuc": "Toplam paket p + (2p − 5) = 3p − 5'tir. Kazanç 600 + 18(3p − 5) = 600 + 54p − 90 = 54p + 510 olur.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
    "gorsel": "gorseller/001_belge.svg",
    "cizim": {
@@ -35,17 +35,18 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "secenekler": [
-    "600p + 18",
-    "618p",
-    "600 − 18p",
-    "600 + 18p"
+    "36p + 510",
+    "54p + 595",
+    "54p + 690",
+    "54p + 510"
    ],
    "cevap": "D",
    "celdiriciler": {
-    "A": "Paket sayısını sabit ücretle çarpar, paket ücretini bir kez ekler.",
-    "B": "Sabit ücret ile paket ücretini benzer terim gibi toplar: 600 + 18p → 618p.",
-    "C": "Paket ücretinin kazançtan kesildiğini sanıp çıkarır."
-   }
+    "A": "Yalnız öğleden sonra teslim edilen paketleri hesaba katar.",
+    "B": "Parantezi açarken 5'i 18 ile çarpmayı unutur.",
+    "C": "18 · 5 = 90'ı çıkarmak yerine 600'e ekler."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 2,
@@ -722,34 +723,35 @@
   {
    "no": 20,
    "ogrenme_ciktisi": "M.8.2.1.1 Basit cebirsel ifadeleri anlar ve farklı biçimlerde yazar.",
-   "surum": 5,
+   "surum": 6,
    "eski_no": 23,
    "kaynak": "Program M.8.2.1.1 · Basit cebirsel ifadeleri anlar ve farklı biçimlerde yazar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K2",
    "kurgu": "KG7",
    "kalip": "bağlam",
-   "zorluk": "kolay",
+   "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "adım sayar",
+   "baglam_alani": "yürüyüş uygulaması",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Bir yürüyüş uygulaması, kullanıcının adım sayısını sözle anlatıyor: \"Bugün, dünkü adım sayının yarısından 800 adım fazla attın.\"\n\nDünkü adım sayısı a ile gösterilirse bugünkü adım sayısı hangi ifadeyle gösterilir?",
-   "ilke": "İşlemler sözel ifadedeki sırayla yazılır: önce yarısı, sonra fazlası.",
+   "kok": "Bir yürüyüş uygulaması, kullanıcının adım sayısını sözle anlatıyor: \"Bugün, dünkü adım sayının yarısından 800 adım fazla attın.\" Uygulama, dünkü adım sayısını a ile gösteriyor ve iki günde atılan toplam adımı tek ifadeyle yazıyor.\n\nUygulamanın yazacağı ifade hangisidir?",
+   "ilke": "Bilinmeyen nicelik harfle gösterilir; durum işlemlere çevrilir, parantez açılıp benzer terimler birleştirilir.",
    "veri": "",
-   "sonuc": "a'nın yarısı a/2, bunun 800 fazlası a/2 + 800'dür.",
+   "sonuc": "Bugün a/2 + 800 adım atılmıştır. Dünkü a adımla birlikte a + a/2 + 800 = 3a/2 + 800 olur.",
    "secenekler": [
-    "a/2 − 800",
-    "(a + 800)/2",
-    "2a + 800",
-    "a/2 + 800"
+    "a/2 + 800",
+    "3a/2 − 800",
+    "3a + 800",
+    "3a/2 + 800"
    ],
    "cevap": "D",
    "celdiriciler": {
-    "A": "\"Fazla\" sözcüğünü çıkarma olarak yazar.",
-    "B": "Önce 800 ekleyip sonra yarısını alır.",
-    "C": "\"Yarısı\" sözcüğünü 2 ile çarpma olarak yazar."
-   }
+    "A": "Yalnız bugünkü adımı yazar, dünü eklemez.",
+    "B": "800 adım fazlayı 800 adım eksik olarak yazar.",
+    "C": "Dünkü sayının yarısı yerine 2 katını alır."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 21,
@@ -1733,22 +1735,22 @@
   {
    "no": 47,
    "ogrenme_ciktisi": "M.8.2.1.1 Basit cebirsel ifadeleri anlar ve farklı biçimlerde yazar.",
-   "surum": 5,
+   "surum": 6,
    "eski_no": 46,
    "kaynak": "Program M.8.2.1.1 · Basit cebirsel ifadeleri anlar ve farklı biçimlerde yazar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K2",
-   "kurgu": "KG3",
-   "kalip": "grafikli+bağlam",
+   "kurgu": "KG15",
+   "kalip": "bağlam+grafikli",
    "zorluk": "orta",
    "baglam": true,
    "baglam_alani": "okula geliş",
    "kok_tipi": "olumlu",
    "uyaran": "grafik",
-   "kok": "Bir sınıftaki h öğrencinin okula geliş biçimleri daire grafiğinde ifadelerle gösterilmiştir. Grafikte gösterilmeyen öğrenci yoktur.\n\nBisikletle gelenlerin sayısını gösteren ifade hangisidir?",
-   "ilke": "Parçaların toplamı bütüne, yani h'ye eşittir.",
+   "kok": "Bir sınıftaki h öğrencinin okula geliş biçimleri daire grafiğinde ifadelerle gösterilmiştir. Grafikte gösterilmeyen öğrenci yoktur. Kış gelince bisikletle gelenlerin yarısı servise geçiyor, öteki öğrencilerin geliş biçimi değişmiyor.\n\nKışın servisle gelenlerin sayısını gösteren ifade hangisidir?",
+   "ilke": "Bilinmeyen nicelik harfle gösterilir; durum işlemlere çevrilir, parantez açılıp benzer terimler birleştirilir.",
    "veri": "",
-   "sonuc": "h/2 + h/4 = 3h/4. Kalan h − 3h/4 = h/4 öğrenci bisikletle gelir.",
+   "sonuc": "Bisikletle gelenler h − h/2 − h/4 = h/4'tür. Yarısı h/8 olur. Kışın servisle gelenler h/4 + h/8 = 3h/8'dir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
    "gorsel": "gorseller/047_daire.svg",
    "cizim": {
@@ -1758,17 +1760,18 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "secenekler": [
-    "3h/4",
-    "h − 3",
+    "h/8",
+    "h/4",
     "h/2",
-    "h/4"
+    "3h/8"
    ],
    "cevap": "D",
    "celdiriciler": {
-    "A": "Yürüyenler ile servisle gelenlerin toplamını yazar.",
-    "B": "Kesirlerin paydalarına bakıp 3 kişi eksiltir.",
-    "C": "Yalnız yürüyenlerin sayısını yazar."
-   }
+    "A": "Yalnız bisikletten servise geçenleri yazar.",
+    "B": "Servise yeni geçenleri eklemez, eski sayıyı yazar.",
+    "C": "Bisikletle gelenlerin hepsini servise geçirir."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 48,
@@ -2925,37 +2928,38 @@
   {
    "no": 79,
    "ogrenme_ciktisi": "M.8.2.1.1 Basit cebirsel ifadeleri anlar ve farklı biçimlerde yazar.",
-   "surum": 5,
+   "surum": 6,
    "eski_no": 78,
    "kaynak": "Program M.8.2.1.1 · Basit cebirsel ifadeleri anlar ve farklı biçimlerde yazar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K2",
    "kurgu": "KG15",
-   "kalip": "görselli+bağlam",
-   "zorluk": "kolay",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "baglam": true,
    "baglam_alani": "kır düğünü",
    "kok_tipi": "olumlu",
    "uyaran": "görsel",
-   "kok": "Kır düğününde her masaya fotoğraftaki gibi eşit sayıda tabak ve bardak konuyor. Düğünde m masa vardır.\n\nMasaların tamamında kullanılacak tabak ve bardak sayısının toplamı hangi ifadeyle gösterilir?",
-   "ilke": "6m ile 4m benzer terimdir, toplanabilir.",
+   "kok": "Kır düğününde her masaya fotoğraftaki gibi eşit sayıda tabak ve bardak konacaktır. Düğün için m masa planlanmıştır. Yağmur nedeniyle 3 masa kaldırılıyor, kalan her masaya da 2 yedek bardak ekleniyor.\n\nKullanılacak tabak ve bardakların toplam sayısını gösteren ifade hangisidir?",
+   "ilke": "Bilinmeyen nicelik harfle gösterilir; durum işlemlere çevrilir, parantez açılıp benzer terimler birleştirilir.",
    "veri": "",
-   "sonuc": "Bir masada 6 tabak ve 4 bardak vardır. m masada 6m + 4m = 10m.",
+   "sonuc": "Bir masadaki 10 parçaya 2 bardak eklenince 12 olur. m − 3 masa kaldığından 12(m − 3) = 12m − 36 bulunur.",
    "gorsel_islev": "Öğrenci bir masadaki tabak ve bardak sayısını yalnız görselden alır.",
    "gorsel": "gorseller/M8211_T079.png",
    "gorsel_istem": "Top-down view of one round white dinner table outdoors with exactly 6 identical white empty plates arranged evenly around the rim and exactly 4 identical empty clear drinking glasses grouped in the centre. No cutlery, no food, no people.",
    "secenekler": [
-    "10 + m",
-    "6m + 4",
-    "24m",
-    "10m"
+    "10m − 30",
+    "10m − 28",
+    "12m − 3",
+    "12m − 36"
    ],
    "cevap": "D",
    "celdiriciler": {
-    "A": "Bir masadaki sayıyı masa sayısıyla çarpmak yerine toplar.",
-    "B": "Bardakları yalnız bir masa için sayar.",
-    "C": "Bir masadaki tabak ile bardak sayısını çarpar."
-   }
+    "A": "Masalara eklenen yedek bardakları hesaba katmaz.",
+    "B": "Yedek bardakları her masa yerine bir kez ekler.",
+    "C": "Parantezi açarken 3'ü 12 ile çarpmayı unutur."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 80,
@@ -3024,34 +3028,35 @@
   {
    "no": 82,
    "ogrenme_ciktisi": "M.8.2.1.1 Basit cebirsel ifadeleri anlar ve farklı biçimlerde yazar.",
-   "surum": 5,
+   "surum": 6,
    "eski_no": 82,
    "kaynak": "Program M.8.2.1.1 · Basit cebirsel ifadeleri anlar ve farklı biçimlerde yazar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K8",
-   "kurgu": "KG4",
+   "kurgu": "KG7",
    "kalip": "bağlam",
    "zorluk": "orta",
    "baglam": true,
    "baglam_alani": "güneş paneli",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Bir güneş enerjisi firmasında dört teknisyen, \"p panelin her biri günde 3 birim enerji üretir; bunun 10 birimi depoda kullanılır.\" cümlesini ifadeye çevirmiştir.\n\nKimin ifadesi cümleyi doğru anlatır?",
-   "ilke": "Önce üretim (3p), sonra kullanılan miktarın çıkarılması yazılır.",
+   "kok": "Bir güneş enerjisi firmasının kurduğu sistemde p panel vardır ve her panel günde 3 birim enerji üretiyor. Her gün üretilen enerjinin 10 birimi depoda harcanıyor, kalanı şebekeye veriliyor.\n\nŞebekeye 7 günde verilen enerjiyi gösteren ifade hangisidir?",
+   "ilke": "Bilinmeyen nicelik harfle gösterilir; durum işlemlere çevrilir, parantez açılıp benzer terimler birleştirilir.",
    "veri": "",
-   "sonuc": "p panel 3p birim üretir, 10 birimi kullanılır: 3p − 10 birim kalır.",
+   "sonuc": "Bir günde şebekeye 3p − 10 birim verilir. 7 günde 7(3p − 10) = 21p − 70 birim olur.",
    "secenekler": [
-    "Derin: 10 − 3p",
-    "Asım: 3p − 10",
-    "Cansu: p/3 − 10",
-    "Berk: 3(p − 10)"
+    "21p − 10",
+    "21p − 70",
+    "21p − 210",
+    "3p − 70"
    ],
    "cevap": "B",
    "celdiriciler": {
-    "A": "Çıkarmanın sırasını ters yazar.",
-    "C": "Panel sayısını 3 ile çarpmak yerine 3'e böler.",
-    "D": "Depoda kullanılanı panel sayısından düşer."
-   }
+    "A": "Depoda harcanan 10 birimi yalnız bir gün çıkarır.",
+    "C": "Harcamayı panel başına düşünüp 21(p − 10) yazar.",
+    "D": "7 ile yalnız harcamayı çarpar, üretimi çarpmaz."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 83,
@@ -3203,7 +3208,7 @@
   {
    "no": 87,
    "ogrenme_ciktisi": "M.8.2.1.1 Basit cebirsel ifadeleri anlar ve farklı biçimlerde yazar.",
-   "surum": 5,
+   "surum": 6,
    "eski_no": 87,
    "kaynak": "Program M.8.2.1.1 · Basit cebirsel ifadeleri anlar ve farklı biçimlerde yazar. — dayanak",
    "duzeltme": "yenile",
@@ -3212,57 +3217,59 @@
    "kalip": "bağlam",
    "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "hava balonu",
+   "baglam_alani": "balonun alçalması",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Hava balonunun yüksekliğini gösteren 5x − 3 ifadesinden bir ifade çıkarılınca 3x + 1 kalıyor.\n\nÇıkarılan ifade hangisidir?",
-   "ilke": "Çıkan = eksilen − fark.",
+   "kok": "Bir hava balonunun yüksekliği 5x − 3 metredir. Balon alçalmaya başlıyor ve ilk dakikanın sonunda yüksekliği 3x + 1 metre oluyor. İkinci dakikada da ilk dakikadaki kadar alçalıyor.\n\nİkinci dakikanın sonunda balonun yüksekliği kaç metredir?",
+   "ilke": "Bilinmeyen nicelik harfle gösterilir; durum işlemlere çevrilir, parantez açılıp benzer terimler birleştirilir.",
    "veri": "",
-   "sonuc": "(5x − 3) − (3x + 1) = 2x − 4. Sağlama: 5x − 3 − (2x − 4) = 3x + 1.",
+   "sonuc": "İlk dakikadaki alçalma (5x − 3) − (3x + 1) = 2x − 4'tür. Yeni yükseklik (3x + 1) − (2x − 4) = x + 5 olur.",
    "secenekler": [
-    "8x − 2",
+    "x − 3",
+    "x + 5",
     "2x − 4",
-    "2x − 2",
-    "−2x + 4"
+    "x + 3"
    ],
    "cevap": "B",
    "celdiriciler": {
-    "A": "Çıkarma yerine iki ifadeyi toplar.",
-    "C": "Sabit terimlerde −3 − 1 yerine −3 + 1 hesaplar.",
-    "D": "Farkı ters sırayla alır."
-   }
+    "A": "İkinci çıkarmada −4'ün işaretini değiştirmez: 3x + 1 − 2x − 4.",
+    "C": "Yükseklik yerine bir dakikadaki alçalmayı yazar.",
+    "D": "Alçalmayı bulurken 1'in işaretini değiştirmez: 2x − 2."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 88,
    "ogrenme_ciktisi": "M.8.2.1.1 Basit cebirsel ifadeleri anlar ve farklı biçimlerde yazar.",
-   "surum": 5,
+   "surum": 6,
    "eski_no": 88,
    "kaynak": "Program M.8.2.1.1 · Basit cebirsel ifadeleri anlar ve farklı biçimlerde yazar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K2",
-   "kurgu": "KG14",
+   "kurgu": "KG6",
    "kalip": "bağlam",
    "zorluk": "orta",
    "baglam": true,
    "baglam_alani": "takvim",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Takvimde alt alta gelen üç günün (aynı haftanın günü) toplamı, ortadaki gün g olmak üzere yazılacaktır.\n\nBu toplam hangi ifadeye eşittir?",
-   "ilke": "Alt alta gelen günlerin arasında 7 gün vardır.",
+   "kok": "Defne, bir ayın takviminde alt alta gelen üç günü (aynı haftanın günlerini) işaretliyor. Üç günün sayılarını topladığında 45 buluyor. Son işaretlediği günde müze gezisi vardır.\n\nMüze gezisi ayın kaçındadır?",
+   "ilke": "Takvimde alt alta gelen günler arasında 7 fark vardır; üçünün toplamı ortadakinin 3 katıdır.",
    "veri": "",
-   "sonuc": "Günler g − 7, g, g + 7'dir. Toplam (g − 7) + g + (g + 7) = 3g.",
+   "sonuc": "Ortadaki gün g ise toplam (g − 7) + g + (g + 7) = 3g olur. 3g = 45 olduğundan g = 15, son gün 15 + 7 = 22'dir.",
    "secenekler": [
-    "3g + 14",
-    "3g + 21",
-    "3g",
-    "g + 14"
+    "15",
+    "16",
+    "22",
+    "29"
    ],
    "cevap": "C",
    "celdiriciler": {
-    "A": "Yalnız sonraki haftanın 7'sini iki kez ekler, öncekini çıkarmaz.",
-    "B": "Ortadaki değil, ilk günü g alır: g + g + 7 + g + 14.",
-    "D": "Üç tane g olduğunu görmeyip yalnız eklenenleri yazar."
-   }
+    "A": "Son gün yerine ortadaki günü yazar.",
+    "B": "Alt alta günlerin arasını 7 yerine 1 gün alır.",
+    "D": "Ortadaki güne bir hafta yerine iki hafta ekler."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 89,
@@ -3787,37 +3794,38 @@
   {
    "no": 104,
    "ogrenme_ciktisi": "M.8.2.1.1 Basit cebirsel ifadeleri anlar ve farklı biçimlerde yazar.",
-   "surum": 5,
+   "surum": 6,
    "eski_no": 104,
    "kaynak": "Program M.8.2.1.1 · Basit cebirsel ifadeleri anlar ve farklı biçimlerde yazar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K8",
-   "kurgu": "KG12",
-   "kalip": "görselli+bağlam",
-   "zorluk": "kolay",
+   "kurgu": "KG15",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "oyuncak kule",
+   "baglam_alani": "lego kulesi",
    "kok_tipi": "olumlu",
    "uyaran": "görsel",
-   "kok": "Lego kulesinde fotoğraftaki kırmızı bloklar aynı yüksekliktedir ve her birinin yüksekliği k mm'dir. En üstteki sarı parçanın yüksekliği 4 mm'dir.\n\nKulenin yüksekliğini mm cinsinden veren ifade hangisidir?",
-   "ilke": "Eş blokların toplam yüksekliği, blok sayısı ile k'nin çarpımıdır.",
+   "kok": "Lego kulesinde fotoğraftaki kırmızı bloklar aynı yüksekliktedir ve her birinin yüksekliği k mm'dir. En üstteki sarı parçanın yüksekliği 4 mm'dir. Can, her parçadan bu kuledekinin 2 katı sayıda kullanıp ikinci bir kule yapıyor.\n\nİki kulenin yükseklikleri toplamı kaç mm'dir?",
+   "ilke": "Bilinmeyen nicelik harfle gösterilir; durum işlemlere çevrilir, parantez açılıp benzer terimler birleştirilir.",
    "veri": "",
-   "sonuc": "5 kırmızı blok 5k mm, sarı parça 4 mm: 5k + 4 mm.",
+   "sonuc": "İlk kule 5k + 4 mm'dir. İkinci kule 2(5k + 4) = 10k + 8 mm olur. Toplam 15k + 12 mm bulunur.",
    "gorsel_islev": "Öğrenci kırmızı blok sayısını yalnız görselden alır.",
    "gorsel": "gorseller/M8211_T104.png",
    "gorsel_istem": "A straight vertical tower of toy building bricks seen from the front: exactly 5 identical red rectangular bricks stacked one on top of another, and exactly 1 thinner yellow brick on the very top. Plain table and light background, nothing else.",
    "secenekler": [
-    "5k",
-    "4k + 5",
-    "5k + 4",
-    "9k"
+    "10k + 8",
+    "15k + 8",
+    "15k + 12",
+    "27k"
    ],
    "cevap": "C",
    "celdiriciler": {
-    "A": "Sarı parçanın yüksekliğini hesaba katmaz.",
-    "B": "Blok sayısı ile sarı parçanın yüksekliğini yer değiştirir.",
-    "D": "5k ile 4'ü benzer terim gibi toplar."
-   }
+    "A": "Yalnız ikinci kulenin yüksekliğini yazar.",
+    "B": "İlk kuledeki sarı parçayı toplama katmaz.",
+    "D": "Benzer olmayan 15k ile 12'yi birleştirir."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 105,

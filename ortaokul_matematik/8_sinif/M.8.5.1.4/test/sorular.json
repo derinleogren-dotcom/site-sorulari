@@ -1476,22 +1476,22 @@
   {
    "no": 44,
    "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 3,
+   "surum": 4,
    "eski_no": 47,
    "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K5",
-   "kurgu": "KG16",
-   "kalip": "görselli+bağlam",
+   "kurgu": "KG15",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "havuz fayansı",
+   "baglam_alani": "havuz onarımı",
    "kok_tipi": "olumlu",
    "uyaran": "tablo",
-   "kok": "Dikdörtgen bir havuzun tabanı mavi ve beyaz fayansla kaplıdır. Havuza atılan bir para rastgele bir fayansın üzerine düşer. Fayansların kapladığı alan tabloda verilmiştir.\n\nParanın beyaz fayansa düşme olasılığı ile havuzun tabanına düşme olasılığı sırasıyla kaçtır?",
-   "ilke": "Alan oranı 0 ile 1 arasındadır; tabanın tamamı 1'dir.",
+   "kok": "Bir havuzun tabanı mavi ve beyaz fayansla kaplıdır; ilk alanlar tabloda verilmiştir. Onarımda 5 m² mavi fayans sökülüp yerine beyaz fayans döşeniyor. Sonra havuza atılan para tabanın rastgele bir noktasına düşüyor.\n\nParanın beyaz fayansa düşme ve havuzun tabanına düşme olasılıkları sırasıyla kaçtır?",
+   "ilke": "Bir olayın olasılığı 0 ile 1 arasındadır (0 ve 1 dâhil); imkânsız olayın olasılığı 0, kesin olayın olasılığı 1'dir.",
    "veri": "",
-   "sonuc": "Beyaz: 60 − 45 = 15; 15/60 = 1/4. Taban: 60/60 = 1.",
+   "sonuc": "Onarımdan sonra mavi alan 45 − 5 = 40 m², beyaz alan 60 − 40 = 20 m² olur. Beyaza düşme olasılığı 20/60 = 1/3'tür. Tabana düşmek kesindir, olasılığı 1'dir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
    "gorsel": "gorseller/044_tablo.svg",
    "cizim": {
@@ -1501,17 +1501,18 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "secenekler": [
-    "1/4 ; 60",
-    "3/4 ; 1",
-    "1/3 ; 1",
-    "1/4 ; 1"
+    "1/3 ; 60",
+    "1/4 ; 1",
+    "2/3 ; 1",
+    "1/3 ; 1"
    ],
    "cevap": "D",
    "celdiriciler": {
-    "A": "Kesin olayın olasılığı yerine alanı yazar.",
-    "B": "Beyaz yerine mavi alanın payını yazar.",
-    "C": "Beyaz alanı tabana değil mavi alana böler."
-   }
+    "A": "Kesin olayın olasılığı yerine tabanın alanını yazar.",
+    "B": "Onarımı hesaba katmadan beyaz alanı 15 m² alır.",
+    "C": "Beyaz yerine mavi fayansa düşme olasılığını bulur."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 45,
@@ -2020,22 +2021,22 @@
   {
    "no": 60,
    "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 3,
+   "surum": 4,
    "eski_no": 63,
    "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K8",
    "kurgu": "KG15",
-   "kalip": "görselli+bağlam",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "sigorta raporu",
+   "baglam_alani": "kaza raporu",
    "kok_tipi": "olumlu",
    "uyaran": "belge",
-   "kok": "Bir sigorta şirketinde aynı kaza olasılığı dört çalışan tarafından rapora yazılmıştır.\n\nBu değerlerden hangisi rapordan silinmelidir?",
-   "ilke": "1'den büyük değer olasılık olamaz.",
+   "kok": "Bir sigorta şirketinde dört çalışan, aynı kazanın gerçekleşme olasılığını rapora farklı biçimlerde yazmıştır. Yönetici önce olasılık olamayacak değeri siliyor. Sonra kalan değerleri kullanarak kazanın gerçekleşmeme olasılığını buluyor.\n\nSilinen değer ile kazanın gerçekleşmeme olasılığı sırasıyla kaçtır?",
+   "ilke": "Bir olayın olasılığı 0 ile 1 arasındadır (0 ve 1 dâhil); imkânsız olayın olasılığı 0, kesin olayın olasılığı 1'dir.",
    "veri": "",
-   "sonuc": "1,03 > 1. Ötekilerin üçü de 0,03'tür.",
+   "sonuc": "1,03 sayısı 1'den büyük olduğu için silinir. Kalan 0,03, 3/100 ve %3 aynı değerdir. Gerçekleşmeme olasılığı 1 − 0,03 = 0,97'dir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
    "gorsel": "gorseller/060_belge.svg",
    "cizim": {
@@ -2045,17 +2046,18 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "secenekler": [
-    "0,03",
-    "3/100",
-    "1,03",
-    "%3"
+    "%3 ; 0,97",
+    "1,03 ; 0,03",
+    "1,03 ; 0,97",
+    "3/100 ; 0,97"
    ],
    "cevap": "C",
    "celdiriciler": {
-    "A": "0,03'ü olasılık için fazla küçük bulur.",
-    "B": "Kesrin ondalık değerinin 0,03 olduğunu görmez.",
-    "D": "Yüzde biçimini geçersiz sayar."
-   }
+    "A": "Olasılığın yüzdeyle yazılamayacağını sanır.",
+    "B": "Gerçekleşmeme olasılığı yerine gerçekleşme olasılığını yazar.",
+    "D": "Olasılığın kesirle yazılamayacağını sanır."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 61,
@@ -3284,34 +3286,35 @@
   {
    "no": 95,
    "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 3,
+   "surum": 4,
    "eski_no": 95,
    "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
-   "kurgu": "KG16",
+   "kurgu": "KG6",
    "kalip": "bağlam",
    "zorluk": "orta",
    "baglam": true,
    "baglam_alani": "dönen ışık",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Bir çemberin üzerinde dönen ışık, durduğunda yeşil yayı ya da öteki kısmı aydınlatmaktadır. Yeşil yayın merkez açısı x derecedir; ışığın yeşil yayda durma olasılığı 1 olacaktır.\n\nx kaç olmalıdır?",
-   "ilke": "Olasılık 1 için yeşil yay çemberin tamamı olmalıdır.",
+   "kok": "Bir çember üzerinde dönen ışık rastgele bir noktada durmaktadır. Çemberin yeşil yayının merkez açısı 120°'dir. Oyunu hazırlayan kişi, ışığın yeşil yayda durmasını kesin olay yapmak için bu yayı uzatacaktır.\n\nYeşil yayın merkez açısı kaç derece artırılmalıdır?",
+   "ilke": "Bir olayın olasılığı 0 ile 1 arasındadır (0 ve 1 dâhil); imkânsız olayın olasılığı 0, kesin olayın olasılığı 1'dir.",
    "veri": "",
-   "sonuc": "x/360 = 1 → x = 360.",
+   "sonuc": "Kesin olayın olasılığı 1'dir; yeşil yay çemberin tamamını, yani 360°'yi kaplamalıdır. Artış 360 − 120 = 240 derecedir.",
    "secenekler": [
-    "1",
-    "100",
+    "60",
+    "120",
     "180",
-    "360"
+    "240"
    ],
    "cevap": "D",
    "celdiriciler": {
-    "A": "Olasılık değerini açı ölçüsü olarak yazar.",
-    "B": "%100 ile açı ölçüsünü karıştırır.",
-    "C": "Yarım çemberin yeterli olduğunu sanır."
-   }
+    "A": "Yarım çemberin yeteceğini sanır: 180 − 120.",
+    "B": "Yayın ilk açısını artış miktarı olarak yazar.",
+    "C": "Yarım çemberin açısını alır, ilk yayı da çıkarmaz."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 96,
@@ -3356,7 +3359,7 @@
   {
    "no": 97,
    "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 3,
+   "surum": 4,
    "eski_no": 97,
    "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
    "duzeltme": "yenile",
@@ -3365,25 +3368,26 @@
    "kalip": "bağlam",
    "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "kitap kuponları",
+   "baglam_alani": "kitap çekilişi",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Bir sınıf, çekilişte \"kitap çıkması\" olasılığını 1'e olabildiğince yaklaştırmak ama 1 yapmamak istiyor. Kutuda 40 kupon bulunacaktır.\n\nKupon dağılımı nasıl olmalıdır?",
-   "ilke": "Olasılık 1 olmasın diye en az bir boş kupon gerekir.",
+   "kok": "Çekiliş kutusunda 28 kitap kuponu ve 12 boş kupon vardır. Öğrenciler bazı boş kuponların yerine birer kitap kuponu koyacaktır. Kitap çıkma olasılığının 1'e olabildiğince yaklaşmasını ama 1 olmamasını istiyorlar.\n\nKaç boş kupon değiştirilmelidir?",
+   "ilke": "Bir olayın olasılığı 0 ile 1 arasındadır (0 ve 1 dâhil); imkânsız olayın olasılığı 0, kesin olayın olasılığı 1'dir.",
    "veri": "",
-   "sonuc": "39/40 = 0,975 < 1; daha büyüğü yalnız 40/40 = 1'dir.",
+   "sonuc": "Kutuda her zaman 40 kupon vardır. Olasılığın 1 olmaması için en az 1 boş kupon kalmalıdır. 12 − 1 = 11 kupon değiştirilince olasılık 39/40 olur.",
    "secenekler": [
-    "20 kitap, 20 boş",
-    "40 kitap, 0 boş",
-    "39 kitap, 1 boş",
-    "1 kitap, 39 boş"
+    "1",
+    "8",
+    "11",
+    "12"
    ],
    "cevap": "C",
    "celdiriciler": {
-    "A": "1/2'yi 1'e yakın değer sanır.",
-    "B": "40/40'ın 1 olduğunu, koşulu bozduğunu görmez.",
-    "D": "Kitap ile boş kuponu karıştırır."
-   }
+    "A": "Değiştirilecek kupon yerine kutuda kalacak boş kupon sayısını yazar.",
+    "B": "1'e en yakın olasılığı 0,9 sanıp 36 kitap kuponunda durur.",
+    "D": "Bütün boş kuponları değiştirir, olayı kesin yapar."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 98,
@@ -3871,22 +3875,22 @@
   {
    "no": 112,
    "ogrenme_ciktisi": "M.8.5.1.4 Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar.",
-   "surum": 3,
+   "surum": 4,
    "eski_no": 112,
    "kaynak": "Program M.8.5.1.4 · Olasılık değerinin 0 ile 1 arasında (0 ve 1 dâhil) olduğunu anlar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
-   "kurgu": "KG3",
-   "kalip": "grafikli+bağlam",
+   "kurgu": "KG15",
+   "kalip": "bağlam+grafikli",
    "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "dağcı kampları",
+   "baglam_alani": "dağ tırmanışı",
    "kok_tipi": "olumlu",
    "uyaran": "grafik",
-   "kok": "Bir dağcının zirveye ulaşma olasılığı kamplara göre grafikte verilmiştir. Zirveye ulaşamama olasılığı 1. kamptan 3. kampa kadar ne kadar azalmıştır?\n\nBu azalış kaçtır?",
-   "ilke": "Ulaşamama olasılığı 1 − p ile bulunur.",
+   "kok": "Bir dağcının zirveye ulaşma olasılığı, bulunduğu kampa göre grafikte verilmiştir. Dağcı, 1. kamptaki ve 3. kamptaki zirveye ulaşamama olasılıklarını ayrı ayrı hesaplayıp karşılaştırıyor.\n\nZirveye ulaşamama olasılığı 1. kamptan 3. kampa kadar ne kadar azalmıştır?",
+   "ilke": "Bir olayın gerçekleşme ve gerçekleşmeme olasılıklarının toplamı 1'dir.",
    "veri": "",
-   "sonuc": "1. kamp: 1 − 0,35 = 0,65; 3. kamp: 1 − 0,80 = 0,20. 0,65 − 0,20 = 0,45.",
+   "sonuc": "Ulaşamama olasılığı 1. kampta 1 − 0,35 = 0,65, 3. kampta 1 − 0,80 = 0,20'dir. Azalış 0,65 − 0,20 = 0,45'tir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
    "gorsel": "gorseller/112_cizgi.svg",
    "cizim": {
@@ -3903,10 +3907,11 @@
    ],
    "cevap": "C",
    "celdiriciler": {
-    "A": "Son ulaşamama olasılığını yazar.",
-    "B": "İlk ulaşma olasılığını yazar.",
-    "D": "Zirveye ulaşma olasılığının son değerini yazar."
-   }
+    "A": "3. kamptaki ulaşamama olasılığını azalış sanır.",
+    "B": "1. kamptaki ulaşma olasılığını yanıt olarak yazar.",
+    "D": "3. kamptaki ulaşma olasılığını yanıt olarak yazar."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 113,

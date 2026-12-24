@@ -49,21 +49,21 @@
   {
    "no": 2,
    "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
-   "kurgu": "KG5",
-   "kalip": "görselli+bağlam",
-   "zorluk": "kolay",
+   "kurgu": "KG15",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "fotokopi",
+   "baglam_alani": "fotokopi büyütmesi",
    "kok_tipi": "olumlu",
    "uyaran": "belge",
-   "kok": "Fotokopi makinesinde kısa kenarı √50 cm olan bir resim, tek düğmeyle bir kez büyütülüyor.\n\nÇıkan resmin kısa kenarı kaç santimetredir?",
-   "ilke": "√a · √b = √(a · b).",
+   "kok": "Fotokopi makinesindeki düğme, basılan resmin her kenarını belgede yazan sayıyla çarparak büyütüyor. Kenarları √50 cm ve √98 cm olan dikdörtgen biçimli bir resim bu düğmeyle bir kez büyütülüyor.\n\nÇıkan resmin alanı kaç santimetrekaredir?",
+   "ilke": "Kareköklü sayılar çarpılırken kök içleri çarpılır, katsayılar kendi arasında çarpılır: √a · √b = √(a · b).",
    "veri": "",
-   "sonuc": "√50 · √2 = √100 = 10 cm.",
+   "sonuc": "Kısa kenar √50 · √2 = √100 = 10 cm, uzun kenar √98 · √2 = √196 = 14 cm olur. Alan 10 · 14 = 140 cm² bulunur.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
    "gorsel": "gorseller/002_belge.svg",
    "cizim": {
@@ -73,36 +73,37 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "secenekler": [
-    "10",
-    "√52",
-    "100",
-    "50"
+    "140",
+    "196",
+    "280",
+    "4900"
    ],
    "cevap": "A",
    "celdiriciler": {
-    "B": "Çarpma yerine kök içlerini toplar: 50 + 2.",
-    "C": "√100 yazar ama 100'ün karekökünü almaz.",
-    "D": "√50 · √2 işleminde yalnız ilk sayının kök içini yazar."
-   }
+    "B": "Büyüyen resmi kenarı 14 cm olan kare sanır.",
+    "C": "Kenarları √2 yerine 2 ile çarpar: 70 · 4.",
+    "D": "√50 · √98 çarpımında karekök almaz: 50 · 98."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 3,
    "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
-   "kurgu": "KG17",
-   "kalip": "görselli+bağlam",
-   "zorluk": "kolay",
+   "kurgu": "KG5",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "elektrik",
+   "baglam_alani": "cihaz etiketi",
    "kok_tipi": "olumlu",
    "uyaran": "belge",
-   "kok": "Bir elektrik teknisyeni, cihaza uygulanan gerilimi (volt) √P · √R işlemiyle buluyor.\n\nEtiketi verilen cihazın gerilimi kaç volttur?",
-   "ilke": "√P · √R = √(P · R).",
+   "kok": "Bir elektrik teknisyeni, cihaza uygulanan gerilimi (volt) √P · √R işlemiyle buluyor. Etiketi verilen cihazın yerine, direnci aynı ama gücü 4 kat olan yeni bir cihaz takılıyor.\n\nYeni cihazın gerilimi kaç volttur?",
+   "ilke": "Kareköklü sayılar çarpılırken kök içleri çarpılır, katsayılar kendi arasında çarpılır: √a · √b = √(a · b).",
    "veri": "",
-   "sonuc": "√75 · √12 = √900 = 30 volt.",
+   "sonuc": "Yeni güç 4 · 75 = 300 watt, direnç 12 ohm'dur. √300 · √12 = √3600 = 60 volt bulunur.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
    "gorsel": "gorseller/003_belge.svg",
    "cizim": {
@@ -112,44 +113,45 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "secenekler": [
-    "√87",
-    "87",
-    "900",
-    "30"
+    "√312",
+    "30",
+    "34",
+    "60"
    ],
    "cevap": "D",
    "celdiriciler": {
-    "A": "Güç ile direnci çarpmak yerine toplar, karekök içinde bırakır.",
-    "B": "Kök içlerini toplayıp karekökü de yok sayar.",
-    "C": "75 · 12 çarpımını bulur, karekökünü almaz."
-   }
+    "A": "Kök içlerini çarpmak yerine toplar: 300 + 12.",
+    "B": "Gücün değiştiğini hesaba katmaz: √75 · √12.",
+    "C": "Gerilimin 4 volt arttığını sanır: 30 + 4."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 4,
    "mantik": "K5",
-   "kalip": "",
+   "kalip": "bağlam",
    "zorluk": "orta",
    "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Çarpım tablosunda her hücreye, satır ve sütun başındaki sayıların çarpımı yazılacaktır.\n\n√2 satırındaki boş hücrelere soldan sağa hangileri yazılır?",
+   "kok": "Çarpım tablosunda her hücreye, satır ve sütun başındaki sayıların çarpımı yazılacaktır; bazı hücreler boştur. Ege, √2 satırındaki iki boş hücreyi dolduruyor. Sonra bulduğu bu iki sayıyı birbiriyle çarpıyor.\n\nEge'nin bulduğu son sayı hangisidir?",
    "secenekler": [
-    "√5; √8",
-    "√6; 3√2",
-    "6; 12",
-    "√6; 2√3"
+    "2√10",
+    "3√2",
+    "6√3",
+    "6√2"
    ],
    "cevap": "D",
-   "ilke": "√a · √b = √(a · b).",
+   "ilke": "Kareköklü sayılar çarpılırken kök içleri çarpılır, katsayılar kendi arasında çarpılır: √a · √b = √(a · b).",
    "veri": "",
-   "sonuc": "√2 · √3 = √6; √2 · √6 = √12 = 2√3.",
+   "sonuc": "√2 · √3 = √6 ve √2 · √6 = √12 yazılır. √6 · √12 = √72 = √(36 · 2) = 6√2 bulunur.",
    "celdiriciler": {
-    "A": "Kök içlerini çarpmak yerine toplar: 2 + 3 ve 2 + 6.",
-    "B": "√6'yı doğru bulur, √12'yi 2√3 yerine 3√2 diye sadeleştirir.",
-    "C": "Kök içlerini çarpar ama karekök işaretini yazmaz."
+    "A": "Hücrelere çarpım yerine toplam yazar: √5 · √8.",
+    "B": "Son adımda kök içlerini toplar: √(6 + 12) = √18.",
+    "C": "İkinci hücreye √12 yerine √18 yazar."
    },
    "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 3,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G04.png",
    "cizim": {
     "tur": "tablo",
@@ -158,7 +160,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "çarpım tablosu",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 5,
@@ -202,29 +207,29 @@
   {
    "no": 6,
    "mantik": "K6",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Eşleştirme oyununda soldaki çarpma kartları, sağdaki sonuç kartlarıyla birleştirilecektir.\n\nSoldaki kartlar yukarıdan aşağıya hangi sonuçlarla eşleşir?",
+   "kok": "Eşleştirme oyununda soldaki çarpma kartları, sağdaki sonuç kartlarıyla birleştiriliyor. İkinci turda soldaki her kartta ikinci çarpanın kök içindeki sayısı 4 ile çarpılıyor, sonuç kartları da yenileniyor.\n\nYukarıdan aşağıya yeni sonuçlar hangisidir?",
    "secenekler": [
-    "10, 9, 6, 7",
     "10, 9, 12, 7",
-    "9, 10, 12, 7",
-    "10, 9, 12, 49"
+    "20, 18, 24, 14",
+    "40, 36, 48, 28",
+    "20, 18, 12, 14"
    ],
    "cevap": "B",
-   "ilke": "√a · √b = √(a · b); a√b · c√d = a · c · √(b · d).",
+   "ilke": "Kareköklü sayılar çarpılırken kök içleri çarpılır, katsayılar kendi arasında çarpılır: √a · √b = √(a · b).",
    "veri": "",
-   "sonuc": "√5 · √20 = √100 = 10; √3 · √27 = √81 = 9; 3√2 · 2√2 = 6 · 2 = 12; √7 · √7 = 7.",
+   "sonuc": "√4 = 2 olduğundan her çarpım 2 katına çıkar. İlk sonuçlar 10, 9, 12, 7'dir. Yeni sonuçlar 20, 18, 24, 14 olur.",
    "celdiriciler": {
-    "A": "3√2 · 2√2 işleminde yalnız katsayıları çarpar, √2 · √2 = 2 çarpanını unutur.",
-    "C": "√100 ile √81'in yerini değiştirerek ilk iki sonucu karıştırır.",
-    "D": "√7 · √7 işleminin sonucunu 7 · 7 = 49 olarak yazar."
+    "A": "Kök içindeki değişikliği hesaba katmaz.",
+    "C": "Kök içi gibi sonucun da 4 katına çıktığını sanır.",
+    "D": "Katsayılı üçüncü kartın değişmediğini düşünür."
    },
    "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 3,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G06.png",
    "cizim": {
     "tur": "şema",
@@ -233,7 +238,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG5",
+   "baglam_alani": "eşleştirme oyunu",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 7,
@@ -308,29 +316,29 @@
   {
    "no": 9,
    "mantik": "K4",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Dikdörtgenler prizması biçimindeki bir kutunun ayrıt uzunlukları birim cinsinden üzerine yazılmıştır.\n\nKutunun hacmi kaç birimküptür?",
+   "kok": "Dikdörtgenler prizması biçimindeki bir kutunun ayrıt uzunlukları birim cinsinden üzerine yazılmıştır. Üretici, kutunun her ayrıtını √2 ile çarparak aynı biçimde daha büyük bir kutu yapıyor.\n\nYeni kutunun hacmi kaç birimküptür?",
    "secenekler": [
-    "6",
-    "11",
-    "36",
-    "√11"
+    "12√2",
+    "6√2",
+    "12",
+    "48"
    ],
    "cevap": "A",
-   "ilke": "Hacim üç ayrıtın çarpımıdır.",
+   "ilke": "Kareköklü sayılar çarpılırken kök içleri çarpılır, katsayılar kendi arasında çarpılır: √a · √b = √(a · b).",
    "veri": "",
-   "sonuc": "Hacim = √6 · √3 · √2 = √36 = 6 birimküp.",
+   "sonuc": "İlk hacim √3 · √2 · √6 = √36 = 6'dır. Üç ayrıt da √2 ile çarpılınca hacim √2 · √2 · √2 = 2√2 katına çıkar: 6 · 2√2 = 12√2.",
    "celdiriciler": {
-    "B": "Kök içindeki sayıları toplar: 6 + 3 + 2 = 11.",
-    "C": "Kök içlerini çarpar, 36'nın karekökünü almaz.",
-    "D": "Kök içlerini toplayıp sonucu karekök içinde bırakır."
+    "B": "Yalnız bir ayrıtın √2 ile çarpıldığını düşünür.",
+    "C": "Yalnız iki ayrıtın √2 ile çarpıldığını düşünür.",
+    "D": "Ayrıtları √2 yerine 2 ile çarpar: 6 · 8."
    },
    "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 3,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G09.png",
    "cizim": {
     "tur": "şema",
@@ -339,7 +347,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG5",
+   "baglam_alani": "kutu büyütme",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 10,
@@ -447,29 +458,29 @@
   {
    "no": 13,
    "mantik": "K4",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir düzenleme programında alanı 16 cm² olan kare biçimli fotoğrafın her kenarı √2 ile çarpılarak fotoğraf büyütülüyor.\n\nBüyütülen fotoğrafın alanı kaç santimetrekare olur?",
+   "kok": "Bir düzenleme programında \"büyüt\" düğmesine her basışta kare fotoğrafın kenarı √2 ile çarpılıyor. Çizimde, alanı 16 cm² olan fotoğrafın ilk büyütülmesi gösterilmiştir. Kullanıcı düğmeye bir kez daha basıyor.\n\nFotoğrafın alanı son durumda kaç santimetrekare olur?",
    "secenekler": [
-    "16√2",
     "32",
-    "4√2",
-    "64"
+    "64",
+    "128",
+    "256"
    ],
    "cevap": "B",
-   "ilke": "Kenar √2 ile çarpılırsa alan (√2)² = 2 ile çarpılır.",
+   "ilke": "Kareköklü sayılar çarpılırken kök içleri çarpılır, katsayılar kendi arasında çarpılır: √a · √b = √(a · b).",
    "veri": "",
-   "sonuc": "Kenar 4 → 4√2. Alan = 4√2 · 4√2 = 16 · 2 = 32 cm².",
+   "sonuc": "Kenar 4 · √2 · √2 = 4 · 2 = 8 cm olur. Alan 8 · 8 = 64 cm² bulunur; her basışta alan 2 katına çıkar.",
    "celdiriciler": {
-    "A": "Alanı kenar gibi yalnız bir kez √2 ile çarpar.",
-    "C": "Yeni kenar uzunluğu olan 4√2'yi alan diye yazar.",
-    "D": "Her kenarı √2 yerine 2 ile çarpar: 8 · 8."
+    "A": "Yalnız ilk büyütmeyi hesaplar: 16 · 2.",
+    "C": "Düğmeye üç kez basıldığını düşünür.",
+    "D": "Kenarı her basışta √2 yerine 2 ile çarpar: 16 · 16."
    },
    "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 3,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G13.png",
    "cizim": {
     "tur": "şema",
@@ -478,26 +489,29 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG5",
+   "baglam_alani": "fotoğraf büyütme",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 14,
    "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K12",
    "kurgu": "KG14",
-   "kalip": "görselli+bağlam",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "baglam": true,
    "baglam_alani": "kâğıt boyları",
    "kok_tipi": "olumlu",
    "uyaran": "tablo",
-   "kok": "Kâğıt boylarında bir sonraki boyun kısa kenarı hep aynı sayıyla çarpılarak bulunuyor. Tablodaki ölçüler yaklaşıktır.\n\nA2 kâğıdının kısa kenarı yaklaşık kaç santimetredir?",
-   "ilke": "Her adımda çarpan √2'dir.",
+   "kok": "Kâğıt boylarında bir sonraki boyun kısa kenarı hep aynı sayıyla çarpılarak bulunuyor. Bir kâğıdın uzun kenarı da kendi kısa kenarının aynı sayıyla çarpımına eşittir. Tablodaki ölçüler yaklaşıktır.\n\nA2 kâğıdının alanı yaklaşık kaç santimetrekaredir?",
+   "ilke": "Kareköklü sayılar çarpılırken kök içleri çarpılır, katsayılar kendi arasında çarpılır: √a · √b = √(a · b).",
    "veri": "",
-   "sonuc": "15 · √2 = 15√2 ve 15√2 · √2 = 30'dur. A2 için 30 · √2 = 30√2 cm.",
+   "sonuc": "Çarpan √2'dir. A2'nin kısa kenarı 30√2 cm, uzun kenarı 30√2 · √2 = 60 cm olur. Alan 30√2 · 60 = 1800√2 cm² bulunur.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
    "gorsel": "gorseller/014_tablo.svg",
    "cizim": {
@@ -507,17 +521,18 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "secenekler": [
-    "45",
-    "30√3",
-    "60",
-    "30√2"
+    "1800",
+    "900√2",
+    "3600",
+    "1800√2"
    ],
    "cevap": "D",
    "celdiriciler": {
-    "A": "Ölçülerin 15'er arttığını sanır: 30 + 15.",
-    "B": "Çarpanın her adımda √2, √3 diye değiştiğini sanır.",
-    "C": "Bir adımda 2 katına çıktığını düşünür: 30 · 2."
-   }
+    "A": "Kısa kenardaki √2 çarpanını yazmayı unutur.",
+    "B": "A2 yerine A3 kâğıdının alanını bulur: 30 · 30√2.",
+    "C": "Uzun kenarı kısa kenarın 2 katı sanır."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 15,
@@ -553,29 +568,29 @@
   {
    "no": 16,
    "mantik": "K13",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ali, Elif ve Can (soldan sağa) kareköklü sayılarla yaptıkları işlemleri konuşma balonlarında gösteriyor.\n\nİşlemi doğru yapanlar kimlerdir?",
+   "kok": "Ali, Elif ve Can (soldan sağa) kareköklü sayılarla yaptıkları işlemleri konuşma balonlarında gösteriyor; işlemlerden biri yanlıştır. Öğretmen yanlış sonucu düzelttiriyor ve üç doğru sonucun çarpılmasını istiyor.\n\nBulunması gereken çarpım hangisidir?",
    "secenekler": [
-    "Yalnız Ali",
-    "Elif ve Can",
-    "Ali, Elif ve Can",
-    "Ali ve Can"
+    "12",
+    "24√6",
+    "216√6",
+    "72√6"
    ],
    "cevap": "D",
-   "ilke": "Her işlem √a · √b = √(ab), √a ÷ √b = √(a ÷ b) ile kontrol edilir.",
+   "ilke": "Kareköklü sayılar çarpılırken kök içleri çarpılır, katsayılar kendi arasında çarpılır: √a · √b = √(a · b).",
    "veri": "",
-   "sonuc": "√2 · √8 = √16 = 4 (Ali doğru). √18 ÷ √2 = √9 = 3 (Elif yanlış). 2√3 · 3√2 = 6√6 (Can doğru).",
+   "sonuc": "Elif yanılır; √18 ÷ √2 = √9 = 3 olmalıdır. 4 · 3 · 6√6 = 72√6 bulunur.",
    "celdiriciler": {
-    "A": "2√3 · 3√2 işleminde 6√6 sonucunu yanlış sanır.",
-    "B": "√9'un 3'e eşit olduğunu gözden kaçırır, Ali'yi de eler.",
-    "C": "Elif'in √9 yerine 9 yazdığını fark etmez."
+    "A": "Can'ın sonucunu çarpıma katmaz: 4 · 3.",
+    "B": "Yanılan Elif'in sonucunu çarpıma katmaz: 4 · 6√6.",
+    "C": "Elif'in 9 sonucunu düzeltmeden kullanır."
    },
    "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 3,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G16.png",
    "cizim": {
     "tur": "şema",
@@ -584,34 +599,37 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG4",
+   "baglam_alani": "sınıfta işlem",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 17,
    "mantik": "K9",
-   "kalip": "",
+   "kalip": "bağlam",
    "zorluk": "orta",
    "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kontrol listesindeki dört eşitlikten doğru olanlar D, yanlış olanlar Y sütununda işaretlenecektir.\n\nListe yukarıdan aşağıya hangi harflerle doldurulur?",
+   "kok": "Kontrol listesindeki dört eşitlikten doğru olanlar D, yanlış olanlar Y sütununda işaretlenecektir. Listeyi hatasız dolduran Melis, yanlış bulduğu eşitliğin sağ tarafını silip doğru sonucu yazıyor.\n\nİşaretlerin sırası ve Melis'in yazdığı sonuç hangisidir?",
    "secenekler": [
-    "D, Y, Y, D",
-    "D, D, D, D",
-    "D, D, Y, D",
-    "Y, D, Y, D"
+    "D, Y, Y, D; 12",
+    "D, D, Y, D; 5√2",
+    "D, D, Y, D; 12",
+    "D, D, Y, Y; 12"
    ],
    "cevap": "C",
-   "ilke": "Her eşitlik çarpma ve bölme kurallarıyla kontrol edilir.",
+   "ilke": "Kareköklü sayılar çarpılırken kök içleri çarpılır, katsayılar kendi arasında çarpılır: √a · √b = √(a · b).",
    "veri": "",
-   "sonuc": "√5 · √5 = 5 (D); √12 ÷ √3 = √4 = 2 (D); 3√2 · 2√2 = 6 · 2 = 12 (Y); √50 ÷ √2 = 5 (D).",
+   "sonuc": "√12 ÷ √3 = √4 = 2 ve √50 ÷ √2 = √25 = 5 doğrudur. 3√2 · 2√2 = 6 · 2 = 12 olduğundan üçüncü eşitlik yanlıştır.",
    "celdiriciler": {
-    "A": "√12 ÷ √3 sonucunu √4 yerine 4 bulup eşitliği yanlış sayar.",
-    "B": "3√2 · 2√2 işleminde √2'lerin çarpımını unutup 6√2'yi doğru sayar.",
-    "D": "√5 · √5 çarpımını 25 sanarak ilk satıra Y yazar."
+    "A": "√12 ÷ √3 sonucunu karekök almadan 4 bulur.",
+    "B": "Yanlış satırda çarpmak yerine katsayıları toplar.",
+    "D": "√50 ÷ √2 sonucunu karekök almadan 25 bulur."
    },
    "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 3,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G17.png",
    "cizim": {
     "tur": "tablo",
@@ -620,34 +638,37 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG4",
+   "baglam_alani": "kontrol listesi",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 18,
    "mantik": "K12",
-   "kalip": "görselli",
-   "zorluk": "zor",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Ağacın tepesindeki kutudan başlanıyor. Kutudaki eşitlik doğruysa D, yanlışsa Y yolundan bir alttaki kutuya geçiliyor.\n\nYolculuk hangi numaralı çıkışta biter?",
+   "kok": "Ağacın tepesindeki kutudan başlanıyor. Kutudaki eşitlik doğruysa D, yanlışsa Y yolundan bir alttaki kutuya geçiliyor. Sude hiç yanılmıyor; Bartu ise yalnız ikinci kutuda yanılıyor.\n\nSude ile Bartu'nun ulaştığı çıkışların numaraları toplamı kaçtır?",
    "secenekler": [
     "1",
-    "3",
     "4",
+    "5",
     "6"
    ],
    "cevap": "C",
-   "ilke": "Her kutudaki işlem çarpma ve bölme kurallarıyla kontrol edilir.",
+   "ilke": "Kareköklü sayılar bölünürken kök içleri bölünür, katsayılar kendi arasında bölünür: √a ÷ √b = √(a ÷ b).",
    "veri": "",
-   "sonuc": "√3 · √12 = 6 (D) → √20 ÷ √5 = 4 (Y, sonuç 2) → √45 ÷ √5 = 9 (Y, sonuç 3) → 4. çıkış.",
+   "sonuc": "√20 ÷ √5 = 2 ve √45 ÷ √5 = 3 olduğundan Sude D, Y, Y yoluyla 4'e ulaşır. Bartu D, D, D yoluyla 1'e ulaşır. 4 + 1 = 5 olur.",
    "celdiriciler": {
-    "A": "√20 ÷ √5 işleminde √4 yerine 4 bulup D yoluna sapar.",
-    "B": "√45 ÷ √5 işleminin sonucunu √9 yerine 9 kabul eder.",
-    "D": "√36'yı 6'ya eşitlemeyip en baştan Y yoluna girer."
+    "A": "Yalnız Bartu'nun ulaştığı çıkışı yazar.",
+    "B": "Yalnız Sude'nin ulaştığı çıkışı yazar.",
+    "D": "2√5 · √5 = 10 eşitliğini yanlış sayar: 4 + 2."
    },
    "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 3,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G18.png",
    "cizim": {
     "tur": "şema",
@@ -656,7 +677,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG5",
+   "baglam_alani": "eşitlik ağacı",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 19,
@@ -803,29 +827,29 @@
   {
    "no": 23,
    "mantik": "K9",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Akış şemasında √6 sayısı önce √3 ile çarpılıyor, bulunan sayı √2'ye bölünüyor.\n\nBoş kutulara soldan sağa hangi sayılar yazılır?",
+   "kok": "Akış şemasında ilk kutudaki sayı önce √3 ile çarpılıyor, bulunan sayı √2'ye bölünüyor. Duru, ilk kutudaki √6'yı silip yerine √24 yazıyor ve soru işaretli iki kutuyu yeniden dolduruyor.\n\nDuru'nun boş kutulara soldan sağa yazdığı sayılar hangisidir?",
    "secenekler": [
+    "6√2 ve 6",
     "3√2 ve 3",
-    "√9 ve √7",
-    "2√3 ve √6",
-    "3√2 ve 9"
+    "6√2 ve 36",
+    "12√2 ve 12"
    ],
    "cevap": "A",
-   "ilke": "√a · √b = √(ab); √a ÷ √b = √(a ÷ b).",
+   "ilke": "Kareköklü sayılar çarpılırken kök içleri çarpılır, katsayılar kendi arasında çarpılır: √a · √b = √(a · b).",
    "veri": "",
-   "sonuc": "√6 · √3 = √18 = 3√2; 3√2 ÷ √2 = 3.",
+   "sonuc": "√24 · √3 = √72 = 6√2 olur. 6√2 ÷ √2 = 6 bulunur.",
    "celdiriciler": {
-    "B": "Çarpmada kök içlerini toplar, bölmede çıkarır: √9 ve √7.",
-    "C": "√18'i 9 · 2 yerine yanlış ayırıp 2√3 bulur ve devam eder.",
-    "D": "√9'un karekökünü almadan son kutuya 9 yazar."
+    "B": "İlk kutudaki değişikliği hesaba katmaz, √6 ile başlar.",
+    "C": "Bölme sonunda √36'nın karekökünü almaz.",
+    "D": "Kök içi 4 katına çıkınca sonucun da 4 katına çıktığını sanır."
    },
    "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 3,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G23.png",
    "cizim": {
     "tur": "şema",
@@ -834,34 +858,37 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG5",
+   "baglam_alani": "akış şeması",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 24,
    "mantik": "K7",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "K, L, M ve N kartlarının değerleri √n biçimine getirilip karşılaştırılacaktır.\n\nKartların küçükten büyüğe sırası hangisidir?",
+   "kok": "K, L, M ve N kartlarının değerleri √n biçimine getirilip karşılaştırılacaktır. Öğretmen K kartındaki √5 yerine √10 yazıyor, öteki kartları değiştirmiyor.\n\nKartların küçükten büyüğe yeni sırası hangisidir?",
    "secenekler": [
-    "K, N, M, L",
     "N, K, M, L",
-    "N, M, K, L",
-    "L, M, K, N"
+    "N, M, L, K",
+    "K, L, M, N",
+    "M, K, L, N"
    ],
    "cevap": "B",
-   "ilke": "Her kart √n biçiminde yazılarak karşılaştırılır.",
+   "ilke": "Kareköklü sayılar bölünürken kök içleri bölünür, katsayılar kendi arasında bölünür: √a ÷ √b = √(a ÷ b).",
    "veri": "",
-   "sonuc": "K = √10, L = √15, M = 2√3 = √12, N = √8 → N < K < M < L.",
+   "sonuc": "K = √2 · √10 = √20 olur. L = √15, M = 2√3 = √12, N = √8'dir. 8 < 12 < 15 < 20 olduğundan sıra N, M, L, K bulunur.",
    "celdiriciler": {
-    "A": "√2 · √5 çarpımını √7 sayarak K'yi en küçük yapar.",
-    "C": "2√3'te 2'nin karesini almaz, M'yi √6 sanır.",
-    "D": "Sıralamayı ters yönde, büyükten küçüğe yapar."
+    "A": "K kartındaki değişikliği hesaba katmaz: √10.",
+    "C": "Kartları büyükten küçüğe doğru sıralar.",
+    "D": "Bölmelerde kök içlerini çıkarır: L = √28, N = √35."
    },
    "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 3,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.4/M8134_G24.png",
    "cizim": {
     "tur": "şema",
@@ -870,7 +897,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG5",
+   "baglam_alani": "işlem kartları",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 25,
@@ -1978,33 +2008,34 @@
   {
    "no": 57,
    "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
-   "kurgu": "KG15",
+   "kurgu": "KG6",
    "kalip": "bağlam",
-   "zorluk": "kolay",
+   "zorluk": "orta",
    "baglam": true,
    "baglam_alani": "kapı paspası",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Kapı paspası, eni 3√5 dm ve boyu 2√10 dm olan bir dikdörtgendir.\n\nPaspasın alanı kaç desimetrekaredir?",
-   "ilke": "a√b · c√d = a · c · √(b · d).",
+   "kok": "Dikdörtgen biçimli bir kapı paspasının eni 3√5 dm, boyu 2√10 dm'dir. Üretici, alanı bu paspasla aynı olan ama eni 5√2 dm olan yeni bir dikdörtgen paspas yapacaktır.\n\nYeni paspasın boyu kaç desimetredir?",
+   "ilke": "Kareköklü sayılar bölünürken kök içleri bölünür, katsayılar kendi arasında bölünür: √a ÷ √b = √(a ÷ b).",
    "veri": "",
-   "sonuc": "3√5 · 2√10 = 6√50 = 6 · 5√2 = 30√2 dm².",
+   "sonuc": "Alan 3√5 · 2√10 = 6√50 = 30√2 dm²'dir. 30√2 ÷ 5√2 = 6 dm bulunur.",
    "secenekler": [
-    "5√15",
-    "30√2",
-    "6√15",
-    "30√5"
+    "5√2",
+    "6",
+    "6√2",
+    "30"
    ],
    "cevap": "B",
    "celdiriciler": {
-    "A": "Katsayıları da kök içlerini de toplar.",
-    "C": "Katsayıları çarpar, kök içlerini toplar.",
-    "D": "√50'yi 5√2 yerine 5√5 diye sadeleştirir."
-   }
+    "A": "Yeni paspası kare sanır, boyu ene eşit alır.",
+    "C": "Yalnız katsayıları böler, √2'leri sadeleştirmez.",
+    "D": "Yalnız √2'leri sadeleştirir, 30'u 5'e bölmez."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 58,
@@ -2338,33 +2369,34 @@
   {
    "no": 67,
    "ogrenme_ciktisi": "M.8.1.3.4 Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.3.4 · Kareköklü ifadelerde çarpma ve bölme işlemlerini yapar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
-   "kurgu": "KG12",
+   "kurgu": "KG5",
    "kalip": "bağlam",
-   "zorluk": "kolay",
+   "zorluk": "orta",
    "baglam": true,
    "baglam_alani": "zar oyunu",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Bir zar oyununda piyon, üzerinde √96 yazan kareden yola çıkıyor. Geçtiği ilk karede sayısı √2'ye, ikinci karede √3'e bölünüyor.\n\nPiyonun sayısı sonunda kaç olur?",
-   "ilke": "√a ÷ √b = √(a ÷ b).",
+   "kok": "Bir zar oyununda piyon, üzerinde √96 yazan kareden yola çıkıyor. Piyonun sayısı geçtiği ilk karede √2'ye, ikinci karede √3'e bölünüyor; üçüncü karede ise √2 ile çarpılıyor.\n\nPiyonun sayısı üçüncü kareden sonra kaç olur?",
+   "ilke": "Kareköklü sayılar bölünürken kök içleri bölünür, katsayılar kendi arasında bölünür: √a ÷ √b = √(a ÷ b).",
    "veri": "",
-   "sonuc": "√96 ÷ √2 = √48; √48 ÷ √3 = √16 = 4.",
+   "sonuc": "√96 ÷ √2 = √48, √48 ÷ √3 = √16 = 4 olur. 4 · √2 = 4√2 bulunur.",
    "secenekler": [
-    "12",
-    "√91",
-    "16",
-    "4"
+    "4",
+    "16√2",
+    "√93",
+    "4√2"
    ],
    "cevap": "D",
    "celdiriciler": {
-    "A": "İkinci karede √3'e bölmek yerine √3 ile çarpar.",
-    "B": "Kök içlerinden sırayla 2 ve 3'ü çıkarır.",
-    "C": "√16'nın karekökünü almadan bırakır."
-   }
+    "A": "Üçüncü karedeki çarpmayı yapmaz.",
+    "B": "√16'nın karekökünü almadan 16 yazar.",
+    "C": "Bölme yerine çıkarma, çarpma yerine toplama yapar."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 68,

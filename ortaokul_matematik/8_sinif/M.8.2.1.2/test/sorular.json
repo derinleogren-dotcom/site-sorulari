@@ -10,22 +10,22 @@
   {
    "no": 1,
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
-   "surum": 4,
+   "surum": 5,
    "eski_no": 1,
    "kaynak": "Program M.8.2.1.2 · Cebirsel ifadelerin çarpımını yapar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
-   "kurgu": "KG15",
-   "kalip": "görselli+bağlam",
-   "zorluk": "kolay",
+   "kurgu": "KG5",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "baglam": true,
    "baglam_alani": "üzüm bağı",
    "kok_tipi": "olumlu",
    "uyaran": "belge",
-   "kok": "Üzüm bağındaki asmaların dikim planı belgede verilmiştir. Bütün sıralarda aynı sayıda asma vardır.\n\nBağdaki asma sayısını gösteren ifade hangisidir?",
-   "ilke": "Dağılma özelliği: x, parantezdeki iki terimle de çarpılır.",
+   "kok": "Üzüm bağındaki asmaların dikim planı belgede verilmiştir. Bütün sıralarda aynı sayıda asma vardır. Bağın kenarından yol geçeceği için plan uygulanmadan önce sıraların 3'ü iptal ediliyor, sıralardaki asma sayısı ise değişmiyor.\n\nBağa dikilecek asma sayısını gösteren ifade hangisidir?",
+   "ilke": "İki ifade çarpılırken birincinin her terimi ikincinin her terimiyle çarpılır, sonra benzer terimler birleştirilir.",
    "veri": "",
-   "sonuc": "x sıra ve her sırada x + 7 asma: x(x + 7) = x² + 7x.",
+   "sonuc": "Sıra sayısı x − 3 olur. (x − 3)(x + 7) = x<sup>2</sup> + 7x − 3x − 21 = x<sup>2</sup> + 4x − 21 bulunur.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
    "gorsel": "gorseller/001_belge.svg",
    "cizim": {
@@ -35,17 +35,18 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "secenekler": [
-    "8x",
-    "x² + 7x",
-    "2x + 7",
-    "x² + 7"
+    "x<sup>2</sup> + 7x − 3",
+    "x<sup>2</sup> + 4x − 21",
+    "x<sup>2</sup> + 10x + 21",
+    "x<sup>2</sup> − 4x − 21"
    ],
    "cevap": "B",
    "celdiriciler": {
-    "A": "x · x çarpımını x alıp 7x ile toplar.",
-    "C": "Sıra sayısı ile sıradaki asma sayısını çarpmak yerine toplar.",
-    "D": "x'i yalnız ilk terimle çarpar, 7 ile çarpmaz."
-   }
+    "A": "3 sıra yerine yalnız 3 asma çıkarır.",
+    "C": "Sıra sayısını 3 azaltmak yerine 3 artırır.",
+    "D": "7x − 3x farkının işaretini ters yazar."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 2,
@@ -210,34 +211,35 @@
   {
    "no": 6,
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
-   "surum": 4,
+   "surum": 5,
    "eski_no": 4,
    "kaynak": "Program M.8.2.1.2 · Cebirsel ifadelerin çarpımını yapar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
    "kurgu": "KG6",
-   "kalip": "",
-   "zorluk": "kolay",
-   "baglam": false,
-   "baglam_alani": "",
+   "kalip": "bağlam",
+   "zorluk": "orta",
+   "baglam": true,
+   "baglam_alani": "silinen sayı",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "2x · (x − ■) çarpımının sonucu 2x² − 14x olarak bulunmuştur.\n\n■ yerine hangi sayı yazılmıştır?",
-   "ilke": "2x · ■ çarpımı 14x olmalıdır.",
+   "kok": "2x · (x − ■) çarpımının sonucu 2x<sup>2</sup> − 14x olarak bulunmuştur. Aynı sayı bu kez (x + ■)(x − 2) çarpımındaki kutuya yazılıyor. Çarpım yapılıp benzer terimler birleştiriliyor.\n\nİkinci sonuçta x'in katsayısı kaçtır?",
+   "ilke": "İki ifade çarpılırken birincinin her terimi ikincinin her terimiyle çarpılır, sonra benzer terimler birleştirilir.",
    "veri": "",
-   "sonuc": "2 · ■ = 14 olduğundan ■ = 7. Sağlama: 2x(x − 7) = 2x² − 14x.",
+   "sonuc": "2x · ■ = 14x olduğundan ■ = 7'dir. (x + 7)(x − 2) = x<sup>2</sup> − 2x + 7x − 14 = x<sup>2</sup> + 5x − 14 olur. Katsayı 5'tir.",
    "secenekler": [
-    "7",
-    "12",
-    "14",
-    "28"
+    "5",
+    "9",
+    "10",
+    "12"
    ],
    "cevap": "A",
    "celdiriciler": {
-    "B": "14'ü 2'ye bölmek yerine 2 çıkarır.",
-    "C": "Sonuçtaki katsayıyı aynen yazar, 2 ile çarpıldığını unutur.",
-    "D": "14'ü 2'ye bölmek yerine 2 ile çarpar."
-   }
+    "B": "−2x terimini +2x alıp 7 ile 2'yi toplar.",
+    "C": "■ sayısını 14 − 2 = 12 bulur: 12 − 2.",
+    "D": "■ sayısını 14 alır: 14 − 2."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 7,
@@ -1861,34 +1863,35 @@
   {
    "no": 51,
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
-   "surum": 4,
+   "surum": 5,
    "eski_no": 53,
    "kaynak": "Program M.8.2.1.2 · Cebirsel ifadelerin çarpımını yapar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K8",
-   "kurgu": "KG7",
+   "kurgu": "KG6",
    "kalip": "bağlam",
-   "zorluk": "kolay",
+   "zorluk": "orta",
    "baglam": true,
    "baglam_alani": "terim kartları",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Bir oyunda oyuncu, üzerinde terim yazan iki kart çekip çarpıyor.\n\nÇarpımı −12x² olan kart çifti hangisidir?",
-   "ilke": "Katsayılar çarpılır, x · x = x² olur.",
+   "kok": "Bir oyunda oyuncu, üzerinde terim yazan iki kart çekip çarpıyor. Sonra çarpıma 5x<sup>2</sup> ekliyor. Kerem bu işlemlerin sonunda −7x<sup>2</sup> elde etmiştir.\n\nKerem hangi iki kartı çekmiş olabilir?",
+   "ilke": "İki ifade çarpılırken birincinin her terimi ikincinin her terimiyle çarpılır, sonra benzer terimler birleştirilir.",
    "veri": "",
-   "sonuc": "−3x · 4x = −12x².",
+   "sonuc": "Kartların çarpımı −7x<sup>2</sup> − 5x<sup>2</sup> = −12x<sup>2</sup> olmalıdır. −3x · 4x = −12x<sup>2</sup> olduğundan bu iki kart uygundur.",
    "secenekler": [
     "6x ve −2",
-    "−3x ve 4",
+    "−2x ve x",
     "3x ve 4x",
     "−3x ve 4x"
    ],
    "cevap": "D",
    "celdiriciler": {
-    "A": "x'li terimin bir kez çarpıldığını gözden kaçırır; çarpım −12x'tir.",
-    "B": "4'ün yanında x olmadığını görmez; çarpım −12x'tir.",
-    "C": "İşareti denetlemez; çarpım +12x² olur."
-   }
+    "A": "−12 katsayısına bakar, çarpımda x<sup>2</sup> olmadığını görmez.",
+    "B": "5x<sup>2</sup> terimini çıkarmak yerine −7x<sup>2</sup>'ye ekler: −2x<sup>2</sup>.",
+    "C": "Çarpımın işaretine bakmaz, 12x<sup>2</sup> bulur."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 52,
@@ -2221,37 +2224,38 @@
   {
    "no": 61,
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
-   "surum": 4,
+   "surum": 5,
    "eski_no": 58,
    "kaynak": "Program M.8.2.1.2 · Cebirsel ifadelerin çarpımını yapar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K8",
-   "kurgu": "KG12",
-   "kalip": "görselli+bağlam",
-   "zorluk": "kolay",
+   "kurgu": "KG15",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "baglam": true,
    "baglam_alani": "kareli kumaş",
    "kok_tipi": "olumlu",
    "uyaran": "görsel",
-   "kok": "Kumaşçı, bir topun üzerindeki deseni sayıyor. Fotoğraftaki kareli kumaş parçasında her küçük karenin kenarı x cm'dir.\n\nParçanın alanı kaç cm²'dir?",
-   "ilke": "Kenarlar 5x ve 3x'tir.",
+   "kok": "Fotoğraftaki kareli kumaş parçasında her küçük karenin kenarı x cm'dir. Kumaşçı bu parçadan iki tanesini üst üste bindirmeden yan yana dikip örtü yapıyor. Örtünün köşesindeki küçük karelerden biri lekeli olduğu için kesilip atılıyor.\n\nKalan örtünün alanı kaç cm²'dir?",
+   "ilke": "İki ifade çarpılırken birincinin her terimi ikincinin her terimiyle çarpılır, sonra benzer terimler birleştirilir.",
    "veri": "",
-   "sonuc": "5x · 3x = 15x² cm².",
+   "sonuc": "Bir parçada 5 · 3 = 15 küçük kare vardır ve alanı 15x<sup>2</sup>'dir. İki parça 30x<sup>2</sup> eder. Kesilen kare x<sup>2</sup> olduğundan 29x<sup>2</sup> kalır.",
    "gorsel_islev": "Öğrenci satır ve sütunlardaki kare sayısını yalnız görselden alır.",
    "gorsel": "gorseller/M8212_T061.png",
    "gorsel_istem": "A flat rectangular piece of fabric seen straight from above made of exactly 15 identical large squares in 3 rows and 5 columns, alternating plain red and plain white like a checkerboard, on a wooden table.",
    "secenekler": [
-    "8x²",
-    "16x²",
-    "15x",
-    "15x²"
+    "14x<sup>2</sup>",
+    "29x",
+    "31x<sup>2</sup>",
+    "29x<sup>2</sup>"
    ],
    "cevap": "D",
    "celdiriciler": {
-    "A": "Satır ve sütun sayılarını toplar: 3 + 5.",
-    "B": "Bir satır ve bir sütundaki karelerin toplamının 2 katını alır: 2 · (3 + 5) = 16.",
-    "C": "x · x çarpımını x yazar."
-   }
+    "A": "Kareyi iki parçalı örtüden değil, tek parçadan çıkarır.",
+    "B": "x · x çarpımını x<sup>2</sup> yerine x yazar.",
+    "C": "Kesilen karenin alanını çıkarmak yerine ekler."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 62,
@@ -2296,34 +2300,35 @@
   {
    "no": 63,
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
-   "surum": 4,
+   "surum": 5,
    "eski_no": 62,
    "kaynak": "Program M.8.2.1.2 · Cebirsel ifadelerin çarpımını yapar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K10",
    "kurgu": "KG4",
-   "kalip": "uzun şıklı",
-   "zorluk": "kolay",
-   "baglam": false,
-   "baglam_alani": "",
+   "kalip": "bağlam",
+   "zorluk": "orta",
+   "baglam": true,
+   "baglam_alani": "iki dikdörtgenin alanı",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Sude, (2x)(3x) çarpımını 6x olarak bulmuştur.\n\nSude'nin sonucu nasıl düzeltilmelidir?",
-   "ilke": "Katsayılar çarpılır, değişkenler çarpılınca üsler toplanır.",
+   "kok": "Sude, kenarları 2x ve 3x cm olan dikdörtgenin alanını 6x cm² bulmuştur. Aynı hatayla kenarları 4x ve 2x cm olan dikdörtgenin alanına da 8x cm² yazıyor. Öğretmeni iki sonucu düzeltip alanları toplamasını istiyor.\n\nSude'nin bulması gereken toplam alan kaç cm²'dir?",
+   "ilke": "İki ifade çarpılırken birincinin her terimi ikincinin her terimiyle çarpılır, sonra benzer terimler birleştirilir.",
    "veri": "",
-   "sonuc": "2 · 3 = 6 ve x · x = x²; sonuç 6x²'dir.",
+   "sonuc": "2x · 3x = 6x<sup>2</sup> ve 4x · 2x = 8x<sup>2</sup> olur. Toplam 6x<sup>2</sup> + 8x<sup>2</sup> = 14x<sup>2</sup> cm² bulunur.",
    "secenekler": [
-    "İki terim benzer olduğundan sonuç 5x yazılmalıdır.",
-    "x · x çarpımı x² olduğundan sonuç 6x² yazılmalıdır.",
-    "x'ler sadeleşeceğinden sonuç 6 yazılmalıdır.",
-    "2 ile 3 toplanacağından sonuç 5x² yazılmalıdır."
+    "14x",
+    "14x<sup>2</sup>",
+    "14x<sup>4</sup>",
+    "11x<sup>2</sup>"
    ],
    "cevap": "B",
    "celdiriciler": {
-    "A": "Çarpma yerine toplama yapar.",
-    "C": "Çarpmada değişkenlerin birbirini götürdüğünü sanır.",
-    "D": "Üssü düzeltir ama katsayıları toplar."
-   }
+    "A": "Hatayı düzeltmeden 6x ile 8x'i toplar.",
+    "C": "Benzer terimleri toplarken üsleri de toplar.",
+    "D": "Çarpımda katsayıları toplar: 5x<sup>2</sup> + 6x<sup>2</sup>."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 64,
@@ -3088,37 +3093,38 @@
   {
    "no": 84,
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
-   "surum": 4,
+   "surum": 5,
    "eski_no": 84,
    "kaynak": "Program M.8.2.1.2 · Cebirsel ifadelerin çarpımını yapar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
-   "kurgu": "KG16",
-   "kalip": "görselli+bağlam",
-   "zorluk": "kolay",
+   "kurgu": "KG15",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "baglam": true,
    "baglam_alani": "hediye paketi",
    "kok_tipi": "olumlu",
    "uyaran": "görsel",
-   "kok": "Yan yüzleri dikdörtgen olan bir hediye paketinin fotoğraftaki ön yüzüne, 4 eş kare etiket yan yana hiç boşluk kalmadan yapıştırılınca ön yüz tam kaplanıyor. Bir etiketin kenarı 2x cm'dir.\n\nÖn yüzün alanı kaç cm²'dir?",
-   "ilke": "Etiketin alanı 2x · 2x = 4x²'dir.",
+   "kok": "Hediye paketinin fotoğraftaki ön yüzüne, 4 eş kare etiket yan yana hiç boşluk kalmadan yapıştırılınca ön yüz tam kaplanıyor. Bir etiketin kenarı 2x cm'dir. Her etiketin ortasında, kenarı x cm olan kare biçimli bir baskı vardır.\n\nÖn yüzün baskısız kalan alanı kaç cm²'dir?",
+   "ilke": "İki ifade çarpılırken birincinin her terimi ikincinin her terimiyle çarpılır, sonra benzer terimler birleştirilir.",
    "veri": "",
-   "sonuc": "4 · 4x² = 16x² cm². Kenarlarla: 8x · 2x = 16x².",
+   "sonuc": "Bir etiketin alanı (2x)<sup>2</sup> = 4x<sup>2</sup>, baskının alanı x<sup>2</sup>'dir. Bir etikette 3x<sup>2</sup> baskısız kalır. 4 · 3x<sup>2</sup> = 12x<sup>2</sup> bulunur.",
    "gorsel_islev": "Öğrenci etiketlerin tek sıra hâlinde dizildiğini görselde doğrular.",
    "gorsel": "gorseller/M8212_T084.png",
    "gorsel_istem": "A long low gift box seen straight from the front, its front face completely covered by exactly 4 identical square labels side by side in one row, in four different pastel colours, with a small ribbon bow on top. Labels are blank.",
    "secenekler": [
-    "8x",
-    "16x²",
-    "8x²",
-    "16x"
+    "4x<sup>2</sup>",
+    "12x<sup>2</sup>",
+    "15x<sup>2</sup>",
+    "20x<sup>2</sup>"
    ],
    "cevap": "B",
    "celdiriciler": {
-    "A": "Uzun kenarı bulup alan diye yazar.",
-    "C": "2x · 2x çarpımını 2x² alır: 4 · 2x².",
-    "D": "2x · 2x çarpımını 4x alır: 4 · 4x."
-   }
+    "A": "(2x)<sup>2</sup> yerine 2x<sup>2</sup> alır: 4 · (2x<sup>2</sup> − x<sup>2</sup>).",
+    "C": "Dört baskı yerine yalnız bir baskı çıkarır.",
+    "D": "Baskıların alanını çıkarmak yerine ekler."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 85,
@@ -3563,37 +3569,38 @@
   {
    "no": 97,
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
-   "surum": 4,
+   "surum": 5,
    "eski_no": 97,
    "kaynak": "Program M.8.2.1.2 · Cebirsel ifadelerin çarpımını yapar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
    "kurgu": "KG15",
-   "kalip": "görselli+bağlam",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "kitap dolabı",
+   "baglam_alani": "kitap dolapları",
    "kok_tipi": "olumlu",
    "uyaran": "görsel",
-   "kok": "Kütüphanenin yeni bölümüne fotoğraftaki dolaptan x tane alınacaktır. Dolabın her rafına x + 9 kitap konabiliyor.\n\nYeni bölüme en çok kaç kitap yerleştirilebilir?",
-   "ilke": "Raf sayısı 5 · x'tir.",
+   "kok": "Kütüphanenin yeni bölümüne fotoğraftaki dolaptan x tane alınması planlanmıştır. Dolabın her rafına x + 9 kitap konabiliyor. Bütçe yetmediği için dolapların 2'si alınmıyor.\n\nYeni bölüme en çok kaç kitap yerleştirilebilir?",
+   "ilke": "İki ifade çarpılırken birincinin her terimi ikincinin her terimiyle çarpılır, sonra benzer terimler birleştirilir.",
    "veri": "",
-   "sonuc": "5x(x + 9) = 5x² + 45x kitap.",
+   "sonuc": "Dolapta 5 raf vardır; x − 2 dolapta 5(x − 2) raf olur. 5(x − 2)(x + 9) = 5(x<sup>2</sup> + 7x − 18) = 5x<sup>2</sup> + 35x − 90 bulunur.",
    "gorsel_islev": "Öğrenci dolaptaki raf sayısını yalnız görselden alır.",
    "gorsel": "gorseller/M8212_T097.png",
    "gorsel_istem": "A tall empty bookcase seen straight from the front with exactly 5 open horizontal shelf compartments stacked vertically, single column, no books, light wood, plain wall.",
    "secenekler": [
-    "5x² + 45x",
-    "5x² + 9",
-    "5x + 45",
-    "x² + 9x"
+    "5x<sup>2</sup> + 35x − 90",
+    "5x<sup>2</sup> + 45x − 2",
+    "5x<sup>2</sup> + 55x + 90",
+    "5x<sup>2</sup> + 7x − 18"
    ],
    "cevap": "A",
    "celdiriciler": {
-    "B": "5x'i yalnız x ile çarpar.",
-    "C": "Yalnız bir dolaptaki kitapları hesaplar.",
-    "D": "Bir dolapta 5 raf olduğunu hesaba katmaz."
-   }
+    "B": "2 dolap yerine yalnız 2 kitap çıkarır.",
+    "C": "Dolap sayısını 2 azaltmak yerine 2 artırır.",
+    "D": "5 ile yalnız ilk terimi çarpar."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 98,
@@ -3638,34 +3645,35 @@
   {
    "no": 99,
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
-   "surum": 4,
+   "surum": 5,
    "eski_no": 99,
    "kaynak": "Program M.8.2.1.2 · Cebirsel ifadelerin çarpımını yapar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K8",
    "kurgu": "KG4",
-   "kalip": "",
-   "zorluk": "kolay",
-   "baglam": false,
-   "baglam_alani": "",
+   "kalip": "bağlam",
+   "zorluk": "orta",
+   "baglam": true,
+   "baglam_alani": "değer vererek denetleme",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "5x · (2x − 1) çarpımını zihinden yapan Lale, x = 2 vererek sonucunu denetliyor.\n\nLale'nin sonucu doğruysa denetimde hangi değeri bulması gerekir?",
-   "ilke": "Çarpım ve sonucu, x'in aynı değeri için eşit olmalıdır.",
+   "kok": "Lale, 5x · (2x − 1) çarpımını zihinden yapıp sonucu 10x<sup>2</sup> − x olarak yazıyor. Denetlemek için hem çarpımda hem de yazdığı sonuçta x yerine 2 koyuyor ve iki değerin farklı çıktığını görüyor.\n\nBu iki değer arasındaki fark kaçtır?",
+   "ilke": "İki ifade çarpılırken birincinin her terimi ikincinin her terimiyle çarpılır, sonra benzer terimler birleştirilir.",
    "veri": "",
-   "sonuc": "5 · 2 · (4 − 1) = 30. Açılım 10x² − 5x = 40 − 10 = 30.",
+   "sonuc": "Çarpımın değeri 10 · 3 = 30'dur. Yazılan sonucun değeri 10 · 4 − 2 = 38'dir. Fark 38 − 30 = 8 olur.",
    "secenekler": [
-    "10",
-    "19",
-    "30",
-    "39"
+    "2",
+    "4",
+    "8",
+    "38"
    ],
    "cevap": "C",
    "celdiriciler": {
-    "A": "5x² − 5x bulur: 20 − 10 = 10.",
-    "B": "x² yerine x yazar: 10 · 2 − 1 = 19.",
-    "D": "Yalnız ilk terimi çarpar: 10 · 4 − 1 = 39."
-   }
+    "A": "Yazılan sonucu çarpım yerine 10x<sup>2</sup> = 40 ile karşılaştırır.",
+    "B": "x yerine 2 değil, 1 koyar: 9 − 5.",
+    "D": "Fark yerine yazılan sonucun değerini verir."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 100,

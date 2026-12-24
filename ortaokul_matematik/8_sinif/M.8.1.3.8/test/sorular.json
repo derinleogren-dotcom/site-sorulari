@@ -10,21 +10,21 @@
   {
    "no": 1,
    "ogrenme_ciktisi": "M.8.1.3.8 Gerçek sayıları tanır, rasyonel ve irrasyonel sayılarla ilişkilendirir.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.3.8 · Gerçek sayıları tanır, rasyonel ve irrasyonel sayılarla ilişkilendirir. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K8",
-   "kurgu": "KG15",
-   "kalip": "görselli+bağlam",
-   "zorluk": "kolay",
+   "kurgu": "KG5",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "alışveriş merkezi",
+   "baglam_alani": "asansör düğmeleri",
    "kok_tipi": "olumlu",
    "uyaran": "belge",
-   "kok": "Bir alışveriş merkezinin asansöründeki kat düğmeleri belgede gösterilmiştir.\n\nDüğmelerdeki sayıların hepsini içeren en dar küme hangisidir?",
-   "ilke": "En dar küme, fazladan sayı türü içermeyendir.",
+   "kok": "Bir alışveriş merkezinin asansöründeki kat düğmeleri belgede gösterilmiştir. Yapılan tadilatta 2. ve 3. katların arasına bir ara kat açılıyor ve asansöre üzerinde 2,5 yazan yeni bir düğme ekleniyor.\n\nDüğmelerdeki sayıların hepsini içeren en dar küme bu değişiklikle nasıl değişir?",
+   "ilke": "En dar küme aranırken sayı önce sadeleştirilir; sırayla doğal, tam, rasyonel ya da irrasyonel olup olmadığına bakılır.",
    "veri": "",
-   "sonuc": "−3, −2 ve −1 doğal sayı değildir ama tam sayıdır; bütün düğmeler ℤ kümesindedir.",
+   "sonuc": "İlk düğmelerde negatif tam sayılar da vardır; en dar küme ℤ'dir. 2,5 = 5/2 tam sayı değil, rasyoneldir. Yeni en dar küme ℚ olur.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
    "gorsel": "gorseller/001_belge.svg",
    "cizim": {
@@ -34,44 +34,45 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "secenekler": [
-    "ℤ",
-    "ℕ",
-    "ℝ",
-    "ℚ"
+    "ℤ iken ℚ olur.",
+    "ℕ iken ℚ olur.",
+    "ℤ iken 𝕀 olur.",
+    "ℤ olarak kalır."
    ],
    "cevap": "A",
    "celdiriciler": {
-    "B": "Zemin katın altındaki negatif sayıları gözden kaçırır.",
-    "C": "En dar küme yerine en geniş sayı kümesini seçer.",
-    "D": "Bütün sayıları içeren ama tam sayı olmayanları da kapsayan kümeyi seçer."
-   }
+    "B": "Otopark katlarındaki negatif sayıları doğal sayı sayar.",
+    "C": "Virgüllü yazılan 2,5 sayısını irrasyonel sanır.",
+    "D": "2,5 iki tam sayı arasında olduğu için tam sayı sayar."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 2,
    "mantik": "K2",
-   "kalip": "görselli",
-   "zorluk": "kolay",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Şemada sayılar ait oldukları kümelerin içine yazılmıştır. Soru işareti ℤ kümesinin içinde, ℕ kümesinin dışındadır.\n\nSoru işaretinin yerine hangi sayı yazılabilir?",
+   "kok": "Şemada sayılar ait oldukları kümelerin içine yazılmıştır. Soru işaretinin yerine, bulunduğu bölgeye uygun bir sayı yazılacaktır. Bu sayının karesi 20'den küçük olacak ve şemada bulunan sayılar yeniden kullanılmayacaktır.\n\nSoru işaretinin yerine kaç farklı sayı yazılabilir?",
    "secenekler": [
+    "2",
     "3",
-    "−5",
-    "1/2",
-    "√2"
+    "4",
+    "8"
    ],
    "cevap": "B",
-   "ilke": "ℤ'de olup ℕ'de olmayan sayılar negatif tam sayılardır.",
+   "ilke": "En dar küme aranırken sayı önce sadeleştirilir; sırayla doğal, tam, rasyonel ya da irrasyonel olup olmadığına bakılır.",
    "veri": "",
-   "sonuc": "−5 bir tam sayıdır ama doğal sayı değildir.",
+   "sonuc": "Bölgede doğal sayı olmayan tam sayılar bulunur. Karesi 20'den küçük olanlar −1, −2, −3 ve −4'tür. −3 şemada olduğundan 3 sayı kalır.",
    "celdiriciler": {
-    "A": "3'ün doğal sayı olduğunu gözden kaçıran öğrenci bunu seçer.",
-    "C": "Kesirleri tam sayı sanan öğrenci bunu seçer.",
-    "D": "İrrasyonel sayıları tam sayı sanan öğrenci bunu seçer."
+    "A": "(−4)<sup>2</sup> = 16 olduğunu gözden kaçırıp −4'ü dışarıda bırakır.",
+    "C": "Şemada yazılı olan −3'ü de yeniden sayar.",
+    "D": "0, 1, 2, 3 ve 4 doğal sayılarını da katar."
    },
    "ogrenme_ciktisi": "M.8.1.3.8 Gerçek sayıları tanır, rasyonel ve irrasyonel sayılarla ilişkilendirir.",
-   "surum": 3,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.8/M8138_G02.png",
    "cizim": {
     "tur": "şema",
@@ -80,7 +81,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.8 · Gerçek sayıları tanır, rasyonel ve irrasyonel sayılarla ilişkilendirir. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG13",
+   "baglam_alani": "küme şeması",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 3,
@@ -188,29 +192,29 @@
   {
    "no": 6,
    "mantik": "K5",
-   "kalip": "",
+   "kalip": "bağlam",
    "zorluk": "orta",
    "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Tablodaki her sayı için ℚ ya da 𝕀 sütunlarından yalnız biri işaretlenecektir.\n\n𝕀 sütununda hangi sayıların satırı işaretlenir?",
+   "kok": "Tablodaki her sayı için ℚ ya da 𝕀 sütunlarından yalnız biri işaretlenecektir. Tabloyu doğru dolduran Kerem, 𝕀 sütununda işaretlediği sayıyı kendisiyle çarpıyor. Sonucu, tablodaki tek tam sayının değeriyle topluyor.\n\nKerem'in bulduğu toplam kaçtır?",
    "secenekler": [
-    "Yalnız √11",
-    "0,121212… ve √11",
-    "√49 ve √11",
-    "0,121212…, −8/3 ve √11"
+    "18",
+    "29",
+    "60",
+    "128"
    ],
    "cevap": "A",
-   "ilke": "Devirli ondalık sayılar ve tam kare sayıların karekökleri rasyoneldir.",
+   "ilke": "İki tam sayının oranı olarak yazılabilen sayı rasyonel, yazılamayan sayı irrasyoneldir.",
    "veri": "",
-   "sonuc": "0,121212… = 12/99 (ℚ); √49 = 7 (ℚ); −8/3 (ℚ); √11 tam kare olmadığından 𝕀.",
+   "sonuc": "Tek irrasyonel sayı √11'dir ve √11 · √11 = 11 olur. Tablodaki tek tam sayı √49 = 7'dir. 11 + 7 = 18 bulunur.",
    "celdiriciler": {
-    "B": "Devirli ondalık sayıları irrasyonel sanan öğrenci bunu seçer.",
-    "C": "Kök içeren her sayıyı irrasyonel sanan öğrenci bunu seçer.",
-    "D": "Negatif kesirleri ve devirli sayıları irrasyonel sanan öğrenci bunu seçer."
+    "B": "√11 · √11 çarpımını 2 · 11 = 22 alır.",
+    "C": "√49 yerine kökün içindeki 49'u toplar.",
+    "D": "√11 · √11 çarpımını 11 · 11 = 121 alır."
    },
    "ogrenme_ciktisi": "M.8.1.3.8 Gerçek sayıları tanır, rasyonel ve irrasyonel sayılarla ilişkilendirir.",
-   "surum": 3,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.8/M8138_G06.png",
    "cizim": {
     "tur": "tablo",
@@ -219,7 +223,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.8 · Gerçek sayıları tanır, rasyonel ve irrasyonel sayılarla ilişkilendirir. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "sayı türü tablosu",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 7,
@@ -371,60 +378,61 @@
   {
    "no": 11,
    "ogrenme_ciktisi": "M.8.1.3.8 Gerçek sayıları tanır, rasyonel ve irrasyonel sayılarla ilişkilendirir.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.3.8 · Gerçek sayıları tanır, rasyonel ve irrasyonel sayılarla ilişkilendirir. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
-   "kurgu": "KG6",
-   "kalip": "",
-   "zorluk": "kolay",
-   "baglam": false,
-   "baglam_alani": "",
+   "kurgu": "KG15",
+   "kalip": "bağlam",
+   "zorluk": "orta",
+   "baglam": true,
+   "baglam_alani": "masa tablası",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "0,45 sayısının rasyonel olduğunu göstermek için sayı, en sade a/b kesri biçiminde yazılıyor.\n\na + b toplamı kaçtır?",
-   "ilke": "Sonlu ondalık sayılar paydası 10'un kuvveti olan kesirlerdir.",
+   "kok": "Bir marangoz, kenar uzunlukları 0,45 m ve 1,2 m olan dikdörtgen bir tablanın çevresine bant yapıştıracaktır. Gereken bandın metre cinsinden uzunluğunu en sade a/b kesri biçiminde yazıyor. (a ve b doğal sayıdır.)\n\na + b toplamı kaçtır?",
+   "ilke": "İki tam sayının oranı olarak yazılabilen sayı rasyonel, yazılamayan sayı irrasyoneldir.",
    "veri": "",
-   "sonuc": "0,45 = 45/100 = 9/20; 9 + 20 = 29.",
+   "sonuc": "Çevre 2 · (0,45 + 1,2) = 3,3 m'dir. 3,3 = 33/10 en sade biçimdedir. 33 + 10 = 43 bulunur.",
    "secenekler": [
-    "29",
-    "49",
-    "65",
-    "145"
+    "43",
+    "53",
+    "77",
+    "133"
    ],
    "cevap": "A",
    "celdiriciler": {
-    "B": "4/45 gibi rakamları pay ile paydaya dağıtır.",
-    "C": "Yalnız paydayı sadeleştirir: 45 + 20.",
-    "D": "Kesri sadeleştirmeden 45 + 100 yapar."
-   }
+    "B": "İki kenarı toplayıp 2 ile çarpmaz: 1,65 = 33/20.",
+    "C": "Çevre yerine alanı bulur: 0,54 = 27/50.",
+    "D": "3,3 sayısının paydasına 10 yerine 100 yazar."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 12,
    "mantik": "K5",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Altı karttan her biri, üzerindeki sayının türüne göre ℚ ya da 𝕀 kutusuna atılacaktır.\n\n𝕀 kutusuna hangi kartlar atılır?",
+   "kok": "Altı kart, üzerindeki sayının türüne göre ℚ ya da 𝕀 kutusuna atılacaktır. Oyundan önce √0,4 kartı çıkarılıp yerine √0,04 kartı konuyor. ℚ kutusuna atılan her kart 3 puan, 𝕀 kutusuna atılan her kart 1 puan kazandırıyor.\n\nBütün kartları doğru atan bir oyuncu kaç puan alır?",
    "secenekler": [
-    "√16, √20 ve √0,4",
-    "√20, π ve 22/7",
-    "√20 ve π",
-    "√20, π ve √0,4"
+    "8",
+    "10",
+    "12",
+    "14"
    ],
    "cevap": "D",
-   "ilke": "Ondalık açılımı devirsiz ve sonsuz olan sayılar irrasyoneldir.",
+   "ilke": "İki tam sayının oranı olarak yazılabilen sayı rasyonel, yazılamayan sayı irrasyoneldir.",
    "veri": "",
-   "sonuc": "√16 = 4, 0,7 ve 22/7 rasyoneldir. √20, π ve √0,4 irrasyoneldir (0,4 bir ondalık sayının karesi değildir).",
+   "sonuc": "√16 = 4, 0,7, 22/7 ve √0,04 = 0,2 rasyoneldir; √20 ve π irrasyoneldir. 4 · 3 + 2 · 1 = 14 puan alır.",
    "celdiriciler": {
-    "A": "Kök içeren her kartı irrasyonel sanan öğrenci bunu seçer.",
-    "B": "22/7'yi π'ye eşit sanıp irrasyonel sanan öğrenci bunu seçer.",
-    "C": "√0,4'ü 0,2 sanan öğrenci bunu seçer."
+    "A": "0,7 dışındaki bütün kartları irrasyonel sayar.",
+    "B": "22/7 ile √0,04 kartlarını da irrasyonel sayar.",
+    "C": "√0,04 kartını √0,4 gibi irrasyonel sayar."
    },
    "ogrenme_ciktisi": "M.8.1.3.8 Gerçek sayıları tanır, rasyonel ve irrasyonel sayılarla ilişkilendirir.",
-   "surum": 3,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.8/M8138_G12.png",
    "cizim": {
     "tur": "şema",
@@ -433,7 +441,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.8 · Gerçek sayıları tanır, rasyonel ve irrasyonel sayılarla ilişkilendirir. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG5",
+   "baglam_alani": "kart atma oyunu",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 13,
@@ -611,21 +622,21 @@
   {
    "no": 18,
    "ogrenme_ciktisi": "M.8.1.3.8 Gerçek sayıları tanır, rasyonel ve irrasyonel sayılarla ilişkilendirir.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.3.8 · Gerçek sayıları tanır, rasyonel ve irrasyonel sayılarla ilişkilendirir. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K2",
-   "kurgu": "KG8",
-   "kalip": "grafikli+bağlam",
+   "kurgu": "KG15",
+   "kalip": "bağlam+grafikli",
    "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "yelkenli",
+   "baglam_alani": "yelken şeridi",
    "kok_tipi": "olumlu",
    "uyaran": "grafik",
-   "kok": "Dört kare biçimli yelkenin alanları sütun grafiğinde gösterilmiştir.\n\nKenar uzunluğu irrasyonel olan yelkenler hangileridir?",
-   "ilke": "Kare alanının karekökü tam bulunamıyorsa kenar irrasyoneldir.",
+   "kok": "Dört kare biçimli yelkenin alanları sütun grafiğinde gösterilmiştir. Kenar uzunluğu rasyonel olan yelkenlerin bütün kenarlarına şerit dikilecektir. Kenarı irrasyonel olan yelkenler ise olduğu gibi bırakılacaktır.\n\nBu iş için toplam kaç metre şerit gerekir?",
+   "ilke": "İki tam sayının oranı olarak yazılabilen sayı rasyonel, yazılamayan sayı irrasyoneldir.",
    "veri": "",
-   "sonuc": "√6 ve √8 irrasyoneldir. √9 = 3 ve √12,25 = 3,5 m'dir.",
+   "sonuc": "√9 = 3 ve √12,25 = 3,5 rasyoneldir; √6 ve √8 irrasyoneldir. Lodos 12 m, Yunus 14 m şerit ister. Toplam 26 m'dir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
    "gorsel": "gorseller/018_sutun.svg",
    "cizim": {
@@ -635,17 +646,18 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "secenekler": [
-    "Martı ve Poyraz",
-    "Yalnız Martı",
-    "Lodos ve Yunus",
-    "Martı ve Yunus"
+    "26",
+    "38",
+    "42",
+    "85"
    ],
    "cevap": "A",
    "celdiriciler": {
-    "B": "√8'i 4 sanıp 8'i tam kareler arasına koyar.",
-    "C": "Kenarı rasyonel olanları seçer: √9 = 3 ve √12,25 = 3,5.",
-    "D": "Ondalık yazıldığı için √12,25'in tam çıkmayacağını sanır."
-   }
+    "B": "√6 değerini 6 ÷ 2 = 3 alıp Martı'yı da katar.",
+    "C": "√8 değerini 8 ÷ 2 = 4 alıp Poyraz'ı da katar.",
+    "D": "Alanları kenar uzunluğu sanıp toplamlarını 4 ile çarpar."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 19,
@@ -681,21 +693,21 @@
   {
    "no": 20,
    "ogrenme_ciktisi": "M.8.1.3.8 Gerçek sayıları tanır, rasyonel ve irrasyonel sayılarla ilişkilendirir.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.3.8 · Gerçek sayıları tanır, rasyonel ve irrasyonel sayılarla ilişkilendirir. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K2",
-   "kurgu": "KG7",
-   "kalip": "görselli+bağlam",
-   "zorluk": "kolay",
+   "kurgu": "KG15",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "meteoroloji",
+   "baglam_alani": "sıcaklık kaydı",
    "kok_tipi": "olumlu",
    "uyaran": "tablo",
-   "kok": "Bir meteoroloji istasyonunun altı saatlik sıcaklık kaydı tabloya yazılmıştır.\n\nTablodaki sıcaklıklardan kaçı doğal sayı olmayan bir tam sayıdır?",
-   "ilke": "Doğal sayı olmayan tam sayılar negatif tam sayılardır.",
+   "kok": "Bir meteoroloji istasyonunun altı saatlik sıcaklık kaydı tabloya yazılmıştır. Görevli önce doğal sayı olmayan tam sayıları, sonra tam sayı olmayan rasyonel sayıları kendi arasında topluyor. Ardından büyük toplamdan küçük toplamı çıkarıyor.\n\nGörevlinin bulduğu fark kaçtır?",
+   "ilke": "En dar küme aranırken sayı önce sadeleştirilir; sırayla doğal, tam, rasyonel ya da irrasyonel olup olmadığına bakılır.",
    "veri": "",
-   "sonuc": "Yalnız −4 ve −1 bu koşula uyar. 0 ile 3 doğal sayıdır, −2,5 ile 1,5 tam sayı değildir.",
+   "sonuc": "Doğal sayı olmayan tam sayılar −4 ve −1, toplamları −5'tir. Tam sayı olmayanlar −2,5 ve 1,5, toplamları −1'dir. −1 − (−5) = 4 bulunur.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
    "gorsel": "gorseller/020_tablo.svg",
    "cizim": {
@@ -705,17 +717,18 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "secenekler": [
-    "1",
-    "2",
-    "3",
-    "4"
+    "−6",
+    "4",
+    "6",
+    "6,5"
    ],
    "cevap": "B",
    "celdiriciler": {
-    "A": "−4 ile −1'den yalnız birini sayar.",
-    "C": "0'ı da doğal sayı olmayan tam sayılara katar.",
-    "D": "Ondalık yazılan −2,5'i ve 0'ı da sayar."
-   }
+    "A": "Farkı almak yerine −5 ile −1'i toplar.",
+    "C": "−2,5 + 1,5 işleminin sonucunu +1 alır.",
+    "D": "−2,5'i ikinci gruba katmayı unutur: 1,5 + 5."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 21,
@@ -1427,21 +1440,21 @@
   {
    "no": 41,
    "ogrenme_ciktisi": "M.8.1.3.8 Gerçek sayıları tanır, rasyonel ve irrasyonel sayılarla ilişkilendirir.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.3.8 · Gerçek sayıları tanır, rasyonel ve irrasyonel sayılarla ilişkilendirir. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K8",
-   "kurgu": "KG8",
-   "kalip": "görselli+bağlam",
-   "zorluk": "kolay",
+   "kurgu": "KG15",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "dalış",
+   "baglam_alani": "dalış teknesi",
    "kok_tipi": "olumlu",
    "uyaran": "tablo",
-   "kok": "Bir dalış teknesinin çevresindeki dört cismin deniz yüzeyine göre konumları ölçülmüştür.\n\nHangi cismin konumu tam sayıdır ama doğal sayı değildir?",
-   "ilke": "Negatif tam sayılar ℤ kümesinde olup ℕ kümesinde değildir.",
+   "kok": "Bir dalış teknesinin çevresindeki dört cismin deniz yüzeyine göre konumları ölçülmüştür. Konumu tam sayı olmayan cisim 2,5 m yükseliyor. Dalgıç, bu cismin yeni konumundan konumu tam sayı olduğu hâlde doğal sayı olmayan cisme iniyor.\n\nDalgıç kaç metre iner?",
+   "ilke": "En dar küme aranırken sayı önce sadeleştirilir; sırayla doğal, tam, rasyonel ya da irrasyonel olup olmadığına bakılır.",
    "veri": "",
-   "sonuc": "−24 bir tam sayıdır ve doğal sayı değildir. 0 ile 15 doğal sayıdır, −6,5 tam sayı değildir.",
+   "sonuc": "Tam sayı olmayan konum −6,5'tir; yükselince −4 olur. Tam sayı olup doğal sayı olmayan konum −24'tür. −4 − (−24) = 20 m iner.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
    "gorsel": "gorseller/041_tablo.svg",
    "cizim": {
@@ -1451,17 +1464,18 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "secenekler": [
-    "Balık sürüsü",
-    "Martı",
-    "Batık",
-    "Şamandıra"
+    "15",
+    "17,5",
+    "20",
+    "28"
    ],
    "cevap": "C",
    "celdiriciler": {
-    "A": "Negatif olmasını yeterli bulur; −6,5 tam sayı değildir.",
-    "B": "Pozitif bir tam sayının aynı zamanda doğal olduğunu gözden kaçırır.",
-    "D": "0'ın doğal sayı olduğunu unutur."
-   }
+    "A": "Cismi yükseltmek yerine 2,5 m alçaltır: −9.",
+    "B": "Balık sürüsünün yükselmesini hesaba katmaz.",
+    "D": "24 ile 4'ü çıkarmak yerine toplar."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 42,
@@ -2128,21 +2142,21 @@
   {
    "no": 61,
    "ogrenme_ciktisi": "M.8.1.3.8 Gerçek sayıları tanır, rasyonel ve irrasyonel sayılarla ilişkilendirir.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.3.8 · Gerçek sayıları tanır, rasyonel ve irrasyonel sayılarla ilişkilendirir. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K8",
-   "kurgu": "KG7",
-   "kalip": "görselli+bağlam",
+   "kurgu": "KG13",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "matematik tarihi",
+   "baglam_alani": "gölet çevresi",
    "kok_tipi": "olumlu",
    "uyaran": "belge",
-   "kok": "Arşimet, bir çemberin içine ve dışına çokgenler çizerek π'nin hangi iki sayı arasında olduğunu bulmuştur.\n\nHangi sayı Arşimet'in aralığının içindedir?",
-   "ilke": "Kesirler ondalık yazılıp aralık belirlenir.",
+   "kok": "Arşimet, bir çemberin içine ve dışına çokgenler çizerek π'nin hangi iki sayı arasında olduğunu bulmuştur. Çapı 1000 m olan çember biçimli bir göletin çevresi, bu sınırların yaklaşık ondalık değerleriyle tahmin ediliyor.\n\nÇevrenin metre cinsinden değeri bu sınırlar arasında kaç farklı tam sayı olabilir?",
+   "ilke": "Çemberin çevresi π ile çapın çarpımıdır; π irrasyonel olduğundan ondalık değerler yalnız yaklaşıktır.",
    "veri": "",
-   "sonuc": "3,1408 < 3,142 < 3,1429. Aralığın iki ucu da rasyonel, π ise irrasyoneldir.",
+   "sonuc": "Sınırlar 1000 · 3,1408 = 3140,8 m ve 1000 · 3,1429 = 3142,9 m'dir. Arada 3141 ve 3142 olmak üzere 2 tam sayı vardır.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
    "gorsel": "gorseller/061_belge.svg",
    "cizim": {
@@ -2152,17 +2166,18 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "secenekler": [
-    "3,14",
-    "3,142",
-    "3,143",
-    "3,15"
+    "1",
+    "2",
+    "3",
+    "4"
    ],
    "cevap": "B",
    "celdiriciler": {
-    "A": "Bilinen değeri seçer; 3,14 < 3,1408.",
-    "C": "Üst sınırla karşılaştırmaz; 3,143 > 3,1429.",
-    "D": "Yalnız 3,1 ile başlamasına bakar."
-   }
+    "A": "Yalnız 3,14'e yakın olan 3141'i sayar.",
+    "C": "Üst sınırı 3143'e yuvarlayıp onu da sayar.",
+    "D": "Sınırları 3140 ve 3143 yapıp ikisini de sayar."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 62,
@@ -2312,64 +2327,66 @@
   {
    "no": 66,
    "ogrenme_ciktisi": "M.8.1.3.8 Gerçek sayıları tanır, rasyonel ve irrasyonel sayılarla ilişkilendirir.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.3.8 · Gerçek sayıları tanır, rasyonel ve irrasyonel sayılarla ilişkilendirir. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
-   "kurgu": "KG6",
-   "kalip": "",
+   "kurgu": "KG15",
+   "kalip": "bağlam",
    "zorluk": "orta",
-   "baglam": false,
-   "baglam_alani": "",
+   "baglam": true,
+   "baglam_alani": "kartpostal",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Kenarlarından biri √5 cm olan bir dikdörtgenin alanı 20 cm²'dir.\n\nÖteki kenar kaç cm'dir?",
-   "ilke": "Kenar = alan ÷ öteki kenar.",
+   "kok": "Dikdörtgen biçimindeki bir kartpostalın alanı 20 cm², kenarlarından biri √5 cm'dir. Kartpostalın dört kenarı boyunca, kenarların tam üzerine yaldızlı ip yapıştırılacaktır. Köşelerde ip payı bırakılmayacaktır.\n\nKaç santimetre ip gerekir?",
+   "ilke": "Dikdörtgende bilinmeyen kenar, alanın bilinen kenara bölümüdür; payda kökten kurtarılır.",
    "veri": "",
-   "sonuc": "4√5 · √5 = 4 · 5 = 20. İrrasyonel iki kenarın çarpımı bu dikdörtgende rasyoneldir.",
+   "sonuc": "Öteki kenar 20 ÷ √5 = 20√5/5 = 4√5 cm'dir. Çevre 2 · (√5 + 4√5) = 10√5 cm bulunur.",
    "secenekler": [
-    "4",
-    "4√5",
-    "15",
-    "2√5"
+    "5√5",
+    "10√5",
+    "2√5 + 8",
+    "42√5"
    ],
    "cevap": "B",
    "celdiriciler": {
-    "A": "20'yi √5 yerine 5'e böler.",
-    "C": "Alandan kenarın karesini çıkarır: 20 − 5.",
-    "D": "Alanın karekökünü kenar sanır: √20 = 2√5."
-   }
+    "A": "İki farklı kenarı toplar, 2 ile çarpmaz.",
+    "C": "20'yi √5 yerine 5'e bölüp kenarı 4 alır.",
+    "D": "Paydayı kökten kurtarırken 5'e bölmeyi unutup 20√5 alır."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 67,
    "ogrenme_ciktisi": "M.8.1.3.8 Gerçek sayıları tanır, rasyonel ve irrasyonel sayılarla ilişkilendirir.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.3.8 · Gerçek sayıları tanır, rasyonel ve irrasyonel sayılarla ilişkilendirir. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K3",
-   "kurgu": "KG8",
-   "kalip": "",
-   "zorluk": "kolay",
-   "baglam": false,
-   "baglam_alani": "",
-   "kok_tipi": "olumsuz",
+   "kurgu": "KG15",
+   "kalip": "bağlam",
+   "zorluk": "orta",
+   "baglam": true,
+   "baglam_alani": "tahtadaki sayılar",
+   "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Dört sayının a/b biçiminde (a ve b tam sayı) yazılması isteniyor.\n\nHangi sayı bu biçimde <u>yazılamaz</u>?",
-   "ilke": "a/b biçiminde yazılamayan gerçek sayılar irrasyoneldir.",
+   "kok": "Tahtaya √(9/25), −1,08, √(3/4) ve √1 sayıları yazılıyor. Nil, a ve b tam sayı olmak üzere a/b biçiminde yazılamayan sayıyı siliyor. Sonra tahtada kalan üç sayıyı topluyor.\n\nNil'in bulduğu toplam kaçtır?",
+   "ilke": "İki tam sayının oranı olarak yazılabilen sayı rasyonel, yazılamayan sayı irrasyoneldir.",
    "veri": "",
-   "sonuc": "√(3/4) = √3/2 irrasyoneldir. √(9/25) = 3/5, −1,08 = −27/25, √1 = 1/1'dir.",
+   "sonuc": "√(3/4) irrasyoneldir ve silinir. √(9/25) = 0,6 ve √1 = 1 olur. 0,6 − 1,08 + 1 = 0,52 bulunur.",
    "secenekler": [
-    "√(9/25)",
-    "−1,08",
-    "√(3/4)",
-    "√1"
+    "−0,2",
+    "0,28",
+    "0,52",
+    "1,6"
    ],
    "cevap": "C",
    "celdiriciler": {
-    "A": "Payı da paydası da tam kare olan kökün 3/5 olduğunu görmez.",
-    "B": "Negatif ondalık sayıların kesre çevrilemediğini sanır.",
-    "D": "Kök işareti olduğu için 1'i irrasyonel sayar."
-   }
+    "A": "−1,08 sayısını −1,8 olarak alır.",
+    "B": "√(9/25) yerine 9/25 = 0,36 toplar.",
+    "D": "√(3/4) ile birlikte −1,08'i de siler."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 68,
@@ -2436,33 +2453,34 @@
   {
    "no": 70,
    "ogrenme_ciktisi": "M.8.1.3.8 Gerçek sayıları tanır, rasyonel ve irrasyonel sayılarla ilişkilendirir.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.3.8 · Gerçek sayıları tanır, rasyonel ve irrasyonel sayılarla ilişkilendirir. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K2",
-   "kurgu": "KG3",
-   "kalip": "",
-   "zorluk": "kolay",
-   "baglam": false,
-   "baglam_alani": "",
+   "kurgu": "KG8",
+   "kalip": "bağlam",
+   "zorluk": "orta",
+   "baglam": true,
+   "baglam_alani": "küme puanı oyunu",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Bir öğrenci 0 sayısını kümelere yerleştiriyor.\n\n0 hangi kümelerin hepsinde bulunur?",
-   "ilke": "ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ'dir.",
+   "kok": "Bir oyunda ℕ, ℤ, ℚ, 𝕀 ve ℝ kümeleri kullanılıyor. Oyuncu, çektiği karttaki sayının ait olduğu her küme için 1 puan alıyor. Ela sırasıyla 0, −√4 ve √7 kartlarını çekiyor.\n\nEla toplam kaç puan alır?",
+   "ilke": "Bir sayı, en dar kümesini kapsayan bütün geniş kümelere de aittir.",
    "veri": "",
-   "sonuc": "0 doğal sayıdır; doğal sayılar bu dört kümenin hepsindedir. İrrasyonel değildir.",
+   "sonuc": "0 sayısı ℕ, ℤ, ℚ ve ℝ'dedir: 4 puan. −√4 = −2 ℤ, ℚ ve ℝ'dedir: 3 puan. √7 𝕀 ve ℝ'dedir: 2 puan. Toplam 9'dur.",
    "secenekler": [
-    "ℤ, ℚ ve ℝ",
-    "ℕ, ℤ ve ℝ",
-    "ℕ, ℤ, ℚ ve ℝ",
-    "ℕ, ℤ, ℚ, 𝕀 ve ℝ"
+    "6",
+    "8",
+    "9",
+    "10"
    ],
    "cevap": "C",
    "celdiriciler": {
-    "A": "Doğal sayıların 1'den başladığını sanır.",
-    "B": "0'ın 0/1 biçiminde yazılabildiğini gözden kaçırır.",
-    "D": "Bir sayının hem ℚ hem 𝕀 kümesinde olabileceğini sanır."
-   }
+    "A": "Üç kartta da ℝ kümesini saymayı unutur.",
+    "B": "0 sayısını doğal sayılar kümesine katmaz.",
+    "D": "−√4 sayısını doğal sayılar kümesine de katar."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 71,
@@ -3211,33 +3229,34 @@
   {
    "no": 92,
    "ogrenme_ciktisi": "M.8.1.3.8 Gerçek sayıları tanır, rasyonel ve irrasyonel sayılarla ilişkilendirir.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.3.8 · Gerçek sayıları tanır, rasyonel ve irrasyonel sayılarla ilişkilendirir. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
-   "kurgu": "KG13",
+   "kurgu": "KG8",
    "kalip": "bağlam",
    "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "kitap sayfaları",
+   "baglam_alani": "yıldızlı sayfalar",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "200 sayfalık bir kitapta sayfa numarasının karekökü rasyonel olan her sayfaya yıldız basılmıştır.\n\nKitapta kaç yıldızlı sayfa vardır?",
-   "ilke": "Doğal sayının karekökü ancak tam kareyse rasyoneldir.",
+   "kok": "200 sayfalık bir kitabın sayfaları 1'den 200'e kadar numaralanmıştır. Numarasının karekökü rasyonel olan her sayfaya yıldız basılmıştır. Yıldızlı sayfalardan numarası çift olanlara ayrıca bir bilmece yazılmıştır.\n\nKitapta kaç bilmece vardır?",
+   "ilke": "Bir doğal sayının karekökü ancak sayı tam kareyse rasyoneldir.",
    "veri": "",
-   "sonuc": "14² = 196 ≤ 200 < 225 = 15² olduğundan 1² ile 14² arasında 14 tam kare vardır.",
+   "sonuc": "Karekökü rasyonel olan doğal sayılar tam karelerdir. Çift sayıların kareleri çifttir: 4, 16, 36, 64, 100, 144 ve 196. Kitapta 7 bilmece vardır.",
    "secenekler": [
-    "10",
-    "13",
-    "14",
-    "100"
+    "5",
+    "6",
+    "7",
+    "14"
    ],
    "cevap": "C",
    "celdiriciler": {
-    "A": "Yalnız 100'e kadar olan tam kareleri sayar.",
-    "B": "14² = 196'nın 200'den küçük olduğunu gözden kaçırır.",
-    "D": "Karekökü sayının yarısı sanıp çift sayfaları sayar."
-   }
+    "A": "Tam kareleri 100'e kadar sayıp bırakır.",
+    "B": "14<sup>2</sup> = 196 sayısını gözden kaçırır.",
+    "D": "Çift olma koşulunu unutup bütün yıldızlı sayfaları sayar."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 93,
@@ -3477,21 +3496,21 @@
   {
    "no": 100,
    "ogrenme_ciktisi": "M.8.1.3.8 Gerçek sayıları tanır, rasyonel ve irrasyonel sayılarla ilişkilendirir.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.3.8 · Gerçek sayıları tanır, rasyonel ve irrasyonel sayılarla ilişkilendirir. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K3",
-   "kurgu": "KG15",
-   "kalip": "görselli+bağlam",
-   "zorluk": "kolay",
+   "kurgu": "KG4",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "mutfak",
-   "kok_tipi": "olumsuz",
+   "baglam_alani": "mutfak listesi",
+   "kok_tipi": "olumlu",
    "uyaran": "tablo",
-   "kok": "Fatma Hanım'ın mutfağındaki sayılar, ait oldukları en dar kümeyle listelenmiştir.\n\nListenin hangi satırı <u>yanlıştır</u>?",
-   "ilke": "Kesir ve sonlu ondalık sayılar rasyoneldir.",
+   "kok": "Fatma Hanım'ın mutfağındaki sayılar, ait oldukları en dar kümeyle listelenmiştir. Listenin bir satırında küme yanlış yazılmıştır. Torunu bu satırı düzeltiyor, ardından en dar kümesi \"Rasyonel\" olan bilgilerdeki sayıları birimlerine bakmadan topluyor.\n\nTorunun bulduğu toplam kaçtır?",
+   "ilke": "En dar küme aranırken sayı önce sadeleştirilir; sırayla doğal, tam, rasyonel ya da irrasyonel olup olmadığına bakılır.",
    "veri": "",
-   "sonuc": "3/4 iki tam sayının oranıdır; ℚ yazılmalıdır.",
+   "sonuc": "3/4 iki tam sayının oranıdır; irrasyonel değil, rasyoneldir. En dar kümesi rasyonel olan sayılar 3/4 ve 4,5'tir. 0,75 + 4,5 = 5,25 bulunur.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
    "gorsel": "gorseller/100_tablo.svg",
    "cizim": {
@@ -3501,17 +3520,18 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "secenekler": [
-    "Tabak sayısı",
-    "Derin dondurucu",
-    "Karpuzun kütlesi",
-    "Tarifteki un"
+    "0,75",
+    "3,75",
+    "4,5",
+    "5,25"
    ],
    "cevap": "D",
    "celdiriciler": {
-    "A": "Sayma sonucunun doğal sayı olduğunu düşünmez.",
-    "B": "−18'in tam sayı olup doğal sayı olmadığını gözden kaçırır.",
-    "C": "Virgüllü 4,5'in kesre çevrilebildiğini unutur."
-   }
+    "A": "Yalnız düzelttiği satırdaki sayıyı yazar.",
+    "B": "İki sayıyı toplamak yerine birbirinden çıkarır.",
+    "C": "Yanlış satırı düzeltmeden listedeki tek rasyoneli alır."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 101,

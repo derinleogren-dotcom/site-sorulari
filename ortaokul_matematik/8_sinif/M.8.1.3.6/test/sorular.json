@@ -10,29 +10,29 @@
   {
    "no": 1,
    "mantik": "K2",
-   "kalip": "görselli",
-   "zorluk": "kolay",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "√12 yazılı mavi kart, I–V numaralı turuncu kartların her biriyle ayrı ayrı çarpılacaktır.\n\nHangi kartlarla çarpıldığında sonuç bir doğal sayı olur?",
+   "kok": "√12 yazılı mavi kart, I–V numaralı turuncu kartların her biriyle ayrı ayrı çarpılıyor. Çarpımı doğal sayı olan kartlar ayrılıyor ve bu çarpımların sonuçları toplanıyor.\n\nBulunan toplam kaçtır?",
    "secenekler": [
-    "Yalnız II",
-    "I ve III",
-    "II ve IV",
-    "II, IV ve V"
+    "6",
+    "18",
+    "24",
+    "108"
    ],
    "cevap": "C",
-   "ilke": "√a · √b doğal sayı ise a · b tam kare sayıdır.",
+   "ilke": "√a · √b = √(a · b) olur; a · b tam kare ise çarpım bir doğal sayıdır.",
    "veri": "",
-   "sonuc": "√12 · √3 = √36 = 6; √12 · √27 = √324 = 18. √24, √72 ve √96 doğal sayı değildir.",
+   "sonuc": "√12 · √3 = √36 = 6 ve √12 · √27 = √324 = 18 doğal sayıdır. Öteki çarpımlar doğal sayı değildir. 6 + 18 = 24 bulunur.",
    "celdiriciler": {
-    "A": "√12 · √27 = √324 çarpımının 18 olduğunu bulmaz, IV'ü atlar.",
-    "B": "12'nin 2 ve 6'ya bölünmesini yeterli görür; √24 ve √72 doğal sayı değildir.",
-    "D": "√12 · √8 = √96 sonucunu doğal sayı sanıp V'i de ekler."
+    "A": "Yalnız √3 kartının uygun olduğunu düşünür.",
+    "B": "Yalnız √27 kartının uygun olduğunu düşünür.",
+    "D": "İki sonucu toplamak yerine çarpar: 6 · 18."
    },
    "ogrenme_ciktisi": "M.8.1.3.6 Kareköklü bir ifade ile çarpıldığında, sonucu bir doğal sayı yapan çarpanlara örnek verir.",
-   "surum": 3,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.6/M8136_G01.png",
    "cizim": {
     "tur": "şema",
@@ -41,7 +41,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.6 · Kareköklü bir ifade ile çarpıldığında, sonucu bir doğal sayı yapan çarpanlara örnek verir. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "çarpım kartları",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 2,
@@ -85,29 +88,29 @@
   {
    "no": 3,
    "mantik": "K5",
-   "kalip": "",
+   "kalip": "bağlam",
    "zorluk": "orta",
    "uyaran": "tablo",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Tablonun her satırında ilk iki sütundaki sayılar çarpılıp son sütuna yazılacaktır. Bazı hücreler soru işaretiyle gösterilmiştir.\n\nSoru işaretlerinin yerine yukarıdan aşağıya sırasıyla hangi sayılar gelmelidir?",
+   "kok": "Tablonun her satırında ilk iki sütundaki sayılar çarpılıp son sütuna yazılacaktır. Ayaz tabloyu tamamladıktan sonra, ikinci sütunda kendisinin bulduğu iki kareköklü sayıyı birbiriyle çarpıyor.\n\nAyaz'ın bulduğu son çarpım hangisidir?",
    "secenekler": [
-    "100, √18, 196, √24",
-    "10, √3, 14, √2",
-    "√25, √18, √35, √24",
-    "10, √18, 14, √24"
+    "√42",
+    "√6",
+    "72",
+    "12√3"
    ],
    "cevap": "D",
-   "ilke": "√a · √b = √(ab); eksik çarpan sonucun karesinden bulunur.",
+   "ilke": "√a · √b = √(a · b) olur; a · b tam kare ise çarpım bir doğal sayıdır.",
    "veri": "",
-   "sonuc": "√5 · √20 = √100 = 10; √2 · √18 = √36 = 6; √7 · √28 = √196 = 14; √6 · √24 = √144 = 12.",
+   "sonuc": "6 = √36 olduğundan ikinci satıra √18, 12 = √144 olduğundan son satıra √24 gelir. √18 · √24 = √432 = 12√3 bulunur.",
    "celdiriciler": {
-    "A": "Kök içlerinin çarpımının karekökünü almayan öğrenci bunu seçer.",
-    "B": "Sonucu ilk sayının kök içine bölen öğrenci bunu seçer.",
-    "C": "Kök içlerini toplayan öğrenci bunu seçer."
+    "A": "Bulduğu iki sayının kök içlerini toplar: 18 + 24.",
+    "B": "Doğal sayıları kareye çevirmeden böler: √3 ve √2.",
+    "C": "İki satırın sonuçlarını çarpar: 6 · 12."
    },
    "ogrenme_ciktisi": "M.8.1.3.6 Kareköklü bir ifade ile çarpıldığında, sonucu bir doğal sayı yapan çarpanlara örnek verir.",
-   "surum": 3,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.6/M8136_G03.png",
    "cizim": {
     "tur": "tablo",
@@ -116,7 +119,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.6 · Kareköklü bir ifade ile çarpıldığında, sonucu bir doğal sayı yapan çarpanlara örnek verir. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG6",
+   "baglam_alani": "çarpım tablosu",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 4,
@@ -788,29 +794,29 @@
   {
    "no": 23,
    "mantik": "K5",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Akışta √75 önce a√b biçiminde yazılıyor, sonra bir kareköklü sayıyla çarpılıp 15 elde ediliyor.\n\nBirinci ve ikinci soru işaretlerinin yerine sırasıyla hangi sayılar yazılmalıdır?",
+   "kok": "Akışta √75 önce a√b biçiminde yazılıyor, sonra bir kareköklü sayıyla çarpılıp 15 elde ediliyor. Arda, ilk kutuya √75 yerine √108 yazıyor ve ikinci okta aynı kareköklü çarpanı kullanıyor.\n\nYeni durumda √3'ün katsayısı ve son kutudaki sayı sırasıyla kaç olur?",
    "secenekler": [
-    "5 ve 3",
+    "6 ve 18",
     "5 ve 15",
-    "3 ve 5",
-    "25 ve 3"
+    "36 ve 108",
+    "6 ve 6√6"
    ],
    "cevap": "A",
-   "ilke": "√75 = 5√3.",
+   "ilke": "√a · √b = √(a · b) olur; a · b tam kare ise çarpım bir doğal sayıdır.",
    "veri": "",
-   "sonuc": "√75 = 5√3; 5√3 · √3 = 15 → birinci ? = 5, ikinci ? = 3.",
+   "sonuc": "5√3 · √3 = 15 olduğundan çarpan √3'tür. √108 = √(36 · 3) = 6√3 ve 6√3 · √3 = 18 bulunur.",
    "celdiriciler": {
-    "B": "Sonucu kök içine yazan öğrenci bunu seçer.",
-    "C": "Katsayı ile kök içini karıştıran öğrenci bunu seçer.",
-    "D": "Kök dışına 25 yazan öğrenci bunu seçer."
+    "B": "İlk kutudaki değişikliği hesaba katmaz.",
+    "C": "Kök dışına 36'nın karekökünü değil kendisini çıkarır.",
+    "D": "√3 · √3 çarpımında kök içlerini toplar: √6."
    },
    "ogrenme_ciktisi": "M.8.1.3.6 Kareköklü bir ifade ile çarpıldığında, sonucu bir doğal sayı yapan çarpanlara örnek verir.",
-   "surum": 3,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.6/M8136_G23.png",
    "cizim": {
     "tur": "şema",
@@ -819,7 +825,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.6 · Kareköklü bir ifade ile çarpıldığında, sonucu bir doğal sayı yapan çarpanlara örnek verir. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG5",
+   "baglam_alani": "akış şeması",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 24,
@@ -1381,33 +1390,34 @@
   {
    "no": 40,
    "ogrenme_ciktisi": "M.8.1.3.6 Kareköklü bir ifade ile çarpıldığında, sonucu bir doğal sayı yapan çarpanlara örnek verir.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.3.6 · Kareköklü bir ifade ile çarpıldığında, sonucu bir doğal sayı yapan çarpanlara örnek verir. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K2",
-   "kurgu": "KG7",
-   "kalip": "",
-   "zorluk": "kolay",
-   "baglam": false,
-   "baglam_alani": "",
+   "kurgu": "KG8",
+   "kalip": "bağlam",
+   "zorluk": "orta",
+   "baglam": true,
+   "baglam_alani": "dikdörtgen kart",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "5√2 sayısı aşağıdaki sayılardan biriyle çarpılınca sonuç bir doğal sayı oluyor.\n\nBu sayı hangisidir?",
-   "ilke": "a√b ile c√b çarpılınca a · c · b doğal sayısı elde edilir.",
+   "kok": "Dikdörtgen biçimli bir kartın bir kenarı 5√2 cm'dir. Kartın alanının santimetrekare cinsinden bir doğal sayı olması ve 40 cm²'yi geçmemesi isteniyor.\n\nKartın öteki kenarı aşağıdakilerden hangisi olabilir?",
+   "ilke": "√a · √b = √(a · b) olur; a · b tam kare ise çarpım bir doğal sayıdır.",
    "veri": "",
-   "sonuc": "5√2 · 3√2 = 5 · 3 · 2 = 30 olur; ötekilerde kök kalır.",
+   "sonuc": "5√2 · 3√2 = 15 · 2 = 30 cm² olur. 30 bir doğal sayıdır ve 40'tan küçüktür.",
    "secenekler": [
-    "2√5",
-    "√10",
-    "√5",
-    "3√2"
+    "2√5 cm",
+    "√10 cm",
+    "5√2 cm",
+    "3√2 cm"
    ],
    "cevap": "D",
    "celdiriciler": {
-    "A": "2 ile 5'in yer değiştirmesini yeterli görür: 5√2 · 2√5 = 10√10.",
-    "B": "5 · 2 = 10'u kök içine yazar: 5√2 · √10 = 10√5.",
-    "C": "Kök dışındaki 5'in √5 ile tamamlanacağını sanır."
-   }
+    "A": "Alanı 10√10 bulur, bunun doğal sayı olduğunu sanır.",
+    "B": "√2 · √10 = √20 sonucunu doğal sayı sanır.",
+    "C": "50 doğal sayıdır ama 40 sınırını gözden kaçırır."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 41,
@@ -2287,29 +2297,29 @@
   {
    "no": 66,
    "mantik": "K4",
-   "kalip": "görselli",
-   "zorluk": "zor",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kenarları görselde verilen fotoğraf, kapladığı alan değişmeyecek biçimde kare olarak yeniden basılacaktır.\n\nKare fotoğrafın bir kenarı kaç cm olur?",
+   "kok": "Kenar uzunlukları görselde verilen dikdörtgen fotoğraf, kapladığı alan değişmeyecek biçimde kare olarak yeniden basılacaktır. Kare fotoğrafın çevresine boydan boya ince bir şerit yapıştırılacaktır.\n\nKaç santimetre şerit gerekir?",
    "secenekler": [
-    "√29",
-    "10",
     "20",
-    "√20"
+    "2√5",
+    "14√2",
+    "8√5"
    ],
    "cevap": "D",
-   "ilke": "Alan = √8 · √50 = 20; kare kenarı = √alan.",
+   "ilke": "√a · √b = √(a · b) olur; a · b tam kare ise çarpım bir doğal sayıdır.",
    "veri": "",
-   "sonuc": "Alan = √400 = 20 cm². Karenin kenarı √20 = 2√5 cm.",
+   "sonuc": "Alan √8 · √50 = √400 = 20 cm²'dir. Karenin kenarı √20 = 2√5 cm, çevresi 4 · 2√5 = 8√5 cm olur.",
    "celdiriciler": {
-    "A": "Kenarların ortalamasını alan öğrenci bunu seçer.",
-    "B": "Alanın yarısını kenar sanan öğrenci bunu seçer.",
-    "C": "Alanı kenar sanan öğrenci bunu seçer."
+    "A": "Çevre yerine fotoğrafın alanını yazar.",
+    "B": "Karenin yalnız bir kenarını yazar.",
+    "C": "Kare yerine ilk dikdörtgenin çevresini bulur."
    },
    "ogrenme_ciktisi": "M.8.1.3.6 Kareköklü bir ifade ile çarpıldığında, sonucu bir doğal sayı yapan çarpanlara örnek verir.",
-   "surum": 3,
+   "surum": 4,
    "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.6/M8136_G36.png",
    "cizim": {
     "tur": "şema",
@@ -2318,7 +2328,10 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.6 · Kareköklü bir ifade ile çarpıldığında, sonucu bir doğal sayı yapan çarpanlara örnek verir. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "fotoğraf baskısı",
+   "uzatma": "2026-12-23"
   },
   {
    "no": 67,
@@ -3204,33 +3217,34 @@
   {
    "no": 92,
    "ogrenme_ciktisi": "M.8.1.3.6 Kareköklü bir ifade ile çarpıldığında, sonucu bir doğal sayı yapan çarpanlara örnek verir.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.3.6 · Kareköklü bir ifade ile çarpıldığında, sonucu bir doğal sayı yapan çarpanlara örnek verir. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K2",
    "kurgu": "KG6",
-   "kalip": "",
-   "zorluk": "kolay",
-   "baglam": false,
-   "baglam_alani": "",
+   "kalip": "bağlam",
+   "zorluk": "orta",
+   "baglam": true,
+   "baglam_alani": "akıldan tutulan sayı",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Bir sayı √5 ile çarpılınca 20 elde ediliyor.\n\nBu sayı aşağıdakilerden hangisidir?",
-   "ilke": "a√5 · √5 = 5a'dır.",
+   "kok": "Cemre aklından kareköklü bir sayı tutuyor. Bu sayıyı √5 ile çarpınca 20 elde ediyor. Sonra aynı sayıyı √5 yerine √20 ile çarpıyor.\n\nCemre'nin ikinci çarpımda bulduğu sonuç kaçtır?",
+   "ilke": "√a · √b = √(a · b) olur; a · b tam kare ise çarpım bir doğal sayıdır.",
    "veri": "",
-   "sonuc": "5a = 20 ise a = 4'tür; sayı 4√5'tir.",
+   "sonuc": "20 = √400 ve 400 ÷ 5 = 80 olduğundan sayı √80'dir. √80 · √20 = √1600 = 40 bulunur.",
    "secenekler": [
-    "4",
-    "2√5",
-    "15",
-    "4√5"
+    "10",
+    "20",
+    "35",
+    "40"
    ],
    "cevap": "D",
    "celdiriciler": {
-    "A": "Karekökü yok sayıp 20'yi 5'e böler.",
-    "B": "20'yi kök içine alır; √20 · √5 = 10'dur.",
-    "C": "Çarpmanın tersini çıkarma sanıp 20 − 5 = 15 bulur."
-   }
+    "A": "Çarpan büyüyünce sonucun yarıya indiğini sanır.",
+    "B": "Çarpan değişince sonucun aynı kaldığını sanır.",
+    "C": "Kök içi 15 artınca sonucun da 15 arttığını sanır."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 93,
@@ -3416,33 +3430,34 @@
   {
    "no": 98,
    "ogrenme_ciktisi": "M.8.1.3.6 Kareköklü bir ifade ile çarpıldığında, sonucu bir doğal sayı yapan çarpanlara örnek verir.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.3.6 · Kareköklü bir ifade ile çarpıldığında, sonucu bir doğal sayı yapan çarpanlara örnek verir. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K2",
    "kurgu": "KG15",
-   "kalip": "",
-   "zorluk": "kolay",
-   "baglam": false,
-   "baglam_alani": "",
+   "kalip": "bağlam",
+   "zorluk": "orta",
+   "baglam": true,
+   "baglam_alani": "kart oyunu",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "√48 sayısı, onu doğal sayı yapan en küçük kareköklü çarpanla çarpılıyor.\n\nElde edilen doğal sayı kaçtır?",
-   "ilke": "a√b sayısını doğal yapan en küçük çarpan √b'dir.",
+   "kok": "Bir oyunda oyuncu, çektiği kareköklü sayıyı onu doğal sayı yapan en küçük kareköklü çarpanla çarpıyor. Çıkan doğal sayı kadar puan alıyor. Bir oyuncu ilk turda √48, ikinci turda √45 kartını çekiyor.\n\nOyuncunun iki turdaki toplam puanı kaçtır?",
+   "ilke": "√a · √b = √(a · b) olur; a · b tam kare ise çarpım bir doğal sayıdır.",
    "veri": "",
-   "sonuc": "√48 = 4√3; 4√3 · √3 = 4 · 3 = 12.",
+   "sonuc": "√48 = 4√3 olduğundan √48 · √3 = 12; √45 = 3√5 olduğundan √45 · √5 = 15 olur. 12 + 15 = 27 puan alır.",
    "secenekler": [
-    "3",
-    "4",
+    "8",
     "12",
-    "48"
+    "27",
+    "93"
    ],
    "cevap": "C",
    "celdiriciler": {
-    "A": "Çarpanın kök içindeki 3'ü yazar.",
-    "B": "√48 = 4√3'ün katsayısını yazar.",
-    "D": "Sayının kendisiyle çarpar; √3 daha küçüktür."
-   }
+    "A": "Puan yerine en küçük çarpanların kök içlerini toplar.",
+    "B": "Yalnız ilk turda alınan puanı yazar.",
+    "D": "Her sayıyı kendisiyle çarpar: 48 + 45."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 99,

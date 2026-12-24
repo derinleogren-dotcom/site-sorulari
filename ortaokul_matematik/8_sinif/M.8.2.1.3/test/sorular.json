@@ -242,22 +242,22 @@
   {
    "no": 7,
    "ogrenme_ciktisi": "M.8.2.1.3 Özdeşlikleri modellerle açıklar.",
-   "surum": 3,
+   "surum": 4,
    "eski_no": 6,
    "kaynak": "Program M.8.2.1.3 · Özdeşlikleri modellerle açıklar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
    "kurgu": "KG13",
-   "kalip": "",
-   "zorluk": "zor",
-   "baglam": false,
-   "baglam_alani": "",
+   "kalip": "bağlam",
+   "zorluk": "orta",
+   "baglam": true,
+   "baglam_alani": "iki kare çiçeklik",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Toplamları 12 olan iki doğal sayının kareleri toplanıyor.\n\nBu toplam en az kaç olabilir?",
-   "ilke": "a² + b² = (a + b)² − 2ab olduğundan çarpım büyüdükçe toplam küçülür.",
+   "kok": "Bir bahçıvan, 48 metre çitin tamamını kullanarak iki ayrı kare çiçekliğin çevresini kapatacaktır. Çiçekliklerin kenar uzunlukları metre cinsinden doğal sayıdır. Bahçıvan iki çiçekliğin alanları toplamının olabildiğince küçük olmasını istiyor.\n\nBu toplam en az kaç metrekare olabilir?",
+   "ilke": "(a + b)<sup>2</sup> = a<sup>2</sup> + 2ab + b<sup>2</sup> ve (a − b)<sup>2</sup> = a<sup>2</sup> − 2ab + b<sup>2</sup> eşitlikleri a ile b'nin her değeri için doğrudur.",
    "veri": "",
-   "sonuc": "144 − 2ab en küçük olsun diye ab en büyük alınır: 6 · 6 = 36. 144 − 72 = 72.",
+   "sonuc": "Kenarların toplamı 48 ÷ 4 = 12'dir. (a + b)<sup>2</sup> = 144 sabittir; ab en büyükken a<sup>2</sup> + b<sup>2</sup> en küçüktür. a = b = 6 için 36 + 36 = 72 bulunur.",
    "secenekler": [
     "72",
     "74",
@@ -266,10 +266,11 @@
    ],
    "cevap": "A",
    "celdiriciler": {
-    "B": "Sayıların eşit alınamayacağını sanıp 5 ile 7'yi seçer.",
-    "C": "Sayılardan birini en küçük, 1, alır: 1 + 121.",
-    "D": "(a + b)² ile a² + b²'yi eşit sayar."
-   }
+    "B": "Kenarların farklı olması gerektiğini sanıp 5 ile 7'yi alır.",
+    "C": "En küçük yerine en büyük toplamı bulur: 11 ile 1.",
+    "D": "Karelerin toplamı yerine toplamın karesini alır."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 8,
@@ -1485,34 +1486,35 @@
   {
    "no": 40,
    "ogrenme_ciktisi": "M.8.2.1.3 Özdeşlikleri modellerle açıklar.",
-   "surum": 3,
+   "surum": 4,
    "eski_no": 40,
    "kaynak": "Program M.8.2.1.3 · Özdeşlikleri modellerle açıklar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K2",
    "kurgu": "KG4",
-   "kalip": "",
-   "zorluk": "kolay",
-   "baglam": false,
-   "baglam_alani": "",
+   "kalip": "bağlam",
+   "zorluk": "orta",
+   "baglam": true,
+   "baglam_alani": "açılım hatası",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Burak, (2x − 1)² açılımını 4x² − 4x − 1 bulmuştur.\n\nBurak'ın hatası hangisidir?",
-   "ilke": "Bir sayının karesi negatif olmaz.",
+   "kok": "Burak, (2x − 1)<sup>2</sup> açılımını 4x<sup>2</sup> − 4x − 1 olarak yazıyor. Öğretmeni açılımda yalnız bir işaretin yanlış olduğunu söylüyor. Burak hatasını anlamadan (3x − 5)<sup>2</sup> ifadesini de aynı düşünceyle açıyor.\n\nBurak'ın ikinci açılımı, doğru açılımdan kaç eksiktir?",
+   "ilke": "(a + b)<sup>2</sup> = a<sup>2</sup> + 2ab + b<sup>2</sup> ve (a − b)<sup>2</sup> = a<sup>2</sup> − 2ab + b<sup>2</sup> eşitlikleri a ile b'nin her değeri için doğrudur.",
    "veri": "",
-   "sonuc": "(2x − 1)² = 4x² − 4x + 1. Yalnız sabit terimin işareti yanlıştır.",
+   "sonuc": "Burak son terimin karesini negatif yazmaktadır. İkinci açılımı 9x<sup>2</sup> − 30x − 25, doğrusu 9x<sup>2</sup> − 30x + 25'tir. Fark 25 − (−25) = 50 olur.",
    "secenekler": [
-    "Ortadaki terimin işaretini artı yazmamıştır.",
-    "(2x)² = 2x² yerine 4x² yazmıştır.",
-    "(−1)² = 1 yerine −1 yazmıştır.",
-    "Ortadaki terimi 2x bulması gerekirken 4x bulmuştur."
+    "10",
+    "25",
+    "50",
+    "60"
    ],
    "cevap": "C",
    "celdiriciler": {
-    "A": "Çıkarmanın karesinde bütün terimlerin artı olduğunu düşünür.",
-    "B": "Karede yalnız x'in karesinin alındığını sanır.",
-    "D": "2 · 2x · 1 çarpımında baştaki 2'yi saymaz."
-   }
+    "A": "5'in karesini 5 alır: 5 − (−5).",
+    "B": "25'in yazılmadığını sanır, −25 olduğunu görmez.",
+    "D": "Yanlış işareti ortadaki 30'da arar: 2 · 30."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 41,
@@ -2982,34 +2984,35 @@
   {
    "no": 81,
    "ogrenme_ciktisi": "M.8.2.1.3 Özdeşlikleri modellerle açıklar.",
-   "surum": 3,
+   "surum": 4,
    "eski_no": 81,
    "kaynak": "Program M.8.2.1.3 · Özdeşlikleri modellerle açıklar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K8",
-   "kurgu": "KG8",
-   "kalip": "",
+   "kurgu": "KG10",
+   "kalip": "bağlam",
    "zorluk": "orta",
-   "baglam": false,
-   "baglam_alani": "",
+   "baglam": true,
+   "baglam_alani": "tek değerle deneme",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Bir eşitliğin özdeşlik olması için x'in her değerinde sağlanması gerekir.\n\nHangi eşitlik bir özdeşliktir?",
-   "ilke": "Sol taraf açılıp sadeleştirilir, sağ tarafla karşılaştırılır.",
+   "kok": "Kaan, bir eşitliğin özdeşlik olup olmadığını anlamak için yalnız x = 0 değerini deniyor. İki taraf eşit çıkarsa eşitliğin özdeşlik olduğuna karar veriyor. Bu yöntem onu eşitliklerden birinde yanıltıyor.\n\nKaan'ı yanıltan eşitlik hangisidir?",
+   "ilke": "Özdeşlik, değişkenin her değeri için sağlanan eşitliktir; tek değer denemek yetmez.",
    "veri": "",
-   "sonuc": "(x − 4)² + 8x = x² − 8x + 16 + 8x = x² + 16 her x için doğrudur.",
+   "sonuc": "(x + 4)<sup>2</sup> = x<sup>2</sup> + 16 eşitliğinde x = 0 için iki taraf da 16'dır. x = 1 için 25 ile 17 çıkar; eşitlik özdeşlik değildir.",
    "secenekler": [
-    "(x + 4)(x − 4) = 0",
-    "(x − 4)² + 8x = x² + 16",
-    "x² − 16 = (x − 4)²",
-    "(x + 4)² = x² + 16"
+    "(x + 4)(x − 4) = x<sup>2</sup> + 16",
+    "(x + 4)<sup>2</sup> = x<sup>2</sup> + 16",
+    "(x − 4)<sup>2</sup> + 8x = x<sup>2</sup> + 16",
+    "x<sup>2</sup> − 16 = (x − 4)<sup>2</sup>"
    ],
    "cevap": "B",
    "celdiriciler": {
-    "A": "x = 4 ve x = −4 için doğru çıkmasını yeterli sayar.",
-    "C": "Yalnız x = 4 için sağlandığını görmez.",
-    "D": "Yalnız x = 0 için sağlandığını görmez."
-   }
+    "A": "x = 0 için −16 ile 16 çıktığını gözden kaçırır.",
+    "C": "x = 0'da sağlanan gerçek özdeşliği yanıltıcı sayar.",
+    "D": "x = 0 için sol tarafı −16 yerine 16 alır."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 82,
@@ -3270,34 +3273,35 @@
   {
    "no": 89,
    "ogrenme_ciktisi": "M.8.2.1.3 Özdeşlikleri modellerle açıklar.",
-   "surum": 3,
+   "surum": 4,
    "eski_no": 89,
    "kaynak": "Program M.8.2.1.3 · Özdeşlikleri modellerle açıklar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K2",
-   "kurgu": "KG7",
+   "kurgu": "KG6",
    "kalip": "bağlam",
-   "zorluk": "kolay",
+   "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "sayı tutma oyunu",
+   "baglam_alani": "akıldan sayı oyunu",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Akıldan sayı oyununda Asya bir x sayısı tutuyor. Sayının 3 fazlasının karesini alıyor, bundan tuttuğu sayının karesini çıkarıyor.\n\nAsya'nın sonucu hangi ifadeyle gösterilir?",
-   "ilke": "Söz önce ifadeye çevrilir, sonra tam kare açılır.",
+   "kok": "Akıldan sayı oyununda Asya pozitif bir sayı tutuyor. Sayının 3 fazlasının karesini alıyor, bundan tuttuğu sayının karesini çıkarıyor ve 45 buluyor. Arkadaşı bu sonuçtan geriye giderek Asya'nın aldığı ilk kareyi, yani 3 fazlasının karesini bulmak istiyor.\n\nArkadaşının bulması gereken sayı kaçtır?",
+   "ilke": "(a + b)<sup>2</sup> = a<sup>2</sup> + 2ab + b<sup>2</sup> ve (a − b)<sup>2</sup> = a<sup>2</sup> − 2ab + b<sup>2</sup> eşitlikleri a ile b'nin her değeri için doğrudur.",
    "veri": "",
-   "sonuc": "(x + 3)² − x² = x² + 6x + 9 − x² = 6x + 9.",
+   "sonuc": "(x + 3)<sup>2</sup> − x<sup>2</sup> = 6x + 9 = 45 olduğundan x = 6'dır. 3 fazlasının karesi 9<sup>2</sup> = 81 bulunur.",
    "secenekler": [
-    "6x",
-    "3x + 9",
-    "9",
-    "6x + 9"
+    "36",
+    "45",
+    "54",
+    "81"
    ],
    "cevap": "D",
    "celdiriciler": {
-    "A": "Açılımın sonundaki 3²'yi eklemeyi unutur.",
-    "B": "Ortadaki terimi 2 ile çarpmaz.",
-    "C": "(x + 3)²'yi x² + 9 sanır."
-   }
+    "A": "3 fazlasının değil, tutulan sayının karesini yazar.",
+    "B": "Verilen farkı istenen kare sanır.",
+    "C": "(x + 3)<sup>2</sup> ile farkın arasında yalnız 9 olduğunu sanır."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 90,

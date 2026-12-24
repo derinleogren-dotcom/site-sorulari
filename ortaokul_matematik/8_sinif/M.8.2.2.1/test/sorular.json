@@ -90,37 +90,38 @@
   {
    "no": 3,
    "ogrenme_ciktisi": "M.8.2.2.1 Birinci dereceden bir bilinmeyenli denklemleri çözer.",
-   "surum": 4,
+   "surum": 5,
    "eski_no": 5,
    "kaynak": "Program M.8.2.2.1 · Birinci dereceden bir bilinmeyenli denklemleri çözer. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
    "kurgu": "KG15",
-   "kalip": "görselli+bağlam",
-   "zorluk": "kolay",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "valiz tartma",
+   "baglam_alani": "valiz tartısı",
    "kok_tipi": "olumlu",
    "uyaran": "görsel",
-   "kok": "Havaalanındaki tartıda, fotoğraftaki eş valizler ile kütlesi 6 kg olan küçük çanta birlikte 90 kg gelmiştir.\n\nBir valizin kütlesi kaç kg'dır?",
-   "ilke": "Valiz sayısı · x + 6 = 90 denklemi kurulur.",
+   "kok": "Havaalanındaki tartıda, fotoğraftaki eş valizler ile kütlesi 6 kg olan küçük çanta birlikte 90 kg gelmiştir. Her valiz için en çok 18 kg taşıma hakkı vardır. Bu sınırı aşan her kilogram için 50 TL ödenmektedir, küçük çanta ise ücretsizdir.\n\nValizler için toplam kaç TL ödenir?",
+   "ilke": "Bilinmeyen x ile gösterilip denklem kurulur; iki tarafa aynı işlem uygulanarak x yalnız bırakılır.",
    "veri": "",
-   "sonuc": "4x + 6 = 90, 4x = 84, x = 21.",
+   "sonuc": "4x + 6 = 90 denkleminden x = 21 kg bulunur. Her valiz sınırı 3 kg aşar. 4 · 3 = 12 kg için 12 · 50 = 600 TL ödenir.",
    "gorsel_islev": "Öğrenci eş valiz sayısını yalnız görselden alır.",
    "gorsel": "gorseller/M8221_T003.png",
    "gorsel_istem": "Exactly 4 identical large blue suitcases standing in a row and 1 small red handbag placed at the right end, on an airport baggage scale platform with no numbers shown, plain light background.",
    "secenekler": [
-    "18",
-    "21",
-    "22,5",
-    "24"
+    "150",
+    "600",
+    "900",
+    "4200"
    ],
    "cevap": "B",
    "celdiriciler": {
-    "A": "Çantayı da valiz sayıp 90'ı 5'e böler.",
-    "C": "Çantayı hesaba katmadan 90'ı 4'e böler.",
-    "D": "Çantanın kütlesini çıkarmak yerine ekler: 96 : 4."
-   }
+    "A": "Yalnız bir valizin fazlasını hesaplar: 3 · 50.",
+    "C": "Küçük çantayı ayırmadan 90'ı 4'e böler: 22,5 kg.",
+    "D": "Sınırı aşan bölüm yerine valizlerin tamamını ücretlendirir."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 4,
@@ -277,34 +278,35 @@
   {
    "no": 8,
    "ogrenme_ciktisi": "M.8.2.2.1 Birinci dereceden bir bilinmeyenli denklemleri çözer.",
-   "surum": 4,
+   "surum": 5,
    "eski_no": 8,
    "kaynak": "Program M.8.2.2.1 · Birinci dereceden bir bilinmeyenli denklemleri çözer. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K12",
-   "kurgu": "KG6",
+   "kurgu": "KG15",
    "kalip": "bağlam",
-   "zorluk": "kolay",
+   "zorluk": "orta",
    "baglam": true,
    "baglam_alani": "kitap okuma",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Eda 240 sayfalık bir kitabı okumaya başlıyor. Beş gün boyunca her gün eşit sayıda sayfa okuduktan sonra geriye 90 sayfa kalıyor.\n\nEda günde kaç sayfa okumuştur?",
-   "ilke": "5x + 90 = 240.",
+   "kok": "Eda 240 sayfalık bir kitabı okumaya başlıyor. Beş gün boyunca her gün eşit sayıda sayfa okuyunca geriye 90 sayfa kalıyor. Sonraki günlerde, günde 15 sayfa daha fazla okuyarak kitabı bitiriyor.\n\nEda kitabı toplam kaç günde bitirmiştir?",
+   "ilke": "Bilinmeyen x ile gösterilip denklem kurulur; iki tarafa aynı işlem uygulanarak x yalnız bırakılır.",
    "veri": "",
-   "sonuc": "5x = 150, x = 30.",
+   "sonuc": "5x + 90 = 240 denkleminden x = 30 bulunur. Sonraki günlerde 45 sayfa okur; 90 ÷ 45 = 2 gün sürer. Toplam 5 + 2 = 7 gündür.",
    "secenekler": [
-    "18",
-    "30",
-    "48",
-    "66"
+    "2",
+    "7",
+    "8",
+    "11"
    ],
    "cevap": "B",
    "celdiriciler": {
-    "A": "Kalan sayfaları 5 güne böler.",
-    "C": "Kitabın tamamını 5 güne böler.",
-    "D": "Kalan sayfaları çıkarmak yerine ekler: 330 : 5."
-   }
+    "A": "Yalnız son bölümün okunduğu günleri yazar.",
+    "C": "Günlük sayfa sayısının artmadığını sanır: 90 ÷ 30.",
+    "D": "Son bölümde günde yalnız 15 sayfa okunduğunu sanır."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 9,
@@ -1512,34 +1514,35 @@
   {
    "no": 41,
    "ogrenme_ciktisi": "M.8.2.2.1 Birinci dereceden bir bilinmeyenli denklemleri çözer.",
-   "surum": 4,
+   "surum": 5,
    "eski_no": 41,
    "kaynak": "Program M.8.2.2.1 · Birinci dereceden bir bilinmeyenli denklemleri çözer. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K12",
-   "kurgu": "KG7",
+   "kurgu": "KG15",
    "kalip": "bağlam",
    "zorluk": "orta",
    "baglam": true,
    "baglam_alani": "koro",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Bir koronun 2/5'i kız, geri kalan 18 kişi erkektir.\n\nKoroda toplam kaç kişi vardır?",
-   "ilke": "Erkekler koronun 3/5'idir.",
+   "kok": "Bir koronun 2/5'i kız, geri kalan 18 kişi erkektir. Koro şefi, erkeklerin sayısını değiştirmeden koroya yeni kızlar alarak kız ve erkek sayılarını eşitlemek istiyor.\n\nKoroya kaç kız alınmalıdır?",
+   "ilke": "Bilinmeyen x ile gösterilip denklem kurulur; iki tarafa aynı işlem uygulanarak x yalnız bırakılır.",
    "veri": "",
-   "sonuc": "3x/5 = 18, 3x = 90, x = 30.",
+   "sonuc": "Koronun 3/5'i 18 kişi olduğundan koroda 30 kişi vardır; 12'si kızdır. Eşitlik için 18 − 12 = 6 kız alınmalıdır.",
    "secenekler": [
-    "12",
-    "30",
-    "36",
-    "45"
+    "3",
+    "6",
+    "9",
+    "12"
    ],
    "cevap": "B",
    "celdiriciler": {
-    "A": "Korodaki kızların sayısını yazar.",
-    "C": "Kızlarla erkeklerin eşit sayıda olduğunu düşünür.",
-    "D": "18'i kızların sayısı sanır: 2x/5 = 18."
-   }
+    "A": "Farkı iki gruba paylaştırır gibi ikiye böler.",
+    "C": "18 kişiyi koronun 2/5'i sayıp erkekleri 27 bulur.",
+    "D": "Alınacak kızlar yerine korodaki kızları yazar."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 42,
@@ -2008,34 +2011,35 @@
   {
    "no": 54,
    "ogrenme_ciktisi": "M.8.2.2.1 Birinci dereceden bir bilinmeyenli denklemleri çözer.",
-   "surum": 4,
+   "surum": 5,
    "eski_no": 52,
    "kaynak": "Program M.8.2.2.1 · Birinci dereceden bir bilinmeyenli denklemleri çözer. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
    "kurgu": "KG6",
-   "kalip": "",
+   "kalip": "bağlam",
    "zorluk": "orta",
-   "baglam": false,
-   "baglam_alani": "",
+   "baglam": true,
+   "baglam_alani": "hesap makinesi",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Bir sayıyı 3 ile çarpması gereken Tuna, yanlışlıkla 3'e bölmüş ve 12 bulmuştur.\n\nTuna'nın bulması gereken sonuç kaçtır?",
-   "ilke": "Önce sayı bulunur: x/3 = 12.",
+   "kok": "Bir sayıyı 3 ile çarpması gereken Tuna, hesap makinesinde yanlışlıkla 3'e bölmüş ve ekranda 12 görmüştür. Sayıyı yeniden girmeden, ekrandaki 12'yi tek bir sayıyla çarparak doğru sonuca ulaşmak istiyor.\n\nTuna 12'yi kaçla çarpmalıdır?",
+   "ilke": "Bilinmeyen x ile gösterilip denklem kurulur; iki tarafa aynı işlem uygulanarak x yalnız bırakılır.",
    "veri": "",
-   "sonuc": "x = 36; 36 · 3 = 108.",
+   "sonuc": "x/3 = 12 olduğundan x = 36'dır. Doğru sonuç 3 · 36 = 108 olur. 108 ÷ 12 = 9 olduğundan 9 ile çarpmalıdır.",
    "secenekler": [
-    "4",
-    "36",
-    "108",
-    "144"
+    "3",
+    "6",
+    "9",
+    "27"
    ],
    "cevap": "C",
    "celdiriciler": {
-    "A": "12'yi bir kez daha 3'e böler.",
-    "B": "Tutulan sayıyı bulur, 3 ile çarpmaz.",
-    "D": "12'yi 3 yerine 12 ile çarpar."
-   }
+    "A": "Yalnız bölmeyi geri alır, 3 ile çarpmayı unutur.",
+    "B": "İki işlemin 3'lerini çarpmak yerine toplar.",
+    "D": "3 ile iki kez yerine üç kez çarpar."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 55,
@@ -2819,22 +2823,22 @@
   {
    "no": 76,
    "ogrenme_ciktisi": "M.8.2.2.1 Birinci dereceden bir bilinmeyenli denklemleri çözer.",
-   "surum": 4,
+   "surum": 5,
    "eski_no": 79,
    "kaynak": "Program M.8.2.2.1 · Birinci dereceden bir bilinmeyenli denklemleri çözer. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K2",
-   "kurgu": "KG6",
-   "kalip": "görselli+bağlam",
-   "zorluk": "kolay",
+   "kurgu": "KG10",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "ayakkabı etiketi",
+   "baglam_alani": "fiyat etiketi",
    "kok_tipi": "olumlu",
    "uyaran": "belge",
-   "kok": "Bir ayakkabının zamlı fiyat etiketi verilmiştir.\n\nAyakkabının zamdan önceki fiyatı kaç TL'dir?",
-   "ilke": "Zamlı fiyat, eski fiyatın 1,2 katıdır.",
+   "kok": "Bir ayakkabının zamlı fiyat etiketi verilmiştir. Mağaza, satışlar azalınca yeni fiyat üzerinden %20 indirim yapıyor. Satıcı, \"Zam da indirim de %20 olduğu için eski fiyata döndük.\" diyor.\n\nİndirimli fiyat, zamdan önceki fiyatla karşılaştırıldığında hangisi doğrudur?",
+   "ilke": "Bilinmeyen x ile gösterilip denklem kurulur; iki tarafa aynı işlem uygulanarak x yalnız bırakılır.",
    "veri": "",
-   "sonuc": "x + 0,2x = 360, 1,2x = 360, x = 300.",
+   "sonuc": "1,2x = 360 olduğundan eski fiyat 300 TL'dir. İndirim 360 · 0,20 = 72 TL, son fiyat 288 TL'dir. 300 − 288 = 12 TL ucuzdur.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
    "gorsel": "gorseller/076_belge.svg",
    "cizim": {
@@ -2844,17 +2848,18 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "secenekler": [
-    "288",
-    "300",
-    "340",
-    "432"
+    "Eski fiyatla aynıdır.",
+    "Eski fiyattan 12 TL ucuzdur.",
+    "Eski fiyattan 12 TL pahalıdır.",
+    "Eski fiyattan 72 TL ucuzdur."
    ],
    "cevap": "B",
    "celdiriciler": {
-    "A": "360'ın %20'sini bulup 360'tan çıkarır.",
-    "C": "%20'yi 20 TL sayıp 360'tan çıkarır.",
-    "D": "360'a %20 daha zam yapar."
-   }
+    "A": "%20'lerin aynı fiyat üzerinden alındığını sanır.",
+    "C": "Farkın yönünü ters çevirir, 288'i büyük sayar.",
+    "D": "İndirim tutarını iki fiyatın farkı sanır."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 77,
