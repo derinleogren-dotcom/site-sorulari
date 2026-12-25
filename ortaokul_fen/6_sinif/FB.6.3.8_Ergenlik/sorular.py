@@ -235,7 +235,7 @@ q("siniflandirma","görselli","KG14","orta","Fen dersinde Zümra, ergenlik deği
 q("karar","görselli","KG8","kolay","Yaz kampının sağlık görevlisi, sabah bakımı sırasında dört gencin davranışını izliyor. Daha sonra cilt sağlığı ve mikropların yayılması konusunda uyarması gerekenlerle konuşacaktır.\n\n**Görevli hangi iki genci uyarmalıdır?**",
  ["Alper ve Çağan","Alper ve Beste","Beste ve Dilara","Çağan ve Dilara"],
  [None,"Alper için doğrudur ama yüzünü köpükle nazikçe yıkayan Beste'nin davranışı uygundur.","İkisi de temizliğe uygun davranmaktadır; yüz yıkama ve temiz giysi giyme önerilir.","Çağan'ın havlusunu paylaşması yanlıştır fakat Dilara terli tişörtünü değiştirerek doğru davranmıştır."],
- "Alper sivilcesini tırnaklarıyla sıkmaktadır; bu, cildin yaralanmasına ve iltihabın yayılmasına yol açabilir. Çağan kullandığı havluyu başkasına vermektedir; mikroplar havluyla geçebilir. Beste yüzünü nazikçe yıkamakta, Dilara temiz tişört giymektedir; bu iki davranış uygundur.",
+ "Alper sivilcesini tırnaklarıyla sıkmaktadır; bu, cildin yaralanmasına ve iltihabın yayılmasına yol açabilir. Çağan kullandığı havluyu başkasına vermektedir; mikroplar havluyla geçebilir. Beste yüzünü nazikçe yıkamakta, Dilara kirli tişörtünü torbaya koyup temizini hazırlamaktadır; bu iki davranış uygundur.",
  "P05","Öğrenci her gencin ne yaptığını yalnız görselden görür."),
 q("gorus_degerlendirme","görselli","KG18","orta","Rehberlik saatinde öğretmen \"Ergenlik deyince aklınıza ne geliyor?\" diye soruyor. Dört öğrencinin söyledikleri konuşma balonlarında yer alıyor.\n\n**Hangi öğrencilerin sözleri bilimsel bilgilerle uyumludur?**",
  ["Seda ve Işık","Bora ve Seda","Alp ve Işık","Bora ve Alp"],

@@ -9,43 +9,47 @@
  "sorular": [
   {
    "mantik": "K2",
-   "zorluk": "kolay",
-   "kok": "Torbada aynı büyüklükte 5 kırmızı, 3 mavi ve 2 sarı top vardır. Bakmadan top çekilip geri konarak 200 deneme yapılmıştır.\n\nHangi sonucun görülmesi en çok beklenir?",
+   "zorluk": "orta",
+   "kok": "Aynı büyüklükte topların bulunduğu torbaya 4 sarı top daha atılıyor ve torba iyice karıştırılıyor. Torbadan bakmadan bir top çekilecektir.\n\nHangi rengin çekilmesi en olasıdır?",
    "secenekler": [
-    "67 kırmızı, 66 mavi, 67 sarı",
-    "120 kırmızı, 20 mavi, 60 sarı",
-    "41 kırmızı, 61 mavi, 98 sarı",
-    "98 kırmızı, 61 mavi, 41 sarı"
+    "Kırmızı",
+    "Mavi",
+    "Kırmızı ile sarı eşittir",
+    "Sarı"
    ],
    "cevap": "D",
-   "ilke": "Çok denemede her rengin göreli sıklığı, torbadaki payına yakın olur.",
+   "ilke": "Sayısı çok olan rengin çekilmesi daha olasıdır.",
    "veri": "",
-   "sonuc": "Beklenen sayılar 200 · <sup>5</sup>/<sub>10</sub> = 100, 200 · <sup>3</sup>/<sub>10</sub> = 60 ve 200 · <sup>2</sup>/<sub>10</sub> = 40'tır. 98, 61, 41 bunlara en yakın sonuçtur.",
+   "sonuc": "Torbada 5 kırmızı, 3 mavi, 2 sarı top vardır. 4 sarı eklenince sarı 6 olur ve en çok sayıda olan renk olur.",
    "celdiriciler": {
-    "A": "Renk sayısı 3 olduğu için sonuçları eşit böler; top sayıları eşit değildir.",
-    "B": "Mavi sarıdan çok olduğu hâlde maviye en küçük sayıyı verir.",
-    "C": "Kırmızı ile sarının paylarını yer değiştirir."
+    "A": "Sonradan atılan topları hesaba katmaz.",
+    "B": "En olası yerine en az olası rengi seçer.",
+    "C": "Sarı topların sayısını 5 olarak sayar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.6.1/M661_G01.png",
+   "gorsel": "gorseller/y001.png",
    "bilesen": "a",
    "no": 1,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 3,
-   "etiket": "6 · Matematik · şema · kolay · K2 · MAT.6.6.1",
+   "surum": 4,
+   "etiket": "6 · Matematik · şema · orta · K2 · MAT.6.6.1",
    "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG5",
+   "baglam_alani": "top torbası",
+   "kalip": "bağlam",
+   "uzatma": "2026-12-24"
   },
   {
    "bilesen": "a",
    "no": 2,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 3,
+   "surum": 4,
    "etiket": "6 · Matematik · metin · kolay · K4 · MAT.6.6.1",
    "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
-   "duzeltme": "yenile",
+   "duzeltme": "onar",
    "mantik": "K4",
    "kurgu": "KG15",
    "kalip": "görselli+bağlam",
@@ -54,12 +58,12 @@
    "baglam_alani": "çiçek tohumu",
    "kok_tipi": "olumlu",
    "uyaran": "tablo",
-   "kok": "Botanik kulübü 25 kadife çiçeği tohumu ekmiş, bunların 20'si çimlenmiştir.\n\nBu deneyde çimlenmenin göreli sıklığı yüzde kaçtır?",
+   "kok": "Botanik kulübü, eline geçen kadife çiçeği tohumlarının ne kadar verimli olduğunu merak etmiştir. Bunun için 25 tohum ekmiş, iki hafta sonra bunların 20'sinin çimlendiğini saymıştır.\n\nBuna göre bu deneyde çimlenmenin göreli sıklığı yüzde kaçtır?",
    "ilke": "Göreli sıklık, olayın gerçekleşme sayısının deneme sayısına oranıdır.",
    "veri": "",
    "sonuc": "20 ÷ 25 = <sup>4</sup>/<sub>5</sub> = %80",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/002_tablo.svg",
+   "gorsel": "gorseller/y002.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/002_tablo.svg",
@@ -77,47 +81,52 @@
     "A": "Çimlenen tohum sayısını yüzde olarak yazar.",
     "B": "Ekilen tohum sayısını yüzde olarak yazar.",
     "C": "20 ile 25'i toplar; oranı hesaplamaz."
-   }
+   },
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K4",
    "zorluk": "orta",
-   "kok": "İçinde 20 top bulunan bir torbadan geri konarak 50 çekiliş yapılmış, renklerin gelme sayıları grafiğe işlenmiştir.\n\nTorbadaki sarı topların sayısı yaklaşık kaçtır?",
+   "kok": "Bir torbadan geri konularak 50 kez top çekilmiş, renklerin gelme sayıları grafikte gösterilmiştir. Aynı torbadan 200 çekiliş daha yapılacaktır.\n\nSarı topun yaklaşık kaç kez gelmesi beklenir?",
    "secenekler": [
-    "2",
-    "4",
-    "5",
-    "10"
+    "10",
+    "20",
+    "40",
+    "96"
    ],
-   "cevap": "B",
-   "ilke": "Göreli sıklık, torbadaki payı tahmin etmek için kullanılır.",
+   "cevap": "C",
+   "ilke": "Göreli sıklık, aynı koşullarda yapılacak yeni denemeler için tahminde kullanılır.",
    "veri": "",
-   "sonuc": "10 ÷ 50 = <sup>1</sup>/<sub>5</sub> ve 20 · <sup>1</sup>/<sub>5</sub> = 4 top.",
+   "sonuc": "Sarının göreli sıklığı <sup>10</sup>/<sub>50</sub> = <sup>1</sup>/<sub>5</sub>'tir. 200'ün <sup>1</sup>/<sub>5</sub>'i 40'tır.",
    "celdiriciler": {
-    "A": "Göreli sıklık 0,2'yi 10 topa uygular: 10 · 0,2 = 2.",
-    "C": "50 çekilişteki 10'u bulur ama payı <sup>1</sup>/<sub>4</sub> alıp 20'ye uygular.",
-    "D": "Sarının çekilme sayısını top sayısı sanır."
+    "A": "50 çekilişteki sayıyı değiştirmeden yazar.",
+    "B": "200 çekilişi 100 çekiliş gibi hesaplar.",
+    "D": "Sarı yerine kırmızı topu hesaplar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "grafik",
-   "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.6.1/M661_G05.png",
+   "gorsel": "gorseller/y003.png",
    "bilesen": "a",
    "no": 3,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 3,
+   "surum": 4,
    "etiket": "6 · Matematik · grafik · orta · K4 · MAT.6.6.1",
    "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG14",
+   "baglam_alani": "top çekme",
+   "kalip": "bağlam",
+   "uzatma": "2026-12-24"
   },
   {
    "bilesen": "b",
    "no": 4,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 3,
+   "surum": 4,
    "etiket": "6 · Matematik · metin · orta · K10 · MAT.6.6.1",
    "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
-   "duzeltme": "yenile",
+   "duzeltme": "onar",
    "mantik": "K10",
    "kurgu": "KG3",
    "kalip": "uzun şıklı+grafikli+bağlam",
@@ -126,12 +135,12 @@
    "baglam_alani": "para grafiği",
    "kok_tipi": "olumlu",
    "uyaran": "grafik",
-   "kok": "Bir madeni para farklı sayılarda atılmış, her deneyde tura gelme göreli sıklığı sütunlarla gösterilmiştir.\n\nGrafik neyi gösterir?",
+   "kok": "Bir sınıf, aynı madeni parayı farklı sayılarda atarak birkaç deney yapmıştır. Her deneyde tura gelme göreli sıklığı hesaplanmış ve sonuçlar atış sayısına göre sütunlarla gösterilmiştir.\n\nBuna göre bu grafik neyi gösterir?",
    "ilke": "Deneme sayısı arttıkça göreli sıklık, olayın olasılığına yaklaşma eğilimi gösterir.",
    "veri": "",
    "sonuc": "5 atışta 0,8 iken 1000 atışta 0,5'tir. Para yalnız iki eşit şanslı yüze sahiptir; olasılık 0,5'tir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/004_sutun.svg",
+   "gorsel": "gorseller/y004.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "gorseller/004_sutun.svg",
@@ -149,7 +158,8 @@
     "A": "0,46 ve 0,49'da tura yarıdan azdır; her deneyde fazla değildir.",
     "B": "Değişen, deneyden bulunan göreli sıklıktır; paranın olasılığı değişmez.",
     "C": "0,49'dan sonra değerler 0'a değil, 0,5'e yakın kalmaktadır."
-   }
+   },
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K13",
@@ -173,7 +183,7 @@
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.6.1/M661_G02.png",
+   "gorsel": "gorseller/y005.png",
    "bilesen": "a",
    "no": 5,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
@@ -203,7 +213,7 @@
    "veri": "",
    "sonuc": "Balon 3 dilimdedir; olasılığı <sup>3</sup>/<sub>8</sub>. 160 · 3 ÷ 8 = 60. Gözlenen 58, bu sayıya yakındır.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/006_cark.svg",
+   "gorsel": "gorseller/y006.png",
    "cizim": {
     "tur": "model",
     "tarif": "gorseller/006_cark.svg",
@@ -244,7 +254,7 @@
    "veri": "",
    "sonuc": "Pelin: 4 ÷ 12 ≈ 0,33. Rüya: 102 ÷ 600 = 0,17; <sup>1</sup>/<sub>6</sub> de yaklaşık 0,17'dir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/007_tablo.svg",
+   "gorsel": "gorseller/y007.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/007_tablo.svg",
@@ -285,7 +295,7 @@
    "veri": "",
    "sonuc": "10 ÷ 50 = 0,2 ve 200 · 0,2 = 40'tır. 51. otobüs gecikebilir de gecikmeyebilir de.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/008_belge.svg",
+   "gorsel": "gorseller/y008.png",
    "cizim": {
     "tur": "belge",
     "tarif": "gorseller/008_belge.svg",
@@ -328,7 +338,7 @@
    "baglam": true,
    "kalip": "öncüllü",
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.6.1/M661_G04.png",
+   "gorsel": "gorseller/y009.png",
    "bilesen": "b",
    "no": 9,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
@@ -358,7 +368,7 @@
    "veri": "",
    "sonuc": "Göreli sıklığın <sup>1</sup>/<sub>2</sub>'ye yaklaşması, çok sayıda atışın genel sonucudur; tek bir atışı zorlamaz.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/010_dizi.svg",
+   "gorsel": "gorseller/y010.png",
    "cizim": {
     "tur": "model",
     "tarif": "gorseller/010_dizi.svg",
@@ -432,7 +442,7 @@
    "veri": "",
    "sonuc": "70 ÷ 200 = 0,35 ve 40 · 0,35 = 14. Beyazların sayısı 26 olarak tahmin edilir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/012_yatay.svg",
+   "gorsel": "gorseller/y012.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "gorseller/012_yatay.svg",
@@ -456,10 +466,10 @@
    "bilesen": "a",
    "no": 13,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 3,
+   "surum": 4,
    "etiket": "6 · Matematik · metin · orta · K5 · MAT.6.6.1",
    "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
-   "duzeltme": "yenile",
+   "duzeltme": "onar",
    "mantik": "K5",
    "kurgu": "KG2",
    "kalip": "görselli+bağlam",
@@ -468,12 +478,12 @@
    "baglam_alani": "kan grubu",
    "kok_tipi": "olumlu",
    "uyaran": "tablo",
-   "kok": "Kan bağışına gelen 80 kişinin kan grupları tablodadır.\n\nGöreli sıklığı en büyük olan grup ve göreli sıklığı hangisidir?",
+   "kok": "Bir kan bağışı aracına gelen 80 kişinin kan grupları tabloya yazılmıştır. Görevli, hangi grubun payının en büyük olduğunu belirlemek için her grubun göreli sıklığını hesaplayacaktır.\n\nBuna göre göreli sıklığı en büyük olan grup ve göreli sıklığı hangisidir?",
    "ilke": "Göreli sıklıkta payda, gözlenen bütün kişilerin sayısıdır.",
    "veri": "",
    "sonuc": "32 + 16 + 8 + 24 = 80. A grubunun payı 32 ÷ 80 = <sup>2</sup>/<sub>5</sub>'tir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/013_tablo.svg",
+   "gorsel": "gorseller/y013.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/013_tablo.svg",
@@ -491,7 +501,8 @@
     "A": "Sıklığı yazar, toplam kişi sayısına oranlamaz.",
     "B": "İkinci büyük sıklığı (24) en büyük sanır.",
     "C": "32'yi bütün bağışçılar yerine geri kalan 48 kişiye oranlar."
-   }
+   },
+   "uzatma": "2026-12-24"
   },
   {
    "bilesen": "b",
@@ -547,7 +558,7 @@
    "veri": "",
    "sonuc": "30 ÷ 40 = 0,75 ve 100 · 0,75 = 75'tir. Oya \"yaklaşık\" sözünü kullanmıştır.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/015_daire.svg",
+   "gorsel": "gorseller/y015.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "gorseller/015_daire.svg",
@@ -588,7 +599,7 @@
    "veri": "",
    "sonuc": "Altı karttan üçü A'dır: <sup>3</sup>/<sub>6</sub> = <sup>1</sup>/<sub>2</sub>. Deneyde 60 çekilişin 29'u A'dır; iki değer birbirine yakındır.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/016_dizi.svg",
+   "gorsel": "gorseller/y016.png",
    "cizim": {
     "tur": "model",
     "tarif": "gorseller/016_dizi.svg",
@@ -630,7 +641,7 @@
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.6.1/M661_G08.png",
+   "gorsel": "gorseller/y017.png",
    "bilesen": "a",
    "no": 17,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
@@ -662,7 +673,7 @@
    "baglam": true,
    "kalip": "uzun şıklı",
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.6.1/M661_G09.png",
+   "gorsel": "gorseller/y018.png",
    "bilesen": "c",
    "no": 18,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
@@ -675,10 +686,10 @@
    "bilesen": "a",
    "no": 19,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 3,
+   "surum": 4,
    "etiket": "6 · Matematik · metin · kolay · K3 · MAT.6.6.1",
    "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
-   "duzeltme": "yenile",
+   "duzeltme": "onar",
    "mantik": "K3",
    "kurgu": "KG11",
    "kalip": "görselli+bağlam",
@@ -687,12 +698,12 @@
    "baglam_alani": "olasılık değeri",
    "kok_tipi": "olumsuz",
    "uyaran": "model",
-   "kok": "Bir öğrenci dört olaya olasılık değeri yazmıştır.\n\nBu değerlerden hangisi bir olasılık olarak <u>uygun değildir</u>?",
+   "kok": "Bir öğrenci, dört farklı olayın gerçekleşme olasılığını tahmin edip kesir, ondalık gösterim ve yüzdeyle yazmıştır. Arkadaşı, olasılığın alabileceği en küçük ve en büyük değeri düşünerek listeyi denetlemiştir.\n\nBuna göre bu değerlerden hangisi bir olasılık olarak <u>uygun değildir</u>?",
    "ilke": "Bir olayın olasılığı 0'dan küçük, 1'den büyük olamaz.",
    "veri": "",
    "sonuc": "1,2, 1'den büyüktür. Bir olay, deneme sayısından daha çok gerçekleşemez.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/019_kartlar.svg",
+   "gorsel": "gorseller/y019.png",
    "cizim": {
     "tur": "model",
     "tarif": "gorseller/019_kartlar.svg",
@@ -710,16 +721,17 @@
     "A": "0, imkânsız olayın olasılığıdır; uygundur.",
     "B": "<sup>3</sup>/<sub>4</sub>, 0 ile 1 arasındadır; uygundur.",
     "D": "%35 = 0,35'tir ve 0 ile 1 arasındadır."
-   }
+   },
+   "uzatma": "2026-12-24"
   },
   {
    "bilesen": "b",
    "no": 20,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 3,
+   "surum": 4,
    "etiket": "6 · Matematik · metin · orta · K7 · MAT.6.6.1",
    "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
-   "duzeltme": "yenile",
+   "duzeltme": "onar",
    "mantik": "K7",
    "kurgu": "KG17",
    "kalip": "görselli+bağlam",
@@ -728,12 +740,12 @@
    "baglam_alani": "deney basamakları",
    "kok_tipi": "olumlu",
    "uyaran": "belge",
-   "kok": "Raptiyenin sivri ucunun yukarı gelme olasılığı tahmin edilecektir. Yapılacak işler kartlara yazılmıştır.\n\nKartların uygun sırası nedir?",
+   "kok": "Bir öğrenci, yere atılan raptiyenin sivri ucunun yukarı gelme olasılığını deney yaparak tahmin edecektir. Yapacağı dört işi kartlara yazmış, ancak kartların sırası karışmıştır.\n\nBuna göre kartların uygun sırası nedir?",
    "ilke": "Deneyde önce deneme sayısı seçilir, sonra sayım, oran ve tahmin gelir.",
    "veri": "",
    "sonuc": "Atış sayısı seçilir (2), atılıp sonuçlar işaretlenir (4), oran bulunur (1), olasılık tahmin edilir (3).",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/020_belge.svg",
+   "gorsel": "gorseller/y020.png",
    "cizim": {
     "tur": "belge",
     "tarif": "gorseller/020_belge.svg",
@@ -751,7 +763,8 @@
     "A": "Atışları yapıp saymadan oran hesaplamaya çalışır.",
     "B": "Göreli sıklığı bulmadan olasılık için tahmin yazar.",
     "C": "Atış sayısını belirlemeden deneye başlar."
-   }
+   },
+   "uzatma": "2026-12-24"
   },
   {
    "bilesen": "b",
@@ -774,7 +787,7 @@
    "veri": "",
    "sonuc": "45 ÷ 100 = 0,45 ve 480 ÷ 1000 = 0,48. 0,5'e uzaklık 0,05'ten 0,02'ye inmiştir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/021_tablo.svg",
+   "gorsel": "gorseller/y021.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/021_tablo.svg",
@@ -815,7 +828,7 @@
    "veri": "",
    "sonuc": "9 ÷ 90 = 0,1 ve 30 · 0,1 = 3 gün.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/022_tablo.svg",
+   "gorsel": "gorseller/y022.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/022_tablo.svg",
@@ -857,7 +870,7 @@
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.6.1/M661_G11.png",
+   "gorsel": "gorseller/y023.png",
    "bilesen": "c",
    "no": 23,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
@@ -887,7 +900,7 @@
    "veri": "",
    "sonuc": "Elma <sup>2</sup>/<sub>6</sub> ≈ 0,33; armut <sup>3</sup>/<sub>6</sub> = 0,5; kiraz <sup>1</sup>/<sub>6</sub> ≈ 0,17.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/024_tablo.svg",
+   "gorsel": "gorseller/y024.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/024_tablo.svg",
@@ -928,7 +941,7 @@
    "veri": "",
    "sonuc": "9 atış azdır, üstelik deney tura öndeyken bitirilmiştir. <sup>2</sup>/<sub>3</sub> yalnız bu 9 atışın sonucudur.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/025_dizi.svg",
+   "gorsel": "gorseller/y025.png",
    "cizim": {
     "tur": "model",
     "tarif": "gorseller/025_dizi.svg",
@@ -951,33 +964,37 @@
   {
    "mantik": "K4",
    "zorluk": "orta",
-   "kok": "Basketbolcu Kuzey'in 20 serbest atışı sırayla kaydedilmiştir (✓ isabet, ✗ kaçan).\n\nBu kayda göre 150 atışta yaklaşık kaç isabet beklenir?",
+   "kok": "Bir öğrencinin 20 basket atışının sonuçları işaretlerle gösterilmiştir. Öğrenci aynı başarıyla 50 atış daha yapacaktır.\n\nBu 50 atıştan yaklaşık kaç tanesinin isabet etmesi beklenir?",
    "secenekler": [
     "12",
-    "60",
-    "75",
-    "90"
+    "20",
+    "30",
+    "42"
    ],
-   "cevap": "D",
-   "ilke": "Beklenen isabet, göreli sıklık ile atış sayısının çarpımıdır.",
+   "cevap": "C",
+   "ilke": "Göreli sıklık, aynı koşullarda yapılacak yeni denemeler için tahminde kullanılır.",
    "veri": "",
-   "sonuc": "20 atışta 12 isabet vardır: 12 ÷ 20 = 0,6 ve 150 · 0,6 = 90.",
+   "sonuc": "20 atışta 12 isabet vardır: <sup>12</sup>/<sub>20</sub> = <sup>3</sup>/<sub>5</sub>. 50'nin <sup>3</sup>/<sub>5</sub>'i 30'dur.",
    "celdiriciler": {
-    "A": "20 atıştaki isabeti 150 atış için aynen yazar.",
-    "B": "Kaçan atışların payını kullanır: 150 · 8 ÷ 20 = 60.",
-    "C": "İki sonuç olduğu için atışların yarısını isabet sayar."
+    "A": "20 atıştaki isabet sayısını değiştirmeden yazar.",
+    "B": "İsabet yerine kaçan atışları hesaplar.",
+    "D": "İlk atışlardaki isabetleri de sonuca ekler."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.6.1/M661_G13.png",
+   "gorsel": "gorseller/y026.png",
    "bilesen": "a",
    "no": 26,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 3,
+   "surum": 4,
    "etiket": "6 · Matematik · şema · orta · K4 · MAT.6.6.1",
    "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG14",
+   "baglam_alani": "basket atışı",
+   "kalip": "bağlam",
+   "uzatma": "2026-12-24"
   },
   {
    "bilesen": "c",
@@ -1000,7 +1017,7 @@
    "veri": "",
    "sonuc": "Halka atma 18 ÷ 40 = 0,45; teneke devirme 30 ÷ 75 = 0,40'tır.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/027_sutun.svg",
+   "gorsel": "gorseller/y027.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "gorseller/027_sutun.svg",
@@ -1042,7 +1059,7 @@
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.6.1/M661_G14.png",
+   "gorsel": "gorseller/y028.png",
    "bilesen": "c",
    "no": 28,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
@@ -1072,7 +1089,7 @@
    "veri": "",
    "sonuc": "20 + 17 = 37 ve 50 − 37 = 13'tür. 20 ÷ 50 = <sup>2</sup>/<sub>5</sub>.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/029_cetele.svg",
+   "gorsel": "gorseller/y029.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/029_cetele.svg",
@@ -1114,7 +1131,7 @@
    "kok_tipi": "eşleştirme",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.6.1/M661_G19.png",
+   "gorsel": "gorseller/y030.png",
    "bilesen": "b",
    "no": 30,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
@@ -1145,7 +1162,7 @@
    "kok_tipi": "olumsuz",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.6.1/M661_G16.png",
+   "gorsel": "gorseller/y031.png",
    "bilesen": "a",
    "no": 31,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
@@ -1175,7 +1192,7 @@
    "veri": "",
    "sonuc": "Değerler 0,5; 0,1; 0,3; 0,26; 0,25 olarak ilerler ve 0,25 = <sup>1</sup>/<sub>4</sub> dolayında kalır.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/032_cizgi.svg",
+   "gorsel": "gorseller/y032.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "gorseller/032_cizgi.svg",
@@ -1199,10 +1216,10 @@
    "bilesen": "c",
    "no": 33,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 3,
+   "surum": 4,
    "etiket": "6 · Matematik · metin · orta · K4 · MAT.6.6.1",
    "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
-   "duzeltme": "yenile",
+   "duzeltme": "onar",
    "mantik": "K4",
    "kurgu": "KG15",
    "kalip": "görselli+bağlam",
@@ -1211,12 +1228,12 @@
    "baglam_alani": "hatalı ürün",
    "kok_tipi": "olumlu",
    "uyaran": "belge",
-   "kok": "Ampul fabrikasında denetlenen 250 ampulün 5'i hatalı çıkmıştır.\n\nBu denetime göre 4000 ampullük üretimde kaç hatalı ampul beklenir?",
+   "kok": "Bir ampul fabrikasında üretimden rastgele seçilen 250 ampul denetlenmiş ve 5'inin hatalı olduğu görülmüştür. Fabrika, 4000 ampullük yeni üretimde de hata payının aynı kalacağını varsaymaktadır.\n\nBuna göre yeni üretimde kaç hatalı ampul beklenir?",
    "ilke": "Beklenen sayı, göreli sıklık ile yeni toplamın çarpımıdır.",
    "veri": "",
    "sonuc": "5 ÷ 250 = <sup>1</sup>/<sub>50</sub> = %2 ve 4000 ÷ 50 = 80.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/033_belge.svg",
+   "gorsel": "gorseller/y033.png",
    "cizim": {
     "tur": "belge",
     "tarif": "gorseller/033_belge.svg",
@@ -1234,7 +1251,8 @@
     "A": "Denetimdeki sayının üretim büyüyünce değişmeyeceğini sanır.",
     "B": "%2'yi 4000 yerine 1000 ampule uygular.",
     "C": "250 ÷ 5 = 50 işlemini yapar, 4000'i kullanmaz."
-   }
+   },
+   "uzatma": "2026-12-24"
   },
   {
    "bilesen": "a",
@@ -1257,7 +1275,7 @@
    "veri": "",
    "sonuc": "Olasılık <sup>1</sup>/<sub>10</sub> = 0,1; göreli sıklık <sup>5</sup>/<sub>30</sub> ≈ 0,17'dir. Çekiliş sayısı artınca yaklaşmaları beklenir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/034_torba.svg",
+   "gorsel": "gorseller/y034.png",
    "cizim": {
     "tur": "model",
     "tarif": "gorseller/034_torba.svg",
@@ -1281,10 +1299,10 @@
    "bilesen": "b",
    "no": 35,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 3,
+   "surum": 4,
    "etiket": "6 · Matematik · metin · kolay · K12 · MAT.6.6.1",
    "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
-   "duzeltme": "yenile",
+   "duzeltme": "onar",
    "mantik": "K12",
    "kurgu": "KG1",
    "kalip": "bağlam",
@@ -1293,7 +1311,7 @@
    "baglam_alani": "göreli sıklık kuralı",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Bir öğrenci deneyini 10, 100 ve 1000 kez tekrarlamıştır.\n\nBulduğu üç göreli sıklıktan hangisinin olasılığa en yakın olması beklenir ve neden?",
+   "kok": "Bir öğrenci aynı deneyi 10, 100 ve 1000 kez tekrarlamış, her seferinde merak ettiği olayın göreli sıklığını hesaplamıştır. Bulduğu üç sonuç birbirinden biraz farklı çıkmıştır.\n\nBuna göre hangisinin olasılığa en yakın olması beklenir ve neden?",
    "ilke": "Aynı deney çok tekrarlandığında göreli sıklık olasılığa yaklaşma eğilimi gösterir.",
    "veri": "",
    "sonuc": "10 denemede bir sonuç oranı 0,1 değiştirirken 1000 denemede yalnız 0,001 değiştirir.",
@@ -1308,7 +1326,8 @@
     "A": "Az denemede tek bir sonuç oranı çok değiştirir.",
     "B": "Göreli sıklık az denemede daha çok dalgalanır.",
     "D": "Yüzde yazmak için 100 deneme yapmak gerekmez."
-   }
+   },
+   "uzatma": "2026-12-24"
   },
   {
    "bilesen": "a",
@@ -1331,7 +1350,7 @@
    "veri": "",
    "sonuc": "201 ÷ 300 = 0,67'dir; <sup>4</sup>/<sub>6</sub> ≈ 0,67. Bu torbada 300 çekilişte yaklaşık 200 kırmızı beklenir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/036_yatay.svg",
+   "gorsel": "gorseller/y036.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "gorseller/036_yatay.svg",
@@ -1372,7 +1391,7 @@
    "veri": "",
    "sonuc": "10 atışta değerler 0,3 ve 0 iken 1000 atışta 0,17 ve 0,16'dır; <sup>1</sup>/<sub>6</sub> ≈ 0,17.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/037_cizgi.svg",
+   "gorsel": "gorseller/y037.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "gorseller/037_cizgi.svg",
@@ -1413,7 +1432,7 @@
    "veri": "",
    "sonuc": "72 + 54 + 60 = 186; kış 240 − 186 = 54. 54 ÷ 240 = 0,225.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/038_tablo.svg",
+   "gorsel": "gorseller/y038.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/038_tablo.svg",
@@ -1437,10 +1456,10 @@
    "bilesen": "c",
    "no": 39,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 3,
+   "surum": 4,
    "etiket": "6 · Matematik · belge · kolay · K2 · MAT.6.6.1",
    "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
-   "duzeltme": "yenile",
+   "duzeltme": "onar",
    "mantik": "K2",
    "kurgu": "KG14",
    "kalip": "görselli+bağlam",
@@ -1449,12 +1468,12 @@
    "baglam_alani": "sağanak uyarısı",
    "kok_tipi": "olumlu",
    "uyaran": "belge",
-   "kok": "Meteoroloji, \"Yarın yağış olasılığı %70.\" demiştir.\n\nBu sözün anlamı hangisidir?",
+   "kok": "Bir öğrenci, piknik planı yaparken hava durumunu dinlemiştir. Meteoroloji, \"Yarın yağış olasılığı %70.\" demiştir. Yanındaki arkadaşları bu yüzdeyi birbirinden farklı biçimlerde yorumlamıştır.\n\nBuna göre meteorolojinin sözü hangi anlama gelir?",
    "ilke": "Hava olasılıkları, benzer koşullarda geçmişte görülen göreli sıklıklara dayanır.",
    "veri": "",
    "sonuc": "%70 olasılıkla yağmayabilir de; 100 benzer günün yaklaşık 30'unda yağış görülmemiştir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/039_afis.svg",
+   "gorsel": "gorseller/y039.png",
    "cizim": {
     "tur": "belge",
     "tarif": "gorseller/039_afis.svg",
@@ -1472,12 +1491,13 @@
     "A": "Olasılığı günün süresi sanır.",
     "C": "Olasılığı kentin alanı sanır.",
     "D": "%70 kesinlik değildir; karla ilgili bilgi de yoktur."
-   }
+   },
+   "uzatma": "2026-12-24"
   },
   {
    "mantik": "K6",
    "zorluk": "orta",
-   "kok": "Mavi kartlarda deney sonuçları, turuncu kartlarda göreli sıklıklar yazılıdır.\n\nMavi kartların turuncu kartlarla eşleştirmesi hangisidir?",
+   "kok": "Mavi kartlarda deney sonuçları, turuncu kartlarda göreli sıklıklar yazmaktadır. Bir öğrenci, her deneyde olayın gerçekleşme sayısını deneme sayısına bölüp sonucu uygun turuncu kartla birleştirecektir.\n\nBuna göre mavi kartlar ile turuncu kartların doğru eşleştirmesi hangisidir?",
    "secenekler": [
     "I – b, II – c, III – d, IV – a",
     "I – a, II – c, III – d, IV – b",
@@ -1496,14 +1516,15 @@
    "kok_tipi": "eşleştirme",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.6.1/M661_G36.png",
+   "gorsel": "gorseller/y040.png",
    "bilesen": "a",
    "no": 40,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 3,
+   "surum": 4,
    "etiket": "6 · Matematik · şema · orta · K6 · MAT.6.6.1",
    "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "onar",
+   "uzatma": "2026-12-24"
   },
   {
    "bilesen": "b",
@@ -1526,7 +1547,7 @@
    "veri": "",
    "sonuc": "İlk 12 atışta 3 kez 2 gelmiştir: 3 + 1 = 4 ve 4 ÷ 20 = <sup>1</sup>/<sub>5</sub>.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/041_zar.svg",
+   "gorsel": "gorseller/y041.png",
    "cizim": {
     "tur": "model",
     "tarif": "gorseller/041_zar.svg",
@@ -1567,7 +1588,7 @@
    "veri": "",
    "sonuc": "420 ÷ 1200 = 0,35. Hilesiz zarda her yüz yaklaşık 200 kez beklenirken 6, 420 kez gelmiştir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/042_sutun.svg",
+   "gorsel": "gorseller/y042.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "gorseller/042_sutun.svg",
@@ -1591,10 +1612,10 @@
    "bilesen": "b",
    "no": 43,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 3,
+   "surum": 4,
    "etiket": "6 · Matematik · metin · orta · K12 · MAT.6.6.1",
    "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
-   "duzeltme": "yenile",
+   "duzeltme": "onar",
    "mantik": "K12",
    "kurgu": "KG5",
    "kalip": "görselli+bağlam",
@@ -1603,12 +1624,12 @@
    "baglam_alani": "tavla tartışması",
    "kok_tipi": "olumlu",
    "uyaran": "model",
-   "kok": "Dede ile torunu tavla oynarken \"Uzun süredir 1 gelmedi.\" diye konuşmaktadır.\n\nHilesiz bir zar için hangi düşünce doğrudur?",
+   "kok": "Dede ile torunu tavla oynarken dede \"Uzun süredir 1 gelmedi, artık gelir.\" demiştir. Torunu bu düşünceye katılmamış, ikisi sıradaki atış üzerine konuşmaya başlamıştır. Kullandıkları zar hilesizdir.\n\nBuna göre bu zar için hangi düşünce doğrudur?",
    "ilke": "Her atış öncekilerden bağımsızdır; olasılık atıştan atışa değişmez.",
    "veri": "",
    "sonuc": "Zarda altı eşit şanslı yüz vardır; geçmişte ne geldiği bu durumu değiştirmez.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/043_zar.svg",
+   "gorsel": "gorseller/y043.png",
    "cizim": {
     "tur": "model",
     "tarif": "gorseller/043_zar.svg",
@@ -1626,7 +1647,8 @@
     "A": "Gelmeyen bir yüzü imkânsız olay sanır.",
     "B": "Geçmiş atışların zarı etkilediğini düşünür.",
     "C": "Atan kişi hilesiz zarın yüz sayısını değiştirmez."
-   }
+   },
+   "uzatma": "2026-12-24"
   },
   {
    "bilesen": "a",
@@ -1649,7 +1671,7 @@
    "veri": "",
    "sonuc": "125 ÷ 500 = <sup>1</sup>/<sub>4</sub> ve 360 ÷ 4 = 90°.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/044_tablo.svg",
+   "gorsel": "gorseller/y044.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/044_tablo.svg",
@@ -1690,7 +1712,7 @@
    "veri": "",
    "sonuc": "Tura 24 + 27 + 47 = 98, atış 40 + 60 + 100 = 200. 98 ÷ 200 = 0,49.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/045_yatay.svg",
+   "gorsel": "gorseller/y045.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "gorseller/045_yatay.svg",
@@ -1713,33 +1735,37 @@
   {
    "mantik": "K4",
    "zorluk": "orta",
-   "kok": "Öğrenci Beren 20 günün havasını simgelerle kaydetmiştir.\n\nBulutlu günlerin göreli sıklığı ondalık gösterimle kaçtır?",
+   "kok": "Bir öğrenci 20 gün boyunca havayı gözlemleyip her günü bir simgeyle kaydetmiştir. Güneşli olmayan günlerde okula şemsiyesiyle gitmiştir.\n\nŞemsiyeyle gidilen günlerin göreli sıklığı kaçtır?",
    "secenekler": [
-    "0,15",
-    "0,3",
-    "0,55",
-    "0,6"
+    "<sup>3</sup>/<sub>20</sub>",
+    "<sup>3</sup>/<sub>10</sub>",
+    "<sup>9</sup>/<sub>20</sub>",
+    "<sup>11</sup>/<sub>20</sub>"
    ],
-   "cevap": "B",
-   "ilke": "Göreli sıklık bulunurken olayın görüldüğü günler bütün gözlem günlerine bölünür.",
+   "cevap": "C",
+   "ilke": "Göreli sıklık, bir sonucun gelme sayısının toplam deneme sayısına bölünmesiyle bulunur.",
    "veri": "",
-   "sonuc": "11 güneşli, 6 bulutlu, 3 yağmurlu gün vardır: 6 ÷ 20 = 0,3.",
+   "sonuc": "11 gün güneşli, 6 gün bulutlu, 3 gün yağmurludur. 6 + 3 = 9 gün şemsiye alınmıştır: <sup>9</sup>/<sub>20</sub>.",
    "celdiriciler": {
-    "A": "Yağmurlu günleri sayar: 3 ÷ 20 = 0,15.",
-    "C": "Güneşli günleri sayar: 11 ÷ 20 = 0,55.",
-    "D": "Bulutlu 6 günü 20 yerine 10 güne oranlar."
+    "A": "Yalnız yağmurlu olan günleri sayar.",
+    "B": "Yalnız bulutlu olan günleri sayar.",
+    "D": "Şemsiyesiz gidilen güneşli günleri sayar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.6.1/M661_G22.png",
+   "gorsel": "gorseller/y046.png",
    "bilesen": "a",
    "no": 46,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 3,
+   "surum": 4,
    "etiket": "6 · Matematik · şema · orta · K4 · MAT.6.6.1",
    "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "hava gözlemi",
+   "kalip": "bağlam",
+   "uzatma": "2026-12-24"
   },
   {
    "bilesen": "c",
@@ -1762,7 +1788,7 @@
    "veri": "",
    "sonuc": "80, yakalama sayısıdır; gölde binlerce balık olabilir, aynı balık iki kez yakalanmış da olabilir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/047_daire.svg",
+   "gorsel": "gorseller/y047.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "gorseller/047_daire.svg",
@@ -1836,7 +1862,7 @@
    "veri": "",
    "sonuc": "0,5'e uzaklıklar: II 0,2; IV 0,08; I 0,03; III 0,01. En uzak olan 10 atışın sonucudur.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/049_kartlar.svg",
+   "gorsel": "gorseller/y049.png",
    "cizim": {
     "tur": "model",
     "tarif": "gorseller/049_kartlar.svg",
@@ -1877,7 +1903,7 @@
    "veri": "",
    "sonuc": "11 ÷ 60 ≈ 0,18; 19 ÷ 120 ≈ 0,16; 51 ÷ 300 = 0,17. Oranlar birbirine yakındır.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/050_sutun.svg",
+   "gorsel": "gorseller/y050.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "gorseller/050_sutun.svg",
@@ -1918,7 +1944,7 @@
    "veri": "",
    "sonuc": "41 ÷ 100 = 0,41 ve 10 · 0,41 ≈ 4'tür. Lina'nın tahmini 100 çekilişe dayanır.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/051_tablo.svg",
+   "gorsel": "gorseller/y051.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/051_tablo.svg",
@@ -1959,7 +1985,7 @@
    "veri": "",
    "sonuc": "Zarda 4 yüzü vardır ve olasılığı <sup>1</sup>/<sub>6</sub>'dır; 8 atışta görülmemesi olağandır.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/052_zar.svg",
+   "gorsel": "gorseller/y052.png",
    "cizim": {
     "tur": "model",
     "tarif": "gorseller/052_zar.svg",
@@ -2000,7 +2026,7 @@
    "veri": "",
    "sonuc": "15 ÷ 50 = 0,3; 150 · 0,3 = 45; toplam 15 + 45 = 60.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/053_sekil.svg",
+   "gorsel": "gorseller/y053.png",
    "cizim": {
     "tur": "model",
     "tarif": "gorseller/053_sekil.svg",
@@ -2041,7 +2067,7 @@
    "veri": "",
    "sonuc": "Kuzey 12 ÷ 150 = 0,08; Güney 15 ÷ 300 = 0,05. Güney'de geciken sefer sayısı çok, oranı azdır.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/054_tablo.svg",
+   "gorsel": "gorseller/y054.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/054_tablo.svg",
@@ -2064,33 +2090,37 @@
   {
    "mantik": "K3",
    "zorluk": "orta",
-   "kok": "★, ♥ ve ▲ sembollü kartlardan oluşan desteden, her seferinde geri konarak 30 kart çekilmiştir. Destede 10 kart vardır.\n\nSonuçlara en uygun deste hangisidir?",
+   "kok": "Sırtları aynı olan kartlardan geri konularak çekiliş yapılmış, sembollerin gelme sayıları tabloya yazılmıştır. Yıldızın ve kalbin göreli sıklıkları karşılaştırılıyor.\n\nAradaki fark kaçtır?",
    "secenekler": [
-    "3 ★, 5 ♥, 2 ▲",
-    "5 ★, 3 ♥, 2 ▲",
-    "6 ★, 3 ♥, 1 ▲",
-    "4 ★, 3 ♥, 3 ▲"
+    "<sup>1</sup>/<sub>5</sub>",
+    "<sup>3</sup>/<sub>10</sub>",
+    "<sup>1</sup>/<sub>2</sub>",
+    "<sup>4</sup>/<sub>5</sub>"
    ],
-   "cevap": "B",
-   "ilke": "Göreli sıklıklar kart sayısıyla çarpılarak destenin yapısı tahmin edilir.",
+   "cevap": "A",
+   "ilke": "Göreli sıklık, bir sonucun gelme sayısının toplam deneme sayısına bölünmesiyle bulunur.",
    "veri": "",
-   "sonuc": "★: 10 · 15 ÷ 30 = 5, ♥: 10 · 9 ÷ 30 = 3, ▲: 10 · 6 ÷ 30 = 2.",
+   "sonuc": "Toplam 15 + 9 + 6 = 30 çekiliştir. <sup>15</sup>/<sub>30</sub> − <sup>9</sup>/<sub>30</sub> = <sup>6</sup>/<sub>30</sub> = <sup>1</sup>/<sub>5</sub>.",
    "celdiriciler": {
-    "A": "★ ile ♥'nin sayılarını yer değiştirir.",
-    "C": "★'nin payını <sup>6</sup>/<sub>10</sub> sayar; 15 ÷ 30 = <sup>5</sup>/<sub>10</sub>'dur.",
-    "D": "▲'nin payını <sup>3</sup>/<sub>10</sub> sayar; 6 ÷ 30 = <sup>2</sup>/<sub>10</sub>'dur."
+    "B": "Fark yerine kalbin göreli sıklığını yazar.",
+    "C": "Fark yerine yıldızın göreli sıklığını yazar.",
+    "D": "İki göreli sıklığı çıkarmak yerine toplar."
    },
-   "kok_tipi": "olumsuz",
+   "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.6.1/M661_G27.png",
+   "gorsel": "gorseller/y055.png",
    "bilesen": "a",
    "no": 55,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 3,
+   "surum": 4,
    "etiket": "6 · Matematik · şema · orta · K3 · MAT.6.6.1",
    "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG1",
+   "baglam_alani": "kart destesi",
+   "kalip": "bağlam",
+   "uzatma": "2026-12-24"
   },
   {
    "bilesen": "a",
@@ -2113,7 +2143,7 @@
    "veri": "",
    "sonuc": "<sup>2</sup>/<sub>6</sub> = <sup>1</sup>/<sub>3</sub> ≈ 0,33; <sup>13</sup>/<sub>30</sub> ≈ 0,43. Atış sayısı artarsa iki değerin yaklaşması beklenir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/056_kartlar.svg",
+   "gorsel": "gorseller/y056.png",
    "cizim": {
     "tur": "model",
     "tarif": "gorseller/056_kartlar.svg",
@@ -2154,7 +2184,7 @@
    "veri": "",
    "sonuc": "0,2 → 0,44 → 0,501: 0,5'e uzaklık 0,3'ten 0,001'e inmiştir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/057_belge.svg",
+   "gorsel": "gorseller/y057.png",
    "cizim": {
     "tur": "belge",
     "tarif": "gorseller/057_belge.svg",
@@ -2178,10 +2208,10 @@
    "bilesen": "c",
    "no": 58,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 3,
+   "surum": 4,
    "etiket": "6 · Matematik · grafik · kolay · K12 · MAT.6.6.1",
    "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
-   "duzeltme": "yenile",
+   "duzeltme": "onar",
    "mantik": "K12",
    "kurgu": "KG6",
    "kalip": "grafikli+bağlam",
@@ -2190,12 +2220,12 @@
    "baglam_alani": "sokak kedileri",
    "kok_tipi": "olumlu",
    "uyaran": "grafik",
-   "kok": "Barınakta bir yılda doğan 200 yavrunun 60'ı sarı tüylüdür. Barınak, gelecek yavrunun sarı olma olasılığını tahmin edecektir.\n\nHangi işlem kullanılmalıdır?",
+   "kok": "Bir barınakta geçen yıl doğan 200 yavrunun tüy renkleri kaydedilmiş, 60'ının sarı tüylü olduğu görülmüştür. Barınak bu kayıttan yararlanarak doğacak ilk yavrunun sarı olma olasılığını tahmin edecektir.\n\nBuna göre hangi işlem kullanılmalıdır?",
    "ilke": "Olasılık tahmini, istenen gözlem sayısının bütün gözlem sayısına oranıdır.",
    "veri": "",
    "sonuc": "60 ÷ 200 = 0,3'tür; gelecek yavrunun sarı olma olasılığı yaklaşık %30'dur.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/058_nesne.svg",
+   "gorsel": "gorseller/y058.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "gorseller/058_nesne.svg",
@@ -2213,7 +2243,8 @@
     "B": "Sarıları, sarı olmayanlara oranlar.",
     "C": "Bütünü parçaya böler; sonuç 1'den büyük çıkar.",
     "D": "Sarı olmayan yavruların sayısını bulur."
-   }
+   },
+   "uzatma": "2026-12-24"
   },
   {
    "bilesen": "b",
@@ -2236,7 +2267,7 @@
    "veri": "",
    "sonuc": "3 ÷ 10 = 0,3; 3 + 47 = 50 ve 50 ÷ 100 = 0,5.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/059_tablo.svg",
+   "gorsel": "gorseller/y059.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/059_tablo.svg",
@@ -2278,7 +2309,7 @@
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "şema",
-   "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.6.1/M661_G30.png",
+   "gorsel": "gorseller/y060.png",
    "bilesen": "a",
    "no": 60,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
@@ -2291,10 +2322,10 @@
    "bilesen": "a",
    "no": 61,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 3,
+   "surum": 4,
    "etiket": "6 · Matematik · metin · orta · K4 · MAT.6.6.1",
    "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
-   "duzeltme": "yenile",
+   "duzeltme": "onar",
    "mantik": "K4",
    "kurgu": "KG2",
    "kalip": "grafikli+bağlam",
@@ -2303,12 +2334,12 @@
    "baglam_alani": "penaltı kaydı",
    "kok_tipi": "olumlu",
    "uyaran": "grafik",
-   "kok": "Hentbol kalecisi Aras, 45 penaltının 18'ini kurtarmıştır.\n\nGol olan penaltıların göreli sıklığı kaçtır?",
+   "kok": "Hentbol kalecisi Aras'a sezon boyunca 45 penaltı atılmış, Aras bunların 18'ini kurtarmıştır. Kurtarılmayan penaltıların hepsi gol olmuştur. Antrenör, gollerin payını ondalık gösterimle yazacaktır.\n\nBuna göre gol olan penaltıların göreli sıklığı kaçtır?",
    "ilke": "İki sonuçlu bir deneyde göreli sıklıkların toplamı 1'dir.",
    "veri": "",
    "sonuc": "Gol 45 − 18 = 27; 27 ÷ 45 = 0,6. Kurtarış payı 0,4'tür ve 0,6 + 0,4 = 1 olur.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/061_daire.svg",
+   "gorsel": "gorseller/y061.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "gorseller/061_daire.svg",
@@ -2326,16 +2357,17 @@
     "A": "Kurtarış sayısını doğrudan ondalık gösterime çevirir.",
     "B": "Kurtarılan penaltıların payını yazar: 18 ÷ 45.",
     "D": "Gol sayısını bulur ama toplam penaltıya bölmez."
-   }
+   },
+   "uzatma": "2026-12-24"
   },
   {
    "bilesen": "c",
    "no": 62,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 3,
+   "surum": 4,
    "etiket": "6 · Matematik · metin · orta · K8 · MAT.6.6.1",
    "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
-   "duzeltme": "yenile",
+   "duzeltme": "onar",
    "mantik": "K8",
    "kurgu": "KG1",
    "kalip": "bağlam",
@@ -2344,7 +2376,7 @@
    "baglam_alani": "deney gerektiren olay",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Dört olaydan yalnız birinin olasılığı, çıktılar sayılarak bulunamaz; deney ya da gözlem gerekir.\n\nBu olay hangisidir?",
+   "kok": "Bir öğrenci dört olayın olasılığını araştırmaktadır. Üçünde bütün çıktıların şansı eşit olduğu için sayarak sonuca ulaşmış, birinde ise deney ya da gözlem yapması gerektiğini anlamıştır.\n\nBuna göre deney ya da gözlem gerektiren olay hangisidir?",
    "ilke": "Çıktıları eşit olasılıklı olmayan olaylarda olasılık göreli sıklıkla tahmin edilir.",
    "veri": "",
    "sonuc": "Bardak düz, ters ya da yan durabilir; bu üç durumun şansı eşit değildir.",
@@ -2359,7 +2391,8 @@
     "A": "Zarın 6 eşit şanslı yüzü vardır: <sup>3</sup>/<sub>6</sub>.",
     "B": "Kartlar eştir; olasılık <sup>1</sup>/<sub>5</sub> olarak bulunur.",
     "C": "Dilimler eştir; olasılık <sup>1</sup>/<sub>3</sub> olarak bulunur."
-   }
+   },
+   "uzatma": "2026-12-24"
   },
   {
    "bilesen": "b",
@@ -2382,7 +2415,7 @@
    "veri": "",
    "sonuc": "İlk satırda 7, ikinci satırda 4 tura vardır: 7 ÷ 10 = 0,7 ve 11 ÷ 20 = 0,55.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/063_dizi.svg",
+   "gorsel": "gorseller/y063.png",
    "cizim": {
     "tur": "model",
     "tarif": "gorseller/063_dizi.svg",
@@ -2423,7 +2456,7 @@
    "veri": "",
    "sonuc": "400 · <sup>1</sup>/<sub>4</sub> = 100. Sayılar 98, 101, 107 ve 94'tür; en büyük sapma 7'dir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/064_yatay.svg",
+   "gorsel": "gorseller/y064.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "gorseller/064_yatay.svg",
@@ -2464,7 +2497,7 @@
    "veri": "",
    "sonuc": "90 ÷ 150 = 0,6. Bu tahmin aynı filmi aynı koşullarda izleyen kişiler için kullanılabilir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/065_belge.svg",
+   "gorsel": "gorseller/y065.png",
    "cizim": {
     "tur": "belge",
     "tarif": "gorseller/065_belge.svg",
@@ -2505,7 +2538,7 @@
    "veri": "",
    "sonuc": "300 atışta 207, 3000 atışta 1995 kez gerçekleşmiştir. Azalan, gelme sayısı değil orandır.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/066_cizgi.svg",
+   "gorsel": "gorseller/y066.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "gorseller/066_cizgi.svg",
@@ -2528,33 +2561,37 @@
   {
    "mantik": "K8",
    "zorluk": "orta",
-   "kok": "Bir zar 600 kez atılmış, sonuçlar tabloya yazılmıştır; 5'in sayısı silinmiştir.\n\n5 kaç kez gelmiştir ve göreli sıklığı yaklaşık kaçtır?",
+   "kok": "Bir zar 600 kez atılmış, yüzlerin gelme sayıları tabloya yazılmış, ancak 5'in sayısı silinmiştir. Bir oyunda 5 ya da 6 atan oyuncu kazanmaktadır.\n\nKazanmanın göreli sıklığı kaçtır?",
    "secenekler": [
-    "101; 1,01",
-    "499; 0,83",
-    "100; 0,17",
-    "101; 0,17"
+    "<sup>33</sup>/<sub>200</sub>",
+    "<sup>101</sup>/<sub>600</sub>",
+    "<sup>1</sup>/<sub>3</sub>",
+    "<sup>2</sup>/<sub>3</sub>"
    ],
-   "cevap": "D",
-   "ilke": "Silinen sıklık, deneme sayısından ötekilerin toplamı çıkarılarak bulunur.",
+   "cevap": "C",
+   "ilke": "Göreli sıklık, bir sonucun gelme sayısının toplam deneme sayısına bölünmesiyle bulunur.",
    "veri": "",
-   "sonuc": "98 + 105 + 101 + 96 + 99 = 499 ve 600 − 499 = 101. 101 ÷ 600 ≈ 0,17'dir.",
+   "sonuc": "98 + 105 + 101 + 96 + 99 = 499'dur; 5, 101 kez gelmiştir. 101 + 99 = 200 ve <sup>200</sup>/<sub>600</sub> = <sup>1</sup>/<sub>3</sub>.",
    "celdiriciler": {
-    "A": "101'i deneme sayısı yerine 100'e böler.",
-    "B": "5 dışında gelen yüzlerin toplamını alır.",
-    "C": "Beklenen sayıyı (600 ÷ 6) yazar, tablodan hesaplamaz."
+    "A": "Yalnız 6 gelen atışları sayar.",
+    "B": "Yalnız 5 gelen atışları sayar.",
+    "D": "Kazanma yerine kaybetmeyi hesaplar."
    },
    "kok_tipi": "olumlu",
    "baglam": true,
    "uyaran": "tablo",
-   "gorsel": "/mnt/project-files/gorseller/matematik/6/MAT.6.6.1/M661_G32.png",
+   "gorsel": "gorseller/y067.png",
    "bilesen": "a",
    "no": 67,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 3,
+   "surum": 4,
    "etiket": "6 · Matematik · tablo · orta · K8 · MAT.6.6.1",
    "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "zar oyunu",
+   "kalip": "bağlam",
+   "uzatma": "2026-12-24"
   },
   {
    "bilesen": "a",
@@ -2577,7 +2614,7 @@
    "veri": "",
    "sonuc": "21 ÷ 60 = 0,35 ve 200 · 0,35 = 70.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/068_nesne.svg",
+   "gorsel": "gorseller/y068.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "gorseller/068_nesne.svg",
@@ -2651,7 +2688,7 @@
    "veri": "",
    "sonuc": "8, 9 ya da 10 numaralı kart 14 kez çekilmiştir: 14 ÷ 50 = 0,28. Olasılığı ise 0,3'tür.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/070_tablo.svg",
+   "gorsel": "gorseller/y070.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/070_tablo.svg",
@@ -2708,10 +2745,10 @@
    "bilesen": "b",
    "no": 72,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 3,
+   "surum": 4,
    "etiket": "6 · Matematik · metin · zor · K8 · MAT.6.6.1",
    "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
-   "duzeltme": "yenile",
+   "duzeltme": "onar",
    "mantik": "K8",
    "kurgu": "KG16",
    "kalip": "grafikli+bağlam",
@@ -2720,12 +2757,12 @@
    "baglam_alani": "saklı çark",
    "kok_tipi": "olumlu",
    "uyaran": "grafik",
-   "kok": "Perdenin arkasındaki çark 600 kez çevrilmiş; 298 yeşil, 201 sarı, 101 mor gelmiştir.\n\nÇark için en uygun tahmin hangisidir?",
+   "kok": "Eş dilimlere ayrılmış bir çark, perdenin arkasında 600 kez çevrilmiştir. Yalnız gelen renkler duyurulmuş; 298 yeşil, 201 sarı, 101 mor kaydedilmiştir. Öğrenciler çarkı görmeden dilimlerini tahmin edecektir.\n\nBuna göre çark için en uygun tahmin hangisidir?",
    "ilke": "Göreli sıklıkların oranı, dilimlerin paylarını tahmin ettirir.",
    "veri": "",
    "sonuc": "298 : 201 : 101 yaklaşık 3 : 2 : 1'dir. 6 dilimli çarkta beklenenler 300, 200 ve 100'dür.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/072_daire.svg",
+   "gorsel": "gorseller/y072.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "gorseller/072_daire.svg",
@@ -2743,7 +2780,8 @@
     "A": "Bu çarkta sarı ile morun eşit, 150'şer gelmesi beklenirdi.",
     "B": "Üç renk olduğu için dilimleri eşit sayar; 200'er beklenirdi.",
     "C": "Bütün renkleri eşit paylaştırır; yeşil morun yaklaşık 3 katıdır."
-   }
+   },
+   "uzatma": "2026-12-24"
   },
   {
    "bilesen": "b",
@@ -2766,7 +2804,7 @@
    "veri": "",
    "sonuc": "7 ÷ 50 = 0,14 ve 10 ÷ 50 = 0,2; ikisi de <sup>1</sup>/<sub>6</sub> ≈ 0,17 dolayındadır.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/073_kartlar.svg",
+   "gorsel": "gorseller/y073.png",
    "cizim": {
     "tur": "model",
     "tarif": "gorseller/073_kartlar.svg",
@@ -2790,10 +2828,10 @@
    "bilesen": "c",
    "no": 74,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 3,
+   "surum": 4,
    "etiket": "6 · Matematik · metin · zor · K4 · MAT.6.6.1",
    "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
-   "duzeltme": "yenile",
+   "duzeltme": "onar",
    "mantik": "K4",
    "kurgu": "KG15",
    "kalip": "görselli+bağlam",
@@ -2802,12 +2840,12 @@
    "baglam_alani": "sigorta şirketi",
    "kok_tipi": "olumlu",
    "uyaran": "belge",
-   "kok": "Bisiklet sigortası yapan şirket, geçen yıl 5000 bisikletin 150'sinin çalındığını belirlemiştir.\n\nBu yıl 1200 bisiklet sigortalanırsa kaç çalınma beklenir?",
+   "kok": "Bisiklet sigortası yapan bir şirket, kayıtlarını inceleyip geçen yıl 5000 bisikletin 150'sinin çalındığını belirlemiştir. Bu yıl 1200 bisiklet sigortalanacak ve çalınma payının değişmediği varsayılacaktır.\n\nBuna göre bu yıl kaç bisikletin çalınması beklenir?",
    "ilke": "Beklenen sayı, geçmiş gözlemin göreli sıklığıyla bulunur.",
    "veri": "",
    "sonuc": "150 ÷ 5000 = 0,03 = %3 ve 1200 · 0,03 = 36.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/074_belge.svg",
+   "gorsel": "gorseller/y074.png",
    "cizim": {
     "tur": "belge",
     "tarif": "gorseller/074_belge.svg",
@@ -2825,7 +2863,8 @@
     "A": "%3'ü 1000 bisiklete uygular: 1000 · 0,03 = 30.",
     "C": "1200 ÷ 30 işlemini yapar, %3'ü <sup>1</sup>/<sub>30</sub> sanır.",
     "D": "Geçen yılki sayıyı bisiklet sayısı değişmemiş gibi yazar."
-   }
+   },
+   "uzatma": "2026-12-24"
   },
   {
    "bilesen": "a",
@@ -2848,7 +2887,7 @@
    "veri": "",
    "sonuc": "4 ÷ 8 = <sup>1</sup>/<sub>2</sub>; beklenen 20 beyazdır. 23 beyaz, bu sayıya yakın olağan bir sonuçtur.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/075_torba.svg",
+   "gorsel": "gorseller/y075.png",
    "cizim": {
     "tur": "model",
     "tarif": "gorseller/075_torba.svg",
@@ -2889,7 +2928,7 @@
    "veri": "",
    "sonuc": "Atışlar: R 900, P 250, S 40, N 15. Baş üstte kalma sayısı sıralamada ölçüt değildir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/076_tablo.svg",
+   "gorsel": "gorseller/y076.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/076_tablo.svg",
@@ -2930,7 +2969,7 @@
    "veri": "",
    "sonuc": "90 ÷ 120 = 0,75. 6 kişilik bölümün sonucu rastlantıyla ötekilerden çok farklı çıkabilir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/077_kartlar.svg",
+   "gorsel": "gorseller/y077.png",
    "cizim": {
     "tur": "model",
     "tarif": "gorseller/077_kartlar.svg",
@@ -2971,7 +3010,7 @@
    "veri": "",
    "sonuc": "1 − 0,45 − 0,3 = 0,25 ve 80 · 0,25 = 20.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/078_tablo.svg",
+   "gorsel": "gorseller/y078.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/078_tablo.svg",
@@ -3012,7 +3051,7 @@
    "veri": "",
    "sonuc": "<sup>1</sup>/<sub>5</sub> = 0,2'dir. 0,5'e yaklaşma, hilesiz para gibi olasılığı <sup>1</sup>/<sub>2</sub> olan olaylarda görülür.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/079_cizgi.svg",
+   "gorsel": "gorseller/y079.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "gorseller/079_cizgi.svg",
@@ -3036,10 +3075,10 @@
    "bilesen": "c",
    "no": 80,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 3,
+   "surum": 4,
    "etiket": "6 · Matematik · metin · kolay · K3 · MAT.6.6.1",
    "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
-   "duzeltme": "yenile",
+   "duzeltme": "onar",
    "mantik": "K3",
    "kurgu": "KG6",
    "kalip": "grafikli+bağlam",
@@ -3048,12 +3087,12 @@
    "baglam_alani": "olasılık tahmini sözleri",
    "kok_tipi": "olumsuz",
    "uyaran": "grafik",
-   "kok": "Bir voleybolcunun 80 servisinin 64'ü sayı olmuştur.\n\nServislerle ilgili hangi söz uygun <u>değildir</u>?",
+   "kok": "Bir voleybolcunun bu sezon attığı 80 servisin 64'ü sayı olmuştur. Antrenör ve takım arkadaşları, bu kayda dayanarak oyuncunun servisleri hakkında yorumlar yapmıştır.\n\nBuna göre servislerle ilgili hangi söz uygun <u>değildir</u>?",
    "ilke": "Olasılığı büyük olan bir olay da tek denemede gerçekleşmeyebilir.",
    "veri": "",
    "sonuc": "80 servisin 16'sı sayı olmamıştır; sıradaki servisin de sayı olmaması kayıtla çelişmez.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/080_daire.svg",
+   "gorsel": "gorseller/y080.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "gorseller/080_daire.svg",
@@ -3071,7 +3110,8 @@
     "B": "50 · 0,8 = 40 olduğundan söz uygundur.",
     "C": "64 ÷ 80 = 0,8 olduğundan söz uygundur.",
     "D": "16 ÷ 80 = 0,2 olduğundan söz uygundur."
-   }
+   },
+   "uzatma": "2026-12-24"
   },
   {
    "bilesen": "b",
@@ -3094,7 +3134,7 @@
    "veri": "",
    "sonuc": "I: <sup>3</sup>/<sub>6</sub> = <sup>1</sup>/<sub>2</sub>; II: <sup>1</sup>/<sub>6</sub>; III: bütün yüzler 7'den küçüktür, olasılık 1'dir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/081_zar.svg",
+   "gorsel": "gorseller/y081.png",
    "cizim": {
     "tur": "model",
     "tarif": "gorseller/081_zar.svg",
@@ -3118,10 +3158,10 @@
    "bilesen": "a",
    "no": 82,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 3,
+   "surum": 4,
    "etiket": "6 · Matematik · tablo · orta · K2 · MAT.6.6.1",
    "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
-   "duzeltme": "yenile",
+   "duzeltme": "onar",
    "mantik": "K2",
    "kurgu": "KG11",
    "kalip": "görselli+bağlam",
@@ -3130,12 +3170,12 @@
    "baglam_alani": "ayakkabı bağı",
    "kok_tipi": "olumlu",
    "uyaran": "tablo",
-   "kok": "Zeren 25 günün 7'sinde servisi kaçırmıştır. Defterine \"Yakalama göreli sıklığı <sup>7</sup>/<sub>25</sub>\" yazmıştır.\n\nDefterdeki yanlışlık nasıl giderilir?",
+   "kok": "Zeren, okula gittiği 25 günün 7'sinde servisi kaçırmış, öteki günlerde yakalamıştır. Defterine \"Yakalama göreli sıklığı <sup>7</sup>/<sub>25</sub>\" yazmış, arkadaşı ise bu cümlede bir yanlışlık olduğunu söylemiştir.\n\nBuna göre defterdeki yanlışlık nasıl giderilir?",
    "ilke": "Göreli sıklığın payında, adı söylenen olayın gerçekleşme sayısı bulunur.",
    "veri": "",
    "sonuc": "25 − 7 = 18 gün servis yakalanmıştır: <sup>18</sup>/<sub>25</sub> = 0,72.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/082_cetele.svg",
+   "gorsel": "gorseller/y082.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/082_cetele.svg",
@@ -3153,7 +3193,8 @@
     "A": "Payı ters çevirir; 1'den büyük bir değer elde eder.",
     "C": "Sıklık ile göreli sıklığı karıştırır.",
     "D": "Bütün günler yerine yalnız yakalanan günleri payda yapar."
-   }
+   },
+   "uzatma": "2026-12-24"
   },
   {
    "bilesen": "b",
@@ -3176,7 +3217,7 @@
    "veri": "",
    "sonuc": "Turalar 1 + 4 + 2 + 5 + 3 = 15; 25 atışta oran 0,6'dır. Atış sürdürülürse 0,5'e yaklaşması beklenir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/083_sutun.svg",
+   "gorsel": "gorseller/y083.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "gorseller/083_sutun.svg",
@@ -3217,7 +3258,7 @@
    "veri": "",
    "sonuc": "240 ÷ 300 = 0,8 ve 17 ÷ 20 = 0,85. Sedirde 1 fidan daha kurusaydı oran 0,8'e inerdi.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/084_tablo.svg",
+   "gorsel": "gorseller/y084.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/084_tablo.svg",
@@ -3241,10 +3282,10 @@
    "bilesen": "a",
    "no": 85,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 3,
+   "surum": 4,
    "etiket": "6 · Matematik · metin · orta · K5 · MAT.6.6.1",
    "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
-   "duzeltme": "yenile",
+   "duzeltme": "onar",
    "mantik": "K5",
    "kurgu": "KG15",
    "kalip": "görselli+bağlam",
@@ -3253,12 +3294,12 @@
    "baglam_alani": "dilimli çark",
    "kok_tipi": "olumlu",
    "uyaran": "model",
-   "kok": "Çarkın dilimlerinde puanlar yazılıdır. Çark 240 kez çevrilecektir.\n\n10 puan gelmesinin olasılığı ve beklenen sayısı hangisidir?",
+   "kok": "Eş dilimlere ayrılmış bir oyun çarkında her dilime bir puan yazılmıştır. Çark 240 kez çevrilecektir. Oyunu hazırlayanlar, 10 puanın kaç kez geleceğini önceden kestirmek istemektedir.\n\nBuna göre 10 puan gelmesinin olasılığı ve beklenen sayısı hangisidir?",
    "ilke": "Eş dilimli çarkta olasılık, istenen dilim sayısının bütün dilimlere oranıdır.",
    "veri": "",
    "sonuc": "6 dilimden 2'sinde 10 yazar: <sup>2</sup>/<sub>6</sub> = <sup>1</sup>/<sub>3</sub> ve 240 ÷ 3 = 80.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/085_cark.svg",
+   "gorsel": "gorseller/y085.png",
    "cizim": {
     "tur": "model",
     "tarif": "gorseller/085_cark.svg",
@@ -3276,7 +3317,8 @@
     "B": "10'u ve 5'i birlikte sayar: 3 dilim.",
     "C": "240 · 0,3 işlemini yapar; <sup>1</sup>/<sub>3</sub>, 0,3'e tam eşit değildir.",
     "D": "10 yazan iki dilimden yalnız birini sayar."
-   }
+   },
+   "uzatma": "2026-12-24"
   },
   {
    "bilesen": "b",
@@ -3299,7 +3341,7 @@
    "veri": "",
    "sonuc": "Uzaklıklar 0,2; 0,06; 0,03; 0,01'dir. 2000 atışta oran 0,49 ya da 0,51 olabilir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/086_cizgi.svg",
+   "gorsel": "gorseller/y086.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "gorseller/086_cizgi.svg",
@@ -3323,10 +3365,10 @@
    "bilesen": "a",
    "no": 87,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 3,
+   "surum": 4,
    "etiket": "6 · Matematik · metin · orta · K4 · MAT.6.6.1",
    "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
-   "duzeltme": "yenile",
+   "duzeltme": "onar",
    "mantik": "K4",
    "kurgu": "KG16",
    "kalip": "görselli+bağlam",
@@ -3335,12 +3377,12 @@
    "baglam_alani": "kare kâğıtta tohum",
    "kok_tipi": "olumlu",
    "uyaran": "model",
-   "kok": "Bahçıvan, kareli tarhtaki her kareye bir tohum ekmiştir. Yeşil karelerdeki tohumlar çimlenmiştir.\n\nÇimlenmenin göreli sıklığı ondalık gösterimle kaçtır?",
+   "kok": "Bir bahçıvan, kareli tarhtaki her kareye bir tohum ekmiştir. Çizimde tohumu çimlenen kareler yeşil, çimlenmeyenler farklı renkte gösterilmiştir. Bahçıvan, çimlenen tohumların payını hesaplayacaktır.\n\nBuna göre çimlenmenin göreli sıklığı ondalık gösterimle kaçtır?",
    "ilke": "Göreli sıklık, çimlenen kare sayısının bütün karelere oranıdır.",
    "veri": "",
    "sonuc": "4 · 5 = 20 karenin 13'ü yeşildir: 13 ÷ 20 = 0,65.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/087_izgara.svg",
+   "gorsel": "gorseller/y087.png",
    "cizim": {
     "tur": "model",
     "tarif": "gorseller/087_izgara.svg",
@@ -3358,7 +3400,8 @@
     "A": "Yeşil kare sayısını 100'e böler.",
     "B": "Çimlenmeyen karelerin payını hesaplar: 7 ÷ 20.",
     "D": "Yeşil kareleri 15 sayar; ikinci sırada 3 yeşil kare vardır."
-   }
+   },
+   "uzatma": "2026-12-24"
   },
   {
    "bilesen": "c",
@@ -3381,7 +3424,7 @@
    "veri": "",
    "sonuc": "460 ÷ 500 = 0,92 ve 410 ÷ 500 = 0,82. Zamanında ulaşma olasılığı Uçar'da daha büyüktür.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/088_sutun.svg",
+   "gorsel": "gorseller/y088.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "gorseller/088_sutun.svg",
@@ -3405,10 +3448,10 @@
    "bilesen": "b",
    "no": 89,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 3,
+   "surum": 4,
    "etiket": "6 · Matematik · metin · kolay · K12 · MAT.6.6.1",
    "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
-   "duzeltme": "yenile",
+   "duzeltme": "onar",
    "mantik": "K12",
    "kurgu": "KG5",
    "kalip": "görselli+bağlam",
@@ -3417,12 +3460,12 @@
    "baglam_alani": "deney koşulu",
    "kok_tipi": "olumlu",
    "uyaran": "model",
-   "kok": "Bir torbadaki renklerin payını tahmin etmek için art arda top çekilecektir.\n\nHer çekilişte olasılıkların aynı kalması için ne yapılmalıdır?",
+   "kok": "Bir öğrenci, içini görmediği torbadaki renklerin payını tahmin etmek için art arda top çekecektir. Tahminin güvenilir olması için her çekilişte renklerin gelme olasılığı aynı kalmalıdır.\n\nBuna göre her çekilişten sonra ne yapılmalıdır?",
    "ilke": "Aynı deneyin tekrar sayılması için koşullar her denemede aynı olmalıdır.",
    "veri": "",
    "sonuc": "Örneğin 2 mavi 2 sarı toptan bir mavi dışarıda kalırsa mavinin olasılığı <sup>1</sup>/<sub>2</sub>'den <sup>1</sup>/<sub>3</sub>'e iner.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/089_torba.svg",
+   "gorsel": "gorseller/y089.png",
    "cizim": {
     "tur": "model",
     "tarif": "gorseller/089_torba.svg",
@@ -3440,7 +3483,8 @@
     "A": "Başka renkte top koymak torbadaki payları değiştirir.",
     "B": "Dışarıda bırakılan top, kalan topların paylarını değiştirir.",
     "D": "Bakarak çekmek sonucu rastgele olmaktan çıkarır."
-   }
+   },
+   "uzatma": "2026-12-24"
   },
   {
    "bilesen": "a",
@@ -3463,7 +3507,7 @@
    "veri": "",
    "sonuc": "5 puan 22 ÷ 50 = 0,44 ve 44 ÷ 100 = 0,44. Öteki kartların oranları da aynı kalır.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/090_cetele.svg",
+   "gorsel": "gorseller/y090.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/090_cetele.svg",
@@ -3537,7 +3581,7 @@
    "veri": "",
    "sonuc": "28 ÷ 100 = 0,28 ve 250 · 0,28 = 70.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/092_tablo.svg",
+   "gorsel": "gorseller/y092.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/092_tablo.svg",
@@ -3561,10 +3605,10 @@
    "bilesen": "a",
    "no": 93,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 3,
+   "surum": 4,
    "etiket": "6 · Matematik · metin · kolay · K3 · MAT.6.6.1",
    "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
-   "duzeltme": "yenile",
+   "duzeltme": "onar",
    "mantik": "K3",
    "kurgu": "KG2",
    "kalip": "bağlam",
@@ -3573,7 +3617,7 @@
    "baglam_alani": "deney sözcükleri",
    "kok_tipi": "olumsuz",
    "uyaran": "metin",
-   "kok": "Bir öğrenci, zar deneyinin raporunu yazarken bazı sözcükleri açıklamıştır.\n\nAçıklamalardan hangisi doğru <u>değildir</u>?",
+   "kok": "Bir öğrenci, zar deneyinin raporuna küçük bir sözlük eklemiş; çıktı, deneme sayısı, sıklık ve göreli sıklık sözcüklerini kendi cümleleriyle açıklamıştır. Öğretmeni, açıklamalardan birini düzeltmesini istemiştir.\n\nBuna göre açıklamalardan hangisi doğru <u>değildir</u>?",
    "ilke": "Göreli sıklık, olayın sıklığının deneme sayısına oranıdır.",
    "veri": "",
    "sonuc": "Zarın 6 yüzü olması olasılıkta kullanılır; göreli sıklıkta gelme sayısı ile atış sayısı kullanılır.",
@@ -3588,7 +3632,8 @@
     "A": "Zarın çıktıları 1, 2, 3, 4, 5 ve 6'dır; açıklama doğrudur.",
     "C": "Bütün atışlar sayılır; açıklama doğrudur.",
     "D": "Örneğin 40 atışta 7 kez 3 gelirse 3'ün sıklığı 7'dir; doğrudur."
-   }
+   },
+   "uzatma": "2026-12-24"
   },
   {
    "bilesen": "c",
@@ -3611,7 +3656,7 @@
    "veri": "",
    "sonuc": "0,85 + 0,15 = 1'dir. 61. yumurta için kesin söz söylenemez.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/094_nesne.svg",
+   "gorsel": "gorseller/y094.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "gorseller/094_nesne.svg",
@@ -3635,10 +3680,10 @@
    "bilesen": "b",
    "no": 95,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 3,
+   "surum": 4,
    "etiket": "6 · Matematik · metin · orta · K8 · MAT.6.6.1",
    "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
-   "duzeltme": "yenile",
+   "duzeltme": "onar",
    "mantik": "K8",
    "kurgu": "KG3",
    "kalip": "bağlam",
@@ -3647,7 +3692,7 @@
    "baglam_alani": "grafik seçimi (oran)",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Bir öğrenci, atış sayısı arttıkça turanın göreli sıklığının nasıl değiştiğini arkadaşlarına göstermek istemektedir.\n\nHangi gösterimi seçmesi uygundur?",
+   "kok": "Bir öğrenci, madeni para atma deneyinde atış sayısı arttıkça turanın göreli sıklığının nasıl değiştiğini arkadaşlarına göstermek istemektedir. Seçeceği gösterimde bu değişim adım adım izlenebilmelidir.\n\nBuna göre hangi gösterimi seçmesi uygundur?",
    "ilke": "Göreli sıklığın deneme sayısına göre değişimi en iyi çizgi grafiğinde izlenir.",
    "veri": "",
    "sonuc": "Çizginin başta inip çıkması, sonra 0,5 dolayında yataylaşması bu grafikte görülür.",
@@ -3662,7 +3707,8 @@
     "A": "Toplam sayı, oranın deney boyunca nasıl değiştiğini göstermez.",
     "B": "Tek bir atış, değişimi göstermez.",
     "C": "Boy uzunluğunun para deneyiyle ilgisi yoktur."
-   }
+   },
+   "uzatma": "2026-12-24"
   },
   {
    "bilesen": "a",
@@ -3685,7 +3731,7 @@
    "veri": "",
    "sonuc": "I: 1000 · <sup>10</sup>/<sub>20</sub> = 500; II: 1000 · <sup>4</sup>/<sub>20</sub> = 200; III: 1000 · <sup>1</sup>/<sub>20</sub> = 50.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/096_tablo.svg",
+   "gorsel": "gorseller/y096.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/096_tablo.svg",
@@ -3726,7 +3772,7 @@
    "veri": "",
    "sonuc": "<sup>1</sup>/<sub>4</sub> olasılıkta 200 oyunda yaklaşık 50 kazanan beklenir; 21 bunun yarısından azdır.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/097_afis.svg",
+   "gorsel": "gorseller/y097.png",
    "cizim": {
     "tur": "belge",
     "tarif": "gorseller/097_afis.svg",
@@ -3750,10 +3796,10 @@
    "bilesen": "a",
    "no": 98,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 3,
+   "surum": 4,
    "etiket": "6 · Matematik · metin · kolay · K4 · MAT.6.6.1",
    "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
-   "duzeltme": "yenile",
+   "duzeltme": "onar",
    "mantik": "K4",
    "kurgu": "KG6",
    "kalip": "grafikli+bağlam",
@@ -3762,12 +3808,12 @@
    "baglam_alani": "haftanın günleri",
    "kok_tipi": "olumlu",
    "uyaran": "grafik",
-   "kok": "50 kişilik bir grupta doğulan günler araştırılmıştır.\n\nHafta sonu doğanların göreli sıklığı kaçtır?",
+   "kok": "50 kişilik bir grupta herkes haftanın hangi günü doğduğunu araştırmış, sonuçlar gün gün sayılarak gösterilmiştir. Grup, hafta sonu olan cumartesi ve pazar günlerini birlikte ele alacaktır.\n\nBuna göre hafta sonu doğanların göreli sıklığı kaçtır?",
    "ilke": "Bir olay birden çok kategori içeriyorsa sıklıkları toplanır.",
    "veri": "",
    "sonuc": "Cumartesi 5, pazar 7 kişi: 12 ÷ 50 = 0,24.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/098_sutun.svg",
+   "gorsel": "gorseller/y098.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "gorseller/098_sutun.svg",
@@ -3785,7 +3831,8 @@
     "A": "Yalnız cumartesi doğanları sayar: 5 ÷ 50.",
     "B": "Yalnız pazar doğanları sayar: 7 ÷ 50.",
     "D": "Hafta içi doğanların payını yazar: 38 ÷ 50."
-   }
+   },
+   "uzatma": "2026-12-24"
   },
   {
    "bilesen": "b",
@@ -3808,7 +3855,7 @@
    "veri": "",
    "sonuc": "4 ÷ 10 = 200 ÷ 500 = 0,4. İlk deneyde bir bilye farkı oranı 0,1, ikincisinde 0,002 değiştirir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/099_tablo.svg",
+   "gorsel": "gorseller/y099.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/099_tablo.svg",
@@ -3849,7 +3896,7 @@
    "veri": "",
    "sonuc": "16 kayıttan 10'u yuvadadır: <sup>10</sup>/<sub>16</sub> = <sup>5</sup>/<sub>8</sub> = 0,625 ≈ 0,63.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/100_dizi.svg",
+   "gorsel": "gorseller/y100.png",
    "cizim": {
     "tur": "model",
     "tarif": "gorseller/100_dizi.svg",
@@ -3890,7 +3937,7 @@
    "veri": "",
    "sonuc": "392 ÷ 400 = %98; gecikme 8 ÷ 400 = %2 ve 1000 · 0,02 = 20.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/101_belge.svg",
+   "gorsel": "gorseller/y101.png",
    "cizim": {
     "tur": "belge",
     "tarif": "gorseller/101_belge.svg",
@@ -3931,7 +3978,7 @@
    "veri": "",
    "sonuc": "40 · 0,6 = 24 ve 100 · 0,52 = 52. 52 − 24 = 28 tura.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/102_tablo.svg",
+   "gorsel": "gorseller/y102.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/102_tablo.svg",
@@ -3972,7 +4019,7 @@
    "veri": "",
    "sonuc": "Yıldızın olasılığı <sup>1</sup>/<sub>5</sub> = 0,2; deneydeki göreli sıklık 13 ÷ 50 = 0,26'dır.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/103_cark.svg",
+   "gorsel": "gorseller/y103.png",
    "cizim": {
     "tur": "model",
     "tarif": "gorseller/103_cark.svg",
@@ -3996,10 +4043,10 @@
    "bilesen": "c",
    "no": 104,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 3,
+   "surum": 4,
    "etiket": "6 · Matematik · metin · kolay · K3 · MAT.6.6.1",
    "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
-   "duzeltme": "yenile",
+   "duzeltme": "onar",
    "mantik": "K3",
    "kurgu": "KG10",
    "kalip": "bağlam",
@@ -4008,7 +4055,7 @@
    "baglam_alani": "olasılık tahmin yolları",
    "kok_tipi": "olumsuz",
    "uyaran": "metin",
-   "kok": "Okul bahçesine gelen bir kedinin sütü balığa yeğleme olasılığı merak edilmektedir.\n\nHangi yol bu olasılığı tahmin etmeye uygun <u>değildir</u>?",
+   "kok": "Okul bahçesine her gün gelen kediye bir kapta süt, bir kapta balık konmaktadır. Öğrenciler, kedinin sütü seçme olasılığını gözlem yaparak tahmin etmek için çeşitli yollar önermiştir.\n\nBuna göre hangi yol bu olasılığı tahmin etmeye uygun <u>değildir</u>?",
    "ilke": "Çıktıların eşit olasılıklı olduğu bilinmiyorsa olasılık gözlemle tahmin edilir.",
    "veri": "",
    "sonuc": "Kedi iki yiyeceği eşit sıklıkta seçmek zorunda değildir; <sup>1</sup>/<sub>2</sub> dayanaksız bir varsayımdır.",
@@ -4023,7 +4070,8 @@
     "B": "Seçimleri toplam seçime oranlamak göreli sıklığı verir.",
     "C": "Gözlemi sürdürmek deneme sayısını artırır; uygundur.",
     "D": "60 günlük kayıt, göreli sıklık bulmaya yarar; uygundur."
-   }
+   },
+   "uzatma": "2026-12-24"
   },
   {
    "bilesen": "b",
@@ -4046,7 +4094,7 @@
    "veri": "",
    "sonuc": "İki deneyde de 1000 atıştaki değerler 0,16 ve 0,17'dir; <sup>1</sup>/<sub>6</sub> ≈ 0,17.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/105_cizgi.svg",
+   "gorsel": "gorseller/y105.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "gorseller/105_cizgi.svg",
@@ -4087,7 +4135,7 @@
    "veri": "",
    "sonuc": "200 ÷ 250 = 0,8 = %80; iyileşmeyen 50 ÷ 250 = 0,2 = <sup>1</sup>/<sub>5</sub>.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/106_daire.svg",
+   "gorsel": "gorseller/y106.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "gorseller/106_daire.svg",
@@ -4128,7 +4176,7 @@
    "veri": "",
    "sonuc": "372 ÷ 500 = 0,744. Bu değer 0,75'teki N noktasına en yakındır.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/107_sayidogru.svg",
+   "gorsel": "gorseller/y107.png",
    "cizim": {
     "tur": "model",
     "tarif": "gorseller/107_sayidogru.svg",
@@ -4169,7 +4217,7 @@
    "veri": "",
    "sonuc": "<sup>1</sup>/<sub>6</sub> ≈ 0,17. III: 101 ÷ 600 ≈ 0,17; II: 12 ÷ 60 = 0,2; I: 4 ÷ 12 ≈ 0,33.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/108_tablo.svg",
+   "gorsel": "gorseller/y108.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/108_tablo.svg",
@@ -4210,7 +4258,7 @@
    "veri": "",
    "sonuc": "160 − 104 = 56 ve 56 ÷ 160 = 0,35 = %35.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/109_yatay.svg",
+   "gorsel": "gorseller/y109.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "gorseller/109_yatay.svg",
@@ -4251,7 +4299,7 @@
    "veri": "",
    "sonuc": "2 ÷ 20 = 0,1; 6 ÷ 200 = 0,03; 14 ÷ 2000 = 0,007. Oran 0,5'e yaklaşmaktadır.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/110_tablo.svg",
+   "gorsel": "gorseller/y110.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/110_tablo.svg",
@@ -4308,10 +4356,10 @@
    "bilesen": "a",
    "no": 112,
    "ogrenme_ciktisi": "MAT.6.6.1 Bir olayın olasılığını gözleme dayalı tahmin edebilme",
-   "surum": 3,
+   "surum": 4,
    "etiket": "6 · Matematik · grafik · orta · K10 · MAT.6.6.1",
    "kaynak": "Program MAT.6.6.1 · Bir olayın olasılığını gözleme dayalı tahmin edebilme — dayanak",
-   "duzeltme": "yenile",
+   "duzeltme": "onar",
    "mantik": "K10",
    "kurgu": "KG3",
    "kalip": "uzun şıklı+grafikli+bağlam",
@@ -4320,12 +4368,12 @@
    "baglam_alani": "noktalarla zar",
    "kok_tipi": "olumlu",
    "uyaran": "grafik",
-   "kok": "Bir zarın 24 atışının sonuçları nokta grafiğindedir; her nokta bir atıştır.\n\nGrafiğe göre yazılan hangi cümle doğrudur?",
+   "kok": "Hilesiz bir zar 24 kez atılmış ve gelen sayılar nokta grafiğinde gösterilmiştir. Grafikte her nokta bir atıştır. Öğrenciler, gözlenen göreli sıklıkları olasılıklarla karşılaştırıp cümleler yazmıştır.\n\nBuna göre yazılan hangi cümle doğrudur?",
    "ilke": "Nokta sayısı sıklığı verir; göreli sıklık için toplam atışa bölünür.",
    "veri": "",
    "sonuc": "5 yüzünde 6 nokta vardır: 6 ÷ 24 = <sup>1</sup>/<sub>4</sub>. Zarın 6 eşit şanslı yüzü olduğundan olasılık <sup>1</sup>/<sub>6</sub>'dır.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/112_noktag.svg",
+   "gorsel": "gorseller/y112.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "gorseller/112_noktag.svg",
@@ -4343,7 +4391,8 @@
     "A": "Deneyden bulunanla zarın yüzlerinden bulunanı yer değiştirir.",
     "C": "Nokta sayıları farklıdır; eşit olan, olasılıklardır.",
     "D": "2'nin sıklığını göreli sıklık diye yazar; <sup>2</sup>/<sub>24</sub> olmalıdır."
-   }
+   },
+   "uzatma": "2026-12-24"
   },
   {
    "bilesen": "b",
@@ -4366,7 +4415,7 @@
    "veri": "",
    "sonuc": "X: 60 ÷ 2000 = %3; Y: 20 ÷ 500 = %4. Arızalı sayısı çok olsa da X'in payı küçüktür.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/113_tablo.svg",
+   "gorsel": "gorseller/y113.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/113_tablo.svg",
@@ -4407,7 +4456,7 @@
    "veri": "",
    "sonuc": "1000 çekilişte beklenenler: 7 kırmızılı 700, 3 kırmızılı 300, 1 kırmızılı 100.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/114_yatay.svg",
+   "gorsel": "gorseller/y114.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "gorseller/114_yatay.svg",
@@ -4448,7 +4497,7 @@
    "veri": "",
    "sonuc": "7 ÷ 10 = 0,7 yalnız 10 atışın sonucudur. 254 ÷ 500 = 0,508, 0,5'e çok yakındır.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/115_tablo.svg",
+   "gorsel": "gorseller/y115.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/115_tablo.svg",
@@ -4489,7 +4538,7 @@
    "veri": "",
    "sonuc": "Ulaşamama payı 1 − 0,9 = 0,1 ve 1500 · 0,1 = 150 yavru.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/116_afis.svg",
+   "gorsel": "gorseller/y116.png",
    "cizim": {
     "tur": "belge",
     "tarif": "gorseller/116_afis.svg",
@@ -4530,7 +4579,7 @@
    "veri": "",
    "sonuc": "5 atışta 4 isabet 0,8 eder; bir atış kaçsaydı oran 0,6 olurdu. 100 atışlık 0,6 çok daha kararlı bir değerdir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/117_sutun.svg",
+   "gorsel": "gorseller/y117.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "gorseller/117_sutun.svg",

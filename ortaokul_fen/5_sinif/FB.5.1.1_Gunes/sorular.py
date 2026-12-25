@@ -312,7 +312,7 @@ Q("karar_verme","görselli","KG8","kolay","""Güneş haftasında çekilen dört 
 
 **Kırmızı çarpı hangi fotoğrafın üzerine konmalıdır?**""",
 "M",[("K","Ekrandaki Güneş fotoğrafına bakmayı da tehlikeli sanır; ekran görüntüsü gözü Güneş ışığı gibi etkilemez."),("L","Güneşli havada yapılan her gözlemi yanlış sayar; bu çocuk Güneş’e arkasını dönmüş, karttaki görüntüye bakmaktadır."),("N","Teleskopla bakmayı her durumda yanlış sayar; bu teleskobun önü güneş filtresiyle tümüyle kapatılmıştır.")],
-"M fotoğrafındaki çocuk sıradan güneş gözlüğüyle doğrudan Güneş’e bakmaktadır; güneş gözlüğü gözü bu ışıktan korumaz, öğretmen de onu durdurmaya çalışmaktadır. Ekrandan izlemek, arkası Güneş’e dönükken karttaki görüntüye bakmak ve önü filtreli teleskobu öğretmenle kullanmak güvenlidir.","P09","Öğrenci her çocuğun nereye ve neyle baktığını yalnız görselden anlar."),
+"M fotoğrafındaki çocuk sıradan güneş gözlüğüyle doğrudan Güneş’e bakmaktadır; güneş gözlüğü gözü bu ışıktan korumaz, öğretmen de onu durdurmaya çalışmaktadır. Ekrandan izlemek, karttaki görüntüye bakmak ve önü filtreli teleskobu öğretmenle kullanmak güvenlidir.","P09","Öğrenci her çocuğun nereye ve neyle baktığını yalnız görselden anlar."),
 Q("dogrulama","öncüllü","KG1","zor","""Dört gruba ayrılan bir sınıf, Güneş hakkında farklı kaynaklardan bilgi topluyor. Gruplar her bilgiyi öğretmenin önerdiği bilimsel kaynaklarla karşılaştırıyor ve kaçının doğrulandığını grafikte gösteriyor.
 
 **Sınıfın grafiğine göre**

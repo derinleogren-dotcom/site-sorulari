@@ -16,8 +16,9 @@ def bozkir(s, x, y, w, h, bb=(20, 25, 125, 58), kid="b"):
     s.ekle(kirp(f"{kid}{x}{y}", x, y, w, h, "\n".join(g)), cerceve(x, y, w, h, renk=P["koyu_gri"], sw=3))
     return pr
 
-def V01():  # Türkistan (sarı) ve Anadolu; Orhun vadisi işareti; batıya göç okları
-    s = Sahne(1600, 1000); pr = bozkir(s, 20, 20, 1560, 880)
+def V01():  # Türkistan (sarı) ve Anadolu, bugünkü sınırlar yok; Orhun vadisi işareti; batıya göç okları
+    turkistan = bolge([(50.5, 47.5), (52.5, 42), (53, 38), (58, 36.8), (65, 36.6), (71, 37), (77, 39.5), (83, 41.5), (92, 42), (100, 41.8), (110, 42.5), (117, 46), (116, 50), (107, 51), (98, 51.5), (88, 51), (78, 53.5), (69, 54.5), (60, 52.5), (53, 50.5)], 1.5)
+    s = Sahne(1600, 1000); pr = tarihi(s, 20, 20, 1560, 880, (20, 25, 125, 58), [(turkistan, "#E8C872"), (anadolu(), A["vurgu"])], kid="b")
     x0, y0 = pr(102.5, 47.5); s.ekle(isaret(x0, y0, 22, P["kirmizi"]))
     for (a, b), (c, d) in [((95, 45), (60, 46)), ((70, 42), (48, 40)), ((58, 38), (38, 39))]:
         X1, Y1 = pr(a, b); X2, Y2 = pr(c, d); s.ekle(ok(X1, Y1, X2, Y2, P["kirmizi"], 7, 28))

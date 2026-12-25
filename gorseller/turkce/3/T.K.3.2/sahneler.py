@@ -82,7 +82,7 @@ def V13():  # gezi anlatımı: müze yerine eski kale surları önünde dede ve 
 
 
 def V14():  # hayal: "Uzayda bir gün" — astronot ve Ayşe'nin düşüncesi
-    return S("ap_uzay", E("uzay_istasyonu", 1100, 300, 260, capa="merkez"), E("astronot_on_duz", 500, 700, 420), E("dunya", 1350, 700, 220, capa="merkez"))
+    return S("ap_uzay", E("uzay_istasyonu", 1100, 300, 260, capa="merkez"), E("astronot_on_duz", 500, 700, 420), E("dunya", 1380, 660, 150, capa="merkez"))
 
 
 def V15():  # sınıf panosunda dört etkinlik fotoğrafı (yazısız): ağaç dikme, kitap okuma, futbol, satranç

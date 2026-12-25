@@ -1,4 +1,4 @@
-const B='/home/user/site-sorulari/ilkokul_havuz/_betikler/cizim/';const Q=require(B+'kisi.js'),A=require(B+'arkaplan.js');
+const B=__dirname+'/../';const Q=require(B+'kisi.js'),A=require(B+'arkaplan.js');
 const{K,D,R,E,O,G,T,ln,rot,mir,koy,clip,S,rr,el,RS,ES,limb,scal,kisi,parcalar,nokta}=Q;
 let n=0;const X=s=>{const p='z'+(++n)+'_';return s.replace(/id="([^"]+)"/g,`id="${p}$1"`).replace(/url\(#([^)]+)\)/g,`url(#${p}$1)`)};
 const h={};h.X=X;
