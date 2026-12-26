@@ -63,3 +63,19 @@ def yeldeg(x,y,h,a=20,kan=True):
     return t(golge(0,6,150,18)+p('M-110 0L-84-340H84L110 0Z',lg('#ffffff','#d5d3cc',1,0),5)+p('M-96-340Q0-470 96-340Z',sh('#8a5a40'),5)+p('M-30 0V-66Q0-100 30-66V0Z','#6d4329',5)+r(-20,-190,40,48,'#7fa8bf',5,3)+r(-16,-300,32,34,'#7fa8bf',4,3)+t(k+o(0,0,16,'#5a3a26',4),0,-350,1.0),x,y,s)
 def ucurtma(x,y,s,a,k,k2,kuyruk=True): return t(p('M0-90L62-8L0 100L-62-8Z',sh(k),4.5)+p('M0-90L62-8H0ZM0 100L-62-8H0Z',k2,0)+p('M0-90L62-8L0 100L-62-8Z','none',4.5)+l(0,-90,0,100,3)+l(-62,-8,62,-8,3)+(p('M0 100Q34 130 4 160T14 214','none',3.5)+B(p(f'M{X} {Y}l-14-8v16ZM{X} {Y}l14-8v16Z',c,2.5) for X,Y,c in((18,128,k2),(4,160,k),(14,206,k2))) if kuyruk else ''),x,y,s,a)
 def keci(x,y,s,c='#fbf8f0',yon=1): return t(golge(0,4,110)+B(r(a,-62,16,64,dk(c,.08),4,5)+r(a,-12,16,14,OC,0,4) for a in(-70,-44,34,58))+p('M-88-120Q-86-150-40-146H50Q90-150 86-96Q80-50 0-52Q-86-50-88-120Z',sh(c),4)+p('M-86-124Q-112-140-108-162','none',13,OC)+p('M-86-124Q-112-140-108-162','none',7,c)+p('M46-130L74-206Q110-226 128-204L154-176Q152-158 124-162L98-104Z',sh(c),4)+p('M92-212Q76-250 48-254M106-216Q100-256 74-270','none',11,OC)+p('M92-212Q76-250 48-254M106-216Q100-256 74-270','none',6,'#b9a582')+p('M80-200Q50-206 40-190Q56-178 82-188Z','#efe0d0',4)+p('M126-160Q130-136 120-128Q112-140 114-160Z','#d9d0bd',3)+o(112,-192,5,OC,0)+p('M66-150L104-134','none',10,'#d8322b')+o(92,-130,9,'#e8c04a',3),x,y,s,fx=yon)
+def ktop(x,y,s=1,a=0):
+    R=random.Random(int(x*7+y)); P=[(24*R.uniform(.86,1.1)*math.cos(i*math.pi/6),20*R.uniform(.86,1.1)*math.sin(i*math.pi/6)) for i in range(12)]
+    d='M%.1f %.1f'%tuple((P[-1][k]+P[0][k])/2 for k in(0,1))+''.join('Q%.1f %.1f %.1f %.1f'%(*P[i],(P[i][0]+P[(i+1)%12][0])/2,(P[i][1]+P[(i+1)%12][1])/2) for i in range(12))+'Z'
+    return t(p(d,lg('#ffffff','#ece9e0'),3.4)+p('M-14-10Q-4-4-6 4M-6 4Q4 0 12-8M-6 4Q-2 10 2 15M10 6Q14 2 18 4M-18 4Q-13 6-11 11M0-15Q2-11 7-11','none',2,'#a8a496'),x,y,s,a)
+def yazi(x,y,w,h,n=6,a=0,cz=None,sd=1):
+    R=random.Random(sd); g=r(0,0,w,h,'#ffffff',3.6,3)
+    for i in range(n): g+=l(w*.1,h*(i+1)/(n+1),w*R.uniform(.72,.92),h*(i+1)/(n+1),2.6,'#7a8698') if n else ''
+    return t(g+(cz or ''),x,y,1,a)
+def defter(x,y,s=1,a=0,c='#b5392f'): return t(p('M-62-34Q-30-46 0-32Q30-46 62-34V36Q30 24 0 38Q-30 24-62 36Z',c,4)+p('M-56-36Q-28-46 0-32V32Q-28 20-56 30ZM56-36Q28-46 0-32V32Q28 20 56 30Z','#fffdf4',3.4)+B(l(-46,v,-10,v+3,2.2,'#8d99a8')+l(10,v+3,46,v,2.2,'#8d99a8') for v in(-22,-10,2,14)),x,y,s,a)
+def kalem(x,y,a=0,c='#f2b41f',s=1): return t(l(0,0,0,-60,10)+l(0,-4,0,-60,5.5,c)+p('M-4-4L0 8L4-4Z','#f0d9b0',2.4)+l(0,-58,0,-60,6,'#e8707a'),x,y,s,a)
+def bagdas(x,y,s,c,ay='#5a3a26'): return t(e(-34,-6,15,8,ay,3.6)+e(36,-6,15,8,ay,3.6)+p('M18-42Q72-34 52-16Q20-4-22-10','none',24)+p('M18-42Q72-34 52-16Q20-4-22-10','none',17,c)+p('M-18-42Q-72-34-52-16Q-20-4 26-10','none',24)+p('M-18-42Q-72-34-52-16Q-20-4 26-10','none',17,c),x,y,s)
+def oturan(x,y,h,ust,alt,sac,ayak='#5a3a26',ex='',**k):
+    """yerde bağdaş kurmuş figür; y zemin, h ayaktaki boy"""
+    s=h/200; fx=k.pop('yon',1); return golge(x,y,64*s,9*s)+t(insan(0,18*0,200,ust,alt,sac,bacak=((-14,-34),(14,-34)),ayak=alt,ex=bagdas(0,-18+0,1,alt,ayak)+ex,**k),x,y+28*s,s,0,fx)
+def masa(x,y,w,h,c='#c98d55'): return golge(x+w/2,y+h+4,w*.55,16)+B(r(X,y+18,26,h-18,sh(dk(c,.2)),5) for X in(x+26,x+w-52))+r(x,y,w,28,sh(c),5.5,6)
+def tahtabalik(): return ''
