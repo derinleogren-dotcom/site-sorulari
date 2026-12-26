@@ -1,29 +1,57 @@
+import re
 from lib import *
 from sb import kedi,marti,kayik,deniz,iskele,kazik
 from sh import kar
 B=''.join
+HS=.72
+def _parca(s):
+    """üst düzey svg ögelerini ayırır"""
+    out=[];d=0;b=0
+    for m in re.finditer(r'<(/?)(\w+)[^>]*?(/?)>',s):
+        if m[1]: d-=1
+        elif not m[3]: d+=1
+        if d==0: out.append(s[b:m.end()]); b=m.end()
+    return out+([s[b:]] if s[b:].strip() else [])
+def _tepe_mi(q):
+    """öge baş bölgesinde mi (birim koordinatta y<-127)"""
+    f=lambda n:[float(z) for z in re.findall(r'\b'+n+r'="(-?[\d.]+)"',q)]
+    if q.startswith('<g'):
+        m=re.search(r'translate\(\s*-?[\d.]+[ ,]+(-?[\d.]+)',q[:q.find('>')])
+        if m: return float(m[1])<-127
+    ys=[float(z) for d in re.findall(r'\bd="([^"]*)"',q) for z in re.findall(r'M\s*-?[\d.]+[ ,]*(-[\d.]+|[\d.]+)',d)]+f('cy')+f('y1')+f('y')
+    return bool(ys) and max(ys)<-127
+def _basayir(s):
+    P=_parca(s); return ''.join(q for q in P if _tepe_mi(q)),''.join(q for q in P if not _tepe_mi(q))
+def _bg(s): return f'<g transform="translate(0 -129) scale({HS}) translate(0 129)">{s}</g>' if s else ''
 def insan(x,y,h,ust='#3f6fa8',alt='#4d5a7a',sac='#3b2718',ten='#f0c39c',sol=(-36,-70),sag=(36,-70),bacak=((-18,-2),(18,-2)),sacs='kisa',yuz='mutlu',bas=None,basr='#c0392b',yon=1,arka=False,etek=None,gozluk=False,sakal=None,biyik=None,kask=None,onluk=None,cizgi=None,atki=None,ayak='#5a3a26',a=0,kolr=None,ic='',ex='',egim=0,w=3.6,diz=None):
     """esnek figür: birim boy 200, ayak y'de; sol/sag el konumu, bacak ayak konumları, egim baş eğimi"""
     s=h/200; kr=kolr or ust
     def uzuv(x0,y0,x1,y1,k,c,g): 
         mx,my=(x0+x1)/2,(y0+y1)/2; dx,dy=x1-x0,y1-y0; n=math.hypot(dx,dy) or 1; qx,qy=mx-dy/n*k,my+dx/n*k
         d=f'M{x0} {y0}Q{qx:.1f} {qy:.1f} {x1} {y1}'; return p(d,'none',g+7)+p(d,'none',g,c)
-    def kol(sx,el): return uzuv(sx,-117,el[0],el[1],(8 if sx<0 else -8),kr,14)+o(el[0],el[1],8.2,ten,w)
-    g=ic
+    def kol(sx,el):
+        x0,y0,x1,y1=sx*.92,-114,el[0],el[1]; dx,dy=x1-x0,y1-y0; n=math.hypot(dx,dy) or 1; L=max(n/2*1.05,(24.2 if dy>34 and abs(x1)<44 else 28)); h_=math.sqrt(max(0,L*L-n*n/4)); q=1 if sx<0 else -1
+        if dy<-20: q=-q if (dx*(1 if sx>0 else -1))>0 else q
+        bx,by=(x0+x1)/2-dy/n*h_*q,(y0+y1)/2+dx/n*h_*q
+        a1,a2=.72,.28; d=f'M{x0:.1f} {y0}L{x0+(bx-x0)*a1:.1f} {y0+(by-y0)*a1:.1f}Q{bx:.1f} {by:.1f} {bx+(x1-bx)*a2:.1f} {by+(y1-by)*a2:.1f}L{x1} {y1}'
+        return p(d,'none',19)+p(d,'none',12.4,kr)+o(x1,y1,7,ten,w)
+    icb,ic=_basayir(ic); exb,ex=_basayir(ex); g=ic+_bg(icb); gg=g; g=''
     # arka saç
     if sacs=='uzun' and not arka: g+=p('M-33-164Q-40-120-30-96Q0-88 30-96Q40-120 33-164Z',sac,w)
     if sacs=='atkuyruk' and not arka: g+=p('M-24-180Q-62-184-58-128Q-54-110-46-112Q-40-140-22-156Z',sac,w)
     if sacs=='orgu' and not arka: g+=B(e(q*33,-136+i*13,8,9,sac,w) for q in(-1,1) for i in range(3))+B(o(q*33,-98,4,'#e8506a',2) for q in(-1,1))
+    g=gg+_bg(g)
     for i,(fx,fy) in enumerate(bacak):
         hx=-13 if i==0 else 13; k=0 if diz is None else diz[i]
         g+=uzuv(hx,-66,fx,fy-8,k,alt,15)+e(fx+4,fy-2,14,8,ayak,w)
     if etek: g+=p('M-26-90L-40-34Q0-22 40-34L26-90Z',sh(etek),w)
     g+=kol(-24,sol)
-    g+=p('M-28-124Q0-136 28-124L31-60Q0-50-31-60Z',sh(ust),w)
+    g+=p('M-26-112Q-25-124-13-126Q0-129 13-126Q25-124 26-112L28-60Q0-50-28-60Z',sh(ust),w)
     if cizgi: g+=B(p(f'M-28 {v}Q0 {v+6} 29 {v}','none',5,cizgi) for v in(-112,-98,-84,-70))
     if onluk: g+=p('M-15-118H15L18-98H27L28-46Q0-38-28-46L-27-98H-18Z',onluk,w)
     if atki: g+=r(-20,-137,40,14,atki,w,7)+r(6,-130,13,38,atki,w,4)
     g+=kol(24,sag)
+    g+=r(-7,-138,14,18,dk(ten,.08) if not arka else sac,w*.8,4) if not atki else ''
     k=o(0,-160,30,ten if not arka else sac,w)
     if arka: k+= (B(e(q*20,-126+i*13,8,9,sac,w) for q in(-1,1) for i in range(3)) if sacs=='orgu' else '')+(p('M-24-150Q-34-110-20-92H20Q34-110 24-150Z',sac,w) if sacs=='uzun' else '')+(p('M-10-168Q-16-120 0-106Q16-120 10-168Z',sac,w)+r(-10,-172,20,8,'#e8506a',2.5,3) if sacs=='atkuyruk' else '')
     else:
@@ -34,11 +62,11 @@ def insan(x,y,h,ust='#3f6fa8',alt='#4d5a7a',sac='#3b2718',ten='#f0c39c',sol=(-36
         ex1,ex2=-9+4,11+4
         if yuz=='uyku': k+=p('M-11-158q6 5 12 0M9-158q6 5 12 0','none',3)
         else: k+=o(ex1,-158,3.6,OC,0)+o(ex2,-158,3.6,OC,0)
-        if yuz in('saskin','korku'): k+=o(ex1,-159,6.5,'#fff',2.4)+o(ex2,-159,6.5,'#fff',2.4)+o(ex1+.5,-158.5,3,OC,0)+o(ex2+.5,-158.5,3,OC,0)+p('M-12-172q7-6 13-2M9-174q7-3 13 3','none',2.8)
+        if yuz in('saskin','korku','sevinc'): k+=o(ex1,-159,6.5,'#fff',2.4)+o(ex2,-159,6.5,'#fff',2.4)+o(ex1+.5,-158.5,3,OC,0)+o(ex2+.5,-158.5,3,OC,0)+p('M-12-172q7-6 13-2M9-174q7-3 13 3','none',2.8)
         if yuz in('uzgun','agliyor'): k+=p('M-13-167L-1-172M21-167L10-172','none',2.8)
         if yuz=='kizgin': k+=p('M-13-172L0-166M23-172L10-166','none',3.4)
         k+=o(-16,-149,5,'#e88e78',0,k='opacity=".5"')+o(21,-149,5,'#e88e78',0,k='opacity=".5"')
-        k+={'mutlu':p('M-5-147Q4-138 13-147','none',3),'guler':p('M-6-149H15Q14-134 4-134Q-5-134-6-149Z','#8a2f2a',2.6),'uzgun':p('M-4-140Q4-148 12-140','none',3),'agliyor':p('M-4-140Q4-149 12-140','none',3)+p('M-6-152q-4 8 0 10q4-2 0-10ZM16-152q-4 8 0 10q4-2 0-10Z','#9fdcf5',1.6),'saskin':e(4,-142,5,6.5,'#8a3b30',2.5),'korku':p('M-5-140Q0-147 4-141T13-141','none',3),'kizgin':p('M-3-141Q4-146 12-141','none',3),'notr':l(-3,-143,11,-143,3),'uyku':p('M-3-145Q4-140 11-145','none',3)}[yuz]
+        k+={'sevinc':p('M-6-149H15Q14-130 4-130Q-5-130-6-149Z','#8a2f2a',2.6),'mutlu':p('M-5-147Q4-138 13-147','none',3),'guler':p('M-6-149H15Q14-134 4-134Q-5-134-6-149Z','#8a2f2a',2.6),'uzgun':p('M-4-140Q4-148 12-140','none',3),'agliyor':p('M-4-140Q4-149 12-140','none',3)+p('M-6-152q-4 8 0 10q4-2 0-10ZM16-152q-4 8 0 10q4-2 0-10Z','#9fdcf5',1.6),'saskin':e(4,-142,5,6.5,'#8a3b30',2.5),'korku':p('M-5-140Q0-147 4-141T13-141','none',3),'kizgin':p('M-3-141Q4-146 12-141','none',3),'notr':l(-3,-143,11,-143,3),'uyku':p('M-3-145Q4-140 11-145','none',3)}[yuz]
         if sakal: k+=p('M-28-150Q-18-140-6-151Q4-155 14-151Q24-140 30-150Q30-112 2-110Q-26-112-28-150Z'+('M-6-139Q4-150 14-139Q4-142-6-139Z' if yuz in('uzgun','agliyor') else 'M-5-145Q4-137 13-145Q4-133-5-145Z'),sakal,w*.85,x='fill-rule="evenodd"')
         if biyik: k+=p('M4-151Q-4-157-14-148Q-4-143 4-147Q12-143 22-148Q12-157 4-151Z',biyik,2.4)
         if gozluk: k+=o(ex1,-158,9,'none',2.8)+o(ex2,-158,9,'none',2.8)+l(ex1+9,-159,ex2-9,-159,2.6)
@@ -49,7 +77,7 @@ def insan(x,y,h,ust='#3f6fa8',alt='#4d5a7a',sac='#3b2718',ten='#f0c39c',sol=(-36
     if bas=='kep': k+=p('M-30-170Q-30-200 0-200Q30-200 30-170Z',basr,w)+(p('M6-172Q40-178 54-166Q30-162 6-166Z',dk(basr,.15),w) if not arka else '')
     if bas=='kask': k+=p('M-35-160Q-38-206 0-206Q38-206 35-160Q0-174-35-160Z',sh(basr),w)+p('M-14-201Q-18-186-16-172M12-201Q16-186 15-172','none',3,dk(basr,.3))
     if bas=='kapuson': k+=p('M-36-150Q-44-206 0-208Q44-206 36-150Q28-128 0-124Q-28-128-36-150ZM-25-156Q-20-134 0-133Q22-134 26-156Q22-182 0-182Q-22-182-25-156Z',basr,w,x='fill-rule="evenodd"') if not arka else p('M-36-150Q-44-206 0-208Q44-206 36-150Q28-124 0-120Q-28-124-36-150Z',sh(basr),w)
-    g+=(f'<g transform="rotate({egim} 0 -130)">{k}</g>' if egim else k)
+    k=_bg(k+exb); g+=(f'<g transform="rotate({egim} 0 -130)">{k}</g>' if egim else k)
     return t(g+ex,x,y,s,a,yon)
 def bisiklet(x,y,s=1,c='#2c2f3a',yon=1,teker=True):
     """tekerler (-95,-62),(95,-62) r 60; sele ~(-32,-150), gidon ~(78,-165)"""

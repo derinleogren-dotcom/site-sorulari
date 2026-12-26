@@ -59,40 +59,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Efe'ye hazırlıksız konuşması için \"Teneffüs\" konusu ve 1 dakikalık süre verilmiştir. Efe, konuşmaya başlamadan önce 30 saniyede kartta görülen notları almıştır.",
+   "kok": "Pazarda gezen bir çocuk, bu anda gördüğünü arkadaşına telefonla anlatacaktır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Efe'nin notlarındaki bölümleri ve her bölümün işlevini yazınız.",
-     "beklenen": "Giriş: konuyu tanıtır (teneffüs, okul gününün nefes alma anı) · Gelişme: ayrıntıları verir (oyun, sohbet, dinlenme) · Sonuç: konuşmayı bir yargıyla bağlar (derse istekli dönme)",
-     "puan": 6
+     "kok": "<b>Olayı, oluş sırasını bozmadan üç kısa cümleyle anlatınız.</b>",
+     "beklenen": "Örnek: \"Keçi, manavın tezgâhına çıktı. Karpuzları yere yuvarladı. Manav da elinde marulla peşinden koştu.\" (Karedeki olaylara uygun başka anlatımlar kabul edilir.) Kısmi puan: Her uygun cümle 2 puandır; karede olmayan olay puan almaz.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: \"Keçi, manavın tezgâhına çıktı. Karpuzları yere yuvarladı. Manav da elinde marulla peşinden koştu.\" (Karedeki olaylara uygun başka anlatımlar kabul edilir.)",
+      "kismi": "Her uygun cümle 2 puandır; karede olmayan olay puan almaz.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Hazırlıksız konuşmada böyle hızlı bir plan yapmanın yararını açıklayınız.",
-     "beklenen": "Düşünceler düzenli sıralanır, konudan sapılmaz, duraksamalar azalır ve süre iyi kullanılır.",
-     "puan": 6
+     "kok": "<b>Bu anlatıma dinleyenin ilgisini çekecek bir başlangıç cümlesi ekleyiniz ve nasıl ilgi çektiğini açıklayınız.</b>",
+     "beklenen": "Merak uyandıran bir cümle ve etkisi. Örnek: \"Az önce pazarda karpuzları kim satıyordu, bil bakalım!\" Soru sorduğu için dinleyen olayı merak eder. Kısmi puan: Uygun cümle 3, etkisini açıklama 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Merak uyandıran bir cümle ve etkisi. Örnek: \"Az önce pazarda karpuzları kim satıyordu, bil bakalım!\" Soru sorduğu için dinleyen olayı merak eder.",
+      "kismi": "Uygun cümle 3, etkisini açıklama 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Giriş: konuyu tanıtır (teneffüs, okul gününün nefes alma anı) · Gelişme: ayrıntıları verir (oyun, sohbet, dinlenme) · Sonuç: konuşmayı bir yargıyla bağlar (derse istekli dönme); b) Düşünceler düzenli sıralanır, konudan sapılmaz, duraksamalar azalır ve süre iyi kullanılır.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her bölüm 2; b 6 puan.",
-    "sifir": "Bölümler belirlenememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Efe'nin 30 saniyelik hızlı plan notu kartı.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "Claude (kodla çizim) + belge.py"
    },
    "kod": "T6_K8_OYSS_02",
    "ogrenme_ciktisi": "T.K.6.8. Hazırlıksız konuşma yapabilme",
    "hafta": "2. Tema Millî Kültürümüz · 7-12. hafta · hazırlıksız konuşma",
    "no": 2,
-   "gorsel": "gorseller/T6_K8_OYSS_02.png"
+   "gorsel": "gorseller/T6_K8_OYSS_02_v2.png",
+   "gorsel_islev": "Anlatılacak olay yalnız pazar sahnesindedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
