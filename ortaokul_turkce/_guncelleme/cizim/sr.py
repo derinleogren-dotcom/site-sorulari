@@ -74,12 +74,12 @@ def _():
 @sahne('T6_K25_011')
 def _():
     g=bg('#9cd8f5','#eef6ea')+gunes(1420,110,46)+bulut(300,90,.7)+B(agac(x,480,h,c,seed=s) for x,h,c,s in((90,320,'#6aa84c',1),(300,270,'#7ab85a',2),(1180,300,'#5a9a45',3),(1450,340,'#6aa84c',4)))+r(0,470,1600,430,lg('#a5d47c','#7ab85a'),5)+p('M0 640Q800 580 1600 640V900H0Z',lg('#e6d9bd','#c9b58f'),5)
-    H='#8a7048'
-    # heykel (kaide + yalnız külah görünür)
-    g+=golge(470,760,190,22)+r(360,640,220,120,sh('#a8a2a0'),6,4)+r(336,616,268,34,sh('#bdb7b4'),6,4)
-    g+=t(p('M-34-60L-36 0H36L34-60Z',sh(H),4)+p('M-44-128Q0-146 44-128L54-40Q0-26-54-40Z',sh(H),4.5)+p('M-42-120Q-52-190-8-226Q0-262 22-256Q14-240 22-222Q54-190 42-120Q0-100-42-120Z',sh(H),4.5)+p('M-12-190Q-2-214 6-240','none',4,lt(H,.35)),470,618,1.25)
+    # taş heykel: geniş kaidede, elini kaldırmış çocuk; rehber önünde durduğu için büyük bölümü görünmez
+    T='#b9b3ae'
+    g+=golge(480,770,240,24)+r(330,716,300,56,sh('#a09a97'),6,4)+r(300,690,360,34,sh('#b5afab'),6,4)
+    g+=insan(480,694,430,T,T,'#8f8985',sacs='kivir',ten=T,yuz='notr',sol=(-38,-74),sag=(64,-186))
     # rehber
-    g+=golge(480,872,150,17)+insan(480,866,500,'#2f5fa8','#3a3a4c','#5a3520',sacs='uzun',atki='#e8a02c',yuz='guler',sol=(-38,-74),sag=(70,-150),ex=p('M-10-124L0-86L10-124','#ffffff',3)+l(0,-86,0,-60,3))
+    g+=golge(480,872,150,17)+insan(480,866,500,'#2f5fa8','#3a3a4c','#5a3520',sacs='uzun',atki='#e8a02c',yuz='guler',sol=(-38,-74),sag=(56,-104),ex=p('M-10-124L0-86L10-124','#ffffff',3)+l(0,-86,0,-60,3))
     for x,h,u,s_,q,a,kw in((800,460,'#c8607a','#2a1c14','kisa',-16,{}),(960,330,'#f2c21a','#5a3520','atkuyruk',-15,{}),(1150,470,'#5f7f5a','#c9c9c9','kisa',-14,dict(gozluk=True)),(1300,430,'#8a5ab0','#ddd','topuz',15,{}),(1470,310,'#ef8a2c','#1f1a1c','kivir',16,{})):
         g+=golge(x,868,90,12)+insan(x,862,h,u,'#4a4a5c',s_,sacs=q,yon=-1,yuz='notr',a=a,egim=a*.7,bacak=((-18-a*.6,-2),(18-a*.6,-2)),sol=(-34,-70),sag=(34,-70),**kw)
     return g

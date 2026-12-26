@@ -101,7 +101,7 @@ def t_grafik(d,c,a):
             cl=PAL[s%6]
             if d['cins']=='cizgi':
                 pt=[(L+w*(i+.5),Y(v)) for i,v in enumerate(V)]; o+='<polyline fill="none" stroke="%s" stroke-width="3" %s points="%s"/>'%(cl,'stroke-dasharray="7 4"' if s else '',' '.join(f'{x:.1f},{y:.1f}' for x,y in pt))
-                for i,((x,y),v) in enumerate(zip(pt,V)): ust=s==[u[1][i] for u in S].index(max(u[1][i] for u in S)); o+=f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5" fill="{cl}"/>'+T(x,y-10 if ust else y+21,f(v),z=13,w=700,cl=cl)
+                for i,((x,y),v) in enumerate(zip(pt,V)): ust=s==[u[1][i] for u in S].index(max(u[1][i] for u in S)) if len(S)>1 else not (0<i<len(V)-1 and V[i-1]>v<V[i+1]); yan=not ust and y+23>B; o+=f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5" fill="{cl}"/>'+T(x-17 if yan else x,y+5 if yan else y-10 if ust else y+21,f(v),z=13,w=700,cl=cl)
             else:
                 bw=w*.72/len(S)
                 for i,v in enumerate(V): x=L+w*(i+.14)+s*bw; q=PAL[i%6] if len(S)==1 and d.get('renkli') else cl; o+=f'<rect x="{x:.1f}" y="{Y(v):.1f}" width="{bw-2:.1f}" height="{B-Y(v):.1f}" fill="{q}"/>'+T(x+bw/2,Y(v)-5,f(v),z=13,w=700)
