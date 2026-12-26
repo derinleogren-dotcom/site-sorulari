@@ -10,43 +10,48 @@
   {
    "tur": "açık uçlu",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "görsel",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okul dergisinin \"Sesimizi nasıl kullanıyoruz?\" köşesinde bu iki resim yayımlandı.",
+   "kok": "Resimde bir futbol antrenmanı görülmektedir. Antrenör önce sahadaki oyunculara seslenmiş, sonra yanındaki çocukla konuşacaktır.",
    "parts": [
     {
      "label": "a",
-     "kok": "İki paneldeki ses şiddeti farkını açıklayınız.",
-     "beklenen": "Kütüphanede kısık ses (fısıltı), bahçede uzaktaki kişiye yüksek ses kullanılmıştır.",
-     "puan": 6
+     "kok": "<b>Antrenörün oyunculara seslenirken sesini nasıl kullandığını, resimden iki ipucu göstererek yazınız.</b>",
+     "beklenen": "Yüksek ve gür sesle, bağırarak seslenmektedir. İpuçları: elini ağzının yanına götürmesi, ağzının kocaman açık olması, oyuncuların uzakta olması (ikisi yeterlidir). Kısmi puan: Yüksek ses 2 puan, her doğru ipucu 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Yüksek ve gür sesle, bağırarak seslenmektedir. İpuçları: elini ağzının yanına götürmesi, ağzının kocaman açık olması, oyuncuların uzakta olması (ikisi yeterlidir).",
+      "kismi": "Yüksek ses 2 puan, her doğru ipucu 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu farkın nedenini ortam ve dinleyici açısından yazınız.",
-     "beklenen": "Kütüphanede başkalarını rahatsız etmemek gerekir; bahçede dinleyici uzaktadır.",
-     "puan": 6
+     "kok": "<b>Antrenörün yanındaki çocukla konuşurken sesinde neyi değiştirmesi gerektiğini nedeniyle yazınız.</b>",
+     "beklenen": "Sesini alçaltmalı ve yumuşatmalıdır; çünkü çocuk hemen yanındadır, üzgündür ve ağlamaktadır. Bağırmak onu daha çok üzer. Kısmi puan: Yalnız değişikliği yazan 3 puan, yalnız nedeni yazan 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Sesini alçaltmalı ve yumuşatmalıdır; çünkü çocuk hemen yanındadır, üzgündür ve ağlamaktadır. Bağırmak onu daha çok üzer.",
+      "kismi": "Yalnız değişikliği yazan 3 puan, yalnız nedeni yazan 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Kütüphanede kısık ses (fısıltı), bahçede uzaktaki kişiye yüksek ses kullanılmıştır.; b) Kütüphanede başkalarını rahatsız etmemek gerekir; bahçede dinleyici uzaktadır.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6; b'de ortam 3, dinleyici 3 puan.",
-    "sifir": "Fark belirlenememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "İki panel: 1. panelde kütüphanede iki kız yakın durup fısıldaşıyor; 2. panelde okul bahçesinde Can uzaktaki birine el uzatıp sesleniyor, sesi dalgalarla gösterilmiş.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T5_K8_OYSS_01",
    "ogrenme_ciktisi": "T.K.5.8. Konuşmasında sesini uygun şekilde kullanabilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · sesi uygun kullanma",
    "no": 1,
-   "gorsel": "gorseller/T5_K8_V01.png"
+   "gorsel": "gorseller/T5_K8_OYSS_01_v2.png",
+   "gorsel_islev": "Uzaklıklar ve kişilerin durumu yalnız resimden anlaşılır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
