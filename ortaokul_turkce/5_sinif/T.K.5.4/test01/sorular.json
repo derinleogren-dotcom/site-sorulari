@@ -106,36 +106,38 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Müze gezisinde Defne, rehberin anlattıklarıyla ilgili aklına takılan bir şeyi öğrenmek istiyor.\n\n<b>Rehberin sözlerine göre Defne'nin sorabileceği en uygun soru hangisidir?</b>",
+   "kok": "Resimdeki kız, küçük kardeşinin yanına çömelmiştir.\n\n<b>Kızın hangi sorusu kardeşinin <u>duygusunu anladığını</u> gösterir ve onu konuşturur?</b>",
    "secenekler": [
-    "\"Saat kaç oldu?\"",
-    "\"Müzenin kafeteryası nerede?\"",
-    "\"Bugün akşam yemeğinde ne var?\"",
-    "\"O dönemde bu kadar büyük taşlar nasıl taşınmış?\""
+    "“Gemin ne güzel yüzüyor, nereye gidiyor böyle?”",
+    "“Kâğıdın suda dağılacağını nasıl bilmezsin sen?”",
+    "“Gemin batınca üzüldün mü, ne oldu anlat bakalım?”",
+    "“Bugün kaç tane kâğıt gemi yaptın, söyler misin?”"
    ],
-   "cevap": "D",
-   "ilke": "Soru, dinlenen konuyla bağlantılı olmalıdır.",
-   "veri": "Rehber taşların çok ağır olduğunu söylüyor; D bu bilgiden doğan merakı soruyor.",
-   "sonuc": "Doğru cevap D'dir.",
+   "cevap": "C",
+   "ilke": "İlgi gösteren soru, karşıdakinin duygusunu fark eder ve onu anlatmaya çağırır.",
+   "sonuc": "Resimde kâğıt gemi suda dağılmıştır, küçük çocuk ağlamaklıdır. Ablası bu duyguyu söyleyip ne olduğunu sorarsa çocuk anlaşıldığını hisseder ve anlatır. Doğru cevap C'dir.",
    "celdiriciler": {
-    "A": "Konu dışı: rehberin anlattığıyla ilgisizdir.",
-    "B": "Konu dışı: müzenin hizmetleriyle ilgilidir.",
-    "C": "Konu dışı: günlük bir sorudur."
+    "A": "Suya ve gemiye bakar ama durumu yanlış okur; gemi suda dağılmış, çocuk üzülmüştür.",
+    "B": "Olayla ilgili olmasını yeterli bulur; bu soru suçlayıcıdır, üzgün çocuğu susturur.",
+    "D": "Oyunla ilgili bir soru seçer; çocuğun üzüntüsünü fark ettiğini göstermez."
    },
    "beceri": "konuya bağlı soru",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K8 durum",
-   "gorsel": "gorseller/T5_K4_003.png",
+   "gorsel": "gorseller/T5_K4_003_v2.png",
    "cizim": {
-    "tur": "kart",
-    "tarif": "Müze sahnesi + rehberin sözleri kartı",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "Claude (kodla çizim) + belge.py"
    },
    "no": 3,
    "kod": "T5_K4_003",
    "ogrenme_ciktisi": "T.K.5.4. İletişimi sürdürmek amacıyla soru sorabilme",
-   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma"
+   "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma",
+   "kurgu": "KG3",
+   "baglam_alani": "kâğıt gemi",
+   "gorsel_islev": "Geminin durumu ve çocuğun duygusu yalnız resimdedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "orta",

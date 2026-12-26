@@ -59,40 +59,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Numaralı üç resimde ögeler farklı işlevlerle kullanılmıştır.",
+   "kok": "Şule, “Limanda Bir Sabah” yazısı için bu fotoğrafı çekmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Her resimdeki ögenin işlevini yazınız.",
-     "beklenen": "1: Resim yazıyı destekler · 2: İşaret yazı olmadan tek başına anlam verir · 3: Tablo bilgileri düzenler",
-     "puan": 9
+     "kok": "<b>Fotoğrafın altına, kimlerin ne yaptığını anlatan bir cümle yazınız.</b>",
+     "beklenen": "Fotoğraftaki kişileri ve yaptıkları işi birlikte anlatan bir cümle. Örnek: “Balıkçı ninesi yırtılan ağı onarırken torunu ipi ona uzatıyor.” Kısmi puan: Yalnız kişileri ya da yalnız yapılan işi anlatan cümle 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Fotoğraftaki kişileri ve yaptıkları işi birlikte anlatan bir cümle. Örnek: “Balıkçı ninesi yırtılan ağı onarırken torunu ipi ona uzatıyor.”",
+      "kismi": "Yalnız kişileri ya da yalnız yapılan işi anlatan cümle 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "2. resimdeki gibi tek başına anlam veren bir öge örneği yazınız.",
-     "beklenen": "Örnek: Yangın çıkışı işareti / yaya geçidi levhası",
-     "puan": 3
+     "kok": "<b>Bu fotoğrafın okura veremediği bir bilgiyi yazınız ve o bilgiyi verecek bir öge öneriniz.</b>",
+     "beklenen": "Örnek: Limanın sesleri duyulmaz; ses kaydı eklenebilir. Limanın yeri anlaşılmaz; harita eklenebilir. Düğümün nasıl atıldığı görülmez; video eklenebilir. Bilgi ile öge uyumlu olmalıdır. Kısmi puan: Veremediği bilgiyi doğru yazıp uygun öge önermeyen cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Limanın sesleri duyulmaz; ses kaydı eklenebilir. Limanın yeri anlaşılmaz; harita eklenebilir. Düğümün nasıl atıldığı görülmez; video eklenebilir. Bilgi ile öge uyumlu olmalıdır.",
+      "kismi": "Veremediği bilgiyi doğru yazıp uygun öge önermeyen cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 1: Resim yazıyı destekler · 2: İşaret yazı olmadan tek başına anlam verir · 3: Tablo bilgileri düzenler; b) Örnek: Yangın çıkışı işareti / yaya geçidi levhası",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her işlev 3; b 3 puan.",
-    "sifir": "İşlevler belirlenememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Üç kare: 1 ayçiçeği yazısı + ayçiçeği resmi; 2 yazısız \"dondurmayla girilmez\" işareti; 3 meyve araştırması yazısı + tablo",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "Claude (kodla çizim) + belge.py"
    },
    "kod": "T5_Y4_OYSS_02",
    "ogrenme_ciktisi": "T.Y.5.4. Yazısında çoklu ortam ögeleriyle içerik oluşturabilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · çoklu ortam ögeleri",
    "no": 2,
-   "gorsel": "gorseller/T5_Y4_OYSS_02.png"
+   "gorsel": "gorseller/T5_Y4_OYSS_02_v2.png",
+   "gorsel_islev": "Kişiler ve yaptıkları iş yalnız fotoğraftadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",

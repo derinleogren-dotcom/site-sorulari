@@ -10,43 +10,48 @@
   {
    "tur": "açık uçlu",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "sahne",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "\"Kumdan Kale\" öyküsünün resimleri panoya karışık sırayla asılmış.",
+   "kok": "“Terzinin Rüzgârı” adlı resimli öykünün üç karesi karışık sırayla basılmıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Resimleri öykünün oluş sırasına göre numaralarıyla sıralayınız.",
-     "beklenen": "2 - 4 - 3 - 1",
-     "puan": 4
+     "kok": "<b>Kareleri oluş sırasına göre numaralarıyla sıralayınız ve serim, düğüm, çözüm bölümleriyle eşleştiriniz.</b>",
+     "beklenen": "2 – 3 – 1. Serim: 2, düğüm: 3, çözüm: 1. Kısmi puan: Sıralamayı doğru yapıp bölüm adlarını yazmayan cevap 2 puan alır.",
+     "puan": 4,
+     "puanlama": {
+      "tam_cevap": "2 – 3 – 1. Serim: 2, düğüm: 3, çözüm: 1.",
+      "kismi": "Sıralamayı doğru yapıp bölüm adlarını yazmayan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Öykünün serim, düğüm ve çözüm bölümlerini birer cümleyle yazınız.",
-     "beklenen": "Serim: Elif kıyıda kumdan kale yaptı. Düğüm: Büyük bir dalga gelip kaleyi yıktı. Çözüm: Elif ile Defne dalgalardan uzakta yeni bir kale yaptı.",
-     "puan": 9
+     "kok": "<b>Her bölümü, karedeki olaya uygun birer cümleyle yazınız.</b>",
+     "beklenen": "Serim: Terzi, dükkânının önündeki ipe elbiseler asıyordu. Düğüm: Rüzgâr kırmızı elbiseyi alıp yüksek bir dala taktı. Çözüm: Komşu çocuk uzun sırıkla elbiseyi indirdi, terziye verdi. Kısmi puan: Kareye uygun her cümle 3 puandır; olayı yazıp kişiyi ya da yeri belirtmeyen cümle 2 puan alır.",
+     "puan": 9,
+     "puanlama": {
+      "tam_cevap": "Serim: Terzi, dükkânının önündeki ipe elbiseler asıyordu. Düğüm: Rüzgâr kırmızı elbiseyi alıp yüksek bir dala taktı. Çözüm: Komşu çocuk uzun sırıkla elbiseyi indirdi, terziye verdi.",
+      "kismi": "Kareye uygun her cümle 3 puandır; olayı yazıp kişiyi ya da yeri belirtmeyen cümle 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 13,
-   "beklenen": "a) 2 - 4 - 3 - 1; b) Serim: Elif kıyıda kumdan kale yaptı. Düğüm: Büyük bir dalga gelip kaleyi yıktı. Çözüm: Elif ile Defne dalgalardan uzakta yeni bir kale yaptı.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 13 puan.",
-    "kismi": "a 4; b'de her bölüm 3 puan.",
-    "sifir": "Bölümler belirlenememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Dört resim, karışık sırada: 1 Elif ile Defne denizden uzakta yeni bir kale yapıyor; 2 Elif deniz kıyısında kumdan kale yapıyor; 3 Elif kalenin olduğu yerde tek başına üzgün duruyor, kale yok; 4 büyük bir dalga kaleye doğru geliyor.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "Claude (kodla çizim) + belge.py"
    },
    "kod": "T5_O16_OYSS_01",
    "ogrenme_ciktisi": "T.O.5.16. Metnin bölümlerini belirlemeye yönelik çözümleme yapabilme",
    "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · metnin bölümleri",
    "no": 1,
-   "gorsel": "gorseller/T5_O16_V01.png"
+   "gorsel": "gorseller/T5_O16_OYSS_01_v2.png",
+   "gorsel_islev": "Olayların sırası yalnız karelerdedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
