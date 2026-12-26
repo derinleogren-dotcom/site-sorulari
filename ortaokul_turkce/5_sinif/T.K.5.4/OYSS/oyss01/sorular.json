@@ -59,40 +59,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Zeynep, köyde yaşayan ninesini aradı. Nine öksürerek \"Biraz rahatsızım kızım, ateşim var.\" dedi.",
+   "kok": "Tuğba, dedesinin eski dostu Agop Usta'nın çalgı onarım atölyesini ziyaret etmektedir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Zeynep'in ninesine ilgi göstermek için sorabileceği iki soru yazınız.",
-     "beklenen": "Örnek: Ne zamandır rahatsızsın? Doktora gittin mi? Bir ihtiyacın var mı?",
-     "puan": 6
+     "kok": "<b>Resimdeki iki ayrıntıdan yola çıkarak ustaya sorulabilecek iki açık uçlu soru yazınız.</b>",
+     "beklenen": "Örnek: “Bu akordeonun körüğü nasıl yırtılmış?” “Duvardaki kemanları onarırken nelere dikkat ettiniz?” Her soru resimde görünen bir ayrıntıya dayanmalı ve açıklama istemelidir. Kısmi puan: Her uygun soru 3 puandır; resimdeki ayrıntıya dayanan ama tek sözcükle yanıtlanan soru 1 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Bu akordeonun körüğü nasıl yırtılmış?” “Duvardaki kemanları onarırken nelere dikkat ettiniz?” Her soru resimde görünen bir ayrıntıya dayanmalı ve açıklama istemelidir.",
+      "kismi": "Her uygun soru 3 puandır; resimdeki ayrıntıya dayanan ama tek sözcükle yanıtlanan soru 1 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Telefonda soru sorarken nelere dikkat edilmesi gerektiğini iki maddeyle yazınız.",
-     "beklenen": "Karşıdakinin sözlerini ve ses tonunu dikkatle dinlemek; anlaşılır ve nazik konuşmak (uygun herhangi ikisi)",
-     "puan": 6
+     "kok": "<b>Usta “Bu akordeonu yapan kişi benim öğretmenimdi.” derse konuşmayı sürdürecek bir soru yazınız ve neden bu soruyu seçtiğinizi açıklayınız.</b>",
+     "beklenen": "Örnek: “Öğretmeninizden öğrendiğiniz en önemli şey neydi?” Neden: Ustanın son sözüyle ilgilidir ve anısını anlatmasını sağlar. Kısmi puan: Uygun soru 4 puan, neden 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Öğretmeninizden öğrendiğiniz en önemli şey neydi?” Neden: Ustanın son sözüyle ilgilidir ve anısını anlatmasını sağlar.",
+      "kismi": "Uygun soru 4 puan, neden 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Örnek: Ne zamandır rahatsızsın? Doktora gittin mi? Bir ihtiyacın var mı?; b) Karşıdakinin sözlerini ve ses tonunu dikkatle dinlemek; anlaşılır ve nazik konuşmak (uygun herhangi ikisi)",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her soru 3; b'de her madde 3 puan.",
-    "sifir": "Uygun soru yazılamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "İki panel: 1 Zeynep evde telefonla konuşuyor, başının üstünde soru işareti; 2 köy evinde nine telefonla konuşuyor.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T5_K4_OYSS_02",
    "ogrenme_ciktisi": "T.K.5.4. İletişimi sürdürmek amacıyla soru sorabilme",
    "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · iletişimi sürdürmek için soru sorma",
    "no": 2,
-   "gorsel": "gorseller/T5_K4_V05.png"
+   "gorsel": "gorseller/T5_K4_OYSS_02_v2.png",
+   "gorsel_islev": "Sorulara dayanak olacak ayrıntılar yalnız resimdedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",

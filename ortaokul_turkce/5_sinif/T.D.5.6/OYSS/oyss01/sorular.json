@@ -10,43 +10,48 @@
   {
    "tur": "açık uçlu",
    "zorluk": "kolay",
-   "uyaran": "resim",
+   "uyaran": "görsel",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir kısa filmin açılış sahnesinde kamera, evin giriş holünde bir süre bekliyor.",
+   "kok": "Bir çizgi film, konuşma olmadan bu sahneyle başlamaktadır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Bu kareden iki çıkarım yazınız.",
-     "beklenen": "Dışarıda yağmur yağıyor; biri az önce eve girdi (eve giren kişi içeri ilerledi).",
-     "puan": 6
+     "kok": "<b>Bu evde az önce ne olduğunu tahmin ediniz ve sahneden iki ipucu yazınız.</b>",
+     "beklenen": "Bir hayvan (kedi) balığı alıp kaçmıştır. İpuçları: boş tabak, masadan pencereye giden pati izleri, açık pencere, devrilmiş bardak (ikisi yeterlidir). Kısmi puan: Olayı doğru yazan 2 puan, her doğru ipucu 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Bir hayvan (kedi) balığı alıp kaçmıştır. İpuçları: boş tabak, masadan pencereye giden pati izleri, açık pencere, devrilmiş bardak (ikisi yeterlidir).",
+      "kismi": "Olayı doğru yazan 2 puan, her doğru ipucu 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Her çıkarımınızın dayandığı ipucunu yazınız.",
-     "beklenen": "Yağmur: ıslak şemsiye ve su birikintisi · Eve giren: çamurlu ayak izleri",
-     "puan": 6
+     "kok": "<b>Sahnedeki kişinin duygusunu ve bunu nereden anladığınızı yazınız.</b>",
+     "beklenen": "Şaşırmıştır. Kaşlarını kaldırması, elleri iki yana açık tabağa bakması bunu gösterir. (“Şaşkın ve biraz kızgın” cevabı da kabul edilir.) Kısmi puan: Duyguyu yazan 3 puan, dayandığı yüz ya da beden ipucunu yazan 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Şaşırmıştır. Kaşlarını kaldırması, elleri iki yana açık tabağa bakması bunu gösterir. (“Şaşkın ve biraz kızgın” cevabı da kabul edilir.)",
+      "kismi": "Duyguyu yazan 3 puan, dayandığı yüz ya da beden ipucunu yazan 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Dışarıda yağmur yağıyor; biri az önce eve girdi (eve giren kişi içeri ilerledi).; b) Yağmur: ıslak şemsiye ve su birikintisi · Eve giren: çamurlu ayak izleri",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her çıkarım 3; b'de her ipucu 3 puan.",
-    "sifir": "Çıkarım yapılamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Evin girişi: kapının yanında ıslak şemsiye, altında su birikintisi; yerde koridora giden çamurlu ayak izleri.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "vektorkit"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T5_D6_OYSS_01",
    "ogrenme_ciktisi": "T.D.5.6. Basit çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme",
    "hafta": "3. Tema Duygularımı Tanıyorum · 13-15. hafta · izlediğinden basit çıkarım",
    "no": 1,
-   "gorsel": "gorseller/T5_D6_V01.png"
+   "gorsel": "gorseller/T5_D6_OYSS_01_v2.png",
+   "gorsel_islev": "Olayın ipuçları ve kişinin yüzü yalnız sahnededir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",

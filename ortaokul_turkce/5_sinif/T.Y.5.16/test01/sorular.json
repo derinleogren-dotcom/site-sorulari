@@ -412,41 +412,42 @@
     "metin",
     "kısaltma"
    ],
-   "uyaran": "resim",
+   "uyaran": "sahne",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Okulun önündeki kavşakta dört levha bulunuyor.\n\n<b>Levhalardan hangi ikisi yanlış yazılmıştır?</b>",
+   "kok": "Resimdeki numaralı kişilerin ağzından çıkan sözler, noktalama işaretleri olmadan yazılmıştır:\n\n1: “Önünde su var”\n2: “Şu sarılar kaça”\n3: “Parktayım, seni bekliyorum”\n\n<b>Kişilerin hâline göre bu sözlerin sonuna sırasıyla hangi işaretler konmalıdır?</b>",
    "secenekler": [
-    "\"Atatürk Cad.\" ve \"İstanbul 120 km\"",
-    "\"Çiçek sok.\" ve \"Hastane 2 Km\"",
-    "\"Atatürk Cad.\" ve \"Çiçek sok.\"",
-    "\"İstanbul 120 km\" ve \"Hastane 2 Km\""
+    "Nokta, soru işareti, ünlem",
+    "Ünlem, soru işareti, nokta",
+    "Soru işareti, ünlem, nokta",
+    "Ünlem, nokta, soru işareti"
    ],
    "cevap": "B",
-   "ilke": "Sokak adı kısaltması büyük harfle (Sok.), ölçü birimi kısaltması küçük harfle (km) yazılır.",
-   "veri": "\"Çiçek Sok.\" ve \"2 km\" olmalıdır.",
-   "sonuc": "Doğru cevap B'dir.",
+   "ilke": "Aynı sözcükler, söyleniş amacına göre farklı işaretlerle biter: uyarı ünlem, soru soru işareti, bilgi nokta alır.",
+   "sonuc": "1. kişi elini kaldırıp bağırdığı için ünlem, 2. kişi çiçeği gösterip fiyatını sorduğu için soru işareti, 3. kişi sakince nerede olduğunu bildirdiği için nokta gerekir. Doğru cevap B'dir.",
    "celdiriciler": {
-    "A": "Doğru görünen yanlış sanma: ikisi de doğrudur.",
-    "C": "Eksik adım: \"Atatürk Cad.\" doğrudur.",
-    "D": "Eksik adım: \"120 km\" doğrudur."
+    "A": "1. kişinin sözünü sıradan bir bilgi sayar; kız elini kaldırıp bağırarak uyarmaktadır.",
+    "C": "Yaşlı adamın kalkan kaşlarını şaşkınlık sanır; adam keseyi tutup fiyat sormaktadır.",
+    "D": "Telefonla konuşmayı soru sormak sayar; banktaki kadın sakin biçimde bilgi vermektedir."
    },
    "beceri": "kısaltmalar",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K10 hata bulma",
-   "gorsel": "gorseller/T5_Y16_V09.png",
+   "gorsel": "gorseller/T5_Y16_010_v2.png",
    "cizim": {
-    "tur": "resim",
-    "tarif": "Sokak levhaları: \"Atatürk Cad.\", \"Çiçek sok.\", \"İstanbul 120 km\", \"Hastane 2 Km\".",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "vektorkit (karma yol)",
-    "kaynak": "gorseller/turkce/5/T.Y.5.16/T5_Y16_V09.png"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "no": 10,
    "kod": "T5_Y16_010",
    "ogrenme_ciktisi": "T.Y.5.16. Yazım ve noktalama işaretleriyle ilgili kuralları uygulayabilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · yazım ve noktalama"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · yazım ve noktalama",
+   "kurgu": "KG15",
+   "baglam_alani": "su birikintisi",
+   "gorsel_islev": "Sözlerin hangi amaçla söylendiği yalnız sahneden anlaşılır.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "zor",
@@ -749,40 +750,42 @@
     "metin",
     "dönüştürme"
    ],
-   "uyaran": "resim",
+   "uyaran": "sahne",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Selin, Kerem'le yaptığı mesajlaşmadaki son mesajını düzeltmek istiyor.\n\n<b>Mesajlarda yer alan \"Çok teşekkürler Kerem\" ifadesinin doğru yazılışı aşağıdakilerden hangisidir?</b>",
+   "kok": "Bir öğrenci, resimdeki olayı tek cümleyle anlatacaktır.\n\n<b>Noktalaması resimdeki olaya uyan cümle hangisidir?</b>",
    "secenekler": [
-    "çok teşekkürler Kerem",
-    "Çok teşekkürler kerem.",
-    "Çok teşekkürler, Kerem?",
-    "Çok teşekkürler, Kerem."
+    "Genç adama haritayı uzattı.",
+    "Genç, adama haritayı uzattı.",
+    "Genç adama, haritayı uzattı.",
+    "Genç adama haritayı, uzattı."
    ],
-   "cevap": "D",
-   "ilke": "Seslenmeden önce virgül konur; kişi adları büyük harfle başlar; cümle sonuna nokta konur.",
-   "veri": "Seslenme sözünden (Kerem) önce virgül konur; özel ad büyük harfle başlar; bildirme cümlesi nokta ile biter.",
-   "sonuc": "Doğru cevap D'dir.",
+   "cevap": "B",
+   "ilke": "Özneyi kendisinden sonraki sözcükten ayırmak için virgül konur; virgülün yeri cümlenin anlamını değiştirir.",
+   "sonuc": "Resimde haritayı veren kişi genç, alan kişi yaşlı adamdır. “Genç” sözcüğünün işi yapan kişi olduğunu göstermek için bu sözcükten hemen sonra virgül konmalıdır. Doğru cevap B'dir.",
    "celdiriciler": {
-    "A": "Eksik kural: cümle küçük harfle başlamış, virgül ve nokta yok.",
-    "B": "Kural hatası: özel ad küçük harfle yazılmış, virgül yok.",
-    "C": "Yanlış işaret: teşekkür cümlesi soru değildir."
+    "A": "Virgülün gereksiz olduğunu düşünür; virgülsüz cümlede haritayı alan kişi genç olur.",
+    "C": "Virgülü duraklanan herhangi bir yere koyar; bu cümlede de harita genç bir adama verilir.",
+    "D": "Eylemden önce virgül gerektiğini sanır; bu virgül hem yersizdir hem anlamı düzeltmez."
    },
    "beceri": "nokta, virgül, özel ad",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K8 düzeltme seçme",
-   "gorsel": "gorseller/T5_Y16_018.png",
+   "gorsel": "gorseller/T5_Y16_018_v2.png",
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Telefon mesajlaşması: Kerem ile Selin (izmire, getirir misin, Çok teşekkürler Kerem)",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "Claude (kodla çizim) + belge.py"
    },
    "no": 18,
    "kod": "T5_Y16_018",
    "ogrenme_ciktisi": "T.Y.5.16. Yazım ve noktalama işaretleriyle ilgili kuralları uygulayabilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · yazım ve noktalama"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · yazım ve noktalama",
+   "kurgu": "KG7",
+   "baglam_alani": "dağ yolunda harita",
+   "gorsel_islev": "Haritayı kimin kime verdiği yalnız resimdedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "kolay",

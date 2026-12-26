@@ -59,40 +59,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Benzetme etkinliğinde benzetilen kartlar (1-4) ile benzeyen kartlar (5-8) bir tabloda verilmiştir.",
+   "kok": "Bir gezi yazısı yarışmasında öğrencilerden bu fotoğrafı anlatmaları istenmiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Kartları benzetme ilişkisine göre eşleştiriniz ve her eşleştirmenin ortak özelliğini yazınız.",
-     "beklenen": "1-7 (durgunluk, parlaklık) · 2-8 (beyazlık, örtme) · 3-5 (çalışkanlık) · 4-6 (sıcaklık)",
-     "puan": 6
+     "kok": "<b>Fotoğrafı; görme, işitme ve koklama duyularına seslenen birer ifadeyle anlatınız.</b>",
+     "beklenen": "Örnek: Görme: rengârenk baharat tepeleri. İşitme: tıkır tıkır işleyen el değirmeni ya da satıcının sesi. Koklama: buram buram tüten kahve. Fotoğrafa uygun başka ifadeler kabul edilir. Kısmi puan: Fotoğrafa uygun her duyu ifadesi 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Görme: rengârenk baharat tepeleri. İşitme: tıkır tıkır işleyen el değirmeni ya da satıcının sesi. Koklama: buram buram tüten kahve. Fotoğrafa uygun başka ifadeler kabul edilir.",
+      "kismi": "Fotoğrafa uygun her duyu ifadesi 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Eşleştirmelerden ikisiyle birer benzetme cümlesi yazınız.",
-     "beklenen": "Örnek: Durgun deniz ayna gibi parlıyordu. Kızgın güneş ateş topu gibi yakıyordu.",
-     "puan": 6
+     "kok": "<b>Baharatçının işine gösterdiği özeni, içinde deyim bulunan bir cümleyle yazınız.</b>",
+     "beklenen": "Örnek: “Baharatçı, tartarken kılı kırk yarıyordu.” ya da “İşine dört elle sarılmıştı.” Özeni ya da çalışkanlığı anlatan uygun deyimler kabul edilir. Kısmi puan: Özeni anlatan ama deyim içermeyen cümle 2 puan alır; anlamı uymayan deyime 1 puan verilir.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Baharatçı, tartarken kılı kırk yarıyordu.” ya da “İşine dört elle sarılmıştı.” Özeni ya da çalışkanlığı anlatan uygun deyimler kabul edilir.",
+      "kismi": "Özeni anlatan ama deyim içermeyen cümle 2 puan alır; anlamı uymayan deyime 1 puan verilir.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 1-7 (durgunluk, parlaklık) · 2-8 (beyazlık, örtme) · 3-5 (çalışkanlık) · 4-6 (sıcaklık); b) Örnek: Durgun deniz ayna gibi parlıyordu. Kızgın güneş ateş topu gibi yakıyordu.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her eşleştirme 1,5; b'de her cümle 3 puan.",
-    "sifir": "Eşleştirme yapılamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Tablo: benzetilen kartlar 1 durgun deniz, 2 kar örtüsü, 3 çalışkan öğrenci, 4 kızgın güneş; benzeyen kartlar 5 arı, 6 ateş topu, 7 ayna, 8 beyaz yorgan.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "Claude (kodla çizim) + belge.py"
    },
    "kod": "T6_Y18_OYSS_02",
    "ogrenme_ciktisi": "T.Y.6.18. Yazısını zenginleştirecek biçimde söz varlığını kullanabilme",
    "hafta": "1. Tema Dilimizin Zenginliği · 1-6. hafta · söz varlığıyla zenginleştirme",
    "no": 2,
-   "gorsel": "gorseller/T6_Y18_OYSS_02.png"
+   "gorsel": "gorseller/T6_Y18_OYSS_02_v2.png",
+   "gorsel_islev": "Anlatılacak ayrıntılar yalnız fotoğraftadır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",

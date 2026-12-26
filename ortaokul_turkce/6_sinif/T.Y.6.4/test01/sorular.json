@@ -148,36 +148,38 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kerem, haritasındaki notları ön bilgi yollarına göre bir tabloya geçirmiş, ardından yazısına \"Dedem, Sakarya'da savaşan büyük dedesinin cesaretini anlatırken gözleri dolardı.\" cümlesini eklemiştir.\n\n<b>Kerem bu cümleyi tablodaki hangi ön bilgi yolundan yararlanarak yazmıştır?</b>",
+   "kok": "İnci, geçen yaz çekilen bu fotoğrafa bakarak o günü anlatan bir yazı yazacaktır.\n\n<b>İnci’nin o günden hatırlayıp yazabileceği cümle hangisidir?</b>",
    "secenekler": [
-    "İzleme",
-    "Okuma",
-    "Gezme",
-    "Dinleme"
+    "“O gün fırında tek başımaydım, hamuru da kendim yoğurdum.”",
+    "“Yağmur ateşi söndürünce ekmekler tepside çiğ kaldı.”",
+    "“Geç kaldığımız için raflarda bir tek ekmek bulamadık.”",
+    "“Ustanın küreği benden uzundu, burnuma da un bulaşmıştı.”"
    ],
    "cevap": "D",
-   "ilke": "Yazıdaki her ayrıntı, yazarın hangi ön bilgi yolundan yararlandığını gösterir.",
-   "veri": "Tabloda \"Dinleme\" satırında dedesinin büyük dedesinin Sakarya anılarını anlatması yer alır.",
-   "sonuc": "Cümle dinleme yoluyla edinilen bilgiye dayanır. Doğru cevap D'dir.",
+   "ilke": "Anı yazarken fotoğraf, yaşananları hatırlatır; yazılan ayrıntı fotoğrafla çelişmemelidir.",
+   "sonuc": "Fotoğrafta ustanın elinde kızın boyunu aşan bir kürek, kızın burnunda un vardır. Ateş yanmakta, raflarda ekmek durmaktadır. Bu görüntüyle yalnız kürek ve un ayrıntısı uyuşur. Doğru cevap D'dir.",
    "celdiriciler": {
-    "A": "Belgeselde Çanakkale anlatılmıştır; dede anısı yoktur.",
-    "B": "Okunan metin İstiklal Marşı'dır.",
-    "C": "Müzede bir top görülmüştür; dedenin anlatısı değildir."
+    "A": "Küçük kızın önlüğüne bakıp işi onun yaptığını düşünür; yanında usta vardır.",
+    "B": "Fırında olabilecek bir olay uydurur; fotoğrafta ateş yanmakta, ekmekler pişmiş görünmektedir.",
+    "C": "Fırının yoğun olduğunu varsayar; oysa raf, pişmiş ekmeklerle doludur."
    },
    "beceri": "kaynak eşleme",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K7 eşleme",
-   "gorsel": "gorseller/T6_Y4_004.png",
+   "gorsel": "gorseller/T6_Y4_004_v2.png",
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Tablo: Okuma - İstiklal Marşı'nın anlamı; İzleme - Çanakkale belgeseli; Dinleme - dedenin anlattığı büyük dedenin Sakarya anıları; Gezme - askerî müzedeki eski top.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "Claude (kodla çizim) + belge.py"
    },
    "no": 4,
    "kod": "T6_Y4_004",
    "ogrenme_ciktisi": "T.Y.6.4. Yazılı üretim ve yazılı etkileşiminde ön bilgilerinden yararlanabilme",
-   "hafta": "2. Tema Bağımsızlık Yolu · 6-12. hafta · yazıda ön bilgiden yararlanma"
+   "hafta": "2. Tema Bağımsızlık Yolu · 6-12. hafta · yazıda ön bilgiden yararlanma",
+   "kurgu": "KG3",
+   "baglam_alani": "taş fırın",
+   "gorsel_islev": "Çözüm için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "orta",
@@ -663,29 +665,38 @@
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "öncüllü",
-   "kok": "Arkadaşı Selim, Yusuf'a mektup yazarak Kurtuluş Savaşı'nda kağnıların görevini sormuştur. Yusuf geçen hafta okuduğu \"Kağnı\" hikâyesini ve dedesinin anlattıklarını hatırlayarak yanıt yazacaktır.\n\n<b>Yusuf'un yanıt mektubunda ön bilgisinden en etkili biçimde yararlandığı cümle hangisidir?</b>",
+   "kok": "Pelin, mektup arkadaşının “Yırtılan balık ağı nasıl onarılır?” sorusunu bu fotoğraftaki günü hatırlayarak yanıtlayacaktır.\n\n<b>Pelin’in yazacağı yanıt hangisidir?</b>",
    "secenekler": [
-    "Kağnı, iki tekerlekli bir öküz arabasıdır.",
-    "Sorunu internetten araştırıp sana sonra yazacağım.",
-    "Dedemin anlattığına göre köydeki kadınlar kağnılarla cepheye cephane taşımış; okuduğum hikâyedeki Elif Ana da bunlardan biriydi.",
-    "Bu konuyu hiç bilmiyorum, öğretmenimize sorabilirsin."
+    "“Biri ağı gerer, öteki yırtığı küçük bir tahta iğneyle örer.”",
+    "“Biri yırtığı keser, öteki parçaları dikiş makinesinden geçirir.”",
+    "“Ağ yere serilir, yırtığın üstüne yeni bir parça yapıştırılır.”",
+    "“Ağ denizde yıkanır, yırtık yer iki direğe düğümlenerek kapatılır.”"
    ],
-   "cevap": "C",
-   "ilke": "Yazılı etkileşimde ön bilgi yanıtı zenginleştirir.",
-   "veri": "Hem dede hem hikâye kullanılmıştır.",
-   "sonuc": "Doğru cevap C'dir.",
+   "cevap": "A",
+   "ilke": "Gördüğümüz bir iş, onu soran birine yazarken kullanabileceğimiz ön bilgidir.",
+   "sonuc": "Fotoğrafta küçük kız ağı iki eliyle germekte, yaşlı balıkçı tahta iğneyle yırtığı örmektedir. Yanıt, bu iki işi birlikte anlatmalıdır. Doğru cevap A'dır.",
    "celdiriciler": {
-    "B": "Ters ilişki: ön bilgi kullanılmamıştır.",
-    "A": "Dar kapsam: soruya yanıt değildir.",
-    "D": "Ters ilişki: bildiklerini yok saymıştır."
+    "B": "Bez onarımını ağa taşır; fotoğrafta dikiş makinesi ve makas yoktur.",
+    "C": "Ağın yamanacağını varsayar; ağ yerde değil, dizlerin üstündedir ve yapıştırıcı yoktur.",
+    "D": "Arkadaki denize bakıp ağın suda onarıldığını sanır; iş iskelede oturarak yapılmaktadır."
    },
    "beceri": "yazılı etkileşim",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K13 etkileşim",
    "no": 16,
    "kod": "T6_Y4_016",
    "ogrenme_ciktisi": "T.Y.6.4. Yazılı üretim ve yazılı etkileşiminde ön bilgilerinden yararlanabilme",
-   "hafta": "2. Tema Bağımsızlık Yolu · 6-12. hafta · yazıda ön bilgiden yararlanma"
+   "hafta": "2. Tema Bağımsızlık Yolu · 6-12. hafta · yazıda ön bilgiden yararlanma",
+   "kurgu": "KG7",
+   "baglam_alani": "balıkçı ağı",
+   "gorsel_islev": "Çözüm için gereken bilgi yalnız görseldedir.",
+   "duzeltme": "yenile",
+   "gorsel": "gorseller/T6_Y4_016_v2.png",
+   "cizim": {
+    "tur": "sahne",
+    "durum": "cizildi",
+    "cizen": "Claude (kodla çizim) + belge.py"
+   }
   },
   {
    "zorluk": "orta",
