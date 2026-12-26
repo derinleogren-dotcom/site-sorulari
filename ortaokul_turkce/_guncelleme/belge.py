@@ -94,14 +94,14 @@ def t_grafik(d,c,a):
         for i,e in enumerate(E):
             ws=str(e).split(' '); n=[''] 
             for x in ws:
-                if len(n[-1])+len(x)>w/7.2 and n[-1]: n.append('')
+                if len(n[-1])+1+len(x)>w/7.2 and n[-1]: n.append('')
                 n[-1]=(n[-1]+' '+x).strip()
             for j,x in enumerate(n[:3]): o+=T(L+w*(i+.5),B+17+j*14,x,z=13)
         for s,(nm,V) in enumerate(S):
             cl=PAL[s%6]
             if d['cins']=='cizgi':
                 pt=[(L+w*(i+.5),Y(v)) for i,v in enumerate(V)]; o+='<polyline fill="none" stroke="%s" stroke-width="3" %s points="%s"/>'%(cl,'stroke-dasharray="7 4"' if s else '',' '.join(f'{x:.1f},{y:.1f}' for x,y in pt))
-                for (x,y),v in zip(pt,V): o+=f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5" fill="{cl}"/>'+T(x,y-10 if s==0 else y+21,f(v),z=13,w=700,cl=cl)
+                for i,((x,y),v) in enumerate(zip(pt,V)): ust=s==[u[1][i] for u in S].index(max(u[1][i] for u in S)); o+=f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5" fill="{cl}"/>'+T(x,y-10 if ust else y+21,f(v),z=13,w=700,cl=cl)
             else:
                 bw=w*.72/len(S)
                 for i,v in enumerate(V): x=L+w*(i+.14)+s*bw; q=PAL[i%6] if len(S)==1 and d.get('renkli') else cl; o+=f'<rect x="{x:.1f}" y="{Y(v):.1f}" width="{bw-2:.1f}" height="{B-Y(v):.1f}" fill="{q}"/>'+T(x+bw/2,Y(v)-5,f(v),z=13,w=700)
