@@ -60,40 +60,46 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kedi ile köpeği karşılaştıran bir yazı için iki plan hazırlanmıştır.",
+   "kok": "Bir dergi, okurlarından sokakta çekilen bu kareyi karşılaştırma cümleleriyle anlatmalarını istemiştir.",
    "parts": [
     {
      "label": "a",
-     "kok": "İki planın düzenini adlandırıp farkını yazınız.",
-     "beklenen": "1. plan: blok (önce biri, sonra öteki) · 2. plan: nokta nokta (her paragrafta bir ölçüt, ikisi birlikte)",
-     "puan": 6
+     "kok": "<b>Karedeki iki bisikletlinin bir benzer yönünü bir cümleyle yazınız.</b>",
+     "beklenen": "İkisi de bisiklet sürüyor / ikisinin de bisikletinde sepet var. Karede görülen başka benzerlikler de kabul edilir. Kısmi puan: Benzer yönü yalnız sözcükle (“sepet”) yazan cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "İkisi de bisiklet sürüyor / ikisinin de bisikletinde sepet var. Karede görülen başka benzerlikler de kabul edilir.",
+      "kismi": "Benzer yönü yalnız sözcükle (“sepet”) yazan cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "2. plana göre ilk paragrafın konusunu ve ilk cümlesini yazınız.",
-     "beklenen": "Örnek: Beslenme · Kediler az ama sık yemek yerken köpekler günde bir iki öğünle beslenir.",
-     "puan": 6
+     "kok": "<b>İki bisikletliyi aynı ölçüt bakımından karşılaştıran bir farklılık cümlesi yazıp ölçütünüzü belirtiniz.</b>",
+     "beklenen": "Örnek: “Dedenin sepetinde ekmek, çocuğunkinde ise köpek yavrusu var. Ölçüt: sepette taşınan şey.” Yaş, bisikletin büyüklüğü gibi ölçütler de kabul edilir. Kısmi puan: Doğru farklılık cümlesi 4 puan, ölçütün adı 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Dedenin sepetinde ekmek, çocuğunkinde ise köpek yavrusu var. Ölçüt: sepette taşınan şey.” Yaş, bisikletin büyüklüğü gibi ölçütler de kabul edilir.",
+      "kismi": "Doğru farklılık cümlesi 4 puan, ölçütün adı 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) 1. plan: blok (önce biri, sonra öteki) · 2. plan: nokta nokta (her paragrafta bir ölçüt, ikisi birlikte); b) Örnek: Beslenme · Kediler az ama sık yemek yerken köpekler günde bir iki öğünle beslenir.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her plan 3; b'de konu 2, cümle 4 puan.",
-    "sifir": "Düzenler adlandırılamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Tablo: 1. plan: kedinin beslenmesi, bakımı ve karakteri / köpeğin beslenmesi, bakımı ve karakteri; 2. plan: beslenme, bakım, karakter (her paragrafta kedi ve köpek).",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "Claude (kodla çizim) + belge.py"
    },
    "kod": "T6_Y9_OYSS_02",
    "ogrenme_ciktisi": "T.Y.6.9. Yazısında karşılaştırma yapabilme",
    "hafta": "3. Tema Farklı Dünyalar · 13-18. hafta · yazıda karşılaştırma",
    "no": 2,
-   "gorsel": "gorseller/T6_Y9_OYSS_02.png"
+   "gorsel": "gorseller/T6_Y9_OYSS_02_v2.png",
+   "baglam_alani": "eski ve yeni bisiklet",
+   "gorsel_islev": "Benzer ve farklı yönler yalnız karede görülür.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
