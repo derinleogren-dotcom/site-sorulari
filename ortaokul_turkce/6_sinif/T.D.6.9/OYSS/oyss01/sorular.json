@@ -59,40 +59,45 @@
    "uyaran": "resim",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bozcaada'yı anlatan bir belgeselde adaya ulaşım yolları tabloyla karşılaştırılmıştır.",
+   "kok": "Diyalogsuz bir filmin ilk ve son karesi görülmektedir.",
    "parts": [
     {
      "label": "a",
-     "kok": "Feribot ile deniz otobüsünü yolculuk süresi ve araç taşıma açısından karşılaştırınız.",
-     "beklenen": "Deniz otobüsü daha hızlıdır (25 dk - 50 dk) · Feribot araç taşır, deniz otobüsü taşımaz",
-     "puan": 6
+     "kok": "<b>Kızın köpeğe karşı davranışının nasıl değiştiğini iki kareden birer ayrıntıyla yazınız.</b>",
+     "beklenen": "Önce korkup uzak durur, sonra ona yakınlaşır. Ayrıntılar: ilk karede kayanın arkasına saklanması ya da geri çekilmesi; son karede başını köpeğe yaslaması, gülümsemesi. Kısmi puan: Değişimi yazma 2, her kareden doğru ayrıntı 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Önce korkup uzak durur, sonra ona yakınlaşır. Ayrıntılar: ilk karede kayanın arkasına saklanması ya da geri çekilmesi; son karede başını köpeğe yaslaması, gülümsemesi.",
+      "kismi": "Değişimi yazma 2, her kareden doğru ayrıntı 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Arabasıyla adaya gidecek bir aile için en uygun aracı gerekçesiyle yazınız.",
-     "beklenen": "Feribot; araç taşıyabilen tek araçtır.",
-     "puan": 6
+     "kok": "<b>İki kare arasında olmuş olabilecek, bu değişimi açıklayan bir olay yazınız.</b>",
+     "beklenen": "Korkunun güvene dönüşmesini açıklayan bir olay. Örnek: Kız yolunu kaybeder, köpek onu evine götürür. Kısmi puan: Olay değişimi açıklamıyor, yalnız iki kareyi yineliyorsa 2 puan verilir.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Korkunun güvene dönüşmesini açıklayan bir olay. Örnek: Kız yolunu kaybeder, köpek onu evine götürür.",
+      "kismi": "Olay değişimi açıklamıyor, yalnız iki kareyi yineliyorsa 2 puan verilir.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Deniz otobüsü daha hızlıdır (25 dk - 50 dk) · Feribot araç taşır, deniz otobüsü taşımaz; b) Feribot; araç taşıyabilen tek araçtır.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a 6 (her ölçüt 3); b 6 (gerekçesiz 3).",
-    "sifir": "Tablo okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Tablo: feribot 50 dk, araç taşır, fırtınada iptal olabilir; deniz otobüsü 25 dk, araç taşımaz, fırtınada iptal olur; balıkçı teknesi 80 dk, araç taşımaz, fırtınada çıkmaz.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "matplotlib (kod)"
+    "cizen": "Claude (kodla çizim) + belge.py"
    },
    "kod": "T6_D9_OYSS_02",
    "ogrenme_ciktisi": "T.D.6.9. Dinlediğini/izlediğini kendi içinde karşılaştırabilme",
    "hafta": "2. Tema Bağımsızlık Yolu · 6-12. hafta · dinlediğini kendi içinde karşılaştırma",
    "no": 2,
-   "gorsel": "gorseller/T6_D9_OYSS_02.png"
+   "gorsel": "gorseller/T6_D9_OYSS_02_v2.png",
+   "gorsel_islev": "İki karedeki davranışlar yalnız görseldedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",

@@ -105,40 +105,45 @@
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Okunan bir hikâyede okulun Mavi ve Yeşil takımları kermes için ürün hazırlamıştır. Grafik, iki takımın hazırladıklarını göstermektedir.",
+   "kok": "Resimde, bir öykünün aynı meydanda geçen iki ayrı günü görülmektedir. Soldaki ilk gün, sağdaki bir yıl sonrasıdır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Her takımın hazırladığı toplam ürün sayısını yazınız.",
-     "beklenen": "Mavi takım: 12 + 5 + 7 = 24 · Yeşil takım: 8 + 11 + 7 = 26",
-     "puan": 6
+     "kok": "<b>Meydanda iki gün arasında değişen iki durumu yazınız.</b>",
+     "beklenen": "Örnek: Kuru çeşme akmaya başlamıştır; boş toprakta çiçekler açmıştır; yaşlı adam artık yalnız değildir, yanında çocuklar vardır (ikisi yeterlidir). Kısmi puan: Resimden doğru yazılan her değişiklik 3 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: Kuru çeşme akmaya başlamıştır; boş toprakta çiçekler açmıştır; yaşlı adam artık yalnız değildir, yanında çocuklar vardır (ikisi yeterlidir).",
+      "kismi": "Resimden doğru yazılan her değişiklik 3 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "İki takımı hazırladıkları ürünler bakımından bir karşılaştırma cümlesiyle karşılaştırınız.",
-     "beklenen": "Örnek: Mavi takım daha çok kurabiye hazırlarken Yeşil takım bileklikte öndedir; fidan sayıları eşittir.",
-     "puan": 6
+     "kok": "<b>Yaşlı adamın iki gündeki duygusunu, resimdeki birer ipucuyla karşılaştırınız.</b>",
+     "beklenen": "İlk gün üzgün ya da yalnızdır; başı öne eğiktir, yanında kimse yoktur. Bir yıl sonra mutludur; gülümsemekte, çocuklara bir şey anlatmaktadır. Kısmi puan: Her gün için doğru duygu 1,5 puan, ipucu 1,5 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "İlk gün üzgün ya da yalnızdır; başı öne eğiktir, yanında kimse yoktur. Bir yıl sonra mutludur; gülümsemekte, çocuklara bir şey anlatmaktadır.",
+      "kismi": "Her gün için doğru duygu 1,5 puan, ipucu 1,5 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Mavi takım: 12 + 5 + 7 = 24 · Yeşil takım: 8 + 11 + 7 = 26; b) Örnek: Mavi takım daha çok kurabiye hazırlarken Yeşil takım bileklikte öndedir; fidan sayıları eşittir.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her toplam 3; b 6 puan.",
-    "sifir": "Grafik okunamamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "resim",
-    "tarif": "Gruplanmış sütun grafik: kurabiye paketi, bileklik, fidan; Mavi 12-5-7, Yeşil 8-11-7.",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "matplotlib"
+    "cizen": "Claude (kodla çizim) + belge.py"
    },
    "kod": "T6_O10_OYSS_03",
    "ogrenme_ciktisi": "T.O.6.10. Metin içi karşılaştırma yapabilme",
    "hafta": "2. Tema Bağımsızlık Yolu · 6-12. hafta · karşılaştırma",
    "no": 3,
-   "gorsel": "gorseller/T6_O10_OYSS_03.png"
+   "gorsel": "gorseller/T6_O10_OYSS_03_v2.png",
+   "gorsel_islev": "Değişen durumlar ve duygular yalnız resimdedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
