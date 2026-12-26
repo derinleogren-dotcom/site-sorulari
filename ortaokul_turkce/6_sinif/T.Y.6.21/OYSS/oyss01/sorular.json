@@ -148,43 +148,48 @@
   {
    "tur": "açık uçlu",
    "zorluk": "zor",
-   "uyaran": "resim",
+   "uyaran": "görsel",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Mert ile Ada'nın telefon konuşmasının ilk satırı kâğıda yazılmış, diğer satırlar boş bırakılmıştır.",
+   "kok": "Bu sahnede iki kişi arasında geçen konuşma henüz yazılmamıştır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Konuşmayı Mert ile Ada arasında geçen dört satıra tamamlayınız; konuşma çizgilerini kullanınız.",
-     "beklenen": "Konuşma çizgisiyle başlayan, sırayla iki kişiye ait dört satır",
-     "puan": 6
+     "kok": "<b>Sahneye uygun, karşılıklı iki cümlelik bir konuşma yazınız; birinde soru işareti, birinde ünlem kullanınız.</b>",
+     "beklenen": "Örnek: — Bu taşları tek tek sen mi dizdin? — Evet, dikkat et, daha yapışmadı! (Balık mozaiğiyle ve kişilerin hareketleriyle ilgili başka konuşmalar kabul edilir.) Kısmi puan: Sahneyle ilgili iki cümle 1 puan, doğru yerde soru işareti 2 puan, doğru yerde ünlem 2 puandır.",
+     "puan": 5,
+     "puanlama": {
+      "tam_cevap": "Örnek: — Bu taşları tek tek sen mi dizdin? — Evet, dikkat et, daha yapışmadı! (Balık mozaiğiyle ve kişilerin hareketleriyle ilgili başka konuşmalar kabul edilir.)",
+      "kismi": "Sahneyle ilgili iki cümle 1 puan, doğru yerde soru işareti 2 puan, doğru yerde ünlem 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Son satırda öğretmenin bir sözünü tırnak işaretiyle aktarınız.",
-     "beklenen": "Örnek: — Öğretmenimiz \"Ödevinizi cuma gününe kadar getirin.\" dedi.",
-     "puan": 6
+     "kok": "<b>Yazdığınız konuşmadaki ünlem işaretinin nedenini sahneden bir ayrıntıyla açıklayınız.</b>",
+     "beklenen": "Ünlem, uyarı ya da şaşkınlık bildirdiği için kullanılmıştır. Ayrıntı: Çocuğun parmağını henüz bitmemiş mozaiğe uzatması ya da ustanın avucunu kaldırması. Kısmi puan: İşaretin nedenini yazıp sahneden ayrıntı göstermeyen cevap 3 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Ünlem, uyarı ya da şaşkınlık bildirdiği için kullanılmıştır. Ayrıntı: Çocuğun parmağını henüz bitmemiş mozaiğe uzatması ya da ustanın avucunu kaldırması.",
+      "kismi": "İşaretin nedenini yazıp sahneden ayrıntı göstermeyen cevap 3 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 11,
-   "beklenen": "a) Konuşma çizgisiyle başlayan, sırayla iki kişiye ait dört satır; b) Örnek: — Öğretmenimiz \"Ödevinizi cuma gününe kadar getirin.\" dedi.",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her satır 1,5; b 6 puan.",
-    "sifir": "Konuşma çizgisi ve tırnak kullanılmamış."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "kart",
-    "tarif": "Konuşma kartı: ilk satır \"— Ada, Türkçe ödevini bitirdin mi?\"; üç satır boş (— ......).",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "kod": "T6_Y21_OYSS_04",
    "ogrenme_ciktisi": "T.Y.6.21. Yazım kuralları ve noktalama işaretlerini uygulayabilme",
    "hafta": "1-3. Tema · 1-18. hafta · yazım kuralları ve noktalama",
    "no": 4,
-   "gorsel": "gorseller/T6_Y21_OYSS_04.png"
+   "gorsel": "gorseller/T6_Y21_OYSS_04_v2.png",
+   "gorsel_islev": "Konuşmanın konusu ve duygusu yalnız sahneden çıkarılır.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",
