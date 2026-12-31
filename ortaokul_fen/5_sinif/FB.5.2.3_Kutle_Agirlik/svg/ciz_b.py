@@ -30,4 +30,23 @@ def p29():
 def p29b():
     (W, H, s), X = p29(); return W, H, s
 R["P29"] = p29b()
+def astronot(x, y, b=1):
+    """Zıplayan astronot, önden; ayak tabanı (x,y), boy ~440."""
+    A, G_ = "#f4f7f9", "#c3ccd3"; q = dik(-84, -372, 168, 196, "#aeb8c0", 22, k=5) + dik(-70, -386, 44, 22, "#8b98a4", 6, k=4)
+    for t in (-1, 1):
+        q += yol(f"M{t*6}-190L{t*8}-26H{t*62}L{t*66}-190z", A, k=5) + yol(f"M{t*8}-104H{t*63}M{t*7}-92H{t*62}", c=G_, k=4) + yol(f"M{t*4}-34H{t*64}Q{t*82}-10 {t*78} 0H{t*4}z", "#6b7782", k=5)
+        q += yol(f"M{t*54}-318Q{t*112}-318 {t*136}-396L{t*172}-384Q{t*156}-268 {t*62}-250z", A, k=5) + yol(f"M{t*118}-346L{t*158}-326", c=G_, k=4) + el(t * 156, -402, 24, 25, "#6b7782", k=5)
+    q += yol("M-66-324Q0-348 66-324L70-176Q0-158-70-176z", A, k=5) + dik(-36, -286, 72, 48, "#dfe6eb", 6, k=4) + el(-18, -262, 7, renk="#d63a2f", k=2) + el(2, -262, 7, renk="#58a05a", k=2) + dik(14, -274, 14, 24, "#4a7fb5", 2, k=2) + yol("M-70-188Q0-170 70-188", c=G_, k=5)
+    d, u = grad("#5b7fa3", "#1a2836"); q += el(0, -386, 62, 60, A, k=5) + d + yol("M-44-394Q-42-428 0-428Q42-428 44-394Q42-354 0-352Q-42-354-44-394z", u, k=4) + yol("M-30-398Q-26-416-8-418", c="#fff", k=6, op=.8)
+    return g(q, x, y, b)
+def p16():
+    w, h, yer = 760, 860, 720; q = random.Random(6); iz = lambda y: cizgi(60, y, w - 60, y, "#fff", 9) + cizgi(60, y, w - 60, y, "#c62828", 5, "22 14")
+    a = duvar(w, h, "#e6edf0") + dik(0, yer, w, h - yer, "#b9b4aa", c="none", k=0) + cizgi(0, yer, w, yer, K, 5) + "".join(cizgi(x, yer, x + (x - 380) * .5, h, "#9a958b", 3) for x in range(40, 760, 114))
+    a += pencere(60, 60, 200, 250, g(gok(200, 250, 180) + agac(100, 220, 170), 60, 60), "#ffffff") + pencere(500, 60, 200, 250, g(gok(200, 250, 180) + agac(70, 224, 150) + agac(150, 230, 120), 500, 60), "#ffffff")
+    a += golge(380, yer + 40, 110, .3) + iz(yer - 22) + astronot(380, yer - 22, 1.05)
+    d, u = grad("#c9ced2", "#8b9196"); b = dik(0, 0, w, h, "#07090f", c="none", k=0) + yildizlar(w, 560, 70, 3) + d + yol(f"M0 {yer-60}Q160 {yer-130} 330 {yer-70}T{w} {yer-90}V{yer+4}H0z", "#7b8186", k=3) + dik(0, yer, w, h - yer, u, c="none", k=0) + cizgi(0, yer, w, yer, K, 5)
+    b += "".join(el(x, y, r, r * .26, "#7d8388", "#5b6166", 3) + yol(f"M{x-r*.8:.0f} {y+r*.14:.0f}Q{x} {y+r*.34:.0f} {x+r*.8:.0f} {y+r*.14:.0f}", c="#e6eaed", k=3) for x, y, r in ((110, 800, 70), (650, 770, 56), (560, 832, 40), (250, 756, 26))) + dunya(650, 120, 46, 25, 20, k=3)
+    b += golge(380, yer + 40, 90, .35) + iz(yer - 132) + astronot(380, yer - 132, 1.05)
+    return paneller([a, b], w, h)
+R["P16"] = p16()
 bas(__file__, R)

@@ -143,4 +143,20 @@ def p44():
     for t in reversed(L): s += lam(round(vx + (1430 - vx) * t), round(vy + 350 * t), 920 * t)
     return W, H, s
 R["P44"] = p44()
+def p52():
+    w, h = 860, 780; yer = 640; E = 20; t = math.radians(E)
+    def panel(boy, ust, sac, kiz, tohum):
+        s = gok(w, h, yer - 60, "#8ec9ee", "#eaf5fb") + cayir(w, yer - 60, h, "#8cbf6a", tohum, 40) + bulut(620, 90, .8) + agac(790, yer - 40, 200) + gunes(84, 96, 50)
+        X, Y = 300, 372; kx, ky = math.cos(t), math.sin(t)   # iğne deliği; ışık E derece eğimle iner
+        s += kisi(ust, "#3d4b66", sac, kiz, sol=(136, 82), sag=(114, 105), bakis=1, b=1.08).join([f'<g transform="translate(196,{yer + 60})">', '</g>'])
+        H, D = 116, 46; r = boy * .072
+        ic = cokgen([(0, -H / 2), (boy, -H / 2), (boy + D, -H / 2 - D * .5), (D, -H / 2 - D * .5)], "#d9ad74", k=4)          # üst yüz
+        ic += dik(0, -H / 2, boy, H, "#4a3a2e", k=4) + cokgen([(boy - 40, -H / 2 + 20), (boy, -H / 2), (boy, H / 2), (boy - 40, H / 2 - 20)], "#fdfdfb", k=3)
+        ic += cokgen([(0, -H / 2), (32, -H / 2 + 16), (32, H / 2 - 16), (0, H / 2)], "#a87b48", k=3) + cokgen([(boy, -H / 2), (boy + D, -H / 2 - D * .5), (boy + D, H / 2 - D * .5), (boy, H / 2)], "#c0935c", k=4)
+        ic += cokgen([(16, 0), (boy - 20, -r), (boy - 20, r)], "#ffe98a", "none", 0, .85) + el(boy - 20, 0, max(4, r * .42), r, "#ffd21f", "#e09a12", 2.5) + dik(0, -H / 2, boy, H, "none", k=5)
+        ic += el(16, 0, 4, 7, "#fff7c8", "#e09a12", 2)
+        s += cizgi(round(X - 262 * kx), round(Y - 262 * ky), X + 14, Y + 5, "#f5a623", 7, "20 12") + g(ic, X, Y, 1, E)
+        return s
+    return paneller([panel(150, "#e0683c", "#5a3a22", False, 3), panel(450, "#4f9d8a", "#2f2620", True, 5)], w, h)
+R["P52"] = p52()
 bas(__file__, R)

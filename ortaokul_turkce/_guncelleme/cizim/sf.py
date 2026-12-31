@@ -90,12 +90,12 @@ def _():
         g=bg('#b9c9d8','#eaf0f4') if kis else bg('#8fd6f4','#f4faea')+gunes(680,110,44)+bulut(520,190,.6)
         cat='#a9553a'
         g+=ev(-60,600,240,190,'#e6d3b6',cat,kar=kis,cw=4)+ev(600,600,240,200,'#d9c8c0','#8a4a3a',kar=kis,cw=4)
-        # çan kulesi
+        # saat kulesi
         X=400; g+=r(X-80,150,160,460,lg('#d5c6a8','#a8987a',1,0),5)
         R=random.Random(2); g+=B(r(round(X-70+R.uniform(0,104)),round(R.uniform(300,580)),34,18,'#b9a988',0,4) for _ in range(18))
-        g+=p(f'M{X-44} 290V210Q{X} 150 {X+44} 210V290Z','#4a3f3a',5)+p(f'M{X-30} 270Q{X-22} 260 {X-20} 232Q{X} 200 {X+20} 232Q{X+22} 260 {X+30} 270Z',sh('#d9a92f'),4)+o(X,274,8,'#8a6a1a',3)+l(X,180,X,212,6)
-        g+=r(X-92,290,184,18,sh('#c4b494'),4)+r(X-92,140,184,20,sh('#c4b494'),4)+p(f'M{X-96} 140L{X} 20L{X+96} 140Z',sh('#8a4a3a'),5)+l(X,20,X,-6,6)+r(X-26,500,52,110,sh('#6d4a30'),5,24)+r(X-14,370,28,56,'#4a3f3a',4,12)
-        if kis: g+=p(f'M{X-96} 136L{X} 14L{X+96} 136Q{X+70} 122 {X+50} 130Q{X+20} 110 {X} 124Q{X-30} 108 {X-50} 130Q{X-70} 120 {X-96} 136Z','#f7fbff',4)+r(X-94,278,188,14,'#f7fbff',3,6)
+        g+=o(X,222,56,sh('#6d4a30'),5)+o(X,222,46,'#fffdf5',4)+B(l(X+38*math.cos(q),222+38*math.sin(q),X+43*math.cos(q),222+43*math.sin(q),4) for q in[i*math.pi/6 for i in range(12)])+l(X,222,X-18,206,6)+l(X,222,X+16,192,4.5)+o(X,222,5,OC,0)
+        g+=r(X-92,290,184,18,sh('#c4b494'),4)+r(X-92,140,184,20,sh('#c4b494'),4)+p(f'M{X-100} 140L{X-52} 88H{X+52}L{X+100} 140Z',sh('#8a4a3a'),5)+r(X-60,74,120,16,sh('#c4b494'),4)+r(X-26,500,52,110,sh('#6d4a30'),5,24)+r(X-14,370,28,56,'#4a3f3a',4,12)
+        if kis: g+=p(f'M{X-100} 138L{X-56} 72Q{X} 60 {X+56} 72L{X+100} 138Q{X+70} 122 {X+50} 130Q{X+20} 110 {X} 124Q{X-30} 108 {X-50} 130Q{X-70} 120 {X-100} 138Z','#f7fbff',4)+r(X-94,278,188,14,'#f7fbff',3,6)
         g+=r(0,600,W,300,lg('#ffffff','#d3e0ec') if kis else lg('#d9c8a4','#b9a47c'),4)
         if not kis: g+=B(e(round(R.uniform(0,W)),round(R.uniform(616,890)),R.uniform(20,36),R.uniform(7,11),R.choice(['#cbb990','#c2ae86','#e2d3b2']),2,'#a08c66') for _ in range(60))
         else: g+=B(p(f'M{x} {y}q40-20 90 0','none',3.5,'#b9cbdc') for x,y in((40,680),(560,660),(300,860),(620,840),(90,840)))

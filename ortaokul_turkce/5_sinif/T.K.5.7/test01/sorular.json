@@ -411,40 +411,42 @@
     "metin",
     "yerleştirme"
    ],
-   "uyaran": "resim",
+   "uyaran": "sahne",
    "uyaranlar": [],
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Kaan'ın konusu \"En sevdiğim mevsim\"dir. Konuşma planının son kutusuna bir cümle yazacak.\n\n<b>Kaan'ın planındaki boş kutuya en uygun cümle hangisidir?</b>",
+   "kok": "İskelede yapılan sokak söyleşisinde üç çocuğa mikrofon uzatılmıştır. Kayıttan sonra muhabir çocuklardan birine şöyle demiştir: “Güzel şeyler söyledin ama sesin avucunun içinde kaldı, gözün de hep yerdeydi.”\n\n<b>Muhabir bu sözü kime söylemiştir ve bu çocuk neyi değiştirmelidir?</b>",
    "secenekler": [
-    "\"Merhaba arkadaşlar, adım Kaan.\"",
-    "\"Size en sevdiğim mevsimi anlatacağım.\"",
-    "\"Sonbaharda okullar açılır ve dersler başlar.\"",
-    "\"Bu yüzden her yıl sonbaharın gelmesini sabırsızlıkla beklerim.\""
+    "2'ye; elini ağzından çekip dinleyene bakmalıdır.",
+    "1'e; elini ağzından çekip dinleyene bakmalıdır.",
+    "3'e; yüzünü denizden mikrofona çevirmelidir.",
+    "1'e; mikrofonu kendi eline alıp bağırmalıdır."
    ],
-   "cevap": "D",
-   "ilke": "Sonuç bölümü konuşmayı toparlar; konuşmacının duygu ya da düşüncesini bildirir.",
-   "veri": "Boş kutu \"Sonuç\" bölümüdür; D duyguyu bildirerek konuşmayı bağlıyor.",
-   "sonuc": "Doğru cevap D'dir.",
+   "cevap": "B",
+   "ilke": "Ses ve bakış, hazırlıksız konuşmada sözün dinleyene ulaşmasını sağlar.",
+   "sonuc": "Muhabirin iki ipucu vardır: Ses avuçta kalmış, göz yere bakmıştır. Resimde eliyle ağzını örten ve ayakkabılarına bakan çocuk 1 numaradır; bu iki davranışı değiştirmelidir. Doğru cevap B'dir.",
    "celdiriciler": {
-    "A": "Giriş cümlesi: tanışma, konuşmanın başında olur.",
-    "B": "Giriş cümlesi: konuyu tanıtır.",
-    "C": "Gelişme cümlesi: yeni bir ayrıntı ekler, konuşmayı bağlamaz."
+    "A": "Uyarıyı doğru anlar; 2 numaralı çocuğun başının dik, ellerinin açık olduğunu görmez.",
+    "C": "3 numaranın gerçek hatasını bulur; muhabirin sözü ise ağzı örten el ve yere bakan gözle ilgilidir.",
+    "D": "Çocuğu doğru bulur; sesin az çıkma nedeninin mikrofon değil, ağzı örten el olduğunu atlar."
    },
    "beceri": "bölüm cümlesi",
-   "surum": 1,
+   "surum": 2,
    "mantik": "K8 bölüm",
-   "gorsel": "gorseller/T5_K7_010.png",
+   "gorsel": "gorseller/T5_K7_010_v2.png",
    "cizim": {
-    "tur": "kart",
-    "tarif": "Kaan'ın konuşma planı: giriş ve gelişme dolu, sonuç kutusu boş",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "kompoze.py"
+    "cizen": "Gemini/ChatGPT + belge.py"
    },
    "no": 10,
    "kod": "T5_K7_010",
    "ogrenme_ciktisi": "T.K.5.7. Hazırlıksız konuşma yapabilme",
-   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma"
+   "hafta": "1. Tema Oyun Dünyası · 1-6. hafta · hazırlıksız konuşma",
+   "kurgu": "KG15",
+   "baglam_alani": "iskelede konuşma",
+   "gorsel_islev": "Çocukların duruşu ve bakışı yalnız resimdedir.",
+   "duzeltme": "yenile"
   },
   {
    "zorluk": "kolay",
@@ -775,7 +777,7 @@
    ],
    "cevap": "B",
    "ilke": "Unutma anında söylenenleri özetlemek, hem konuşana zaman kazandırır hem konudan kopmayı önler.",
-   "sonuc": "Süreyya “iki nedenim var demiştim” diyerek planını, “ilki, ışığı sevmem” diyerek söylediğini hatırlar. Böylece ikinci nedene kendisi ulaşır. Doğru cevap B'dir.",
+   "sonuc": "Süreyya “iki nedenim var demiştim” diyerek planını, “ilki, renkli ışık sevgim” diyerek söylediğini hatırlar. Böylece ikinci nedene kendisi ulaşır. Doğru cevap B'dir.",
    "celdiriciler": {
     "A": "“Nerede kalmıştım” sözünü sunucuya yöneltilmiş istek sanır; yanıtı Süreyya kendisi verir.",
     "C": "Yinelenen ilk nedeni düzeltme sanır; aynı neden yeniden anılmış, değiştirilmemiştir.",

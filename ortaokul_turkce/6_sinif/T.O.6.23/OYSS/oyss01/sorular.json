@@ -56,43 +56,48 @@
   {
    "tur": "açık uçlu",
    "zorluk": "orta",
-   "uyaran": "resim",
+   "uyaran": "görsel",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Yusuf, aşağıdaki metin için bir özet haritası hazırlamış; ancak iki balona yanlış bilgi yazmıştır.\n\n\"(1) 2023 yazında Rize'nin bir yayla köyünde yaşayan Zehra Nine, köyün tek çeşmesinin kuruduğunu fark etti. (2) Bunun üzerine torunu Kuzey'le birlikte köylüleri köy kahvesinde topladı. (3) Köylüler, eski kaynaktan çeşmeye yeni bir boru döşemek için imece yaptı. (4) Bir hafta süren çalışmanın sonunda çeşme yeniden akmaya başladı ve köyde bayram havası esti.\"",
+   "kok": "Yazısız bir resimli öykü soldan sağa doğru okunmaktadır.",
    "parts": [
     {
      "label": "a",
-     "kok": "Haritada yanlış bilgi yazılmış iki balonu belirleyiniz ve neden yanlış olduklarını açıklayınız.",
-     "beklenen": "Nerede? balonu: Köy kahvesi yalnızca toplantının yapıldığı yerdir; olay Rize'nin bir yayla köyünde geçer. Neden? balonu: Bayram havası esmesi olayın sonucudur, nedeni değildir.",
-     "puan": 6
+     "kok": "<b>Her resimdeki ana olayı birer kısa cümleyle yazınız.</b>",
+     "beklenen": "1. Kızın uçurtması yüksek bir kavak ağacına takılır. 2. İtfaiyeci merdivenle uçurtmayı alır. 3. Kız uçurtmasını açık tarlada uçurur. Kısmi puan: Her doğru olay 2 puandır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "1. Kızın uçurtması yüksek bir kavak ağacına takılır. 2. İtfaiyeci merdivenle uçurtmayı alır. 3. Kız uçurtmasını açık tarlada uçurur.",
+      "kismi": "Her doğru olay 2 puandır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     },
     {
      "label": "b",
-     "kok": "Bu iki balona yazılması gereken doğru bilgileri yazınız.",
-     "beklenen": "Nerede: Rize'de bir yayla köyü · Neden: Köyün tek çeşmesi kuruduğu için",
-     "puan": 6
+     "kok": "<b>Öyküyü, olaylar arasındaki neden-sonuç bağını kurarak tek cümleyle özetleyiniz.</b>",
+     "beklenen": "Örnek: “Uçurtması ağaca takılan kız, itfaiyecinin yardımıyla onu geri alır ve bu kez ağaçsız bir tarlada uçurur.” Kısmi puan: Olayları bağ kurmadan art arda sıralayan cevap 4 puan, tek olayı yazan cevap 2 puan alır.",
+     "puan": 6,
+     "puanlama": {
+      "tam_cevap": "Örnek: “Uçurtması ağaca takılan kız, itfaiyecinin yardımıyla onu geri alır ve bu kez ağaçsız bir tarlada uçurur.”",
+      "kismi": "Olayları bağ kurmadan art arda sıralayan cevap 4 puan, tek olayı yazan cevap 2 puan alır.",
+      "sifir": "Yetersiz, yanlış, belirsiz cevaplar veya sorunun boş bırakılması sıfır puandır."
+     }
     }
    ],
    "puan": 12,
-   "beklenen": "a) Nerede? balonu: Köy kahvesi yalnızca toplantının yapıldığı yerdir; olay Rize'nin bir yayla köyünde geçer. Neden? balonu: Bayram havası esmesi olayın sonucudur, nedeni değildir.; b) Nerede: Rize'de bir yayla köyü · Neden: Köyün tek çeşmesi kuruduğu için",
-   "puanlama_anahtari": {
-    "tam": "a ve b doğru: 12 puan.",
-    "kismi": "a'da her balon ve gerekçesi 3; b'de her doğru bilgi 3 puan.",
-    "sifir": "Yanlış balonlar belirlenememiş."
-   },
-   "surum": 1,
+   "surum": 2,
    "cizim": {
-    "tur": "grafik",
-    "tarif": "Özet haritası: ortada \"Kuruyan çeşme\"; Kim, Ne, Nerede (yanlış: köy kahvesi), Ne zaman, Nasıl, Neden (yanlış: bayram havası estiği için).",
+    "tur": "sahne",
     "durum": "cizildi",
-    "cizen": "matplotlib/PIL"
+    "cizen": "Claude (kodla çizim) + belge.py"
    },
    "kod": "T6_O23_OYSS_02",
    "ogrenme_ciktisi": "T.O.6.23. Okuduğunu özetleyebilme",
    "hafta": "1-2. Tema Dilimizin Zenginliği / Bağımsızlık Yolu · 6-9. hafta · özetleme",
    "no": 2,
-   "gorsel": "gorseller/T6_O23_OYSS_02.png"
+   "gorsel": "gorseller/T6_O23_OYSS_02_v2.png",
+   "gorsel_islev": "Olaylar ve sıraları yalnız resimlerdedir.",
+   "duzeltme": "yenile"
   },
   {
    "tur": "açık uçlu",

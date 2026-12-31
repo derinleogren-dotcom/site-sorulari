@@ -388,7 +388,7 @@ q("öncüllü çıkarım","öncüllü","orta","KG12",
 "Bir belgeselde arının çiçekteki hâli çok yakından gösteriliyor. Yönetmen, \"İki taraf da bu karşılaşmadan yararlanır.\" diyor.\n\n**Görüntüye göre**\nI. Arı, çiçekten besin olarak bal özü alır.\nII. Arının gövdesindeki polenler dişi organa ulaşabilir.\nIII. Arı, çiçeğin içinde polen üretir.\n\n**açıklamalarından hangileri yapılabilir?**",
 ["I ve II","Yalnız II","I ve III","I, II ve III"],
 ["Arının dilini uzattığı damlayı fark etmez; arı bal özüyle beslenir.","Polenin arının ürünü olduğunu sanır, dişi organa yapışan polenleri görmez.","Arının tüylerindeki poleni onun ürettiğini düşünür; polen başçıkta oluşur."],
-"Arının dili çiçeğin dibindeki bal özü damlasına uzanır; I yapılabilir. Sırtı dişi organın yapışkan ucuna değmekte ve polenler oraya yapışmaktadır; II yapılabilir. Polen çiçeğin erkek organında üretilir, arı onu yalnız taşır; III yapılamaz.","P35","arının dilinin, tüylerinin ve sırtının değdiği yerler")
+"Arının dili çiçeğin dibindeki bal özü damlasına uzanır; I yapılabilir. Gövdesi dişi organın yapışkan ucuna değmekte ve polenler oraya yapışmaktadır; II yapılabilir. Polen çiçeğin erkek organında üretilir, arı onu yalnız taşır; III yapılamaz.","P35","arının dilinin ve gövdesinin değdiği yerler")
 
 CIZ["P36"]=tbl(["Göl kıyısı","Kıyıya atılan atık","Su kamışının boyu","m² başına kamış"],[["Kuzey koyu","Yok","210 cm","48"],["İskele yanı","Az","170 cm","31"],["Fabrika önü","Çok","90 cm","7"]],gw=[13,14,14,13])
 q("öncüllü çıkarım","öncüllü","kolay","KG3",

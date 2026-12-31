@@ -47,7 +47,7 @@
 | 5 · T.O.5.22 (okuma sürecini değerlendirme) | test01 (20) + OYSS01 (5) | 17 mantık, en çok %10, görsel %70; kör çözüm 20/20 ✓; PDF ✓ |
 | 5 · T.Y.5.4 (çoklu ortam ögeleri) | test01 (20) + OYSS01 (5) | 19 mantık, en çok %10, görsel %75; G01; kör çözüm 20/20 ✓; PDF ✓ |
 | 5 · T.Y.5.5 (yaratıcı yazı) | test01 (20) + OYSS01 (5) | 18 mantık, en çok %10, görsel %70; G01; kör çözüm 19/20 (S14 çözücü hatası; sayısal şıklar artık 1-2-3-4 sabit sırada); PDF ✓ |
-| 5 · T.Y.5.8 (bakış açısıyla yeniden ifade) | test01 (20) + OYSS01 (5) | 18 mantık, en çok %10, görsel %70; kör çözüm 20/20 ✓; PDF ✓ |
+| 5 · T.Y.5.8 (yazıda sınıflandırma) | test01 (20) + OYSS01 (5) | 18 mantık, en çok %10, görsel %70; kör çözüm 20/20 ✓; PDF ✓ |
 | 5 · T.Y.5.15 (bağlantı ifadeleri) | test01 (20) + OYSS01 (5) | 16 mantık, en çok %20, görsel %60; kör çözüm 19/20, S7 şıkları düzeltildi; PDF ✓ |
 | 5 · T.Y.5.16 (yazım ve noktalama) | test01 (20) + OYSS01 (5) | 18 mantık, en çok %10, görsel %60; kör çözüm 19/20, S1 çeldiricisi ve S18 (seslenme virgülü) düzeltildi; PDF ✓ |
 | 5 · T.Y.5.17 (yazma sürecini değerlendirme) | test01 (20) + OYSS01 (5) | 20 mantık, en çok %5, görsel %60; kör çözüm 19/20, S16 adım metni netleştirildi, Kerem metni görselle eşitlendi; PDF ✓ |
@@ -304,7 +304,7 @@ Gemini kuyruğu 5. sınıf için kapandı: 1. dönem 52 kazanımın vektör gör
 ## Aralık 2026 güncellemesi (yeni soru yazım ölçüsü)
 - 225 kazanımın 452 setindeki 5.655 soru yeniden yazıldı (7-8: 3.150, 5-6: 2.505). Araçlar ve kurallar: `_guncelleme/`.
 - 4.530 test sorusu cevap anahtarı görülmeden çözüldü: 1 uyuşmazlık. Uyuşmayan ve itiraz doğurabilecek 71 soru düzeltilip yeniden çözüldü. OYSS'nin açık uçlu soruları kör çözümden geçmedi.
-- 7 ve 8. sınıfın bütün sahneleri yerleşti. 5-6. sınıfın 59 sahnesi kodla çizildi (`_guncelleme/cizim/`). 204 soru Gemini sahnesi bekliyor (6: 116, 5: 88). Bu soruların yeni hâli setin `bekleyen.json` dosyasındadır; PDF'te sahne gelene kadar eski soru basılır. Uygulama: `SAHNE=<png klasörü> python3 _guncelleme/uygula.py --sahne .`
+- 5, 6, 7 ve 8. sınıfın bütün sahneleri yerleşti (26.12.2026); bekleyen soru yok. 5-6. sınıfta sahnelerin bir bölümü kodla çizildi (`_guncelleme/cizim/`), kalanı Gemini görselidir.
 - Maarif etkinlikleri: `etkinlik/<sınıf>/`, basım `_guncelleme/etkinlik.py`.
 
 ### Maarif etkinlikleri (22.12.2026)

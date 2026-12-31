@@ -10,24 +10,24 @@
   {
    "no": 1,
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
-   "surum": 4,
+   "surum": 5,
    "eski_no": 1,
    "kaynak": "Program M.8.2.1.2 · Cebirsel ifadelerin çarpımını yapar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
-   "kurgu": "KG15",
-   "kalip": "görselli+bağlam",
-   "zorluk": "kolay",
+   "kurgu": "KG5",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "baglam": true,
    "baglam_alani": "üzüm bağı",
    "kok_tipi": "olumlu",
    "uyaran": "belge",
-   "kok": "Üzüm bağındaki asmaların dikim planı belgede verilmiştir. Bütün sıralarda aynı sayıda asma vardır.\n\nBağdaki asma sayısını gösteren ifade hangisidir?",
-   "ilke": "Dağılma özelliği: x, parantezdeki iki terimle de çarpılır.",
+   "kok": "Üzüm bağındaki asmaların dikim planı belgede verilmiştir. Bütün sıralarda aynı sayıda asma vardır. Bağın kenarından yol geçeceği için plan uygulanmadan önce sıraların 3'ü iptal ediliyor, sıralardaki asma sayısı ise değişmiyor.\n\nBağa dikilecek asma sayısını gösteren ifade hangisidir?",
+   "ilke": "İki ifade çarpılırken birincinin her terimi ikincinin her terimiyle çarpılır, sonra benzer terimler birleştirilir.",
    "veri": "",
-   "sonuc": "x sıra ve her sırada x + 7 asma: x(x + 7) = x² + 7x.",
+   "sonuc": "Sıra sayısı x − 3 olur. (x − 3)(x + 7) = x<sup>2</sup> + 7x − 3x − 21 = x<sup>2</sup> + 4x − 21 bulunur.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/001_belge.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S1.png",
    "cizim": {
     "tur": "belge",
     "tarif": "gorseller/001_belge.svg",
@@ -35,17 +35,19 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "secenekler": [
-    "8x",
-    "x² + 7x",
-    "2x + 7",
-    "x² + 7"
+    "x<sup>2</sup> + 7x − 3",
+    "x<sup>2</sup> + 4x − 21",
+    "x<sup>2</sup> + 10x + 21",
+    "x<sup>2</sup> − 4x − 21"
    ],
    "cevap": "B",
    "celdiriciler": {
-    "A": "x · x çarpımını x alıp 7x ile toplar.",
-    "C": "Sıra sayısı ile sıradaki asma sayısını çarpmak yerine toplar.",
-    "D": "x'i yalnız ilk terimle çarpar, 7 ile çarpmaz."
-   }
+    "A": "3 sıra yerine yalnız 3 asma çıkarır.",
+    "C": "Sıra sayısını 3 azaltmak yerine 3 artırır.",
+    "D": "7x − 3x farkının işaretini ters yazar."
+   },
+   "uzatma": "2026-12-23",
+   "gorsel_2b": "gorseller/001_belge.svg"
   },
   {
    "no": 2,
@@ -67,7 +69,7 @@
    "veri": "",
    "sonuc": "(x − 2)(x + 4) = x² + 4x − 2x − 8 = x² + 2x − 8. İkinci satırda +8 yazılmıştır.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/002_belge.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S2.png",
    "cizim": {
     "tur": "belge",
     "tarif": "gorseller/002_belge.svg",
@@ -85,7 +87,8 @@
     "B": "x ile bir sayının çarpımında x'in üssünü artırır.",
     "C": "Negatif ile pozitifin çarpımını pozitif sayar.",
     "D": "Farklı işaretli terimleri toplar, işareti görmez."
-   }
+   },
+   "gorsel_2b": "gorseller/002_belge.svg"
   },
   {
    "no": 3,
@@ -107,7 +110,7 @@
    "veri": "",
    "sonuc": "(x + 2)(x + 5) = x² + 5x + 2x + 10 = x² + 7x + 10.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/003_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S3.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/003_tablo.svg",
@@ -125,7 +128,8 @@
     "A": "Sabit terimi 10 bulunca x'li terimi denetlemez; çarpım x² + 11x + 10'dur.",
     "B": "Kenarlardaki sayıların toplamı 10 olduğu için seçer; sabit terim 21 çıkar.",
     "D": "x'li terimi 7x bulunca sabit terimi denetlemez; çarpımda 12 çıkar."
-   }
+   },
+   "gorsel_2b": "gorseller/003_tablo.svg"
   },
   {
    "no": 4,
@@ -153,7 +157,7 @@
    },
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
    "surum": 4,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G04.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_G04.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8212_G04",
@@ -165,7 +169,8 @@
    "duzeltme": "onar",
    "kurgu": "KG5",
    "baglam_alani": "",
-   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G04.png"
   },
   {
    "no": 5,
@@ -187,7 +192,7 @@
    "veri": "",
    "sonuc": "1: x² − x − 6 (b). 2: x² + 5x + 6 (c). 3: x² + x − 6 (a).",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/005_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S5.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/005_tablo.svg",
@@ -205,39 +210,41 @@
     "A": "1 ile 3'ün x'li terimlerindeki işaretleri birbirine karıştırır.",
     "C": "2'nin sabit teriminin 3 · 2 = 6 olduğunu, işaretine bakmadan kabul eder.",
     "D": "1'in sabit terimini −3 · 2 yerine +6 alır, 2'ninkini −6 sanır."
-   }
+   },
+   "gorsel_2b": "gorseller/005_tablo.svg"
   },
   {
    "no": 6,
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
-   "surum": 4,
+   "surum": 5,
    "eski_no": 4,
    "kaynak": "Program M.8.2.1.2 · Cebirsel ifadelerin çarpımını yapar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
    "kurgu": "KG6",
-   "kalip": "",
-   "zorluk": "kolay",
-   "baglam": false,
-   "baglam_alani": "",
+   "kalip": "bağlam",
+   "zorluk": "orta",
+   "baglam": true,
+   "baglam_alani": "silinen sayı",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "2x · (x − ■) çarpımının sonucu 2x² − 14x olarak bulunmuştur.\n\n■ yerine hangi sayı yazılmıştır?",
-   "ilke": "2x · ■ çarpımı 14x olmalıdır.",
+   "kok": "2x · (x − ■) çarpımının sonucu 2x<sup>2</sup> − 14x olarak bulunmuştur. Aynı sayı bu kez (x + ■)(x − 2) çarpımındaki kutuya yazılıyor. Çarpım yapılıp benzer terimler birleştiriliyor.\n\nİkinci sonuçta x'in katsayısı kaçtır?",
+   "ilke": "İki ifade çarpılırken birincinin her terimi ikincinin her terimiyle çarpılır, sonra benzer terimler birleştirilir.",
    "veri": "",
-   "sonuc": "2 · ■ = 14 olduğundan ■ = 7. Sağlama: 2x(x − 7) = 2x² − 14x.",
+   "sonuc": "2x · ■ = 14x olduğundan ■ = 7'dir. (x + 7)(x − 2) = x<sup>2</sup> − 2x + 7x − 14 = x<sup>2</sup> + 5x − 14 olur. Katsayı 5'tir.",
    "secenekler": [
-    "7",
-    "12",
-    "14",
-    "28"
+    "5",
+    "9",
+    "10",
+    "12"
    ],
    "cevap": "A",
    "celdiriciler": {
-    "B": "14'ü 2'ye bölmek yerine 2 çıkarır.",
-    "C": "Sonuçtaki katsayıyı aynen yazar, 2 ile çarpıldığını unutur.",
-    "D": "14'ü 2'ye bölmek yerine 2 ile çarpar."
-   }
+    "B": "−2x terimini +2x alıp 7 ile 2'yi toplar.",
+    "C": "■ sayısını 14 − 2 = 12 bulur: 12 − 2.",
+    "D": "■ sayısını 14 alır: 14 − 2."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 7,
@@ -259,7 +266,7 @@
    "veri": "",
    "sonuc": "Pazartesi: x² + 2x; x = 4 için 24. Salı: 2x² + 6x − x − 3 = 2x² + 5x − 3. Toplam 3x² + 7x − 3.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/007_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S7.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/007_tablo.svg",
@@ -277,7 +284,8 @@
     "A": "Çarpımları yapmadan yalnız sayı deneyebildiği ifadeyi kabul eder.",
     "B": "İki ifadeyi toplarken x² terimlerini 2x² bırakır, III'ü yanlış sayar.",
     "C": "(2x − 1)(x + 3)'te −x terimini unutup 6x bulur, I'i eler."
-   }
+   },
+   "gorsel_2b": "gorseller/007_tablo.svg"
   },
   {
    "no": 8,
@@ -299,7 +307,7 @@
    "veri": "",
    "sonuc": "a + 6 = 2 olması için a = −4. Sabit terim −4 · 6 = −24.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/008_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S8.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/008_tablo.svg",
@@ -317,7 +325,8 @@
     "B": "a'nın değerini sabit terim diye yazar.",
     "C": "2'ye 6'yı ekleyip bulduğu 8'i sabit terim sanır.",
     "D": "a'yı −4 bulur ama −4 · 6'nın işaretini yanlış yazar."
-   }
+   },
+   "gorsel_2b": "gorseller/008_tablo.svg"
   },
   {
    "no": 9,
@@ -377,7 +386,7 @@
    },
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
    "surum": 4,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G06.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_G06.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8212_G06",
@@ -389,7 +398,8 @@
    "duzeltme": "onar",
    "kurgu": "KG3",
    "baglam_alani": "",
-   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G06.png"
   },
   {
    "no": 11,
@@ -417,7 +427,7 @@
    },
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
    "surum": 4,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G07.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_G07.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8212_G07",
@@ -429,7 +439,8 @@
    "duzeltme": "onar",
    "kurgu": "KG18",
    "baglam_alani": "",
-   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G07.png"
   },
   {
    "no": 12,
@@ -489,7 +500,7 @@
    },
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
    "surum": 4,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G05.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_G05.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8212_G05",
@@ -501,7 +512,8 @@
    "duzeltme": "onar",
    "kurgu": "KG13",
    "baglam_alani": "",
-   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G05.png"
   },
   {
    "no": 14,
@@ -523,7 +535,7 @@
    "veri": "",
    "sonuc": "A: x² + 5x + 4, B: x² + 6x + 8, C: x² + 5x − 6, D: x² + 7x + 10. D'de iki terim de en büyüktür.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/014_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S14.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/014_tablo.svg",
@@ -541,7 +553,8 @@
     "A": "x² + 5x + 4 ile yetinir, x'li terimin 7x olduğu D'yle karşılaştırmaz.",
     "B": "Sabit terimi en büyük (8) olanı seçer; D'nin sabit terimi 10'dur.",
     "C": "Kenarlardan biri en uzun (x + 6) olanı en büyük alanlı sanır."
-   }
+   },
+   "gorsel_2b": "gorseller/014_tablo.svg"
   },
   {
    "no": 15,
@@ -668,7 +681,7 @@
    },
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
    "surum": 4,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G10.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_G10.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8212_G10",
@@ -680,7 +693,8 @@
    "duzeltme": "onar",
    "kurgu": "KG7",
    "baglam_alani": "",
-   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G10.png"
   },
   {
    "no": 19,
@@ -702,7 +716,7 @@
    "veri": "",
    "sonuc": "3x dağıtılır (c), 1 dağıtılır (a), dört terim yazılır (d), −6x + x = −5x birleştirilir (b).",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/019_belge.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S19.png",
    "cizim": {
     "tur": "belge",
     "tarif": "gorseller/019_belge.svg",
@@ -720,7 +734,8 @@
     "A": "Benzer terimleri, bütün çarpımlar yazılmadan birleştirir.",
     "C": "İlk terimden önce ikinci terimi dağıtır; programda 3x ile başlandığı söylenmiştir.",
     "D": "İkinci dağıtmayı yapmadan bütün terimleri yazar."
-   }
+   },
+   "gorsel_2b": "gorseller/019_belge.svg"
   },
   {
    "no": 20,
@@ -780,7 +795,7 @@
    },
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
    "surum": 4,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G09.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_G09.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8212_G09",
@@ -792,7 +807,8 @@
    "duzeltme": "onar",
    "kurgu": "KG6",
    "baglam_alani": "",
-   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G09.png"
   },
   {
    "no": 22,
@@ -814,7 +830,7 @@
    "veri": "",
    "sonuc": "Değerler 3, 8, 15, 24. x = 2 → 4 iken 8 → 24, yani 3 kat.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/022_sutun.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S22.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "gorseller/022_sutun.svg",
@@ -832,7 +848,8 @@
     "B": "3'ten 8'e geçişi 2 kat sayar, öteki değerleri sınamaz.",
     "C": "Yalnız 1 → 2 geçişine bakar; 3'ten 4'e alan 9 m² artmıştır.",
     "D": "x · 2 çarpımını 2 yazar; x = 1 için 3 çıkması onu yanıltır."
-   }
+   },
+   "gorsel_2b": "gorseller/022_sutun.svg"
   },
   {
    "no": 23,
@@ -860,7 +877,7 @@
    },
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
    "surum": 4,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G11.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_G11.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8212_G11",
@@ -872,7 +889,8 @@
    "duzeltme": "onar",
    "kurgu": "KG8",
    "baglam_alani": "",
-   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G11.png"
   },
   {
    "no": 24,
@@ -932,7 +950,7 @@
    },
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
    "surum": 4,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G13.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_G13.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8212_G13",
@@ -944,7 +962,8 @@
    "duzeltme": "onar",
    "kurgu": "KG5",
    "baglam_alani": "",
-   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G13.png"
   },
   {
    "no": 26,
@@ -966,7 +985,7 @@
    "veri": "",
    "sonuc": "x(2x + 2) = 2x² + 2x; 3x · x = 3x²; x(x + 5) = x² + 5x. Toplam 6x² + 7x.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/026_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S26.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/026_tablo.svg",
@@ -984,7 +1003,8 @@
     "A": "Poğaçadaki 3x · x çarpımını 2x² yazar.",
     "B": "Parantezleri açarken x'i yalnız ilk terimlerle çarpar.",
     "C": "Simitteki 2x terimini toplama katmaz."
-   }
+   },
+   "gorsel_2b": "gorseller/026_tablo.svg"
   },
   {
    "no": 27,
@@ -1172,7 +1192,7 @@
    },
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
    "surum": 4,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G16.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_G16.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8212_G16",
@@ -1184,7 +1204,8 @@
    "duzeltme": "onar",
    "kurgu": "KG7",
    "baglam_alani": "",
-   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G16.png"
   },
   {
    "no": 33,
@@ -1212,7 +1233,7 @@
    },
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
    "surum": 4,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G17.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_G17.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8212_G17",
@@ -1224,7 +1245,8 @@
    "duzeltme": "onar",
    "kurgu": "KG6",
    "baglam_alani": "",
-   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G17.png"
   },
   {
    "no": 34,
@@ -1284,7 +1306,7 @@
    },
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
    "surum": 4,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G19.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_G19.png",
    "cizim": {
     "tur": "resim",
     "tarif": "M8212_G19",
@@ -1296,7 +1318,8 @@
    "duzeltme": "onar",
    "kurgu": "KG4",
    "baglam_alani": "",
-   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G19.png"
   },
   {
    "no": 36,
@@ -1382,7 +1405,7 @@
    "veri": "",
    "sonuc": "2x(x + 3) = 2x² + 6x. 4 çerçeve: 8x² + 24x. x = 3: 72 + 72 = 144 dm².",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/038_belge.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S38.png",
    "cizim": {
     "tur": "belge",
     "tarif": "gorseller/038_belge.svg",
@@ -1400,7 +1423,8 @@
     "A": "Çerçeve sayısıyla çarpmadan bir çerçevenin alanını yazar.",
     "C": "4'ü yalnız ilk terimle çarpar, 2x · 3'ü 6 yazar.",
     "D": "2x · 3 çarpımında x'i yazmaz."
-   }
+   },
+   "gorsel_2b": "gorseller/038_belge.svg"
   },
   {
    "no": 39,
@@ -1422,7 +1446,7 @@
    "veri": "",
    "sonuc": "(2x − 1)(x + 3): 6x − x = 5x (Y). (4x + 1)(x − 2): −8x + x = −7x (D). (3 − 2x)(x + 1): −2x², 3x − 2x = x (D).",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/039_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S39.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/039_tablo.svg",
@@ -1440,7 +1464,8 @@
     "A": "İlk çarpımda 6x ile −x'i toplarken −x'i yok sayar.",
     "B": "Son çarpımda 3x ile −2x · 1'i toplarken işareti karıştırır.",
     "D": "(4x + 1)(x − 2)'de −8x'i +8x alıp ikinci satırı eler, ilk satırı denetlemez."
-   }
+   },
+   "gorsel_2b": "gorseller/039_tablo.svg"
   },
   {
    "no": 40,
@@ -1468,7 +1493,7 @@
    },
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
    "surum": 4,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G20.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_G20.png",
    "cizim": {
     "tur": "resim",
     "tarif": "M8212_G20",
@@ -1480,7 +1505,8 @@
    "duzeltme": "onar",
    "kurgu": "KG18",
    "baglam_alani": "",
-   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G20.png"
   },
   {
    "no": 41,
@@ -1534,7 +1560,7 @@
    "veri": "",
    "sonuc": "2x(x + 4) = 2x² + 8x; 3(x + 4) = 3x + 12. Birleşince (x + 4)(2x + 3) = 2x² + 11x + 12, iki alanın toplamıdır.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/042_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S42.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/042_tablo.svg",
@@ -1552,7 +1578,8 @@
     "A": "Dinlenme alanını hesaplarken 3'ü yalnız x ile çarpar.",
     "B": "Ortak kenarın x + 4 olduğunu, öteki kenarların toplandığını görmez.",
     "C": "3 · 4 çarpımını 7 bulur ve II'yi eler."
-   }
+   },
+   "gorsel_2b": "gorseller/042_tablo.svg"
   },
   {
    "no": 43,
@@ -1606,7 +1633,7 @@
    "veri": "",
    "sonuc": "Hakan: 13 · 2 = 26. Nazlı: 7 · 7 = 49. Selda: 15 · 3 = 45 m².",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/044_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S44.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/044_tablo.svg",
@@ -1624,7 +1651,8 @@
     "A": "Çarpım yerine kenarların toplamını karşılaştırır; 15 + 3 = 18 en büyüktür.",
     "C": "x değerleri aynı diye alanların da eşit olduğunu düşünür.",
     "D": "Sayıları hesaplamaz; ifadesi en uzun görünen 2x + 3'ü en büyük sanır."
-   }
+   },
+   "gorsel_2b": "gorseller/044_tablo.svg"
   },
   {
    "no": 45,
@@ -1646,7 +1674,7 @@
    "veri": "",
    "sonuc": "Satır n + 1, sütun n + 2: (n + 1)(n + 2) = n² + 3n + 2. n = 1 için 6 = 2 · 3.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/045_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S45.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/045_tablo.svg",
@@ -1664,7 +1692,8 @@
     "A": "n + 1 ile n + 2'yi çarparken yalnız ilk ve son terimleri çarpar.",
     "B": "Satır ile sütun sayısını toplar.",
     "D": "Satır sayısını n sanır; 1. adımda 2 satır vardır."
-   }
+   },
+   "gorsel_2b": "gorseller/045_tablo.svg"
   },
   {
    "no": 46,
@@ -1692,7 +1721,7 @@
    },
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
    "surum": 4,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G22.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_G22.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8212_G22",
@@ -1704,7 +1733,8 @@
    "duzeltme": "onar",
    "kurgu": "KG8",
    "baglam_alani": "",
-   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G22.png"
   },
   {
    "no": 47,
@@ -1764,7 +1794,7 @@
    },
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
    "surum": 4,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G24.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_G24.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8212_G24",
@@ -1776,7 +1806,8 @@
    "duzeltme": "onar",
    "kurgu": "KG4",
    "baglam_alani": "",
-   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G24.png"
   },
   {
    "no": 49,
@@ -1804,7 +1835,7 @@
    },
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
    "surum": 4,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G25.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_G25.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8212_G25",
@@ -1816,7 +1847,8 @@
    "duzeltme": "onar",
    "kurgu": "KG5",
    "baglam_alani": "",
-   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G25.png"
   },
   {
    "no": 50,
@@ -1838,7 +1870,7 @@
    "veri": "",
    "sonuc": "(2x + 3)(x + 5) = 2x² + 10x + 3x + 15 = 2x² + 13x + 15. 15 katı 30x² + 195x + 225.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/050_belge.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S50.png",
    "cizim": {
     "tur": "belge",
     "tarif": "gorseller/050_belge.svg",
@@ -1856,39 +1888,41 @@
     "A": "Kiremit sayısını bulurken 15'i yalnız ilk terimle çarpar.",
     "B": "Alanda ortadaki 10x ve 3x terimlerini yazmaz.",
     "D": "Kenarları çarpmak yerine toplar, sonra 15 ile çarpar."
-   }
+   },
+   "gorsel_2b": "gorseller/050_belge.svg"
   },
   {
    "no": 51,
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
-   "surum": 4,
+   "surum": 5,
    "eski_no": 53,
    "kaynak": "Program M.8.2.1.2 · Cebirsel ifadelerin çarpımını yapar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K8",
-   "kurgu": "KG7",
+   "kurgu": "KG6",
    "kalip": "bağlam",
-   "zorluk": "kolay",
+   "zorluk": "orta",
    "baglam": true,
    "baglam_alani": "terim kartları",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Bir oyunda oyuncu, üzerinde terim yazan iki kart çekip çarpıyor.\n\nÇarpımı −12x² olan kart çifti hangisidir?",
-   "ilke": "Katsayılar çarpılır, x · x = x² olur.",
+   "kok": "Bir oyunda oyuncu, üzerinde terim yazan iki kart çekip çarpıyor. Sonra çarpıma 5x<sup>2</sup> ekliyor. Kerem bu işlemlerin sonunda −7x<sup>2</sup> elde etmiştir.\n\nKerem hangi iki kartı çekmiş olabilir?",
+   "ilke": "İki ifade çarpılırken birincinin her terimi ikincinin her terimiyle çarpılır, sonra benzer terimler birleştirilir.",
    "veri": "",
-   "sonuc": "−3x · 4x = −12x².",
+   "sonuc": "Kartların çarpımı −7x<sup>2</sup> − 5x<sup>2</sup> = −12x<sup>2</sup> olmalıdır. −3x · 4x = −12x<sup>2</sup> olduğundan bu iki kart uygundur.",
    "secenekler": [
     "6x ve −2",
-    "−3x ve 4",
+    "−2x ve x",
     "3x ve 4x",
     "−3x ve 4x"
    ],
    "cevap": "D",
    "celdiriciler": {
-    "A": "x'li terimin bir kez çarpıldığını gözden kaçırır; çarpım −12x'tir.",
-    "B": "4'ün yanında x olmadığını görmez; çarpım −12x'tir.",
-    "C": "İşareti denetlemez; çarpım +12x² olur."
-   }
+    "A": "−12 katsayısına bakar, çarpımda x<sup>2</sup> olmadığını görmez.",
+    "B": "5x<sup>2</sup> terimini çıkarmak yerine −7x<sup>2</sup>'ye ekler: −2x<sup>2</sup>.",
+    "C": "Çarpımın işaretine bakmaz, 12x<sup>2</sup> bulur."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 52,
@@ -1942,7 +1976,7 @@
    "veri": "",
    "sonuc": "Süre x + 4 + 2x = 3x + 4. (2x − 1)(3x + 4) = 6x² + 8x − 3x − 4 = 6x² + 5x − 4.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/053_belge.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S53.png",
    "cizim": {
     "tur": "belge",
     "tarif": "gorseller/053_belge.svg",
@@ -1960,7 +1994,8 @@
     "B": "(2x − 1)(3x + 4)'te −3x terimini +3x alır.",
     "C": "Süre ile hızı toplayıp x ile çarpar.",
     "D": "Süreleri toplamadan çarpar ve ortadaki terimleri yazmaz."
-   }
+   },
+   "gorsel_2b": "gorseller/053_belge.svg"
   },
   {
    "no": 54,
@@ -1988,7 +2023,7 @@
    },
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
    "surum": 4,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G26.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_G26.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8212_G26",
@@ -2000,7 +2035,8 @@
    "duzeltme": "onar",
    "kurgu": "KG5",
    "baglam_alani": "",
-   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G26.png"
   },
   {
    "no": 55,
@@ -2028,7 +2064,7 @@
    },
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
    "surum": 4,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G27.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_G27.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8212_G27",
@@ -2040,7 +2076,8 @@
    "duzeltme": "onar",
    "kurgu": "KG16",
    "baglam_alani": "",
-   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G27.png"
   },
   {
    "no": 56,
@@ -2100,7 +2137,7 @@
    },
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
    "surum": 4,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G29.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_G29.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8212_G29",
@@ -2112,7 +2149,8 @@
    "duzeltme": "onar",
    "kurgu": "KG15",
    "baglam_alani": "",
-   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G29.png"
   },
   {
    "no": 58,
@@ -2204,7 +2242,7 @@
    },
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
    "surum": 4,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G32.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_G32.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8212_G32",
@@ -2216,42 +2254,44 @@
    "duzeltme": "onar",
    "kurgu": "KG17",
    "baglam_alani": "",
-   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G32.png"
   },
   {
    "no": 61,
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
-   "surum": 4,
+   "surum": 5,
    "eski_no": 58,
    "kaynak": "Program M.8.2.1.2 · Cebirsel ifadelerin çarpımını yapar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K8",
-   "kurgu": "KG12",
-   "kalip": "görselli+bağlam",
-   "zorluk": "kolay",
+   "kurgu": "KG15",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "baglam": true,
    "baglam_alani": "kareli kumaş",
    "kok_tipi": "olumlu",
    "uyaran": "görsel",
-   "kok": "Kumaşçı, bir topun üzerindeki deseni sayıyor. Fotoğraftaki kareli kumaş parçasında her küçük karenin kenarı x cm'dir.\n\nParçanın alanı kaç cm²'dir?",
-   "ilke": "Kenarlar 5x ve 3x'tir.",
+   "kok": "Fotoğraftaki kareli kumaş parçasında her küçük karenin kenarı x cm'dir. Kumaşçı bu parçadan iki tanesini üst üste bindirmeden yan yana dikip örtü yapıyor. Örtünün köşesindeki küçük karelerden biri lekeli olduğu için kesilip atılıyor.\n\nKalan örtünün alanı kaç cm²'dir?",
+   "ilke": "İki ifade çarpılırken birincinin her terimi ikincinin her terimiyle çarpılır, sonra benzer terimler birleştirilir.",
    "veri": "",
-   "sonuc": "5x · 3x = 15x² cm².",
+   "sonuc": "Bir parçada 5 · 3 = 15 küçük kare vardır ve alanı 15x<sup>2</sup>'dir. İki parça 30x<sup>2</sup> eder. Kesilen kare x<sup>2</sup> olduğundan 29x<sup>2</sup> kalır.",
    "gorsel_islev": "Öğrenci satır ve sütunlardaki kare sayısını yalnız görselden alır.",
    "gorsel": "gorseller/M8212_T061.png",
    "gorsel_istem": "A flat rectangular piece of fabric seen straight from above made of exactly 15 identical large squares in 3 rows and 5 columns, alternating plain red and plain white like a checkerboard, on a wooden table.",
    "secenekler": [
-    "8x²",
-    "16x²",
-    "15x",
-    "15x²"
+    "14x<sup>2</sup>",
+    "29x",
+    "31x<sup>2</sup>",
+    "29x<sup>2</sup>"
    ],
    "cevap": "D",
    "celdiriciler": {
-    "A": "Satır ve sütun sayılarını toplar: 3 + 5.",
-    "B": "Bir satır ve bir sütundaki karelerin toplamının 2 katını alır: 2 · (3 + 5) = 16.",
-    "C": "x · x çarpımını x yazar."
-   }
+    "A": "Kareyi iki parçalı örtüden değil, tek parçadan çıkarır.",
+    "B": "x · x çarpımını x<sup>2</sup> yerine x yazar.",
+    "C": "Kesilen karenin alanını çıkarmak yerine ekler."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 62,
@@ -2279,7 +2319,7 @@
    },
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
    "surum": 4,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G30.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_G30.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8212_G30",
@@ -2291,39 +2331,41 @@
    "duzeltme": "onar",
    "kurgu": "KG1",
    "baglam_alani": "",
-   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G30.png"
   },
   {
    "no": 63,
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
-   "surum": 4,
+   "surum": 5,
    "eski_no": 62,
    "kaynak": "Program M.8.2.1.2 · Cebirsel ifadelerin çarpımını yapar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K10",
    "kurgu": "KG4",
-   "kalip": "uzun şıklı",
-   "zorluk": "kolay",
-   "baglam": false,
-   "baglam_alani": "",
+   "kalip": "bağlam",
+   "zorluk": "orta",
+   "baglam": true,
+   "baglam_alani": "iki dikdörtgenin alanı",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Sude, (2x)(3x) çarpımını 6x olarak bulmuştur.\n\nSude'nin sonucu nasıl düzeltilmelidir?",
-   "ilke": "Katsayılar çarpılır, değişkenler çarpılınca üsler toplanır.",
+   "kok": "Sude, kenarları 2x ve 3x cm olan dikdörtgenin alanını 6x cm² bulmuştur. Aynı hatayla kenarları 4x ve 2x cm olan dikdörtgenin alanına da 8x cm² yazıyor. Öğretmeni iki sonucu düzeltip alanları toplamasını istiyor.\n\nSude'nin bulması gereken toplam alan kaç cm²'dir?",
+   "ilke": "İki ifade çarpılırken birincinin her terimi ikincinin her terimiyle çarpılır, sonra benzer terimler birleştirilir.",
    "veri": "",
-   "sonuc": "2 · 3 = 6 ve x · x = x²; sonuç 6x²'dir.",
+   "sonuc": "2x · 3x = 6x<sup>2</sup> ve 4x · 2x = 8x<sup>2</sup> olur. Toplam 6x<sup>2</sup> + 8x<sup>2</sup> = 14x<sup>2</sup> cm² bulunur.",
    "secenekler": [
-    "İki terim benzer olduğundan sonuç 5x yazılmalıdır.",
-    "x · x çarpımı x² olduğundan sonuç 6x² yazılmalıdır.",
-    "x'ler sadeleşeceğinden sonuç 6 yazılmalıdır.",
-    "2 ile 3 toplanacağından sonuç 5x² yazılmalıdır."
+    "14x",
+    "14x<sup>2</sup>",
+    "14x<sup>4</sup>",
+    "11x<sup>2</sup>"
    ],
    "cevap": "B",
    "celdiriciler": {
-    "A": "Çarpma yerine toplama yapar.",
-    "C": "Çarpmada değişkenlerin birbirini götürdüğünü sanır.",
-    "D": "Üssü düzeltir ama katsayıları toplar."
-   }
+    "A": "Hatayı düzeltmeden 6x ile 8x'i toplar.",
+    "C": "Benzer terimleri toplarken üsleri de toplar.",
+    "D": "Çarpımda katsayıları toplar: 5x<sup>2</sup> + 6x<sup>2</sup>."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 64,
@@ -2345,7 +2387,7 @@
    "veri": "",
    "sonuc": "x² + 10x = 400 + 200 = 600. 600 ÷ (20 + 4) = 25 işçi.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/064_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S64.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/064_tablo.svg",
@@ -2363,7 +2405,8 @@
     "A": "İkinci dönemin gün sayısını işçi sayısı sanır.",
     "C": "x + 6 işçi gerektiğini düşünür; gün sayısındaki farkı işçiye ekler.",
     "D": "Birinci dönemin gün sayısını işçi sayısı sanır."
-   }
+   },
+   "gorsel_2b": "gorseller/064_tablo.svg"
   },
   {
    "no": 65,
@@ -2423,7 +2466,7 @@
    },
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
    "surum": 4,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G34.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_G34.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8212_G34",
@@ -2435,7 +2478,8 @@
    "duzeltme": "onar",
    "kurgu": "KG8",
    "baglam_alani": "",
-   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G34.png"
   },
   {
    "no": 67,
@@ -2457,7 +2501,7 @@
    "veri": "",
    "sonuc": "x(x + m) = x² + 5x → m = 5. (x + 2)(x + 3)'te sabit terim n = 6. m + n = 11.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/067_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S67.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/067_tablo.svg",
@@ -2475,7 +2519,8 @@
     "A": "Yalnız m'yi bulur, n'yi eklemez.",
     "B": "Yalnız n'yi bulur, m'yi eklemez.",
     "C": "n'yi 2 ile 3'ün toplamı sanır: 5 + 5 = 10."
-   }
+   },
+   "gorsel_2b": "gorseller/067_tablo.svg"
   },
   {
    "no": 68,
@@ -2503,7 +2548,7 @@
    },
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
    "surum": 4,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G36.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_G36.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8212_G36",
@@ -2515,7 +2560,8 @@
    "duzeltme": "onar",
    "kurgu": "KG2",
    "baglam_alani": "",
-   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G36.png"
   },
   {
    "no": 69,
@@ -2537,7 +2583,7 @@
    "veri": "",
    "sonuc": "Koç: 2 · x · (x + 6) = 2x² + 12x. Er: 12(x + 6) = 12x + 72. Tan: (x + 2)(x + 6) = x² + 8x + 12.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/069_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S69.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/069_tablo.svg",
@@ -2555,7 +2601,8 @@
     "B": "x + 2'yi 2x gibi okur; ödeme x² + 8x + 12'dir.",
     "C": "2 kişi ile 6 günü çarpıp 12'yi görünce x'li terimi denetlemez.",
     "D": "2 · x · (x + 6) çarpımını yapmadan karar verir."
-   }
+   },
+   "gorsel_2b": "gorseller/069_tablo.svg"
   },
   {
    "no": 70,
@@ -2609,7 +2656,7 @@
    "veri": "",
    "sonuc": "3x² + 6x − x² + 4x = 2x² + 10x olmalıdır.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/071_belge.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S71.png",
    "cizim": {
     "tur": "belge",
     "tarif": "gorseller/071_belge.svg",
@@ -2627,7 +2674,8 @@
     "A": "Benzer terimlerde x²'nin de silindiğini sanır.",
     "C": "2. satırdaki işareti düzeltmeden farkı toplama çevirir.",
     "D": "3x · 2 çarpımını toplama gibi düşünür."
-   }
+   },
+   "gorsel_2b": "gorseller/071_belge.svg"
   },
   {
    "no": 72,
@@ -2687,7 +2735,7 @@
    },
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
    "surum": 4,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G37.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_G37.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8212_G37",
@@ -2699,7 +2747,8 @@
    "duzeltme": "onar",
    "kurgu": "KG7",
    "baglam_alani": "",
-   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G37.png"
   },
   {
    "no": 74,
@@ -2721,7 +2770,7 @@
    "veri": "",
    "sonuc": "4 · x(x + 3) = 4x² + 12x; süre 2x olunca 4 · 2x(x + 3) = 8x² + 24x.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/074_belge.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S74.png",
    "cizim": {
     "tur": "belge",
     "tarif": "gorseller/074_belge.svg",
@@ -2739,7 +2788,8 @@
     "B": "4x'i 3 ile çarpmaz.",
     "C": "Şerit genişliğini hesaba katmaz.",
     "D": "Süre 2 katına çıkınca yalnız ilk terimi 2 ile çarpar."
-   }
+   },
+   "gorsel_2b": "gorseller/074_belge.svg"
   },
   {
    "no": 75,
@@ -2761,7 +2811,7 @@
    "veri": "",
    "sonuc": "x(x + 1) − 1 = x² + x − 1; (x + 1)(x + 1) − 1 = x² + 2x. (x + 3)(x + 4) − 1 = x² + 7x + 11.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/075_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S75.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/075_tablo.svg",
@@ -2779,7 +2829,8 @@
     "A": "1 çıkarmak yerine ekler.",
     "C": "Yalnız çarpma yapar; 1 çıkarma adımını görmez.",
     "D": "Çarpımda x'li terimleri yazmaz."
-   }
+   },
+   "gorsel_2b": "gorseller/075_tablo.svg"
   },
   {
    "no": 76,
@@ -2833,7 +2884,7 @@
    "veri": "",
    "sonuc": "t(20 − 5t) = 20t − 5t². t = 1 ve 3: 15 m. t = 4: 4 · 0 = 0 m.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/077_cizgi.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S77.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "gorseller/077_cizgi.svg",
@@ -2851,7 +2902,8 @@
     "A": "Çarpımı açmaz ve t = 4 için değeri hesaplamaz.",
     "B": "1. ve 3. saniyelerdeki 15 m'yi grafikten okumaz.",
     "C": "t · 5t çarpımını 5t bulduğu için I'i eler."
-   }
+   },
+   "gorsel_2b": "gorseller/077_cizgi.svg"
   },
   {
    "no": 78,
@@ -2879,7 +2931,7 @@
    },
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
    "surum": 4,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G38.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_G38.png",
    "cizim": {
     "tur": "resim",
     "tarif": "M8212_G38",
@@ -2891,7 +2943,8 @@
    "duzeltme": "onar",
    "kurgu": "KG5",
    "baglam_alani": "",
-   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G38.png"
   },
   {
    "no": 79,
@@ -2919,7 +2972,7 @@
    },
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
    "surum": 4,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G39.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_G39.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8212_G39",
@@ -2931,7 +2984,8 @@
    "duzeltme": "onar",
    "kurgu": "KG16",
    "baglam_alani": "",
-   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G39.png"
   },
   {
    "no": 80,
@@ -2953,7 +3007,7 @@
    "veri": "",
    "sonuc": "1: 5(x + 20) = 5x + 100. 2: 5x. Fark 100 m².",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/080_belge.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S80.png",
    "cizim": {
     "tur": "belge",
     "tarif": "gorseller/080_belge.svg",
@@ -2971,7 +3025,8 @@
     "A": "Kenarlar arasındaki 20 m'lik farkı 5 ile çarpmaz.",
     "C": "Eklenen uzunluk aynı olduğu için alan artışını da aynı sanır.",
     "D": "Uzun kenarı uzatmanın her zaman daha çok alan kazandırdığını sanır."
-   }
+   },
+   "gorsel_2b": "gorseller/080_belge.svg"
   },
   {
    "no": 81,
@@ -2993,7 +3048,7 @@
    "veri": "",
    "sonuc": "Uzunluk x + 1 + 2x + 3 = 3x + 4 m. 3x(3x + 4) = 9x² + 12x TL.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/081_belge.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S81.png",
    "cizim": {
     "tur": "belge",
     "tarif": "gorseller/081_belge.svg",
@@ -3011,7 +3066,8 @@
     "A": "3x'i yalnız ilk terimle çarpar.",
     "B": "3x · 3x çarpımında katsayıları çarpmaz.",
     "D": "Metre fiyatı ile uzunluğu toplar."
-   }
+   },
+   "gorsel_2b": "gorseller/081_belge.svg"
   },
   {
    "no": 82,
@@ -3065,7 +3121,7 @@
    "veri": "",
    "sonuc": "(g + 1)(g + 7) = g² + 7g + g + 7 = g² + 8g + 7. g = 8 için 9 · 15 = 135.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/083_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S83.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/083_tablo.svg",
@@ -3083,42 +3139,44 @@
     "B": "Çapraz öteki iki günün, g ile g + 8'in çarpımını yazar.",
     "C": "g · 7 ve 1 · g çarpımlarını yazmaz.",
     "D": "1 ile 7'nin toplamı ile çarpımını yer değiştirir."
-   }
+   },
+   "gorsel_2b": "gorseller/083_tablo.svg"
   },
   {
    "no": 84,
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
-   "surum": 4,
+   "surum": 5,
    "eski_no": 84,
    "kaynak": "Program M.8.2.1.2 · Cebirsel ifadelerin çarpımını yapar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
-   "kurgu": "KG16",
-   "kalip": "görselli+bağlam",
-   "zorluk": "kolay",
+   "kurgu": "KG15",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "baglam": true,
    "baglam_alani": "hediye paketi",
    "kok_tipi": "olumlu",
    "uyaran": "görsel",
-   "kok": "Yan yüzleri dikdörtgen olan bir hediye paketinin fotoğraftaki ön yüzüne, 4 eş kare etiket yan yana hiç boşluk kalmadan yapıştırılınca ön yüz tam kaplanıyor. Bir etiketin kenarı 2x cm'dir.\n\nÖn yüzün alanı kaç cm²'dir?",
-   "ilke": "Etiketin alanı 2x · 2x = 4x²'dir.",
+   "kok": "Hediye paketinin fotoğraftaki ön yüzüne, 4 eş kare etiket yan yana hiç boşluk kalmadan yapıştırılınca ön yüz tam kaplanıyor. Bir etiketin kenarı 2x cm'dir. Her etiketin ortasında, kenarı x cm olan kare biçimli bir baskı vardır.\n\nÖn yüzün baskısız kalan alanı kaç cm²'dir?",
+   "ilke": "İki ifade çarpılırken birincinin her terimi ikincinin her terimiyle çarpılır, sonra benzer terimler birleştirilir.",
    "veri": "",
-   "sonuc": "4 · 4x² = 16x² cm². Kenarlarla: 8x · 2x = 16x².",
+   "sonuc": "Bir etiketin alanı (2x)<sup>2</sup> = 4x<sup>2</sup>, baskının alanı x<sup>2</sup>'dir. Bir etikette 3x<sup>2</sup> baskısız kalır. 4 · 3x<sup>2</sup> = 12x<sup>2</sup> bulunur.",
    "gorsel_islev": "Öğrenci etiketlerin tek sıra hâlinde dizildiğini görselde doğrular.",
    "gorsel": "gorseller/M8212_T084.png",
    "gorsel_istem": "A long low gift box seen straight from the front, its front face completely covered by exactly 4 identical square labels side by side in one row, in four different pastel colours, with a small ribbon bow on top. Labels are blank.",
    "secenekler": [
-    "8x",
-    "16x²",
-    "8x²",
-    "16x"
+    "4x<sup>2</sup>",
+    "12x<sup>2</sup>",
+    "15x<sup>2</sup>",
+    "20x<sup>2</sup>"
    ],
    "cevap": "B",
    "celdiriciler": {
-    "A": "Uzun kenarı bulup alan diye yazar.",
-    "C": "2x · 2x çarpımını 2x² alır: 4 · 2x².",
-    "D": "2x · 2x çarpımını 4x alır: 4 · 4x."
-   }
+    "A": "(2x)<sup>2</sup> yerine 2x<sup>2</sup> alır: 4 · (2x<sup>2</sup> − x<sup>2</sup>).",
+    "C": "Dört baskı yerine yalnız bir baskı çıkarır.",
+    "D": "Baskıların alanını çıkarmak yerine ekler."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 85,
@@ -3140,7 +3198,7 @@
    "veri": "",
    "sonuc": "Doğu − Batı = (x + 4) · 2 = 2x + 8. Kuzey (x − 2)(x + 4) = x² + 2x − 8. Batı x² + 4x; Kuzey en azdır.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/085_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S85.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/085_tablo.svg",
@@ -3158,7 +3216,8 @@
     "A": "(x + 2)(x + 4) − x(x + 4) farkını hesaplamaz.",
     "B": "(x − 2)(x + 4)'ü (x − 2)(x + 2) gibi açıp x² − 4 bulur, III'ü denetlemez.",
     "D": "Yalnız ilk iki tribünü hesaplar, Kuzey'le ilgili yargıları doğru varsayar."
-   }
+   },
+   "gorsel_2b": "gorseller/085_tablo.svg"
   },
   {
    "no": 86,
@@ -3212,7 +3271,7 @@
    "veri": "",
    "sonuc": "Salon 22 · 14 = 308, mutfak 12 · 13 = 156, koridor 8 · 35 = 280 dm².",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/087_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S87.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/087_tablo.svg",
@@ -3230,7 +3289,8 @@
     "A": "Alanları büyükten küçüğe yazar.",
     "B": "Koridorun uzun kenarı en büyük olduğu için onu en sona koyar.",
     "C": "Kısa kenarı en küçük olan koridoru en küçük alanlı sanır."
-   }
+   },
+   "gorsel_2b": "gorseller/087_tablo.svg"
   },
   {
    "no": 88,
@@ -3284,7 +3344,7 @@
    "veri": "",
    "sonuc": "Taban x² + 6x, süs 6 dm². 2(x² + 6x − 6) = 2x² + 12x − 12 kg.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/089_belge.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S89.png",
    "cizim": {
     "tur": "belge",
     "tarif": "gorseller/089_belge.svg",
@@ -3302,7 +3362,8 @@
     "A": "1 dm² için 2 kg gerektiğini unutur.",
     "C": "x · 6 çarpımını hesaba katmaz.",
     "D": "Süs bölümünün alanını 2 ile çarpmadan çıkarır."
-   }
+   },
+   "gorsel_2b": "gorseller/089_belge.svg"
   },
   {
    "no": 90,
@@ -3356,7 +3417,7 @@
    "veri": "",
    "sonuc": "x = 2: 24 ÷ 4 = 6; x = 3: 35 ÷ 5 = 7. x + 4 ikisini de verir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/091_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S91.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/091_tablo.svg",
@@ -3374,7 +3435,8 @@
     "A": "x = 2 için bulduğu 6'yı doğrudan sabit terim yapar; x = 2 için 8 çıkar.",
     "B": "Yalnız x = 3'e göre dener; 5 · 7 = 35 ama x = 2 için 4 · 5 = 20'dir.",
     "C": "Yalnız x = 2 ile sınar; x = 3 için 5 · 9 = 45 çıkar."
-   }
+   },
+   "gorsel_2b": "gorseller/091_tablo.svg"
   },
   {
    "no": 92,
@@ -3428,7 +3490,7 @@
    "veri": "",
    "sonuc": "2(x + 3 + x + 4) = 4x + 14 ve (x + 3)(x + 4) = x² + 7x + 12.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/093_belge.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S93.png",
    "cizim": {
     "tur": "belge",
     "tarif": "gorseller/093_belge.svg",
@@ -3446,7 +3508,8 @@
     "A": "Çevreyi tutturur ama alanı 8x + 12 bulunur, x² içermez.",
     "C": "Çevreyi tutturur ama alanın sabit terimini denetlemez; 6 çıkar.",
     "D": "Sabit terimi 12 bulur, çevreyi denetlemez; çevre 4x + 16 olur."
-   }
+   },
+   "gorsel_2b": "gorseller/093_belge.svg"
   },
   {
    "no": 94,
@@ -3468,7 +3531,7 @@
    "veri": "",
    "sonuc": "(x − 7)(x + 2) = x² + 2x − 7x − 14 = x² − 5x − 14. Ada ve Can'ınki buna eşdeğerdir; Bora x'li terimde yanlıştır.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/094_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S94.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/094_tablo.svg",
@@ -3486,7 +3549,8 @@
     "A": "Terim sırası farklı olduğu için ilk sonucu yanlış sayar.",
     "B": "−7x ile 2x'in toplamını −9x kabul eder.",
     "D": "Çarpanların yer değiştirmesinin sonucu değiştirdiğini sanır."
-   }
+   },
+   "gorsel_2b": "gorseller/094_tablo.svg"
   },
   {
    "no": 95,
@@ -3508,7 +3572,7 @@
    "veri": "",
    "sonuc": "3x(x + 4) = 3x² + 12x. Sürülen 2x² + 9x. Kalan x² + 3x dam².",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/095_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S95.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/095_tablo.svg",
@@ -3526,7 +3590,8 @@
     "A": "İkinci gün sürülen bölümdeki x'li terimi hesaba katmaz.",
     "B": "Sürülenleri çıkarmak yerine tarlanın alanına ekler.",
     "C": "12x − 9x yerine 9x − 12x hesaplar."
-   }
+   },
+   "gorsel_2b": "gorseller/095_tablo.svg"
   },
   {
    "no": 96,
@@ -3563,37 +3628,38 @@
   {
    "no": 97,
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
-   "surum": 4,
+   "surum": 5,
    "eski_no": 97,
    "kaynak": "Program M.8.2.1.2 · Cebirsel ifadelerin çarpımını yapar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
    "kurgu": "KG15",
-   "kalip": "görselli+bağlam",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "kitap dolabı",
+   "baglam_alani": "kitap dolapları",
    "kok_tipi": "olumlu",
    "uyaran": "görsel",
-   "kok": "Kütüphanenin yeni bölümüne fotoğraftaki dolaptan x tane alınacaktır. Dolabın her rafına x + 9 kitap konabiliyor.\n\nYeni bölüme en çok kaç kitap yerleştirilebilir?",
-   "ilke": "Raf sayısı 5 · x'tir.",
+   "kok": "Kütüphanenin yeni bölümüne fotoğraftaki dolaptan x tane alınması planlanmıştır. Dolabın her rafına x + 9 kitap konabiliyor. Bütçe yetmediği için dolapların 2'si alınmıyor.\n\nYeni bölüme en çok kaç kitap yerleştirilebilir?",
+   "ilke": "İki ifade çarpılırken birincinin her terimi ikincinin her terimiyle çarpılır, sonra benzer terimler birleştirilir.",
    "veri": "",
-   "sonuc": "5x(x + 9) = 5x² + 45x kitap.",
+   "sonuc": "Dolapta 5 raf vardır; x − 2 dolapta 5(x − 2) raf olur. 5(x − 2)(x + 9) = 5(x<sup>2</sup> + 7x − 18) = 5x<sup>2</sup> + 35x − 90 bulunur.",
    "gorsel_islev": "Öğrenci dolaptaki raf sayısını yalnız görselden alır.",
    "gorsel": "gorseller/M8212_T097.png",
    "gorsel_istem": "A tall empty bookcase seen straight from the front with exactly 5 open horizontal shelf compartments stacked vertically, single column, no books, light wood, plain wall.",
    "secenekler": [
-    "5x² + 45x",
-    "5x² + 9",
-    "5x + 45",
-    "x² + 9x"
+    "5x<sup>2</sup> + 35x − 90",
+    "5x<sup>2</sup> + 45x − 2",
+    "5x<sup>2</sup> + 55x + 90",
+    "5x<sup>2</sup> + 7x − 18"
    ],
    "cevap": "A",
    "celdiriciler": {
-    "B": "5x'i yalnız x ile çarpar.",
-    "C": "Yalnız bir dolaptaki kitapları hesaplar.",
-    "D": "Bir dolapta 5 raf olduğunu hesaba katmaz."
-   }
+    "B": "2 dolap yerine yalnız 2 kitap çıkarır.",
+    "C": "Dolap sayısını 2 azaltmak yerine 2 artırır.",
+    "D": "5 ile yalnız ilk terimi çarpar."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 98,
@@ -3615,7 +3681,7 @@
    "veri": "",
    "sonuc": "Gazete 40 · 25 = 1000, dergi 30 · 35 = 1050, broşür 22 · 43 = 946.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/098_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S98.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/098_tablo.svg",
@@ -3633,39 +3699,41 @@
     "A": "2x katsayısına bakıp gazetedeki 40 satırı yeterli sayar.",
     "C": "Kenarların toplamı eşit olunca çarpımların da eşit olduğunu sanır.",
     "D": "Satırındaki harf sayısı en çok olan yayını seçer."
-   }
+   },
+   "gorsel_2b": "gorseller/098_tablo.svg"
   },
   {
    "no": 99,
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
-   "surum": 4,
+   "surum": 5,
    "eski_no": 99,
    "kaynak": "Program M.8.2.1.2 · Cebirsel ifadelerin çarpımını yapar. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K8",
    "kurgu": "KG4",
-   "kalip": "",
-   "zorluk": "kolay",
-   "baglam": false,
-   "baglam_alani": "",
+   "kalip": "bağlam",
+   "zorluk": "orta",
+   "baglam": true,
+   "baglam_alani": "değer vererek denetleme",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "5x · (2x − 1) çarpımını zihinden yapan Lale, x = 2 vererek sonucunu denetliyor.\n\nLale'nin sonucu doğruysa denetimde hangi değeri bulması gerekir?",
-   "ilke": "Çarpım ve sonucu, x'in aynı değeri için eşit olmalıdır.",
+   "kok": "Lale, 5x · (2x − 1) çarpımını zihinden yapıp sonucu 10x<sup>2</sup> − x olarak yazıyor. Denetlemek için hem çarpımda hem de yazdığı sonuçta x yerine 2 koyuyor ve iki değerin farklı çıktığını görüyor.\n\nBu iki değer arasındaki fark kaçtır?",
+   "ilke": "İki ifade çarpılırken birincinin her terimi ikincinin her terimiyle çarpılır, sonra benzer terimler birleştirilir.",
    "veri": "",
-   "sonuc": "5 · 2 · (4 − 1) = 30. Açılım 10x² − 5x = 40 − 10 = 30.",
+   "sonuc": "Çarpımın değeri 10 · 3 = 30'dur. Yazılan sonucun değeri 10 · 4 − 2 = 38'dir. Fark 38 − 30 = 8 olur.",
    "secenekler": [
-    "10",
-    "19",
-    "30",
-    "39"
+    "2",
+    "4",
+    "8",
+    "38"
    ],
    "cevap": "C",
    "celdiriciler": {
-    "A": "5x² − 5x bulur: 20 − 10 = 10.",
-    "B": "x² yerine x yazar: 10 · 2 − 1 = 19.",
-    "D": "Yalnız ilk terimi çarpar: 10 · 4 − 1 = 39."
-   }
+    "A": "Yazılan sonucu çarpım yerine 10x<sup>2</sup> = 40 ile karşılaştırır.",
+    "B": "x yerine 2 değil, 1 koyar: 9 − 5.",
+    "D": "Fark yerine yazılan sonucun değerini verir."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 100,
@@ -3719,7 +3787,7 @@
    "veri": "",
    "sonuc": "Eksik parça x · (−5) = −5x. 2x² − 5x + 8x − 20 = 2x² + 3x − 20.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/101_belge.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S101.png",
    "cizim": {
     "tur": "belge",
     "tarif": "gorseller/101_belge.svg",
@@ -3737,7 +3805,8 @@
     "A": "Parçayı doğru bulur ama toplarken 5x ekler.",
     "B": "5 ile x'i çarpmak yerine yalnız x'i yazar.",
     "C": "−5'in işaretini almadan x ile çarpar."
-   }
+   },
+   "gorsel_2b": "gorseller/101_belge.svg"
   },
   {
    "no": 102,
@@ -3823,7 +3892,7 @@
    "veri": "",
    "sonuc": "10x(6x + 12) = 60x² + 120x. 10x ÷ x = 10, (6x + 12) ÷ (x + 2) = 6; 10 · 6 = 60 mıknatıs.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/104_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S104.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/104_tablo.svg",
@@ -3841,7 +3910,8 @@
     "A": "Mıknatısları sayarken yalnız sabit sayıların çarpımına (10 · 12) bakar.",
     "B": "Kapağın alanında 10x'i 12 ile çarpmaz.",
     "D": "Kenarları ve kat sayılarını çarpmak yerine toplar."
-   }
+   },
+   "gorsel_2b": "gorseller/104_tablo.svg"
   },
   {
    "no": 105,
@@ -3959,7 +4029,7 @@
    "veri": "",
    "sonuc": "(2n + 1)(2n + 1) = 4n² + 4n + 1; n(n + 1) = n² + n. Fark 3n² + 3n + 1. n = 1: 9 − 2 = 7.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/108_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S108.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/108_tablo.svg",
@@ -3977,7 +4047,8 @@
     "A": "Karenin alanını 4n² + 1 alır: 4n² + 1 − n² − n.",
     "C": "Ortadaki 4n ile −n terimlerini yazmaz.",
     "D": "Beyaz bölgeyi çıkarmadan karenin alanını yazar."
-   }
+   },
+   "gorsel_2b": "gorseller/108_tablo.svg"
   },
   {
    "no": 109,
@@ -3999,7 +4070,7 @@
    "veri": "",
    "sonuc": "En x + 2, boy bunun 3 katından 1 eksik: 3x + 5. Alan (x + 2)(3x + 5) = 3x² + 11x + 10.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/109_belge.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S109.png",
    "cizim": {
     "tur": "belge",
     "tarif": "gorseller/109_belge.svg",
@@ -4017,7 +4088,8 @@
     "A": "Boyun eniyle ilişkisi, en bilinmeden yeterli sanılır.",
     "B": "Camın kalınlığını kenar uzunluğu sanır.",
     "D": "Kalınlık ile camın yaşından alan bulunabileceğini düşünür."
-   }
+   },
+   "gorsel_2b": "gorseller/109_belge.svg"
   },
   {
    "no": 110,
@@ -4071,7 +4143,7 @@
    "veri": "",
    "sonuc": "3x(2x + 4) = 6x² + 12x. (x − 1)(x + 3) = x² + 2x − 3. Fark 5x² + 10x + 3.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/111_belge.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S111.png",
    "cizim": {
     "tur": "belge",
     "tarif": "gorseller/111_belge.svg",
@@ -4089,7 +4161,8 @@
     "B": "Mermer alanındaki −3'ü çıkarırken işaretini değiştirmez.",
     "C": "Mermer bölümü meydandan hiç çıkarmaz.",
     "D": "Mermer alanındaki 2x'i çıkarmak yerine ekler."
-   }
+   },
+   "gorsel_2b": "gorseller/111_belge.svg"
   },
   {
    "no": 112,
@@ -4239,7 +4312,7 @@
    "veri": "",
    "sonuc": "K: 2x² + 2x, L: x² + 4x, M: 2x² + 4x, N: 2x² + 6x. K + M = 4x² + 6x.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/116_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_S116.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/116_tablo.svg",
@@ -4257,7 +4330,8 @@
     "B": "x'li terimlerin toplamını 6x bulur, x² terimlerini (3x²) denetlemez.",
     "C": "2x² + x² toplamını 4x² sanır, x'li terimlere bakmaz.",
     "D": "x² terimlerinin toplamını 4x² bulur, x'li terimleri (8x) denetlemez."
-   }
+   },
+   "gorsel_2b": "gorseller/116_tablo.svg"
   },
   {
    "no": 117,
@@ -4285,7 +4359,7 @@
    },
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
    "surum": 4,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G42.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_G42.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "M8212_G42",
@@ -4297,7 +4371,8 @@
    "duzeltme": "onar",
    "kurgu": "KG6",
    "baglam_alani": "",
-   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G42.png"
   },
   {
    "no": 118,
@@ -4325,7 +4400,7 @@
    },
    "ogrenme_ciktisi": "M.8.2.1.2 Cebirsel ifadelerin çarpımını yapar.",
    "surum": 4,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G41.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/yeni/M8212_G41.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "M8212_G41",
@@ -4337,7 +4412,8 @@
    "duzeltme": "onar",
    "kurgu": "KG7",
    "baglam_alani": "",
-   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır."
+   "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.2.1.2/M8212_G41.png"
   },
   {
    "no": 119,

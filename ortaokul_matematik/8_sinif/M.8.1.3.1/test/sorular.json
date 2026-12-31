@@ -10,30 +10,30 @@
   {
    "no": 1,
    "mantik": "K7",
-   "kalip": "görselli",
-   "zorluk": "kolay",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Nehir, birim kareleri birleştirerek her adımda bir kenarı 1 birim uzayan kareler oluşturuyor ve altlarına birim kare sayılarını yazıyor.\n\nNehir'in çizeceği sıradaki iki karenin birim kare sayıları aşağıdakilerin hangisinde verilmiştir?",
+   "kok": "Nehir, birim kareleri birleştirerek her adımda bir kenarı 1 birim uzayan kareler oluşturuyor ve altlarına kullandığı birim kare sayılarını yazıyor. Çizimdeki beş kareyi bitirdikten sonra aynı kurala uyarak iki kare daha yapıyor.\n\nNehir yedi karenin tamamı için toplam kaç birim kare kullanır?",
    "secenekler": [
-    "30, 36",
-    "35, 48",
-    "36, 49",
-    "36, 64"
+    "85",
+    "91",
+    "140",
+    "204"
    ],
    "cevap": "C",
-   "ilke": "Kenarı n olan kare n<sup>2</sup> birim kareden oluşur.",
+   "ilke": "Bir doğal sayının kendisiyle çarpımı tam kare sayıdır; tam karenin karekökü o doğal sayıdır.",
    "veri": "",
-   "sonuc": "Kenarlar 6 ve 7 olur: 6<sup>2</sup> = 36, 7<sup>2</sup> = 49.",
+   "sonuc": "6. kare 36, 7. kare 49 birim karedir. 1 + 4 + 9 + 16 + 25 + 36 + 49 = 140 bulunur.",
    "celdiriciler": {
-    "A": "Sayıları 5'er artıran öğrenci bunu seçer.",
-    "B": "Farkı 11 ve 13 sanan öğrenci bunu seçer.",
-    "D": "Bir kareyi atlayan öğrenci bunu seçer."
+    "A": "Yalnız yeni yapılan iki kareyi toplar: 36 + 49 = 85.",
+    "B": "Yalnız ilk altı kareyi toplar, 49'u eklemez.",
+    "D": "Sekizinci kareyi de yapılmış sayar: 140 + 64 = 204."
    },
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
-   "surum": 3,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G01.png",
+   "surum": 4,
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_G01.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8131_G01",
@@ -41,28 +41,32 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG14",
+   "baglam_alani": "birim karelerle örüntü",
+   "uzatma": "2026-12-23",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G01.png"
   },
   {
    "no": 2,
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
-   "kurgu": "KG15",
-   "kalip": "görselli+bağlam",
-   "zorluk": "kolay",
+   "kurgu": "KG6",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "sera",
+   "baglam_alani": "fide tablaları",
    "kok_tipi": "olumlu",
    "uyaran": "tablo",
-   "kok": "Seracı Hatice, dört kare biçimli fide tablasının etiketlerini tabloya geçiriyor. Tablaların her birinde fideler, satır sayısı sütun sayısına eşit olacak biçimde dizilidir.\n\nHangi tablanın bir satırında 11 fide vardır?",
-   "ilke": "Kare biçimli dizilişte bir satırdaki fide sayısı, toplam sayının kareköküdür.",
+   "kok": "Seracı Hatice, dört kare biçimli fide tablasındaki fide sayılarını tabloya geçiriyor. Tablaların her birinde satır sayısı sütun sayısına eşittir. Hatice bir tabladan bir tam satır ile bir tam sütun fideyi satınca geriye 144 fide kalıyor.\n\nHatice hangi tabladan satış yapmıştır?",
+   "ilke": "Bir doğal sayının kendisiyle çarpımı tam kare sayıdır; tam karenin karekökü o doğal sayıdır.",
    "veri": "",
-   "sonuc": "11 · 11 = 121 ve √121 = 11 olduğundan bir satırında 11 fide olan tabla biber tablasıdır.",
+   "sonuc": "Kalan 144 fide 12 satır, 12 sütundur. Önceki tabla 13 satır ve 13 sütundur: 13 · 13 = 169, yani Kabak tablasıdır.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/002_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_S2.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/002_tablo.svg",
@@ -71,16 +75,18 @@
    },
    "secenekler": [
     "Marul",
-    "Kabak",
+    "Biber",
     "Domates",
-    "Biber"
+    "Kabak"
    ],
    "cevap": "D",
    "celdiriciler": {
-    "A": "Bir satırdaki 10 fideyi 11 sayar; 10 · 10 = 100 sağlamasını yapmaz.",
-    "B": "√169 = 13 yerine 11 yazar; 11 · 11 = 121 sağlamasını yapmaz.",
-    "C": "Tabladaki 144 fidenin karekökünü 11 sanır; oysa √144 = 12'dir."
-   }
+    "A": "Satır ile sütunu 12'den çıkarır, 10 · 10 = 100 bulur.",
+    "B": "Satıştan önceki kenarın bir eksik olduğunu düşünür: 11 · 11 = 121.",
+    "C": "Satıştan sonra kalan 144 fideyi ilk sayı sanır."
+   },
+   "uzatma": "2026-12-23",
+   "gorsel_2b": "gorseller/002_tablo.svg"
   },
   {
    "no": 3,
@@ -108,7 +114,7 @@
    },
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
    "surum": 3,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G03.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_G03.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8131_G03",
@@ -116,35 +122,36 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "onar",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G03.png"
   },
   {
    "no": 4,
    "mantik": "K5",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Defterine n, n² ve √(n²) satırlarından oluşan bir tablo çizen Mira, bazı hücreleri boş bırakıp yerlerine soru işareti koymuştur.\n\nTablonun 7, 10 ve 12 bulunan sütunlarındaki soru işaretlerine sırasıyla hangi sayılar gelmelidir?",
+   "kok": "Mira defterine n, n<sup>2</sup> ve √(n<sup>2</sup>) satırlarından oluşan bir tablo çiziyor; bazı hücreleri boş bırakıp yerlerine soru işareti koyuyor. Sonra tablonun sağına yeni bir sütun ekliyor. Yeni sütuna yazdığı üç sayının toplamı 99 oluyor.\n\nYeni sütunda n kaçtır?",
    "secenekler": [
-    "49; 10; 144",
-    "14; 10; 144",
-    "49; 50; 144",
-    "49; 10; 24"
+    "9",
+    "10",
+    "11",
+    "33"
    ],
    "cevap": "A",
-   "ilke": "√(n<sup>2</sup>) = n ve n<sup>2</sup> = n · n'dir.",
+   "ilke": "Karesi verilen pozitif sayıyı bulma işlemine karekök alma denir.",
    "veri": "",
-   "sonuc": "7<sup>2</sup> = 49; n<sup>2</sup> = 100 ise n = 10; 12<sup>2</sup> = 144.",
+   "sonuc": "√(n<sup>2</sup>) = n olduğundan toplam n + n<sup>2</sup> + n olur. n = 9 için 9 + 81 + 9 = 99 bulunur.",
    "celdiriciler": {
-    "B": "Kareyi 2 ile çarpma sanan öğrenci bunu seçer.",
-    "C": "100'ü 2'ye bölen öğrenci bunu seçer.",
-    "D": "12'nin karesini 12 · 2 sanan öğrenci bunu seçer."
+    "B": "Yalnız n<sup>2</sup> satırına bakıp 99'a yakın 100 sayısını alır.",
+    "C": "n değerlerini eklemek yerine çıkarır: 121 − 11 − 11 = 99.",
+    "D": "Toplamı üç satıra eşit böler: 99 ÷ 3 = 33."
    },
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
-   "surum": 3,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G04.png",
+   "surum": 4,
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_G04.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8131_G04",
@@ -152,7 +159,11 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG6",
+   "baglam_alani": "sayı tablosu",
+   "uzatma": "2026-12-23",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G04.png"
   },
   {
    "no": 5,
@@ -173,7 +184,7 @@
    "veri": "",
    "sonuc": "Çınar: √81 = 9 ve 9 ≤ 10, dizilir. Meşe: √100 = 10 > 9, sığmaz. 72 ve 90 tam kare değildir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/005_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_S5.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/005_tablo.svg",
@@ -191,7 +202,8 @@
     "A": "√100 = 10 kişilik sıranın 9 kişilik sahneye sığmadığını gözden kaçırır.",
     "B": "90 sayısını 9 · 10 biçiminde yazıp tam kare sayar.",
     "C": "72'yi tam kare sanır; 8 · 9 = 72 satır ve sütunu eşit değildir."
-   }
+   },
+   "gorsel_2b": "gorseller/005_tablo.svg"
   },
   {
    "no": 6,
@@ -212,7 +224,7 @@
    "veri": "",
    "sonuc": "Tel uzunluğu 1560 ÷ 30 = 52 m'dir. Kenar 52 ÷ 4 = 13 m, alan 13² = 169 m² olur.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/006_belge.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_S6.png",
    "cizim": {
     "tur": "belge",
     "tarif": "gorseller/006_belge.svg",
@@ -230,35 +242,36 @@
     "A": "Telin metresini ikiye bölüp 52 ÷ 2 = 26 yazar.",
     "B": "Çevre uzunluğunu alan sanıp 52 yazar.",
     "D": "Çevreyi kenar sanarak 52 · 52 = 2704 bulur."
-   }
+   },
+   "gorsel_2b": "gorseller/006_belge.svg"
   },
   {
    "no": 7,
    "mantik": "K4",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir ahşap ustası, kenar uzunluğu 40 cm olan kare biçimli satranç tahtasını eş karelere ayırarak boyuyor.\n\nTahtadaki küçük karelerden birinin alanı kaç cm²'dir?",
+   "kok": "Bir ahşap ustası, kenar uzunluğu 40 cm olan kare biçimli satranç tahtasını eş karelere ayırarak iki renge boyuyor. Sonra tahtanın yalnız en dış sırasında bulunan koyu renkli kareleri altın yaldızla kaplıyor.\n\nYaldızla kaplanan toplam alan kaç cm²'dir?",
    "secenekler": [
-    "5",
-    "6,25",
-    "25",
-    "64"
+    "70",
+    "300",
+    "350",
+    "400"
    ],
    "cevap": "C",
-   "ilke": "Bir kenardaki kare sayısı √64 = 8'dir.",
+   "ilke": "Alanı bilinen karenin kenar uzunluğu, alanın kareköküne eşittir.",
    "veri": "",
-   "sonuc": "Bir kenarda 8 kare; küçük karenin kenarı 40 ÷ 8 = 5 cm, alanı 5<sup>2</sup> = 25 cm².",
+   "sonuc": "Küçük karenin kenarı 40 ÷ 8 = 5 cm, alanı 25 cm²'dir. En dışta 28 kare, bunların 14'ü koyudur: 14 · 25 = 350 cm².",
    "celdiriciler": {
-    "A": "Kenarı bulup alanı hesaplamayan öğrenci bunu bulur.",
-    "B": "40'ı 64'e bölüp kenar sanan öğrenci bunu bulur.",
-    "D": "Kare sayısını alan sanan öğrenci bunu bulur."
+    "A": "Küçük karenin alanı yerine kenarını kullanır: 14 · 5 = 70.",
+    "B": "Köşelerdeki kareleri saymaz, 12 koyu kare bulur: 12 · 25.",
+    "D": "Köşelerdeki kareleri iki kez sayar: 32 ÷ 2 = 16 koyu kare."
    },
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
-   "surum": 3,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G07.png",
+   "surum": 4,
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_G07.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8131_G07",
@@ -266,28 +279,32 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "satranç tahtası",
+   "uzatma": "2026-12-23",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G07.png"
   },
   {
    "no": 8,
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K12",
    "kurgu": "KG14",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
-   "baglam": false,
-   "baglam_alani": "",
+   "baglam": true,
+   "baglam_alani": "tek sayıların toplamı",
    "kok_tipi": "olumlu",
    "uyaran": "tablo",
-   "kok": "Aras, tek sayıları 1'den başlayarak sırayla topluyor ve sonuçları tabloya yazıyor. Tablodaki ilişki hep aynı biçimde sürüyor.\n\nToplamın 144 olması için kaç tane tek sayı toplanmalıdır?",
-   "ilke": "1'den başlayan ilk n tek sayının toplamı n²'dir.",
+   "kok": "Aras, tek sayıları 1'den başlayarak sırayla topluyor ve sonuçları tabloya yazıyor. Tablodaki ilişki hep aynı biçimde sürüyor. Aras, bulduğu toplam 200'den büyük olmayacak biçimde toplamaya devam ediyor.\n\nAras en çok kaç tane tek sayı toplayabilir?",
+   "ilke": "Bir doğal sayının kendisiyle çarpımı tam kare sayıdır; tam karenin karekökü o doğal sayıdır.",
    "veri": "",
-   "sonuc": "Tabloda 2 sayı → 4, 3 sayı → 9, 4 sayı → 16 olduğundan toplam, terim sayısının karesidir. √144 = 12 tek sayı toplanır.",
+   "sonuc": "n tane tek sayının toplamı n · n olur. 14 · 14 = 196 < 200 ve 15 · 15 = 225 > 200 olduğundan en çok 14 sayı toplanır.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/008_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_S8.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/008_tablo.svg",
@@ -295,17 +312,19 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "secenekler": [
-    "12",
-    "23",
-    "72",
-    "144"
+    "14",
+    "15",
+    "27",
+    "100"
    ],
    "cevap": "A",
    "celdiriciler": {
-    "B": "Toplanan son tek sayı olan 23'ü terim sayısı sanır.",
-    "C": "144'ün yarısını alır; toplam terim sayısının 2 katı sanır.",
-    "D": "Toplamı doğrudan terim sayısı olarak yazar."
-   }
+    "B": "Toplamın 200'ü ilk kez geçtiği sayıyı alır: 225.",
+    "C": "Sayı adedi yerine en son eklenen tek sayıyı yazar.",
+    "D": "200'ün karekökü yerine yarısını alır."
+   },
+   "uzatma": "2026-12-23",
+   "gorsel_2b": "gorseller/008_tablo.svg"
   },
   {
    "no": 9,
@@ -388,7 +407,7 @@
    "veri": "",
    "sonuc": "1. adım verilen ifadeyi doğru yazar. 2. adımda karekökler ayrı ayrı alınmalıydı: 6 + 8 = 14 cm. Çevre 4 · 14 = 56 cm'dir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/011_belge.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_S11.png",
    "cizim": {
     "tur": "belge",
     "tarif": "gorseller/011_belge.svg",
@@ -406,12 +425,13 @@
     "A": "Çevre ile alanı karıştırıp kenarın karesini ister.",
     "B": "√(6²) + √(8²) ile √(6² + 8²) ifadelerini eşit sanır.",
     "C": "√(6²) işleminde karekökü yok sayıp 36 bulur."
-   }
+   },
+   "gorsel_2b": "gorseller/011_belge.svg"
   },
   {
    "no": 12,
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K2",
@@ -419,46 +439,47 @@
    "kalip": "bağlam",
    "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "tarla",
+   "baglam_alani": "tarla çevresine fidan",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Komşu iki çiftçinin tarlaları kare biçimindedir. Birinci tarlanın alanı 25 dönüm, ikincisinin alanı 100 dönümdür.\n\nİkinci tarlanın çevresi, birinci tarlanın çevresinin kaç katıdır?",
-   "ilke": "Alan 4 katına çıkarsa kenar ve çevre √4 = 2 katına çıkar.",
+   "kok": "Komşu iki çiftçinin tarlaları kare biçimindedir. Birinci tarlanın alanı 2500 m², ikincisinin alanı 10 000 m²'dir. Birinci çiftçi tarlasının çevresine eşit aralıklarla 60 fidan dikmiştir. İkinci çiftçi de kendi tarlasının çevresine aynı aralıklarla fidan dikecektir.\n\nİkinci çiftçiye kaç fidan gerekir?",
+   "ilke": "Alanı bilinen karenin kenar uzunluğu, alanın kareköküne eşittir.",
    "veri": "",
-   "sonuc": "Alanların karekökleri 5 ve 10 ile orantılıdır; kenarlar 2 kat olduğundan çevreler de 2 kattır.",
+   "sonuc": "Kenarlar √2500 = 50 m ve √10 000 = 100 m'dir. Çevre 2 katına çıkar; aynı aralıkla 60 · 2 = 120 fidan gerekir.",
    "secenekler": [
-    "2",
-    "4",
-    "5",
-    "10"
+    "120",
+    "180",
+    "240",
+    "300"
    ],
    "cevap": "A",
    "celdiriciler": {
-    "B": "Alanların oranını (100 ÷ 25) çevrelerin oranı sanır.",
-    "C": "Birinci tarlanın kenarı için bulduğu √25 = 5'i kat sayısı yazar.",
-    "D": "İkinci tarlanın kenarı için bulduğu √100 = 10'u kat sayısı yazar."
-   }
+    "B": "Alan farkını birinci alana böler, 3 kat bulur.",
+    "C": "Çevrenin de alan gibi 4 katına çıktığını sanır.",
+    "D": "İki alanın toplamını birinci alana böler, 5 kat bulur."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 13,
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K2",
-   "kurgu": "KG7",
-   "kalip": "görselli+bağlam",
-   "zorluk": "kolay",
+   "kurgu": "KG15",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "baglam": true,
    "baglam_alani": "hesap makinesi",
    "kok_tipi": "olumlu",
    "uyaran": "tablo",
-   "kok": "Telefonundaki hesap makinesinde √ tuşunu deneyen Beren, bastığı tuşları ve ekranda çıkan sonuçları not ediyor.\n\nBeren soru işaretli satırda hangi sayıyı girmiştir?",
-   "ilke": "Karekökü 18 olan sayı 18'in karesidir.",
+   "kok": "Telefonundaki hesap makinesinde √ tuşunu deneyen Beren, girdiği sayıları ve ekranda çıkan sonuçları tabloya not ediyor; bir sayıyı yazmayı unutuyor. Sonra tablonun ilk satırında girilen sayı ile unuttuğu sayıyı çarpıp √ tuşuna basıyor.\n\nEkranda hangi sayı görünür?",
+   "ilke": "Karesi verilen pozitif sayıyı bulma işlemine karekök alma denir.",
    "veri": "",
-   "sonuc": "18² = 18 · 18 = 324 olduğundan girilen sayı 324'tür.",
+   "sonuc": "Unutulan sayı 18 · 18 = 324'tür. √(64 · 324) = √20 736 = 144 bulunur; bu sayı 8 · 18 çarpımına da eşittir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/013_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_S13.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/013_tablo.svg",
@@ -466,45 +487,47 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "secenekler": [
-    "18",
-    "36",
-    "162",
-    "324"
+    "26",
+    "48",
+    "82",
+    "144"
    ],
    "cevap": "D",
    "celdiriciler": {
-    "A": "Ekrandaki sonucu girilen sayı sanır.",
-    "B": "Ekrandaki 18'i 2 ile çarpıp 36 bulur.",
-    "C": "18'i 9 ile çarpar; karesini alması gerektiğini görmez."
-   }
+    "A": "Kareköklerin çarpımı yerine toplamını alır: 8 + 18 = 26.",
+    "B": "Unutulan sayıyı 18'in 2 katı, yani 36 sanır: 8 · 6 = 48.",
+    "C": "Girilen 64 sayısı ile sonuç olan 18'i toplar."
+   },
+   "uzatma": "2026-12-23",
+   "gorsel_2b": "gorseller/013_tablo.svg"
   },
   {
    "no": 14,
    "mantik": "K6",
-   "kalip": "uzun şıklı+görselli",
-   "zorluk": "kolay",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Eşleştirme oyununda soldaki her karekök kartı, sağdaki sayı kartlarından değerine eşit olanla birleştiriliyor.\n\nHatasız oynayan bir oyuncunun eşleştirmesi aşağıdakilerden hangisidir?",
+   "kok": "Eşleştirme oyununda soldaki her karekök kartı, sağdaki sayı kartlarından değerine eşit olanla birleştiriliyor. Oyunun ikinci turunda, değerleri toplamı 29 olan iki karekök kartını bulan oyuncu puan kazanıyor.\n\nPuan kazandıran kart çiftleri hangileridir?",
    "secenekler": [
-    "√169 → 13; √225 → 14; √196 → 15; √256 → 16",
-    "√169 → 16; √225 → 13; √196 → 15; √256 → 14",
-    "√169 → 13; √225 → 16; √196 → 14; √256 → 15",
-    "√169 → 13; √225 → 15; √196 → 14; √256 → 16"
+    "√169 ile √225 ya da √196 ile √256",
+    "√169 ile √196 ya da √225 ile √256",
+    "√169 ile √256 ya da √225 ile √256",
+    "√169 ile √256 ya da √196 ile √225"
    ],
    "cevap": "D",
-   "ilke": "Her sayının karesi kök içindeki sayıya eşit olmalıdır.",
+   "ilke": "Karesi verilen pozitif sayıyı bulma işlemine karekök alma denir.",
    "veri": "",
-   "sonuc": "13<sup>2</sup> = 169, 14<sup>2</sup> = 196, 15<sup>2</sup> = 225, 16<sup>2</sup> = 256.",
+   "sonuc": "√169 = 13, √196 = 14, √225 = 15 ve √256 = 16'dır. 13 + 16 = 29 ve 14 + 15 = 29 bulunur.",
    "celdiriciler": {
-    "A": "196 ile 225'i karıştıran öğrenci bunu seçer.",
-    "B": "Kartları yan yana eşleştiren öğrenci bunu seçer.",
-    "C": "225 ile 256'yı karıştıran öğrenci bunu seçer."
+    "A": "√225 ile √256 değerlerini birbiriyle karıştırır.",
+    "B": "√196 ile √256 değerlerini birbiriyle karıştırır.",
+    "C": "√225 değerini 15 yerine 13 sanır."
    },
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
-   "surum": 3,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G14.png",
+   "surum": 4,
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_G14.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8131_G14",
@@ -512,7 +535,11 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "eşleştirme oyunu",
+   "uzatma": "2026-12-23",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G14.png"
   },
   {
    "no": 15,
@@ -540,7 +567,7 @@
    },
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
    "surum": 3,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G15.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_G15.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8131_G15",
@@ -548,35 +575,36 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "onar",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G15.png"
   },
   {
    "no": 16,
    "mantik": "K13",
-   "kalip": "görselli",
-   "zorluk": "kolay",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Matematik kulübünde Ali, Zeynep ve Can karekökle ilgili birer eşitlik ya da bilgi söylüyor (soldan sağa).\n\nHangi öğrencilerin söyledikleri doğrudur?",
+   "kok": "Matematik kulübünde soldan sağa Ali, Zeynep ve Can karekökle ilgili birer cümle söylüyor; cümlelerden biri yanlıştır. Öğretmen yanlış cümleyi düzelttirdikten sonra üç cümlede geçen 81, 64 ve 121 sayılarının kareköklerini toplatıyor.\n\nBulunan toplam kaçtır?",
    "secenekler": [
-    "Yalnız Ali",
-    "Ali ve Zeynep",
-    "Ali, Zeynep ve Can",
-    "Ali ve Can"
+    "17",
+    "19",
+    "20",
+    "28"
    ],
    "cevap": "D",
-   "ilke": "Karekök, karesi kök içindeki sayıyı veren sayıdır.",
+   "ilke": "Karesi verilen pozitif sayıyı bulma işlemine karekök alma denir.",
    "veri": "",
-   "sonuc": "√81 = 9 (Ali doğru). √64 = 8'dir, 32 değil (Zeynep yanlış). 121 = 11<sup>2</sup> (Can doğru).",
+   "sonuc": "√81 = 9 ve √121 = 11'dir. Zeynep yanılır; √64 = 8 olmalıdır. 9 + 8 + 11 = 28 bulunur.",
    "celdiriciler": {
-    "A": "121'in tam kare olduğunu bilmeyen öğrenci bunu seçer.",
-    "B": "Karekökü yarıya bölme sanan ve 121'i tam kare saymayan öğrenci bunu seçer.",
-    "C": "Karekökü yarıya bölme sanan öğrenci bunu seçer."
+    "A": "Can'ın sayısının karekökünü toplama katmaz: 9 + 8.",
+    "B": "Ali'nin sayısının karekökünü toplama katmaz: 8 + 11.",
+    "C": "Yalnız doğru cümlelerdeki sayıları kullanır: 9 + 11."
    },
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
-   "surum": 3,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G16.png",
+   "surum": 4,
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_G16.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8131_G16",
@@ -584,35 +612,39 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG4",
+   "baglam_alani": "matematik kulübü",
+   "uzatma": "2026-12-23",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G16.png"
   },
   {
    "no": 17,
    "mantik": "K9",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Çalışma kâğıdındaki dört ifadeden doğru olanların karşısına D, yanlış olanların karşısına Y yazılacaktır.\n\nKâğıt yukarıdan aşağıya hatasız doldurulduğunda hangi sıralama elde edilir?",
+   "kok": "Çalışma kâğıdındaki dört ifadeden doğru olanlar için D, yanlış olanlar için Y işaretlenecektir. Ece kâğıdı hatasız işaretliyor. Sonra son satırdaki eşitliği doğru yapmak için √100 ifadesindeki 100 yerine başka bir sayı yazıyor.\n\nİşaretlerin sırası ve Ece'nin yazdığı sayı hangisidir?",
    "secenekler": [
-    "D, Y, D, D",
-    "D, Y, D, Y",
-    "D, D, D, Y",
-    "Y, Y, D, Y"
+    "D, D, D, Y; 196",
+    "D, Y, D, Y; 196",
+    "D, Y, D, Y; 14",
+    "D, Y, Y, Y; 196"
    ],
    "cevap": "B",
-   "ilke": "Her ifade ayrı ayrı kontrol edilir.",
+   "ilke": "Karesi verilen pozitif sayıyı bulma işlemine karekök alma denir.",
    "veri": "",
-   "sonuc": "√100 = 10 (D); 50 tam kare değildir (Y); √(4<sup>2</sup>) = 4 (D); √36 + √64 = 6 + 8 = 14 ≠ 10 = √100 (Y).",
+   "sonuc": "50 tam kare değildir, √(4<sup>2</sup>) = 4'tür. √36 + √64 = 6 + 8 = 14 olur. 14 = √196 olduğundan 100 yerine 196 yazılır.",
    "celdiriciler": {
-    "A": "Kökleri toplayıp kök içlerini toplamakla aynı sanan öğrenci bunu seçer.",
-    "C": "50'yi tam kare sanan öğrenci bunu seçer.",
-    "D": "√100'ü 50 sanan öğrenci bunu seçer."
+    "A": "50 sayısını tam kare sayı sanır.",
+    "C": "Toplamı bulur ama kök içine karesini yazmayı unutur.",
+    "D": "√(4<sup>2</sup>) ifadesinin değerini 16 sanır."
    },
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
-   "surum": 3,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G17.png",
+   "surum": 4,
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_G17.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8131_G17",
@@ -620,35 +652,39 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG4",
+   "baglam_alani": "çalışma kâğıdı",
+   "uzatma": "2026-12-23",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G17.png"
   },
   {
    "no": 18,
    "mantik": "K12",
-   "kalip": "görselli",
-   "zorluk": "zor",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir bilgi yarışmasında en üstteki ifadeden başlanıyor; ifade doğruysa D, yanlışsa Y dalı izlenerek bir çıkışa varılıyor.\n\nBütün ifadeleri doğru değerlendiren yarışmacı kaç numaralı çıkışa ulaşır?",
+   "kok": "Bir bilgi yarışmasında en üstteki ifadeden başlanıyor; ifade doğruysa D, yanlışsa Y dalı izlenerek bir çıkışa varılıyor. Derya bütün ifadeleri doğru değerlendiriyor. Sarp ise yalnız ikinci ifadede yanılıyor.\n\nDerya ile Sarp'ın ulaştığı çıkışların numaraları toplamı kaçtır?",
    "secenekler": [
-    "1",
-    "2",
     "3",
-    "4"
+    "4",
+    "5",
+    "6"
    ],
    "cevap": "C",
-   "ilke": "Her adımda ulaşılan ifade değerlendirilir.",
+   "ilke": "Karesi verilen pozitif sayıyı bulma işlemine karekök alma denir.",
    "veri": "",
-   "sonuc": "√144 = 12 doğru → D. 80 tam kare değil → Y. √196 = 14 doğru → D → 3. çıkış.",
+   "sonuc": "Derya D, Y, D yoluyla 3'e ulaşır. Sarp D, D yolundan sonra √225 = 25 ifadesini yanlış bulup 2'ye ulaşır. 3 + 2 = 5 olur.",
    "celdiriciler": {
-    "A": "80'i tam kare sanıp √225 = 25'i doğru sanan öğrenci bunu bulur.",
-    "B": "80'i tam kare sanan öğrenci bunu bulur.",
-    "D": "√196 = 14'ü yanlış sanan öğrenci bunu bulur."
+    "A": "Yalnız Derya'nın ulaştığı çıkışı yazar.",
+    "B": "√225 = 25 ifadesini doğru sanır: 3 + 1 = 4.",
+    "D": "√196 = 14 ifadesini yanlış sanır: 4 + 2 = 6."
    },
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
-   "surum": 3,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G18.png",
+   "surum": 4,
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_G18.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8131_G18",
@@ -656,7 +692,11 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG5",
+   "baglam_alani": "bilgi yarışması",
+   "uzatma": "2026-12-23",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G18.png"
   },
   {
    "no": 19,
@@ -684,7 +724,7 @@
    },
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
    "surum": 3,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G19.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_G19.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8131_G19",
@@ -692,7 +732,8 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "onar",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G19.png"
   },
   {
    "no": 20,
@@ -713,7 +754,7 @@
    "veri": "",
    "sonuc": "A: √100 = 10 → 40 m. B: √225 = 15 → 60 m. C: √400 = 20 → 80 m. 80 = 2 · 40 ve (40 + 80) ÷ 2 = 60 olduğundan üçü de doğrudur.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/020_sutun.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_S20.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "gorseller/020_sutun.svg",
@@ -731,66 +772,68 @@
     "A": "Yalnız A'yı hesaplar, B ve C'nin kenarlarını alandan bulmaz.",
     "B": "B'nin çevresini 60 m bulur ama ortalamayla karşılaştırmaz.",
     "C": "A'nın çevresini 4 · 100 = 400 m sanıp I'i eler."
-   }
+   },
+   "gorsel_2b": "gorseller/020_sutun.svg"
   },
   {
    "no": 21,
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
-   "kurgu": "KG13",
+   "kurgu": "KG15",
    "kalip": "bağlam",
    "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "sergi",
+   "baglam_alani": "sergi panosu",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Bir müzede kare biçimli sergi panosuna eş kare fotoğraflar, boşluk kalmadan dizilecektir. Elde 90 fotoğraf vardır.\n\nPanonun tamamen dolması için en az kaç fotoğraf daha basılmalıdır?",
-   "ilke": "90'dan büyük en küçük tam kare sayı bulunur.",
+   "kok": "Bir müzedeki kare biçimli sergi panosunun bir kenarı 180 cm'dir. Pano, her birinin alanı 225 cm² olan eş kare fotoğraflarla, boşluk kalmadan ve fotoğraflar kesilmeden kaplanacaktır. Elde 90 fotoğraf vardır.\n\nPanonun tamamen dolması için kaç fotoğraf daha basılmalıdır?",
+   "ilke": "Alanı bilinen karenin kenar uzunluğu, alanın kareköküne eşittir.",
    "veri": "",
-   "sonuc": "9² = 81 < 90 < 100 = 10² olduğundan 100 fotoğraf gerekir. 100 − 90 = 10 fotoğraf daha basılır.",
+   "sonuc": "Fotoğrafın kenarı √225 = 15 cm'dir. Bir sıraya 180 ÷ 15 = 12 fotoğraf sığar. 12 · 12 − 90 = 144 − 90 = 54 bulunur.",
    "secenekler": [
-    "9",
     "10",
-    "19",
-    "31"
+    "54",
+    "144",
+    "234"
    ],
    "cevap": "B",
    "celdiriciler": {
-    "A": "90'ı 9 · 10 görüp 9 fotoğraf eksik sanır.",
-    "C": "100 yerine 81'i de sayıp 100 − 81 = 19 bulur.",
-    "D": "100'ü atlayıp 121'e tamamlar: 121 − 90 = 31."
-   }
+    "A": "Panoya bakmadan 90'ı en yakın tam kare 100'e tamamlar.",
+    "C": "Panonun bütün fotoğraf sayısını yazar, 90'ı çıkarmaz.",
+    "D": "Eldeki 90 fotoğrafı çıkarmak yerine ekler."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 22,
    "mantik": "K2",
-   "kalip": "görselli",
-   "zorluk": "kolay",
+   "kalip": "bağlam+görselli",
+   "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Torbaya atılacak sayı kartlarından yalnız üzerinde tam kare sayı yazanlar seçilecektir.\n\nBu kartlardan kaç tanesi seçilir?",
+   "kok": "Bir oyunda masaya sekiz sayı kartı konuyor. Oyuncular yalnız üzerinde tam kare sayı yazan kartları alıyor. Alınan her kart için oyuncuya, karttaki sayının karekökü kadar puan veriliyor.\n\nBütün tam kare kartları toplayan bir oyuncu kaç puan kazanır?",
    "secenekler": [
-    "3",
-    "4",
-    "5",
-    "6"
+    "25",
+    "28",
+    "35",
+    "271"
    ],
    "cevap": "C",
-   "ilke": "Tam kare sayı bir doğal sayının karesidir.",
+   "ilke": "Bir doğal sayının kendisiyle çarpımı tam kare sayıdır; tam karenin karekökü o doğal sayıdır.",
    "veri": "",
-   "sonuc": "16 = 4<sup>2</sup>, 25 = 5<sup>2</sup>, 49 = 7<sup>2</sup>, 81 = 9<sup>2</sup>, 100 = 10<sup>2</sup>: 5 kart.",
+   "sonuc": "Tam kareler 16, 25, 49, 81 ve 100'dür. 4 + 5 + 7 + 9 + 10 = 35 puan kazanılır.",
    "celdiriciler": {
-    "A": "Yalnız tek tam kareleri sayan öğrenci bunu bulur.",
-    "B": "100'ü saymayan öğrenci bunu bulur.",
-    "D": "50'yi de sayan öğrenci bunu bulur."
+    "A": "100 sayısını tam kare olarak görmez.",
+    "B": "49 sayısını tam kare olarak görmez.",
+    "D": "Kareköklerini değil kartlardaki sayıları toplar."
    },
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
-   "surum": 3,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G22.png",
+   "surum": 4,
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_G22.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8131_G22",
@@ -798,35 +841,39 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG8",
+   "baglam_alani": "sayı kartı oyunu",
+   "uzatma": "2026-12-23",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G22.png"
   },
   {
    "no": 23,
    "mantik": "K5",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Bir makine, giren sayıya okların üzerinde yazan işlemi uyguluyor.\n\nBirinci satırdaki iki soru işaretine ve ikinci satırdaki soru işaretine sırasıyla hangi sayılar gelir?",
+   "kok": "Bir makine, giren sayıya okların üzerinde yazan işlemi uyguluyor. İki satırdaki bazı sayılar silinmiş, yerlerine soru işareti konmuştur. Makineyi kullanan Deniz, silinen üç pozitif sayıyı bulup topluyor.\n\nDeniz'in bulduğu toplam kaçtır?",
    "secenekler": [
-    "49 ve 7; 13",
-    "14 ve 7; 13",
-    "49 ve 7; 84,5",
-    "49 ve 49; 13"
+    "69",
+    "111",
+    "140,5",
+    "225"
    ],
    "cevap": "A",
-   "ilke": "Kare alma ve karekök alma birbirinin tersidir.",
+   "ilke": "Karesi verilen pozitif sayıyı bulma işlemine karekök alma denir.",
    "veri": "",
-   "sonuc": "7<sup>2</sup> = 49, √49 = 7. Karesi 169 olan pozitif sayı √169 = 13.",
+   "sonuc": "Birinci satırda 7<sup>2</sup> = 49 ve √49 = 7 bulunur. İkinci satırda karesi 169 olan sayı 13'tür. 49 + 7 + 13 = 69 olur.",
    "celdiriciler": {
-    "B": "Kare almayı 2 ile çarpma sanan öğrenci bunu seçer.",
-    "C": "169'u 2'ye bölen öğrenci bunu seçer.",
-    "D": "Karekök almayı unutan öğrenci bunu seçer."
+    "B": "Karekök almayı atlar, ikinci kutuya da 49 yazar.",
+    "C": "169'un karekökü yerine yarısını alır: 84,5.",
+    "D": "İkinci satırdaki boşluğa 13 yerine 169 yazar."
    },
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
-   "surum": 3,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G23.png",
+   "surum": 4,
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_G23.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8131_G23",
@@ -834,35 +881,39 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG6",
+   "baglam_alani": "sayı makinesi",
+   "uzatma": "2026-12-23",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G23.png"
   },
   {
    "no": 24,
    "mantik": "K7",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "K, L, M ve N kartlarının her birinde kareköklü bir ifade yazılıdır.\n\nKartlar, ifadelerinin değerine göre küçükten büyüğe dizilirse hangi sıra oluşur?",
+   "kok": "K, L, M ve N kartlarının her birinde kareköklü bir ifade yazılıdır. Öğretmen N kartındaki çarpma işaretini toplama işaretiyle değiştiriyor, öteki kartlara dokunmuyor. Öğrenciler kartları yeni değerlerine göre küçükten büyüğe diziyor.\n\nHangi sıra oluşur?",
    "secenekler": [
-    "K, L, M, N",
-    "L, M, N, K",
-    "M, N, L, K",
-    "M, L, N, K"
+    "M, L, N, K",
+    "N, L, M, K",
+    "N, M, K, L",
+    "N, M, L, K"
    ],
    "cevap": "D",
-   "ilke": "Önce her kartın değeri bulunur.",
+   "ilke": "Karesi verilen pozitif sayıyı bulma işlemine karekök alma denir.",
    "veri": "",
-   "sonuc": "K = 11, L = 8 + 1 = 9, M = 10 − 2 = 8, N = 5 · 2 = 10. M < L < N < K.",
+   "sonuc": "N = 5 + 2 = 7, M = 10 − 2 = 8, L = 8 + 1 = 9 ve K = 11 olur. Sıra N, M, L, K biçimindedir.",
    "celdiriciler": {
-    "A": "Kartları sırasıyla yazan öğrenci bunu seçer.",
-    "B": "√64 + √1'i √65 gibi düşünüp 8 sanan öğrenci bunu seçer.",
-    "C": "N ile L'yi karıştıran öğrenci bunu seçer."
+    "A": "N kartındaki değişikliği hesaba katmaz, değerini 10 alır.",
+    "B": "M kartında √(100 − 4) bulur, 9'dan büyük bir değer alır.",
+    "C": "√64 yerine 64'ün yarısını alır, L'yi 33 bulur."
    },
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
-   "surum": 3,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G24.png",
+   "surum": 4,
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_G24.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8131_G24",
@@ -870,7 +921,11 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG5",
+   "baglam_alani": "karekök kartları",
+   "uzatma": "2026-12-23",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G24.png"
   },
   {
    "no": 25,
@@ -891,7 +946,7 @@
    "veri": "",
    "sonuc": "Mavi: √196 = 14 karo, 14 · 10 = 140 cm. Yeşil: √64 = 8 karo, 8 · 15 = 120 cm. 140 − 120 = 20 cm.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/025_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_S25.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/025_tablo.svg",
@@ -909,35 +964,36 @@
     "A": "Yalnız bir kenardaki karo sayılarının farkını alır: 14 − 8 = 6.",
     "C": "İki panoda da karo kenarını 10 cm alır: 140 − 80 = 60.",
     "D": "İki panoda da karo kenarını 15 cm alır: 210 − 120 = 90."
-   }
+   },
+   "gorsel_2b": "gorseller/025_tablo.svg"
   },
   {
    "no": 26,
    "mantik": "K6",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Romen rakamlı kartlarda karelerin kenar uzunlukları, harfli kartlarda alanları yazılıdır.\n\nHer kare kendi alanıyla eşleştirildiğinde aşağıdakilerden hangisi elde edilir?",
+   "kok": "Romen rakamlı kartlarda dört kare kâğıdın kenar uzunlukları, harfli kartlarda alanları karışık olarak yazılıdır. Selin en büyük kare kâğıdın bir köşesinden, en küçük kare kâğıda eş bir kare kesip atıyor.\n\nBüyük kâğıttan geriye kaç cm² kalır?",
    "secenekler": [
-    "I-c, II-d, III-b, IV-a",
-    "I-c, II-d, III-a, IV-b",
-    "I-a, II-b, III-c, IV-d",
-    "I-d, II-c, III-a, IV-b"
+    "120",
+    "192",
+    "361",
+    "530"
    ],
    "cevap": "B",
-   "ilke": "Alan = kenar<sup>2</sup>.",
+   "ilke": "Alanı bilinen karenin kenar uzunluğu, alanın kareköküne eşittir.",
    "veri": "",
-   "sonuc": "13<sup>2</sup> = 169 (c), 15<sup>2</sup> = 225 (d), 17<sup>2</sup> = 289 (a), 19<sup>2</sup> = 361 (b).",
+   "sonuc": "En büyük kare 19 cm kenarlı ve 361 cm², en küçük kare 13 cm kenarlı ve 169 cm²'dir. 361 − 169 = 192 cm² kalır.",
    "celdiriciler": {
-    "A": "17<sup>2</sup> ile 19<sup>2</sup>'yi karıştıran öğrenci bunu seçer.",
-    "C": "Kartları yan yana eşleştiren öğrenci bunu seçer.",
-    "D": "13<sup>2</sup> ile 15<sup>2</sup>'yi karıştıran öğrenci bunu seçer."
+    "A": "En büyük karenin alanını 289 cm² sanır.",
+    "C": "Kesilen parçanın alanını çıkarmayı unutur.",
+    "D": "İki karenin alanını çıkarmak yerine toplar."
    },
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
-   "surum": 3,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G26.png",
+   "surum": 4,
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_G26.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8131_G26",
@@ -945,28 +1001,32 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "kare kâğıtlar",
+   "uzatma": "2026-12-23",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G26.png"
   },
   {
    "no": 27,
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K6",
-   "kurgu": "KG7",
-   "kalip": "görselli+bağlam",
+   "kurgu": "KG15",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "süpürgelik",
+   "baglam_alani": "süpürgelik yenileme",
    "kok_tipi": "olumlu",
    "uyaran": "tablo",
-   "kok": "Bir evdeki kare biçimli dört odanın alanları ile süpürgelik uzunlukları iki ayrı listeye yazılmış, listeler karışmıştır. Süpürgelik, odanın bütün çevresini dolaşmaktadır (kapı payı düşülmemiştir).\n\nOdalar süpürgelik uzunluklarıyla doğru eşleştirildiğinde aşağıdakilerden hangisi elde edilir?",
-   "ilke": "Süpürgelik uzunluğu = 4 · √alan.",
+   "kok": "Bir evdeki kare biçimli dört odanın alanları ile süpürgelik uzunlukları iki listeye yazılmış, listeler karışmıştır. Süpürgelik odanın bütün çevresini dolaşıyor (kapı payı düşülmemiştir). En küçük ve en büyük odanın süpürgelikleri, metresi 45 TL'den yenilenecektir.\n\nBu iş için kaç TL ödenir?",
+   "ilke": "Alanı bilinen karenin kenar uzunluğu, alanın kareköküne eşittir.",
    "veri": "",
-   "sonuc": "1: √16 = 4 → 16 m (c). 2: √36 = 6 → 24 m (a). 3: √25 = 5 → 20 m (d). 4: √49 = 7 → 28 m (b).",
+   "sonuc": "En küçük oda 16 m², çevresi 16 m'dir. En büyük oda 49 m², çevresi 28 m'dir. (16 + 28) · 45 = 1980 TL ödenir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/027_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_S27.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/027_tablo.svg",
@@ -974,17 +1034,19 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "secenekler": [
-    "1-c, 2-d, 3-a, 4-b",
-    "1-b, 2-d, 3-a, 4-c",
-    "1-c, 2-a, 3-d, 4-b",
-    "1-c, 2-a, 3-b, 4-d"
+    "495",
+    "1800",
+    "1980",
+    "2925"
    ],
    "cevap": "C",
    "celdiriciler": {
-    "A": "Süpürgelikleri kısadan uzuna dizip odalarla numara sırasına göre eşler.",
-    "B": "Alan büyüdükçe çevrenin kısaldığını sanıp listeyi tersten eşler.",
-    "D": "√25 ile √49'un değerlerini birbirinin yerine yazar."
-   }
+    "A": "Çevre yerine yalnız birer kenarı kullanır: 11 · 45.",
+    "B": "En büyük odanın alanını 36 m² sanır: 40 · 45.",
+    "D": "Çevre yerine odaların alanlarını toplar: 65 · 45."
+   },
+   "uzatma": "2026-12-23",
+   "gorsel_2b": "gorseller/027_tablo.svg"
   },
   {
    "no": 28,
@@ -1005,7 +1067,7 @@
    "veri": "",
    "sonuc": "100 → 400: alan 4 kat, kenar 10 → 20, yani 2 kat. 100 → 900: alan 9 kat, kenar 3 kat. Kenar, alanla aynı oranda artmaz.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/028_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_S28.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/028_tablo.svg",
@@ -1023,35 +1085,36 @@
     "A": "Tek bir artıştan sabit oran çıkarır; 400'den 900'e 500 m² için de kenar 10 m artmıştır.",
     "B": "Kenarın 20'den 30'a uzadığını okuduğu hâlde ters sonuç yazar.",
     "C": "100'den 900'e alan 9 kat olurken kenarın 10'dan 30'a, 3 kat olduğunu görmez."
-   }
+   },
+   "gorsel_2b": "gorseller/028_tablo.svg"
   },
   {
    "no": 29,
    "mantik": "K8",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Mutfağını kare fayanslarla döşeten Sevgi Hanım, ustanın bilgi notunu inceliyor (çizimde zeminin yalnız bir bölümü vardır). Bir fayansın kenarı 30 cm'dir.\n\nMutfak zemininin bir kenarı kaç cm'dir?",
+   "kok": "Mutfağını kare fayanslarla döşeten Sevgi Hanım, ustanın bilgi notunu inceliyor (çizimde zeminin yalnız bir bölümü vardır). Bir fayansın kenarı 30 cm'dir. Usta, zeminin çevresine 90 cm'lik kapı boşluğu dışında süpürgelik yapacaktır.\n\nKaç santimetre süpürgelik gerekir?",
    "secenekler": [
-    "90",
-    "135",
     "270",
-    "2430"
+    "900",
+    "990",
+    "1080"
    ],
    "cevap": "C",
-   "ilke": "Bir kenardaki fayans sayısı √81'dir.",
+   "ilke": "Alanı bilinen karenin kenar uzunluğu, alanın kareköküne eşittir.",
    "veri": "",
-   "sonuc": "√81 = 9; 9 · 30 = 270 cm.",
+   "sonuc": "Bir sırada √81 = 9 fayans vardır; kenar 9 · 30 = 270 cm'dir. 4 · 270 − 90 = 1080 − 90 = 990 cm gerekir.",
    "celdiriciler": {
-    "A": "Fayans sayısını 3 sanan öğrenci bunu bulur.",
-    "B": "Sonucun yarısını alan öğrenci bunu bulur.",
-    "D": "Fayans sayısını kenar sanan öğrenci bunu bulur."
+    "A": "Yalnız mutfağın bir kenarını yazar.",
+    "B": "Kapı boşluğunu iki kez çıkarır: 1080 − 180.",
+    "D": "Kapı boşluğunu çevreden düşmez."
    },
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
-   "surum": 3,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G29.png",
+   "surum": 4,
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_G29.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8131_G29",
@@ -1059,28 +1122,32 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "mutfak zemini",
+   "uzatma": "2026-12-23",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G29.png"
   },
   {
    "no": 30,
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K9",
    "kurgu": "KG4",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
-   "baglam": false,
-   "baglam_alani": "",
+   "baglam": true,
+   "baglam_alani": "öğretmenin puanlaması",
    "kok_tipi": "olumlu",
    "uyaran": "tablo",
-   "kok": "Öğretmen, Ali'nin tablosundaki her satır için doğruysa \"✓\", yanlışsa \"✗\" koyacaktır.\n\nÖğretmenin işaretleri yukarıdan aşağıya nasıl olur?",
-   "ilke": "√a = b olması için b pozitif ve b² = a olmalıdır.",
+   "kok": "Ali dört kareköklü ifadenin sonucunu tabloya yazıyor. Öğretmen tabloyu puanlarken her doğru satır için 5 puan veriyor, her yanlış satır için 2 puan düşüyor.\n\nAli bu tablodan kaç puan alır?",
+   "ilke": "Karesi verilen pozitif sayıyı bulma işlemine karekök alma denir.",
    "veri": "",
-   "sonuc": "11² = 121 doğru. 9² = 81 ≠ 90 yanlış. √(12²) = 12 doğru. 25² = 625 ≠ 250 yanlış.",
+   "sonuc": "√121 = 11 ve √(12<sup>2</sup>) = 12 doğrudur. 90 ve 250 tam kare olmadığından öteki iki satır yanlıştır. 2 · 5 − 2 · 2 = 6 puan olur.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/030_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_S30.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/030_tablo.svg",
@@ -1088,17 +1155,19 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "secenekler": [
-    "✓, ✓, ✓, ✗",
-    "✗, ✗, ✓, ✓",
-    "✓, ✗, ✓, ✗",
-    "✓, ✗, ✗, ✗"
+    "−1",
+    "1",
+    "6",
+    "13"
    ],
    "cevap": "C",
    "celdiriciler": {
-    "A": "√90'ı 9,0 biçiminde düşünüp 90'ı 9'un karesi sanır.",
-    "B": "√121'in 11 olduğunu kabul etmez, √250'yi 25² ile karıştırır.",
-    "D": "√(12²) ifadesini 144 sanarak üçüncü satırı yanlış sayar."
-   }
+    "A": "√(12<sup>2</sup>) sonucunu 144 sanıp bu satırı yanlış sayar.",
+    "B": "Doğru satırların 5 puanını yalnız bir kez ekler.",
+    "D": "√90 = 9 satırını doğru sayar: 15 − 2 = 13."
+   },
+   "uzatma": "2026-12-23",
+   "gorsel_2b": "gorseller/030_tablo.svg"
   },
   {
    "no": 31,
@@ -1126,7 +1195,7 @@
    },
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
    "surum": 3,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G31.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_G31.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8131_G31",
@@ -1134,7 +1203,8 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "onar",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G31.png"
   },
   {
    "no": 32,
@@ -1162,7 +1232,7 @@
    },
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
    "surum": 3,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G32.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_G32.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8131_G32",
@@ -1170,7 +1240,8 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "onar",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G32.png"
   },
   {
    "no": 33,
@@ -1191,7 +1262,7 @@
    "veri": "",
    "sonuc": "√144 = 12 koltuk. İndirimli bilet 200 ÷ 2 = 100 TL. 12 · 100 = 1200 TL.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/033_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_S33.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/033_tablo.svg",
@@ -1209,7 +1280,8 @@
     "A": "Kırmızı salonun sırasını kullanır: 10 koltuk · 100 TL = 1000.",
     "C": "Yarı fiyat koşulunu unutur: 12 · 200 = 2400.",
     "D": "Koltuk sayısının karekökünü almaz, bütün salonu hesaba katar."
-   }
+   },
+   "gorsel_2b": "gorseller/033_tablo.svg"
   },
   {
    "no": 34,
@@ -1245,33 +1317,34 @@
   {
    "no": 35,
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K2",
    "kurgu": "KG6",
-   "kalip": "",
-   "zorluk": "kolay",
-   "baglam": false,
-   "baglam_alani": "",
+   "kalip": "bağlam",
+   "zorluk": "orta",
+   "baglam": true,
+   "baglam_alani": "sayı oyunu",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Bir sayının önce karekökü alınıyor, sonra bulunan sonuca 5 ekleniyor ve 14 elde ediliyor.\n\nİşleme başlanan sayı kaçtır?",
-   "ilke": "İşlemler sondan başa ters çevrilir; karekök almanın tersi kare almaktır.",
+   "kok": "Bir sayı oyununda önce seçilen sayının karekökü alınıyor, sonra bulunan sonuca 5 ekleniyor. Elif oyunun sonunda 14, Baran ise 17 elde ediyor. İkisi de oyuna bir tam kare sayıyla başlamıştır.\n\nBaran'ın başladığı sayı, Elif'inkinden kaç fazladır?",
+   "ilke": "Karesi verilen pozitif sayıyı bulma işlemine karekök alma denir.",
    "veri": "",
-   "sonuc": "14 − 5 = 9 ve 9² = 81. Sağlama: √81 + 5 = 14.",
+   "sonuc": "Elif: 14 − 5 = 9, 9<sup>2</sup> = 81. Baran: 17 − 5 = 12, 12<sup>2</sup> = 144. Fark 144 − 81 = 63 bulunur.",
    "secenekler": [
-    "9",
-    "81",
-    "191",
-    "361"
+    "3",
+    "63",
+    "93",
+    "225"
    ],
    "cevap": "B",
    "celdiriciler": {
-    "A": "14 − 5 = 9 bulur ama karekökü tersine çevirmez.",
-    "C": "Önce 14'ün karesini alır, sonra 5 çıkarır: 196 − 5 = 191.",
-    "D": "5'i çıkarmak yerine ekler: 14 + 5 = 19, 19² = 361."
-   }
+    "A": "Yalnız oyunun sonundaki sayıların farkını alır.",
+    "C": "5 çıkarmayı atlar, 17<sup>2</sup> ile 14<sup>2</sup> farkını bulur.",
+    "D": "İki başlangıç sayısını çıkarmak yerine toplar."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 36,
@@ -1354,7 +1427,7 @@
    "veri": "",
    "sonuc": "Alp √81 = 9, Burak 48 ÷ 4 = 12, Ceyda √100 = 10, Deniz 28 ÷ 4 = 7 cm. Sıra: 7 < 9 < 10 < 12.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/038_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_S38.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/038_tablo.svg",
@@ -1372,7 +1445,8 @@
     "B": "Uçurtmaları ölçülerine bakmadan adların yazılış sırasıyla dizer.",
     "C": "Kenarları doğru bulur ama büyükten küçüğe dizer.",
     "D": "Alan ile çevreyi ayırmadan 28, 48, 81, 100 sayılarını sıralar."
-   }
+   },
+   "gorsel_2b": "gorseller/038_tablo.svg"
   },
   {
    "no": 39,
@@ -1400,7 +1474,7 @@
    },
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
    "surum": 3,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G39.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_G39.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8131_G39",
@@ -1408,7 +1482,8 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "onar",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G39.png"
   },
   {
    "no": 40,
@@ -1436,7 +1511,7 @@
    },
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
    "surum": 3,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G40.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_G40.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8131_G40",
@@ -1444,7 +1519,8 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "onar",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G40.png"
   },
   {
    "no": 41,
@@ -1558,7 +1634,7 @@
    "veri": "",
    "sonuc": "Pamuk √144 = 12, Keten √196 = 14, Dantel √225 = 15 dm'dir; Saten'in kenarı 8 dm'den kısadır. Yalnız 14, 12 ile 15 arasındadır.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/044_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_S44.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/044_tablo.svg",
@@ -1576,7 +1652,8 @@
     "B": "Kenarı tam 12 dm olan örtünün \"12'den uzun\" koşulunu sağladığını sanır.",
     "C": "Alanın 4'te birini alıp 52 ÷ 4 = 13 dm bulur.",
     "D": "Kenarı tam 15 dm olan örtünün \"15'ten kısa\" koşulunu sağladığını sanır."
-   }
+   },
+   "gorsel_2b": "gorseller/044_tablo.svg"
   },
   {
    "no": 45,
@@ -1597,7 +1674,7 @@
    "veri": "",
    "sonuc": "Eklenenler 3, 5, 7, 9, 11, 13'tür. 1 + 48 = 49 = 7² nokta olur.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/045_sutun.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_S45.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "gorseller/045_sutun.svg",
@@ -1615,7 +1692,8 @@
     "A": "Yalnız 6. adımda eklenen 13 noktayı yazar.",
     "B": "6. adımda kenarın 6 nokta olduğunu sanır; başlangıçta 1 nokta vardı.",
     "C": "Başlangıçtaki tek noktayı toplamaya katmaz: 3 + 5 + … + 13 = 48."
-   }
+   },
+   "gorsel_2b": "gorseller/045_sutun.svg"
   },
   {
    "no": 46,
@@ -1643,7 +1721,7 @@
    },
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
    "surum": 3,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G06.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_G06.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8131_G06",
@@ -1651,7 +1729,8 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "onar",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G06.png"
   },
   {
    "no": 47,
@@ -1734,7 +1813,7 @@
    "veri": "",
    "sonuc": "Su: 10 − 5 = 5 km, Ses: 8 km, Işık: 6 + 3 = 9 km, Bitiş: 2 · 6 = 12 km.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/049_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_S49.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/049_tablo.svg",
@@ -1752,7 +1831,8 @@
     "A": "Uzaklıkları büyükten küçüğe sıralar.",
     "B": "√36 + √9 yerine √36 − √9 = 3 hesaplayıp ışık istasyonunu en başa alır.",
     "C": "√36 + √9'u √45 sayıp 8'den küçük bulur ve ışığı sesin önüne alır."
-   }
+   },
+   "gorsel_2b": "gorseller/049_tablo.svg"
   },
   {
    "no": 50,
@@ -1780,7 +1860,7 @@
    },
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
    "surum": 3,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G10.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_G10.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8131_G10",
@@ -1788,35 +1868,36 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "onar",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G10.png"
   },
   {
    "no": 51,
    "mantik": "K8",
-   "kalip": "görselli",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "uyaran": "şema",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Alanı 144 m² olan kare biçimli arsanın bir kenarı boyunca, iki köşeye de birer tane gelmek üzere 3 m aralıklarla ağaç dikilecektir.\n\nBu kenara kaç ağaç dikilir?",
+   "kok": "Belediye, alanı 144 m² olan kare biçimli arsanın çevresini ağaçlandıracaktır. Arsanın dört köşesine birer ağaç dikilecek, bütün kenarlar boyunca komşu ağaçların arası 3 m olacaktır.\n\nBu iş için toplam kaç ağaç gerekir?",
    "secenekler": [
-    "4",
-    "5",
     "12",
-    "16"
+    "16",
+    "20",
+    "48"
    ],
    "cevap": "B",
-   "ilke": "Açık bir çizgide ağaç sayısı aralık sayısının 1 fazlasıdır.",
+   "ilke": "Alanı bilinen karenin kenar uzunluğu, alanın kareköküne eşittir.",
    "veri": "",
-   "sonuc": "√144 = 12 m; 12 ÷ 3 = 4 aralık; 4 + 1 = 5 ağaç.",
+   "sonuc": "Kenar √144 = 12 m, çevre 4 · 12 = 48 m'dir. Çevrede 48 ÷ 3 = 16 aralık ve 16 ağaç olur.",
    "celdiriciler": {
-    "A": "Aralık sayısını ağaç sayısı sanan öğrenci bunu bulur.",
-    "C": "Kenar uzunluğunu ağaç sayısı sanan öğrenci bunu bulur.",
-    "D": "Çevreyi 3'e bölen öğrenci bunu bulur."
+    "A": "Köşelerdeki dört ağacı saymaz.",
+    "C": "Köşelerdeki ağaçları iki kez sayar: 4 · 5 = 20.",
+    "D": "Ağaçların arasını 3 m yerine 1 m alır."
    },
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
-   "surum": 3,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G11.png",
+   "surum": 4,
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_G11.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8131_G11",
@@ -1824,7 +1905,11 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "arsanın ağaçlandırılması",
+   "uzatma": "2026-12-23",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G11.png"
   },
   {
    "no": 52,
@@ -1852,7 +1937,7 @@
    },
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
    "surum": 3,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G12.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_G12.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8131_G12",
@@ -1860,7 +1945,8 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "onar",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G12.png"
   },
   {
    "no": 53,
@@ -2011,7 +2097,7 @@
    "veri": "",
    "sonuc": "Eski: 15² = 225. Yeni: 17² = 289.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/057_belge.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_S57.png",
    "cizim": {
     "tur": "belge",
     "tarif": "gorseller/057_belge.svg",
@@ -2029,7 +2115,8 @@
     "A": "2 satır ve 2 sütunu 4 araç yeri sanır: 225 + 4 = 229.",
     "B": "Eklenen 2 sütunu 2 araç yeri sanır: 225 + 2 = 227.",
     "D": "Kare almak yerine 2 ile çarpar: 15 · 2 ve 17 · 2."
-   }
+   },
+   "gorsel_2b": "gorseller/057_belge.svg"
   },
   {
    "no": 58,
@@ -2096,30 +2183,30 @@
   {
    "no": 60,
    "mantik": "K4",
-   "kalip": "grafikli",
+   "kalip": "bağlam+grafikli",
    "zorluk": "orta",
    "uyaran": "grafik",
    "baglam": true,
    "kok_tipi": "olumlu",
-   "kok": "Belediyenin kare biçimli dört bahçesinin alanları sütun grafiğinde gösterilmiştir.\n\nBu bahçelerin birer kenar uzunluklarının toplamı kaç metredir?",
+   "kok": "Belediyenin kare biçimli dört bahçesinin alanları sütun grafiğinde gösterilmiştir. Görevliler bahçelerin her birinin çevresine bir kat tel çekecektir. Depoda bu iş için kullanılabilecek 100 m tel vardır.\n\nGörevliler kaç metre daha tel almalıdır?",
    "secenekler": [
+    "32",
     "33",
-    "66",
     "132",
-    "281"
+    "181"
    ],
    "cevap": "A",
-   "ilke": "Her bahçe için kenar = √alan.",
+   "ilke": "Alanı bilinen karenin kenar uzunluğu, alanın kareköküne eşittir.",
    "veri": "",
-   "sonuc": "√36 + √81 + √64 + √100 = 6 + 9 + 8 + 10 = 33 m.",
+   "sonuc": "Kenarlar 6, 9, 8 ve 10 m'dir; toplamları 33 m eder. Çevrelerin toplamı 4 · 33 = 132 m olur. 132 − 100 = 32 m alınmalıdır.",
    "celdiriciler": {
-    "B": "Kenarları 2 ile çarpan öğrenci bunu bulur.",
-    "C": "Çevreleri toplayan öğrenci bunu bulur.",
-    "D": "Alanları toplayan öğrenci bunu bulur."
+    "B": "Yalnız birer kenar uzunluğunu toplar.",
+    "C": "Depodaki 100 m teli hesaba katmaz.",
+    "D": "Çevre yerine alanları toplar: 281 − 100."
    },
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
-   "surum": 3,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G20.png",
+   "surum": 4,
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_G20.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "M8131_G20",
@@ -2127,7 +2214,11 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "yenile",
+   "kurgu": "KG15",
+   "baglam_alani": "bahçelere tel çekme",
+   "uzatma": "2026-12-23",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G20.png"
   },
   {
    "no": 61,
@@ -2155,7 +2246,7 @@
    },
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
    "surum": 3,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G21.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_G21.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8131_G21",
@@ -2163,7 +2254,8 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "onar",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G21.png"
   },
   {
    "no": 62,
@@ -2280,7 +2372,7 @@
    "veri": "",
    "sonuc": "Kenarlar 10, 20, 30 hm. Farklar 10 ve 10, eşittir. Alan farkları 300 ve 500, eşit değildir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/065_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_S65.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/065_tablo.svg",
@@ -2298,38 +2390,40 @@
     "A": "Kenar farklarını hesaplamadan II'yi eler.",
     "C": "Kenar farkları eşitse alan farklarının da eşit olacağını sanır.",
     "D": "En büyük alanlı karenin en uzun kenarlı kare olduğunu görmez."
-   }
+   },
+   "gorsel_2b": "gorseller/065_tablo.svg"
   },
   {
    "no": 66,
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K3",
-   "kurgu": "KG8",
+   "kurgu": "KG13",
    "kalip": "bağlam",
-   "zorluk": "kolay",
+   "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "dans provası",
-   "kok_tipi": "olumsuz",
+   "baglam_alani": "halk dansı dizilişi",
+   "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Bir halk dansı topluluğunun prova odasında yalnız satır ve sütun sayısı eşit olan dizilişlere izin veriliyor.\n\nAşağıdaki sayılarda dansçıdan oluşan gruplardan hangisi bu odada prova <u>yapamaz</u>?",
-   "ilke": "Satır ve sütun sayısı eşitse kişi sayısı tam karedir.",
+   "kok": "Bir halk dansı topluluğu gösterilerinde yalnız satır ve sütun sayısı eşit olan dizilişler kullanıyor. Toplulukta 48 dansçı vardır. Yeni gösteride her satırda en az 8 dansçı bulunması isteniyor.\n\nTopluluğa en az kaç dansçı daha katılmalıdır?",
+   "ilke": "Bir doğal sayının kendisiyle çarpımı tam kare sayıdır; tam karenin karekökü o doğal sayıdır.",
    "veri": "",
-   "sonuc": "16 = 4², 25 = 5², 36 = 6². 48 ise 6 · 8'dir; satır ve sütun sayısı eşit olamaz.",
+   "sonuc": "Satırda en az 8 kişi olacaksa en küçük kare diziliş 8 · 8 = 64 kişiliktir. 64 − 48 = 16 dansçı gerekir.",
    "secenekler": [
-    "16",
-    "25",
-    "36",
-    "48"
+    "1",
+    "8",
+    "15",
+    "16"
    ],
    "cevap": "D",
    "celdiriciler": {
-    "A": "4 · 4 = 16 dizilişini düşünmez.",
-    "B": "5 · 5 = 25 dizilişini düşünmez.",
-    "C": "6 · 6 = 36 dizilişini düşünmez."
-   }
+    "A": "8 kişilik satır koşulunu atlar: 49 − 48.",
+    "B": "48 dansçıya yalnız bir satır ekler.",
+    "C": "64'ten 48 yerine 7 · 7 = 49 sayısını çıkarır."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 67,
@@ -2396,64 +2490,66 @@
   {
    "no": 69,
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K2",
    "kurgu": "KG6",
-   "kalip": "",
-   "zorluk": "kolay",
-   "baglam": false,
-   "baglam_alani": "",
+   "kalip": "bağlam",
+   "zorluk": "orta",
+   "baglam": true,
+   "baglam_alani": "akıldan tutulan sayı",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Ela, aklından tuttuğu pozitif sayıyı kendisiyle çarpıp 15 çıkarınca 210 buluyor.\n\nEla'nın tuttuğu sayı kaçtır?",
-   "ilke": "Kendisiyle çarpmanın tersi karekök almaktır.",
+   "kok": "Ela aklından tuttuğu pozitif sayıyı kendisiyle çarpıp sonuçtan 15 çıkarınca 210 buluyor. Kardeşi Kuzey ise Ela'nın tuttuğu sayının 2 eksiğini tutuyor ve aynı işlemleri kendi sayısıyla yapıyor.\n\nKuzey'in bulduğu sonuç kaçtır?",
+   "ilke": "Karesi verilen pozitif sayıyı bulma işlemine karekök alma denir.",
    "veri": "",
-   "sonuc": "210 + 15 = 225 ve √225 = 15. Sağlama: 15 · 15 − 15 = 210.",
+   "sonuc": "Ela'nın sayısının karesi 210 + 15 = 225, sayısı 15'tir. Kuzey 13'ü tutar: 13 · 13 − 15 = 169 − 15 = 154 bulur.",
    "secenekler": [
-    "15",
-    "105",
-    "195",
-    "225"
+    "154",
+    "169",
+    "184",
+    "208"
    ],
    "cevap": "A",
    "celdiriciler": {
-    "B": "210'un yarısını alır; karekökü 2'ye bölme sanır.",
-    "C": "15'i eklemek yerine yeniden çıkarır: 210 − 15 = 195.",
-    "D": "210 + 15 = 225 bulur ama karekökünü almaz."
-   }
+    "B": "Son adımda 15 çıkarmayı unutur.",
+    "C": "Son adımda 15 çıkarmak yerine ekler: 169 + 15.",
+    "D": "Sayı 2 azalınca sonucun da 2 azaldığını sanır."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 70,
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K2",
-   "kurgu": "KG13",
-   "kalip": "",
-   "zorluk": "kolay",
-   "baglam": false,
-   "baglam_alani": "",
+   "kurgu": "KG8",
+   "kalip": "bağlam",
+   "zorluk": "orta",
+   "baglam": true,
+   "baglam_alani": "sayı bulmacası",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "√a, 11 ile 13 arasında bir doğal sayıdır.\n\na kaçtır?",
-   "ilke": "√a = 12 ise a = 12²'dir.",
+   "kok": "Bir bulmacada a ve b birer tam kare sayıdır. √a sayısı 11 ile 13 arasında, √b sayısı ise 7 ile 9 arasında bir doğal sayıdır. Bulmacanın cevabı a + b toplamıdır.\n\nBulmacanın cevabı kaçtır?",
+   "ilke": "Karesi verilen pozitif sayıyı bulma işlemine karekök alma denir.",
    "veri": "",
-   "sonuc": "11 ile 13 arasındaki tek doğal sayı 12'dir. a = 12 · 12 = 144.",
+   "sonuc": "√a = 12 ve √b = 8 olur. a = 12<sup>2</sup> = 144, b = 8<sup>2</sup> = 64'tür. 144 + 64 = 208 bulunur.",
    "secenekler": [
-    "12",
-    "24",
-    "143",
-    "144"
+    "20",
+    "40",
+    "80",
+    "208"
    ],
    "cevap": "D",
    "celdiriciler": {
-    "A": "√a'nın değerini a sanır.",
-    "B": "11 ile 13'ü toplayıp a'yı bulduğunu düşünür.",
-    "C": "11 ile 13'ü çarparak 143 bulur."
-   }
+    "A": "Sayıların yerine kareköklerini toplar: 12 + 8.",
+    "B": "Kare almak yerine 2 ile çarpar: 24 + 16.",
+    "C": "İki sayıyı toplamak yerine çıkarır: 144 − 64."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 71,
@@ -2489,23 +2585,23 @@
   {
    "no": 72,
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K7",
-   "kurgu": "KG8",
-   "kalip": "görselli+bağlam",
+   "kurgu": "KG15",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "asansör",
+   "baglam_alani": "okul asansörü",
    "kok_tipi": "olumlu",
    "uyaran": "tablo",
-   "kok": "Matematik haftasında okulun asansöründeki kat numaraları kareköklü ifadelerle değiştirilmiştir.\n\nZemin kattan yukarı çıkan biri bu yerlerden hangi sırayla geçer?",
-   "ilke": "Her ifadenin değeri bulunup sıralanır.",
+   "kok": "Matematik haftasında okulun asansöründeki kat numaraları kareköklü ifadelerle değiştirilmiştir. Bir görevli yemekhaneden asansöre binip laboratuvara, oradan kütüphaneye iniyor. İşi bitince spor salonuna çıkıyor.\n\nGörevli asansörle toplam kaç kat yol almıştır?",
+   "ilke": "Karesi verilen pozitif sayıyı bulma işlemine karekök alma denir.",
    "veri": "",
-   "sonuc": "Kütüphane 9 − 8 = 1, laboratuvar 2 · 2 = 4, spor salonu 10 ÷ 2 = 5, yemekhane 6.",
+   "sonuc": "Yemekhane 6, laboratuvar 4, kütüphane 9 − 8 = 1, spor salonu 10 ÷ 2 = 5. kattadır. 2 + 3 + 4 = 9 kat yol alır.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/072_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_S72.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/072_tablo.svg",
@@ -2513,17 +2609,19 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "secenekler": [
-    "Kütüphane, spor salonu, laboratuvar, yemekhane",
-    "Laboratuvar, kütüphane, spor salonu, yemekhane",
-    "Yemekhane, spor salonu, laboratuvar, kütüphane",
-    "Kütüphane, laboratuvar, spor salonu, yemekhane"
+    "1",
+    "4",
+    "5",
+    "9"
    ],
    "cevap": "D",
    "celdiriciler": {
-    "A": "√4 · √4'ü 16 ÷ 3 gibi 5'ten büyük bir değer sanır.",
-    "B": "√81 − √64 işlemini √17 gibi yapıp 4'ten büyük bulur.",
-    "C": "Katları yukarıdan aşağıya sıralar."
-   }
+    "A": "Yalnız ilk ve son katın farkını alır: 6 − 5.",
+    "B": "Yalnız son çıkışı hesaplar: 5 − 1 = 4.",
+    "C": "Son çıkışı eklemez, yalnız inişleri toplar: 2 + 3."
+   },
+   "uzatma": "2026-12-23",
+   "gorsel_2b": "gorseller/072_tablo.svg"
   },
   {
    "no": 73,
@@ -2575,7 +2673,7 @@
    "veri": "",
    "sonuc": "√256 = 16. 4 · 16 − 4 = 60 bayrak gerekir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/074_belge.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_S74.png",
    "cizim": {
     "tur": "belge",
     "tarif": "gorseller/074_belge.svg",
@@ -2593,7 +2691,8 @@
     "A": "Yalnız bir sıradaki öğrenci sayısını yazar.",
     "C": "Köşelerdeki 4 öğrenciyi ikişer kez sayar: 4 · 16 = 64.",
     "D": "Bayrakların bütün öğrencilere verildiğini düşünür."
-   }
+   },
+   "gorsel_2b": "gorseller/074_belge.svg"
   },
   {
    "no": 75,
@@ -2645,7 +2744,7 @@
    "veri": "",
    "sonuc": "64 → T8 ve 121 → T11 karekökü; 38 → D8 ve 72 → D2 birler basamağını gösterir. 196 = 14² → T14; 45 → D5.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/076_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_S76.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/076_tablo.svg",
@@ -2663,7 +2762,8 @@
     "A": "Harfin yanına karekök yerine 14'ün birler basamağını, 45'te rakamlar toplamını yazar.",
     "B": "196'yı tam kare saymayıp birler basamağını yazar.",
     "D": "45'te birler basamağı yerine rakamlar toplamını (4 + 5) yazar."
-   }
+   },
+   "gorsel_2b": "gorseller/076_tablo.svg"
   },
   {
    "no": 77,
@@ -2699,33 +2799,34 @@
   {
    "no": 78,
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K6",
-   "kurgu": "KG7",
-   "kalip": "",
-   "zorluk": "kolay",
-   "baglam": false,
-   "baglam_alani": "",
+   "kurgu": "KG14",
+   "kalip": "bağlam",
+   "zorluk": "orta",
+   "baglam": true,
+   "baglam_alani": "çarpanlarla karekök",
    "kok_tipi": "olumlu",
    "uyaran": "metin",
-   "kok": "Ayla üç sayıyı, bunların karekökünü veren çarpımlarla eşleştirecektir.\nI. 144   II. 400   III. 900\na. 2 · 10   b. 3 · 10   c. 3 · 4\n\nEşleştirme nasıl olmalıdır?",
-   "ilke": "Çarpımın karesi, verilen sayıya eşit olmalıdır.",
+   "kok": "Ayla büyük tam kare sayıların karekökünü, sayıyı iki tam karenin çarpımı olarak yazarak buluyor. Defterindeki örnek şöyledir: 144 = 9 · 16 olduğundan √144 = 3 · 4 = 12. Ayla aynı yolu 1764 = 36 · 49 için kullanıyor.\n\nAyla √1764 için hangi sonucu bulur?",
+   "ilke": "Bir doğal sayının kendisiyle çarpımı tam kare sayıdır; tam karenin karekökü o doğal sayıdır.",
    "veri": "",
-   "sonuc": "√144 = 12 = 3 · 4, √400 = 20 = 2 · 10, √900 = 30 = 3 · 10.",
+   "sonuc": "√36 = 6 ve √49 = 7'dir. 6 · 7 = 42 bulunur; 42 · 42 = 1764 işlemi sonucu doğrular.",
    "secenekler": [
-    "I-c, II-a, III-b",
-    "I-a, II-c, III-b",
-    "I-b, II-a, III-c",
-    "I-c, II-b, III-a"
+    "42",
+    "85",
+    "441",
+    "882"
    ],
    "cevap": "A",
    "celdiriciler": {
-    "B": "√144'ü 20, √400'ü 12 sanır.",
-    "C": "√144'ü 30, √900'ü 12 sanır; çarpımların karesini almaz.",
-    "D": "√400 ile √900'ün değerlerini karıştırır."
-   }
+    "B": "Çarpanların karekökünü almadan toplar: 36 + 49.",
+    "C": "Karekök almak yerine sayıyı 4'e böler.",
+    "D": "Karekök almak yerine sayının yarısını alır."
+   },
+   "uzatma": "2026-12-23"
   },
   {
    "no": 79,
@@ -2746,7 +2847,7 @@
    "veri": "",
    "sonuc": "√169 = 13 tek → 2. √196 = 14 çift → 1. 14² < 210 < 15² → 3.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/079_belge.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_S79.png",
    "cizim": {
     "tur": "belge",
     "tarif": "gorseller/079_belge.svg",
@@ -2764,7 +2865,8 @@
     "A": "210'un çift olduğuna bakar, tam kare olup olmadığını denetlemez.",
     "C": "13² = 169 olduğunu bilmez, sayıyı tam kare saymaz.",
     "D": "Karekökün tek ve çift olma koşullarını ters uygular."
-   }
+   },
+   "gorsel_2b": "gorseller/079_belge.svg"
   },
   {
    "no": 80,
@@ -2829,23 +2931,23 @@
   {
    "no": 82,
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
    "kurgu": "KG15",
-   "kalip": "görselli+bağlam",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "sebze bahçesi",
+   "baglam_alani": "damlama hortumu",
    "kok_tipi": "olumlu",
    "uyaran": "tablo",
-   "kok": "Sebze bahçesindeki A, B ve C bölmeleri kare biçimindedir ve alt kenarları aynı doğru üzerinde olacak şekilde yan yana, aralıksız sıralanmıştır. Bahçıvan bu alt kenarlar boyunca bir damlama hortumu uzatacaktır.\n\nHortum kaç metre olmalıdır?",
-   "ilke": "Karenin kenarı alanının kareköküdür; uzunluklar toplanır.",
+   "kok": "Sebze bahçesindeki A, B ve C bölmeleri kare biçimindedir; alt kenarları aynı doğru üzerinde olacak şekilde yan yana, aralıksız sıralanmıştır. Bahçıvan bu alt kenarlar boyunca, metresi 15 TL olan bir damlama hortumu uzatacaktır.\n\nBahçıvan hortum için kaç TL öder?",
+   "ilke": "Alanı bilinen karenin kenar uzunluğu, alanın kareköküne eşittir.",
    "veri": "",
-   "sonuc": "√144 + √64 + √16 = 12 + 8 + 4 = 24 m.",
+   "sonuc": "Kenarlar √144 = 12 m, √64 = 8 m ve √16 = 4 m'dir. Hortum 24 m olur. 24 · 15 = 360 TL ödenir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/082_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_S82.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/082_tablo.svg",
@@ -2853,17 +2955,19 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "secenekler": [
-    "24",
-    "96",
-    "112",
-    "224"
+    "360",
+    "1440",
+    "1680",
+    "3360"
    ],
    "cevap": "A",
    "celdiriciler": {
-    "B": "Kenarların toplamını 4 ile çarpıp çevre bulur.",
-    "C": "Her alanın yarısını alıp toplar.",
-    "D": "Alanları toplayıp uzunluk sanır: 144 + 64 + 16 = 224."
-   }
+    "B": "Bölmelerin bütün çevrelerini toplar: 96 · 15.",
+    "C": "Kenar yerine alanların yarısını toplar: 112 · 15.",
+    "D": "Kenar yerine alanları toplar: 224 · 15."
+   },
+   "uzatma": "2026-12-23",
+   "gorsel_2b": "gorseller/082_tablo.svg"
   },
   {
    "no": 83,
@@ -2891,7 +2995,7 @@
    },
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
    "surum": 3,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G25.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_G25.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8131_G25",
@@ -2899,7 +3003,8 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "onar",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G25.png"
   },
   {
    "no": 84,
@@ -2920,7 +3025,7 @@
    "veri": "",
    "sonuc": "K: 40 ÷ 40 = 1. L: 80 ÷ 32 = 2,5. M: 96 ÷ 48 = 2. N: 84 ÷ 28 = 3. Sıra 1 < 2 < 2,5 < 3.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/084_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_S84.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/084_tablo.svg",
@@ -2938,7 +3043,8 @@
     "A": "Yalnız çevre uzunluklarını küçükten büyüğe dizer, ağaç sayısını kullanmaz.",
     "B": "Çevreyi hesaba katmadan alanları yalnız ağaç sayısına göre dizer.",
     "C": "K ile M'nin oranlarını birbirinin yerine yazar."
-   }
+   },
+   "gorsel_2b": "gorseller/084_tablo.svg"
   },
   {
    "no": 85,
@@ -3005,23 +3111,23 @@
   {
    "no": 87,
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K4",
    "kurgu": "KG15",
-   "kalip": "görselli+bağlam",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "balkon",
+   "baglam_alani": "balkon döşeme",
    "kok_tipi": "olumlu",
    "uyaran": "belge",
-   "kok": "Balkonuna çim halı döşeyen Tolga, aldığı parçaların etiketini inceliyor. Parçaların hepsi kullanılmış ve kare biçimli balkon tam olarak kaplanmıştır.\n\nBalkonun bir kenarı kaç metredir?",
-   "ilke": "Parça sayısı ile bir parçanın alanı çarpılır, sonucun karekökü alınır.",
+   "kok": "Balkonuna çim halı döşeyen Tolga, aldığı parçaların etiketini inceliyor. Parçaların hepsi kullanılmış ve kare biçimli balkon tam olarak kaplanmıştır. Tolga balkonun çevresine, 1 m genişliğindeki kapı dışında şerit çekecektir.\n\nTolga'ya kaç metre şerit gerekir?",
+   "ilke": "Alanı bilinen karenin kenar uzunluğu, alanın kareköküne eşittir.",
    "veri": "",
-   "sonuc": "64 · 0,25 = 16 m². √16 = 4 m.",
+   "sonuc": "2 · 32 · 0,25 = 16 m² alan kaplanır. Kenar √16 = 4 m, çevre 16 m'dir. 16 − 1 = 15 m şerit gerekir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/087_belge.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_S87.png",
    "cizim": {
     "tur": "belge",
     "tarif": "gorseller/087_belge.svg",
@@ -3029,17 +3135,19 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "secenekler": [
-    "2",
-    "4",
-    "8",
-    "16"
+    "3",
+    "15",
+    "16",
+    "31"
    ],
    "cevap": "B",
    "celdiriciler": {
-    "A": "Parça sayısının değil, 0,25 · 16 = 4 sonucunun karekökünü iki kez alır.",
-    "C": "Alanın yarısını alır: 16 ÷ 2 = 8.",
-    "D": "Kapladığı alanı bulup karekökünü almaz."
-   }
+    "A": "Yalnız kapının bulunduğu kenarı hesaplar: 4 − 1.",
+    "C": "Kapının genişliğini çevreden çıkarmaz.",
+    "D": "Karekök yerine alanın yarısını alır, kenarı 8 m bulur."
+   },
+   "uzatma": "2026-12-23",
+   "gorsel_2b": "gorseller/087_belge.svg"
   },
   {
    "no": 88,
@@ -3160,7 +3268,7 @@
    },
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
    "surum": 3,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G33.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_G33.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8131_G33",
@@ -3168,7 +3276,8 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "onar",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G33.png"
   },
   {
    "no": 92,
@@ -3320,7 +3429,7 @@
    },
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
    "surum": 3,
-   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G38.png",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_G38.png",
    "cizim": {
     "tur": "şema",
     "tarif": "M8131_G38",
@@ -3328,7 +3437,8 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
-   "duzeltme": "onar"
+   "duzeltme": "onar",
+   "gorsel_2b": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/M8131_G38.png"
   },
   {
    "no": 97,
@@ -3380,7 +3490,7 @@
    "veri": "",
    "sonuc": "Alan 4 500 000 ÷ 5000 = 900 m². √900 = 30 m, çevre 120 m. 120 · 800 = 96 000 TL.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/098_belge.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_S98.png",
    "cizim": {
     "tur": "belge",
     "tarif": "gorseller/098_belge.svg",
@@ -3398,7 +3508,8 @@
     "A": "Yalnız bir kenar için hesap yapar: 30 · 800.",
     "C": "Çevreyi iki kez alır: 240 · 800.",
     "D": "Çevre yerine alanı 800 ile çarpar: 900 · 800."
-   }
+   },
+   "gorsel_2b": "gorseller/098_belge.svg"
   },
   {
    "no": 99,
@@ -3419,7 +3530,7 @@
    "veri": "",
    "sonuc": "Sütlü √121 = 11, Bitter 12, Fındıklı 40 ÷ 4 = 10, Fıstıklı √100 = 10 cm. Kenarı en uzun olan Bitter en büyüktür.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/099_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_S99.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/099_tablo.svg",
@@ -3437,7 +3548,8 @@
     "A": "Alanı 100 cm² olan tableti yuvarlak sayı diye en büyük sanır.",
     "B": "Alan ile kenarı ayırmadan tablodaki en büyük sayı olan 121'i seçer.",
     "C": "Çevresi 40 cm olanın kenarını 40 ÷ 2 = 20 cm sanır."
-   }
+   },
+   "gorsel_2b": "gorseller/099_tablo.svg"
   },
   {
    "no": 100,
@@ -3569,23 +3681,23 @@
   {
    "no": 104,
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K5",
-   "kurgu": "KG9",
-   "kalip": "görselli+bağlam",
+   "kurgu": "KG15",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "tapu",
+   "baglam_alani": "tapu bilgileri",
    "kok_tipi": "olumlu",
    "uyaran": "tablo",
-   "kok": "Tapu görevlisi, kare biçimli iki arsanın eksik bilgilerini tamamlayacaktır.\n\nP arsasının alanı ve R arsasının bir kenarı sırasıyla kaçtır?",
-   "ilke": "Alan = kenar²; kenar = √alan.",
+   "kok": "Tapu görevlisi, kare biçimli P ve R arsalarının tablodaki eksik bilgilerini tamamlıyor. İki arsanın sahipleri, arsalarının çevresine birer kat tel çektirecek ve kullanılan tel uzunluklarını karşılaştıracaktır.\n\nR arsası için P arsasından kaç metre fazla tel gerekir?",
+   "ilke": "Alanı bilinen karenin kenar uzunluğu, alanın kareköküne eşittir.",
    "veri": "",
-   "sonuc": "14² = 196 m². √289 = 17 m.",
+   "sonuc": "R'nin kenarı √289 = 17 m, çevresi 68 m'dir. P'nin çevresi 4 · 14 = 56 m'dir. 68 − 56 = 12 m bulunur.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/104_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_S104.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/104_tablo.svg",
@@ -3593,17 +3705,19 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "secenekler": [
-    "196 m² ve 68 m",
-    "56 m² ve 17 m",
-    "196 m² ve 17 m",
-    "28 m² ve 144,5 m"
+    "3",
+    "6",
+    "12",
+    "93"
    ],
    "cevap": "C",
    "celdiriciler": {
-    "A": "R arsasının kenarı yerine çevresini yazar.",
-    "B": "Alan yerine P arsasının çevresini yazar.",
-    "D": "Kare almayı 2 ile çarpma, karekökü 2'ye bölme sanır."
-   }
+    "A": "Yalnız birer kenarın farkını alır: 17 − 14.",
+    "B": "Yalnız ikişer kenarı karşılaştırır: 34 − 28.",
+    "D": "Çevrelerin yerine alanların farkını alır: 289 − 196."
+   },
+   "uzatma": "2026-12-23",
+   "gorsel_2b": "gorseller/104_tablo.svg"
   },
   {
    "no": 105,
@@ -3624,7 +3738,7 @@
    "veri": "",
    "sonuc": "1, 4, 9, 16, 25, 36, 49 olmalıdır (8² = 64 > 60). 40 tam kare değildir ve fazladır.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/105_belge.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_S105.png",
    "cizim": {
     "tur": "belge",
     "tarif": "gorseller/105_belge.svg",
@@ -3642,7 +3756,8 @@
     "A": "40'ı 4² ile karıştırıp tam kare sayar.",
     "B": "1 = 1 · 1 olduğundan 1'in tam kare olduğunu bilmez.",
     "C": "60'ın aralığın son sayısı olduğu için tam kare olduğunu sanır."
-   }
+   },
+   "gorsel_2b": "gorseller/105_belge.svg"
   },
   {
    "no": 106,
@@ -3663,7 +3778,7 @@
    "veri": "",
    "sonuc": "10² = 100, 20² = 400, 30² = 900, 40² = 1600. İlk artış 400 − 100 = 300 cm²'dir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/106_cizgi.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_S106.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "gorseller/106_cizgi.svg",
@@ -3681,28 +3796,29 @@
     "B": "900'ü grafikten okumak yerine 20'ye böler.",
     "C": "Kenar 2 katına çıkınca alanın da 2 katına çıktığını sanır; 400'den 1600'e 4 kattır.",
     "D": "Yalnız ilk artışa bakar; 20'den 30'a alan 500 cm² artmıştır."
-   }
+   },
+   "gorsel_2b": "gorseller/106_cizgi.svg"
   },
   {
    "no": 107,
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K7",
-   "kurgu": "KG7",
-   "kalip": "grafikli+bağlam",
-   "zorluk": "kolay",
+   "kurgu": "KG15",
+   "kalip": "bağlam+grafikli",
+   "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "pasta katları",
+   "baglam_alani": "katlı pasta",
    "kok_tipi": "olumlu",
    "uyaran": "grafik",
-   "kok": "Beş katlı bir pastanın kare katlarının üst yüz alanları grafikte gösterilmiştir. Pastacı katları büyükten küçüğe üst üste koyacaktır.\n\nAlttan üçüncü sıradaki katın bir kenarı kaç cm'dir?",
-   "ilke": "Katlar alanlarına göre sıralanır, istenen alanın karekökü alınır.",
+   "kok": "Beş katlı bir pastanın kare katlarının üst yüz alanları grafikte gösterilmiştir. Pastacı katları büyükten küçüğe üst üste koyuyor. Sonra en alttaki iki katın çevresine, uçları birleşecek biçimde birer kez kurdele sarıyor.\n\nPastacı kaç santimetre kurdele kullanır?",
+   "ilke": "Alanı bilinen karenin kenar uzunluğu, alanın kareköküne eşittir.",
    "veri": "",
-   "sonuc": "900 > 625 > 400 > 225 > 100. Üçüncü 400'dür; √400 = 20 cm.",
+   "sonuc": "En alttaki katlar 900 cm² ve 625 cm²'dir; kenarları 30 cm ve 25 cm'dir. 4 · 30 + 4 · 25 = 220 cm kurdele gerekir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/107_sutun.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_S107.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "gorseller/107_sutun.svg",
@@ -3710,17 +3826,19 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "secenekler": [
-    "15",
-    "20",
-    "25",
-    "400"
+    "55",
+    "220",
+    "300",
+    "1525"
    ],
    "cevap": "B",
    "celdiriciler": {
-    "A": "Katları grafikteki sırayla sayar, büyüklüğe göre dizmez.",
-    "C": "Alttan ikinci sıradaki katın kenarını yazar.",
-    "D": "Üçüncü katı doğru bulur ama alanını yazar."
-   }
+    "A": "Çevre yerine birer kenarı toplar: 30 + 25.",
+    "C": "Kurdeleyi alttaki üç kata sarar: 4 · 75.",
+    "D": "Çevre yerine iki katın alanlarını toplar."
+   },
+   "uzatma": "2026-12-23",
+   "gorsel_2b": "gorseller/107_sutun.svg"
   },
   {
    "no": 108,
@@ -3821,23 +3939,23 @@
   {
    "no": 111,
    "ogrenme_ciktisi": "M.8.1.3.1 Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler.",
-   "surum": 3,
+   "surum": 4,
    "kaynak": "Program M.8.1.3.1 · Tamkare pozitif tam sayılarla bu sayıların karekökleri arasındaki ilişkiyi belirler. — dayanak",
    "duzeltme": "yenile",
    "mantik": "K6",
-   "kurgu": "KG7",
-   "kalip": "görselli+bağlam",
+   "kurgu": "KG15",
+   "kalip": "bağlam+görselli",
    "zorluk": "orta",
    "baglam": true,
-   "baglam_alani": "dantel",
+   "baglam_alani": "örtülere dantel",
    "kok_tipi": "olumlu",
    "uyaran": "tablo",
-   "kok": "Bir terzi, kare örtülerin çevresine dikeceği dantel uzunluklarını örtülerin alanlarıyla eşleştiriyor.\n\nDoğru eşleştirme aşağıdakilerden hangisidir?",
-   "ilke": "Dantel uzunluğu = 4 · √alan.",
+   "kok": "Bir terzi, kare örtülerin çevresine dikeceği dantel uzunluklarını örtülerin alanlarıyla eşleştiriyor. Siparişte her örtüden ikişer tane istenmektedir; bütün örtülerin çevresine birer sıra dantel dikilecektir.\n\nSipariş için toplam kaç dm dantel gerekir?",
+   "ilke": "Alanı bilinen karenin kenar uzunluğu, alanın kareköküne eşittir.",
    "veri": "",
-   "sonuc": "I: 4 · 6 = 24 (b). II: 4 · 8 = 32 (c). III: 4 · 10 = 40 (a).",
+   "sonuc": "Çevreler 4 · 6 = 24, 4 · 8 = 32 ve 4 · 10 = 40 dm'dir. 2 · (24 + 32 + 40) = 2 · 96 = 192 dm gerekir.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/111_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_S111.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/111_tablo.svg",
@@ -3845,17 +3963,19 @@
     "sizdirma": "Cevabı veren işaret yok."
    },
    "secenekler": [
-    "I-a, II-c, III-b",
-    "I-c, II-b, III-a",
-    "I-b, II-a, III-c",
-    "I-b, II-c, III-a"
+    "48",
+    "96",
+    "144",
+    "192"
    ],
    "cevap": "D",
    "celdiriciler": {
-    "A": "Alanı küçük olana uzun dantel düştüğünü sanıp I ile III'ü değiştirir.",
-    "B": "36 dm² için kenarı 8, 64 dm² için 6 alır.",
-    "C": "64 dm² için kenarı 10, 100 dm² için 8 alır."
-   }
+    "A": "Çevre yerine birer kenarı kullanır: 2 · 24.",
+    "B": "Her örtüden yalnız bir tane dikildiğini düşünür.",
+    "C": "I numaralı örtüleri hesaba katmaz: 2 · 72."
+   },
+   "uzatma": "2026-12-23",
+   "gorsel_2b": "gorseller/111_tablo.svg"
   },
   {
    "no": 112,
@@ -3876,7 +3996,7 @@
    "veri": "",
    "sonuc": "√9 = 3 → 7; √25 = 5 → 11; √100 = 10 → 21. √169 = 13 → 2 · 13 + 1 = 27.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/112_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_S112.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/112_tablo.svg",
@@ -3894,7 +4014,8 @@
     "A": "Yalnız karekök alır, kuralın geri kalanını görmez.",
     "B": "Karekökün 2 katını alır, 1 eklemeyi unutur.",
     "D": "Kuralı \"girişe 1 ekle\" sanır; 9 → 7 satırıyla sınamaz."
-   }
+   },
+   "gorsel_2b": "gorseller/112_tablo.svg"
   },
   {
    "no": 113,
@@ -3915,7 +4036,7 @@
    "veri": "",
    "sonuc": "8-A: 25 − 23 = 2. 8-B: 36 − 35 = 1. 8-C: 36 − 28 = 8. Sıra 1 < 2 < 8.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/113_sutun.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_S113.png",
    "cizim": {
     "tur": "grafik",
     "tarif": "gorseller/113_sutun.svg",
@@ -3933,7 +4054,8 @@
     "B": "En kalabalık sınıfa en az öğretmen gerektiğini düşünür.",
     "C": "Hesap yapmadan sınıfları adlarına göre dizer.",
     "D": "8-A için 25 yerine 36'ya tamamlar ve 13 bulur."
-   }
+   },
+   "gorsel_2b": "gorseller/113_sutun.svg"
   },
   {
    "no": 114,
@@ -3954,7 +4076,7 @@
    "veri": "",
    "sonuc": "√225 = 15, çevre 60 dm; 60'ı geçmez → 2. salon. √256 = 16, çevre 64 dm → 3. salon.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/114_belge.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_S114.png",
    "cizim": {
     "tur": "belge",
     "tarif": "gorseller/114_belge.svg",
@@ -3972,7 +4094,8 @@
     "A": "Çevresi tam 60 dm olan tablonun sınırı geçtiğini düşünür.",
     "C": "Çevre koşulunu ters okur; çevresi 60 dm'yi geçeni 2. salona gönderir.",
     "D": "√256 = 16 için çevreyi 64 değil 60 dm sanır."
-   }
+   },
+   "gorsel_2b": "gorseller/114_belge.svg"
   },
   {
    "no": 115,
@@ -3993,7 +4116,7 @@
    "veri": "",
    "sonuc": "4n − 4 = 36 ise n = 10, toplam parça 10² = 100'dür.",
    "gorsel_islev": "Öğrenci soruyu çözmek için gereken veriyi yalnız görselden alır.",
-   "gorsel": "gorseller/115_tablo.svg",
+   "gorsel": "/mnt/project-files/gorseller/matematik/8/M.8.1.3.1/yeni/M8131_S115.png",
    "cizim": {
     "tur": "tablo",
     "tarif": "gorseller/115_tablo.svg",
@@ -4011,7 +4134,8 @@
     "A": "Bir sıradaki 9 parçayı 4 ile çarpar, köşeleri iki kez saydığını görmez.",
     "B": "Köşeleri iki kez çıkarır: 11 sıra için 44 − 8 = 36 bulur.",
     "D": "36 sayısını görünce toplam parça sayısı 36 olan kutuyu seçer."
-   }
+   },
+   "gorsel_2b": "gorseller/115_tablo.svg"
   }
  ]
 }
