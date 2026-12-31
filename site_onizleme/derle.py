@@ -3,6 +3,7 @@
 
   python3 site_onizleme/derle.py --cikti /tmp/site                     site klasörü (index.html + veri/)
   python3 site_onizleme/derle.py --cikti /tmp/site --tek /tmp/tek      ayrıca sınıf sınıf tek dosyalık sürüm
+  ... --hafif /tmp/hafif                                               claude.ai sayfası için 256 MB'ın altında kopya
   ... --grup 5-fen 8-matematik                                         yalnız bu sınıf ve dersler
   ... --ust /yol/revizyon                                              bu klasördeki dosyalar depodakinin yerine geçer
   ... --liste                                                          yalnız gereken görsel yollarını yazar
@@ -12,7 +13,7 @@ Görseller git nesnelerinden okunur, küçültülmüş hâlleri --onbellek klas�
 yalnız değişenleri işler. Görseli olmayan ya da "bekleyen" listesindeki sorular `gb` işaretiyle çıkar.
 Gerekenler: Pillow, node + playwright (SVG'leri çizmek için).
 """
-import argparse, base64, collections, hashlib, io, json, multiprocessing, os, re, subprocess, sys, tempfile
+import argparse, base64, collections, gzip, hashlib, io, json, multiprocessing, os, re, subprocess, sys, tempfile
 from pathlib import Path
 
 BURASI = Path(__file__).resolve().parent
@@ -279,9 +280,32 @@ def tek_dosya(cik, tek, kat):
             f.write(son)
 
 
+def hafif_paket(is_):
+    from PIL import Image
+    y, hedef = is_
+    v = json.loads(y.read_text())
+    if "sorular" in v:  # soru metni: gzip + base64
+        v = {"gz": base64.b64encode(gzip.compress(y.read_bytes(), 9)).decode()}
+    else:
+        for a, b in v.items():
+            im = Image.open(io.BytesIO(base64.b64decode(b))).convert("RGB")
+            if im.width > 520: im = im.resize((520, round(im.height * 520 / im.width)), Image.LANCZOS)
+            c = io.BytesIO(); im.save(c, "AVIF", quality=35, speed=8, max_threads=1); v[a] = base64.b64encode(c.getvalue()).decode()
+    (hedef / y.name).write_text(json.dumps(v, separators=(",", ":")))
+
+
+def hafif(cik, hedef):
+    """Tek bağlantılık site için küçük kopya: claude.ai bir sayfaya en çok 256 MB dosya alıyor."""
+    (hedef / "veri").mkdir(parents=True, exist_ok=True)
+    for e in (hedef / "veri").glob("*.json"): e.unlink()
+    for ad in ("index.html", "veri/katalog.json"): (hedef / ad).write_bytes((cik / ad).read_bytes())
+    ys = sorted((y for y in (cik / "veri").glob("*.json") if y.name != "katalog.json"), key=lambda y: -y.stat().st_size)
+    with multiprocessing.Pool() as havuz: havuz.map(hafif_paket, [(y, hedef / "veri") for y in ys], chunksize=1)
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--cikti"); ap.add_argument("--tek"); ap.add_argument("--liste", action="store_true")
+    ap.add_argument("--cikti"); ap.add_argument("--tek"); ap.add_argument("--hafif"); ap.add_argument("--liste", action="store_true")
     ap.add_argument("--grup", nargs="*", default=[]); ap.add_argument("--ust", nargs="*", default=[])
     ap.add_argument("--onbellek", default=os.path.expanduser("~/.cache/soru_havuzu"))
     ap.add_argument("--ek", default="/mnt/project-files", help="depoda olmayan görseller için ikinci kök")
@@ -301,6 +325,7 @@ def main():
     kat = [x[0] for x in son]
     (cik / "veri" / "katalog.json").write_text(json.dumps(kat, ensure_ascii=False))
     (cik / "index.html").write_text((BURASI / "index.html").read_text().replace("<!--VERI-->", ""))
+    if a.hafif: hafif(cik, Path(a.hafif))
     if a.tek: tek_dosya(cik, Path(a.tek), kat)
     print(f"grup {len(kat)}, kazanım {sum(len(d['k']) for d in kat)}, soru {sum(sum(k['n']) for d in kat for k in d['k'])}, görselli {sum(x[2] for x in son)}, bekleyen {sum(x[3] for x in son)} (dosyası bulunamayan {sum(x[1] for x in son)})")
 
