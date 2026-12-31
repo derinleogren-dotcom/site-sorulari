@@ -1,207 +1,242 @@
 <!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8">
 <title>Soru havuzu</title>
-<meta name="claude:search" content="İlkokul ve ortaokul için soru havuzu önizlemesi. Sınıf, ders ve kazanım seçilir; test, OYSS ve etkinlik sayfaları görselleriyle açılır, şıkka dokununca cevap ve çözüm görünür. Renkli soru bankası görünümünde, her dersin kendi rengi vardır. Soru bankası, test kitabı.">
+<meta name="claude:search" content="1-8. sınıf soru havuzu ve test oluşturucu. Ders ve sınıf seçilir; sorular kazanım, zorluk ve soru kalıbına göre süzülür, teste eklenir, sıralanır ve A4 test kâğıdı olarak alınır. Lacivert başlıklı, ders kartlı, üç sütunlu görünüm. Soru bankası, test hazırlama, OYSS açık uçlu sorular.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@600;700;800&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#15171c);--ink:light-dark(#1b1f27,#eceef2);--soft:light-dark(#5a6170,#a9b0be);--line:light-dark(#d9dde5,#343945);--kart:light-dark(#fff,#1d2027);--iyi:light-dark(#0f7a4d,#5fd39c);--kotu:light-dark(#b3261e,#ff938a);--ana:#1b1f27;--koyu:#1b1f27;--acik:#eef0f4}
+:root{color-scheme:light dark;--bg:light-dark(#f3f5f9,#12151c);--panel:light-dark(#fff,#1a1f29);--ink:light-dark(#1a1f2b,#e8ebf2);--mute:light-dark(#596275,#a3acbd);--line:light-dark(#dde2ec,#2f3747);--chip:light-dark(#eef1f7,#242b3a);--ok:light-dark(#17703a,#7bd49a);--okz:light-dark(#e4f5ea,#17301f);--ana:#22324f;--lac:#16213a}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-[hidden]{display:none!important}
-html{scroll-padding-top:16px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,.b{font-family:Barlow,system-ui,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
-button,input,select{font:inherit;color:inherit}
-button{cursor:pointer}
-:focus-visible{outline:3px solid var(--ana);outline-offset:2px}
-img{max-width:100%;height:auto;display:block}
-.ic{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
-/* ders renkleri: A düzeni */
-.fen{--ana:#15936b;--koyu:#0b5e44;--acik:light-dark(#e6f5ef,#12382c)}
-.matematik{--ana:#2563eb;--koyu:#1e3a8a;--acik:light-dark(#e8efff,#1b2a52)}
-.turkce{--ana:#d63a3a;--koyu:#8f1d1d;--acik:light-dark(#fdecec,#4a2020)}
-.sosyal{--ana:#c96a0a;--koyu:#93500c;--acik:light-dark(#fdf1e3,#46300f)}
-.ingilizce{--ana:#7c3aed;--koyu:#4c1d95;--acik:light-dark(#f1eafe,#33215c)}
-.din{--ana:#0f8b8d;--koyu:#0a5557;--acik:light-dark(#e4f4f4,#123b3c)}
-.inkilap{--ana:#9b1d3a;--koyu:#5e0f22;--acik:light-dark(#f8e8ec,#451925)}
-.hayat{--ana:#a87400;--koyu:#6f4d00;--acik:light-dark(#fff5d9,#42330c)}
-.ihvd{--ana:#3f5b8c;--koyu:#263a5e;--acik:light-dark(#e9eef7,#24314a)}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,"Segoe UI",system-ui,Roboto,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:1px solid var(--line);background:var(--panel);border-radius:9px;padding:7px 12px;min-height:38px}
+button:hover:enabled{border-color:var(--ana)}button:disabled{opacity:.45;cursor:default}
+button.ana{background:var(--ana);border-color:var(--ana);color:#fff;font-weight:600}
+input[type=text],input[type=search],input[type=number],select,textarea{border:1px solid var(--line);background:var(--panel);border-radius:9px;padding:7px 10px;width:100%;min-height:40px;font-size:16px}
+:focus-visible{outline:3px solid var(--vur,var(--ana));outline-offset:2px}
+img{max-width:100%}
+.fen{--ana:#0f7d59}.matematik{--ana:#2563eb}.turkce{--ana:#cf3333}.sosyal{--ana:#b45c06}.ingilizce{--ana:#7c3aed}.din{--ana:#0c7779}.inkilap{--ana:#9b1d3a}.hayat{--ana:#8f6400}.ihvd{--ana:#3f5b8c}
+.fen,.matematik,.turkce,.sosyal,.ingilizce,.din,.inkilap,.hayat,.ihvd{--yaz:light-dark(var(--ana),color-mix(in srgb,var(--ana) 50%,#fff));--soluk:color-mix(in srgb,var(--ana) 11%,var(--panel));--vur:var(--yaz)}
 /* giriş */
-#giris header{padding-block:28px 18px}
-#giris h1{font-size:clamp(36px,6vw,52px);font-weight:800}
-#giris header p{margin:10px 0 0;color:var(--soft);max-width:62ch}
-#sinif{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:0;border-bottom:4px solid var(--ink)}
-#sinif button{border:0;background:none;padding:10px 0 8px;min-height:60px;font:800 30px/1 Barlow,sans-serif;color:var(--soft)}
-#sinif button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-#okul{display:grid;grid-template-columns:1fr 1fr;color:var(--soft);font-size:15px;padding:0 2px 4px}
-#kapaklar{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:18px;padding-block:22px 48px}
-#kapaklar button{border:0;padding:0;background:var(--ana);color:#fff;text-align:start;display:flex;flex-direction:column;border-radius:4px 12px 12px 4px;overflow:hidden;box-shadow:inset 10px 0 0 var(--koyu),0 2px 0 var(--koyu)}
-#kapaklar .r{margin:14px 14px 0 24px;background:#fff;border-radius:6px;height:150px;overflow:hidden;display:grid;place-items:center}
-#kapaklar .r img{width:100%;height:100%;object-fit:contain}
-#kapaklar .y{padding:14px 14px 16px 24px}
-#kapaklar h2{font-size:25px;font-weight:800}
-#kapaklar p{margin:5px 0 0;font-size:15px;line-height:1.35}
-/* ders */
-#bant{background:var(--ana);color:#fff}
-#bant .ic{display:flex;align-items:stretch;gap:0;padding-inline:0}
-#geri{border:0;background:var(--koyu);color:#fff;padding:14px max(16px,3vw);min-height:64px;text-align:start;font:700 17px/1.2 Barlow,sans-serif;flex:none}
-#geri small{display:block;font:400 14px/1.3 "Source Sans 3",sans-serif}
-#bant h1{font-size:clamp(20px,3vw,28px);font-weight:700;padding:12px 18px;align-self:center}
-#duzen{display:grid;grid-template-columns:270px minmax(0,1fr);gap:28px;padding-block:18px 60px;align-items:start}
-#liste{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto;border-inline-end:1px solid var(--line);padding-inline-end:12px}
-#liste h2{font-size:17px;margin-bottom:8px}
-#liste button{display:block;width:100%;text-align:start;border:0;background:none;border-radius:6px;padding:8px 10px;line-height:1.25;min-height:44px}
-#liste button b{color:var(--ana);font:700 14px/1.2 Barlow,sans-serif;display:block}
-:root[data-theme=dark] #liste button b{color:inherit}
-#liste button[aria-current=true]{background:var(--ana);color:#fff}#liste button[aria-current=true] b{color:#fff}
-#liste button:disabled{color:var(--soft);cursor:default}#liste button:disabled b{color:inherit}
-#sec{display:none;width:100%;min-height:44px;padding:8px;border:2px solid var(--ana);border-radius:6px;background:var(--kart);font-size:16px}
-#cikti{background:var(--acik);border-radius:6px;padding:10px 14px;margin:0 0 14px;line-height:1.4}
-#cikti b{background:var(--ana);color:#fff;border-radius:4px;padding:2px 8px;margin-inline-end:8px;font:700 15px Barlow,sans-serif;white-space:nowrap}
-#arac{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px;align-items:center}
-.sek{display:flex;border:2px solid var(--ana);border-radius:8px;overflow:hidden}
-.sek button{border:0;background:none;min-height:44px;padding:6px 14px;font-weight:600}
-.sek button[aria-pressed=true]{background:var(--ana);color:#fff}
-#ara,#zor{min-height:46px;padding:6px 12px;border:1px solid var(--line);border-radius:8px;background:var(--kart);font-size:16px}
-#ara{flex:1 1 150px}
-#coz{display:flex;align-items:center;gap:8px;min-height:44px;font-weight:600;cursor:pointer}#coz input{width:22px;height:22px;accent-color:var(--ana)}
-#cip{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
-#cip button{border:1px solid var(--line);background:none;border-radius:99px;padding:4px 14px;min-height:44px;font-size:16px}
-#cip button[aria-pressed=true]{background:var(--acik);border-color:var(--ana);font-weight:600}
-#cip span{color:var(--soft)}
-#sorular{display:flex;gap:18px}#sorular>div{flex:1}#sorular>div+div{border-inline-start:1px solid var(--ana);padding-inline-start:18px}
-.s{padding-bottom:28px;position:relative}
-.s>header{display:flex;gap:10px;align-items:center;margin-bottom:8px;color:var(--soft);font-size:15px}
-.s>header .b{background:var(--ana);color:#fff;min-width:36px;height:34px;padding:0 7px;display:grid;place-items:center;font-weight:800;font-size:20px;border-radius:4px}
-.gor{border:0;padding:6px;background:#fff;border-radius:6px;width:100%;margin:8px 0;cursor:zoom-in;outline:1px solid var(--line)}
-.gor img{margin:auto;max-height:340px;width:auto}
-.bek{border:2px dashed var(--ana);background:var(--acik);border-radius:6px;padding:30px 14px;margin:8px 0;text-align:center}
-.k p{margin:0 0 8px}.onc{display:grid;grid-template-columns:2.2em 1fr;margin-bottom:4px}.onc b:first-child{color:var(--ana)}
-.kutu{background:var(--acik);border-radius:6px;padding:10px 14px;margin:8px 0}
-.kay{overflow-x:auto;margin:8px 0}table{border-collapse:collapse;width:100%;font-size:16px}th{background:var(--ana);color:#fff;text-align:start}td,th{padding:5px 9px;border:1px solid var(--line)}
-.sk{display:grid;gap:6px 10px;margin-top:8px}.sk.d4{grid-template-columns:repeat(auto-fit,minmax(72px,1fr))}.sk.d2{grid-template-columns:repeat(2,minmax(0,1fr))}
-.sk button{display:flex;gap:9px;align-items:flex-start;border:0;background:none;text-align:start;padding:6px 4px;min-height:44px;border-radius:6px;line-height:1.35}
-.sk button:hover{background:var(--acik)}
-.sk i{flex:none;font:700 15px/24px Barlow,sans-serif;width:28px;height:28px;border:2px solid var(--ana);border-radius:50%;text-align:center}
-.sk .d{background:var(--acik)}.sk .d i{background:var(--iyi);border-color:var(--iyi);color:var(--bg)}
-.sk .w i{background:var(--kotu);border-color:var(--kotu);color:var(--bg)}
-.sk em{flex:none;margin-inline-start:auto;font-style:normal;font-weight:600;font-size:15px;color:var(--iyi);white-space:nowrap}.sk .w em{color:var(--kotu)}
-.coz{background:var(--acik);border-radius:6px;padding:10px 14px;margin-top:8px;font-size:16px}.coz p{margin:0 0 6px}.coz p:last-child{margin:0}
-.coz ul{margin:4px 0 0;padding-inline-start:1.2em}
-.m{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:4px 8px;margin-top:10px}.m>.b{background:var(--koyu);color:#fff;border-radius:50%;width:28px;height:28px;display:grid;place-items:center;font-weight:700;font-size:15px}
-.m>small{color:var(--soft);white-space:nowrap;font-size:15px;padding-top:2px}.m .coz{grid-column:2/-1;margin-top:2px}
-.ac{border:1px solid var(--ana);background:none;border-radius:6px;min-height:44px;padding:4px 14px;margin-top:10px;font-weight:600}
-#daha{display:block;margin:8px auto;background:var(--ana);color:#fff;border:0;border-radius:8px;min-height:50px;padding:8px 28px;font-weight:600}
-#etk h2{font-size:22px;margin:4px 0 10px}#etk div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px;margin-bottom:28px}
-#etk .gor{padding:0;margin:0}#etk .gor img{max-height:none;width:100%}
-#durum{color:var(--soft);padding:20px 0;margin:0}#durum:empty{display:none}
-dialog{border:0;padding:0;background:#fff;max-width:96vw;max-height:94vh;border-radius:8px}dialog::backdrop{background:#000b}dialog img{max-width:96vw;max-height:94vh;cursor:zoom-out}
-dialog button{position:fixed;top:12px;right:12px;min-width:44px;min-height:44px;border:0;border-radius:8px;background:#fff;color:#111;padding:4px 14px;font-weight:600}
-@media(max-width:820px){#duzen{grid-template-columns:minmax(0,1fr);gap:14px}#liste{position:static;border:0;padding:0;max-height:none}#liste h2,#liste nav{display:none}#sec{display:block}}
-@media(max-width:480px){#sinif button{font-size:24px}#kapaklar{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}#kapaklar .r{height:92px;margin:10px 10px 0 18px}#kapaklar .y{padding:10px 8px 12px 18px}#kapaklar h2{font-size:19px}}
+.band{background:var(--lac);color:#fff;padding:34px 0 62px}.ic{max-width:1180px;margin:auto;padding-inline:18px}
+.band h1{font-size:clamp(28px,4.4vw,42px);line-height:1.1;font-weight:800;text-wrap:balance}.band p{margin-top:10px;color:#cdd6ea;max-width:64ch}
+.sayac{display:flex;flex-wrap:wrap;gap:12px 34px;margin-top:20px}.sayac b{display:block;font-size:26px;line-height:1.15;font-variant-numeric:tabular-nums}.sayac span{color:#cdd6ea;font-size:15px}
+.cubuk{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px;margin-top:-34px;display:flex;flex-wrap:wrap;gap:10px}
+.cubuk input{flex:1 1 200px;width:auto}#snf{display:flex;flex-wrap:wrap;gap:6px}#snf button{min-width:42px}
+[aria-pressed=true]{background:var(--ana)!important;border-color:var(--ana)!important;color:#fff!important}
+#dersler{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:16px;padding-block:20px 48px}
+#dersler article{background:var(--panel);border:1px solid var(--line);border-top:5px solid var(--ana);border-radius:12px;padding:16px}
+#dersler h2{font-size:21px;color:var(--yaz)}#dersler p{color:var(--mute);font-size:15px;margin:2px 0 12px}
+#dersler div{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+#dersler button{padding:6px 2px;line-height:1.25;font-weight:700}#dersler button small{display:block;font-weight:400;font-size:13px;color:var(--mute)}
+#dersler button:hover{background:var(--soluk)}
+/* havuz */
+.ust{position:sticky;top:0;z-index:5;background:var(--panel);border-bottom:3px solid var(--ana);padding:8px 16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.ust select{width:auto;font-weight:600}.ust .sek{display:flex;gap:4px}.ust label{display:flex;gap:7px;align-items:center;margin-inline-start:auto}
+input[type=checkbox]{width:20px;height:20px;accent-color:var(--ana);flex:none}
+.duzen{display:grid;grid-template-columns:290px minmax(0,1fr) 330px;gap:16px;padding:16px;align-items:start;max-width:1560px;margin:auto}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;position:sticky;top:76px;max-height:calc(100vh - 92px);overflow:auto}
+.panel h3,.panel summary{font-size:15px;color:var(--yaz);margin:16px 0 7px;font-weight:700}.panel>h3:first-child{margin-top:0}
+.cip{display:flex;flex-wrap:wrap;gap:6px}.cip button{border-radius:99px;background:var(--chip);border-color:transparent;padding:4px 11px;font-size:15px;min-height:36px}.cip span{opacity:.75}
+#kaz{display:grid;gap:3px}#kaz button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 8px;text-align:start;border-color:transparent;padding:6px 9px;font-size:15px;line-height:1.3;background:none}#kaz b{color:var(--yaz);font-size:14px}#kaz i{font-style:normal;color:var(--mute);font-size:14px}#kaz span{grid-column:1/-1}#kaz [aria-pressed=true] *{color:#fff}
+.lu{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:10px;color:var(--mute)}
+.kart{background:var(--panel);border:1px solid var(--line);border-radius:14px;margin-bottom:14px;overflow:hidden}.kart.var{border-color:var(--ana);box-shadow:0 0 0 1px var(--ana)}
+.kart>header{display:flex;flex-wrap:wrap;align-items:center;gap:6px;background:var(--soluk);padding:8px 12px}.kart>header b{color:var(--yaz);font-size:18px;margin-inline-end:4px}.kart>header button{margin-inline-start:auto}
+.etk{font-size:14px;border:1px solid var(--line);background:var(--panel);border-radius:99px;padding:1px 9px;color:var(--mute)}
+.govde{padding:14px 16px;max-width:760px}.kart>footer{padding:0 16px 14px;display:flex;flex-wrap:wrap;gap:8px}.kart>footer>div{flex:1 1 100%}
+.coz{background:var(--okz);border-radius:9px;padding:10px 13px;font-size:15.5px;margin-top:8px}.coz p{margin:0 0 6px}.coz ul{margin:4px 0 0;padding-inline-start:1.2em}
+.bek{border:2px dashed var(--line);border-radius:9px;padding:20px;text-align:center;color:var(--mute);margin:8px 0}
+.sag ol{list-style:none;margin:8px 0;padding:0}.sag li{display:flex;gap:4px;align-items:center;padding:3px 4px;border-radius:7px;font-size:14.5px}.sag li:nth-child(odd){background:var(--chip)}.sag li b{width:24px;text-align:end}.sag li span{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.sag li button{min-height:32px;padding:0 8px}
+.sag label{display:block;margin:8px 0 3px;font-size:15px}.sag label.ku{display:flex;gap:8px;align-items:center}.sira{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.sira>*{flex:1 1 auto}
+.oz{font-size:15px;color:var(--mute)}.harf{display:flex;gap:4px;margin:6px 0}.harf div{flex:1;text-align:center;background:var(--chip);border-radius:7px;font-size:14px;padding:3px}.harf b{display:block}
+#alt{display:none}
+/* soru gövdesi: ekran ve kâğıt ortak */
+.k p{margin:0 0 .5em}.k p:last-child:not(:only-child):not(:has(b)){font-weight:600}.onc{display:grid;grid-template-columns:2em minmax(0,1fr);margin-bottom:.2em}
+.kutu{border:1px solid var(--line);border-radius:7px;padding:.5em .8em;margin:.5em 0}.kutu p:last-child{font-weight:400}
+.gor{display:block;margin:.5em auto;background:#fff;height:auto;max-height:340px;width:auto;border-radius:6px}
+.kay{overflow-x:auto;margin:.5em 0}table{border-collapse:collapse;width:100%;font-size:.94em}td,th{border:1px solid var(--line);padding:.25em .5em;text-align:start}th{background:var(--chip)}
+.sk{display:grid;gap:.35em 1em;margin-top:.6em}.sk.d4{grid-template-columns:repeat(var(--n),minmax(0,1fr))}.sk.d2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.sk>div{display:flex;gap:.45em;padding:.1em .3em;border-radius:5px}.sk i,td i{font-style:normal;font-weight:700;flex:none}.sk span{overflow-wrap:anywhere}
+.acik .dog{background:var(--okz);outline:1.5px solid var(--ok)}
+.m{display:grid;grid-template-columns:1.6em minmax(0,1fr) auto;gap:.2em .4em;margin-top:.7em}.m small{white-space:nowrap}.m .coz,.m .cizgi{grid-column:2/-1}
+/* kâğıt */
+#cub{display:none}#baski{display:none}
+.oniz #havuz>*:not(#cub):not(#baski){display:none!important}
+.oniz #cub{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;position:sticky;top:0;background:var(--panel);border-bottom:1px solid var(--line);padding:8px;z-index:9}
+.oniz #baski{display:block;width:210mm;max-width:100%;margin:16px auto;padding:12mm 11mm;box-shadow:0 2px 16px #0004}
+#baski{color-scheme:light;background:#fff;color:#000;--ink:#000;--mute:#444;--line:#999;--chip:#f0f0f0;--panel:#fff;--okz:#f2f2f2;font:var(--pt,9.8pt)/1.4 "Segoe UI",Arial,sans-serif;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+#baski .bas{border-bottom:2.5px solid var(--ana);padding-bottom:4px;margin-bottom:3mm;display:flex;justify-content:space-between;align-items:flex-end;gap:6mm}#baski h1{font-size:15pt;line-height:1.2}#baski .bas span{color:var(--ana);font-weight:700;text-align:end}
+#baski .ogr{display:flex;gap:8mm;margin:4mm 0}#baski .ogr span{flex:1;border-bottom:1px dotted #555}
+#baski .kol{column-count:2;column-gap:11mm;column-rule:.5pt solid #999}#baski .blok{break-inside:avoid;display:grid;grid-template-columns:7mm minmax(0,1fr);margin-bottom:5.5mm}
+#baski .gor{max-height:62mm}#baski .kay{overflow:visible}#baski .coz{border-radius:0;border-inline-start:2px solid var(--ana);font-size:.94em;padding:.4em .7em}
+#baski .cizgi i{display:block;border-bottom:1px dotted #777;height:2em}
+#baski h2{font-size:12.5pt;margin:0 0 3mm;break-after:avoid}#baski .anh{break-before:page}.anh .iz{display:grid;grid-template-columns:repeat(10,1fr)}.anh .iz div{border:1px solid #999;text-align:center;padding:1.2mm;margin:0 -1px -1px 0}.anh .iz b{display:block}.anh .coz{margin:0 0 3mm}
+@page{size:A4;margin:12mm 11mm}
+@media print{body{background:#fff}.oniz #cub{display:none}.oniz #baski{width:auto;margin:0;padding:0;box-shadow:none}}
+@media(max-width:1120px){.duzen{grid-template-columns:270px minmax(0,1fr)}.sag{grid-column:1/-1;position:static;max-height:none;scroll-margin-top:80px}.duzen{padding-bottom:80px}#alt{display:block;position:fixed;bottom:14px;right:14px;z-index:6;box-shadow:0 4px 16px #0005;min-height:46px}.oniz #alt{display:none!important}}
+@media(max-width:760px){.duzen{grid-template-columns:minmax(0,1fr);padding-inline:10px}.panel{position:static;max-height:none}#kaz{max-height:300px;overflow:auto}.ust{position:static}.ust label{margin:0}.oniz #baski{padding:5mm 4mm}.oniz .kol{column-count:1!important}.sk.d4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media print{.oniz .kol{column-count:2!important}#baski .sk.d4{grid-template-columns:repeat(var(--n),minmax(0,1fr))}}
 </style></head><body>
-<main id="giris"><div class="ic">
-<header><h1>Soru havuzu</h1><p id="ozet">Sınıfı seç, dersin kapağına dokun. Bir şıkka bastığında cevabı ve çözümü görürsün.</p></header>
-<div id="okul"><span>İlkokul</span><span>Ortaokul</span></div>
-<div id="sinif" role="group" aria-label="Sınıf"></div>
-<div id="kapaklar"><p id="yuk">Dersler yükleniyor…</p></div>
-</div></main>
-<main id="ders" hidden>
-<div id="bant"><div class="ic"><button id="geri"></button><h1 id="konu"></h1></div></div>
-<div id="duzen" class="ic">
-<aside id="liste"><h2>Kazanımlar</h2><nav></nav><select id="sec" aria-label="Kazanım"></select></aside>
-<section>
-<p id="cikti"></p>
-<div id="arac"><div class="sek" role="group" aria-label="Bölüm"></div>
-<input id="ara" type="search" placeholder="Soruda ara" aria-label="Soruda ara">
-<select id="zor" aria-label="Zorluk"><option value="">Her zorluk</option><option>kolay</option><option>orta</option><option>zor</option></select>
-<label id="coz"><input type="checkbox" id="cevap">Cevapları göster</label></div>
-<div id="cip" role="group" aria-label="Soru türü"></div>
-<p id="durum" role="status"></p>
-<div id="sorular"></div><button id="daha" hidden></button><div id="etk"></div>
-</section></div></main>
-<dialog id="buyuk"><img alt=""><button>Kapat</button></dialog>
+<main id="giris">
+<div class="band"><div class="ic"><h1>Soru Havuzu · Test Oluşturucu</h1><p>Dersi ve sınıfı seç, soruları kazanım, zorluk ve kalıba göre süz, teste ekle, kâğıda bas.</p><div class="sayac" id="sayac"></div></div></div>
+<div class="ic"><div class="cubuk"><input id="dara" type="search" placeholder="Ders ara" aria-label="Ders ara"><div id="snf" role="group" aria-label="Sınıf"></div></div>
+<div id="dersler"><p>Dersler yükleniyor…</p></div></div>
+</main>
+<main id="havuz" hidden>
+<div class="ust"><button id="geri">← Dersler</button><select id="dsec" aria-label="Ders"></select><select id="ssec" aria-label="Sınıf"></select><div class="sek" id="sek" role="group" aria-label="Soru biçimi"></div><label><input type="checkbox" id="tum">Cevapları göster</label></div>
+<div class="duzen">
+<aside class="panel"><h3>Ara</h3><input id="ara" type="search" placeholder="Soruda geçen kelime" aria-label="Soruda ara">
+<h3>Zorluk</h3><div class="cip" id="fz"></div><h3>Soru kalıbı</h3><div class="cip" id="fe"></div>
+<h3>Kazanım</h3><div id="kaz"></div><p style="margin-top:12px"><button id="sifir">Filtreleri temizle</button></p></aside>
+<section><div class="lu"><span id="say" role="status"></span><button id="hepsi">Listelenenleri teste ekle</button></div><div id="liste"></div><button id="daha" class="ana" hidden></button></section>
+<aside class="panel sag" id="sag"><h3>Test</h3><input type="text" id="bas" placeholder="Test başlığı" aria-label="Test başlığı"><div style="height:6px"></div><input type="text" id="altb" placeholder="Okul, sınıf, tarih" aria-label="Alt bilgi">
+<div id="oz" class="oz" style="margin-top:10px"></div><ol id="sepet"></ol>
+<div class="sira"><button id="kz">Kolaydan zora</button><button id="kar">Karıştır</button><button id="bos">Temizle</button><button id="gerial" hidden>Geri al</button></div>
+<h3>Hazır test</h3><label for="oto">Soru sayısı</label><div class="sira" style="margin-top:0"><input type="number" id="oto" min="5" max="50" value="20" style="flex:0 0 84px;width:84px"><button id="sec">Benim için seç</button></div><p class="oz" id="otos" role="status">Soldaki filtrelere uyan sorulardan zorluğu ve kalıbı dengeli seçer.</p>
+<h3>Kâğıt</h3><label for="tur">Çıktı</label><select id="tur"><option value="s">Çözümsüz</option><option value="a">Cevap anahtarlı</option><option value="c">Çözümlü</option></select>
+<label for="boy">Yazı boyu</label><select id="boy"><option value="9.8">Normal</option><option value="12">Büyük</option><option value="14">Çok büyük</option></select>
+<label class="ku"><input type="checkbox" id="ogr" checked>Ad soyad satırı</label>
+<div class="sira"><button id="on">Önizle</button><button id="yaz" class="ana">Yazdır / PDF</button></div><p class="oz" id="ymes" role="status"></p></aside>
+</div>
+<button id="alt" class="ana"></button>
+<div id="cub"><button id="kap">← Düzenlemeye dön</button><button id="yaz2" class="ana">Yazdır / PDF</button></div>
+<div id="baski"></div>
+</main>
+<!--VERI-->
 <script>
 {
-const $=i=>document.getElementById(i),H='ABCDE',TUR={onculu:'Öncüllü',baglam:'Bağlam',grafikli:'Grafikli',gorselli:'Görselli',uzun:'Uzun şıklı'};
+const $=i=>document.getElementById(i),H='ABCDE',EL=n=>n.toLocaleString('tr-TR'),kucuk=t=>t.toLocaleLowerCase('tr');
+const KAL={onculu:'Öncüllü',baglam:'Bağlam',grafikli:'Grafikli',gorselli:'Görselli',uzun:'Uzun şıklı'},ZOR=['kolay','orta','zor'];
 const esc=t=>String(t??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const md=t=>esc(t).replace(/&lt;(\/?)(b|i|u|sub|sup|strong|em)&gt;/g,'<$1$2>').replace(/&lt;br\s*\/?&gt;/g,'<br>').replace(/\*\*([^]+?)\*\*/g,'<b>$1</b>').replace(/\n/g,'<br>');
-// Kök: boş satırla paragraf, I. II. III. satırları öncül
+// Kök: boş satır paragraf, I. II. III. satırları öncül
 const kok=t=>String(t).replace(/<br\s*\/?>/g,'\n').split(/\n\s*\n/).filter(p=>p.trim()).map(p=>{let o='',d=[];const bos=()=>{if(d.length)o+=`<p>${md(d.join('\n'))}</p>`;d=[]};
  for(const l of p.split('\n')){const m=l.trim().match(/^(I|II|III|IV|V|VI)\.\s+(.*)$/);if(m){bos();o+=`<div class="onc"><b>${m[1]}.</b><span>${md(m[2])}</span></div>`}else if(l.trim())d.push(l)}bos();return o}).join('');
-let kat=[],kapak={},K=null,G={},sinif=5,bolum='t',tur='',adet=20,sira=0;const acik=new Map();
-const al=async y=>{const r=await fetch('veri/'+y);if(!r.ok)throw Error(r.status);return r.json()};
-const sakla=(k,v)=>{try{localStorage.setItem('havuz.'+k,v)}catch{}},oku=k=>{try{return localStorage.getItem('havuz.'+k)}catch{return null}};
-const dar=matchMedia('(max-width:1000px)');dar.onchange=()=>ciz();
-const say=n=>n.toLocaleString('tr-TR');
+// Veri: tek dosyalık sürümde sayfanın içinden, sitede veri/ klasöründen
+const TEK=!!$('v-katalog.json'),al=async y=>{const e=$('v-'+y);if(e)return JSON.parse(e.textContent);const r=await fetch('veri/'+y);if(!r.ok)throw Error(r.status);return r.json()};
+const sakla=(k,v)=>{try{localStorage.setItem('havuz.'+k,JSON.stringify(v))}catch{}},oku=k=>{try{return JSON.parse(localStorage.getItem('havuz.'+k))}catch{return null}};
+let kat=[],sf=0,D=null,Q=[],ID=new Map(),tip='t',F={k:new Set,z:new Set,e:new Set},adet=20,sira=0,acik=new Set(),notac=new Set(),paket={},T,eski=null,inme=null,yid=0;
 
+/* giriş */
 function giris(){
- $('ders').hidden=true;$('giris').hidden=false;document.title='Soru havuzu';
- $('sinif').innerHTML=[1,2,3,4,5,6,7,8].map(s=>`<button data-s="${s}" aria-pressed="${s===sinif}" aria-label="${s}. sınıf">${s}</button>`).join('');
- $('kapaklar').innerHTML=kat.filter(d=>d.s===sinif).map(d=>{const t=d.k.reduce((a,k)=>a+k.n[0],0),o=d.k.reduce((a,k)=>a+k.n[1],0),v=d.k.filter(k=>k.var).length;
-  return `<button class="${esc(d.d)}" data-id="${esc(d.k.find(k=>k.var).id)}"><span class="r">${kapak[d.g]?`<img alt="" src="${esc(kapak[d.g])}">`:''}</span><span class="y"><h2>${esc(d.ad)}</h2><p>${d.k.length} kazanım, ${say(t)} test, ${say(o)} OYSS</p>${v<d.k.length?`<p>Bu sürümde açık: ${v} kazanım</p>`:''}</span></button>`}).join('');
+ sira++;D=null;document.body.className='';document.title='Soru havuzu';$('havuz').hidden=true;$('giris').hidden=false;
+ const S=[...new Set(kat.map(d=>d.s))];$('snf').innerHTML=(S.length>1?[0,...S]:S).map(s=>`<button data-s="${s}" aria-pressed="${s===sf||S.length<2}">${s?s+'.':'Tümü'}</button>`).join('');
+ const q=kucuk($('dara').value.trim()),ds=[...new Set(kat.map(d=>d.d))].map(d=>kat.filter(x=>x.d===d&&(!sf||x.s===sf))).filter(l=>l.length&&kucuk(l[0].ad).includes(q));
+ $('dersler').innerHTML=ds.map(l=>`<article class="${l[0].d}"><h2>${esc(l[0].ad)}</h2><p>${EL(l.reduce((a,d)=>a+top(d),0))} soru, ${l.reduce((a,d)=>a+d.k.length,0)} kazanım</p><div>${l.map(d=>`<button data-g="${d.g}">${d.s}. sınıf<small>${EL(top(d))}</small></button>`).join('')}</div></article>`).join('')||'<p>Bu ada uyan ders yok.</p>';
 }
-async function ac(id){
- const d=kat.find(d=>d.k.some(k=>k.id===id&&k.var));if(!d)return giris();
- const b=++sira,k=d.k.find(k=>k.id===id);sinif=d.s;
- $('giris').hidden=true;$('ders').hidden=false;$('ders').className=d.d;
- $('geri').innerHTML=`${d.s}. sınıf ${esc(d.ad)}<small>Bütün dersler</small>`;$('konu').textContent=k.ad;document.title=k.kod+' '+k.ad;
- $('liste').querySelector('nav').innerHTML=d.k.map(x=>`<button data-id="${esc(x.id)}" ${x.var?'':'disabled'} aria-current="${x.id===id}"><b>${esc(x.kod)}</b>${esc(x.ad)}</button>`).join('');
- $('sec').innerHTML=d.k.map(x=>`<option value="${esc(x.id)}" ${x.var?'':'disabled'} ${x.id===id?'selected':''}>${esc(x.kod+' '+x.ad)}</option>`).join('');
- K=null;G={};acik.clear();tur='';bolum='t';adet=20;$('ara').value='';$('zor').value='';$('sorular').innerHTML=$('etk').innerHTML=$('cip').innerHTML='';$('daha').hidden=true;$('cikti').textContent='';
- $('durum').textContent='Sorular yükleniyor…';scrollTo(0,0);
- try{const v=await al(id+'.json');if(b!==sira)return;K=v;ciz();const g=await al(id+'.gorsel.json');if(b!==sira)return;G=g;resim()}
- catch(e){if(b===sira)$('durum').textContent='Sorular yüklenemedi. Sayfayı yenileyip yeniden dene.'}
+const top=d=>d.k.reduce((a,k)=>a+k.n[0]+k.n[1],0);
+
+/* havuz */
+async function ac(g){
+ const d=kat.find(d=>d.g===g);if(!d)return giris();const b=++sira;D=d;Q=[];ID=new Map();paket={};tip='t';F={k:new Set,z:new Set,e:new Set};adet=20;acik.clear();notac.clear();eski=null;$('gerial').hidden=true;
+ document.body.className='';$('giris').hidden=true;$('havuz').hidden=false;$('havuz').className=d.d;document.title=`${d.s}. sınıf ${d.ad}`;
+ $('dsec').innerHTML=[...new Map(kat.map(x=>[x.d,x.ad]))].map(([k,a])=>`<option value="${k}" ${k===d.d?'selected':''}>${esc(a)}</option>`).join('');
+ $('ssec').innerHTML=kat.filter(x=>x.d===d.d).map(x=>`<option value="${x.g}" ${x===d?'selected':''}>${x.s}. sınıf</option>`).join('');
+ T=Object.assign({bas:'',alt:'',sepet:[],not:{},boy:d.s<3?'14':d.s<5?'12':'9.8'},oku('test.'+g));$('bas').value=T.bas;$('altb').value=T.alt;$('boy').value=T.boy;
+ $('ara').value='';$('tum').checked=false;$('liste').innerHTML=$('sepet').innerHTML=$('oz').innerHTML='';$('daha').hidden=true;$('say').textContent='Sorular yükleniyor…';scrollTo(0,0);
+ try{const v=await al(g+'.json');if(b!==sira)return;Q=v.sorular;Q.forEach((s,i)=>{s.no=i+1;ID.set(s.id,s)});let n={t:0,o:0};Q.forEach(s=>s.no=++n[s.t]);
+  T.sepet=T.sepet.filter(i=>ID.has(i));ciz();sepet()}
+ catch(e){if(b===sira)$('say').textContent='Sorular yüklenemedi. Sayfayı yenileyip yeniden dene.'}
 }
-const gor=(g,ad)=>`<button class="gor" data-g="${g[0]}" aria-label="${ad}, büyüt"><img alt="${ad}" width="${g[1]}" height="${g[2]}" ${G[g[0]]?`src="${G[g[0]]}"`:''}></button>`;
-const resim=()=>document.querySelectorAll('[data-g] img:not([src])').forEach(i=>{const u=G[i.parentNode.dataset.g];if(u)i.src=u});
+const kay=()=>{sakla('test.'+D.g,T)};
+const metin=s=>s.ara??=kucuk(JSON.stringify([s.k,s.s,s.p?.map(p=>p.k),s.m]));
+const uy=(s,h)=>s.t===tip&&(h==='k'||!F.k.size||F.k.has(s.ki))&&(h==='z'||!F.z.size||F.z.has(s.z))&&(h==='e'||[...F.e].every(e=>s.e.includes(e)))&&(!F.q||metin(s).includes(F.q));
+const say=(h,f)=>Q.reduce((a,s)=>a+(uy(s,h)&&f(s)?1:0),0);
+function ciz(){
+ F.q=kucuk($('ara').value.trim());const L=Q.filter(s=>uy(s));
+ $('sek').innerHTML=[['t','Test'],['o','OYSS']].map(([k,a])=>`<button data-t="${k}" aria-pressed="${tip===k}">${a} ${EL(Q.filter(s=>s.t===k).length)}</button>`).join('');
+ $('fz').innerHTML=ZOR.map(z=>`<button data-v="${z}" aria-pressed="${F.z.has(z)}">${z[0].toLocaleUpperCase('tr')+z.slice(1)} <span>${say('z',s=>s.z===z)}</span></button>`).join('');
+ $('fe').innerHTML=Object.entries(KAL).map(([k,a])=>[k,a,say('',s=>s.e.includes(k))]).filter(x=>x[2]||F.e.has(x[0])).map(([k,a,n])=>`<button data-v="${k}" aria-pressed="${F.e.has(k)}">${a} <span>${n}</span></button>`).join('');
+ const ks=D.k.map(()=>0);for(const s of Q)if(uy(s,'k'))ks[s.ki]++;
+ $('kaz').innerHTML=D.k.map((k,i)=>`<button data-v="${i}" aria-pressed="${F.k.has(i)}" title="${esc(k.cikti)}"><b>${esc(k.kod)}</b><i>${ks[i]}</i><span>${esc(k.ad)}</span></button>`).join('');
+ $('say').textContent=L.length?`${EL(L.length)} soru listeleniyor`:'Bu seçime uyan soru yok. Bir filtreyi kaldır.';
+ $('hepsi').disabled=!L.length||L.length>100;$('hepsi').textContent=L.length>100?'Hepsini eklemek için 100 sorunun altına süz':'Listelenenleri teste ekle';
+ $('liste').innerHTML=L.slice(0,adet).map(kart).join('');$('daha').hidden=L.length<=adet;$('daha').textContent=`Sonraki ${Math.min(20,L.length-adet)} soru`;resim($('liste'));
+}
+/* görseller: karta yaklaşınca paketi yüklenir */
+const src=async(i,D0)=>{const [p,a]=i.dataset.g.split('.');try{const v=await(paket[p]??=al(`${D0.g}.g${p}.json`));if(D0===D||!i.isConnected)i.src='data:image/webp;base64,'+v[a]}catch{delete paket[p];i.alt='Görsel yüklenemedi'}};
+const goz=new IntersectionObserver(l=>l.forEach(x=>{if(x.isIntersecting){goz.unobserve(x.target);src(x.target,D)}}),{rootMargin:'600px'});
+const resim=k=>k.querySelectorAll('img[data-g]:not([src])').forEach(i=>goz.observe(i));
+const gor=g=>`<img class="gor" alt="Soru görseli" data-g="${g[0]}.${g[1]}" width="${g[2]}" height="${g[3]}">`;
 const tablo=t=>`<div class="kay"><table><tr>${(t.baslik||[]).map(x=>`<th>${md(x)}</th>`).join('')}</tr>${(t.satirlar||[]).map(r=>`<tr>${[].concat(r).map(x=>`<td>${md(x)}</td>`).join('')}</tr>`).join('')}</table></div>`;
 const belge=b=>`<div class="kutu">${b.baslik?`<b>${md(b.baslik)}</b>`:''}${(b.satirlar||[]).map(r=>`<div>${md([].concat(r).join(': '))}</div>`).join('')}${(b.kartlar||[]).map(c=>`<p><b>${md(c.ad)}</b> ${md(c.metin)}</p>`).join('')}</div>`;
-function siklar(s,a,goster){
- const en=Math.max(...s.s.map(x=>x.replace(/<[^>]+>/g,'').length)),d=s.ss?'':en<=8?'d4':en<=24?'d2':'';
- return (s.ss?`<p class="kutu">${s.ss.map(md).join(' | ')}</p>`:'')+`<div class="sk ${d}">${s.s.map((x,i)=>{const h=H[i],dog=goster&&h===s.c,yan=a===h&&h!==s.c;return `<button data-h="${h}" class="${dog?'d':yan?'w':''}"><i>${h}</i><span>${md(x)}</span>${dog&&d!=='d4'?'<em>Doğru</em>':yan&&d!=='d4'?'<em>Yanlış</em>':''}</button>`}).join('')}</div>`;
+function siklar(s){
+ if(s.ss)return `<div class="kay"><table><tr><th></th>${s.ss.map(x=>`<th>${md(x)}</th>`).join('')}</tr>${s.s.map((x,i)=>`<tr class="${H[i]===s.c?'dog':''}"><td><i>${H[i]})</i></td>${x.split(' | ').map(y=>`<td>${md(y)}</td>`).join('')}</tr>`).join('')}</table></div>`;
+ const en=Math.max(...s.s.map(x=>x.replace(/<[^>]+>/g,'').length));
+ return `<div class="sk ${en<=6?'d4':en<=20?'d2':''}" style="--n:${s.s.length}">${s.s.map((x,i)=>`<div class="${H[i]===s.c?'dog':''}"><i>${H[i]})</i><span>${md(x)}</span></div>`).join('')}</div>`;
 }
-function soru(s){
- const a=acik.get(s.n),goster=$('cevap').checked||!!a;
- let o=`<article class="s" data-n="${s.n}"><header><span class="b">${s.no}</span>${esc(s.z)}</header><div class="k">`+(s.m?`<div class="kutu">${kok(s.m)}</div>`:'')+kok(s.k)+'</div>'+(s.g?gor(s.g,s.no+'. sorunun görseli'):s.gb?'<div class="bek"><b>Görsel hazırlanıyor</b><br>Bu sorunun yeni çizimi henüz gelmedi.</div>':'')+(s.tb?tablo(s.tb):'')+(s.bl?belge(s.bl):'');
- if(s.s){o+=siklar(s,a,goster);const y=Object.entries(s.y||{}).filter(([h])=>h!==s.c);
-  if(goster)o+=`<div class="coz"><p><b>Cevap ${esc(s.c)}.</b> ${md(s.x||'')}</p>${y.length?`<b>Diğer şıklar neden olmaz?</b><ul>${y.map(([h,t])=>`<li><b>${esc(h)}:</b> ${md(t)}</li>`).join('')}</ul>`:''}</div>`}
- else{o+=(s.p||[]).map(p=>`<div class="m"><span class="b">${esc(p.l)}</span><span>${md(p.k)}</span><small>${p.pu?esc(p.pu)+' puan':''}</small>${goster?`<div class="coz"><p><b>Beklenen cevap:</b> ${md(p.b)}</p>${p.o?`<p>${md(p.o)}</p>`:''}</div>`:''}</div>`).join('');
-  if(goster&&s.b)o+=`<div class="coz"><b>Beklenen cevap:</b> ${md(s.b)}</div>`;
-  if(!$('cevap').checked)o+=`<button class="ac" data-h="*">${a?'Cevabı gizle':'Cevabı göster'}</button>`}
- return o+'</article>';
+const soru=(s,cev,cizgi)=>(s.m?`<div class="kutu">${kok(s.m)}</div>`:'')+(s.g?gor(s.g):s.gb?`<div class="bek">Görsel hazırlanıyor</div>`:'')+(s.tb?tablo(s.tb):'')+(s.bl?belge(s.bl):'')+`<div class="k">${kok(s.k)}</div>`+(s.s?siklar(s):
+ (s.p||[]).map(p=>`<div class="m"><b>${esc(p.l)})</b><span>${md(p.k)}</span><small>${p.pu?esc(p.pu)+' puan':''}</small>${cev?`<div class="coz"><p><b>Beklenen cevap:</b> ${md(p.b)}</p>${p.o?`<p>${md(p.o)}</p>`:''}</div>`:cizgi?'<div class="cizgi"><i></i><i></i></div>':''}</div>`).join('')+(!s.p&&cizgi&&!cev?'<div class="m"><div class="cizgi"><i></i><i></i><i></i></div></div>':''));
+function cozum(s,kisa){
+ if(!s.s)return s.b?`<div class="coz"><b>Beklenen cevap:</b> ${md(s.b)}</div>`:'';const y=kisa?[]:Object.entries(s.y||{}).filter(([h])=>h!==s.c);
+ return `<div class="coz"><p><b>Cevap ${esc(s.c)}.</b> ${md(s.x||'')}</p>${y.length?`<b>Diğer şıklar neden olmaz?</b><ul>${y.map(([h,t])=>`<li><b>${esc(h)}:</b> ${md(t)}</li>`).join('')}</ul>`:''}</div>`;
 }
-function ciz(){
- if(!K)return;const T=K.sorular.filter(s=>s.t==='t'),O=K.sorular.filter(s=>s.t==='o');[T,O].forEach(l=>l.forEach((s,i)=>s.no=i+1));
- const ck=K.cikti.replace(K.kod,'').replace(/^[\s.]+/,'');$('cikti').innerHTML=`<b>${esc(K.kod)}</b>${esc(ck===K.ad?'':ck)}`;
- document.querySelector('.sek').innerHTML=[['t','Test',T.length],['o','OYSS',O.length],['e','Etkinlik',K.etk.length]].filter(x=>x[2]).map(([b,ad,n])=>`<button data-b="${b}" aria-pressed="${b===bolum}">${ad}${b==='e'?'':' '+n}</button>`).join('');
- const e=bolum==='e';for(const i of['ara','zor','coz','cip'])$(i).hidden=e;$('sorular').innerHTML=$('etk').innerHTML='';$('daha').hidden=true;$('durum').textContent='';
- if(e){$('etk').innerHTML=[['ogrenci','Öğrenci sayfası'],['ogretmen','Öğretmen sayfası (cevaplı)']].map(([t,ad])=>{const s=K.etk.filter(x=>x.t===t);return s.length?`<h2>${ad}</h2><div>${s.map((x,i)=>gor(x.g,ad+' '+(i+1))).join('')}</div>`:''}).join('');return}
- const L=bolum==='t'?T:O;
- $('cip').innerHTML=[['','Hepsi',L.length],...Object.entries(TUR).map(([k,v])=>[k,v,L.filter(s=>s.e.includes(k)).length])].filter(x=>x[2]).map(([k,v,n])=>`<button data-t="${k}" aria-pressed="${k===tur}">${v} <span>${n}</span></button>`).join('');
- const q=$('ara').value.trim().toLocaleLowerCase('tr'),z=$('zor').value;
- const S=L.filter(s=>(!tur||s.e.includes(tur))&&(!z||s.z===z)&&(!q||JSON.stringify([s.k,s.s,s.p]).toLocaleLowerCase('tr').includes(q)));
- const L2=S.slice(0,adet).map(soru);$('sorular').innerHTML=dar.matches?`<div>${L2.join('')}</div>`:[0,1].map(i=>`<div>${L2.filter((_,j)=>j%2===i).join('')}</div>`).join('');
- if(!S.length)$('durum').textContent='Bu seçime uyan soru yok. Filtreyi ya da aramayı değiştir.';
- $('daha').hidden=S.length<=adet;$('daha').textContent=`Sonraki ${Math.min(20,S.length-adet)} soru`;
+function kart(s){
+ const v=T.sepet.includes(s.id),a=$('tum').checked||acik.has(s.id),n=T.not[s.id];
+ return `<article class="kart ${v?'var':''} ${a?'acik':''}" data-id="${s.id}"><header><b>${s.no}</b><span class="etk">${esc(D.k[s.ki].kod)}</span><span class="etk">${esc(s.z)}</span>${s.e.filter(e=>KAL[e]).map(e=>`<span class="etk">${KAL[e]}</span>`).join('')}<button data-is="ekle" class="${v?'ana':''}">${v?'✓ Testte':'+ Teste ekle'}</button></header>
+<div class="govde">${soru(s,a)}</div><footer><button data-is="coz">${a?'Cevabı gizle':'Cevabı göster'}</button><button data-is="not">${n?'Notu aç':'Not yaz'}</button>${notac.has(s.id)?`<div><textarea rows="2" id="n-${s.id}" aria-label="Düzenleme notu" placeholder="Bu soruda düzeltilecek yer">${esc(n||'')}</textarea></div>`:''}${a?`<div>${cozum(s)}</div>`:''}</footer></article>`;
 }
-$('sinif').onclick=e=>{const b=e.target.closest('button');if(b){sinif=+b.dataset.s;sakla('sinif',sinif);giris();$('sinif').children[sinif-1].focus()}};
-const git=id=>{if(location.hash==='#'+id)ac(id);else location.hash=id};
-$('kapaklar').onclick=$('liste').onclick=e=>{const b=e.target.closest('[data-id]');if(b)git(b.dataset.id)};
-$('sec').onchange=e=>git(e.target.value);
-$('geri').onclick=()=>{sira++;history.replaceState(null,'','#dersler');giris();scrollTo(0,0)};
-document.querySelector('.sek').onclick=e=>{const b=e.target.closest('button');if(b){bolum=b.dataset.b;tur='';adet=20;ciz()}};
-$('cip').onclick=e=>{const b=e.target.closest('button');if(b){tur=b.dataset.t;adet=20;ciz()}};
-$('ara').oninput=$('zor').onchange=()=>{adet=20;ciz()};$('cevap').onchange=ciz;
-$('daha').onclick=()=>{adet+=20;ciz()};
-document.addEventListener('click',e=>{const g=e.target.closest('.gor');if(g&&G[g.dataset.g]){$('buyuk').firstChild.src=G[g.dataset.g];$('buyuk').showModal()}});
-$('buyuk').onclick=()=>$('buyuk').close();
-$('sorular').onclick=e=>{const b=e.target.closest('[data-h]');if(!b)return;const a=b.closest('.s'),n=+a.dataset.n,h=b.dataset.h;
- if(acik.get(n)===h)acik.delete(n);else acik.set(n,h);a.outerHTML=soru(K.sorular.find(s=>s.n===n));document.querySelector(`.s[data-n="${n}"] [data-h="${h}"]`)?.focus({preventScroll:true})};
-const yol=()=>{const h=decodeURIComponent(location.hash.slice(1));if(kat.some(d=>d.k.some(k=>k.id===h&&k.var)))ac(h);else{sira++;giris()}};
-sinif=+oku('sinif')||5;
-al('katalog.json').then(async k=>{kat=k;const t=kat.reduce((a,d)=>a+d.k.reduce((x,k)=>x+k.n[0]+k.n[1],0),0);$('ozet').textContent=`${say(t)} soru, 1. sınıftan 8. sınıfa. Sınıfı seç, dersin kapağına dokun; bir şıkka bastığında cevabı ve çözümü görürsün.`;
- kapak=await al('kapak.json').catch(()=>({}));yol();addEventListener('hashchange',yol)}).catch(()=>{$('yuk').textContent='Dersler yüklenemedi. Sayfayı yenileyip yeniden dene.'});
+const yenile=id=>{const e=$('liste').querySelector(`[data-id="${id}"]`);if(e){const y=e.querySelector('img[src]')?.src;e.outerHTML=kart(ID.get(id));const n=$('liste').querySelector(`[data-id="${id}"]`);if(y)n.querySelector('img').src=y;else resim(n)}};
+
+/* test */
+function sepet(){
+ const L=T.sepet.map(i=>ID.get(i)),n=L.length,t=L.filter(s=>s.s),g=L.filter(s=>s.e.includes('gorselli')).length,h={};t.forEach(s=>h[s.c]=(h[s.c]||0)+1);
+ $('oz').innerHTML=n?`${n} soru: ${ZOR.map(z=>[z,L.filter(s=>s.z===z).length]).filter(x=>x[1]).map(x=>x[1]+' '+x[0]).join(', ')}. Görselli %${Math.round(100*g/n)}.${t.length?`<div class="harf">${H.slice(0,Math.max(...t.map(s=>s.s.length))).split('').map(x=>`<div><b>${h[x]||0}</b>${x}</div>`).join('')}</div>`:''}`:'Test boş. Sorulardaki “Teste ekle” düğmesini ya da aşağıdaki hazır testi kullan.';
+ $('sepet').innerHTML=L.map((s,i)=>`<li data-id="${s.id}"><b>${i+1}</b><span title="${esc(D.k[s.ki].ad)}">${esc(D.k[s.ki].kod)} ${s.s?'':'OYSS '}${esc(s.z)}</span><button data-is="yu" aria-label="${i+1}. soruyu yukarı al" ${i?'':'disabled'}>↑</button><button data-is="as" aria-label="${i+1}. soruyu aşağı al" ${i<n-1?'':'disabled'}>↓</button><button data-is="sil" aria-label="${i+1}. soruyu çıkar">✕</button></li>`).join('');
+ for(const i of['kz','kar','bos','on','yaz'])$(i).disabled=!n;$('alt').textContent=`Test: ${n} soru`;
+}
+const degis=(l,sor)=>{if(sor){eski=T.sepet;$('gerial').hidden=false}else{eski=null;$('gerial').hidden=true}const f=new Set([...T.sepet.filter(i=>!l.includes(i)),...l.filter(i=>!T.sepet.includes(i))]);T.sepet=l;kay();sepet();f.forEach(yenile)};
+const kar=l=>{l=[...l];for(let i=l.length;i>1;){const j=Math.random()*i--|0;[l[i],l[j]]=[l[j],l[i]]}return l};
+// Hazır test: %30 kolay, %50 orta, %20 zor; en az %60 görselli; kazanım, kalıp ve cevap harfi dengeli
+function otomatik(){
+ const N=Math.max(5,Math.min(50,+$('oto').value||20)),A=kar(Q.filter(s=>uy(s)&&!s.gb)),S=[],c={};$('oto').value=N;
+ const hed={kolay:Math.round(N*.3),zor:Math.round(N*.2)};hed.orta=N-hed.kolay-hed.zor;const s0=k=>c[k]||0;
+ while(S.length<N&&A.length){let en=-1e9,ei=0;A.forEach((s,i)=>{const g=s.e.includes('gorselli');
+   let p=(s0(s.z)<(hed[s.z]||0)?6:-6)-s0('k'+s.ki)*3+(g?(s0('g')<N*.6?3:0):(S.length-s0('g')<N*.4?1:-4))-(s.c?s0('c'+s.c)*1.2:0);
+   for(const e of['onculu','baglam','grafikli','uzun'])if(s.e.includes(e))p+=s0(e)?(-.4*s0(e)):3;if(p>en){en=p;ei=i}});
+  const s=A.splice(ei,1)[0];S.push(s);for(const k of[s.z,'k'+s.ki,'c'+s.c,...s.e.map(e=>e==='gorselli'?'g':e)])c[k]=s0(k)+1}
+ S.sort((a,b)=>ZOR.indexOf(a.z)-ZOR.indexOf(b.z));degis(S.map(s=>s.id),T.sepet.length);
+ $('otos').textContent=S.length<N?`Filtrelere uyan ${S.length} soru vardı, hepsi eklendi.`:`${N} soru seçildi. Listeden değiştirebilirsin.`;
+}
+
+/* kâğıt */
+async function hazirla(){
+ const L=T.sepet.map(i=>ID.get(i)),t=$('tur').value,b=$('baski'),c=t==='c';b.style.setProperty('--pt',T.boy+'pt');
+ b.innerHTML=`<div class="bas"><h1>${esc(T.bas||`${D.ad} Testi`)}</h1><span>${D.s}. sınıf ${esc(D.ad)}${T.alt?'<br>'+esc(T.alt):''}</span></div>${$('ogr').checked&&!c?'<div class="ogr"><span>Ad Soyad:</span><span>Sınıf / No:</span><span>Puan:</span></div>':''}<div class="kol ${c?'acik':''}">${L.map((s,i)=>`<div class="blok"><b>${i+1}.</b><div>${soru(s,c,1)}${c?cozum(s,1):''}</div></div>`).join('')}</div>${t==='a'?anahtar(L):''}`;
+ await Promise.all([...b.querySelectorAll('img[data-g]')].map(async i=>{await src(i,D);await i.decode().catch(()=>{})}));
+}
+const anahtar=L=>{const o=L.map((s,i)=>[s,i+1]);const t=o.filter(x=>x[0].s),a=o.filter(x=>!x[0].s);return `<div class="anh"><h2>Cevap anahtarı</h2><div class="iz">${t.map(([s,i])=>`<div><b>${i}</b>${esc(s.c)}</div>`).join('')}</div>${a.length?'<br>':''}${a.map(([s,i])=>`<div class="coz"><b>${i}.</b> ${s.p?s.p.map(p=>`<b>${esc(p.l)})</b> ${md(p.b)}`).join(' '):md(s.b)}</div>`).join('')}</div>`};
+async function onizle(){$('ymes').textContent='Kâğıt hazırlanıyor…';yid=scrollY;const d=D;await hazirla();if(d!==D)return;$('ymes').textContent='';document.body.className='oniz';scrollTo(0,0)}
+const kapat=()=>{document.body.className='';$('baski').innerHTML='';scrollTo(0,yid)};
+async function yazdir(){
+ if(document.body.className!=='oniz')await onizle();
+ if(!inme){print();return}
+ // Site içinde yazdırma kapalı: kendi kendini yazdıran küçük bir dosya iner
+ const css=document.querySelector('style').textContent,ad=(T.bas||`${D.s}. sınıf ${D.ad} testi`).replace(/[\\/:*?"<>|]/g,' ').trim();
+ const h=`<!DOCTYPE html><html lang="tr" data-theme="light"><meta charset="utf-8"><title>${esc(ad)}</title><style>${css}</style><body class="oniz"><main id="havuz" class="${D.d}"><div id="cub"><button class="ana" onclick="print()">Yazdır / PDF</button></div>${$('baski').outerHTML}</main><script>onload=()=>setTimeout(print,300)<\/script></body></html>`;
+ try{await inme.save({filename:ad+'.html',data:h})}catch{$('yaz2').textContent='Dosya inmedi, yeniden dene'}
+}
+
+/* olaylar */
+const git=g=>{if(location.hash==='#'+g)ac(g);else location.hash=g},dug=(i,f)=>$(i).addEventListener('click',e=>{const b=e.target.closest('button');if(b)f(b,e)});
+dug('snf',b=>{sf=+b.dataset.s;sakla('sinif',sf);giris()});$('dara').oninput=giris;dug('dersler',b=>git(b.dataset.g));
+$('geri').onclick=()=>{history.replaceState(null,'','#dersler');giris();scrollTo(0,0)};
+$('ssec').onchange=e=>git(e.target.value);$('dsec').onchange=e=>{const l=kat.filter(d=>d.d===e.target.value);git((l.find(d=>d.s===D.s)||l.reduce((a,b)=>Math.abs(b.s-D.s)<Math.abs(a.s-D.s)?b:a)).g)};
+dug('sek',b=>{tip=b.dataset.t;F.e.clear();adet=20;ciz()});
+for(const[i,k]of[['fz','z'],['fe','e'],['kaz','k']])dug(i,b=>{const v=k==='k'?+b.dataset.v:b.dataset.v;F[k].has(v)?F[k].delete(v):F[k].add(v);adet=20;const y=$(i).scrollTop;ciz();$(i).scrollTop=y;$(i).querySelector(`[data-v="${v}"]`)?.focus({preventScroll:true})});
+let zam;$('ara').oninput=()=>{clearTimeout(zam);zam=setTimeout(()=>{adet=20;ciz()},180)};$('tum').onchange=ciz;$('daha').onclick=()=>{adet+=20;ciz()};
+$('sifir').onclick=()=>{F={k:new Set,z:new Set,e:new Set};$('ara').value='';adet=20;ciz()};
+$('hepsi').onclick=()=>{const l=Q.filter(s=>uy(s)).map(s=>s.id);degis([...new Set([...T.sepet,...l])],1)};
+dug('liste',(b,e)=>{const id=b.closest('.kart').dataset.id,is=b.dataset.is;if(is==='ekle')degis(T.sepet.includes(id)?T.sepet.filter(i=>i!==id):[...T.sepet,id]);
+ else{const k=is==='coz'?acik:notac;k.has(id)?k.delete(id):k.add(id);yenile(id)}const y=$('liste').querySelector(`[data-id="${id}"]`);(is==='not'&&y.querySelector('textarea')||y.querySelector(`[data-is="${is}"]`)).focus({preventScroll:true})});
+$('liste').addEventListener('input',e=>{if(e.target.id.startsWith('n-')){const i=e.target.id.slice(2);if(e.target.value)T.not[i]=e.target.value;else delete T.not[i];kay()}});
+dug('sepet',b=>{const l=[...T.sepet],i=l.indexOf(b.closest('li').dataset.id),is=b.dataset.is;if(is==='sil')l.splice(i,1);else{const j=is==='yu'?i-1:i+1;[l[i],l[j]]=[l[j],l[i]]}degis(l)});
+$('kz').onclick=()=>degis([...T.sepet].sort((a,b)=>ZOR.indexOf(ID.get(a).z)-ZOR.indexOf(ID.get(b).z)),1);$('kar').onclick=()=>degis(kar(T.sepet),1);$('bos').onclick=()=>degis([],1);$('gerial').onclick=()=>eski&&degis(eski);
+$('bas').oninput=e=>{T.bas=e.target.value;kay()};$('altb').oninput=e=>{T.alt=e.target.value;kay()};$('boy').onchange=e=>{T.boy=e.target.value;kay()};
+$('sec').onclick=otomatik;$('on').onclick=onizle;$('yaz').onclick=$('yaz2').onclick=yazdir;$('kap').onclick=kapat;$('alt').onclick=()=>$('sag').scrollIntoView();
+const yol=()=>{const h=location.hash.slice(1);kat.some(d=>d.g===h)?ac(h):giris()};
+sf=+oku('sinif')||0;
+al('katalog.json').then(k=>{kat=k;if(!kat.some(d=>d.s===sf))sf=0;$('sayac').innerHTML=[[kat.reduce((a,d)=>a+top(d),0),'soru'],[new Set(kat.map(d=>d.d)).size,'ders'],[new Set(kat.map(d=>d.s)).size,'sınıf'],[kat.reduce((a,d)=>a+d.k.length,0),'kazanım']].map(([n,a])=>`<div><b>${EL(n)}</b><span>${a}</span></div>`).join('');yol();addEventListener('hashchange',yol)}).catch(()=>{$('dersler').innerHTML='<p>Dersler yüklenemedi. Sayfayı yenileyip yeniden dene.</p>'});
+if(!TEK&&window.claude?.use)claude.use('downloads').then(d=>{if(d){inme=d;for(const i of['yaz','yaz2'])$(i).textContent='Kâğıdı indir'}});
 }
 </script></body></html>

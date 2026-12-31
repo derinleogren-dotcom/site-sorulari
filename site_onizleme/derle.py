@@ -1,21 +1,24 @@
 #!/usr/bin/env python3
-"""Soru havuzunu önizleme sitesine çevirir (index.html + veri dosyaları).
+"""Soru havuzunu "Soru Havuzu · Test Oluşturucu" sitesine çevirir.
 
-  python3 site_onizleme/derle.py --cikti /tmp/site                 her sınıf/dersten birer kazanım
-  python3 site_onizleme/derle.py --cikti /tmp/site --kazanim 5-fen/FB.5.1.2 ...   bu kazanımlar da girsin
-  python3 site_onizleme/derle.py --cikti /tmp/site --hepsi         bütün havuz
-  ... --liste                                                       yalnız gereken dosya yollarını yazar
+  python3 site_onizleme/derle.py --cikti /tmp/site                     site klasörü (index.html + veri/)
+  python3 site_onizleme/derle.py --cikti /tmp/site --tek /tmp/tek      ayrıca sınıf sınıf tek dosyalık sürüm
+  ... --grup 5-fen 8-matematik                                         yalnız bu sınıf ve dersler
+  ... --ust /yol/revizyon                                              bu klasördeki dosyalar depodakinin yerine geçer
+  ... --liste                                                          yalnız gereken görsel yollarını yazar
 
-Kaynak: depodaki sorular.json / site.json / oyss.json dosyaları. Her çalıştırmada yeniden okunur;
-yeni gelen görseller için betiği yeniden çalıştırmak yeterlidir. Görseli olmayan ya da "bekleyen"
-listesinde duran sorular `gb` işaretiyle çıkar, sitede "Görsel hazırlanıyor" kutusu görünür.
-Gerekenler: Pillow, pdftoppm, node + playwright (SVG'leri çizmek için).
+Kaynak: depodaki sorular.json / site.json / oyss.json dosyaları; her çalıştırmada yeniden okunur.
+Görseller git nesnelerinden okunur, küçültülmüş hâlleri --onbellek klasöründe saklanır; ikinci çalıştırma
+yalnız değişenleri işler. Görseli olmayan ya da "bekleyen" listesindeki sorular `gb` işaretiyle çıkar.
+Gerekenler: Pillow, node + playwright (SVG'leri çizmek için).
 """
-import argparse, base64, collections, io, json, multiprocessing, os, re, subprocess, sys, tempfile
+import argparse, base64, collections, hashlib, io, json, multiprocessing, os, re, subprocess, sys, tempfile
 from pathlib import Path
 
 BURASI = Path(__file__).resolve().parent
 KOK = BURASI.parent
+UST = []  # depodan önce bakılan kökler (--ust)
+EN, KALITE, PAKET = 640, 60, 6_000_000  # görsel genişliği, webp kalitesi, görsel paketi boyu (base64)
 ATLA = re.compile(r"_pilot|ornek_v2|_betikler|_calisma|/etkinlik|^gorseller/|^_|^site_onizleme|_etkinlik/")
 DERS = {  # ders adı parçası -> (kod, kısa ad)
     "Fen": ("fen", "Fen Bilimleri"), "Matematik": ("matematik", "Matematik"), "Türkçe": ("turkce", "Türkçe"),
@@ -27,10 +30,18 @@ ROMEN = re.compile(r"(?:^|\n|<br\s*/?>)\s*(?:<b>)?II\.\s")
 
 
 def dosyalar():
-    """Depodaki dosya adları; seyrek (sparse) kopyada da tam liste gelir."""
-    c = subprocess.run(["git", "-C", str(KOK), "-c", "core.quotepath=false", "ls-tree", "-r", "--name-only", "HEAD"],
+    """Depodaki dosya adı -> git nesnesi; seyrek (sparse) kopyada da tam liste gelir."""
+    c = subprocess.run(["git", "-C", str(KOK), "-c", "core.quotepath=false", "ls-tree", "-r", "HEAD"],
                        capture_output=True, text=True, check=True).stdout
-    return c.splitlines()
+    d = {s.split("\t", 1)[1]: s.split("\t", 1)[0].split()[2] for s in c.splitlines()}
+    for u in UST:
+        d.update({str(y.relative_to(u)): "" for y in u.rglob("*") if y.is_file() and str(y.relative_to(u)) not in d})
+    return d
+
+
+def bul(yol):
+    """Dosyanın diskteki yeri: önce --ust kökleri, sonra depo."""
+    return next((k / yol for k in (*UST, KOK) if (k / yol).exists()), None)
 
 
 def dogal(s):
@@ -52,8 +63,8 @@ def bekleyenler(liste):
     """Yeni görseli hâlâ üretilen soru kodları."""
     b = set()
     for yol in liste:
-        if yol.endswith("/bekleyen.json") and (KOK / yol).exists():
-            b.update(json.loads((KOK / yol).read_text()).get("bekleyen", []))
+        if yol.endswith("/bekleyen.json") and bul(yol):
+            b.update(json.loads(bul(yol).read_text()).get("bekleyen", []))
     ek = BURASI / "bekleyen_kodlar.txt"
     if ek.exists():
         b.update(s.strip() for s in ek.read_text().splitlines() if s.strip() and s[0] != "#")
@@ -101,12 +112,11 @@ def etiketler(q, oyss):
 
 
 def topla(liste, bekleyen):
-    var = set(liste)
     K = {}
     for yol in liste:
-        if not re.search(r"/(sorular|site|oyss)\.json$", yol) or ATLA.search(yol) or not (KOK / yol).exists():
+        if not re.search(r"/(sorular|site|oyss)\.json$", yol) or ATLA.search(yol) or not bul(yol):
             continue
-        veri = json.loads((KOK / yol).read_text())
+        veri = json.loads(bul(yol).read_text())
         if not isinstance(veri, dict) or not veri.get("sorular"):
             continue
         qs = veri["sorular"]
@@ -115,9 +125,7 @@ def topla(liste, bekleyen):
         if not kod: continue
         g = f"{veri['sinif']}-{dk}"
         k = K.setdefault((g, kod), {"grup": g, "sinif": veri["sinif"], "ders": dk, "dersad": dad, "kod": kod, "ad": "",
-                                    "cikti": "", "yollar": [], "sorular": [], "_gor": set(), "klasor": set()})
-        k["yollar"].append(yol)
-        k["klasor"].add(next((yol[:yol.index(p) + len(p)] for p in yol.split("/")[1:-1] if kod.split(".")[-1] in p and re.search(r"\d.*\d", p)), os.path.dirname(yol)))
+                                    "cikti": "", "sorular": [], "_gor": set()})
         if not k["ad"] or len(basliktan(veri, kod)) < len(k["ad"]): k["ad"] = basliktan(veri, kod)
         k["cikti"] = k["cikti"] or veri.get("ad") or temiz(qs[0].get("ogrenme_ciktisi"))
         for q in qs:
@@ -153,107 +161,149 @@ def topla(liste, bekleyen):
         k["sorular"].sort(key=lambda s: s["t"] == "o")
         k["n"] = [sum(s["t"] == "t" for s in k["sorular"]), sum(s["t"] == "o" for s in k["sorular"])]
         k["id"] = re.sub(r"[^A-Za-z0-9]+", "-", f"{k['grup']}-{k['kod']}".replace("İ", "I")).strip("-")
-        k["etk"] = etkinlik(k, var)
     return K
 
 
-def etkinlik(k, var):
-    """(öğrenci, öğretmen) PDF yolları."""
-    kod, s = k["kod"].replace("İ", "I"), k["sinif"]
-    if not hasattr(etkinlik, "l"):
-        etkinlik.l = [y for y in var if y.endswith(".pdf") and "etkinlik" in y.lower() and "_pilot" not in y]
-    if k["ders"] == "inkilap": ad = kod.replace(".", "")
-    else: ad = kod
-    if s <= 4:
-        aday = [y for y in etkinlik.l if y.startswith("ilkokul_etkinlik/") and f"/{s}/" in y and re.match(re.escape(ad) + r"[_\-.](?!\d)", os.path.basename(y))]
-    else:
-        aday = [y for y in etkinlik.l if y.startswith("ortaokul") and (any(y.startswith(d + "/") for d in k["klasor"] if len(d.split("/")) > 2)
-                or re.match(re.escape(ad) + r"[_\-](?!\d)", os.path.basename(y)))]
-    aday.sort(key=dogal)
-    ogt = [y for y in aday if re.search(r"(?i)ogretmen|cozumlu|cevapli", y)]
-    ogr = [y for y in aday if y not in ogt]
-    return [ogr[:1], ogt[:1]]
-
-
-def webp(im, en, q=80):
-    im = im.convert("RGBA")
-    zemin = __import__("PIL.Image").Image.new("RGB", im.size, "white"); zemin.paste(im, mask=im.split()[3])
-    if zemin.width > en: zemin = zemin.resize((en, round(zemin.height * en / zemin.width)))
-    b = io.BytesIO(); zemin.save(b, "WEBP", quality=q, method=4)
-    return zemin.size, "data:image/webp;base64," + base64.b64encode(b.getvalue()).decode()
-
-
-def yaz(is_):
-    """Bir kazanımın soru ve görsel dosyalarını yazar."""
+def webp(im, en):
     from PIL import Image
-    k, cik, ciz, gecici, bul = *is_[:4], lambda r: next((x / r for x in (KOK, is_[4]) if (x / r).exists()), None)
-    G, no, eksik, kap = {}, {}, 0, None
-    for i, s in enumerate(k["sorular"], 1):
-        s["n"] = i; r = s.pop("_g", None)
-        if not r: continue
-        if r not in no:
-            y = bul(r); y = ciz.get(str(y), y) if y else None
-            if not y or not Path(y).exists(): s["gb"] = 1; eksik += 1; print("eksik:", r, file=sys.stderr); continue
-            with Image.open(y) as im:
-                no[r] = str(len(no)); boy, G[no[r]] = webp(im, 900)
-                if not kap and s["t"] == "t" and 1.2 < boy[0] / boy[1] < 2.2: kap = webp(im, 420, 70)[1]
-                no[r] = [no[r], *boy]
-        s["g"] = no[r]
-    etk = []
-    for tur, ys in zip(("ogrenci", "ogretmen"), k["etk"]):
-        for y in ys:
-            if not (KOK / y).exists(): continue
-            t = gecici / f"{k['id']}_{tur}"
-            subprocess.run(["pdftoppm", "-r", "110", "-png", str(KOK / y), str(t)], check=True)
-            for p in sorted(gecici.glob(t.name + "-*.png"), key=lambda p: dogal(p.name)):
-                ad = f"e{len(etk)}"
-                with Image.open(p) as im: boy, G[ad] = webp(im, 1000, 78)
-                etk.append({"t": tur, "g": [ad, *boy]})
-    (cik / "veri" / f"{k['id']}.json").write_text(json.dumps({"id": k["id"], "kod": k["kod"], "ad": k["ad"], "cikti": k["cikti"], "etk": etk, "sorular": k["sorular"]}, ensure_ascii=False))
-    (cik / "veri" / f"{k['id']}.gorsel.json").write_text(json.dumps(G))
-    return k["grup"], eksik, kap, k["sorular"]
+    im = im.convert("RGBA")
+    zemin = Image.new("RGB", im.size, "white"); zemin.paste(im, mask=im.split()[3])
+    if zemin.width > en: zemin = zemin.resize((en, round(zemin.height * en / zemin.width)), Image.LANCZOS)
+    b = io.BytesIO(); zemin.save(b, "WEBP", quality=KALITE, method=4)
+    return b.getvalue()
+
+
+class Git:
+    """Tek git süreciyle çok sayıda nesne okur."""
+    def __enter__(self):
+        self.p = subprocess.Popen(["git", "-C", str(KOK), "cat-file", "--batch"], stdin=subprocess.PIPE, stdout=subprocess.PIPE); return self
+    def oku(self, kaynak):
+        if kaynak.startswith("/"): return Path(kaynak).read_bytes()
+        self.p.stdin.write((kaynak + "\n").encode()); self.p.stdin.flush()
+        boy = int(self.p.stdout.readline().split()[2]); veri = self.p.stdout.read(boy); self.p.stdout.read(1)
+        return veri
+    def __exit__(self, *_):
+        self.p.stdin.close(); self.p.wait()
+
+
+def kucult(is_):
+    """Bir küme görseli küçültüp önbelleğe yazar: [(anahtar, git nesnesi | dosya yolu, en)]."""
+    from PIL import Image
+    kume, onbellek = is_
+    bozuk = []
+    with Git() as git:
+        for ad, kaynak, en in kume:
+            try:
+                with Image.open(io.BytesIO(git.oku(kaynak))) as im: c = webp(im, en)
+                g = onbellek / f".{os.getpid()}"; g.write_bytes(c); g.rename(onbellek / ad)
+            except Exception as e: bozuk.append((ad, str(e)))
+    return bozuk
+
+
+def gorseller(yollar, dosya, ek, onbellek):
+    """Görsel yolu -> önbellek dosyası. Eksikleri üretir."""
+    onbellek.mkdir(parents=True, exist_ok=True)
+    yer, is_, svg = {}, {}, {}
+    for r in yollar:
+        y = next((k / r for k in UST if (k / r).exists()), None)
+        if not y and dosya.get(r): kaynak = dosya[r]
+        else:
+            y = y or ((ek / r) if (ek / r).exists() else None)
+            if not y: continue
+            kaynak = str(y)
+        k = kaynak if not y else hashlib.sha1(f"{r} {y.stat().st_size} {y.stat().st_mtime_ns}".encode()).hexdigest()
+        en = 800 if r.endswith(".svg") else EN
+        ad = f"{k}-{en}-{KALITE}.webp"; yer[r] = onbellek / ad
+        if not (onbellek / ad).exists(): (svg if r.endswith(".svg") else is_)[ad] = kaynak
+    if svg:
+        gecici = Path(tempfile.mkdtemp()); l = []
+        with Git() as git:
+            for i, kaynak in enumerate(svg.values()):
+                y = gecici / f"{i}.svg"; y.write_bytes(git.oku(kaynak)); l.append(str(y))
+        (gecici / "l.json").write_text(json.dumps(l))
+        subprocess.run(["node", str(BURASI / "svg_ciz.js"), str(gecici / "l.json"), str(gecici)], check=True)
+        is_ = {ad: str(gecici / f"{i}.png") for i, ad in enumerate(svg)} | is_
+    isler = [(ad, k, int(ad.split("-")[1])) for ad, k in is_.items()]
+    with multiprocessing.Pool(3 * os.cpu_count()) as havuz:  # iş çoğunlukla dosya okumayı bekler
+        n = 0
+        for b in havuz.imap_unordered(kucult, [(isler[i:i + 100], onbellek) for i in range(0, len(isler), 100)]):
+            n += 100
+            for x in b: print("görsel okunamadı:", *x, file=sys.stderr)
+            if n % 2000 == 0: print(f"görsel {n}/{len(isler)}", flush=True)
+    return {r: y for r, y in yer.items() if y.exists()}
+
+
+def boyut(y):
+    from PIL import Image
+    with Image.open(y) as im: return im.size
+
+
+def grup_yaz(is_):
+    """Bir sınıf + dersin soru dosyasını ve görsel paketlerini yazar."""
+    g, ks, yer, cik = is_
+    paketler, paket, yerler, buyuk, eksik, kimlik, qs = [], {}, {}, 0, 0, collections.Counter(), []
+    for ki, k in enumerate(ks):
+        for s in k["sorular"]:
+            r = s.pop("_g", None)
+            # Kimlik içerikten gelir: veri yenilenince kayıtlı test sepeti aynı soruyu bulur
+            h = hashlib.sha1(json.dumps([k["kod"], s["k"], s.get("s"), [p["k"] for p in s.get("p", [])]], ensure_ascii=False).encode()).hexdigest()[:9]
+            kimlik[h] += 1; s["id"] = h if kimlik[h] == 1 else f"{h}{kimlik[h]}"
+            s["ki"] = ki; qs.append(s)
+            if not r: continue
+            if r not in yer: s["gb"] = 1; eksik += 1; continue
+            y = yer[r]
+            if y not in yerler:
+                b = base64.b64encode(y.read_bytes()).decode()
+                if buyuk + len(b) > PAKET and paket: paketler.append(paket); paket, buyuk = {}, 0
+                yerler[y] = [len(paketler), str(len(paket)), *boyut(y)]; paket[str(len(paket))] = b; buyuk += len(b)
+            s["g"] = yerler[y]
+    if paket: paketler.append(paket)
+    (cik / "veri" / f"{g}.json").write_text(json.dumps({"sorular": qs}, ensure_ascii=False, separators=(",", ":")))
+    for i, p in enumerate(paketler): (cik / "veri" / f"{g}.g{i}.json").write_text(json.dumps(p, separators=(",", ":")))
+    return {"g": g, "s": ks[0]["sinif"], "d": ks[0]["ders"], "ad": ks[0]["dersad"], "gp": len(paketler),
+            "k": [{"kod": k["kod"], "ad": k["ad"], "cikti": k["cikti"], "n": k["n"]} for k in ks]}, eksik, sum("g" in s for s in qs), sum("gb" in s for s in qs)
+
+
+def tek_dosya(cik, tek, kat):
+    """Sınıf başına, çevrimdışı açılan tek HTML. Veri <script type=text/plain> içinde durur."""
+    tek.mkdir(parents=True, exist_ok=True); sablon = (BURASI / "index.html").read_text()
+    for s in sorted({d["s"] for d in kat}):
+        alt = [d for d in kat if d["s"] == s]
+        with open(tek / f"{s}_Sinif_Soru_Havuzu.html", "w") as f:
+            bas, son = sablon.split("<!--VERI-->")
+            f.write(bas)
+            f.write('<script type="text/plain" id="v-katalog.json">' + json.dumps(alt, ensure_ascii=False).replace("<", "\\u003c") + "</script>\n")
+            for d in alt:
+                for ad in [f"{d['g']}.json"] + [f"{d['g']}.g{i}.json" for i in range(d["gp"])]:
+                    f.write(f'<script type="text/plain" id="v-{ad}">' + (cik / "veri" / ad).read_text().replace("<", "\\u003c") + "</script>\n")
+            f.write(son)
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--cikti"); ap.add_argument("--hepsi", action="store_true"); ap.add_argument("--liste", action="store_true")
-    ap.add_argument("--kazanim", nargs="*", default=[]); ap.add_argument("--ek", default="/mnt/project-files", help="depoda olmayan görseller için ikinci kök")
+    ap.add_argument("--cikti"); ap.add_argument("--tek"); ap.add_argument("--liste", action="store_true")
+    ap.add_argument("--grup", nargs="*", default=[]); ap.add_argument("--ust", nargs="*", default=[])
+    ap.add_argument("--onbellek", default=os.path.expanduser("~/.cache/soru_havuzu"))
+    ap.add_argument("--ek", default="/mnt/project-files", help="depoda olmayan görseller için ikinci kök")
     a = ap.parse_args()
-    liste = dosyalar(); K = topla(liste, bekleyenler(liste))
+    UST.extend(Path(u).resolve() for u in a.ust)
+    dosya = dosyalar(); K = topla(list(dosya), bekleyenler(list(dosya)))
     gruplar = collections.defaultdict(list)
-    for k in sorted(K.values(), key=lambda k: (k["sinif"], SIRA.index(k["ders"]), dogal(k["kod"]))): gruplar[k["grup"]].append(k)
-    sec = []
-    for g, ks in gruplar.items():
-        ilk = next((k for k in ks if min(k["n"]) and any("_g" in s for s in k["sorular"])), ks[0])
-        sec += [k for k in ks if a.hepsi or k is ilk or f"{g}/{k['kod']}" in a.kazanim]
-    var = set(liste)
-    if a.liste:
-        for k in sec:
-            print("\n".join(sorted({s["_g"] for s in k["sorular"] if s.get("_g") in var} | set(sum(k["etk"], [])))))
-        return
+    for k in sorted(K.values(), key=lambda k: (k["sinif"], SIRA.index(k["ders"]), dogal(k["kod"]))):
+        if not a.grup or k["grup"] in a.grup: gruplar[k["grup"]].append(k)
+    yollar = sorted({s["_g"] for ks in gruplar.values() for k in ks for s in k["sorular"] if s.get("_g")})
+    if a.liste: return print("\n".join(yollar))
     cik = Path(a.cikti); (cik / "veri").mkdir(parents=True, exist_ok=True)
-    def bul(r):
-        for kok in (KOK, Path(a.ek)):
-            if (kok / r).exists(): return kok / r
-    svg = sorted({str(bul(s["_g"])) for k in sec for s in k["sorular"] if s.get("_g", "").endswith(".svg") and bul(s["_g"])})
-    gecici = Path(tempfile.mkdtemp())
-    if svg:
-        (gecici / "l.json").write_text(json.dumps(svg))
-        subprocess.run(["node", str(BURASI / "svg_ciz.js"), str(gecici / "l.json"), str(gecici)], check=True)
-    ciz = {y: gecici / f"{i}.png" for i, y in enumerate(svg)}
-    kat, eksik, kapak = [], 0, {}
-    for g, ks in gruplar.items():
-        kat.append({"g": g, "s": ks[0]["sinif"], "d": ks[0]["ders"], "ad": ks[0]["dersad"], "k": [
-            {"id": k["id"], "kod": k["kod"], "ad": k["ad"], "n": k["n"], "var": int(any(k is x for x in sec))} for k in ks]})
+    for e in (cik / "veri").glob("*.json"): e.unlink()
+    yer = gorseller(yollar, dosya, Path(a.ek), Path(a.onbellek))
     with multiprocessing.Pool() as havuz:
-        for i, (g, e, kap, qs) in enumerate(havuz.imap(yaz, [({x: v for x, v in k.items() if x != "_gor"}, cik, ciz, gecici, Path(a.ek)) for k in sec])):
-            sec[i]["sorular"] = qs; eksik += e
-            if kap: kapak.setdefault(g, kap)
+        son = havuz.map(grup_yaz, [(g, [{x: v for x, v in k.items() if x != "_gor"} for k in ks], yer, cik) for g, ks in gruplar.items()], chunksize=1)
+    kat = [x[0] for x in son]
     (cik / "veri" / "katalog.json").write_text(json.dumps(kat, ensure_ascii=False))
-    (cik / "veri" / "kapak.json").write_text(json.dumps(kapak))
-    (cik / "index.html").write_text((BURASI / "index.html").read_text())
-    qs = [s for k in sec for s in k["sorular"]]
-    print(f"kazanım {len(sec)}/{len(K)}, soru {len(qs)}/{sum(sum(k['n']) for k in K.values())}, görselli {sum('g' in s for s in qs)}, bekleyen {sum('gb' in s for s in qs)} (dosyası bulunamayan {eksik}), etkinliksiz {[k['id'] for k in sec if not k['etk'][0]]}")
+    (cik / "index.html").write_text((BURASI / "index.html").read_text().replace("<!--VERI-->", ""))
+    if a.tek: tek_dosya(cik, Path(a.tek), kat)
+    print(f"grup {len(kat)}, kazanım {sum(len(d['k']) for d in kat)}, soru {sum(sum(k['n']) for d in kat for k in d['k'])}, görselli {sum(x[2] for x in son)}, bekleyen {sum(x[3] for x in son)} (dosyası bulunamayan {sum(x[1] for x in son)})")
 
 
-main()
+if __name__ == "__main__":
+    main()
