@@ -265,12 +265,12 @@ def grup_yaz(is_):
             "k": [{"kod": k["kod"], "ad": k["ad"], "cikti": k["cikti"], "n": k["n"]} for k in ks]}, eksik, sum("g" in s for s in qs), sum("gb" in s for s in qs)
 
 
-def tek_dosya(cik, tek, kat):
-    """Sınıf başına, çevrimdışı açılan tek HTML. Veri <script type=text/plain> içinde durur."""
+def tek_dosya(cik, tek, kat, hepsi=False):
+    """Sınıf başına (hepsi=True: bütün sınıflar için) çevrimdışı açılan tek HTML. Veri <script type=text/plain> içinde durur."""
     tek.mkdir(parents=True, exist_ok=True); sablon = (BURASI / "index.html").read_text()
-    for s in sorted({d["s"] for d in kat}):
-        alt = [d for d in kat if d["s"] == s]
-        with open(tek / f"{s}_Sinif_Soru_Havuzu.html", "w") as f:
+    dosya = [("Soru_Havuzu.html", kat)] if hepsi else [(f"{s}_Sinif_Soru_Havuzu.html", [d for d in kat if d["s"] == s]) for s in sorted({d["s"] for d in kat})]
+    for adi, alt in dosya:
+        with open(tek / adi, "w") as f:
             bas, son = sablon.split("<!--VERI-->")
             f.write(bas)
             f.write('<script type="text/plain" id="v-katalog.json">' + json.dumps(alt, ensure_ascii=False).replace("<", "\\u003c") + "</script>\n")
@@ -343,6 +343,7 @@ def main():
     (cik / "veri" / "katalog.json").write_text(json.dumps(kat, ensure_ascii=False))
     (cik / "index.html").write_text((BURASI / "index.html").read_text().replace("<!--VERI-->", ""))
     if a.hafif: hafif(cik, Path(a.hafif))
+    if a.tek and a.hafif: tek_dosya(Path(a.hafif), Path(a.tek), kat, hepsi=True)  # Soru_Havuzu.html
     if a.pages: pages(Path(a.hafif), Path(a.pages))  # --hafif ile birlikte
     if a.tek: tek_dosya(cik, Path(a.tek), kat)
     print(f"grup {len(kat)}, kazanım {sum(len(d['k']) for d in kat)}, soru {sum(sum(k['n']) for d in kat for k in d['k'])}, görselli {sum(x[2] for x in son)}, bekleyen {sum(x[3] for x in son)} (dosyası bulunamayan {sum(x[1] for x in son)})")
