@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8">
 <title>Soru havuzu</title>
-<meta name="claude:search" content="1-8. sınıf soru havuzu ve test oluşturucu. Ders ve sınıf seçilir; sorular kazanım, zorluk ve soru kalıbına göre süzülür, teste eklenir, sıralanır ve A4 test kâğıdı olarak alınır. Lacivert başlıklı, ders kartlı, üç sütunlu görünüm. Soru bankası, test hazırlama, OYSS açık uçlu sorular.">
+<meta name="claude:search" content="1-8. sınıf soru havuzu ve test oluşturucu. Ders ve sınıf seçilir; sorular kazanım, zorluk ve soru kalıbına göre süzülür, düzenlenir, teste eklenir ve A4 test kâğıdı olarak alınır. Lacivert başlıklı, ders kartlı, üç sütunlu görünüm. Soru bankası, test hazırlama, OYSS açık uçlu sorular.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#f3f5f9,#12151c);--panel:light-dark(#fff,#1a1f29);--ink:light-dark(#1a1f2b,#e8ebf2);--mute:light-dark(#596275,#a3acbd);--line:light-dark(#dde2ec,#2f3747);--chip:light-dark(#eef1f7,#242b3a);--ok:light-dark(#17703a,#7bd49a);--okz:light-dark(#e4f5ea,#17301f);--ana:#22324f;--lac:#16213a}
@@ -47,7 +47,8 @@ input[type=checkbox]{width:20px;height:20px;accent-color:var(--ana);flex:none}
 .coz{background:var(--okz);border-radius:9px;padding:10px 13px;font-size:15.5px;margin-top:8px}.coz p{margin:0 0 6px}.coz ul{margin:4px 0 0;padding-inline-start:1.2em}
 .bek{border:2px dashed var(--line);border-radius:9px;padding:20px;text-align:center;color:var(--mute);margin:8px 0}
 .sag ol{list-style:none;margin:8px 0;padding:0}.sag li{display:flex;gap:4px;align-items:center;padding:3px 4px;border-radius:7px;font-size:14.5px}.sag li:nth-child(odd){background:var(--chip)}.sag li b{width:24px;text-align:end}.sag li span{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.sag li button{min-height:32px;padding:0 8px}
-.sag label{display:block;margin:8px 0 3px;font-size:15px}.sag label.ku{display:flex;gap:8px;align-items:center}.sira{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.sira>*{flex:1 1 auto}
+.sag label{display:block;margin:8px 0 3px;font-size:15px}.sag .dur{display:flex;gap:10px;align-items:center;margin-bottom:10px}.dur p{flex:1}.dur button{flex:none}.panel2{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}.panel2 p{margin-bottom:8px}
+label.ku{display:flex;gap:8px;align-items:center}.sira{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.sira>*{flex:1 1 auto}
 .oz{font-size:15px;color:var(--mute)}.harf{display:flex;gap:4px;margin:6px 0}.harf div{flex:1;text-align:center;background:var(--chip);border-radius:7px;font-size:14px;padding:3px}.harf b{display:block}
 #alt{display:none}
 label.ku{display:flex;gap:8px;align-items:center}.duzl{color:var(--yaz);border-color:var(--ana);font-weight:600}.nott{margin:0 16px 12px;padding:8px 12px;border-radius:9px;background:light-dark(#fff4d6,#3b3115);white-space:pre-wrap}
@@ -90,7 +91,7 @@ label.ku{display:flex;gap:8px;align-items:center}.duzl{color:var(--yaz);border-c
 <aside class="panel"><h3>Ara</h3><input id="ara" type="search" placeholder="Soruda geçen kelime" aria-label="Soruda ara">
 <h3>Zorluk</h3><div class="cip" id="fz"></div><h3>Soru kalıbı</h3><div class="cip" id="fe"></div>
 <h3>Kazanım</h3><div id="kaz"></div><p style="margin-top:12px"><button id="sifir">Filtreleri temizle</button></p></aside>
-<section><div class="lu"><span id="say" role="status"></span><button id="hepsi">Listelenenleri teste ekle</button></div><p id="dur" class="oz" style="margin:0 0 10px"></p><div id="liste"></div><button id="daha" class="ana" hidden></button></section>
+<section><div class="lu"><span id="say" role="status"></span><button id="hepsi">Listelenenleri teste ekle</button></div><div class="dur"><p id="dur" class="oz"></p><button id="gonder" class="ana" hidden>Düzeltmelerimi kopyala</button><button id="al" hidden>Gelen düzeltmeyi al</button></div><div id="kutum" class="panel2" hidden><p id="ktm" role="status"></p><textarea id="kt" rows="4" aria-label="Düzeltme metni"></textarea><div class="sira"><button id="ktb" class="ana">Düzeltmeleri al</button><button id="ktk">Kapat</button></div></div><div id="liste"></div><button id="daha" class="ana" hidden></button></section>
 <aside class="panel sag" id="sag"><h3>Test</h3><input type="text" id="bas" placeholder="Test başlığı" aria-label="Test başlığı"><div style="height:6px"></div><input type="text" id="altb" placeholder="Okul, sınıf, tarih" aria-label="Alt bilgi">
 <div id="oz" class="oz" style="margin-top:10px"></div><ol id="sepet"></ol>
 <div class="sira"><button id="kz">Kolaydan zora</button><button id="kar">Karıştır</button><button id="bos">Temizle</button><button id="gerial" hidden>Geri al</button></div>
@@ -120,7 +121,8 @@ const TEK=!!$('v-katalog.json'),al=async y=>{const e=$('v-'+y);if(e)return JSON.
 const sakla=(k,v)=>{try{localStorage.setItem('havuz.'+k,JSON.stringify(v))}catch{}},oku=k=>{try{return JSON.parse(localStorage.getItem('havuz.'+k))}catch{return null}};
 let kat=[],sf=0,D=null,Q=[],ID=new Map(),tip='t',F={k:new Set,z:new Set,e:new Set},adet=20,sira=0,acik=new Set(),paket={},T,eski=null,inme=null,yid=0;
 // Düzeltmeler: sitede ortak veritabanında, tek dosyalık sürümde bu tarayıcıda durur
-let db=null,kisi=null,yazar=TEK,dbn=TEK?'yerel':'bekle',birak=null,E=new Map(),taslak={},adlar={};
+let db=null,kisi=null,yazar=TEK,dbn=TEK?'yerel':'bekle',birak=null,E=new Map(),taslak={},adlar={},L={};
+const yerel=()=>TEK||yazar===false||dbn==='hata';
 
 /* giriş */
 function giris(){
@@ -140,7 +142,7 @@ async function ac(g){
  T=Object.assign({bas:'',alt:'',sepet:[],not:{},boy:d.s<3?'14':d.s<5?'12':'9.8'},oku('test.'+g));$('bas').value=T.bas;$('altb').value=T.alt;$('boy').value=T.boy;
  $('ara').value='';$('tum').checked=false;$('liste').innerHTML=$('sepet').innerHTML=$('oz').innerHTML='';$('daha').hidden=true;$('say').textContent='Sorular yükleniyor…';scrollTo(0,0);
  try{const v=await al(g+'.json');if(b!==sira)return;Q=v.sorular;Q.forEach(s=>{s.b0={k:s.k,s:s.s,c:s.c,x:s.x,z:s.z,p:s.p,b:s.b};ID.set(s.id,s)});let n={t:0,o:0};Q.forEach(s=>s.no=++n[s.t]);
-  T.sepet=T.sepet.filter(i=>ID.has(i));taslak=oku('taslak.'+g)||{};E=new Map();if(TEK)for(const[i,e]of Object.entries(oku('duz.'+g)||{}))uygula(i,e);for(const[i,n]of Object.entries(T.not))if(ID.has(i)&&!E.has(i)&&TEK)uygula(i,{not:n});ciz();sepet();dinle()}
+  T.sepet=T.sepet.filter(i=>ID.has(i));taslak=oku('taslak.'+g)||{};E=new Map();L=oku('duz.'+g)||{};for(const[i,e]of Object.entries(L))uygula(i,e);for(const[i,n]of Object.entries(T.not))if(ID.has(i)&&!E.has(i)&&TEK)uygula(i,{not:n});ciz();sepet();dinle()}
  catch(e){if(b===sira)$('say').textContent='Sorular yüklenemedi. Sayfayı yenileyip yeniden dene.'}
 }
 const kay=()=>{sakla('test.'+D.g,T)};
@@ -199,16 +201,27 @@ const tkay=()=>sakla('taslak.'+D.g,taslak);
 const isim=async()=>{if(!kisi)return;const l=[...new Set([...E.values()].map(e=>e.kim).filter(k=>k&&!(k in adlar)))];if(!l.length)return;try{const ps=await kisi.profiles(l);for(const k of l)adlar[k]=ps[k]?.name||'';E.forEach((e,i)=>{if(l.includes(e.kim)&&!taslak[i])yenile(i)})}catch{}};
 function dinle(){
  durum();if(!db||!D)return;birak?.();const d=D;
- birak=db.collection(`duzelt/${d.g}/soru`).onSnapshot(q=>{if(d!==D)return;dbn='hazir';const v=new Map(q.docs.map(x=>[x.id,x.data()])),f=[];
+ birak=db.collection(`duzelt/${d.g}/soru`).onSnapshot(q=>{if(d!==D)return;dbn='hazir';const v=new Map([...q.docs.map(x=>[x.id,x.data()]),...Object.entries(L)]),f=[];
   for(const[i,e]of v)if(JSON.stringify(E.get(i))!==JSON.stringify(e)){uygula(i,e);f.push(i)}
   for(const i of[...E.keys()])if(!v.has(i)){uygula(i,null);f.push(i)}
   f.forEach(i=>{if(!taslak[i])yenile(i)});if(f.length)sepet();durum();isim()},()=>{if(d===D){dbn='hata';durum()}});
 }
-function durum(){if(D&&Q.length)cipler();$('dur').textContent=dbn==='hazir'?(yazar?`Düzeltmeler ortak: bu linki düzenleyici olarak açan herkes görür. Bu derste ${E.size} soruda değişiklik var.`:'Bu sayfayı yalnız görüntülüyorsun. Düzenlemek için sayfanın sahibi seni düzenleyici yapmalı.'):dbn==='yerel'?'Bu dosyada yaptığın düzeltmeler yalnız bu tarayıcıda durur.':dbn==='bekle'?'Ortak düzeltmeler yükleniyor…':'Ortak düzeltmelere bağlanılamadı. Claude hesabınla giriş yapıp sayfayı yenile.'}
+function durum(){if(D&&Q.length)cipler();$('gonder').hidden=!yerel()||!E.size;$('al').hidden=yerel()||dbn!=='hazir';$('dur').textContent=dbn==='hazir'?(yazar?`Düzeltmeler ortak: bu linki düzenleyici olarak açan herkes görür. Bu derste ${E.size} soruda değişiklik var.`:'Soruları düzenleyebilirsin. Düzeltmelerin bu tarayıcıda durur; bitince “Düzeltmelerimi kopyala” ile linki gönderene yolla.'):dbn==='yerel'?'Bu dosyadaki düzeltmelerin bu tarayıcıda durur. “Düzeltmelerimi kopyala” ile gönderebilirsin.':dbn==='bekle'?'Ortak düzeltmeler yükleniyor…':'Soruları düzenleyebilirsin. Düzeltmelerin bu tarayıcıda durur; bitince “Düzeltmelerimi kopyala” ile linki gönderene yolla.'}
 async function yazE(i,e){
- if(TEK){uygula(i,e);const o={};E.forEach((v,k)=>o[k]=v);if(e===null)delete T.not[i],kay();sakla('duz.'+D.g,o);return}
+ if(yerel()){if(e)L[i]=e;else{delete L[i];delete T.not[i];kay()}sakla('duz.'+D.g,L);uygula(i,e);return}
  if(!db||dbn!=='hazir')throw Error('baglanti');const y=db.doc(`duzelt/${D.g}/soru/${i}`);e?await y.set(e):await y.delete();uygula(i,e);
 }
+// Düzeltme gönder / al: bütün derslerdeki yerel düzeltmeler tek metin olur
+const hepsiYerel=()=>{const o={};for(const d of kat){const v=d===D?L:oku('duz.'+d.g);if(v&&Object.keys(v).length)o[d.g]=v}return o};
+async function gonder(){const o=hepsiYerel(),n=Object.values(o).reduce((a,v)=>a+Object.keys(v).length,0),t='HAVUZ1'+JSON.stringify(o);$('kutum').hidden=false;$('kt').value=t;$('ktb').hidden=true;$('kt').select();
+ try{await navigator.clipboard.writeText(t);$('ktm').textContent=`${n} sorudaki düzeltmen kopyalandı. Linki gönderene mesajla yapıştır.`}catch{$('ktm').textContent=`${n} sorudaki düzeltmen kutuda. Hepsini kopyalayıp linki gönderene yolla.`}}
+function alAc(){$('kutum').hidden=false;$('ktb').hidden=false;$('kt').value='';$('ktm').textContent='Sana gönderilen düzeltme metnini buraya yapıştır.';$('kt').focus()}
+async function al2(){
+ const M=$('ktm');let o;try{o=JSON.parse($('kt').value.trim().replace(/^HAVUZ1/,''));if(!o||typeof o!=='object')throw 0}catch{M.textContent='Bu metin eksik ya da düzeltme metni değil. Tamamını kopyalayıp yeniden yapıştır.';return}
+ const l=[];for(const[g,v]of Object.entries(o))if(kat.some(d=>d.g===g)&&v&&typeof v==='object')for(const[i,e]of Object.entries(v))if(/^[0-9a-f]{9,12}$/.test(i)&&e&&typeof e==='object'){const t={an:Date.now()};
+  for(const a of['k','c','x','z','b','not'])if(typeof e[a]==='string')t[a]=e[a];if(e.cik===true)t.cik=true;if(Array.isArray(e.s)&&e.s.every(x=>typeof x==='string'))t.s=e.s;
+  if(Array.isArray(e.p))t.p=e.p.filter(p=>p&&typeof p==='object').map(p=>Object.fromEntries(Object.entries(p).filter(([,x])=>['string','number'].includes(typeof x))));l.push([g,i,t])}
+ $('ktb').disabled=true;let n=0;try{for(const[g,i,e]of l){await db.doc(`duzelt/${g}/soru/${i}`).set(e);M.textContent=`${++n}/${l.length} düzeltme alındı`}M.textContent=`${n} düzeltme alındı. Derslerde “Düzenlenen” süzgeciyle görebilirsin.`;$('kt').value=''}catch{M.textContent=`${n}/${l.length} düzeltme alındı, sonra bağlantı kesildi. Yeniden dene.`}$('ktb').disabled=false}
 const denk=(a,b)=>JSON.stringify(a??'')===JSON.stringify(b??'');
 async function kaydet(f){
  const i=f.dataset.id,t=taslak[i],s=ID.get(i),m=f.querySelector('[role=status]'),d=D;
@@ -218,7 +231,7 @@ async function kaydet(f){
  const o=s.b0,yeni={k:don(t.k,o.k),z:t.z,...(t.s?{s:t.s.map((x,n)=>don(x,o.s[n])),c:t.c,x:don(t.x,o.x)}:t.p?{p:t.p.map((q,n)=>({...o.p[n],k:don(q.k,o.p[n].k),b:don(q.b,o.p[n].b)}))}:{b:don(t.b,o.b)})};if(Object.keys(yeni).some(a=>!denk(yeni[a],s.b0[a])))Object.assign(e,yeni);
  const b=f.querySelector('[data-is=kayd]');b.disabled=true;m.textContent='Kaydediliyor…';
  try{await yazE(i,e.k||e.not||e.cik?e:null);if(d!==D)return;delete taslak[i];tkay();yenile(i);sepet();durum();isim()}
- catch(x){b.disabled=false;m.textContent=yazar===false?'Kaydedilmedi: bu sayfada düzenleme yetkin yok. Sayfanın sahibi seni düzenleyici yapmalı.':'Kaydedilemedi. Yazdıkların duruyor, biraz sonra yeniden dene.'}
+ catch(x){b.disabled=false;m.textContent='Kaydedilemedi. Yazdıkların duruyor, biraz sonra yeniden dene.'}
 }
 const yenile=id=>{const e=$('liste').querySelector(`[data-id="${id}"]`);if(e){const y=e.querySelector('img[src]')?.src;e.outerHTML=kart(ID.get(id));const n=$('liste').querySelector(`[data-id="${id}"]`);if(y)n.querySelector('img').src=y;else resim(n)}};
 
@@ -284,11 +297,11 @@ $('liste').addEventListener('submit',e=>{e.preventDefault();kaydet(e.target)});
 dug('sepet',b=>{const l=[...T.sepet],i=l.indexOf(b.closest('li').dataset.id),is=b.dataset.is;if(is==='sil')l.splice(i,1);else{const j=is==='yu'?i-1:i+1;[l[i],l[j]]=[l[j],l[i]]}degis(l)});
 $('kz').onclick=()=>degis([...T.sepet].sort((a,b)=>ZOR.indexOf(ID.get(a).z)-ZOR.indexOf(ID.get(b).z)),1);$('kar').onclick=()=>degis(kar(T.sepet),1);$('bos').onclick=()=>degis([],1);$('gerial').onclick=()=>eski&&degis(eski);
 $('bas').oninput=e=>{T.bas=e.target.value;kay()};$('altb').oninput=e=>{T.alt=e.target.value;kay()};$('boy').onchange=e=>{T.boy=e.target.value;kay()};
-$('sec').onclick=otomatik;$('on').onclick=onizle;$('yaz').onclick=$('yaz2').onclick=yazdir;$('kap').onclick=kapat;$('alt').onclick=()=>$('sag').scrollIntoView();
+$('gonder').onclick=gonder;$('al').onclick=alAc;$('ktb').onclick=al2;$('ktk').onclick=()=>{$('kutum').hidden=true};$('sec').onclick=otomatik;$('on').onclick=onizle;$('yaz').onclick=$('yaz2').onclick=yazdir;$('kap').onclick=kapat;$('alt').onclick=()=>$('sag').scrollIntoView();
 const yol=()=>{const h=location.hash.slice(1);kat.some(d=>d.g===h)?ac(h):giris()};
 sf=+oku('sinif')||0;
 al('katalog.json').then(k=>{kat=k;if(!kat.some(d=>d.s===sf))sf=0;$('sayac').innerHTML=[[kat.reduce((a,d)=>a+top(d),0),'soru'],[new Set(kat.map(d=>d.d)).size,'ders'],[new Set(kat.map(d=>d.s)).size,'sınıf'],[kat.reduce((a,d)=>a+d.k.length,0),'kazanım']].map(([n,a])=>`<div><b>${EL(n)}</b><span>${a}</span></div>`).join('');yol();addEventListener('hashchange',yol)}).catch(()=>{$('dersler').innerHTML='<p>Dersler yüklenemedi. Sayfayı yenileyip yeniden dene.</p>'});
-if(!TEK){if(window.claude?.use){claude.use('user').then(async u=>{kisi=u;const w=await u?.can('data.write');if(w===false)yazar=false;else yazar=true;durum()}).catch(()=>{});
+if(!TEK){if(window.claude?.use){claude.use('user').then(async u=>{kisi=u;const w=await u?.can('data.write');yazar=w!==false;durum()}).catch(()=>{});
  claude.use('db').then(d=>{db=d;if(!d)dbn='hata';dinle()}).catch(()=>{dbn='hata';durum()})}else dbn='hata'}
 if(!TEK&&window.claude?.use)claude.use('downloads').then(d=>{if(d){inme=d;for(const i of['yaz','yaz2'])$(i).textContent='Kâğıdı indir'}});
 }
