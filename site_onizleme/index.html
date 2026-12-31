@@ -116,7 +116,9 @@ const md=t=>esc(t).replace(/&lt;(\/?)(b|i|u|sub|sup|strong|em)&gt;/g,'<$1$2>').r
 const kok=t=>String(t).replace(/<br\s*\/?>/g,'\n').split(/\n\s*\n/).filter(p=>p.trim()).map(p=>{let o='',d=[];const bos=()=>{if(d.length)o+=`<p>${md(d.join('\n'))}</p>`;d=[]};
  for(const l of p.split('\n')){const m=l.trim().match(/^(I|II|III|IV|V|VI)\.\s+(.*)$/);if(m){bos();o+=`<div class="onc"><b>${m[1]}.</b><span>${md(m[2])}</span></div>`}else if(l.trim())d.push(l)}bos();return o}).join('');
 // Veri: tek dosyalık sürümde sayfanın içinden, sitede veri/ klasöründen
-const TEK=!!$('v-katalog.json'),al=async y=>{const e=$('v-'+y);if(e)return JSON.parse(e.textContent);const r=await fetch('veri/'+y);if(!r.ok)throw Error(r.status);const v=await r.json();
+const IKI=!!document.querySelector('meta[name=paket]'),TEK=!!$('v-katalog.json'),al=async y=>{const e=$('v-'+y);if(e)return JSON.parse(e.textContent);const bin=IKI&&/\.g\d+\.json$/.test(y),r=await fetch('veri/'+(bin?y.replace('.json','.bin'):y));if(!r.ok)throw Error(r.status);
+ if(bin){const b=await r.arrayBuffer(),n=new DataView(b).getUint32(0),h=JSON.parse(new TextDecoder().decode(new Uint8Array(b,4,n))),o={};let i=4+n;for(const[k,l]of h){o[k]=new Blob([new Uint8Array(b,i,l)],{type:'image/avif'});i+=l}return o}
+ const v=await r.json();
  if(!v.gz)return v;const b=new Blob([Uint8Array.from(atob(v.gz),c=>c.charCodeAt(0))]);return new Response(b.stream().pipeThrough(new DecompressionStream('gzip'))).json()};
 const sakla=(k,v)=>{try{localStorage.setItem('havuz.'+k,JSON.stringify(v))}catch{}},oku=k=>{try{return JSON.parse(localStorage.getItem('havuz.'+k))}catch{return null}};
 let kat=[],sf=0,D=null,Q=[],ID=new Map(),tip='t',F={k:new Set,z:new Set,e:new Set},adet=20,sira=0,acik=new Set(),paket={},T,eski=null,inme=null,yid=0;
@@ -165,7 +167,8 @@ function ciz(){
  $('liste').innerHTML=L.slice(0,adet).map(kart).join('');$('daha').hidden=L.length<=adet;$('daha').textContent=`Sonraki ${Math.min(20,L.length-adet)} soru`;resim($('liste'));
 }
 /* görseller: karta yaklaşınca paketi yüklenir */
-const src=async(i,D0)=>{const [p,a]=i.dataset.g.split('.');try{const v=await(paket[p]??=al(`${D0.g}.g${p}.json`));if(D0===D||!i.isConnected)i.src=`data:image/${v[a].startsWith('UklG')?'webp':'avif'};base64,`+v[a]}catch{delete paket[p];i.alt='Görsel yüklenemedi'}};
+const src=async(i,D0)=>{const [p,a]=i.dataset.g.split('.');try{const v=await(paket[p]??=al(`${D0.g}.g${p}.json`));if(D0===D||!i.isConnected)i.src=v[a]instanceof Blob?await dataURL(v[a]):`data:image/${v[a].startsWith('UklG')?'webp':'avif'};base64,`+v[a]}catch{delete paket[p];i.alt='Görsel yüklenemedi'}};
+const dataURL=b=>new Promise((o,x)=>{const f=new FileReader;f.onload=()=>o(f.result);f.onerror=x;f.readAsDataURL(b)});
 const goz=new IntersectionObserver(l=>l.forEach(x=>{if(x.isIntersecting){goz.unobserve(x.target);src(x.target,D)}}),{rootMargin:'600px'});
 const resim=k=>k.querySelectorAll('img[data-g]:not([src])').forEach(i=>goz.observe(i));
 const gor=g=>`<img class="gor" alt="Soru görseli" data-g="${g[0]}.${g[1]}" width="${g[2]}" height="${g[3]}">`;

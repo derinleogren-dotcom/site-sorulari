@@ -303,9 +303,26 @@ def hafif(cik, hedef):
     with multiprocessing.Pool() as havuz: havuz.map(hafif_paket, [(y, hedef / "veri") for y in ys], chunksize=1)
 
 
+def pages(kucuk, hedef):
+    """--hafif çıktısından GitHub Pages sürümü: görsel paketleri ikili (.bin), metinler düz JSON."""
+    (hedef / "veri").mkdir(parents=True, exist_ok=True)
+    for e in (hedef / "veri").iterdir(): e.unlink()
+    for y in (kucuk / "veri").glob("*.json"):
+        v = json.loads(y.read_text())
+        if isinstance(v, dict) and "gz" in v: (hedef / "veri" / y.name).write_bytes(gzip.decompress(base64.b64decode(v["gz"])))
+        elif isinstance(v, dict):  # 4 bayt başlık boyu + [[ad, uzunluk], ...] + görseller
+            b = [(a, base64.b64decode(x)) for a, x in v.items()]
+            h = json.dumps([[a, len(x)] for a, x in b]).encode()
+            (hedef / "veri" / f"{y.stem}.bin").write_bytes(len(h).to_bytes(4, "big") + h + b"".join(x for _, x in b))
+        else: (hedef / "veri" / y.name).write_bytes(y.read_bytes())
+    (hedef / ".nojekyll").touch()
+    (hedef / "index.html").write_text((BURASI / "index.html").read_text().replace("<!--VERI-->", "").replace(
+        "<title>Soru havuzu</title>", '<title>Soru havuzu</title><meta name="paket" content="bin"><meta name="robots" content="noindex">'))
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--cikti"); ap.add_argument("--tek"); ap.add_argument("--hafif"); ap.add_argument("--liste", action="store_true")
+    ap.add_argument("--cikti"); ap.add_argument("--tek"); ap.add_argument("--hafif"); ap.add_argument("--pages"); ap.add_argument("--liste", action="store_true")
     ap.add_argument("--grup", nargs="*", default=[]); ap.add_argument("--ust", nargs="*", default=[])
     ap.add_argument("--onbellek", default=os.path.expanduser("~/.cache/soru_havuzu"))
     ap.add_argument("--ek", default="/mnt/project-files", help="depoda olmayan görseller için ikinci kök")
@@ -326,6 +343,7 @@ def main():
     (cik / "veri" / "katalog.json").write_text(json.dumps(kat, ensure_ascii=False))
     (cik / "index.html").write_text((BURASI / "index.html").read_text().replace("<!--VERI-->", ""))
     if a.hafif: hafif(cik, Path(a.hafif))
+    if a.pages: pages(Path(a.hafif), Path(a.pages))  # --hafif ile birlikte
     if a.tek: tek_dosya(cik, Path(a.tek), kat)
     print(f"grup {len(kat)}, kazanım {sum(len(d['k']) for d in kat)}, soru {sum(sum(k['n']) for d in kat for k in d['k'])}, görselli {sum(x[2] for x in son)}, bekleyen {sum(x[3] for x in son)} (dosyası bulunamayan {sum(x[1] for x in son)})")
 
